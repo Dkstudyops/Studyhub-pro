@@ -13,6 +13,25 @@
     .merge-status { margin-top: 10px; padding: 10px 12px; border-radius: 9px; font-size: 12px; display: none; line-height: 1.45; }
     .merge-status.ok { display: block; background: rgba(16, 185, 129, 0.15); border: 1px solid var(--green); color: var(--green); }
     .merge-status.err { display: block; background: rgba(239, 68, 68, 0.15); border: 1px solid var(--red); color: var(--red); }
+
+    .mode-banner-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 16px; }
+    .mode-hub-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 13px; cursor: pointer; transition: transform 0.15s ease, border-color 0.15s ease; }
+    .mode-hub-card:active { transform: scale(0.98); }
+    .mode-hub-card:hover { border-color: var(--primary); }
+    .mode-hub-top { display: flex; align-items: center; gap: 9px; margin-bottom: 6px; }
+    .mode-hub-ico { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
+    .mode-hub-card h4 { font-size: 13.5px; margin: 0; color: var(--text); }
+    .mode-hub-card p { font-size: 11px; margin: 0; color: var(--muted); line-height: 1.35; }
+
+    .sol-sec { margin-top: 8px; padding: 9px 10px; border-radius: 9px; font-size: 12px; line-height: 1.5; background: var(--surface-2); border-left: 3px solid var(--primary); }
+    .sol-sec-title { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 3px; display: block; }
+    .sol-ans-box { background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.3); color: var(--text); padding: 8px 10px; border-radius: 8px; font-size: 12px; margin-bottom: 8px; }
+    .sol-why-ok { border-left-color: var(--green); }
+    .sol-why-ok .sol-sec-title { color: var(--green); }
+    .sol-takeaway { border-left-color: var(--primary); }
+    .sol-takeaway .sol-sec-title { color: var(--primary); }
+    .sol-dyk { border-left-color: var(--amber); }
+    .sol-dyk .sol-sec-title { color: var(--amber); }
   </style>
 </head>
 <body>
@@ -24,7 +43,7 @@
       <div class="logo-box">S</div>
       <div>
         <div class="brand-title">StudyHub Pro</div>
-        <span class="brand-ver" id="app-version">v5.2 • Multi-Filter & Merger</span>
+        <span class="brand-ver" id="app-version">v5.3 • Topic & Custom Studio</span>
       </div>
     </div>
     <div class="top-actions">
@@ -49,6 +68,8 @@
     <div class="drawer-item" onclick="editUserName(); toggleDrawer(false)"><span>👤 Edit Aspirant Name</span><span>✏️</span></div>
     <div class="drawer-item" onclick="toggleLang(); toggleDrawer(false)"><span>🌐 Language (EN / हिंदी)</span><strong id="drawer-lang">EN</strong></div>
     <div class="drawer-item" onclick="openExamExplorer(); toggleDrawer(false)"><span>🎯 Target Exam Explorer</span><span>→</span></div>
+    <div class="drawer-item" onclick="openTopicHub(); toggleDrawer(false)"><span>📖 Topic-Wise Practice</span><span>→</span></div>
+    <div class="drawer-item" onclick="openCustomizeHub(); toggleDrawer(false)"><span>🎛️ Customize Quiz</span><span>→</span></div>
     <div class="drawer-item" onclick="switchTab('calc'); toggleDrawer(false)"><span>🧮 Answer Key Calculator</span><span>→</span></div>
     <div class="drawer-item" onclick="switchTab('saved'); toggleDrawer(false)"><span>🔖 Saved Questions</span><strong id="drawer-saved">0</strong></div>
     <div class="drawer-item" onclick="switchTab('analytics'); toggleDrawer(false)"><span>📊 Performance Stats</span><span>→</span></div>
@@ -94,6 +115,24 @@
       </div>
     </div>
 
+    <!-- TOPIC-WISE PRACTICE & CUSTOMIZE QUIZ CARDS -->
+    <div class="mode-banner-grid">
+      <div class="mode-hub-card" onclick="openTopicHub()">
+        <div class="mode-hub-top">
+          <div class="mode-hub-ico" style="background:rgba(59,130,246,0.15); color:#3b82f6;">📖</div>
+          <h4>Topic-Wise Practice</h4>
+        </div>
+        <p>Pick a subject & drill chapter by chapter</p>
+      </div>
+      <div class="mode-hub-card" onclick="openCustomizeHub()">
+        <div class="mode-hub-top">
+          <div class="mode-hub-ico" style="background:rgba(139,92,246,0.15); color:#8b5cf6;">🎛️</div>
+          <h4>Customize Quiz</h4>
+        </div>
+        <p>Choose subject, filters, count & mode</p>
+      </div>
+    </div>
+
     <!-- ACTIVE TARGET EXAM CARD -->
     <div class="sec-head">
       <span class="sec-title">🎯 Target Exams</span>
@@ -136,6 +175,43 @@
     </div>
     <input type="text" class="search-box" id="exam-search" placeholder="Search SSC, CGL, Tier-1, BPSC, History..." onkeyup="renderTaxonomy()" />
     <div id="tax-list"></div>
+  </section>
+
+  <!-- VIEW 9: TOPIC-WISE PRACTICE HUB -->
+  <section class="view" id="view-topics">
+    <div class="crumb-bar" id="topic-crumbs" style="display:none;">
+      <button class="back-pill" onclick="topicGoBack()">← Back</button>
+      <span class="crumb-text" id="topic-crumb-label">Subjects</span>
+    </div>
+    <div class="greet" style="margin-bottom:12px;">
+      <h2 id="topic-heading">Topic-Wise Practice</h2>
+      <p id="topic-subheading">Select a subject to explore its topics</p>
+    </div>
+    <input type="text" class="search-box" id="topic-search" placeholder="Search subject or topic..." onkeyup="renderTopicHub()" />
+    <div id="topic-list"></div>
+  </section>
+
+  <!-- VIEW 10: CUSTOMIZE QUIZ SUBJECT PICKER -->
+  <section class="view" id="view-customize">
+    <div class="crumb-bar">
+      <button class="back-pill" onclick="switchTab('home')">← Home</button>
+      <span class="crumb-text">Customize Quiz</span>
+    </div>
+    <div class="greet" style="margin-bottom:12px;">
+      <h2>Customize Your Quiz</h2>
+      <p>Choose a subject to customize filters, count, marking & mode</p>
+    </div>
+    <div class="board-card" style="margin-bottom:12px;" onclick="openConfigModal({ modeType: 'all', title: 'Custom All-Subjects Quiz' })">
+      <div class="board-left">
+        <div class="board-ico">⚡</div>
+        <div>
+          <div class="board-name">All Subjects Combined</div>
+          <div class="board-sub">Build a custom mixed test across all subjects</div>
+        </div>
+      </div>
+      <span style="color:var(--primary); font-weight:700; font-size:13px;">Customize ›</span>
+    </div>
+    <div id="customize-subject-list"></div>
   </section>
 
   <!-- VIEW 3: SAVED / BOOKMARKED QUESTIONS -->
@@ -310,7 +386,7 @@
       <div class="res-stat"><strong style="color:var(--primary);" id="r-acc">0%</strong><span>Accuracy</span></div>
     </div>
     <div class="sec-head">
-      <span class="sec-title">Solutions</span>
+      <span class="sec-title">Detailed Solutions</span>
       <button class="lang-pill" id="res-lang-btn" onclick="toggleLang()">🌐 EN → हिंदी</button>
     </div>
     <div class="filter-bar">
