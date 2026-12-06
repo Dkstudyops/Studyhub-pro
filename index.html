@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyHub Pro — Smart Exam & Subject Portal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="app-wrap">
+  <!-- TOP HEADER -->
+  <header class="topbar">
+    <div class="brand" onclick="switchTab('home')">
+      <div class="logo-box">S</div>
+      <div>
+        <div class="brand-title">StudyHub Pro</div>
+        <span class="brand-ver" id="app-version">v5.0 • Modular Architecture</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="streak-pill" id="top-streak">🔥 1d</div>
+      <button class="icon-btn" id="theme-btn" onclick="toggleTheme()" title="Switch Theme">☀️</button>
+      <button class="icon-btn" onclick="toggleDrawer(true)" title="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ANNOUNCEMENT TICKER -->
+  <div class="ticker-bar">
+    <span class="ticker-label">NEW</span>
+    <div class="ticker-track">
+      <div class="ticker-content" id="ticker-content"></div>
+    </div>
+  </div>
+
+  <!-- SLIDE-OUT MENU DRAWER -->
+  <div class="drawer-overlay" id="overlay" onclick="toggleDrawer(false)"></div>
+  <aside class="drawer" id="drawer">
+    <h3 class="drawer-head">Control Menu</h3>
+    <div class="drawer-item" onclick="editUserName(); toggleDrawer(false)"><span>👤 Edit Aspirant Name</span><span>✏️</span></div>
+    <div class="drawer-item" onclick="toggleLang(); toggleDrawer(false)"><span>🌐 Language (EN / हिंदी)</span><strong id="drawer-lang">EN</strong></div>
+    <div class="drawer-item" onclick="openExamExplorer(); toggleDrawer(false)"><span>🎯 Target Exam Explorer</span><span>→</span></div>
+    <div class="drawer-item" onclick="switchTab('calc'); toggleDrawer(false)"><span>🧮 Answer Key Calculator</span><span>→</span></div>
+    <div class="drawer-item" onclick="switchTab('saved'); toggleDrawer(false)"><span>🔖 Saved Questions</span><strong id="drawer-saved">0</strong></div>
+    <div class="drawer-item" onclick="switchTab('analytics'); toggleDrawer(false)"><span>📊 Performance Stats</span><span>→</span></div>
+    <div class="drawer-sep">Backup & Data</div>
+    <div class="drawer-item" onclick="exportProgress()"><span>💾 Export Progress (.json)</span><span>↓</span></div>
+    <div class="drawer-item" onclick="document.getElementById('import-file').click()"><span>📥 Restore Backup (.json)</span><span>↑</span></div>
+    <input type="file" id="import-file" accept=".json" style="display:none;" onchange="importProgress(event)" />
+    <div class="drawer-item danger-text" onclick="resetStats()" style="margin-top:auto;"><span>🗑️ Reset App Data</span><span>!</span></div>
+  </aside>
+
+  <!-- VIEW 1: MINDFLOW-INSPIRED DASHBOARD -->
+  <main class="view active" id="view-home">
+    <div class="greet-row">
+      <div class="greet">
+        <h2 id="user-greeting">Good Morning, Aspirant</h2>
+        <p id="total-bank-stat">Loading question bank...</p>
+      </div>
+      <button class="pill-btn" onclick="editUserName()">Edit Name</button>
+    </div>
+
+    <!-- 4 QUICK ACTION CARDS (MindFlow Style) -->
+    <div class="quick-grid">
+      <div class="q-mini-card" onclick="openConfigModal({ modeType: 'all', title: 'Daily Mixed Booster' })">
+        <div class="q-mini-ico" style="background:rgba(59,130,246,0.15); color:#3b82f6;">📅</div>
+        <strong>Daily Mix</strong>
+        <span>All subjects</span>
+      </div>
+      <div class="q-mini-card" onclick="switchTab('saved')">
+        <div class="q-mini-ico" style="background:rgba(245,158,11,0.15); color:#f59e0b;">🔖</div>
+        <strong>Bookmarks</strong>
+        <span id="quick-saved-cnt">0 saved</span>
+      </div>
+      <div class="q-mini-card" onclick="resumeLastActivity()">
+        <div class="q-mini-ico" style="background:rgba(139,92,246,0.15); color:#8b5cf6;">▶️</div>
+        <strong>Resume</strong>
+        <span id="quick-resume-sub">Last quiz</span>
+      </div>
+      <div class="q-mini-card" onclick="switchTab('analytics')">
+        <div class="q-mini-ico" style="background:rgba(16,185,129,0.15); color:#10b981;">📊</div>
+        <strong>History</strong>
+        <span>Stats & logs</span>
+      </div>
+    </div>
+
+    <!-- ACTIVE TARGET EXAM CARD -->
+    <div class="sec-head">
+      <span class="sec-title">🎯 Target Exams</span>
+      <span class="sec-link" onclick="openExamExplorer()">Explore All →</span>
+    </div>
+    <div class="target-card" id="active-target-card">
+      <div class="target-top">
+        <div class="target-left">
+          <div class="target-ico" id="target-ico">🏛️</div>
+          <div>
+            <div class="target-title"><span id="target-name">SSC CGL</span> <span class="active-tag">● Active</span></div>
+            <div class="target-sub" id="target-sub">Tier-1 & Tier-2 • Subject-wise</div>
+          </div>
+        </div>
+        <span class="q-count-pill" id="target-q-cnt">0 Qs</span>
+      </div>
+      <div class="target-actions">
+        <button class="btn btn-sec" style="flex:1;" onclick="openExamExplorer()">Change / Drill-Down ›</button>
+        <button class="btn btn-pri" style="flex:1;" onclick="quickStartTarget()">⚡ Quick 10 Qs</button>
+      </div>
+    </div>
+
+    <!-- GLOBAL SUBJECT-WISE GRID -->
+    <div class="sec-head">
+      <span class="sec-title">📚 Subject-Wise Practice</span>
+      <span class="sec-link" onclick="switchTab('calc')">Answer Key Calc →</span>
+    </div>
+    <div class="subject-grid" id="home-subject-grid"></div>
+  </main>
+
+  <!-- VIEW 2: DYNAMIC MULTI-LEVEL EXAM EXPLORER (Board -> Exam -> Stage/Tier -> Subject) -->
+  <section class="view" id="view-exams">
+    <div class="crumb-bar" id="tax-crumbs" style="display:none;">
+      <button class="back-pill" onclick="taxGoBack()">← Back</button>
+      <span class="crumb-text" id="crumb-label">Boards</span>
+    </div>
+    <div class="greet" style="margin-bottom:12px;">
+      <h2 id="tax-heading">Choose Exam Board</h2>
+      <p id="tax-subheading">Step 1 • Select board or search exam</p>
+    </div>
+    <input type="text" class="search-box" id="exam-search" placeholder="Search SSC, CGL, Tier-1, BPSC, History..." onkeyup="renderTaxonomy()" />
+    <div id="tax-list"></div>
+  </section>
+
+  <!-- VIEW 3: SAVED / BOOKMARKED QUESTIONS -->
+  <section class="view" id="view-saved">
+    <div class="sec-head" style="margin-bottom:14px;">
+      <div class="greet" style="margin-bottom:0;">
+        <h2>Saved Questions</h2>
+        <p>Your bookmarked revision notebook</p>
+      </div>
+      <button class="lang-pill" id="saved-lang-btn" onclick="toggleLang()">🌐 EN → हिंदी</button>
+    </div>
+    <div id="saved-list"></div>
+  </section>
+
+  <!-- VIEW 4: ANALYTICS & WEAK-AREA DETECTOR -->
+  <section class="view" id="view-analytics">
+    <div class="greet" style="margin-bottom:14px;">
+      <h2>Performance Analytics</h2>
+      <p>Subject-wise accuracy & weak-area focus detector</p>
+    </div>
+    <div class="focus-card" id="focus-card">
+      <div>
+        <div class="focus-tag">🎯 Weak-Area Focus</div>
+        <div class="focus-title" id="focus-sub-name">History</div>
+        <div class="focus-sub">Needs targeted revision</div>
+      </div>
+      <button class="focus-btn" id="focus-practice-btn">Practice →</button>
+    </div>
+    <div class="subject-grid" style="margin-bottom:16px;">
+      <div class="stat-box"><span>SOLVED</span><h2 id="stat-att" style="color:var(--primary);">0</h2></div>
+      <div class="stat-box"><span>ACCURACY</span><h2 id="stat-acc" style="color:var(--green);">0%</h2></div>
+    </div>
+    <div class="sec-head"><span class="sec-title">Subject Accuracy Breakdown</span></div>
+    <div id="subject-bars" style="margin-bottom:18px;"></div>
+    <div class="sec-head"><span class="sec-title">Recent Test Scorecards</span></div>
+    <div id="history-list"></div>
+  </section>
+
+  <!-- VIEW 5: ANSWER KEY CALCULATOR -->
+  <section class="view" id="view-calc">
+    <div class="greet" style="margin-bottom:12px;">
+      <h2>Answer Key Marks Calculator</h2>
+      <p>SSC / RRB / TCS iON HTML Response Sheet Parser</p>
+    </div>
+    <div class="card-box">
+      <span class="cfg-label" style="margin-top:0;">1. Marking Scheme</span>
+      <div class="pill-group" id="calc-scheme-group">
+        <button class="cfg-pill active" onclick="selectCalcScheme(2, 0.5, this, false)">SSC (+2 / -0.50)</button>
+        <button class="cfg-pill" onclick="selectCalcScheme(3, 1, this, false)">Mains (+3 / -1)</button>
+        <button class="cfg-pill" onclick="selectCalcScheme(1, 0.33, this, false)">RRB/BPSC (+1 / -0.33)</button>
+        <button class="cfg-pill" onclick="selectCalcScheme(1, 0.25, this, true)">⚙️ Custom</button>
+      </div>
+      <div class="manual-box" id="calc-manual-box">
+        <div class="m-field"><label>Right (+)</label><input type="number" id="calc-pos" value="1" step="0.25" /></div>
+        <div class="m-field"><label>Wrong (-)</label><input type="number" id="calc-neg" value="0.25" step="0.01" /></div>
+      </div>
+      <span class="cfg-label">2. Upload `.html` or Paste Source</span>
+      <label class="file-drop">
+        <span>📂 Choose saved Answer Key `.html` file</span>
+        <strong style="color:var(--primary);">Browse</strong>
+        <input type="file" accept=".html,.htm,.txt" style="display:none;" onchange="loadAnswerKeyFile(event)" />
+      </label>
+      <textarea class="calc-area" id="calc-html-input" placeholder="Paste HTML source of response sheet here..."></textarea>
+      <div style="display:flex; gap:8px; margin-top:12px;">
+        <button class="btn btn-pri" style="flex:2;" onclick="calculateAnswerKey()">Calculate Score</button>
+        <button class="btn btn-sec" style="flex:1;" onclick="loadDemoResponseHtml()">Demo</button>
+      </div>
+    </div>
+    <div class="calc-res-card" id="calc-res-card">
+      <div style="font-size:11px; opacity:0.8; text-transform:uppercase;">RAW SCORE</div>
+      <div class="res-score" id="calc-raw-score">0.00</div>
+      <div style="font-size:12px;" id="calc-sub-summary">Total: 0 • Accuracy: 0%</div>
+      <div class="res-grid" style="margin-top:14px; margin-bottom:0; color:var(--text);">
+        <div class="res-stat"><strong style="color:var(--green);" id="c-right">0</strong><span>Right</span></div>
+        <div class="res-stat"><strong style="color:var(--red);" id="c-wrong">0</strong><span>Wrong</span></div>
+        <div class="res-stat"><strong style="color:var(--muted);" id="c-skip">0</strong><span>Skip</span></div>
+        <div class="res-stat"><strong style="color:var(--amber);" id="c-neg-marks">0</strong><span>Neg</span></div>
+      </div>
+    </div>
+    <div id="calc-breakdown"></div>
+  </section>
+
+  <!-- VIEW 6: CBT QUIZ ENGINE -->
+  <section class="view" id="view-quiz">
+    <div class="q-topbar">
+      <button class="btn btn-sec" style="padding:6px 10px;" onclick="exitQuiz()">← Exit</button>
+      <strong id="quiz-title" style="font-size:12.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Mock Test</strong>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button class="lang-pill" id="quiz-lang-btn" onclick="toggleLang()">🌐 EN → हिंदी</button>
+        <div class="q-timer" id="q-timer">Practice</div>
+      </div>
+    </div>
+    <div class="palette-panel">
+      <div class="legend-row">
+        <div class="leg-item"><span class="leg-dot" style="background:var(--green);"></span>Ans</div>
+        <div class="leg-item"><span class="leg-dot" style="background:var(--red);"></span>Not Ans</div>
+        <div class="leg-item"><span class="leg-dot" style="background:var(--purple);"></span>Review</div>
+        <div class="leg-item"><span class="leg-dot" style="background:var(--surface-2); border:1px solid var(--border);"></span>Unvisited</div>
+      </div>
+      <div class="palette-grid" id="q-palette"></div>
+    </div>
+    <div class="card-box">
+      <div class="q-meta">
+        <div>
+          <strong id="q-progress">Q 1 / 5</strong>
+          <span class="exam-tag" id="q-exam-tag">PYQ</span>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <button class="rep-btn" onclick="openReportModal()">🚩 Report</button>
+          <button class="star-btn" id="bookmark-btn" onclick="toggleBookmark()">☆ Save</button>
+        </div>
+      </div>
+      <div class="q-text" id="q-text"></div>
+      <div id="q-options"></div>
+      <div class="exp-box" id="q-exp"></div>
+      <div class="q-actions-top">
+        <button class="btn btn-sec" onclick="clearResponse()">Clear</button>
+        <button class="btn btn-pur" onclick="markReviewNext()">Mark Review & Next</button>
+      </div>
+      <div class="q-actions-bot">
+        <button class="btn btn-sec" onclick="navQ(-1)">← Prev</button>
+        <button class="btn btn-pri" onclick="navQ(1)">Save & Next →</button>
+        <button class="btn btn-grn" onclick="finishQuiz()">Submit</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 7: SCORECARD & SOLUTIONS -->
+  <section class="view" id="view-result">
+    <div class="res-hero">
+      <div style="font-size:11px; opacity:0.8; text-transform:uppercase;" id="res-test-name">SCORECARD</div>
+      <div class="res-score" id="res-score">0.00</div>
+      <div style="font-size:12px;" id="res-sub-info">Accuracy: 0%</div>
+      <button class="share-score-btn" onclick="shareScorecard()">📤 Share Scorecard</button>
+    </div>
+    <div class="res-grid">
+      <div class="res-stat"><strong style="color:var(--green);" id="r-ok">0</strong><span>Correct</span></div>
+      <div class="res-stat"><strong style="color:var(--red);" id="r-bad">0</strong><span>Wrong</span></div>
+      <div class="res-stat"><strong style="color:var(--muted);" id="r-skip">0</strong><span>Skipped</span></div>
+      <div class="res-stat"><strong style="color:var(--primary);" id="r-acc">0%</strong><span>Accuracy</span></div>
+    </div>
+    <div class="sec-head">
+      <span class="sec-title">Solutions</span>
+      <button class="lang-pill" id="res-lang-btn" onclick="toggleLang()">🌐 EN → हिंदी</button>
+    </div>
+    <div class="filter-bar">
+      <button class="f-chip active" onclick="filterSolutions('all', this)">All</button>
+      <button class="f-chip" onclick="filterSolutions('wrong', this)">Wrong</button>
+      <button class="f-chip" onclick="filterSolutions('skip', this)">Skipped</button>
+      <button class="f-chip" onclick="filterSolutions('correct', this)">Correct</button>
+    </div>
+    <div id="solutions-list"></div>
+    <button class="btn btn-pri" style="width:100%; padding:13px; margin-top:10px;" onclick="switchTab('home')">Back to Dashboard</button>
+  </section>
+</div>
+
+<!-- TEST CONFIG MODAL -->
+<div class="modal" id="config-modal">
+  <div class="modal-box">
+    <h3 id="modal-title" style="font-size:17px;">Configure Test</h3>
+    <p id="modal-avail" style="font-size:12px; color:var(--muted); margin-top:2px;">Available: 0 Questions</p>
+    <span class="cfg-label">1. Question Count (Shuffled)</span>
+    <div class="pill-group" id="cfg-count-group">
+      <button class="cfg-pill active" onclick="selectCfgCount('all', this)">All</button>
+      <button class="cfg-pill" onclick="selectCfgCount(5, this)">5 Qs</button>
+      <button class="cfg-pill" onclick="selectCfgCount(10, this)">10 Qs</button>
+      <button class="cfg-pill" onclick="selectCfgCount(25, this)">25 Qs</button>
+      <button class="cfg-pill" onclick="selectCfgCount(50, this)">50 Qs</button>
+    </div>
+    <span class="cfg-label">2. Marking Scheme (Exam Mode)</span>
+    <div class="pill-group" id="cfg-scheme-group">
+      <button class="cfg-pill" onclick="selectScheme(1, 0, this, false)">No Neg (+1/0)</button>
+      <button class="cfg-pill" onclick="selectScheme(2, 0.5, this, false)">SSC (+2/-0.5)</button>
+      <button class="cfg-pill active" onclick="selectScheme(1, 0.33, this, false)">RRB/BPSC (+1/-0.33)</button>
+      <button class="cfg-pill" onclick="selectScheme(1, 0.25, this, true)">⚙️ Manual</button>
+    </div>
+    <div class="manual-box" id="manual-scheme-box">
+      <div class="m-field"><label>Right (+)</label><input type="number" id="inp-pos" value="1" step="0.25" oninput="updateManualScheme()" /></div>
+      <div class="m-field"><label>Wrong (-)</label><input type="number" id="inp-neg" value="0.25" step="0.01" oninput="updateManualScheme()" /></div>
+    </div>
+    <span class="cfg-label">3. Choose Mode</span>
+    <div class="mode-opt" onclick="startQuiz('practice')">
+      <h4>📖 Practice Mode</h4>
+      <p>Instant answer check & explanation on click.</p>
+    </div>
+    <div class="mode-opt" onclick="startQuiz('exam')">
+      <h4>⏱️ Real CBT Exam Mode</h4>
+      <p>Countdown timer + Palette + Negative marking.</p>
+    </div>
+    <button class="btn btn-sec" style="width:100%; margin-top:12px;" onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+<!-- REPORT ERROR MODAL -->
+<div class="modal" id="report-modal">
+  <div class="modal-box">
+    <h3 style="font-size:16px; color:var(--red);">🚩 Report Question Error</h3>
+    <div class="rep-preview" id="rep-q-preview">ID: #</div>
+    <div class="pill-group" id="rep-type-group" style="margin-top:10px;">
+      <button class="cfg-pill active" onclick="selectRepType('Wrong Answer Key', this)">Wrong Answer</button>
+      <button class="cfg-pill" onclick="selectRepType('Translation Error', this)">Translation</button>
+      <button class="cfg-pill" onclick="selectRepType('Typo / Options', this)">Typo</button>
+    </div>
+    <input type="text" class="rep-note" id="rep-custom-note" placeholder="Optional note..." />
+    <div style="display:flex; gap:8px; margin-top:14px;">
+      <button class="btn btn-grn" style="flex:1;" onclick="submitReport('whatsapp')">WhatsApp</button>
+      <button class="btn btn-pri" style="flex:1;" onclick="submitReport('copy')">Copy</button>
+    </div>
+    <button class="btn btn-sec" style="width:100%; margin-top:8px;" onclick="closeReportModal()">Cancel</button>
+  </div>
+</div>
+
+<!-- FLOATING BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
+  <button class="nav-item" id="nav-exams" onclick="openExamExplorer()"><span>🎯</span>Exams</button>
+  <button class="nav-item" id="nav-saved" onclick="switchTab('saved')"><span>🔖</span>Saved</button>
+  <button class="nav-center" onclick="switchTab('home')" title="Dashboard">⊞</button>
+  <button class="nav-item" id="nav-analytics" onclick="switchTab('analytics')"><span>📈</span>Stats</button>
+  <button class="nav-item" id="nav-calc" onclick="switchTab('calc')"><span>🧮</span>Calc</button>
+</nav>
+
+<!-- MODULAR SCRIPTS -->
+<script src="data/questions.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
