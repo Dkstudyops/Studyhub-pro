@@ -22,18 +22,34 @@ const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
 
 function initApp() {
-  document.getElementById('app-version').textContent = CFG.version || 'v5.0';
+  document.getElementById('app-version').textContent = CFG.version || 'v5.2 • Multi-Filter & Merger';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Multi-Dimensional Tagging`;
+  document.getElementById('merger-cur-cnt').textContent = `${QUESTIONS.length} Questions`;
   document.getElementById('ticker-content').innerHTML = (CFG.announcements || []).map(a =>
     `<span class="ticker-item"><span class="ticker-new">[${a.tag}]</span>${a.text}</span>`
   ).join('');
 
+  populateDynamicFilterDropdowns();
   updateStreak();
   updateLangButtons();
   renderHomeDashboard();
   renderTaxonomy();
   updateStatsUI();
+}
+
+function populateDynamicFilterDropdowns() {
+  const years = Array.from(new Set(QUESTIONS.map(q => q.year).filter(Boolean))).sort().reverse();
+  const shifts = Array.from(new Set(QUESTIONS.map(q => q.shift).filter(Boolean))).sort();
+
+  const yearSel = document.getElementById('flt-year');
+  const shiftSel = document.getElementById('flt-shift');
+  if (yearSel) {
+    yearSel.innerHTML = `<option value="ALL">All Years</option>` + years.map(y => `<option value="${y}">${y}</option>`).join('');
+  }
+  if (shiftSel) {
+    shiftSel.innerHTML = `<option value="ALL">All Shifts</option>` + shifts.map(s => `<option value="${s}">${s}</option>`).join('');
+  }
 }
 
 function renderHomeDashboard() {
@@ -44,7 +60,7 @@ function renderHomeDashboard() {
   document.getElementById('target-ico').textContent = activeTarget.icon || '🏛️';
   document.getElementById('target-name').textContent = activeTarget.exam;
   document.getElementById('target-sub').textContent = activeTarget.sub;
-  const targetPool = resolveQuestions({ modeType: 'exam', exam: activeTarget.exam });
+  const targetPool = resolveQuestions({ modeType: 'exam', exam: activeTarget.exam }, false);
   document.getElementById('target-q-cnt').textContent = `${targetPool.length} Qs`;
 
   const grid = document.getElementById('home-subject-grid');
@@ -62,26 +78,44 @@ function renderHomeDashboard() {
   }).join('');
 }
 
-function resolveQuestions(filter) {
-  if (!filter || filter.modeType === 'all') return [...QUESTIONS];
-  if (filter.modeType === 'subject') {
-    return QUESTIONS.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
-  }
-  if (filter.modeType === 'exam') {
-    let pool = QUESTIONS.filter(q => (q.exams || []).some(e => e.toLowerCase().includes(filter.exam.toLowerCase())));
+function resolveQuestions(filter, applyModalFilters = true) {
+  let pool = [...QUESTIONS];
+
+  if (filter && filter.modeType === 'subject') {
+    pool = pool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
+  } else if (filter && filter.modeType === 'exam') {
+    let examPool = pool.filter(q => (q.exams || []).some(e => e.toLowerCase().includes(filter.exam.toLowerCase())));
     if (filter.stage) {
-      const stagePool = pool.filter(q => (q.stage || '').toLowerCase() === filter.stage.toLowerCase());
-      if (stagePool.length) pool = stagePool;
+      const stagePool = examPool.filter(q => (q.stage || '').toLowerCase() === filter.stage.toLowerCase());
+      if (stagePool.length) examPool = stagePool;
     }
     if (filter.subject && filter.subject !== 'ALL') {
-      const subPool = pool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
-      if (subPool.length) pool = subPool;
+      const subPool = examPool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
+      if (subPool.length) examPool = subPool;
     }
-    return pool.length ? pool : [...QUESTIONS];
+    pool = examPool.length ? examPool : [...QUESTIONS];
   }
-  return [...QUESTIONS];
+
+  if (applyModalFilters) {
+    const diff = (document.getElementById('flt-diff')?.value || 'ALL');
+    const year = (document.getElementById('flt-year')?.value || 'ALL');
+    const shift = (document.getElementById('flt-shift')?.value || 'ALL');
+
+    if (diff !== 'ALL') {
+      pool = pool.filter(q => (q.difficulty || '').toLowerCase() === diff.toLowerCase());
+    }
+    if (year !== 'ALL') {
+      pool = pool.filter(q => String(q.year || '') === String(year));
+    }
+    if (shift !== 'ALL') {
+      pool = pool.filter(q => (q.shift || '').toLowerCase() === shift.toLowerCase());
+    }
+  }
+
+  return pool;
 }
 
+// 4-Level Dynamic Taxonomy
 function openExamExplorer() {
   taxLevel = 1; selBoard = null; selExam = null; selStage = null;
   document.getElementById('exam-search').value = '';
@@ -188,6 +222,9 @@ function pickStage(st) { selStage = st; taxLevel = 4; renderTaxonomy(); }
 function quickStartTarget() {
   cfgCount = 10;
   currentFilter = { modeType: 'exam', exam: activeTarget.exam, title: `${activeTarget.exam} Quick 10` };
+  document.getElementById('flt-diff').value = 'ALL';
+  document.getElementById('flt-year').value = 'ALL';
+  document.getElementById('flt-shift').value = 'ALL';
   startQuiz('practice');
 }
 
@@ -197,14 +234,24 @@ function resumeLastActivity() {
   openConfigModal(last.filter);
 }
 
+// Config & Multi-Filter Logic
 function openConfigModal(filterObj) {
-  const pool = resolveQuestions(filterObj);
-  if (!pool.length) return alert('No questions available in this section yet.');
   currentFilter = filterObj;
+  document.getElementById('flt-diff').value = 'ALL';
+  document.getElementById('flt-year').value = 'ALL';
+  document.getElementById('flt-shift').value = 'ALL';
   document.getElementById('modal-title').textContent = filterObj.title;
-  document.getElementById('modal-avail').textContent = `Available: ${pool.length} Questions`;
+  refreshModalMatchCount();
   document.getElementById('config-modal').classList.add('open');
 }
+
+function refreshModalMatchCount() {
+  const pool = resolveQuestions(currentFilter, true);
+  const badge = document.getElementById('modal-avail');
+  badge.textContent = `Matching Questions: ${pool.length} Qs`;
+  badge.style.color = pool.length ? 'var(--green)' : 'var(--red)';
+}
+
 function closeModal() { document.getElementById('config-modal').classList.remove('open'); }
 
 function selectCfgCount(val, btn) {
@@ -229,12 +276,14 @@ function updateManualScheme() {
 }
 
 function startQuiz(mode) {
+  const pool = resolveQuestions(currentFilter, true).sort(() => Math.random() - 0.5);
+  if (!pool.length) return alert('No questions match your selected Difficulty/Year/Shift filter. Try setting filters back to "All".');
+
   if (document.getElementById('manual-scheme-box').classList.contains('show')) updateManualScheme();
   closeModal();
   quizMode = mode;
   localStorage.setItem('sh5_last', JSON.stringify({ title: currentFilter.title, filter: currentFilter }));
 
-  const pool = resolveQuestions(currentFilter).sort(() => Math.random() - 0.5);
   activeQs = cfgCount === 'all' ? pool : pool.slice(0, Math.min(cfgCount, pool.length));
   curIdx = 0;
   answers = new Array(activeQs.length).fill(null);
@@ -275,7 +324,8 @@ function renderQ() {
   visited[curIdx] = true;
   const q = activeQs[curIdx];
   document.getElementById('q-progress').textContent = `Q ${curIdx + 1} / ${activeQs.length}`;
-  document.getElementById('q-exam-tag').textContent = (q.exams && q.exams[0]) || q.subject || 'PYQ';
+  const metaLabel = [q.exams?.[0] || q.subject, q.year, q.difficulty].filter(Boolean).join(' • ');
+  document.getElementById('q-exam-tag').textContent = metaLabel || 'PYQ';
   document.getElementById('q-text').textContent = getTxt(q.q);
   document.getElementById('bookmark-btn').textContent = savedIds.includes(q.id) ? '★ Saved' : '☆ Save';
 
@@ -407,6 +457,60 @@ function shareScorecard() {
   else navigator.clipboard.writeText(lastShareText).then(() => alert('Scorecard copied to clipboard!'));
 }
 
+// --- ADMIN DATA MERGER LOGIC ---
+function processAndDownloadMerge() {
+  const raw = document.getElementById('merger-input').value.trim();
+  const statusBox = document.getElementById('merger-status');
+  statusBox.className = 'merge-status';
+
+  if (!raw) {
+    statusBox.className = 'merge-status err';
+    statusBox.textContent = 'Please paste the new questions code first.';
+    return;
+  }
+
+  try {
+    // Strip "window.MASTER_QUESTIONS =" wrapper if user pasted the entire file block
+    let cleaned = raw.replace(/^[\s\S]*?window\.MASTER_QUESTIONS\s*=\s*/, '').replace(/;\s*$/, '').trim();
+    // Safely parse JS array literal or JSON
+    const parsedNew = (new Function('return (' + cleaned + ')'))();
+
+    if (!Array.isArray(parsedNew) || !parsedNew.length) {
+      throw new Error('Input must be a valid non-empty array of question objects.');
+    }
+
+    const existingIds = new Set(QUESTIONS.map(q => q.id));
+    let addedCount = 0;
+    const merged = [...QUESTIONS];
+
+    parsedNew.forEach((item, idx) => {
+      if (!item || !item.q || !item.options) return;
+      const qId = item.id && !existingIds.has(item.id) ? item.id : `q_${Date.now()}_${idx}`;
+      existingIds.add(qId);
+      merged.push({ ...item, id: qId });
+      addedCount++;
+    });
+
+    if (!addedCount) throw new Error('No valid new questions found to merge.');
+
+    const fileOutput = `window.MASTER_QUESTIONS = ${JSON.stringify(merged, null, 2)};\n`;
+    const blob = new Blob([fileOutput], { type: 'application/javascript' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'questions.js';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+
+    statusBox.className = 'merge-status ok';
+    statusBox.innerHTML = `✅ <strong>Success!</strong> Merged <strong>${addedCount}</strong> new questions with <strong>${QUESTIONS.length}</strong> old questions.<br>New Total: <strong>${merged.length} Questions</strong>. Upload the downloaded <code>questions.js</code> to GitHub <code>data/</code> folder.`;
+  } catch (err) {
+    statusBox.className = 'merge-status err';
+    statusBox.textContent = `❌ Format Error: ${err.message}. Make sure you copied the full code block without missing brackets.`;
+  }
+}
+
+// Language, Bookmarks, Report, Analytics, Backup & Calculator
 function updateLangButtons() {
   const lbl = appLang === 'en' ? '🌐 EN → हिंदी' : '🌐 हिंदी → EN';
   ['quiz-lang-btn', 'res-lang-btn', 'saved-lang-btn'].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = lbl; });
