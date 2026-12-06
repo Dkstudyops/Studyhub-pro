@@ -10,6 +10,7 @@ let testHistory = JSON.parse(localStorage.getItem('sh5_history') || '[]');
 let activeTarget = JSON.parse(localStorage.getItem('sh5_target') || '{"exam":"SSC CGL","sub":"Tier-1 & Tier-2 • Subject-wise","icon":"🏛️"}');
 
 let taxLevel = 1, selBoard = null, selExam = null, selStage = null;
+let selectedTopicSubject = null;
 let currentFilter = { modeType: 'all', title: 'Daily Mixed Booster' };
 let quizMode = 'practice', cfgCount = 'all', cfgPos = 1, cfgNeg = 0.33;
 let activePos = 1, activeNeg = 0.33, lastShareText = '';
@@ -22,7 +23,7 @@ const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
 
 function initApp() {
-  document.getElementById('app-version').textContent = CFG.version || 'v5.2 • Multi-Filter & Merger';
+  document.getElementById('app-version').textContent = CFG.version || 'v5.3 • Topic & Custom Studio';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Multi-Dimensional Tagging`;
   document.getElementById('merger-cur-cnt').textContent = `${QUESTIONS.length} Questions`;
@@ -78,11 +79,134 @@ function renderHomeDashboard() {
   }).join('');
 }
 
+// --- TOPIC-WISE PRACTICE HUB ---
+function openTopicHub() {
+  selectedTopicSubject = null;
+  const inp = document.getElementById('topic-search');
+  if (inp) inp.value = '';
+  switchTab('topics');
+  renderTopicHub();
+}
+
+function topicGoBack() {
+  const inp = document.getElementById('topic-search');
+  if (inp) inp.value = '';
+  selectedTopicSubject = null;
+  renderTopicHub();
+}
+
+function renderTopicHub() {
+  const q = (document.getElementById('topic-search')?.value || '').toLowerCase().trim();
+  const crumbs = document.getElementById('topic-crumbs');
+  const h = document.getElementById('topic-heading');
+  const sub = document.getElementById('topic-subheading');
+  const box = document.getElementById('topic-list');
+
+  if (!selectedTopicSubject) {
+    crumbs.style.display = 'none';
+    h.textContent = 'Topic-Wise Practice';
+    sub.textContent = 'Select a subject to view its topics';
+
+    const subs = (CFG.subjects || []).filter(s =>
+      s.name.toLowerCase().includes(q) || s.id.toLowerCase().includes(q)
+    );
+
+    box.innerHTML = subs.map(s => {
+      const sQs = QUESTIONS.filter(item => (item.subject || '').toLowerCase() === s.id.toLowerCase());
+      const topicCount = new Set(sQs.map(item => (item.topic || 'General').trim()).filter(Boolean)).size;
+      return `
+        <div class="board-card" onclick="selectTopicSubject('${s.id}', '${s.name}')">
+          <div class="board-left">
+            <div class="board-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
+            <div>
+              <div class="board-name">${s.name}</div>
+              <div class="board-sub">${sQs.length} Questions • ${topicCount} Topics</div>
+            </div>
+          </div>
+          <span style="color:var(--muted); font-size:18px;">›</span>
+        </div>
+      `;
+    }).join('');
+    return;
+  }
+
+  crumbs.style.display = 'flex';
+  document.getElementById('topic-crumb-label').textContent = `Topics › ${selectedTopicSubject.name}`;
+  h.textContent = `${selectedTopicSubject.name} — Topics`;
+  sub.textContent = 'Choose a topic to start practice';
+
+  const subQs = QUESTIONS.filter(item => (item.subject || '').toLowerCase() === selectedTopicSubject.id.toLowerCase());
+  const topicMap = new Map();
+  subQs.forEach(item => {
+    const tName = (item.topic || 'General').trim() || 'General';
+    topicMap.set(tName, (topicMap.get(tName) || 0) + 1);
+  });
+
+  const topics = Array.from(topicMap.entries())
+    .filter(([tName]) => tName.toLowerCase().includes(q))
+    .sort((a, b) => b[1] - a[1]);
+
+  if (!topics.length) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No topics found for this filter.</p>';
+    return;
+  }
+
+  box.innerHTML = topics.map(([tName, cnt]) => {
+    const safeTitle = `${selectedTopicSubject.name}: ${tName}`.replace(/'/g, "\\'");
+    const safeTopic = tName.replace(/'/g, "\\'");
+    return `
+      <div class="board-card" onclick="openConfigModal({ modeType: 'topic', subject: '${selectedTopicSubject.id}', topic: '${safeTopic}', title: '${safeTitle}' })">
+        <div class="board-left">
+          <div class="board-ico">📌</div>
+          <div>
+            <div class="board-name">${tName}</div>
+            <div class="board-sub">${selectedTopicSubject.name} • ${cnt} Questions</div>
+          </div>
+        </div>
+        <span style="color:var(--primary); font-weight:700; font-size:13px;">Practice ›</span>
+      </div>
+    `;
+  }).join('');
+}
+
+function selectTopicSubject(id, name) {
+  selectedTopicSubject = { id, name };
+  const inp = document.getElementById('topic-search');
+  if (inp) inp.value = '';
+  renderTopicHub();
+}
+
+// --- CUSTOMIZE QUIZ HUB ---
+function openCustomizeHub() {
+  const box = document.getElementById('customize-subject-list');
+  box.innerHTML = (CFG.subjects || []).map(s => {
+    const cnt = QUESTIONS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
+    return `
+      <div class="board-card" onclick="openConfigModal({ modeType: 'subject', subject: '${s.id}', title: 'Custom ${s.name} Quiz' })">
+        <div class="board-left">
+          <div class="board-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
+          <div>
+            <div class="board-name">${s.name}</div>
+            <div class="board-sub">${cnt} Questions available • Filter by level, year & shift</div>
+          </div>
+        </div>
+        <span style="color:var(--primary); font-weight:700; font-size:13px;">Customize ›</span>
+      </div>
+    `;
+  }).join('');
+  switchTab('customize');
+}
+
 function resolveQuestions(filter, applyModalFilters = true) {
   let pool = [...QUESTIONS];
 
   if (filter && filter.modeType === 'subject') {
     pool = pool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
+  } else if (filter && filter.modeType === 'topic') {
+    pool = pool.filter(q =>
+      (q.subject || '').toLowerCase() === (filter.subject || '').toLowerCase() &&
+      ((q.topic || 'General').trim().toLowerCase() === (filter.topic || '').trim().toLowerCase())
+    );
   } else if (filter && filter.modeType === 'exam') {
     let examPool = pool.filter(q => (q.exams || []).some(e => e.toLowerCase().includes(filter.exam.toLowerCase())));
     if (filter.stage) {
@@ -425,22 +549,75 @@ function finishQuiz() {
   switchTab('result');
 }
 
+function buildRichSolutionBlocks(q) {
+  const whyOk = getTxt(q.whyCorrect) || getTxt(q.explanation) || 'N/A';
+  const whyWrong = getTxt(q.whyWrong);
+  const takeaway = getTxt(q.keyTakeaway);
+  const dyk = getTxt(q.didYouKnow);
+
+  let html = `
+    <div class="sol-sec sol-why-ok">
+      <span class="sol-sec-title">Why This Is Correct / Explanation</span>
+      <div>${whyOk}</div>
+    </div>
+  `;
+
+  if (whyWrong) {
+    html += `
+      <div class="sol-sec" style="border-left-color:var(--red);">
+        <span class="sol-sec-title" style="color:var(--red);">Why Other Options Are Incorrect</span>
+        <div>${whyWrong}</div>
+      </div>
+    `;
+  }
+
+  if (takeaway) {
+    html += `
+      <div class="sol-sec sol-takeaway">
+        <span class="sol-sec-title">Key Takeaway</span>
+        <div>${takeaway}</div>
+      </div>
+    `;
+  }
+
+  if (dyk) {
+    html += `
+      <div class="sol-sec sol-dyk">
+        <span class="sol-sec-title">Did You Know?</span>
+        <div>${dyk}</div>
+      </div>
+    `;
+  }
+
+  return html;
+}
+
 function renderSolutions(filter) {
   currentSolFilter = filter;
   const list = filter === 'all' ? lastResultData : lastResultData.filter(x => x.status === filter);
   const box = document.getElementById('solutions-list');
   if (!list.length) { box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No questions here.</p>'; return; }
+
+  const tags = ['A', 'B', 'C', 'D'];
   box.innerHTML = list.map((item, idx) => {
     const c = item.status === 'correct' ? 'var(--green)' : (item.status === 'wrong' ? 'var(--red)' : 'var(--muted)');
     const opts = getOpts(item.q.options);
+    const yourAnsText = item.picked !== null ? `${tags[item.picked]}. ${opts[item.picked]}` : 'Skipped';
+    const rightAnsText = `${tags[item.q.correct]}. ${opts[item.q.correct]}`;
+    const topicTag = item.q.topic ? ` • ${item.q.topic}` : '';
+
     return `
       <div class="sol-card">
         <div style="display:flex; justify-content:space-between; font-size:11px; font-weight:700; margin-bottom:6px;">
-          <span>Q${idx + 1}</span><span style="color:${c}; text-transform:uppercase;">${item.status}</span>
+          <span>Q${idx + 1} • ${item.q.subject || 'General'}${topicTag}</span>
+          <span style="color:${c}; text-transform:uppercase;">${item.status}</span>
         </div>
         <div style="font-size:14px; font-weight:600; margin-bottom:8px;">${getTxt(item.q.q)}</div>
-        <div style="font-size:12px; color:var(--muted); margin-bottom:6px;">Your Ans: <strong>${item.picked !== null ? opts[item.picked] : 'Skipped'}</strong> • Right: <strong style="color:var(--green);">${opts[item.q.correct]}</strong></div>
-        <div style="font-size:12px; background:var(--surface-2); padding:9px; border-radius:8px; color:var(--muted);">${getTxt(item.q.explanation) || ''}</div>
+        <div class="sol-ans-box">
+          <div style="margin-bottom:3px;">Your Answer: <strong>${yourAnsText}</strong></div>
+          <div>Correct Answer: <strong style="color:var(--green);">${rightAnsText}</strong></div>
+        </div>
+        ${buildRichSolutionBlocks(item.q)}
       </div>
     `;
   }).join('');
@@ -470,9 +647,7 @@ function processAndDownloadMerge() {
   }
 
   try {
-    // Strip "window.MASTER_QUESTIONS =" wrapper if user pasted the entire file block
     let cleaned = raw.replace(/^[\s\S]*?window\.MASTER_QUESTIONS\s*=\s*/, '').replace(/;\s*$/, '').trim();
-    // Safely parse JS array literal or JSON
     const parsedNew = (new Function('return (' + cleaned + ')'))();
 
     if (!Array.isArray(parsedNew) || !parsedNew.length) {
