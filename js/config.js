@@ -1,5 +1,5 @@
 window.APP_CONFIG = {
-  version: "v5.0 • Faceted Architecture",
+  version: "v5.3 • Topic & Custom Studio",
   whatsappNumber: "",
   announcements: [
     { tag: "NEW", text: "Multi-dimensional Exam Explorer (Board → Exam → Tier → Subject) is live!" },
