@@ -11,6 +11,8 @@ window.APP_CONFIG = {
     { id: "Polity", name: "Polity", icon: "⚖️", bg: "rgba(59,130,246,0.15)", color: "#3b82f6" },
     { id: "Science", name: "Science", icon: "🧬", bg: "rgba(16,185,129,0.15)", color: "#10b981" },
     { id: "Geography", name: "Geography", icon: "🌍", bg: "rgba(139,92,246,0.15)", color: "#8b5cf6" },
+    { id: "Economy", name: "Economy", icon: "💰", bg: "rgba(234,179,8,0.15)", color: "#eab308" },
+    { id: "Current Affairs", name: "Current Affairs", icon: "📰", bg: "rgba(6,182,212,0.15)", color: "#06b6d4" },
     { id: "English Language", name: "English Language", icon: "🔤", bg: "rgba(236,72,153,0.15)", color: "#ec4899" },
     { id: "Hindi Language", name: "Hindi Language", icon: "📖", bg: "rgba(239,68,68,0.15)", color: "#ef4444" }
   ],
