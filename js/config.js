@@ -3,13 +3,16 @@ window.APP_CONFIG = {
   whatsappNumber: "",
   announcements: [
     { tag: "NEW", text: "Multi-dimensional Exam Explorer (Board → Exam → Tier → Subject) is live!" },
-    { tag: "PRO", text: "Switch between EN & हिंदी anytime during tests or solutions." }
+    { tag: "PRO", text: "Switch between EN & हिंदी anytime during tests or solutions." },
+    { tag: "NEW", text: "BPSC TRE 3.0 English & Hindi Language questions added!" }
   ],
   subjects: [
     { id: "History", name: "History", icon: "🏛️", bg: "rgba(245,158,11,0.15)", color: "#f59e0b" },
     { id: "Polity", name: "Polity", icon: "⚖️", bg: "rgba(59,130,246,0.15)", color: "#3b82f6" },
     { id: "Science", name: "Science", icon: "🧬", bg: "rgba(16,185,129,0.15)", color: "#10b981" },
-    { id: "Geography", name: "Geography", icon: "🌍", bg: "rgba(139,92,246,0.15)", color: "#8b5cf6" }
+    { id: "Geography", name: "Geography", icon: "🌍", bg: "rgba(139,92,246,0.15)", color: "#8b5cf6" },
+    { id: "English Language", name: "English Language", icon: "🔤", bg: "rgba(236,72,153,0.15)", color: "#ec4899" },
+    { id: "Hindi Language", name: "Hindi Language", icon: "📖", bg: "rgba(239,68,68,0.15)", color: "#ef4444" }
   ],
   boards: [
     {
@@ -39,13 +42,14 @@ window.APP_CONFIG = {
     {
       id: "BPSC",
       name: "BIHAR STATE EXAMS",
-      sub: "BPSC Prelims, BSSC Inter-Level",
+      sub: "BPSC Prelims, BSSC Inter-Level, BPSC TRE",
       icon: "📜",
       badge: "NEW",
       badgeType: "new",
       exams: [
         { id: "BPSC", name: "BPSC Combined", sub: "Civil Services Prelims", icon: "🏛️", stages: ["Prelims"] },
-        { id: "BSSC", name: "BSSC Inter-Level", sub: "2nd Inter-Level Exam", icon: "📚", stages: ["Prelims", "Mains"] }
+        { id: "BSSC", name: "BSSC Inter-Level", sub: "2nd Inter-Level Exam", icon: "📚", stages: ["Prelims", "Mains"] },
+        { id: "BPSC TRE 3.0", name: "BPSC TRE 3.0", sub: "Teacher Recruitment (Class 11-12)", icon: "👨‍🏫", stages: ["Written Exam"] }
       ]
     },
     {
