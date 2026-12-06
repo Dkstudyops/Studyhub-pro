@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>StudyHub Pro — Smart Exam & Subject Portal</title>
   <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .filter-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
+    .f-select { width: 100%; padding: 8px 6px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 11.5px; font-weight: 600; outline: none; }
+    .f-select:focus { border-color: var(--primary); }
+    .match-badge { display: inline-block; background: rgba(16, 185, 129, 0.15); color: var(--green); border: 1px solid rgba(16, 185, 129, 0.3); font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; margin-top: 6px; }
+    .merge-status { margin-top: 10px; padding: 10px 12px; border-radius: 9px; font-size: 12px; display: none; line-height: 1.45; }
+    .merge-status.ok { display: block; background: rgba(16, 185, 129, 0.15); border: 1px solid var(--green); color: var(--green); }
+    .merge-status.err { display: block; background: rgba(239, 68, 68, 0.15); border: 1px solid var(--red); color: var(--red); }
+  </style>
 </head>
 <body>
 
@@ -15,7 +24,7 @@
       <div class="logo-box">S</div>
       <div>
         <div class="brand-title">StudyHub Pro</div>
-        <span class="brand-ver" id="app-version">v5.0 • Modular Architecture</span>
+        <span class="brand-ver" id="app-version">v5.2 • Multi-Filter & Merger</span>
       </div>
     </div>
     <div class="top-actions">
@@ -43,7 +52,8 @@
     <div class="drawer-item" onclick="switchTab('calc'); toggleDrawer(false)"><span>🧮 Answer Key Calculator</span><span>→</span></div>
     <div class="drawer-item" onclick="switchTab('saved'); toggleDrawer(false)"><span>🔖 Saved Questions</span><strong id="drawer-saved">0</strong></div>
     <div class="drawer-item" onclick="switchTab('analytics'); toggleDrawer(false)"><span>📊 Performance Stats</span><span>→</span></div>
-    <div class="drawer-sep">Backup & Data</div>
+    <div class="drawer-sep">Admin & Bulk Tools</div>
+    <div class="drawer-item" onclick="switchTab('merger'); toggleDrawer(false)" style="border-color:var(--primary);"><span>🛠️ Admin Data Merger</span><span class="badge badge-new">PRO</span></div>
     <div class="drawer-item" onclick="exportProgress()"><span>💾 Export Progress (.json)</span><span>↓</span></div>
     <div class="drawer-item" onclick="document.getElementById('import-file').click()"><span>📥 Restore Backup (.json)</span><span>↑</span></div>
     <input type="file" id="import-file" accept=".json" style="display:none;" onchange="importProgress(event)" />
@@ -60,7 +70,7 @@
       <button class="pill-btn" onclick="editUserName()">Edit Name</button>
     </div>
 
-    <!-- 4 QUICK ACTION CARDS (MindFlow Style) -->
+    <!-- 4 QUICK ACTION CARDS -->
     <div class="quick-grid">
       <div class="q-mini-card" onclick="openConfigModal({ modeType: 'all', title: 'Daily Mixed Booster' })">
         <div class="q-mini-ico" style="background:rgba(59,130,246,0.15); color:#3b82f6;">📅</div>
@@ -114,7 +124,7 @@
     <div class="subject-grid" id="home-subject-grid"></div>
   </main>
 
-  <!-- VIEW 2: DYNAMIC MULTI-LEVEL EXAM EXPLORER (Board -> Exam -> Stage/Tier -> Subject) -->
+  <!-- VIEW 2: DYNAMIC MULTI-LEVEL EXAM EXPLORER -->
   <section class="view" id="view-exams">
     <div class="crumb-bar" id="tax-crumbs" style="display:none;">
       <button class="back-pill" onclick="taxGoBack()">← Back</button>
@@ -208,7 +218,39 @@
     <div id="calc-breakdown"></div>
   </section>
 
-  <!-- VIEW 6: CBT QUIZ ENGINE -->
+  <!-- VIEW 6: ADMIN DATA MERGER (BULK QUESTION APPENDER) -->
+  <section class="view" id="view-merger">
+    <div class="greet" style="margin-bottom:12px;">
+      <h2>🛠️ Admin Data Merger</h2>
+      <p>Safely merge new AI-generated questions into your existing bank without losing old data</p>
+    </div>
+
+    <div class="card-box">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <span class="cfg-label" style="margin:0;">Current Live Bank Size</span>
+        <strong style="color:var(--primary); font-size:13px;" id="merger-cur-cnt">0 Questions</strong>
+      </div>
+
+      <span class="cfg-label">Paste New Question Array / Code From AI</span>
+      <textarea class="calc-area" id="merger-input" style="min-height:150px;" placeholder="Paste the new [{ id: '...', subject: '...', ... }] or window.MASTER_QUESTIONS = [...] code generated from your PDF here..."></textarea>
+
+      <div class="merge-status" id="merger-status"></div>
+
+      <div style="display:flex; gap:8px; margin-top:12px;">
+        <button class="btn btn-pri" style="flex:1;" onclick="processAndDownloadMerge()">Merge & Download questions.js</button>
+        <button class="btn btn-sec" onclick="document.getElementById('merger-input').value=''; document.getElementById('merger-status').style.display='none';">Clear</button>
+      </div>
+    </div>
+
+    <div class="card-box" style="font-size:12px; color:var(--muted); line-height:1.55;">
+      <strong style="color:var(--text); display:block; margin-bottom:4px;">📌 How to update GitHub in 30 seconds:</strong>
+      1. Upload your PYQ PDF in Gemini chat and copy the generated code.<br>
+      2. Paste it above and tap <strong>Merge & Download questions.js</strong>.<br>
+      3. Open GitHub → <code>data/questions.js</code> → Replace or upload the downloaded file.
+    </div>
+  </section>
+
+  <!-- VIEW 7: CBT QUIZ ENGINE -->
   <section class="view" id="view-quiz">
     <div class="q-topbar">
       <button class="btn btn-sec" style="padding:6px 10px;" onclick="exitQuiz()">← Exit</button>
@@ -253,7 +295,7 @@
     </div>
   </section>
 
-  <!-- VIEW 7: SCORECARD & SOLUTIONS -->
+  <!-- VIEW 8: SCORECARD & SOLUTIONS -->
   <section class="view" id="view-result">
     <div class="res-hero">
       <div style="font-size:11px; opacity:0.8; text-transform:uppercase;" id="res-test-name">SCORECARD</div>
@@ -282,12 +324,29 @@
   </section>
 </div>
 
-<!-- TEST CONFIG MODAL -->
+<!-- TEST CONFIG MODAL WITH MULTI-LAYER FILTERS -->
 <div class="modal" id="config-modal">
   <div class="modal-box">
     <h3 id="modal-title" style="font-size:17px;">Configure Test</h3>
-    <p id="modal-avail" style="font-size:12px; color:var(--muted); margin-top:2px;">Available: 0 Questions</p>
-    <span class="cfg-label">1. Question Count (Shuffled)</span>
+    <div class="match-badge" id="modal-avail">Matching Questions: 0 Qs</div>
+
+    <span class="cfg-label">1. Smart Filters (Difficulty • Year • Shift)</span>
+    <div class="filter-grid-3">
+      <select class="f-select" id="flt-diff" onchange="refreshModalMatchCount()">
+        <option value="ALL">All Levels</option>
+        <option value="Easy">Easy</option>
+        <option value="Moderate">Moderate</option>
+        <option value="Hard">Hard</option>
+      </select>
+      <select class="f-select" id="flt-year" onchange="refreshModalMatchCount()">
+        <option value="ALL">All Years</option>
+      </select>
+      <select class="f-select" id="flt-shift" onchange="refreshModalMatchCount()">
+        <option value="ALL">All Shifts</option>
+      </select>
+    </div>
+
+    <span class="cfg-label">2. Question Count (Shuffled)</span>
     <div class="pill-group" id="cfg-count-group">
       <button class="cfg-pill active" onclick="selectCfgCount('all', this)">All</button>
       <button class="cfg-pill" onclick="selectCfgCount(5, this)">5 Qs</button>
@@ -295,7 +354,8 @@
       <button class="cfg-pill" onclick="selectCfgCount(25, this)">25 Qs</button>
       <button class="cfg-pill" onclick="selectCfgCount(50, this)">50 Qs</button>
     </div>
-    <span class="cfg-label">2. Marking Scheme (Exam Mode)</span>
+
+    <span class="cfg-label">3. Marking Scheme (Exam Mode)</span>
     <div class="pill-group" id="cfg-scheme-group">
       <button class="cfg-pill" onclick="selectScheme(1, 0, this, false)">No Neg (+1/0)</button>
       <button class="cfg-pill" onclick="selectScheme(2, 0.5, this, false)">SSC (+2/-0.5)</button>
@@ -306,7 +366,8 @@
       <div class="m-field"><label>Right (+)</label><input type="number" id="inp-pos" value="1" step="0.25" oninput="updateManualScheme()" /></div>
       <div class="m-field"><label>Wrong (-)</label><input type="number" id="inp-neg" value="0.25" step="0.01" oninput="updateManualScheme()" /></div>
     </div>
-    <span class="cfg-label">3. Choose Mode</span>
+
+    <span class="cfg-label">4. Choose Mode</span>
     <div class="mode-opt" onclick="startQuiz('practice')">
       <h4>📖 Practice Mode</h4>
       <p>Instant answer check & explanation on click.</p>
