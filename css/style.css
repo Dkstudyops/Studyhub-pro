@@ -202,3 +202,102 @@ body.in-test .bottom-nav { display: none; }
 .nav-item.active { color: var(--primary); font-weight: 700; }
 .nav-center { width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; border: none; font-size: 19px; display: flex; align-items: center; justify-content: center; margin-top: -20px; box-shadow: 0 4px 16px var(--primary-glow); cursor: pointer; }
                 
+
+/* --- Dual Language & Clean Line Breaks --- */
+.q-text, .sol-q-text {
+  white-space: pre-line;
+  line-height: 1.55;
+}
+.lang-hi {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(59, 130, 246, 0.08);
+  border-left: 2px solid var(--primary);
+  font-size: 13px;
+  color: var(--text);
+  opacity: 0.92;
+}
+.opt-en {
+  display: block;
+  font-weight: 500;
+}
+.opt-hi {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.exam-tag-full {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--primary);
+  background: rgba(59, 130, 246, 0.12);
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-top: 4px;
+  line-height: 1.35;
+}
+
+/* --- Rich MindFlow-Style Solution Cards --- */
+.exp-box {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-top: 12px;
+}
+.sol-ans-box {
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.sol-sec {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  border: 1px solid var(--border);
+  white-space: pre-line;
+}
+.sol-sec-title {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 5px;
+  display: block;
+}
+.sol-why-ok {
+  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(16, 185, 129, 0.3);
+}
+.sol-why-ok .sol-sec-title { color: var(--green); }
+.sol-why-bad {
+  background: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.3);
+}
+.sol-why-bad .sol-sec-title { color: var(--red); }
+.sol-takeaway {
+  background: rgba(59, 130, 246, 0.08);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+.sol-takeaway .sol-sec-title { color: var(--primary); }
+.sol-dyk {
+  background: rgba(245, 158, 11, 0.08);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+.sol-dyk .sol-sec-title { color: var(--amber); }
+.sol-hi-sub {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
