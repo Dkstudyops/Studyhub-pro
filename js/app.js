@@ -1,7 +1,7 @@
 const QUESTIONS = window.MASTER_QUESTIONS || [];
 const CFG = window.APP_CONFIG || {};
 
-let appLang = localStorage.getItem('sh5_lang') || 'en';
+let appLang = localStorage.getItem('sh5_lang') || 'both';
 let userName = localStorage.getItem('sh5_user') || 'Aspirant';
 let savedIds = JSON.parse(localStorage.getItem('sh5_saved') || '[]');
 let stats = JSON.parse(localStorage.getItem('sh5_stats') || '{"attempted":0,"correct":0}');
@@ -21,6 +21,48 @@ let selectedReportIssue = 'Wrong Answer Key';
 
 const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en || v.hi || ''));
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
+
+function getDualHtml(v) {
+  if (!v) return '';
+  if (typeof v === 'string') return v;
+  if (appLang === 'both') {
+    if (v.en && v.hi) return `<div class="lang-en">${v.en}</div><div class="lang-hi">${v.hi}</div>`;
+    return v.en || v.hi || '';
+  }
+  return v[appLang] || v.en || v.hi || '';
+}
+
+function getDualBlockHtml(v) {
+  if (!v) return '';
+  if (typeof v === 'string') return `<div>${v}</div>`;
+  if (appLang === 'both') {
+    if (v.en && v.hi) return `<div>${v.en}</div><div class="sol-hi-sub">${v.hi}</div>`;
+    return `<div>${v.en || v.hi || ''}</div>`;
+  }
+  return `<div>${v[appLang] || v.en || v.hi || ''}</div>`;
+}
+
+function getDualOptHtml(optsObj, idx) {
+  if (!optsObj) return '';
+  if (Array.isArray(optsObj)) return `<span>${optsObj[idx] || ''}</span>`;
+  if (appLang === 'both' && optsObj.en && optsObj.hi) {
+    return `<span><span class="opt-en">${optsObj.en[idx] || ''}</span><span class="opt-hi">${optsObj.hi[idx] || ''}</span></span>`;
+  }
+  const arr = optsObj[appLang] || optsObj.en || optsObj.hi || [];
+  return `<span>${arr[idx] || ''}</span>`;
+}
+
+function getFullMetaTag(q) {
+  const parts = [
+    q.exams?.length ? q.exams.join(' / ') : q.subject,
+    q.stage,
+    q.year,
+    q.shift,
+    q.difficulty,
+    q.topic
+  ].filter(Boolean);
+  return parts.join(' • ') || 'PYQ';
+}
 
 function initApp() {
   document.getElementById('app-version').textContent = CFG.version || 'v5.3 • Topic & Custom Studio';
@@ -448,9 +490,10 @@ function renderQ() {
   visited[curIdx] = true;
   const q = activeQs[curIdx];
   document.getElementById('q-progress').textContent = `Q ${curIdx + 1} / ${activeQs.length}`;
-  const metaLabel = [q.exams?.[0] || q.subject, q.year, q.difficulty].filter(Boolean).join(' • ');
-  document.getElementById('q-exam-tag').textContent = metaLabel || 'PYQ';
-  document.getElementById('q-text').textContent = getTxt(q.q);
+  const tagEl = document.getElementById('q-exam-tag');
+  tagEl.className = 'exam-tag-full';
+  tagEl.textContent = getFullMetaTag(q);
+  document.getElementById('q-text').innerHTML = getDualHtml(q.q);
   document.getElementById('bookmark-btn').textContent = savedIds.includes(q.id) ? '★ Saved' : '☆ Save';
 
   document.getElementById('q-palette').innerHTML = activeQs.map((_, i) => {
@@ -464,7 +507,8 @@ function renderQ() {
 
   const tags = ['A', 'B', 'C', 'D'];
   const picked = answers[curIdx];
-  document.getElementById('q-options').innerHTML = getOpts(q.options).map((opt, i) => {
+  const baseOpts = getOpts(q.options);
+  document.getElementById('q-options').innerHTML = baseOpts.map((_, i) => {
     let cls = 'opt';
     if (picked !== null) {
       if (quizMode === 'practice') {
@@ -472,13 +516,13 @@ function renderQ() {
         else if (i === picked) cls += ' bad';
       } else if (i === picked) cls += ' sel';
     }
-    return `<button class="${cls}" onclick="pickOpt(${i})"><span class="opt-badge">${tags[i]}</span><span>${opt}</span></button>`;
+    return `<button class="${cls}" onclick="pickOpt(${i})"><span class="opt-badge">${tags[i]}</span>${getDualOptHtml(q.options, i)}</button>`;
   }).join('');
 
   const expBox = document.getElementById('q-exp');
   if (quizMode === 'practice' && picked !== null) {
     expBox.style.display = 'block';
-    expBox.innerHTML = `<strong>Explanation:</strong> ${getTxt(q.explanation) || 'N/A'}`;
+    expBox.innerHTML = buildRichSolutionBlocks(q, picked, false);
   } else {
     expBox.style.display = 'none';
   }
@@ -549,42 +593,58 @@ function finishQuiz() {
   switchTab('result');
 }
 
-function buildRichSolutionBlocks(q) {
-  const whyOk = getTxt(q.whyCorrect) || getTxt(q.explanation) || 'N/A';
-  const whyWrong = getTxt(q.whyWrong);
-  const takeaway = getTxt(q.keyTakeaway);
-  const dyk = getTxt(q.didYouKnow);
+function buildRichSolutionBlocks(q, picked, showYourAns = true) {
+  const tags = ['A', 'B', 'C', 'D'];
+  const enOpts = Array.isArray(q.options) ? q.options : (q.options?.en || []);
+  const hiOpts = Array.isArray(q.options) ? [] : (q.options?.hi || []);
+  const rightEn = enOpts[q.correct] ? `${tags[q.correct]}) ${enOpts[q.correct]}` : '';
+  const rightHi = hiOpts[q.correct] ? `${tags[q.correct]}) ${hiOpts[q.correct]}` : '';
 
-  let html = `
+  let ansHtml = `<div class="sol-ans-box">`;
+  if (showYourAns) {
+    const curOpts = getOpts(q.options);
+    const yourTxt = picked !== null ? `${tags[picked]}) ${curOpts[picked]}` : 'Skipped';
+    ansHtml += `<div style="margin-bottom:4px; color:var(--muted);">Your Answer: <strong style="color:var(--text);">${yourTxt}</strong></div>`;
+  }
+  if (appLang === 'both' && rightEn && rightHi) {
+    ansHtml += `<div><strong style="color:var(--primary);">Correct Answer:</strong> ${rightEn}</div><div style="margin-top:2px; color:var(--green);"><strong>सही उत्तर:</strong> ${rightHi}</div>`;
+  } else {
+    const curOpts = getOpts(q.options);
+    ansHtml += `<div><strong style="color:var(--green);">Correct Answer:</strong> ${tags[q.correct]}) ${curOpts[q.correct] || ''}</div>`;
+  }
+  ansHtml += `</div>`;
+
+  const whyOk = q.whyCorrect || q.explanation;
+  let html = ansHtml + `
     <div class="sol-sec sol-why-ok">
-      <span class="sol-sec-title">Why This Is Correct / Explanation</span>
-      <div>${whyOk}</div>
+      <span class="sol-sec-title">✓ Why This Is Correct</span>
+      ${getDualBlockHtml(whyOk || 'N/A')}
     </div>
   `;
 
-  if (whyWrong) {
+  if (q.whyWrong) {
     html += `
-      <div class="sol-sec" style="border-left-color:var(--red);">
-        <span class="sol-sec-title" style="color:var(--red);">Why Other Options Are Incorrect</span>
-        <div>${whyWrong}</div>
+      <div class="sol-sec sol-why-bad">
+        <span class="sol-sec-title">✕ Why Other Options Are Incorrect</span>
+        ${getDualBlockHtml(q.whyWrong)}
       </div>
     `;
   }
 
-  if (takeaway) {
+  if (q.keyTakeaway) {
     html += `
       <div class="sol-sec sol-takeaway">
-        <span class="sol-sec-title">Key Takeaway</span>
-        <div>${takeaway}</div>
+        <span class="sol-sec-title">📌 Key Takeaway</span>
+        ${getDualBlockHtml(q.keyTakeaway)}
       </div>
     `;
   }
 
-  if (dyk) {
+  if (q.didYouKnow) {
     html += `
       <div class="sol-sec sol-dyk">
-        <span class="sol-sec-title">Did You Know?</span>
-        <div>${dyk}</div>
+        <span class="sol-sec-title">💡 Did You Know?</span>
+        ${getDualBlockHtml(q.didYouKnow)}
       </div>
     `;
   }
@@ -596,28 +656,22 @@ function renderSolutions(filter) {
   currentSolFilter = filter;
   const list = filter === 'all' ? lastResultData : lastResultData.filter(x => x.status === filter);
   const box = document.getElementById('solutions-list');
-  if (!list.length) { box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No questions here.</p>'; return; }
+  if (!list.length) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No questions here.</p>';
+    return;
+  }
 
-  const tags = ['A', 'B', 'C', 'D'];
   box.innerHTML = list.map((item, idx) => {
     const c = item.status === 'correct' ? 'var(--green)' : (item.status === 'wrong' ? 'var(--red)' : 'var(--muted)');
-    const opts = getOpts(item.q.options);
-    const yourAnsText = item.picked !== null ? `${tags[item.picked]}. ${opts[item.picked]}` : 'Skipped';
-    const rightAnsText = `${tags[item.q.correct]}. ${opts[item.q.correct]}`;
-    const topicTag = item.q.topic ? ` • ${item.q.topic}` : '';
-
     return `
       <div class="sol-card">
-        <div style="display:flex; justify-content:space-between; font-size:11px; font-weight:700; margin-bottom:6px;">
-          <span>Q${idx + 1} • ${item.q.subject || 'General'}${topicTag}</span>
+        <div style="display:flex; justify-content:space-between; align-items:center; font-size:11px; font-weight:700; margin-bottom:4px;">
+          <span>Q${idx + 1}</span>
           <span style="color:${c}; text-transform:uppercase;">${item.status}</span>
         </div>
-        <div style="font-size:14px; font-weight:600; margin-bottom:8px;">${getTxt(item.q.q)}</div>
-        <div class="sol-ans-box">
-          <div style="margin-bottom:3px;">Your Answer: <strong>${yourAnsText}</strong></div>
-          <div>Correct Answer: <strong style="color:var(--green);">${rightAnsText}</strong></div>
-        </div>
-        ${buildRichSolutionBlocks(item.q)}
+        <div class="exam-tag-full" style="margin-bottom:8px;">${getFullMetaTag(item.q)}</div>
+        <div class="sol-q-text" style="font-size:14px; font-weight:600; margin-bottom:10px;">${getDualHtml(item.q.q)}</div>
+        ${buildRichSolutionBlocks(item.q, item.picked, true)}
       </div>
     `;
   }).join('');
@@ -687,18 +741,24 @@ function processAndDownloadMerge() {
 
 // Language, Bookmarks, Report, Analytics, Backup & Calculator
 function updateLangButtons() {
-  const lbl = appLang === 'en' ? '🌐 EN → हिंदी' : '🌐 हिंदी → EN';
-  ['quiz-lang-btn', 'res-lang-btn', 'saved-lang-btn'].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = lbl; });
-  document.getElementById('drawer-lang').textContent = appLang.toUpperCase();
+  const lbl = appLang === 'both' ? '🌐 EN + हिंदी' : (appLang === 'en' ? '🌐 Only EN' : '🌐 केवल हिंदी');
+  ['quiz-lang-btn', 'res-lang-btn', 'saved-lang-btn'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = lbl;
+  });
+  const dl = document.getElementById('drawer-lang');
+  if (dl) dl.textContent = appLang === 'both' ? 'BOTH' : appLang.toUpperCase();
 }
+
 function toggleLang() {
-  appLang = appLang === 'en' ? 'hi' : 'en';
+  appLang = appLang === 'both' ? 'en' : (appLang === 'en' ? 'hi' : 'both');
   localStorage.setItem('sh5_lang', appLang);
   updateLangButtons();
   if (document.getElementById('view-quiz').classList.contains('active')) renderQ();
   if (document.getElementById('view-result').classList.contains('active')) renderSolutions(currentSolFilter);
   if (document.getElementById('view-saved').classList.contains('active')) renderSaved();
 }
+
 function toggleBookmark() {
   const id = activeQs[curIdx].id;
   savedIds = savedIds.includes(id) ? savedIds.filter(x => x !== id) : [...savedIds, id];
@@ -706,11 +766,12 @@ function toggleBookmark() {
   renderQ();
   renderHomeDashboard();
 }
+
 function renderSaved() {
   const items = QUESTIONS.filter(q => savedIds.includes(q.id));
   const box = document.getElementById('saved-list');
   if (!items.length) { box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions yet.</p>'; return; }
-  box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getTxt(q.q)}</div><div style="font-size:12px; color:var(--green);">Answer: ${getOpts(q.options)[q.correct]}</div></div>`).join('');
+  box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualHtml(q.q)}</div><div style="font-size:12px; color:var(--green);">Answer: ${getOpts(q.options)[q.correct]}</div></div>`).join('');
 }
 
 function openReportModal() {
