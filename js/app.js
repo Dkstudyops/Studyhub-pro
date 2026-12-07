@@ -52,20 +52,75 @@ function getDualOptHtml(optsObj, idx) {
   return `<span>${arr[idx] || ''}</span>`;
 }
 
-function getFullMetaTag(q) {
-  const parts = [
-    q.exams?.length ? q.exams.join(' / ') : q.subject,
-    q.stage,
-    q.year,
-    q.shift,
-    q.difficulty,
-    q.topic
-  ].filter(Boolean);
-  return parts.join(' • ') || 'PYQ';
+// --- CLEAN PRIMARY SOURCE LOGIC ---
+function getPrimarySource(q) {
+  if (q.source && typeof q.source === 'object') {
+    return {
+      exam: q.source.exam || q.exams?.[0] || q.subject || 'PYQ',
+      stage: q.source.stage || q.stage || '',
+      date: q.source.date || q.year || '',
+      shift: q.source.shift || q.shift || ''
+    };
+  }
+  // Fallback for older questions: pick most specific exam name (avoiding clutter)
+  let primaryExam = q.subject || 'PYQ';
+  if (Array.isArray(q.exams) && q.exams.length) {
+    const specific = q.exams.find(e => e.toLowerCase().includes('aedo') || e.toLowerCase().includes('tre') || e.toLowerCase().includes('aso'));
+    primaryExam = specific || q.exams[0];
+  }
+  return {
+    exam: primaryExam,
+    stage: q.stage || '',
+    date: q.year || '',
+    shift: q.shift || ''
+  };
+}
+
+function getSourceBadgeHtml(q) {
+  const s = getPrimarySource(q);
+  const shortLabel = [s.exam, q.year || s.date].filter(Boolean).join(' ');
+  const safeId = String(q.id || '').replace(/'/g, "\\'");
+  return `<button type="button" class="src-pill" onclick="openSourceModal('${safeId}')"><span>${shortLabel || 'PYQ'}</span><span class="src-pill-ico">ⓘ</span></button>`;
+}
+
+function openSourceModal(qId) {
+  const q = activeQs.find(x => x.id === qId) || QUESTIONS.find(x => x.id === qId);
+  if (!q) return;
+  const s = getPrimarySource(q);
+
+  let modal = document.getElementById('source-modal');
+  if (!modal) {
+    modal = document.createElement('div');
+    modal.id = 'source-modal';
+    modal.className = 'modal';
+    modal.onclick = (e) => { if (e.target === modal) closeSourceModal(); };
+    document.body.appendChild(modal);
+  }
+
+  modal.innerHTML = `
+    <div class="modal-box">
+      <h3 style="font-size:16px; margin-bottom:10px; color:var(--primary);">📄 Question Source Details</h3>
+      <div class="src-row"><span>Primary Exam</span><strong>${s.exam}</strong></div>
+      ${s.stage ? `<div class="src-row"><span>Stage / Phase</span><strong>${s.stage}</strong></div>` : ''}
+      ${s.date ? `<div class="src-row"><span>Exam Date / Year</span><strong>${s.date}</strong></div>` : ''}
+      ${s.shift ? `<div class="src-row"><span>Shift / Set</span><strong>${s.shift}</strong></div>` : ''}
+      <div class="src-row"><span>Subject</span><strong>${q.subject || 'General'}</strong></div>
+      ${q.topic ? `<div class="src-row"><span>Topic</span><strong>${q.topic}</strong></div>` : ''}
+      ${q.difficulty ? `<div class="src-row"><span>Difficulty</span><strong>${q.difficulty}</strong></div>` : ''}
+      <div class="src-row"><span>Question ID</span><strong style="font-size:11px; color:var(--muted);">${q.id}</strong></div>
+      <button class="btn btn-sec" style="width:100%; margin-top:14px;" onclick="closeSourceModal()">Close</button>
+    </div>
+  `;
+  modal.classList.add('open');
+}
+
+function closeSourceModal() {
+  const modal = document.getElementById('source-modal');
+  if (modal) modal.classList.remove('open');
 }
 
 function initApp() {
-  document.getElementById('app-version').textContent = CFG.version || 'v5.3 • Topic & Custom Studio';
+  document.getElementById('app-version').textContent = CFG.version || 'v5.4 • Clean Source & Rich Solutions';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Multi-Dimensional Tagging`;
   document.getElementById('merger-cur-cnt').textContent = `${QUESTIONS.length} Questions`;
@@ -491,8 +546,8 @@ function renderQ() {
   const q = activeQs[curIdx];
   document.getElementById('q-progress').textContent = `Q ${curIdx + 1} / ${activeQs.length}`;
   const tagEl = document.getElementById('q-exam-tag');
-  tagEl.className = 'exam-tag-full';
-  tagEl.textContent = getFullMetaTag(q);
+  tagEl.className = '';
+  tagEl.innerHTML = getSourceBadgeHtml(q);
   document.getElementById('q-text').innerHTML = getDualHtml(q.q);
   document.getElementById('bookmark-btn').textContent = savedIds.includes(q.id) ? '★ Saved' : '☆ Save';
 
@@ -665,11 +720,10 @@ function renderSolutions(filter) {
     const c = item.status === 'correct' ? 'var(--green)' : (item.status === 'wrong' ? 'var(--red)' : 'var(--muted)');
     return `
       <div class="sol-card">
-        <div style="display:flex; justify-content:space-between; align-items:center; font-size:11px; font-weight:700; margin-bottom:4px;">
-          <span>Q${idx + 1}</span>
+        <div style="display:flex; justify-content:space-between; align-items:center; font-size:11px; font-weight:700; margin-bottom:8px;">
+          <div><span>Q${idx + 1}</span>${getSourceBadgeHtml(item.q)}</div>
           <span style="color:${c}; text-transform:uppercase;">${item.status}</span>
         </div>
-        <div class="exam-tag-full" style="margin-bottom:8px;">${getFullMetaTag(item.q)}</div>
         <div class="sol-q-text" style="font-size:14px; font-weight:600; margin-bottom:10px;">${getDualHtml(item.q.q)}</div>
         ${buildRichSolutionBlocks(item.q, item.picked, true)}
       </div>
