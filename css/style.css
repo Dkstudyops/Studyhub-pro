@@ -301,3 +301,33 @@ body.in-test .bottom-nav { display: none; }
   color: var(--muted);
   font-size: 12px;
 }
+/* --- Clean Primary Source Pill & Popup --- */
+.src-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary);
+  background: rgba(59, 130, 246, 0.12);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  padding: 3px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  margin-left: 6px;
+}
+.src-pill:active { transform: scale(0.96); }
+.src-pill-ico {
+  font-size: 11px;
+  opacity: 0.85;
+}
+.src-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12.5px;
+}
+.src-row:last-child { border-bottom: none; }
+.src-row span { color: var(--muted); }
+.src-row strong { color: var(--text); text-align: right; }
