@@ -766,13 +766,20 @@ function processAndDownloadMerge() {
     let addedCount = 0;
     const merged = [...QUESTIONS];
 
-    parsedNew.forEach((item, idx) => {
+        parsedNew.forEach((item, idx) => {
       if (!item || !item.q || !item.options) return;
-      const qId = item.id && !existingIds.has(item.id) ? item.id : `q_${Date.now()}_${idx}`;
+      if (item.id && existingIds.has(item.id)) {
+        const oldIndex = merged.findIndex(x => x.id === item.id);
+        if (oldIndex !== -1) merged[oldIndex] = { ...merged[oldIndex], ...item };
+        addedCount++;
+        return;
+      }
+      const qId = item.id || `q_${Date.now()}_${idx}`;
       existingIds.add(qId);
       merged.push({ ...item, id: qId });
       addedCount++;
     });
+
 
     if (!addedCount) throw new Error('No valid new questions found to merge.');
 
