@@ -13253,5 +13253,5305 @@ window.MASTER_QUESTIONS = [
       "en": "Zone refining works on the principle that impurities are more soluble in the molten (liquid) state than in the solid state of the metal.",
       "hi": "क्षेत्र शोधन (Zone refining) इस सिद्धांत पर काम करता है कि अशुद्धियाँ ठोस अवस्था की तुलना में गलित (द्रव) अवस्था में अधिक घुलनशील होती हैं।"
     }
+  },
+  {
+    "id": "q_1796741744223_0",
+    "subject": "History",
+    "topic": "Karkota Dynasty",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "With reference to the Karkota dynasty, consider the following statements:\n1. Durlabhavardhana, also known as Prajnaditya, was the founder of the dynasty.\n2. Lalitaditya Muktapida defeated the Turks and built the Martand Sun Temple at Anantnag.\n3. Vajraditya's reign was marked by territorial expansion into the Deccan.\n4. Jayapida imposed excessive taxation, which weakened his rule.\nWhich of the above statements are correct?",
+      "hi": "कर्कोटा राजवंश के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. दुर्लभवर्धन, जिन्हें प्रज्ञादित्य भी कहा जाता था, इस राजवंश के संस्थापक थे।\n2. ललितादित्य मुक्तापीड ने तुर्कों को हराया और अनंतनाग में मार्तंड सूर्य मंदिर बनवाया।\n3. वज्रादित्य का शासन दक्कन में क्षेत्रीय विस्तार के लिए जाना जाता था।\n4. जयापीड ने अत्यधिक कराधान लगाया, जिससे उनका शासन कमजोर हुआ।\nउपरोक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "1, 2 and 4 only",
+        "2 and 4 only"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 3 और 4",
+        "केवल 1, 2 और 4",
+        "केवल 2 और 4"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statements 1, 2, and 4 are correct: Durlabhavardhana founded the Karkota dynasty in Kashmir (7th century CE); Lalitaditya Muktapida (the greatest Karkota ruler) checked northern/Turkic/Tibetan incursions and built the famous Martand Sun Temple near Anantnag; and Jayapida (Vinayaditya) turned oppressive in later years with heavy taxation.",
+      "hi": "कथन 1, 2 और 4 सही हैं: दुर्लभवर्धन ने कश्मीर में कर्कोटा राजवंश की नींव रखी; ललितादित्य मुक्तापीड ने अनंतनाग के निकट मार्तंड सूर्य मंदिर बनवाया; और जयापीड के शासनकाल में अत्यधिक करों ने शासन को कमजोर किया।"
+    },
+    "whyWrong": {
+      "en": "Statement 3 is incorrect because Vajraditya's rule is not associated with territorial expansion into the Deccan (a southern region far from Kashmir's Karkota sphere).",
+      "hi": "कथन 3 गलत है क्योंकि वज्रादित्य का शासन दक्कन में क्षेत्रीय विस्तार से संबंधित नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "Karkota Dynasty (Kashmir) = Founded by Durlabhavardhana; Greatest ruler = Lalitaditya Muktapida (Martand Sun Temple).",
+      "hi": "कर्कोटा वंश (कश्मीर) के संस्थापक दुर्लभवर्धन थे और सबसे प्रतापी शासक ललितादित्य मुक्तापीड (मार्तंड सूर्य मंदिर) थे।"
+    },
+    "didYouKnow": {
+      "en": "Kalhana's 'Rajatarangini' (12th century) is the primary historical chronicle for the rulers of Kashmir, including the Karkota dynasty.",
+      "hi": "कल्हण की 'राजतरंगिणी' (12वीं सदी) कश्मीर के राजवंशों, विशेषकर कर्कोटा वंश के इतिहास का प्रमुख स्रोत है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_1",
+    "subject": "Geography",
+    "topic": "Inter-State River Disputes",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Vansadhara Water Disputes Tribunal was set up in 2010 to resolve the water dispute between which of the following States?",
+      "hi": "वंशधारा जल विवाद न्यायाधिकरण (2010) किन राज्यों के बीच जल विवाद को सुलझाने के लिए स्थापित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Odisha and Andhra Pradesh",
+        "Karnataka and Tamil Nadu",
+        "Odisha and Chhattisgarh",
+        "Goa, Karnataka and Maharashtra"
+      ],
+      "hi": [
+        "ओडिशा और आंध्र प्रदेश",
+        "कर्नाटक और तमिलनाडु",
+        "ओडिशा और छत्तीसगढ़",
+        "गोवा, कर्नाटक और महाराष्ट्र"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Vansadhara Water Disputes Tribunal was set up in February 2010 under the Inter-State River Water Disputes Act, 1956 to resolve the dispute over sharing of Vansadhara river waters between Odisha and Andhra Pradesh.",
+      "hi": "वंशधारा जल विवाद न्यायाधिकरण फरवरी 2010 में ओडिशा और आंध्र प्रदेश के बीच वंशधारा नदी के जल बंटवारे के विवाद को सुलझाने के लिए गठित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "Karnataka and Tamil Nadu are involved in the Cauvery dispute; Odisha and Chhattisgarh in the Mahanadi dispute; and Goa, Karnataka, and Maharashtra in the Mahadayi (Mandovi) dispute.",
+      "hi": "कावेरी विवाद कर्नाटक व तमिलनाडु से, महानदी विवाद ओडिशा व छत्तीसगढ़ से, और महादयी विवाद गोवा, कर्नाटक व महाराष्ट्र से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "Vansadhara River flows through Odisha and Andhra Pradesh and empties into the Bay of Bengal at Kalingapatnam.",
+      "hi": "वंशधारा नदी ओडिशा और आंध्र प्रदेश में बहती हुई कलिंगपट्टनम के पास बंगाल की खाड़ी में गिरती है।"
+    },
+    "didYouKnow": {
+      "en": "Inter-State river water disputes are governed under Article 262 of the Indian Constitution and the Inter-State River Water Disputes Act, 1956.",
+      "hi": "अंतर-राज्यीय नदी जल विवाद संविधान के अनुच्छेद 262 और अंतर-राज्यीय नदी जल विवाद अधिनियम, 1956 के तहत आते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_2",
+    "subject": "History",
+    "topic": "Vedic Literature",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following is a characteristic of Mandala IX of the Rig Veda?",
+      "hi": "निम्नलिखित में से कौन-सी ऋग्वेद के नवें मंडल (Mandala IX) की विशेषता है?"
+    },
+    "options": {
+      "en": [
+        "It is attributed to the Kanva clan and Angirasa poets.",
+        "It contains hymns dedicated to Soma Pavamana, focusing on the sacred purification process.",
+        "It contains the Nadi Sukta, which praises rivers as sacred entities.",
+        "It features philosophical speculation about the creation of the universe."
+      ],
+      "hi": [
+        "यह कण्व वंश और अंगिरा कवियों को समर्पित है।",
+        "इसमें सोम पवमान को समर्पित सूक्त हैं, जो पवित्र शुद्धिकरण प्रक्रिया पर केंद्रित हैं।",
+        "इसमें नदी सूक्त है, जो नदियों की पवित्रता की स्तुति करता है।",
+        "इसमें ब्रह्मांड की उत्पत्ति पर दार्शनिक चिंतन है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mandala 9 (Soma Mandala) of the Rig Veda comprises 114 hymns completely dedicated to Soma Pavamana (the purifying/clarified Soma juice), organized by meter rather than family lineage.",
+      "hi": "ऋग्वेद का 9वाँ मंडल (सोम मंडल) पूर्णतः 'सोम पवमान' को समर्पित है, जिसमें 114 सूक्त संकलित हैं।"
+    },
+    "whyWrong": {
+      "en": "Nadi Sukta is in Mandala 10 (Rig Veda 10.75), and cosmic creation hymns like Nasadiya Sukta and Purusha Sukta also belong to Mandala 10.",
+      "hi": "नदी सूक्त, नासदीय सूक्त और पुरुष सूक्त ऋग्वेद के 10वें मंडल में आते हैं, 9वें मंडल में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Rig Veda Mandala 9 = Entirely dedicated to Soma; Mandala 3 = Gayatri Mantra (composed by Vishvamitra); Mandala 10 = Purusha Sukta (Varna system).",
+      "hi": "ऋग्वेद मंडल 9 = सोम देवता; मंडल 3 = गायत्री मंत्र; मंडल 10 = पुरुष सूक्त।"
+    },
+    "didYouKnow": {
+      "en": "Unlike Mandalas 2–7 (the 'family books' attributed to specific rishi clans), Mandala 9 groups hymns by poetic metre.",
+      "hi": "अन्य मंडलों के विपरीत, नवें मंडल में सूक्तों को ऋषि-कुल के बजाय छंद के आधार पर व्यवस्थित किया गया है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_3",
+    "subject": "Science",
+    "topic": "Plant Transport",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "In plants, water is mainly transported through which tissue?",
+      "hi": "पौधों में जल मुख्यतः किस ऊतक के माध्यम से परिवहन करता है?"
+    },
+    "options": {
+      "en": [
+        "Phloem",
+        "Xylem",
+        "Cortex",
+        "Cambium"
+      ],
+      "hi": [
+        "फ्लोएम",
+        "जाइलम",
+        "कॉर्टेक्स",
+        "कैम्बियम"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Xylem is the vascular conducting tissue responsible for transporting water and dissolved minerals unidirectionally from roots to stems and leaves.",
+      "hi": "जाइलम (Xylem) वह संवहनी ऊतक है जो जड़ों से पत्तियों व अन्य भागों तक जल और खनिज लवणों का परिवहन करता है।"
+    },
+    "whyWrong": {
+      "en": "Phloem transports organic food/sugars (translocation); Cortex stores food/water in roots and stems; Cambium is a lateral meristem responsible for secondary growth.",
+      "hi": "फ्लोएम भोजन का परिवहन करता है, कॉर्टेक्स संग्रहण से जुड़ा है और कैम्बियम द्वितीयक वृद्धि के लिए उत्तरदायी विभज्योतक है।"
+    },
+    "keyTakeaway": {
+      "en": "Xylem = Water & minerals (mostly unidirectional upward); Phloem = Food/sucrose (bidirectional).",
+      "hi": "जाइलम = जल व खनिज (मुख्यतः ऊपर की ओर); फ्लोएम = भोजन (द्विदिशीय)।"
+    },
+    "didYouKnow": {
+      "en": "In flowering plants (angiosperms), xylem vessels and tracheids are the main water-conducting elements (vessels are absent in most gymnosperms).",
+      "hi": "आवृतबीजी (Angiosperms) पौधों में जल संवहन के लिए वाहिकाएँ (Vessels) और वाहिनिकाएँ (Tracheids) मुख्य होती हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_4",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Multi-dimensional poverty index has been included in which of the following?",
+      "hi": "बहुआयामी निर्धनता सूचकांक (MPI) निम्नलिखित में से किसमें शामिल किया गया है?"
+    },
+    "options": {
+      "en": [
+        "World Development Report",
+        "Human Development Report",
+        "World Trade Report",
+        "World Hunger Report"
+      ],
+      "hi": [
+        "वर्ल्ड डेवलपमेंट रिपोर्ट",
+        "ह्यूमन डेवलपमेंट रिपोर्ट",
+        "वर्ल्ड ट्रेड रिपोर्ट",
+        "वर्ल्ड हंगर रिपोर्ट"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The global Multidimensional Poverty Index (MPI) was developed by UNDP and OPHI (Oxford Poverty and Human Development Initiative) and first featured in UNDP's Human Development Report (HDR) in 2010.",
+      "hi": "वैश्विक बहुआयामी निर्धनता सूचकांक (MPI) को UNDP की 'ह्यूमन डेवलपमेंट रिपोर्ट' (Human Development Report) में शामिल किया गया है।"
+    },
+    "whyWrong": {
+      "en": "World Development Report is published by the World Bank; World Trade Report by the WTO; World Hunger Report / Global Hunger Index is a separate food/nutrition measure.",
+      "hi": "वर्ल्ड डेवलपमेंट रिपोर्ट विश्व बैंक द्वारा और वर्ल्ड ट्रेड रिपोर्ट WTO द्वारा जारी की जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "Global MPI measures deprivations across 3 dimensions (Health, Education, Standard of Living) using 10 indicators.",
+      "hi": "वैश्विक MPI स्वास्थ्य, शिक्षा और जीवन स्तर—इन 3 आयामों और 10 संकेतकों पर आधारित है।"
+    },
+    "didYouKnow": {
+      "en": "In India, NITI Aayog publishes the National Multidimensional Poverty Index (National MPI).",
+      "hi": "भारत में राष्ट्रीय बहुआयामी निर्धनता सूचकांक (National MPI) नीति आयोग (NITI Aayog) द्वारा जारी किया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_5",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Assertion (A): The Champaran Satyagraha was Gandhi's first major mass movement in India.\nReason (R): The movement aimed at resolving the issues faced by the indigo planters.",
+      "hi": "कथन (A): चंपारण सत्याग्रह भारत में गांधीजी का पहला प्रमुख जन आंदोलन था।\nकारण (R): इस आंदोलन का उद्देश्य नील उत्पादक किसानों की समस्याओं का समाधान करना था।"
+    },
+    "options": {
+      "en": [
+        "(A) is true but (R) is false",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+        "(A) is false but (R) is true",
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+      ],
+      "hi": [
+        "(A) सही है लेकिन (R) गलत है",
+        "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) गलत है लेकिन (R) सही है",
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In 1917, Mahatma Gandhi launched the Champaran Satyagraha in Bihar to fight against the exploitative Tinkathia system (forcing farmers to grow indigo on 3/20th of their land), marking his first major Satyagraha/movement in India.",
+      "hi": "1917 में चंपारण सत्याग्रह तिनकठिया प्रणाली के तहत नील किसानों के शोषण के विरुद्ध चलाया गया था और यह भारत में गांधीजी का पहला बड़ा आंदोलन था।"
+    },
+    "whyWrong": {
+      "en": "Both statements are true and (R) directly states the core cause/purpose of the Champaran movement.",
+      "hi": "दोनों कथन सत्य हैं और (R) आंदोलन के मुख्य उद्देश्य को स्पष्ट करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Gandhi's early movements in India: Champaran (1917, Indigo) → Ahmedabad Mill Strike (1918) → Kheda Satyagraha (1918).",
+      "hi": "भारत में गांधीजी के शुरुआती आंदोलन: चंपारण (1917) → अहमदाबाद मिल हड़ताल (1918) → खेड़ा सत्याग्रह (1918)।"
+    },
+    "didYouKnow": {
+      "en": "Rajkumar Shukla persuaded Mahatma Gandhi to visit Champaran; Rajendra Prasad, Brajkishore Prasad, and J.B. Kripalani joined him there.",
+      "hi": "राजकुमार शुक्ल के आग्रह पर गांधीजी चंपारण गए थे; वहाँ राजेन्द्र प्रसाद, ब्रजकिशोर प्रसाद और जे.बी. कृपलानी भी उनके साथ जुड़े।"
+    }
+  },
+  {
+    "id": "q_1796741744223_6",
+    "subject": "Science",
+    "topic": "Mirrors & Lenses",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Match the lenses/mirrors with their applications:\ni. Concave mirror | ii. Convex mirror | iii. Convex lens | iv. Concave lens\np. Cameras/projectors | q. Correcting myopia | r. Rear-view in vehicles | s. Shaving mirror",
+      "hi": "लेंस/दर्पण का उनके उपयोग से मिलान करें:\ni. अवतल दर्पण | ii. उत्तल दर्पण | iii. उत्तल लेंस | iv. अवतल लेंस\np. कैमरा/प्रोजेक्टर | q. निकट दृष्टिदोष (मायोपिया) | r. वाहनों का रियर-व्यू | s. शेविंग दर्पण"
+    },
+    "options": {
+      "en": [
+        "i-p, ii-s, iii-q, iv-r",
+        "i-s, ii-r, iii-p, iv-q",
+        "i-r, ii-s, iii-q, iv-p",
+        "i-s, ii-r, iii-q, iv-p"
+      ],
+      "hi": [
+        "i-p, ii-s, iii-q, iv-r",
+        "i-s, ii-r, iii-p, iv-q",
+        "i-r, ii-s, iii-q, iv-p",
+        "i-s, ii-r, iii-q, iv-p"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Concave mirror gives a magnified erect image when object is between pole and focus → shaving mirror (i-s); Convex mirror gives a wider field of view → rear-view mirror (ii-r); Convex lens converges light → cameras/projectors (iii-p); Concave lens diverges light → corrects myopia (iv-q).",
+      "hi": "अवतल दर्पण → शेविंग दर्पण (i-s); उत्तल दर्पण → रियर-व्यू मिरर (ii-r); उत्तल लेंस → कैमरा/प्रोजेक्टर (iii-p); अवतल लेंस → निकट दृष्टिदोष (iv-q)।"
+    },
+    "whyWrong": {
+      "en": "Option A mismatches the mirror and lens roles; Option C swaps rear-view mirror with concave mirror.",
+      "hi": "विकल्प A और C में दर्पण व लेंस के उपयोग गलत मिलाए गए हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Myopia (short-sightedness) is corrected by a Concave lens; Hypermetropia (far-sightedness) is corrected by a Convex lens.",
+      "hi": "निकट दृष्टिदोष (मायोपिया) के लिए अवतल लेंस और दूर दृष्टिदोष के लिए उत्तल लेंस प्रयोग होता है।"
+    },
+    "didYouKnow": {
+      "en": "Solar furnaces use large concave mirrors to concentrate sunlight at a single focal point to generate high heat.",
+      "hi": "सौर भट्ठियों (Solar furnaces) में सूर्य की किरणों को केंद्रित करने के लिए बड़े अवतल दर्पणों का उपयोग किया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_7",
+    "subject": "Current Affairs",
+    "topic": "Space Technology",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "On January 10, 2025 India became _____ country to successfully carry out a satellite docking process in Low Earth Orbit.",
+      "hi": "10 जनवरी 2025 को भारत निम्न भू-कक्षा (LEO) में उपग्रह डॉकिंग प्रक्रिया सफलतापूर्वक करने वाला _____ देश बना?"
+    },
+    "options": {
+      "en": [
+        "Fourth",
+        "Fifth",
+        "Sixth",
+        "Third"
+      ],
+      "hi": [
+        "चौथा",
+        "पाँचवाँ",
+        "छठा",
+        "तीसरा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "With ISRO's SpaDeX (Space Docking Experiment) mission in January 2025, India became the fourth nation globally—after the United States, Russia (Soviet Union), and China—to achieve autonomous in-space docking.",
+      "hi": "ISRO के SpaDeX मिशन के साथ भारत अमेरिका, रूस और चीन के बाद अंतरिक्ष में उपग्रह डॉकिंग सफलतापूर्वक करने वाला चौथा देश बना।"
+    },
+    "whyWrong": {
+      "en": "Only three countries had accomplished space docking prior to India, making 'Fourth' the exact rank.",
+      "hi": "भारत से पहले केवल तीन देशों ने यह उपलब्धि हासिल की थी, अतः भारत 'चौथा' देश बना।"
+    },
+    "keyTakeaway": {
+      "en": "SpaDeX stands for 'Space Docking Experiment', a crucial technology for Bharatiya Antariksh Station and Gaganyaan.",
+      "hi": "SpaDeX का पूरा नाम 'स्पेस डॉकिंग एक्सपेरिमेंट' है, जो भारतीय अंतरिक्ष स्टेशन के लिए अत्यंत महत्वपूर्ण है।"
+    },
+    "didYouKnow": {
+      "en": "SpaDeX used two small spacecraft—SDX01 (Chaser) and SDX02 (Target)—launched together on PSLV-C60.",
+      "hi": "SpaDeX मिशन में SDX01 और SDX02 नामक दो उपग्रहों को PSLV-C60 से प्रक्षेपित किया गया था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_8",
+    "subject": "Geography",
+    "topic": "Bihar Forest Cover",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the approximate percent of geographical area covered under forest in Bihar?",
+      "hi": "बिहार में भौगोलिक क्षेत्र का लगभग कितने प्रतिशत भाग वन क्षेत्र के अंतर्गत आता है?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "7%",
+        "13%",
+        "11%"
+      ],
+      "hi": [
+        "5%",
+        "7%",
+        "13%",
+        "11%"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "As per Forest Survey of India (ISFR) assessments, Bihar's recorded/actual forest cover is approximately 7%–8% (around 7,380 sq km out of 94,163 sq km), well below the national average of ~21.7%.",
+      "hi": "भारतीय वन सर्वेक्षण (ISFR) के अनुसार बिहार का वन आवरण कुल भौगोलिक क्षेत्र का लगभग 7%–8% है।"
+    },
+    "whyWrong": {
+      "en": "11% and 13% overestimate Bihar's forest share, while 5% is lower than the reported ~7%–8% figure.",
+      "hi": "11% और 13% बिहार के वन क्षेत्र से अधिक हैं, जबकि 5% कम है; सही निकटतम मान 7% है।"
+    },
+    "keyTakeaway": {
+      "en": "In Bihar, Kaimur has the highest forest area (and percentage), while Sheikhpura has the lowest forest area.",
+      "hi": "बिहार में सर्वाधिक वन क्षेत्र/प्रतिशत कैमूर जिले में और सबसे कम शेखपुरा में है।"
+    },
+    "didYouKnow": {
+      "en": "India State of Forest Report (ISFR) is published biennially (every two years) by the Forest Survey of India (Dehradun).",
+      "hi": "भारतीय वन सर्वेक्षण रिपोर्ट (ISFR) हर दो वर्ष में भारतीय वन सर्वेक्षण (देहरादून) द्वारा जारी की जाती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_9",
+    "subject": "Science",
+    "topic": "Photosynthesis",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following is the primary pigment involved in photosynthesis?",
+      "hi": "निम्नलिखित में से कौन-सा प्रकाश संश्लेषण में शामिल प्राथमिक वर्णक (Primary Pigment) है?"
+    },
+    "options": {
+      "en": [
+        "Chlorophyll a",
+        "Chlorophyll b",
+        "Carotene",
+        "Xanthophyll"
+      ],
+      "hi": [
+        "क्लोरोफिल-a",
+        "क्लोरोफिल-b",
+        "कैरोटीन",
+        "ज़ैंथोफिल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Chlorophyll a is the primary (chief) pigment of photosynthesis because it directly participates in converting light energy into chemical energy at the reaction centers (P680 and P700).",
+      "hi": "क्लोरोफिल-a प्रकाश संश्लेषण का प्राथमिक/मुख्य वर्णक है क्योंकि यह अभिक्रिया केंद्रों पर प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलने से सीधे जुड़ा है।"
+    },
+    "whyWrong": {
+      "en": "Chlorophyll b, carotenes, and xanthophylls act as accessory pigments that absorb light at other wavelengths and transfer energy to chlorophyll a.",
+      "hi": "क्लोरोफिल-b, कैरोटीन और ज़ैंथोफिल सहायक वर्णक (Accessory pigments) हैं जो ऊर्जा स्थानांतरित करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Chlorophyll a = Chief/Primary pigment; Chlorophyll b & Carotenoids = Accessory pigments that also protect against photo-oxidation.",
+      "hi": "क्लोरोफिल-a मुख्य वर्णक है, जबकि क्लोरोफिल-b और कैरोटीनॉयड सहायक वर्णक हैं।"
+    },
+    "didYouKnow": {
+      "en": "Chlorophyll contains a porphyrin-like ring with a central Magnesium (Mg²⁺) atom.",
+      "hi": "क्लोरोफिल अणु के केंद्र में मैग्नीशियम (Mg) परमाणु पाया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_10",
+    "subject": "Science",
+    "topic": "Transpiration",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Assertion (A): Transpiration helps in the ascent of sap.\nReason (R): Transpiration increases osmotic pressure in roots.",
+      "hi": "कथन (A): वाष्पोत्सर्जन रसारोहण (Ascent of sap) में सहायक होता है।\nकारण (R): वाष्पोत्सर्जन जड़ों में परासरण दाब बढ़ाता है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+        "(A) is false but (R) is true",
+        "(A) is true but (R) is false"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) गलत है लेकिन (R) सही है",
+        "(A) सही है लेकिन (R) गलत है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Assertion (A) is true: transpiration pull creates negative water potential/tension in xylem columns that helps pull water upward (ascent of sap). Reason (R) is false because transpiration occurs in aerial parts (leaves) and creates tension/suction, whereas active mineral uptake in roots drives root pressure.",
+      "hi": "कथन (A) सही है कि वाष्पोत्सर्जन रसारोहण (जल के ऊपर चढ़ने) में सहायता करता है। कारण (R) गलत है क्योंकि वाष्पोत्सर्जन मुख्यतः पत्तियों से होता है और खिंचाव बल उत्पन्न करता है, जड़ों का परासरण दाब उससे संचालित नहीं होता।"
+    },
+    "whyWrong": {
+      "en": "Because Reason (R) misattributes root osmotic pressure to transpiration, options A, B, and C are incorrect.",
+      "hi": "कारण (R) असत्य होने के कारण विकल्प A, B और C गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Transpiration Pull (Cohesion–Tension theory of Dixon & Joly) is the primary force driving water ascent in tall trees.",
+      "hi": "ऊँचे वृक्षों में जल के रसारोहण के लिए वाष्पोत्सर्जन खिंचाव (ससंजन-तनाव सिद्धांत) मुख्य बल है।"
+    },
+    "didYouKnow": {
+      "en": "Over 95%–99% of water absorbed by plant roots is lost through transpiration, while a small fraction is used in photosynthesis and growth.",
+      "hi": "पौधों द्वारा अवशोषित जल का बड़ा भाग वाष्पोत्सर्जन द्वारा वाष्पित हो जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_11",
+    "subject": "Polity",
+    "topic": "PESA Act 1996",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which among the following is true about the Panchayats Extension to the Scheduled Areas (PESA) Act?\n1. It was enacted in 1996.\n2. It accords statutory status to the Gram Sabhas in Scheduled V areas.\n3. Section 4(i) mandates that the Gram Sabha or Panchayat should consent before any land acquisition for development projects.",
+      "hi": "अनुसूचित क्षेत्रों में पंचायत विस्तार अधिनियम (PESA) के बारे में क्या सत्य है?\n1. यह 1996 में अधिनियमित किया गया था।\n2. यह पाँचवीं अनुसूची क्षेत्रों में ग्राम सभाओं को वैधानिक दर्जा देता है।\n3. धारा 4(i) विकास परियोजनाओं के लिए भूमि अधिग्रहण से पूर्व ग्राम सभा या पंचायत से परामर्श/सहमति अनिवार्य करती है।"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "1 and 2",
+        "All of the above",
+        "2 and 3"
+      ],
+      "hi": [
+        "केवल 1",
+        "1 और 2",
+        "उपरोक्त सभी",
+        "2 और 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996 (PESA) extended Part IX Panchayat provisions to Fifth Schedule areas and gave Gram Sabhas key powers including mandatory consultation/consent in land acquisition and resettlement.",
+      "hi": "PESA अधिनियम 1996 पाँचवीं अनुसूची वाले क्षेत्रों में ग्राम सभा को वैधानिक शक्तियाँ देता है और भूमि अधिग्रहण से पूर्व ग्राम सभा/पंचायत की सहमति/परामर्श का प्रावधान करता है।"
+    },
+    "whyWrong": {
+      "en": "All three statements capture core features of PESA 1996, so partial options (A, B, D) are incomplete.",
+      "hi": "तीनों कथन PESA अधिनियम 1996 की प्रमुख विशेषताओं से जुड़े हैं, इसलिए आंशिक विकल्प अधूरे हैं।"
+    },
+    "keyTakeaway": {
+      "en": "PESA Act (1996) was enacted based on the recommendations of the Bhuria Committee (1995).",
+      "hi": "PESA अधिनियम (1996) भूरिया समिति (1995) की सिफारिशों के आधार पर लागू किया गया था।"
+    },
+    "didYouKnow": {
+      "en": "Fifth Schedule applies to scheduled areas in 10 states (including Jharkhand, Odisha, Chhattisgarh, MP, Rajasthan, Gujarat, Maharashtra, AP, Telangana, HP).",
+      "hi": "पाँचवीं अनुसूची के प्रावधान 10 राज्यों के अनुसूचित क्षेत्रों पर लागू होते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_12",
+    "subject": "Current Affairs",
+    "topic": "Military Exercises",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Match List-I (Bilateral Military Exercise) with List-II (Countries):\n1. Varuna Naval | 2. Dharma Guardian | 3. Ekuverin | 4. Cyclone\na. India - France | b. India - Japan | c. India - Maldives | d. India - Egypt",
+      "hi": "सैन्य अभ्यास (सूची-I) का देशों (सूची-II) से मिलान करें:\n1. वरुण नौसेना | 2. धर्म गार्जियन | 3. एकुवेरिन | 4. साइक्लोन\na. भारत-फ्रांस | b. भारत-जापान | c. भारत-मालदीव | d. भारत-मिस्र"
+    },
+    "options": {
+      "en": [
+        "1-d, 2-b, 3-c, 4-a",
+        "1-a, 2-b, 3-c, 4-d",
+        "1-a, 2-b, 3-d, 4-c",
+        "1-c, 2-b, 3-a, 4-d"
+      ],
+      "hi": [
+        "1-d, 2-b, 3-c, 4-a",
+        "1-a, 2-b, 3-c, 4-d",
+        "1-a, 2-b, 3-d, 4-c",
+        "1-c, 2-b, 3-a, 4-d"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Varuna is a bilateral naval exercise between India and France (1-a); Dharma Guardian is an army exercise between India and Japan (2-b); Ekuverin is between India and Maldives (3-c); and Cyclone is between India and Egypt (4-d).",
+      "hi": "वरुण = भारत-फ्रांस (1-a); धर्म गार्जियन = भारत-जापान (2-b); एकुवेरिन = भारत-मालदीव (3-c); साइक्लोन = भारत-मिस्र (4-d)।"
+    },
+    "whyWrong": {
+      "en": "Options A, C, and D mix up partner nations for Varuna, Ekuverin, and Cyclone.",
+      "hi": "विकल्प A, C और D में देशों का मिलान गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "India–France exercises also include Garuda (Air Force) and Shakti (Army); India–Japan includes JIMEX (Naval) and Veer Guardian (Air).",
+      "hi": "भारत-फ्रांस के अन्य अभ्यास गरुड़ और शक्ति हैं; भारत-जापान के JIMEX और वीर गार्जियन हैं।"
+    },
+    "didYouKnow": {
+      "en": "'Ekuverin' means 'Friends' in the Dhivehi language of the Maldives.",
+      "hi": "'एकुवेरिन' (Ekuverin) का अर्थ मालदीव की दिवेही भाषा में 'मित्र' होता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_13",
+    "subject": "Geography",
+    "topic": "Waterfalls of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following waterfalls of India is located in Goa?",
+      "hi": "भारत का निम्नलिखित में से कौन-सा जलप्रपात गोवा में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Landshing waterfalls",
+        "Dhunwadhar waterfalls",
+        "Nokhalikai waterfalls",
+        "Dudhsagar waterfalls"
+      ],
+      "hi": [
+        "लैंडशिंग जलप्रपात",
+        "धुआँधार जलप्रपात",
+        "नोहकलिकाई जलप्रपात",
+        "दूधसागर जलप्रपात"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Dudhsagar Falls is a famous four-tiered waterfall located on the Mandovi River along the Goa–Karnataka border (inside Bhagwan Mahavir Sanctuary & Mollem National Park).",
+      "hi": "दूधसागर जलप्रपात गोवा-कर्नाटक सीमा पर मांडवी नदी पर स्थित प्रसिद्ध जलप्रपात है।"
+    },
+    "whyWrong": {
+      "en": "Dhuandhar Falls is on the Narmada River near Jabalpur (Madhya Pradesh), and Nohkalikai Falls is near Cherrapunji (Meghalaya).",
+      "hi": "धुआँधार जलप्रपात मध्य प्रदेश (नर्मदा नदी) में और नोहकलिकाई जलप्रपात मेघालय में स्थित है।"
+    },
+    "keyTakeaway": {
+      "en": "Dudhsagar ('Sea of Milk') Falls = Goa/Karnataka border on the Mandovi River.",
+      "hi": "दूधसागर जलप्रपात = गोवा-कर्नाटक सीमा (मांडवी नदी)।"
+    },
+    "didYouKnow": {
+      "en": "The South Western Railway line passes directly across a bridge overlooking the Dudhsagar waterfall.",
+      "hi": "दक्षिण पश्चिम रेलवे का रेलमार्ग दूधसागर जलप्रपात के सामने बने पुल से होकर गुजरता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_14",
+    "subject": "Science",
+    "topic": "Thermodynamics",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "An ideal gas is taken around a closed triangular cycle ABCA on a p-V diagram with vertices A(V, p), B(3V, 4p), and C(3V, p). What is the work done during one complete cycle?",
+      "hi": "एक आदर्श गैस को p-V आरेख पर बंद त्रिभुजाकार चक्र ABCA के चारों ओर ले जाया जाता है जिसके निर्देशांक A(V, p), B(3V, 4p) और C(3V, p) हैं। एक पूर्ण चक्र के दौरान किया गया कार्य क्या है?"
+    },
+    "options": {
+      "en": [
+        "pV",
+        "2pV",
+        "6pV",
+        "3pV"
+      ],
+      "hi": [
+        "pV",
+        "2pV",
+        "6pV",
+        "3pV"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In a p-V diagram, the magnitude of work done in a closed cycle equals the area enclosed by the loop. For right-angled triangle ABC: Base (AC) = 3V − V = 2V, Height (BC) = 4p − p = 3p. Area = (1/2) × 2V × 3p = 3pV.",
+      "hi": "p-V आरेख में बंद चक्र में किया गया कार्य उस चक्र द्वारा घेरे गए क्षेत्रफल के बराबर होता है। यहाँ आधार = 3V − V = 2V और ऊँचाई = 4p − p = 3p है; अतः क्षेत्रफल = (1/2) × 2V × 3p = 3pV।"
+    },
+    "whyWrong": {
+      "en": "Options A (pV), B (2pV), and C (6pV) result from omitting the 1/2 triangle factor or using wrong pressure/volume differences.",
+      "hi": "अन्य विकल्प (pV, 2pV, 6pV) त्रिभुज के 1/2 गुणक या दाब-आयतन अंतर की त्रुटि के कारण गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Work done in a p-V cycle = Area of closed loop; Clockwise cycle = Net positive work done by gas; Anti-clockwise = Net work done on gas.",
+      "hi": "p-V चक्र में किया गया कार्य बंद लूप के क्षेत्रफल के बराबर होता है।"
+    },
+    "didYouKnow": {
+      "en": "For a complete cyclic process of an ideal gas, the change in internal energy (ΔU) is always zero because internal energy is a state function.",
+      "hi": "आदर्श गैस के किसी भी पूर्ण चक्रीय प्रक्रम में आंतरिक ऊर्जा में परिवर्तन (ΔU) सदैव शून्य होता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_15",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Assertion (A): The tomb of Itimad-ud-Daulah at Agra marks a transition from red sandstone to white marble in Mughal architecture.\nReason (R): It was built by Nur Jahan in memory of her father, Mirza Ghiyas Beg.",
+      "hi": "कथन (A): आगरा में एत्माद-उद-दौला का मकबरा मुगल स्थापत्य कला में लाल बलुआ पत्थर से सफेद संगमरमर की ओर संक्रमण को दर्शाता है।\nकारण (R): इसे नूरजहाँ ने अपने पिता मिर्जा ग्यास बेग की स्मृति में बनवाया था।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+        "(A) is false but (R) is true",
+        "(A) is true but (R) is false"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सत्य हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) गलत है लेकिन (R) सत्य है",
+        "(A) सत्य है लेकिन (R) गलत है"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Both statements are true: built between 1622 and 1628 by Nur Jahan for her father Mirza Ghiyas Beg, the tomb extensively uses white marble and pietradura inlay, bridging Akbar's red sandstone style with Shah Jahan's marble era. However, (R) states who built it and for whom, rather than explaining the architectural shift from sandstone to marble.",
+      "hi": "दोनों कथन सत्य हैं: नूरजहाँ ने अपने पिता मिर्जा ग्यास बेग की स्मृति में इसे बनवाया और यह मुगल स्थापत्य में संगमरमर के प्रयोग का महत्वपूर्ण पड़ाव है; लेकिन कारण (R) निर्माण के कर्ता-धर्ता बताता है, स्थापत्य बदलाव की तकनीकी व्याख्या नहीं करता।"
+    },
+    "whyWrong": {
+      "en": "Neither statement is false, and (R) does not directly explain why the architectural material shifted to white marble.",
+      "hi": "कोई भी कथन असत्य नहीं है, और (R) संगमरमर के संक्रमण का सीधा कारण नहीं बताता।"
+    },
+    "keyTakeaway": {
+      "en": "Tomb of Itimad-ud-Daulah (Agra) = Built by Nur Jahan • First major Mughal structure built wholly in white marble with Pietra Dura.",
+      "hi": "एत्माद-उद-दौला का मकबरा (आगरा) = नूरजहाँ द्वारा निर्मित • सफेद संगमरमर व पिएत्रा ड्यूरा (Pietra Dura) जड़ाई कार्य की शुरुआत।"
+    },
+    "didYouKnow": {
+      "en": "Mirza Ghiyas Beg was given the title 'Itimad-ud-Daulah' (Pillar of the State) by Emperor Jahangir.",
+      "hi": "मिर्जा ग्यास बेग को सम्राट जहांगीर ने 'एत्माद-उद-दौला' की उपाधि प्रदान की थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_16",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "With reference to the Indo-Greek ruler Menander:\n1. He is identified with King Milinda in the Buddhist text Milindapanho.\n2. His capital was Sakala (modern Sialkot).\n3. He embraced Buddhism after philosophical dialogues with monk Nagasena.\nHow many of the above statements are correct?",
+      "hi": "हिंद-यवन शासक मिनांडर के संदर्भ में:\n1. बौद्ध ग्रंथ 'मिलिंदपन्हो' में उनकी पहचान राजा मिलिंद के रूप में की गई है।\n2. उनकी राजधानी साकल (आधुनिक सियालकोट) थी।\n3. भिक्षु नागसेन के साथ दार्शनिक संवाद के बाद उन्होंने बौद्ध धर्म अपनाया।\nऊपर दिए गए कथनों में से कितने सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल एक",
+        "केवल दो",
+        "तीनों",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "All three statements are correct: Menander (Milinda) ruled from Sakala (Sialkot) in the 2nd century BCE and converted to Buddhism following philosophical debates recorded in the Pali text Milindapanho ('Questions of Milinda').",
+      "hi": "तीनों कथन सत्य हैं: मिनांडर की राजधानी साकल थी और भिक्षु नागसेन से संवाद के बाद उन्होंने बौद्ध धर्म स्वीकार किया, जिसका वर्णन 'मिलिंदपन्हो' में मिलता है।"
+    },
+    "whyWrong": {
+      "en": "Since all three statements are historically accurate, 'All three' is the right option.",
+      "hi": "तीनों कथन ऐतिहासिक रूप से सही हैं, अतः 'तीनों' विकल्प सही है।"
+    },
+    "keyTakeaway": {
+      "en": "Milindapanho = Dialogue between Indo-Greek King Menander (Milinda) and Buddhist monk Nagasena.",
+      "hi": "मिलिंदपन्हो = हिंद-यवन शासक मिनांडर और बौद्ध भिक्षु नागसेन के बीच संवाद।"
+    },
+    "didYouKnow": {
+      "en": "Menander was one of the most prominent Indo-Greek rulers whose coins were widely circulated across northwestern India.",
+      "hi": "मिनांडर सबसे प्रसिद्ध हिंद-यवन शासकों में से था जिसके सिक्के उत्तर-पश्चिमी भारत में व्यापक रूप से प्रचलित थे।"
+    }
+  },
+  {
+    "id": "q_1796741744223_17",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following rivers flows into the Arabian Sea?",
+      "hi": "निम्नलिखित में से कौन-सी नदी अरब सागर में गिरती है?"
+    },
+    "options": {
+      "en": [
+        "Mahanadi",
+        "Godavari",
+        "Narmada",
+        "Krishna"
+      ],
+      "hi": [
+        "महानदी",
+        "गोदावरी",
+        "नर्मदा",
+        "कृष्णा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Narmada flows westward through a rift valley between the Vindhya and Satpura ranges and empties into the Gulf of Khambhat (Arabian Sea).",
+      "hi": "नर्मदा नदी विंध्याचल और सतपुड़ा श्रेणियों के बीच भ्रंश घाटी से बहती हुई पश्चिम दिशा में खंभात की खाड़ी (अरब सागर) में गिरती है।"
+    },
+    "whyWrong": {
+      "en": "Mahanadi, Godavari, and Krishna are major east-flowing peninsular rivers that drain into the Bay of Bengal.",
+      "hi": "महानदी, गोदावरी और कृष्णा पूर्व की ओर बहने वाली नदियाँ हैं जो बंगाल की खाड़ी में गिरती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Major west-flowing rivers into the Arabian Sea: Narmada, Tapi, Mahi, Sabarmati, and Luni (inland/Rann of Kutch).",
+      "hi": "अरब सागर में गिरने वाली प्रमुख पश्चिम-वाहिनी नदियाँ: नर्मदा, तापी, माही और साबरमती।"
+    },
+    "didYouKnow": {
+      "en": "Unlike east-flowing rivers like Godavari and Krishna, Narmada and Tapi form estuaries rather than large deltas at their mouths.",
+      "hi": "नर्मदा और तापी डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_18",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following is a quantitative tool of RBI's monetary policy?",
+      "hi": "निम्नलिखित में से कौन-सा RBI की मौद्रिक नीति का मात्रात्मक (Quantitative) उपकरण है?"
+    },
+    "options": {
+      "en": [
+        "Margin requirements",
+        "Moral suasion",
+        "Repo rate",
+        "Credit rationing"
+      ],
+      "hi": [
+        "मार्जिन आवश्यकताएँ",
+        "नैतिक दबाव (Moral suasion)",
+        "रेपो दर (Repo rate)",
+        "साख राशनिंग"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Repo rate (along with Reverse Repo, Bank Rate, CRR, SLR, and Open Market Operations) is a quantitative/general credit control tool that affects the overall volume of credit and liquidity in the economy.",
+      "hi": "रेपो दर (Repo rate) मौद्रिक नीति का मात्रात्मक उपकरण है जो अर्थव्यवस्था में तरलता और साख की कुल मात्रा को प्रभावित करता है।"
+    },
+    "whyWrong": {
+      "en": "Margin requirements, moral suasion, and credit rationing are qualitative (selective) credit control tools.",
+      "hi": "मार्जिन आवश्यकताएँ, नैतिक दबाव और साख राशनिंग गुणात्मक (चयनात्मक) उपकरण हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Quantitative tools = Repo, Reverse Repo, CRR, SLR, OMO; Qualitative tools = Margin requirements, Moral suasion, Credit rationing.",
+      "hi": "मात्रात्मक उपकरण: रेपो, CRR, SLR, OMO; गुणात्मक उपकरण: मार्जिन आवश्यकता, नैतिक दबाव।"
+    },
+    "didYouKnow": {
+      "en": "The Monetary Policy Committee (MPC) in India has 6 members (3 from RBI including the Governor and 3 appointed by the Central Government).",
+      "hi": "भारत की मौद्रिक नीति समिति (MPC) में कुल 6 सदस्य होते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_19",
+    "subject": "Polity",
+    "topic": "Fundamental Rights (Article 21)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following rights has been held by the Supreme Court as an integral part of Article 21?",
+      "hi": "निम्नलिखित में से किस अधिकार को सर्वोच्च न्यायालय ने अनुच्छेद 21 का अभिन्न अंग माना है?"
+    },
+    "options": {
+      "en": [
+        "Right to property",
+        "Right to privacy",
+        "Right to strike",
+        "Right to contest election as a fundamental right"
+      ],
+      "hi": [
+        "संपत्ति का अधिकार",
+        "निजता का अधिकार (Right to privacy)",
+        "हड़ताल का अधिकार",
+        "चुनाव लड़ने का मूल अधिकार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the landmark K.S. Puttaswamy (Retd.) vs. Union of India judgment (2017), a 9-judge bench of the Supreme Court unanimously held that the Right to Privacy is a fundamental right intrinsic to life and personal liberty under Article 21.",
+      "hi": "पुट्टास्वामी वाद (2017) में सर्वोच्च न्यायालय की 9 न्यायाधीशों की पीठ ने निजता के अधिकार (Right to Privacy) को अनुच्छेद 21 के तहत मूल अधिकार माना।"
+    },
+    "whyWrong": {
+      "en": "Right to property is a constitutional/legal right under Article 300A (removed from Part III by the 44th Amendment); right to strike is not a fundamental right.",
+      "hi": "संपत्ति का अधिकार अनुच्छेद 300A के तहत विधिक अधिकार है, और हड़ताल का अधिकार मूल अधिकार नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "Article 21 ('Protection of life and personal liberty') cannot be suspended even during a National Emergency (Article 359).",
+      "hi": "राष्ट्रीय आपातकाल के दौरान भी अनुच्छेद 21 निलंबित नहीं होता।"
+    },
+    "didYouKnow": {
+      "en": "The 9-judge bench ruling in Justice K.S. Puttaswamy vs. Union of India (2017) overruled earlier M.P. Sharma (1954) and Kharak Singh (1962) positions on privacy.",
+      "hi": "2017 के पुट्टास्वामी निर्णय ने निजता पर पूर्व के कुछ निर्णयों को स्पष्ट करते हुए इसे मूल अधिकार स्थापित किया।"
+    }
+  },
+  {
+    "id": "q_1796741744223_20",
+    "subject": "History",
+    "topic": "Modern Indian History (1857 Revolt)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who led the Revolt of 1857 in Bihar?",
+      "hi": "बिहार में 1857 के विद्रोह का नेतृत्व किसने किया था?"
+    },
+    "options": {
+      "en": [
+        "Kunwar Singh",
+        "Nana Saheb",
+        "Tantia Tope",
+        "Birsa Munda"
+      ],
+      "hi": [
+        "कुँवर सिंह",
+        "नाना साहेब",
+        "तात्या टोपे",
+        "बिरसा मुंडा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Babu Kunwar Singh, the zamindar of Jagdishpur (Shahabad/Bhojpur), led the Revolt of 1857 in Bihar despite being around 80 years old.",
+      "hi": "जगदीशपुर (शाहाबाद/भोजपुर) के जमींदार बाबू कुँवर सिंह ने बिहार में 1857 के विद्रोह का नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "Nana Saheb and Tantia Tope were major leaders in Kanpur/Central India; Birsa Munda led the Ulgulan movement later in the 1890s.",
+      "hi": "नाना साहेब व तात्या टोपे कानपुर/मध्य भारत से जुड़े थे, और बिरसा मुंडा का विद्रोह 1890 के दशक में हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "Babu Kunwar Singh (Jagdishpur) fought valiantly at Arrah and Azamgarh in 1857–58.",
+      "hi": "बाबू कुँवर सिंह ने जगदीशपुर, आरा और आज़मगढ़ में ब्रिटिश सेना के विरुद्ध साहसिक संघर्ष किया।"
+    },
+    "didYouKnow": {
+      "en": "Kunwar Singh died in April 1858 shortly after his victory near Jagdishpur.",
+      "hi": "जगदीशपुर के पास विजय के तुरंत बाद अप्रैल 1858 में कुँवर सिंह का निधन हो गया था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_21",
+    "subject": "Science",
+    "topic": "Human Physiology (Digestive System)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Bile juice is produced by which organ in the human body?",
+      "hi": "मानव शरीर में पित्त रस (Bile juice) किस अंग द्वारा उत्पादित होता है?"
+    },
+    "options": {
+      "en": [
+        "Gall bladder",
+        "Liver",
+        "Pancreas",
+        "Stomach"
+      ],
+      "hi": [
+        "पित्ताशय (Gall bladder)",
+        "यकृत (Liver)",
+        "अग्न्याशय (Pancreas)",
+        "आमाशय (Stomach)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bile is synthesized/produced by the Liver (largest gland in the human body) and is stored and concentrated in the Gall bladder.",
+      "hi": "पित्त रस (Bile) का निर्माण यकृत (Liver) में होता है, जबकि पित्ताशय (Gall bladder) में यह संग्रहित होता है।"
+    },
+    "whyWrong": {
+      "en": "Gall bladder stores bile rather than producing it; Pancreas secretes pancreatic juice; Stomach secretes gastric juice with HCl and pepsin.",
+      "hi": "पित्ताशय पित्त को केवल संग्रहित करता है; अग्न्याशय अग्न्याशयी रस और आमाशय जठर रस स्रावित करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Liver produces Bile (contains bile salts, no digestive enzymes) → Gall bladder stores it → Emulsifies fats in small intestine.",
+      "hi": "यकृत पित्त बनाता है (इसमें पाचक एंजाइम नहीं होते) और यह वसा के पायसीकरण (Emulsification) में मदद करता है।"
+    },
+    "didYouKnow": {
+      "en": "The liver is the only internal human organ capable of natural regeneration even when up to ~75% of its tissue is removed.",
+      "hi": "यकृत मानव शरीर का एकमात्र आंतरिक अंग है जिसमें ऊतक क्षति के बाद पुनरुद्भवन (Regeneration) की अद्भुत क्षमता होती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_22",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Black soil (Regur soil) is most suitable for the cultivation of:",
+      "hi": "काली मिट्टी (रेगुर मृदा) किस फसल की खेती के लिए सबसे उपयुक्त होती है?"
+    },
+    "options": {
+      "en": [
+        "Cotton",
+        "Tea",
+        "Jute",
+        "Coffee"
+      ],
+      "hi": [
+        "कपास (Cotton)",
+        "चाय",
+        "जूट",
+        "कॉफी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Black (Regur) soil has high clay content and moisture-retention capacity, making it ideal for cotton cultivation (hence also called 'Black Cotton Soil').",
+      "hi": "काली मिट्टी (रेगुर) में नमी धारण करने की उच्च क्षमता होती है, इसलिए यह कपास की खेती के लिए सर्वाधिक उपयुक्त है।"
+    },
+    "whyWrong": {
+      "en": "Tea and coffee prefer well-drained acidic hill slopes, while jute thrives in alluvial floodplains.",
+      "hi": "चाय व कॉफी पहाड़ी ढालों पर और जूट जलोढ़ बाढ़ के मैदानों में बेहतर होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Regur soil is found mainly in the Deccan Trap region (Maharashtra, MP, Gujarat, Karnataka, Andhra Pradesh).",
+      "hi": "रेगुर मिट्टी मुख्यतः दक्कन ट्रैप क्षेत्र (महाराष्ट्र, मध्य प्रदेश, गुजरात आदि) में पाई जाती है।"
+    },
+    "didYouKnow": {
+      "en": "Black soil develops deep cracks during hot dry weather, which aids 'self-ploughing' and aeration.",
+      "hi": "गर्मियों में सूखने पर काली मिट्टी में गहरी दरारें पड़ जाती हैं, जिससे स्वतः जुताई (Self-ploughing) जैसा प्रभाव होता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_23",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Anti-defection law provisions are contained in which Schedule of the Constitution of India?",
+      "hi": "दल-बदल विरोधी कानून (Anti-defection law) के प्रावधान भारतीय संविधान की किस अनुसूची में दिए गए हैं?"
+    },
+    "options": {
+      "en": [
+        "8th Schedule",
+        "9th Schedule",
+        "10th Schedule",
+        "11th Schedule"
+      ],
+      "hi": [
+        "8वीं अनुसूची",
+        "9वीं अनुसूची",
+        "10वीं अनुसूची",
+        "11वीं अनुसूची"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Tenth Schedule (added by the 52nd Constitutional Amendment Act, 1985) contains provisions regarding disqualification on ground of defection.",
+      "hi": "10वीं अनुसूची (52वें संविधान संशोधन, 1985 द्वारा जोड़ी गई) दल-बदल के आधार पर अयोग्यता से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "8th Schedule deals with recognized languages; 9th Schedule with land/acts protection; 11th Schedule with Panchayati Raj subjects.",
+      "hi": "8वीं अनुसूची भाषाओं से, 9वीं भूमि सुधार/कानूनों से और 11वीं अनुसूची पंचायती राज से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "10th Schedule = Anti-defection law (52nd Amendment, 1985; further amended by 91st Amendment, 2003).",
+      "hi": "10वीं अनुसूची = दल-बदल विरोधी कानून (52वाँ व 91वाँ संविधान संशोधन)।"
+    },
+    "didYouKnow": {
+      "en": "The Speaker or Chairman of the House decides questions of disqualification under the Tenth Schedule.",
+      "hi": "10वीं अनुसूची के तहत अयोग्यता का निर्णय सदन के अध्यक्ष या सभापति द्वारा किया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_24",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the chemical name of 'Washing Soda'?",
+      "hi": "'धोने का सोडा' (Washing Soda) का रासायनिक नाम क्या है?"
+    },
+    "options": {
+      "en": [
+        "Sodium bicarbonate",
+        "Sodium carbonate decahydrate",
+        "Calcium oxychloride",
+        "Sodium hydroxide"
+      ],
+      "hi": [
+        "सोडियम बाइकार्बोनेट",
+        "सोडियम कार्बोनेट डेकाहाइड्रेट",
+        "कैल्शियम ऑक्सीक्लोराइड",
+        "सोडियम हाइड्रॉक्साइड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Washing soda is chemically sodium carbonate decahydrate (Na₂CO₃·10H₂O).",
+      "hi": "धोने का सोडा रासायनिक रूप से सोडियम कार्बोनेट डेकाहाइड्रेट (Na₂CO₃·10H₂O) है।"
+    },
+    "whyWrong": {
+      "en": "Sodium bicarbonate (NaHCO₃) is baking soda; calcium oxychloride (CaOCl₂) is bleaching powder; sodium hydroxide (NaOH) is caustic soda.",
+      "hi": "सोडियम बाइकार्बोनेट बेकिंग सोडा है और कैल्शियम ऑक्सीक्लोराइड ब्लीचिंग पाउडर है।"
+    },
+    "keyTakeaway": {
+      "en": "Washing soda (Na₂CO₃·10H₂O) is used in glass, soap, and paper industries and for removing permanent hardness of water.",
+      "hi": "धोने का सोडा जल की स्थायी कठोरता हटाने तथा काँच, साबुन व कागज उद्योग में प्रयुक्त होता है।"
+    },
+    "didYouKnow": {
+      "en": "Washing soda is manufactured industrially using the Solvay (ammonia-soda) process.",
+      "hi": "धोने के सोडे के निर्माण में सॉल्वे प्रक्रम (Solvay process) का उपयोग किया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_25",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "NABARD was established on the recommendation of which committee?",
+      "hi": "नाबार्ड (NABARD) की स्थापना किस समिति की सिफारिश पर की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Narasimham Committee",
+        "B. Sivaraman Committee",
+        "Kelkar Committee",
+        "Rangarajan Committee"
+      ],
+      "hi": [
+        "नरसिम्हम समिति",
+        "बी. शिवरामन समिति",
+        "केलकर समिति",
+        "रंगराजन समिति"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "NABARD (National Bank for Agriculture and Rural Development) was established on July 12, 1982 on the recommendation of the B. Sivaraman Committee (CRAFICARD).",
+      "hi": "नाबार्ड (NABARD) की स्थापना 12 जुलाई 1982 को बी. शिवरामन समिति की सिफारिश पर की गई थी।"
+    },
+    "whyWrong": {
+      "en": "Narasimham Committee dealt with banking sector reforms; Kelkar Committee with tax reforms; Rangarajan Committee with poverty/economy.",
+      "hi": "नरसिम्हम समिति बैंकिंग सुधारों और केलकर समिति कर सुधारों से जुड़ी थी।"
+    },
+    "keyTakeaway": {
+      "en": "NABARD = Established 12 July 1982 • Apex institution for rural and agricultural credit in India.",
+      "hi": "नाबार्ड (12 जुलाई 1982) भारत में कृषि एवं ग्रामीण वित्त की शीर्ष संस्था है।"
+    },
+    "didYouKnow": {
+      "en": "NABARD's headquarters is located in Mumbai.",
+      "hi": "नाबार्ड का मुख्यालय मुंबई में स्थित है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_26",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who introduced the market control (price regulation) system in Delhi?",
+      "hi": "दिल्ली में बाजार नियंत्रण प्रणाली (मूल्य नियंत्रण व्यवस्था) किसने लागू की थी?"
+    },
+    "options": {
+      "en": [
+        "Balban",
+        "Alauddin Khalji",
+        "Muhammad bin Tughlaq",
+        "Firuz Shah Tughlaq"
+      ],
+      "hi": [
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद बिन तुगलक",
+        "फिरोज शाह तुगलक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Alauddin Khalji introduced strict market regulations and fixed prices of essential commodities in Delhi to maintain a large standing army at reasonable cost.",
+      "hi": "अलाउद्दीन खिलजी ने विशाल सेना के खर्च को संतुलित रखने के लिए दिल्ली में बाजार नियंत्रण व मूल्य निर्धारण प्रणाली लागू की थी।"
+    },
+    "whyWrong": {
+      "en": "Balban emphasized royal prestige and blood-and-iron policy; Muhammad bin Tughlaq is known for token currency and capital transfer; Firuz Shah Tughlaq for canals and welfare works.",
+      "hi": "बलबन लौह एवं रक्त नीति के लिए, मुहम्मद बिन तुगलक सांकेतिक मुद्रा के लिए और फिरोज शाह तुगलक नहरों व लोक निर्माण के लिए जाने जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Alauddin Khalji appointed officers like 'Diwan-i-Riyasat' and 'Shahna-i-Mandi' to enforce market rules.",
+      "hi": "बाजार व्यवस्था की देखरेख के लिए दीवान-ए-रियासत और शहना-ए-मंडी जैसे अधिकारी नियुक्त किए गए थे।"
+    },
+    "didYouKnow": {
+      "en": "Ziauddin Barani's 'Tarikh-i-Firuz Shahi' gives detailed accounts of Alauddin Khalji's market reforms.",
+      "hi": "जियाउद्दीन बरनी की 'तारीख-ए-फिरोजशाही' में अलाउद्दीन खिलजी के बाजार सुधारों का विस्तृत विवरण मिलता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_27",
+    "subject": "Geography",
+    "topic": "Atmosphere & Winds",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which layer of the Earth's atmosphere contains the ozone layer?",
+      "hi": "पृथ्वी के वायुमंडल की किस परत में ओजोन परत पाई जाती है?"
+    },
+    "options": {
+      "en": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "hi": [
+        "क्षोभमंडल (Troposphere)",
+        "समतापमंडल (Stratosphere)",
+        "मध्यमंडल (Mesosphere)",
+        "तापमंडल (Thermosphere)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The ozone layer (ozonosphere) is primarily concentrated in the lower part of the Stratosphere (~15–35 km altitude), absorbing harmful UV radiation from the Sun.",
+      "hi": "ओजोन परत मुख्यतः समतापमंडल (Stratosphere) में पाई जाती है और सूर्य की हानिकारक पराबैंगनी (UV) किरणों से रक्षा करती है।"
+    },
+    "whyWrong": {
+      "en": "Troposphere is the lowest weather layer; Mesosphere lies above stratosphere where meteors burn up; Thermosphere lies above mesosphere.",
+      "hi": "क्षोभमंडल सबसे निचली परत है जहाँ मौसमी घटनाएँ होती हैं; मध्यमंडल में उल्कापिंड जलते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Stratosphere has stable air conditions, making it ideal for commercial jet aircraft flights.",
+      "hi": "समतापमंडल में शांत/स्थिर वायु दशाओं के कारण जेट विमानों के उड़ान भरने के लिए यह उपयुक्त है।"
+    },
+    "didYouKnow": {
+      "en": "Ozone thickness is measured in Dobson Units (DU), and the Montreal Protocol (1987) protects the ozone layer.",
+      "hi": "ओजोन की मोटाई डॉबसन इकाई (DU) में मापी जाती है और मॉन्ट्रियल प्रोटोकॉल (1987) ओजोन संरक्षण से जुड़ा है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_28",
+    "subject": "Science",
+    "topic": "Human Diseases & Immunity",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Tuberculosis (TB) is caused by which type of pathogen?",
+      "hi": "क्षय रोग / तपेदिक (Tuberculosis - TB) किस प्रकार के रोगजनक के कारण होता है?"
+    },
+    "options": {
+      "en": [
+        "Virus",
+        "Bacteria",
+        "Fungus",
+        "Protozoa"
+      ],
+      "hi": [
+        "विषाणु (Virus)",
+        "जीवाणु (Bacteria)",
+        "कवक (Fungus)",
+        "प्रोटोजोआ (Protozoa)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Tuberculosis is a contagious bacterial disease caused by Mycobacterium tuberculosis, most commonly affecting the lungs.",
+      "hi": "क्षय रोग (TB) 'माइकोबैक्टीरियम ट्यूबरकुलोसिस' (Mycobacterium tuberculosis) नामक जीवाणु (Bacteria) से होता है।"
+    },
+    "whyWrong": {
+      "en": "Viruses cause diseases like dengue/influenza; fungi cause ringworm; protozoa cause malaria.",
+      "hi": "विषाणु से डेंगू/इन्फ्लूएंजा, कवक से दाद और प्रोटोजोआ से मलेरिया होता है।"
+    },
+    "keyTakeaway": {
+      "en": "BCG vaccine is used against Tuberculosis; World TB Day is observed on 24 March.",
+      "hi": "क्षय रोग की रोकथाम के लिए BCG टीका दिया जाता है और 24 मार्च को विश्व क्षय रोग दिवस मनाया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "India runs the National Tuberculosis Elimination Programme (NTEP) aimed at ending TB.",
+      "hi": "भारत में क्षय रोग उन्मूलन हेतु राष्ट्रीय क्षय रोग उन्मूलन कार्यक्रम (NTEP) संचालित है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_29",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the minimum age required to become a member of the Lok Sabha?",
+      "hi": "लोकसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी निर्धारित है?"
+    },
+    "options": {
+      "en": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "30 years"
+      ],
+      "hi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under Article 84(b) of the Constitution, the minimum age qualification for membership of the Lok Sabha (and State Legislative Assembly) is 25 years.",
+      "hi": "संविधान के अनुच्छेद 84 के अनुसार लोकसभा (तथा विधानसभा) का सदस्य बनने के लिए न्यूनतम आयु 25 वर्ष है।"
+    },
+    "whyWrong": {
+      "en": "18 years is the voting age; 21 years is the minimum age for Panchayat elections; 30 years is required for Rajya Sabha and State Legislative Council.",
+      "hi": "18 वर्ष मतदान की आयु है, 21 वर्ष पंचायत चुनाव की और 30 वर्ष राज्यसभा व विधान परिषद की न्यूनतम आयु है।"
+    },
+    "keyTakeaway": {
+      "en": "Minimum age: Lok Sabha/Vidhan Sabha = 25 years; Rajya Sabha/Vidhan Parishad = 30 years; Panchayat = 21 years; Vote = 18 years.",
+      "hi": "न्यूनतम आयु: लोकसभा/विधानसभा = 25 वर्ष; राज्यसभा/विधान परिषद = 30 वर्ष; पंचायत = 21 वर्ष।"
+    },
+    "didYouKnow": {
+      "en": "The normal term of the Lok Sabha is 5 years from its first meeting, unless dissolved earlier.",
+      "hi": "लोकसभा का सामान्य कार्यकाल पहली बैठक से 5 वर्ष होता है, जब तक कि पहले भंग न कर दी जाए।"
+    }
+  },
+  {
+    "id": "q_1796741744223_30",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Quit India Movement was launched in which year?",
+      "hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू किया गया था?"
+    },
+    "options": {
+      "en": [
+        "1930",
+        "1940",
+        "1942",
+        "1946"
+      ],
+      "hi": [
+        "1930",
+        "1940",
+        "1942",
+        "1946"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Quit India Movement was launched in August 1942 following the Quit India Resolution passed by the AICC at Gowalia Tank Maidan, Bombay.",
+      "hi": "भारत छोड़ो आंदोलन अगस्त 1942 में बॉम्बे के ग्वालिया टैंक मैदान में पारित प्रस्ताव के बाद शुरू किया गया था।"
+    },
+    "whyWrong": {
+      "en": "1930 marks Civil Disobedience/Dandi March; 1940 marks August Offer/Individual Satyagraha; 1946 marks Cabinet Mission Plan.",
+      "hi": "1930 सविनय अवज्ञा आंदोलन, 1940 अगस्त प्रस्ताव और 1946 कैबिनेट मिशन से जुड़ा है।"
+    },
+    "keyTakeaway": {
+      "en": "Quit India Movement (August 1942) gave the call 'Do or Die' (करो या मरो) by Mahatma Gandhi.",
+      "hi": "भारत छोड़ो आंदोलन (अगस्त 1942) के दौरान गांधीजी ने 'करो या मरो' का नारा दिया था।"
+    },
+    "didYouKnow": {
+      "en": "During the Quit India Movement, parallel governments were formed in places like Ballia, Tamluk, and Satara.",
+      "hi": "भारत छोड़ो आंदोलन के दौरान बलिया, तामलुक और सतारा जैसे स्थानों पर समानांतर सरकारें बनी थीं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_31",
+    "subject": "Geography",
+    "topic": "National Parks & Wildlife",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Valmiki National Park is located in which district of Bihar?",
+      "hi": "वाल्मीकि राष्ट्रीय उद्यान बिहार के किस जिले में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "East Champaran",
+        "West Champaran",
+        "Rohtas",
+        "Banka"
+      ],
+      "hi": [
+        "पूर्वी चंपारण",
+        "पश्चिमी चंपारण",
+        "रोहतास",
+        "बांका"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Valmiki National Park (and Tiger Reserve) is located in West Champaran district of Bihar, bordering Nepal and Uttar Pradesh.",
+      "hi": "वाल्मीकि राष्ट्रीय उद्यान और टाइगर रिजर्व बिहार के पश्चिमी चंपारण जिले में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "Rohtas has Kaimur Wildlife Sanctuary (shared with Kaimur); Banka has Nagi/Nakti bird sanctuaries nearby; East Champaran is adjacent but Valmiki is in West Champaran.",
+      "hi": "वाल्मीकि राष्ट्रीय उद्यान पश्चिमी चंपारण जिले में स्थित है।"
+    },
+    "keyTakeaway": {
+      "en": "Valmiki National Park is the ONLY National Park and the ONLY Tiger Reserve in Bihar.",
+      "hi": "वाल्मीकि राष्ट्रीय उद्यान बिहार का एकमात्र राष्ट्रीय उद्यान और एकमात्र टाइगर रिजर्व है।"
+    },
+    "didYouKnow": {
+      "en": "The Gandak River and its tributaries flow along/through the Valmiki Tiger Reserve landscape.",
+      "hi": "गंडक नदी और इसकी सहायक नदियाँ वाल्मीकि टाइगर रिजर्व क्षेत्र से जुड़ी हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_32",
+    "subject": "Science",
+    "topic": "Physics (SI Units)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the SI unit of electric resistance?",
+      "hi": "विद्युत प्रतिरोध (Electric resistance) का SI मात्रक क्या है?"
+    },
+    "options": {
+      "en": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Coulomb"
+      ],
+      "hi": [
+        "वोल्ट (Volt)",
+        "एम्पीयर (Ampere)",
+        "ओम (Ohm)",
+        "कूलॉम (Coulomb)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The SI unit of electrical resistance is the Ohm (Ω), defined as one volt per ampere (V/A).",
+      "hi": "विद्युत प्रतिरोध का SI मात्रक ओम (Ω) है।"
+    },
+    "whyWrong": {
+      "en": "Volt is the unit of electric potential difference; Ampere of electric current; Coulomb of electric charge.",
+      "hi": "वोल्ट विभवांतर का, एम्पीयर विद्युत धारा का और कूलॉम आवेश का मात्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "Ohm's Law: V = IR, where R is resistance measured in Ohms (Ω).",
+      "hi": "ओम के नियम (V = IR) के अनुसार प्रतिरोध का मात्रक ओम (Ω) होता है।"
+    },
+    "didYouKnow": {
+      "en": "The SI unit of electrical conductance is Siemens (S), equal to reciprocal ohms (Ω⁻¹ or mho).",
+      "hi": "विद्युत चालकता का SI मात्रक सीमेंस (Siemens) होता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_33",
+    "subject": "Current Affairs",
+    "topic": "Sports & Awards",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "How many players are on the field in a standard team of Kho-Kho?",
+      "hi": "खो-खो की एक टीम में मैदान पर कितने खिलाड़ी होते हैं?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "9",
+        "11",
+        "12"
+      ],
+      "hi": [
+        "7",
+        "9",
+        "11",
+        "12"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In a standard Kho-Kho match, a team has 12 players in total, of which 9 players take the field at a time (with 3 substitutes).",
+      "hi": "खो-खो में एक टीम में कुल 12 खिलाड़ी होते हैं, जिनमें से 9 खिलाड़ी मैदान पर खेलते हैं।"
+    },
+    "whyWrong": {
+      "en": "Kabaddi has 7 players on court; Cricket and Hockey have 11 players on field.",
+      "hi": "कबड्डी में 7 और क्रिकेट/हॉकी में 11 खिलाड़ी मैदान पर होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Kho-Kho = 9 players on field (out of 12 in squad) • Traditional Indian tag game.",
+      "hi": "खो-खो के मैदान में 9 खिलाड़ी उतरते हैं (कुल दल 12 खिलाड़ियों का होता है)।"
+    },
+    "didYouKnow": {
+      "en": "Kho-Kho originated in Maharashtra and is played between chasers (sitting/running) and defenders (runners).",
+      "hi": "खो-खो भारत का एक पारंपरिक खेल है जिसकी जड़ें महाराष्ट्र से जुड़ी हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_34",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Second Five-Year Plan (1956–1961) in India was based on which model?",
+      "hi": "भारत में द्वितीय पंचवर्षीय योजना (1956–1961) किस मॉडल पर आधारित थी?"
+    },
+    "options": {
+      "en": [
+        "Harrod–Domar model",
+        "Mahalanobis model",
+        "Gadgil formula",
+        "Rao–Manmohan model"
+      ],
+      "hi": [
+        "हैरोड-डोमर मॉडल",
+        "महालनोबिस मॉडल",
+        "गाडगिल फॉर्मूला",
+        "राव-मनमोहन मॉडल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Second Five-Year Plan (1956–1961) was formulated around the P.C. Mahalanobis model, emphasizing rapid industrialization and heavy/basic industries.",
+      "hi": "द्वितीय पंचवर्षीय योजना (1956–1961) पी.सी. महालनोबिस मॉडल पर आधारित थी, जिसमें तीव्र औद्योगीकरण और भारी उद्योगों पर जोर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "The First Five-Year Plan (1951–1956) was based on the Harrod–Domar model and focused primarily on agriculture.",
+      "hi": "प्रथम पंचवर्षीय योजना (1951–1956) हैरोड-डोमर मॉडल पर आधारित थी और कृषि पर केंद्रित थी।"
+    },
+    "keyTakeaway": {
+      "en": "1st Plan = Harrod–Domar (Agriculture); 2nd Plan = Mahalanobis (Rapid Industrialization: Bhilai, Rourkela, Durgapur steel plants).",
+      "hi": "पहली योजना = हैरोड-डोमर (कृषि); दूसरी योजना = महालनोबिस (तीव्र औद्योगीकरण)।"
+    },
+    "didYouKnow": {
+      "en": "Prof. Prasanta Chandra Mahalanobis founded the Indian Statistical Institute (ISI) in Kolkata in 1931.",
+      "hi": "प्रो. प्रशांत चंद्र महालनोबिस ने 1931 में कोलकाता में भारतीय सांख्यिकी संस्थान (ISI) की स्थापना की थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_35",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Great Bath of the Indus Valley Civilization was discovered at which site?",
+      "hi": "सिंधु घाटी सभ्यता का विशाल स्नानागार (Great Bath) किस स्थल से प्राप्त हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Harappa",
+        "Mohenjo-daro",
+        "Lothal",
+        "Kalibangan"
+      ],
+      "hi": [
+        "हड़प्पा",
+        "मोहनजोदड़ो",
+        "लोथल",
+        "कालीबंगा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Great Bath was unearthed in the Citadel area of Mohenjo-daro (Sindh, Pakistan), excavated by R.D. Banerji in 1922. It was made watertight using baked bricks and gypsum mortar.",
+      "hi": "विशाल स्नानागार मोहनजोदड़ो (सिंध, पाकिस्तान) के दुर्ग क्षेत्र से प्राप्त हुआ था, जिसकी खुदाई 1922 में राखालदास बनर्जी ने की थी।"
+    },
+    "whyWrong": {
+      "en": "Lothal is famous for its dockyard, Kalibangan for ploughed fields and fire altars, and Harappa for the row of six granaries.",
+      "hi": "लोथल गोदीबाड़ा (बंदरगाह) के लिए, कालीबंगा जुते हुए खेत के लिए और हड़प्पा अन्नागारों के लिए प्रसिद्ध है।"
+    },
+    "keyTakeaway": {
+      "en": "Mohenjo-daro = Great Bath, Great Granary, Bronze Dancing Girl, and Pashupati Seal.",
+      "hi": "मोहनजोदड़ो = विशाल स्नानागार, विशाल अन्नागार, कांस्य नर्तकी और पशुपति मुहर।"
+    },
+    "didYouKnow": {
+      "en": "Mohenjo-daro literally translates to 'Mound of the Dead' in Sindhi.",
+      "hi": "सिंधी भाषा में 'मोहनजोदड़ो' का शाब्दिक अर्थ 'मृतकों का टीला' होता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_36",
+    "subject": "Polity",
+    "topic": "Constitutional Bodies (Election Commission)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Article of the Indian Constitution provides for the Election Commission of India?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद भारत के निर्वाचन आयोग का प्रावधान करता है?"
+    },
+    "options": {
+      "en": [
+        "Article 280",
+        "Article 315",
+        "Article 324",
+        "Article 352"
+      ],
+      "hi": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 315",
+        "अनुच्छेद 324",
+        "अनुच्छेद 352"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 324 (Part XV) vests the superintendence, direction, and control of elections to Parliament, State Legislatures, President, and Vice-President in the Election Commission of India.",
+      "hi": "अनुच्छेद 324 (भाग XV) के तहत संसद, राज्य विधानमंडलों, राष्ट्रपति और उप-राष्ट्रपति के चुनावों के संचालन की जिम्मेदारी भारत के निर्वाचन आयोग को दी गई है।"
+    },
+    "whyWrong": {
+      "en": "Article 280 deals with the Finance Commission, Article 315 with Public Service Commissions (UPSC/SPSC), and Article 352 with National Emergency.",
+      "hi": "अनुच्छेद 280 वित्त आयोग, अनुच्छेद 315 लोक सेवा आयोग (UPSC/SPSC) और अनुच्छेद 352 राष्ट्रीय आपातकाल से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "Election Commission of India = Established 25 January 1950 (celebrated as National Voters' Day).",
+      "hi": "भारत के निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई थी (इसी दिन राष्ट्रीय मतदाता दिवस मनाया जाता है)।"
+    },
+    "didYouKnow": {
+      "en": "Panchayat and Municipal elections are NOT conducted by the ECI; they are conducted by the State Election Commission (Articles 243K & 243ZA).",
+      "hi": "पंचायत और नगर निकाय चुनाव भारत का निर्वाचन आयोग नहीं, बल्कि राज्य निर्वाचन आयोग (अनुच्छेद 243K) करवाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_37",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Nathu La Pass is located in which state of India?",
+      "hi": "नाथू ला दर्रा (Nathu La Pass) भारत के किस राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Sikkim",
+        "Arunachal Pradesh"
+      ],
+      "hi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "सिक्किम",
+        "अरुणाचल प्रदेश"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nathu La is a high-altitude mountain pass in the Himalayas located in East Sikkim, connecting Sikkim with China's Tibet Autonomous Region.",
+      "hi": "नाथू ला दर्रा सिक्किम राज्य में स्थित है जो भारत को चीन के तिब्बत स्वायत्त क्षेत्र से जोड़ता है।"
+    },
+    "whyWrong": {
+      "en": "Rohtang/Shipki La are in Himachal Pradesh, Lipulekh/Mana/Niti in Uttarakhand, and Bomdi La/Diphu in Arunachal Pradesh.",
+      "hi": "रोहतांग व शिपकी ला हिमाचल प्रदेश में, लिपुलेख व माना उत्तराखंड में और बोमडिला अरुणाचल प्रदेश में हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Two major passes of Sikkim: Nathu La and Jelep La.",
+      "hi": "सिक्किम के दो प्रमुख दर्रे: नाथू ला और जेलेप ला।"
+    },
+    "didYouKnow": {
+      "en": "Nathu La was closed after the 1962 Sino-Indian War and reopened for border trade in July 2006.",
+      "hi": "1962 के भारत-चीन युद्ध के बाद नाथू ला को बंद कर दिया गया था और इसे जुलाई 2006 में व्यापार के लिए पुनः खोला गया।"
+    }
+  },
+  {
+    "id": "q_1796741744223_38",
+    "subject": "Science",
+    "topic": "Vitamins & Deficiency Diseases",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which vitamin is essential for blood clotting in the human body?",
+      "hi": "मानव शरीर में रक्त का थक्का जमाने (Blood clotting) के लिए कौन-सा विटामिन आवश्यक है?"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "hi": [
+        "विटामिन A",
+        "विटामिन C",
+        "विटामिन D",
+        "विटामिन K"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Vitamin K (Phylloquinone) is essential for synthesizing clotting factors (like prothrombin) in the liver, enabling normal blood coagulation.",
+      "hi": "विटामिन K (फिलोक्विनोन) यकृत में प्रोथ्रॉम्बिन जैसे थक्का जमाने वाले कारकों के संश्लेषण के लिए आवश्यक है।"
+    },
+    "whyWrong": {
+      "en": "Vitamin A prevents night blindness, Vitamin C prevents scurvy, and Vitamin D prevents rickets/osteomalacia.",
+      "hi": "विटामिन A रतौंधी, विटामिन C स्कर्वी और विटामिन D रिकेट्स को रोकता है।"
+    },
+    "keyTakeaway": {
+      "en": "Fat-soluble vitamins: A, D, E, K (stored in liver/adipose tissue). Water-soluble vitamins: B-complex and C.",
+      "hi": "वसा में घुलनशील विटामिन: A, D, E, K; जल में घुलनशील विटामिन: B-कॉम्प्लेक्स और C।"
+    },
+    "didYouKnow": {
+      "en": "Beneficial gut bacteria in the human large intestine naturally synthesize a portion of the body's Vitamin K requirement.",
+      "hi": "मानव की बड़ी आंत में मौजूद लाभकारी बैक्टीरिया शरीर के लिए विटामिन K का कुछ भाग स्वयं संश्लेषित करते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_39",
+    "subject": "History",
+    "topic": "Mauryan Empire",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who was the Greek ambassador sent by Seleucus Nicator to the court of Chandragupta Maurya?",
+      "hi": "सेल्यूकस निकेटर द्वारा चंद्रगुप्त मौर्य के दरबार में भेजा गया यूनानी राजदूत कौन था?"
+    },
+    "options": {
+      "en": [
+        "Deimachus",
+        "Megasthenes",
+        "Fa-Hien",
+        "Hiuen Tsang"
+      ],
+      "hi": [
+        "डाइमेकस",
+        "मेगास्थनीज",
+        "फाह्यान",
+        "ह्वेनसांग"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Megasthenes was sent by Seleucus I Nicator to the Mauryan court at Pataliputra, where he wrote the famous account 'Indica'.",
+      "hi": "मेगास्थनीज को सेल्यूकस निकेटर ने पाटलिपुत्र में चंद्रगुप्त मौर्य के दरबार में भेजा था, जहाँ उसने प्रसिद्ध पुस्तक 'इंडिका' लिखी।"
+    },
+    "whyWrong": {
+      "en": "Deimachus visited Bindusara's court; Fa-Hien visited during Chandragupta II's reign; Hiuen Tsang visited during Harshavardhana's reign.",
+      "hi": "डाइमेकस बिंदुसार के समय, फाह्यान चंद्रगुप्त द्वितीय के समय और ह्वेनसांग हर्षवर्धन के समय भारत आया था।"
+    },
+    "keyTakeaway": {
+      "en": "Megasthenes' 'Indica' describes Mauryan municipal administration of Pataliputra (6 committees of 5 members each).",
+      "hi": "मेगास्थनीज की 'इंडिका' में पाटलिपुत्र के नगर प्रशासन (5-5 सदस्यों की 6 समितियाँ) का विस्तृत वर्णन मिलता है।"
+    },
+    "didYouKnow": {
+      "en": "The original text of 'Indica' is lost; what we know today comes from quotations preserved by later classical writers like Strabo, Arrian, and Diodorus.",
+      "hi": "'इंडिका' का मूल ग्रंथ लुप्त हो चुका है; आज जो जानकारी उपलब्ध है वह स्ट्रेबो और एरियन जैसे बाद के लेखकों के उद्धरणों पर आधारित है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_40",
+    "subject": "Economy",
+    "topic": "Inflation & Price Indices",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "In India, the Wholesale Price Index (WPI) is published by which office?",
+      "hi": "भारत में थोक मूल्य सूचकांक (WPI) किस कार्यालय द्वारा प्रकाशित किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "National Statistical Office (NSO)",
+        "Office of the Economic Adviser (Ministry of Commerce & Industry)",
+        "Reserve Bank of India (RBI)",
+        "Labour Bureau"
+      ],
+      "hi": [
+        "राष्ट्रीय सांख्यिकी कार्यालय (NSO)",
+        "आर्थिक सलाहकार का कार्यालय (वाणिज्य एवं उद्योग मंत्रालय)",
+        "भारतीय रिज़र्व बैंक (RBI)",
+        "श्रम ब्यूरो"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "WPI is compiled and released monthly by the Office of the Economic Adviser, Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry.",
+      "hi": "थोक मूल्य सूचकांक (WPI) वाणिज्य एवं उद्योग मंत्रालय के आर्थिक सलाहकार के कार्यालय द्वारा मासिक रूप से जारी किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "NSO publishes CPI (Combined/Rural/Urban), and the Labour Bureau publishes CPI-IW (Industrial Workers) and CPI-AL/RL.",
+      "hi": "NSO उपभोक्ता मूल्य सूचकांक (CPI-Combined) जारी करता है और श्रम ब्यूरो CPI-IW जारी करता है।"
+    },
+    "keyTakeaway": {
+      "en": "WPI covers ONLY goods (not services), whereas CPI covers both goods and services and is RBI's headline inflation anchor.",
+      "hi": "WPI में केवल वस्तुएँ शामिल हैं (सेवाएँ नहीं), जबकि CPI में वस्तुएँ और सेवाएँ दोनों शामिल हैं।"
+    },
+    "didYouKnow": {
+      "en": "The base year for the current WPI series in India is 2011–12.",
+      "hi": "भारत में वर्तमान WPI श्रृंखला का आधार वर्ष 2011–12 है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_41",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Article of the Indian Constitution directs the State to organize Village Panchayats?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद राज्य को ग्राम पंचायतों के गठन का निर्देश देता है?"
+    },
+    "options": {
+      "en": [
+        "Article 39A",
+        "Article 40",
+        "Article 44",
+        "Article 48A"
+      ],
+      "hi": [
+        "अनुच्छेद 39A",
+        "अनुच्छेद 40",
+        "अनुच्छेद 44",
+        "अनुच्छेद 48A"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Article 40 (a Gandhian Directive Principle under Part IV) directs the State to take steps to organize village panchayats and endow them with powers to function as units of self-government.",
+      "hi": "अनुच्छेद 40 (गांधीवादी नीति निदेशक तत्व) राज्य को ग्राम पंचायतों का गठन करने और उन्हें स्वशासन की इकाई के रूप में शक्तियाँ देने का निर्देश देता है।"
+    },
+    "whyWrong": {
+      "en": "Article 39A is Free Legal Aid, Article 44 is Uniform Civil Code, and Article 48A is Protection of Environment & Wildlife.",
+      "hi": "अनुच्छेद 39A निःशुल्क विधिक सहायता, अनुच्छेद 44 समान नागरिक संहिता और अनुच्छेद 48A पर्यावरण संरक्षण से जुड़ा है।"
+    },
+    "keyTakeaway": {
+      "en": "Article 40 was given concrete constitutional backing through the 73rd Constitutional Amendment Act, 1992.",
+      "hi": "अनुच्छेद 40 को 73वें संविधान संशोधन अधिनियम, 1992 के माध्यम से संवैधानिक दर्जा मिला।"
+    },
+    "didYouKnow": {
+      "en": "Rajasthan (Nagaur district, 2 October 1959) was the first state in independent India to inaugurate the Panchayati Raj system.",
+      "hi": "राजस्थान (नागौर जिला, 2 अक्टूबर 1959) स्वतंत्र भारत में पंचायती राज व्यवस्था लागू करने वाला पहला राज्य था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_42",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which cell organelle is known as the 'Suicidal Bag' of the cell?",
+      "hi": "किस कोशिकांग को कोशिका की 'आत्महत्या की थैली' (Suicidal Bag) कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Ribosome",
+        "Mitochondria",
+        "Lysosome",
+        "Golgi apparatus"
+      ],
+      "hi": [
+        "राइबोसोम",
+        "माइटोकॉन्ड्रिया",
+        "लाइसोसोम",
+        "गॉल्जीकाय"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lysosomes contain powerful hydrolytic (digestive) enzymes; if a cell is damaged, the lysosome may burst and its enzymes digest the cell itself—earning it the name 'suicidal bag'.",
+      "hi": "लाइसोसोम में शक्तिशाली पाचक (जल-अपघटनी) एंजाइम होते हैं; कोशिका क्षतिग्रस्त होने पर ये फटकर अपनी ही कोशिका का पाचन कर देते हैं।"
+    },
+    "whyWrong": {
+      "en": "Mitochondria is the powerhouse of the cell, Ribosome is the protein factory, and Golgi apparatus handles packaging and secretion.",
+      "hi": "माइटोकॉन्ड्रिया कोशिका का ऊर्जा घर है, राइबोसोम प्रोटीन की फैक्ट्री है और गॉल्जीकाय पैकेजिंग का कार्य करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Lysosome = Discovered by Christian de Duve (1955) • Acidic interior (pH ~4.5–5.0) containing hydrolytic enzymes.",
+      "hi": "लाइसोसोम की खोज क्रिश्चियन डी डूवे (1955) ने की थी।"
+    },
+    "didYouKnow": {
+      "en": "Lysosomes are generally absent in mature mammalian Red Blood Cells (RBCs) and prokaryotes.",
+      "hi": "परिपक्व स्तनधारी लाल रक्त कोशिकाओं (RBCs) और प्रोकैरियोट्स में लाइसोसोम अनुपस्थित होते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_43",
+    "subject": "Geography",
+    "topic": "Bihar Rivers",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which river joins the Ganga from the south near Maner (Patna) in Bihar?",
+      "hi": "बिहार में कौन-सी नदी दक्षिण की ओर से मनेर (पटना) के पास गंगा में मिलती है?"
+    },
+    "options": {
+      "en": [
+        "Gandak",
+        "Kosi",
+        "Son",
+        "Mahananda"
+      ],
+      "hi": [
+        "गंडक",
+        "कोसी",
+        "सोन",
+        "महानंदा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Son River originates from Amarkantak Plateau (Madhya Pradesh) and joins the Ganga on its right (southern) bank near Maner in Patna district.",
+      "hi": "सोन नदी अमरकंटक पठार (मध्य प्रदेश) से निकलती है और पटना जिले के मनेर के पास दक्षिण (दाएँ तट) से गंगा में मिलती है।"
+    },
+    "whyWrong": {
+      "en": "Gandak, Kosi, and Mahananda are Himalayan rivers joining the Ganga from the NORTH (left bank).",
+      "hi": "गंडक, कोसी और महानंदा हिमालयी नदियाँ हैं जो उत्तर (बाएँ तट) से गंगा में मिलती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Major South-Bank tributaries of Ganga in Bihar: Karmnasha, Son, Punpun, Phalgu, Kiul, and Ajay.",
+      "hi": "बिहार में गंगा की दक्षिण तट की प्रमुख सहायक नदियाँ: कर्मनाशा, सोन, पुनपुन, फल्गु और किऊल।"
+    },
+    "didYouKnow": {
+      "en": "The Koilwar Bridge (Abdul Bari Bridge) across the Son River in Bhojpur/Patna is one of India's oldest rail-cum-road bridges (opened in 1862).",
+      "hi": "सोन नदी पर बना कोइलवर पुल (अब्दुल बारी पुल) भारत के सबसे पुराने रेल-सह-सड़क पुलों में से एक है (1862)।"
+    }
+  },
+  {
+    "id": "q_1796741744223_44",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Chishti Sufi order in India was established by:",
+      "hi": "भारत में चिश्ती सूफी सिलसिले की स्थापना किसके द्वारा की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Nizamuddin Auliya",
+        "Khwaja Moinuddin Chishti",
+        "Baba Farid",
+        "Shaikh Salim Chishti"
+      ],
+      "hi": [
+        "निज़ामुद्दीन औलिया",
+        "ख्वाजा मोइनुद्दीन चिश्ती",
+        "बाबा फरीद",
+        "शेख सलीम चिश्ती"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Khwaja Moinuddin Chishti ('Gharib Nawaz') arrived in India around 1192 CE and established the Chishti Sufi order with his center at Ajmer (Rajasthan).",
+      "hi": "ख्वाजा मोइनुद्दीन चिश्ती ('गरीब नवाज़') लगभग 1192 ईस्वी में भारत आए और अजमेर को केंद्र बनाकर चिश्ती सिलसिले की स्थापना की।"
+    },
+    "whyWrong": {
+      "en": "Baba Farid, Nizamuddin Auliya, and Shaikh Salim Chishti were later prominent saints of the same Chishti lineage.",
+      "hi": "बाबा फरीद, निज़ामुद्दीन औलिया और शेख सलीम चिश्ती चिश्ती परंपरा के बाद के प्रमुख संत थे।"
+    },
+    "keyTakeaway": {
+      "en": "Chishti lineage: Moinuddin Chishti (Ajmer) → Qutbuddin Bakhtiyar Kaki → Baba Farid → Nizamuddin Auliya (Delhi) → Amir Khusrau.",
+      "hi": "चिश्ती परंपरा: मोइनुद्दीन चिश्ती → बख्तियार काकी → बाबा फरीद → निज़ामुद्दीन औलिया।"
+    },
+    "didYouKnow": {
+      "en": "Nizamuddin Auliya witnessed the reigns of seven Delhi Sultans and famously remarked 'Hunuz Dilli Dur Ast' (Delhi is still far away).",
+      "hi": "निज़ामुद्दीन औलिया ने दिल्ली के सात सुल्तानों का शासन देखा था और 'हुनूज़ दिल्ली दूर अस्त' उन्हीं का प्रसिद्ध कथन है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_45",
+    "subject": "Current Affairs",
+    "topic": "Environment & Climate Governance",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Assertion (A): Corruption is a major threat to climate action.\nReason (R): It acts as a hindrance in reducing emissions and adapting to unavoidable effects of global heating.",
+      "hi": "कथन (A): भ्रष्टाचार जलवायु कार्रवाई के लिए एक बड़ा खतरा है।\nकारण (R): यह उत्सर्जन को कम करने और ग्लोबल वार्मिंग के अपरिहार्य प्रभावों के अनुकूलन में बाधा डालता है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+        "(A) is false; (R) is true",
+        "(A) is true, (R) is false"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) गलत है; (R) सही है",
+        "(A) सही है, (R) गलत है"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Transparency International's Corruption Perceptions Index (CPI) 2024 report explicitly highlighted that corruption is a major threat to climate action because it diverts climate finance, weakens environmental enforcement, and directly hinders both emission reduction and climate adaptation.",
+      "hi": "ट्रांसपेरेंसी इंटरनेशनल की CPI 2024 रिपोर्ट में स्पष्ट किया गया कि भ्रष्टाचार जलवायु निधि के दुरुपयोग और नियमों के कमजोर क्रियान्वयन द्वारा उत्सर्जन कटौती व अनुकूलन दोनों में सीधी बाधा डालता है।"
+    },
+    "whyWrong": {
+      "en": "Both statements are true and (R) directly explains how corruption threatens climate action, ruling out options B, C, and D.",
+      "hi": "दोनों कथन सत्य हैं और (R) स्पष्ट रूप से (A) की व्याख्या करता है।"
+    },
+    "keyTakeaway": {
+      "en": "CPI (Corruption Perceptions Index) is published annually by Transparency International (headquartered in Berlin).",
+      "hi": "भ्रष्टाचार धारणा सूचकांक (CPI) प्रतिवर्ष ट्रांसपेरेंसी इंटरनेशनल (बर्लिन) द्वारा जारी किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Climate finance transparency is a key focus under the UNFCCC Paris Agreement's Enhanced Transparency Framework (ETF).",
+      "hi": "जलवायु वित्त में पारदर्शिता पेरिस समझौते के 'एन्हांस्ड ट्रांसपेरेंसी फ्रेमवर्क' का प्रमुख हिस्सा है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_46",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which allotrope of carbon is a good conductor of electricity?",
+      "hi": "कार्बन का कौन-सा अपरूप विद्युत का सुचालक (good conductor) होता है?"
+    },
+    "options": {
+      "en": [
+        "Diamond",
+        "Graphite",
+        "Fullerene",
+        "Charcoal"
+      ],
+      "hi": [
+        "हीरा",
+        "ग्रेफाइट",
+        "फुलरीन",
+        "चारकोल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In Graphite, each carbon atom is sp² hybridized and bonded to three other carbon atoms, leaving one delocalized free electron per carbon atom that conducts electricity.",
+      "hi": "ग्रेफाइट में प्रत्येक कार्बन परमाणु तीन अन्य कार्बन परमाणुओं से जुड़ा होता है और एक मुक्त इलेक्ट्रॉन बचता है, जो विद्युत चालन में सहायक होता है।"
+    },
+    "whyWrong": {
+      "en": "In Diamond, all four valence electrons of carbon are locked in strong sp³ covalent bonds, leaving no free electrons to conduct electricity.",
+      "hi": "हीरे में कार्बन के चारों संयोजी इलेक्ट्रॉन सहसंयोजक बंधों में बंधे होते हैं, इसलिए वह विद्युत का कुचालक है।"
+    },
+    "keyTakeaway": {
+      "en": "Diamond = sp³ hybridized (3D tetrahedral, hardest, insulator); Graphite = sp² hybridized (2D hexagonal layers, slippery, conductor).",
+      "hi": "हीरा = sp³ (कुचालक, सबसे कठोर); ग्रेफाइट = sp² (सुचालक, स्नेहक)।"
+    },
+    "didYouKnow": {
+      "en": "Graphene is a single one-atom-thick sheet of Graphite and is one of the strongest and most conductive materials ever discovered.",
+      "hi": "ग्राफीन (Graphene) ग्रेफाइट की एक-परमाणु मोटी परत है, जो अब तक खोजे गए सबसे मजबूत और सुचालक पदार्थों में से एक है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_47",
+    "subject": "Polity",
+    "topic": "Fundamental Duties",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Fundamental Duties were incorporated into the Indian Constitution on the recommendation of which committee?",
+      "hi": "भारतीय संविधान में मौलिक कर्तव्यों को किस समिति की सिफारिश पर शामिल किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Sarkaria Commission",
+        "Swaran Singh Committee",
+        "Verma Committee",
+        "Balwant Rai Mehta Committee"
+      ],
+      "hi": [
+        "सरकारिया आयोग",
+        "स्वर्ण सिंह समिति",
+        "वर्मा समिति",
+        "बलवंत राय मेहता समिति"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Based on the Swaran Singh Committee's recommendations, the 42nd Constitutional Amendment Act (1976) added Part IV-A and Article 51A containing 10 Fundamental Duties.",
+      "hi": "सरदार स्वर्ण सिंह समिति की सिफारिश पर 42वें संविधान संशोधन (1976) द्वारा भाग IV-A और अनुच्छेद 51A में 10 मौलिक कर्तव्य जोड़े गए।"
+    },
+    "whyWrong": {
+      "en": "Sarkaria Commission dealt with Centre-State relations; Balwant Rai Mehta with Panchayati Raj; Verma Committee (1999) reviewed legal provisions for implementing Fundamental Duties later.",
+      "hi": "सरकारिया आयोग केंद्र-राज्य संबंधों और बलवंत राय मेहता समिति पंचायती राज से संबंधित थी।"
+    },
+    "keyTakeaway": {
+      "en": "Fundamental Duties (Article 51A) were borrowed from the USSR Constitution; the 11th Duty (education for 6–14 yrs) was added by the 86th Amendment (2002).",
+      "hi": "मौलिक कर्तव्य सोवियत संघ (USSR) से लिए गए हैं; 11वाँ कर्तव्य 86वें संशोधन (2002) द्वारा जोड़ा गया।"
+    },
+    "didYouKnow": {
+      "en": "Fundamental Duties apply ONLY to citizens of India (not to foreigners) and are non-justiciable.",
+      "hi": "मौलिक कर्तव्य केवल भारतीय नागरिकों पर लागू होते हैं (विदेशियों पर नहीं) और ये वाद-योग्य नहीं हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_48",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which coast of India receives maximum rainfall during the retreating (North-East) monsoon in October–December?",
+      "hi": "अक्टूबर–दिसंबर के दौरान लौटते हुए (उत्तर-पूर्वी) मानसून से भारत के किस तट पर सर्वाधिक वर्षा होती है?"
+    },
+    "options": {
+      "en": [
+        "Malabar Coast",
+        "Konkan Coast",
+        "Coromandel Coast",
+        "Kathiawar Coast"
+      ],
+      "hi": [
+        "मालाबार तट",
+        "कोंकण तट",
+        "कोरोमंडल तट",
+        "काठियावाड़ तट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "During October–December, the North-East trade winds pick up moisture over the Bay of Bengal and bring heavy winter rainfall to the Coromandel Coast (Tamil Nadu and southern Andhra Pradesh).",
+      "hi": "अक्टूबर–दिसंबर में उत्तर-पूर्वी मानसूनी पवनें बंगाल की खाड़ी से नमी ग्रहण कर कोरोमंडल तट (तमिलनाडु) पर भारी शीतकालीन वर्षा करती हैं।"
+    },
+    "whyWrong": {
+      "en": "Malabar, Konkan, and Kathiawar coasts lie on the western side and receive their primary rainfall from the South-West monsoon (June–September).",
+      "hi": "मालाबार, कोंकण और काठियावाड़ पश्चिमी तट हैं जहाँ मुख्यतः दक्षिण-पश्चिम मानसून से वर्षा होती है।"
+    },
+    "keyTakeaway": {
+      "en": "South-West Monsoon hits Kerala (Malabar Coast) first around June 1; North-East Monsoon brings rain to Tamil Nadu (Coromandel Coast).",
+      "hi": "दक्षिण-पश्चिम मानसून सबसे पहले मालाबार तट (केरल) और लौटता मानसून कोरोमंडल तट (तमिलनाडु) पर वर्षा करता है।"
+    },
+    "didYouKnow": {
+      "en": "Tamil Nadu receives nearly 48% of its annual rainfall during the North-East monsoon season.",
+      "hi": "तमिलनाडु अपनी वार्षिक वर्षा का लगभग 48% भाग उत्तर-पूर्वी मानसून से प्राप्त करता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_49",
+    "subject": "History",
+    "topic": "Modern India (Socio-Religious Reforms)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who founded the 'Satyashodhak Samaj' in 1873?",
+      "hi": "1873 में 'सत्यशोधक समाज' की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Swami Dayananda Saraswati",
+        "Jyotirao Phule",
+        "Raja Ram Mohan Roy",
+        "Ishwar Chandra Vidyasagar"
+      ],
+      "hi": [
+        "स्वामी दयानंद सरस्वती",
+        "ज्योतिराव फुले",
+        "राजा राम मोहन राय",
+        "ईश्वर चंद्र विद्यासागर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mahatma Jyotirao (Jyotiba) Phule founded the Satyashodhak Samaj (Truth-Seekers' Society) on 24 September 1873 in Pune to fight caste oppression and promote education for lower castes and women.",
+      "hi": "महात्मा ज्योतिराव फुले ने 24 सितंबर 1873 को पुणे में जातिगत भेदभाव के विरुद्ध और शिक्षा के प्रसार हेतु 'सत्यशोधक समाज' की स्थापना की।"
+    },
+    "whyWrong": {
+      "en": "Dayananda Saraswati founded Arya Samaj (1875); Raja Ram Mohan Roy founded Brahmo Samaj (1828); Vidyasagar championed Widow Remarriage Act (1856).",
+      "hi": "दयानंद सरस्वती ने आर्य समाज (1875) और राजा राम मोहन राय ने ब्रह्म समाज (1828) की स्थापना की थी।"
+    },
+    "keyTakeaway": {
+      "en": "Jyotirao Phule authored 'Gulamgiri' (1873) and along with Savitribai Phule opened India's first girls' school in Pune (1848).",
+      "hi": "ज्योतिराव फुले ने 'गुलामगिरी' (1873) पुस्तक लिखी और सावित्रीबाई फुले के साथ 1848 में पुणे में पहला बालिका विद्यालय खोला।"
+    },
+    "didYouKnow": {
+      "en": "The title 'Mahatma' was conferred on Jyotirao Phule in 1888 by social reformer Vithalrao Krishnaji Vandekar.",
+      "hi": "ज्योतिराव फुले को 1888 में समाज सुधारक विठ्ठलराव कृष्णजी वंडेकर ने 'महात्मा' की उपाधि दी थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_50",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Primary Deficit is equal to:",
+      "hi": "प्राथमिक घाटा (Primary Deficit) किसके बराबर होता है?"
+    },
+    "options": {
+      "en": [
+        "Revenue Deficit − Interest Payments",
+        "Fiscal Deficit − Interest Payments",
+        "Fiscal Deficit + Interest Payments",
+        "Budget Deficit − Capital Expenditure"
+      ],
+      "hi": [
+        "राजस्व घाटा − ब्याज भुगतान",
+        "राजकोषीय घाटा − ब्याज भुगतान",
+        "राजकोषीय घाटा + ब्याज भुगतान",
+        "बजट घाटा − पूंजीगत व्यय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Primary Deficit = Fiscal Deficit − Interest Payments on previous borrowings. It shows how much the government needs to borrow to meet current expenses excluding past debt interest.",
+      "hi": "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान। यह दर्शाता है कि पिछले ऋणों के ब्याज को छोड़कर वर्तमान खर्चों के लिए सरकार को कितना उधार लेना पड़ रहा है।"
+    },
+    "whyWrong": {
+      "en": "Revenue Deficit excludes capital transactions, while adding interest payments would double-count debt servicing.",
+      "hi": "प्राथमिक घाटे की गणना हमेशा राजकोषीय घाटे में से ब्याज भुगतान घटाकर की जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "If Primary Deficit is ZERO, it means the government is borrowing ONLY to pay interest on past loans.",
+      "hi": "यदि प्राथमिक घाटा शून्य हो, तो इसका अर्थ है कि सरकार केवल पुराने ऋणों का ब्याज चुकाने के लिए उधार ले रही है।"
+    },
+    "didYouKnow": {
+      "en": "Fiscal Deficit represents the total borrowing requirement of the government in a financial year.",
+      "hi": "राजकोषीय घाटा किसी वित्तीय वर्ष में सरकार की कुल उधार आवश्यकता को दर्शाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_51",
+    "subject": "Science",
+    "topic": "Human Blood & Circulation",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which blood group is known as the 'Universal Donor' for Red Blood Cells?",
+      "hi": "लाल रक्त कोशिकाओं (RBC) के लिए किस रक्त समूह को 'सर्वदाता' (Universal Donor) कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "AB+",
+        "AB−",
+        "O+",
+        "O−"
+      ],
+      "hi": [
+        "AB+",
+        "AB−",
+        "O+",
+        "O−"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Blood group O negative (O−) lacks A, B, and Rh(D) antigens on the surface of its red blood cells, so it does not trigger immune agglutination in recipients of any ABO/Rh group.",
+      "hi": "O नेगेटिव (O−) रक्त समूह की RBC सतह पर A, B और Rh कोई भी एंटीजन नहीं होता, इसलिए यह किसी भी रक्त समूह के व्यक्ति को दिया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "O+ has the Rh antigen (cannot be given safely to Rh− patients); AB+ is the Universal Recipient (not donor).",
+      "hi": "O+ में Rh एंटीजन होता है; AB+ 'सर्वग्राही' (Universal Recipient) होता है, सर्वदाता नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Universal RBC Donor = O− ; Universal RBC Recipient = AB+ ; Blood groups discovered by Karl Landsteiner (1900).",
+      "hi": "सर्वदाता = O− ; सर्वग्राही = AB+ ; रक्त समूह की खोज कार्ल लैंडस्टीनर ने की थी।"
+    },
+    "didYouKnow": {
+      "en": "For blood plasma transfusions, the rule reverses: AB plasma is the universal plasma donor because it contains no anti-A or anti-B antibodies.",
+      "hi": "प्लाज्मा दान के मामले में AB समूह सर्वदाता होता है क्योंकि इसमें कोई एंटीबॉडी नहीं होती।"
+    }
+  },
+  {
+    "id": "q_1796741744223_52",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who composed the 'Prayag Prashasti' (Allahabad Pillar Inscription) praising Samudragupta?",
+      "hi": "समुद्रगुप्त की प्रशंसा में 'प्रयाग प्रशस्ति' (इलाहाबाद स्तंभ लेख) की रचना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Kalidasa",
+        "Harishena",
+        "Banabhatta",
+        "Ravikirti"
+      ],
+      "hi": [
+        "कालिदास",
+        "हरिषेण",
+        "बाणभट्ट",
+        "रविकीर्ति"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Harishena, the court poet and minister (Sandhivigrahika) of Samudragupta, composed the Prayag Prashasti in classical Sanskrit (Champu style) inscribed on an Ashokan pillar.",
+      "hi": "समुद्रगुप्त के दरबारी कवि और संधिविग्रहिक हरिषेण ने संस्कृत में प्रयाग प्रशस्ति की रचना की थी।"
+    },
+    "whyWrong": {
+      "en": "Banabhatta wrote Harshacharita (for Harshavardhana); Ravikirti composed the Aihole Inscription (for Pulakeshin II); Kalidasa was in Chandragupta II's court.",
+      "hi": "बाणभट्ट ने हर्षचरित, रविकीर्ति ने ऐहोल अभिलेख (पुलकेशिन द्वितीय) और कालिदास चंद्रगुप्त द्वितीय के दरबार में थे।"
+    },
+    "keyTakeaway": {
+      "en": "Historian V.A. Smith called Samudragupta the 'Napoleon of India' based on the conquests recorded in Prayag Prashasti.",
+      "hi": "इतिहासकार वी.ए. स्मिथ ने समुद्रगुप्त को 'भारत का नेपोलियन' कहा था।"
+    },
+    "didYouKnow": {
+      "en": "The Allahabad Pillar carries inscriptions from three different eras: Emperor Ashoka, Samudragupta, and Mughal Emperor Jahangir.",
+      "hi": "इलाहाबाद स्तंभ पर तीन अलग-अलग शासकों—अशोक, समुद्रगुप्त और जहांगीर—के अभिलेख उत्कीर्ण हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_53",
+    "subject": "Current Affairs",
+    "topic": "International Organizations & UNGA",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following statements are true in the context of the UNGA resolution calling for a peaceful resolution of the Ukraine war (February 2025)?\nI. The meeting was held on completion of three years of Russian invasion of Ukraine in Chicago, USA.\nII. The resolution received 65 abstentions, 60 votes in favor and 36 votes against.\nIII. The US brought forward a rival resolution titled 'The Path To Peace'.",
+      "hi": "यूक्रेन युद्ध के शांतिपूर्ण समाधान हेतु UNGA प्रस्ताव (फरवरी 2025) के संदर्भ में कौन-सा/से कथन सत्य है/हैं?\nI. यह बैठक यूक्रेन पर रूसी आक्रमण के तीन वर्ष पूरे होने पर शिकागो (USA) में आयोजित हुई थी।\nII. प्रस्ताव के पक्ष में 60 मत, विपक्ष में 36 मत और 65 अनुपस्थित रहे।\nIII. अमेरिका ने 'द पाथ टू पीस' (The Path To Peace) शीर्षक से एक प्रतिद्वंद्वी प्रस्ताव प्रस्तुत किया।"
+    },
+    "options": {
+      "en": [
+        "All of the above",
+        "Only I and III",
+        "Only II",
+        "Only III"
+      ],
+      "hi": [
+        "उपरोक्त सभी",
+        "केवल I और III",
+        "केवल II",
+        "केवल III"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Only Statement III is correct: on 24 February 2025, the US introduced a competing/rival draft resolution titled 'The Path to Peace' alongside the Ukraine-backed European resolution.",
+      "hi": "केवल कथन III सही है: 24 फरवरी 2025 को अमेरिका ने यूक्रेन समर्थित प्रस्ताव के समानांतर 'The Path to Peace' नामक वैकल्पिक प्रस्ताव प्रस्तुत किया था।"
+    },
+    "whyWrong": {
+      "en": "Statement I is false because UNGA meets at UN Headquarters in New York (not Chicago). Statement II is false because the Ukraine-backed resolution passed with 93 votes in favor, 18 against, and 65 abstentions (not 60 in favor and 36 against).",
+      "hi": "कथन I गलत है क्योंकि UNGA की बैठक न्यूयॉर्क में हुई थी (शिकागो में नहीं)। कथन II गलत है क्योंकि मुख्य प्रस्ताव 93 पक्ष और 18 विपक्ष मतों से पारित हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "UN General Assembly (UNGA) Headquarters = New York; comprises 193 member states, each with one vote.",
+      "hi": "संयुक्त राष्ट्र महासभा (UNGA) का मुख्यालय न्यूयॉर्क में है और इसमें 193 सदस्य देश शामिल हैं।"
+    },
+    "didYouKnow": {
+      "en": "India abstained from voting on the February 2025 UNGA resolutions on Ukraine, maintaining its consistent call for dialogue and diplomacy.",
+      "hi": "भारत ने फरवरी 2025 के यूक्रेन संबंधी UNGA प्रस्तावों पर मतदान से दूरी (Abstain) बनाए रखी और संवाद व कूटनीति पर जोर दिया।"
+    }
+  },
+  {
+    "id": "q_1796741744223_54",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Jaduguda mines in Jharkhand are famous for which mineral?",
+      "hi": "झारखंड में स्थित जादूगोड़ा की खानें किस खनिज के लिए प्रसिद्ध हैं?"
+    },
+    "options": {
+      "en": [
+        "Iron ore",
+        "Copper",
+        "Uranium",
+        "Mica"
+      ],
+      "hi": [
+        "लौह अयस्क",
+        "तांबा",
+        "यूरेनियम",
+        "अभ्रक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Jaduguda (East Singhbhum district, Jharkhand) is India's first and most famous Uranium mine, operated by Uranium Corporation of India Limited (UCIL) since 1967.",
+      "hi": "जादूगोड़ा (पूर्वी सिंहभूम, झारखंड) भारत की पहली और सबसे प्रसिद्ध यूरेनियम खान है, जिसका संचालन UCIL द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Noamundi/Bailadila are famous for iron ore, Khetri/Malanjkhand for copper, and Koderma for mica.",
+      "hi": "नोआमुंडी लौह अयस्क, खेतड़ी तांबा और कोडरमा अभ्रक के लिए प्रसिद्ध है।"
+    },
+    "keyTakeaway": {
+      "en": "Major Uranium sites in India: Jaduguda (Jharkhand), Tummalapalle (Andhra Pradesh), and Domiasiat (Meghalaya).",
+      "hi": "भारत के प्रमुख यूरेनियम क्षेत्र: जादूगोड़ा (झारखंड) और तुम्मापल्ले (आंध्र प्रदेश)।"
+    },
+    "didYouKnow": {
+      "en": "Tummalapalle in Andhra Pradesh holds one of the largest uranium reserves in India.",
+      "hi": "आंध्र प्रदेश के तुम्मापल्ले में भारत के सबसे बड़े यूरेनियम भंडारों में से एक पाया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_55",
+    "subject": "Economy",
+    "topic": "GST & Taxation",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Match the goods and services with the GST rates:\na. Dishwasher | b. Commercial yoga services | c. Premium on health insurance | d. SUV of engine capacity above 1500 cc\n1. 40% | 2. 18% | 3. 5% | 4. Zero",
+      "hi": "वस्तुओं और सेवाओं का जीएसटी (GST) दरों से मिलान करें:\na. डिशवॉशर | b. व्यावसायिक योग सेवाएँ | c. स्वास्थ्य बीमा प्रीमियम | d. 1500 cc से अधिक इंजन क्षमता वाली SUV\n1. 40% | 2. 18% | 3. 5% | 4. शून्य (Zero)"
+    },
+    "options": {
+      "en": [
+        "a-2, b-4, c-1, d-3",
+        "a-1, b-3, c-4, d-2",
+        "a-2, b-3, c-4, d-1",
+        "a-3, b-2, c-4, d-1"
+      ],
+      "hi": [
+        "a-2, b-4, c-1, d-3",
+        "a-1, b-3, c-4, d-2",
+        "a-2, b-3, c-4, d-1",
+        "a-3, b-2, c-4, d-1"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the simplified GST rate rationalization (September 2025): Dishwasher = 18% (a-2); Commercial yoga services = 5% (b-3); Health insurance premium = Exempt/Zero (c-4); Luxury/large SUVs above 1500 cc = 40% slab (d-1).",
+      "hi": "सितंबर 2025 के सरलीकृत जीएसटी सुधार के अनुसार सही मिलान है: डिशवॉशर (18%), व्यावसायिक योग सेवाएँ (5%), स्वास्थ्य बीमा प्रीमियम (शून्य), और 1500 cc से ऊपर की SUV (40%)।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D mismatch the zero-rated health insurance premium or the 40% luxury SUV slab.",
+      "hi": "विकल्प A, B और D में स्वास्थ्य बीमा (शून्य) या लग्जरी SUV (40%) का मिलान गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "GST 2025 rationalization moved essential items and health/life insurance toward lower/zero slabs while placing sin/luxury goods in the 40% bracket.",
+      "hi": "2025 के GST सुधारों में स्वास्थ्य बीमा को कर-मुक्त (0%) और लग्जरी/बड़ी SUV को 40% स्लैब में रखा गया।"
+    },
+    "didYouKnow": {
+      "en": "GST is a destination-based indirect tax that subsumed central excise, service tax, VAT, and octroi.",
+      "hi": "GST एक गंतव्य-आधारित अप्रत्यक्ष कर (Destination-based indirect tax) है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_56",
+    "subject": "Science",
+    "topic": "Physics (Sound Waves)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Sound waves travel fastest in which of the following media?",
+      "hi": "ध्वनि तरंगें निम्नलिखित में से किस माध्यम में सबसे तेज़ चलती हैं?"
+    },
+    "options": {
+      "en": [
+        "Vacuum",
+        "Air",
+        "Water",
+        "Steel"
+      ],
+      "hi": [
+        "निर्वात (Vacuum)",
+        "वायु (Air)",
+        "जल (Water)",
+        "इस्पात (Steel)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Sound is a mechanical longitudinal wave whose speed increases with the elasticity (bulk/Young's modulus) of the medium. Hence speed order is: Solids (Steel ~5960 m/s) > Liquids (Water ~1480 m/s) > Gases (Air ~343 m/s).",
+      "hi": "ध्वनि एक यांत्रिक अनुदैर्ध्य तरंग है जिसकी गति ठोस माध्यम (इस्पात ~5960 मी/से) में सर्वाधिक, फिर द्रव और सबसे कम गैस में होती है।"
+    },
+    "whyWrong": {
+      "en": "Sound CANNOT travel at all through a vacuum because it requires a material medium.",
+      "hi": "ध्वनि निर्वात (Vacuum) में बिल्कुल भी गमन नहीं कर सकती क्योंकि इसके लिए भौतिक माध्यम आवश्यक है।"
+    },
+    "keyTakeaway": {
+      "en": "Speed of sound: Solids > Liquids > Gases; Speed of light is the opposite (fastest in Vacuum).",
+      "hi": "ध्वनि की चाल: ठोस > द्रव > गैस; जबकि प्रकाश की चाल निर्वात में सर्वाधिक होती है।"
+    },
+    "didYouKnow": {
+      "en": "The audible frequency range for a healthy human ear is 20 Hz to 20,000 Hz (20 kHz).",
+      "hi": "मनुष्य के कानों की श्रव्य आवृत्ति सीमा 20 Hz से 20,000 Hz के बीच होती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_57",
+    "subject": "Polity",
+    "topic": "President of India (Ordinance Power)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Under which Article can the President of India promulgate an Ordinance?",
+      "hi": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति अध्यादेश (Ordinance) जारी कर सकते हैं?"
+    },
+    "options": {
+      "en": [
+        "Article 110",
+        "Article 123",
+        "Article 143",
+        "Article 213"
+      ],
+      "hi": [
+        "अनुच्छेद 110",
+        "अनुच्छेद 123",
+        "अनुच्छेद 143",
+        "अनुच्छेद 213"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Article 123 empowers the President to promulgate ordinances when either or both Houses of Parliament are not in session and immediate legislative action is necessary.",
+      "hi": "अनुच्छेद 123 राष्ट्रपति को तब अध्यादेश जारी करने की शक्ति देता है जब संसद के दोनों या किसी एक सदन का सत्र न चल रहा हो।"
+    },
+    "whyWrong": {
+      "en": "Article 213 gives ordinance-making power to the Governor (not President); Article 110 defines Money Bill; Article 143 is Supreme Court's advisory jurisdiction.",
+      "hi": "अनुच्छेद 213 राज्यपाल की अध्यादेश शक्ति से, अनुच्छेद 110 धन विधेयक से और अनुच्छेद 143 सर्वोच्च न्यायालय के परामर्श क्षेत्राधिकार से जुड़ा है।"
+    },
+    "keyTakeaway": {
+      "en": "President's Ordinance = Article 123; Governor's Ordinance = Article 213 (just swap the first two digits: 123 ↔ 213).",
+      "hi": "राष्ट्रपति का अध्यादेश = अनुच्छेद 123; राज्यपाल का अध्यादेश = अनुच्छेद 213।"
+    },
+    "didYouKnow": {
+      "en": "An ordinance must be approved by Parliament within 6 weeks of its reassembly, giving it a maximum possible life of 6 months and 6 weeks without approval.",
+      "hi": "संसद के पुनः समवेत होने के 6 सप्ताह के भीतर अध्यादेश का अनुमोदन आवश्यक है (अधिकतम अवधि: 6 माह 6 सप्ताह)।"
+    }
+  },
+  {
+    "id": "q_1796741744223_58",
+    "subject": "History",
+    "topic": "Modern India (Bengal Partition)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Partition of Bengal (1905) was annulled in 1911 during the viceroyalty of:",
+      "hi": "बंगाल विभाजन (1905) को 1911 में किस वायसराय के कार्यकाल में रद्द किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Lord Curzon",
+        "Lord Minto II",
+        "Lord Hardinge II",
+        "Lord Chelmsford"
+      ],
+      "hi": [
+        "लॉर्ड कर्जन",
+        "लॉर्ड मिंटो द्वितीय",
+        "लॉर्ड हार्डिंग द्वितीय",
+        "लॉर्ड चेम्सफोर्ड"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Partition of Bengal was annulled at the Delhi Durbar in December 1911 by King George V during the viceroyalty of Lord Hardinge II, who also oversaw the shift of the capital from Calcutta to Delhi.",
+      "hi": "दिसंबर 1911 के दिल्ली दरबार में लॉर्ड हार्डिंग द्वितीय के कार्यकाल में बंगाल विभाजन रद्द किया गया और राजधानी कलकत्ता से दिल्ली स्थानांतरित की गई।"
+    },
+    "whyWrong": {
+      "en": "Lord Curzon partitioned Bengal in 1905; Lord Minto II was associated with the 1909 Morley-Minto Reforms; Lord Chelmsford with the 1919 Act.",
+      "hi": "लॉर्ड कर्जन ने 1905 में बंगाल का विभाजन किया था, लॉर्ड मिंटो द्वितीय 1909 के सुधारों से और लॉर्ड चेम्सफोर्ड 1919 के अधिनियम से जुड़े थे।"
+    },
+    "keyTakeaway": {
+      "en": "1905 Partition = Lord Curzon; 1911 Annulment + Bihar & Orissa separated from Bengal = Lord Hardinge II.",
+      "hi": "1905 विभाजन = लॉर्ड कर्जन; 1911 रद्द करना व बिहार का अलग प्रांत बनना = लॉर्ड हार्डिंग द्वितीय।"
+    },
+    "didYouKnow": {
+      "en": "Bihar and Orissa was formally carved out as a separate province from Bengal on 22 March 1912—celebrated every year as 'Bihar Diwas'.",
+      "hi": "22 मार्च 1912 को बिहार एवं उड़ीसा बंगाल से अलग प्रांत बना—इसी दिन प्रतिवर्ष 'बिहार दिवस' मनाया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_59",
+    "subject": "Geography",
+    "topic": "World Geography (Straits)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Strait of Gibraltar connects the Atlantic Ocean to which sea?",
+      "hi": "जिब्राल्टर जलसंधि (Strait of Gibraltar) अटलांटिक महासागर को किस सागर से जोड़ती है?"
+    },
+    "options": {
+      "en": [
+        "Red Sea",
+        "Black Sea",
+        "Mediterranean Sea",
+        "Caspian Sea"
+      ],
+      "hi": [
+        "लाल सागर",
+        "काला सागर",
+        "भूमध्य सागर",
+        "कैस्पियन सागर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Strait of Gibraltar is a narrow waterway separating Spain (Europe) and Morocco (Africa) that connects the Atlantic Ocean to the Mediterranean Sea.",
+      "hi": "जिब्राल्टर जलसंधि स्पेन (यूरोप) और मोरक्को (अफ्रीका) को अलग करती है तथा अटलांटिक महासागर को भूमध्य सागर से जोड़ती है।"
+    },
+    "whyWrong": {
+      "en": "Bab-el-Mandeb connects the Red Sea to the Gulf of Aden; Bosphorus connects the Black Sea to the Sea of Marmara.",
+      "hi": "बाब-अल-मंडेब लाल सागर को अदन की खाड़ी से और बॉस्फोरस जलसंधि काला सागर को मरमरा सागर से जोड़ती है।"
+    },
+    "keyTakeaway": {
+      "en": "Strait of Gibraltar = 'Key to the Mediterranean' (separates Europe & Africa).",
+      "hi": "जिब्राल्टर जलसंधि को 'भूमध्य सागर की कुंजी' कहा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "At its narrowest point, Europe and Africa are separated by only about 14 kilometres across the Strait of Gibraltar.",
+      "hi": "अपने सबसे संकरे बिंदु पर जिब्राल्टर जलसंधि की चौड़ाई मात्र लगभग 14 किलोमीटर है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_60",
+    "subject": "Current Affairs",
+    "topic": "International Appointments",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following Indian-Americans is/are part of the Trump 2.0 Administration/Cabinet?\nI. Kashyap 'Kash' Patel\nII. Harmeet Dhillon\nIII. Dr. Jay Bhattacharya",
+      "hi": "निम्नलिखित में से कौन-से भारतीय-अमेरिकी ट्रम्प 2.0 प्रशासन/कैबिनेट का हिस्सा हैं?\nI. कश्यप 'काश' पटेल\nII. हरमीत ढिल्लों\nIII. डॉ. जय भट्टाचार्य"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "Only I and III",
+        "All of the above",
+        "Only II and III"
+      ],
+      "hi": [
+        "केवल I",
+        "केवल I और III",
+        "उपरोक्त सभी",
+        "केवल II और III"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "All three Indian-Americans were appointed to senior roles in the Trump 2.0 administration: Kash Patel as FBI Director, Harmeet Dhillon as Assistant Attorney General for Civil Rights, and Dr. Jay Bhattacharya as Director of the National Institutes of Health (NIH).",
+      "hi": "तीनों भारतीय-अमेरिकियों को ट्रम्प 2.0 प्रशासन में प्रमुख पदों पर नियुक्त किया गया: काश पटेल (FBI निदेशक), हरमीत ढिल्लों (सहायक अटॉर्नी जनरल, नागरिक अधिकार), और डॉ. जय भट्टाचार्य (NIH निदेशक)।"
+    },
+    "whyWrong": {
+      "en": "Because all three figures hold confirmed high-level appointments in the administration, partial options (A, B, D) are incomplete.",
+      "hi": "तीनों की नियुक्तियाँ ट्रम्प 2.0 प्रशासन में हुई हैं, इसलिए आंशिक विकल्प (A, B, D) अधूरे हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Trump 2.0 Indian-American appointees: Kash Patel (FBI), Dr. Jay Bhattacharya (NIH), Harmeet Dhillon (DOJ Civil Rights), Sriram Krishnan (AI Policy).",
+      "hi": "ट्रम्प 2.0 में प्रमुख भारतीय-अमेरिकी: काश पटेल (FBI), डॉ. जय भट्टाचार्य (NIH), हरमीत ढिल्लों (DOJ), श्रीराम कृष्णन (AI नीति)।"
+    },
+    "didYouKnow": {
+      "en": "Kash Patel became the first Indian-American in history to serve as the Director of the Federal Bureau of Investigation (FBI).",
+      "hi": "काश पटेल फेडरल ब्यूरो ऑफ इन्वेस्टिगेशन (FBI) के निदेशक बनने वाले इतिहास के पहले भारतीय-अमेरिकी हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_61",
+    "subject": "History",
+    "topic": "Mughal Administration",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The 'Mansabdari System' in the Mughal Empire was introduced by:",
+      "hi": "मुगल साम्राज्य में 'मनसबदारी प्रणाली' किसके द्वारा शुरू की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Babur",
+        "Humayun",
+        "Akbar",
+        "Aurangzeb"
+      ],
+      "hi": [
+        "बाबर",
+        "हुमायूँ",
+        "अकबर",
+        "औरंगज़ेब"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Emperor Akbar introduced the Mansabdari system around 1571–1575 as a unified civil-military ranking system where every officer held a 'Mansab' (rank) defined by Zat (personal rank/salary) and Sawar (cavalrymen to maintain).",
+      "hi": "सम्राट अकबर ने लगभग 1571–1575 में मनसबदारी प्रणाली शुरू की, जिसमें प्रत्येक अधिकारी को 'ज़ात' (व्यक्तिगत पद/वेतन) और 'सवार' (घुड़सवारों की संख्या) के आधार पर रैंक दी जाती थी।"
+    },
+    "whyWrong": {
+      "en": "Babur and Humayun did not institutionalize this ranking system; Jahangir later added 'Du-Aspa Sih-Aspa' and Shah Jahan introduced the 'Month-Scale' modifications to Akbar's system.",
+      "hi": "बाबर और हुमायूँ ने यह प्रणाली नहीं चलाई; जहांगीर और शाहजहाँ ने बाद में अकबर की प्रणाली में केवल संशोधन किए।"
+    },
+    "keyTakeaway": {
+      "en": "Mansabdari = Akbar • Dual rank: Zat (personal status & pay) and Sawar (number of cavalry troops).",
+      "hi": "मनसबदारी = अकबर • दोहरे पद: ज़ात (व्यक्तिगत पद व वेतन) और सवार (घुड़सवारों की संख्या)।"
+    },
+    "didYouKnow": {
+      "en": "The Mansabdari rank was NOT hereditary—upon the death of a mansabdar, his property was escheated to the state under the law of 'Zabt'.",
+      "hi": "मनसबदारी पद वंशानुगत नहीं था—मनसबदार की मृत्यु के बाद उसका पद स्वतः पुत्र को नहीं मिलता था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_62",
+    "subject": "Polity",
+    "topic": "Supreme Court & Judicial Review",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Under which Article of the Constitution of India can the Supreme Court issue writs for the enforcement of Fundamental Rights?",
+      "hi": "भारतीय संविधान के किस अनुच्छेद के तहत सर्वोच्च न्यायालय मौलिक अधिकारों के प्रवर्तन के लिए रिट (Writs) जारी कर सकता है?"
+    },
+    "options": {
+      "en": [
+        "Article 32",
+        "Article 131",
+        "Article 226",
+        "Article 136"
+      ],
+      "hi": [
+        "अनुच्छेद 32",
+        "अनुच्छेद 131",
+        "अनुच्छेद 226",
+        "अनुच्छेद 136"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 32 (Right to Constitutional Remedies) empowers the Supreme Court to issue five types of writs—Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo Warranto—for enforcing Fundamental Rights.",
+      "hi": "अनुच्छेद 32 (संवैधानिक उपचारों का अधिकार) सर्वोच्च न्यायालय को मौलिक अधिकारों की रक्षा के लिए पाँच प्रकार की रिट जारी करने की शक्ति देता है।"
+    },
+    "whyWrong": {
+      "en": "Article 226 gives writ jurisdiction to High Courts (not Supreme Court); Article 131 is Original Jurisdiction; Article 136 is Special Leave Petition (SLP).",
+      "hi": "अनुच्छेद 226 उच्च न्यायालयों (High Courts) की रिट शक्ति से, अनुच्छेद 131 मूल क्षेत्राधिकार से और अनुच्छेद 136 विशेष अनुमति याचिका (SLP) से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "Dr. B.R. Ambedkar called Article 32 the 'Heart and Soul of the Indian Constitution'.",
+      "hi": "डॉ. बी.आर. अम्बेडकर ने अनुच्छेद 32 को 'भारतीय संविधान का हृदय और आत्मा' कहा था।"
+    },
+    "didYouKnow": {
+      "en": "The writ jurisdiction of High Courts (Article 226) is WIDER than that of the Supreme Court (Article 32), because High Courts can issue writs for both Fundamental Rights and ordinary legal rights.",
+      "hi": "उच्च न्यायालयों (अनुच्छेद 226) का रिट क्षेत्राधिकार सर्वोच्च न्यायालय (अनुच्छेद 32) से अधिक व्यापक है क्योंकि वे सामान्य कानूनी अधिकारों के लिए भी रिट जारी कर सकते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_63",
+    "subject": "Geography",
+    "topic": "Ocean Currents",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following is a COLD ocean current?",
+      "hi": "निम्नलिखित में से कौन-सी एक ठंडी महासागरीय जलधारा (Cold ocean current) है?"
+    },
+    "options": {
+      "en": [
+        "Gulf Stream",
+        "Kuroshio Current",
+        "Humboldt (Peru) Current",
+        "Agulhas Current"
+      ],
+      "hi": [
+        "गल्फ स्ट्रीम",
+        "क्यूरोशियो जलधारा",
+        "हम्बोल्ट (पेरू) जलधारा",
+        "अगुलहास जलधारा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Humboldt (Peru) Current is a cold, low-salinity ocean current flowing north along the western coast of South America (Chile and Peru) in the Pacific Ocean.",
+      "hi": "हम्बोल्ट (पेरू) जलधारा दक्षिण अमेरिका के पश्चिमी तट (चिली और पेरू) के सहारे उत्तर की ओर बहने वाली एक ठंडी प्रशांत महासागरीय जलधारा है।"
+    },
+    "whyWrong": {
+      "en": "Gulf Stream (Atlantic), Kuroshio (Pacific), and Agulhas (Indian Ocean) are all prominent WARM ocean currents.",
+      "hi": "गल्फ स्ट्रीम, क्यूरोशियो और अगुलहास—तीनों गर्म (Warm) महासागरीय जलधाराएँ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Major Cold Currents: Humboldt/Peru, Benguela, Canary, Labrador, Oyashio, California. Major Warm Currents: Gulf Stream, Kuroshio, Brazil, Agulhas.",
+      "hi": "प्रमुख ठंडी धाराएँ: हम्बोल्ट, बेंगुएला, कनारी, लैब्राडोर, ओयाशियो। प्रमुख गर्म धाराएँ: गल्फ स्ट्रीम, क्यूरोशियो, अगुलहास।"
+    },
+    "didYouKnow": {
+      "en": "The cold Humboldt Current is responsible for the extreme aridity of the Atacama Desert and also supports one of the world's richest marine fisheries.",
+      "hi": "ठंडी हम्बोल्ट जलधारा अटाकामा मरुस्थल की शुष्कता का प्रमुख कारण है और विश्व के सबसे समृद्ध मत्स्य क्षेत्रों में से एक का निर्माण करती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_64",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Bronze is an alloy primarily composed of:",
+      "hi": "कांसा (Bronze) मुख्य रूप से किन धातुओं की मिश्रधातु है?"
+    },
+    "options": {
+      "en": [
+        "Copper and Zinc",
+        "Copper and Tin",
+        "Lead and Tin",
+        "Copper and Nickel"
+      ],
+      "hi": [
+        "तांबा और जस्ता",
+        "तांबा और टिन",
+        "सीसा और टिन",
+        "तांबा और निकल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bronze is an alloy of Copper (Cu, ~88%) and Tin (Sn, ~12%), widely used for statues, medals, bells, and ancient Harappan tools.",
+      "hi": "कांसा (Bronze) तांबा (Cu) और टिन (Sn) की मिश्रधातु है।"
+    },
+    "whyWrong": {
+      "en": "Copper + Zinc = Brass (पीतल); Lead + Tin = Solder (टांका); Copper + Nickel = Cupronickel.",
+      "hi": "तांबा + जस्ता = पीतल (Brass); सीसा + टिन = सोल्डर (Solder)।"
+    },
+    "keyTakeaway": {
+      "en": "Easy Memory Trick: BraSS has NO Tin (Cu + Zn); BronZe has NO Zinc (Cu + Sn).",
+      "hi": "याद रखने की ट्रिक: पीतल = पिताजी (पीतल = तांबा + जिंक); कांसा = तांबा + टिन।"
+    },
+    "didYouKnow": {
+      "en": "The famous 'Dancing Girl' statue from Mohenjo-daro was cast in bronze using the lost-wax (cire-perdue) technique.",
+      "hi": "मोहनजोदड़ो से प्राप्त प्रसिद्ध 'नर्तकी' की मूर्ति कांसे की बनी थी, जिसे लुप्त-मोम (Lost-wax) तकनीक से ढाला गया था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_65",
+    "subject": "Economy",
+    "topic": "International Financial Institutions",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Special Drawing Rights (SDRs) are an international reserve asset created by:",
+      "hi": "विशेष आहरण अधिकार (SDR) किस अंतरराष्ट्रीय संस्था द्वारा निर्मित एक आरक्षित परिसंपत्ति है?"
+    },
+    "options": {
+      "en": [
+        "World Bank",
+        "International Monetary Fund (IMF)",
+        "World Trade Organization (WTO)",
+        "Asian Development Bank (ADB)"
+      ],
+      "hi": [
+        "विश्व बैंक",
+        "अंतरराष्ट्रीय मुद्रा कोष (IMF)",
+        "विश्व व्यापार संगठन (WTO)",
+        "एशियाई विकास बैंक (ADB)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Special Drawing Rights (SDRs), often called 'Paper Gold', were created by the International Monetary Fund (IMF) in 1969 to supplement its member countries' official foreign exchange reserves.",
+      "hi": "विशेष आहरण अधिकार (SDR), जिसे 'पेपर गोल्ड' भी कहा जाता है, 1969 में अंतरराष्ट्रीय मुद्रा कोष (IMF) द्वारा बनाया गया था।"
+    },
+    "whyWrong": {
+      "en": "World Bank provides long-term development loans, WTO governs global trade rules, and ADB is a regional development bank.",
+      "hi": "विश्व बैंक दीर्घकालिक विकास ऋण देता है और WTO वैश्विक व्यापार नियमों का संचालन करता है।"
+    },
+    "keyTakeaway": {
+      "en": "The value of SDR is based on a basket of 5 currencies: US Dollar, Euro, Chinese Renminbi (Yuan), Japanese Yen, and British Pound.",
+      "hi": "SDR का मूल्य 5 मुद्राओं की बास्केट पर आधारित है: डॉलर, यूरो, चीनी युआन, जापानी येन और ब्रिटिश पाउंड।"
+    },
+    "didYouKnow": {
+      "en": "The Chinese Renminbi (Yuan) was the most recent currency added to the IMF's SDR basket (effective October 2016).",
+      "hi": "चीनी युआन (रेनमिनबी) अक्टूबर 2016 में IMF के SDR बास्केट में शामिल होने वाली सबसे नवीनतम मुद्रा थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_66",
+    "subject": "History",
+    "topic": "Modern India (Revolutionary Organizations)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Hindustan Socialist Republican Association (HSRA) was founded in 1928 at:",
+      "hi": "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (HSRA) की स्थापना 1928 में कहाँ हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Kanpur",
+        "Lahore",
+        "Feroz Shah Kotla, Delhi",
+        "Allahabad"
+      ],
+      "hi": [
+        "कानपुर",
+        "लाहौर",
+        "फिरोजशाह कोटला, दिल्ली",
+        "इलाहाबाद"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In September 1928, revolutionaries including Chandrashekhar Azad, Bhagat Singh, Sukhdev, and Bhagwati Charan Vohra reorganized HRA into HSRA at the ruins of Feroz Shah Kotla in Delhi.",
+      "hi": "सितंबर 1928 में चंद्रशेखर आज़ाद, भगत सिंह, सुखदेव आदि क्रांतिकारियों ने दिल्ली के फिरोजशाह कोटला मैदान में HRA का पुनर्गठन कर HSRA की स्थापना की।"
+    },
+    "whyWrong": {
+      "en": "Kanpur was where the earlier HRA (Hindustan Republican Association) was founded in 1924 by Sachindra Nath Sanyal and Ram Prasad Bismil.",
+      "hi": "कानपुर में 1924 में पुरानी संस्था HRA (हिंदुस्तान रिपब्लिकन एसोसिएशन) की स्थापना हुई थी।"
+    },
+    "keyTakeaway": {
+      "en": "HRA = 1924 (Kanpur); HSRA = 1928 (Feroz Shah Kotla, Delhi) — adding 'Socialist' at Bhagat Singh's insistence.",
+      "hi": "HRA = 1924 (कानपुर); HSRA = 1928 (फिरोजशाह कोटला, दिल्ली)।"
+    },
+    "didYouKnow": {
+      "en": "The manifesto of HSRA, 'The Philosophy of the Bomb', was written by Bhagwati Charan Vohra.",
+      "hi": "HSRA का प्रसिद्ध घोषणापत्र 'द फिलॉसफी ऑफ द बॉम्ब' भगवती चरण वोहरा ने लिखा था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_67",
+    "subject": "Science",
+    "topic": "Human Endocrine System",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Insulin hormone is secreted by which cells of the pancreas?",
+      "hi": "इंसुलिन हार्मोन अग्न्याशय (Pancreas) की किन कोशिकाओं द्वारा स्रावित होता है?"
+    },
+    "options": {
+      "en": [
+        "Alpha cells",
+        "Beta cells",
+        "Delta cells",
+        "Acinar cells"
+      ],
+      "hi": [
+        "अल्फा कोशिकाएँ",
+        "बीटा कोशिकाएँ",
+        "डेल्टा कोशिकाएँ",
+        "एसिनर कोशिकाएँ"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Beta (β) cells located in the Islets of Langerhans of the pancreas secrete Insulin, which lowers blood glucose levels by promoting glucose uptake and glycogenesis.",
+      "hi": "अग्न्याशय के लैंगरहैंस के द्वीपों की बीटा (β) कोशिकाएँ इंसुलिन हार्मोन स्रावित करती हैं, जो रक्त में शर्करा (ग्लूकोज) के स्तर को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "Alpha cells secrete Glucagon (raises blood sugar); Delta cells secrete Somatostatin; Acinar cells secrete digestive enzymes (exocrine part).",
+      "hi": "अल्फा कोशिकाएँ ग्लूकागन और डेल्टा कोशिकाएँ सोमैटोस्टैटिन स्रावित करती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Pancreas is a heterocrine (mixed) gland; Insulin deficiency causes Diabetes Mellitus.",
+      "hi": "अग्न्याशय एक मिश्रित ग्रंथि है; इंसुलिन की कमी से मधुमेह (Diabetes Mellitus) होता है।"
+    },
+    "didYouKnow": {
+      "en": "Insulin was first isolated in 1921 by Frederick Banting and Charles Best, and it contains the trace metal Zinc (Zn).",
+      "hi": "इंसुलिन की खोज 1921 में फ्रेडरिक बैंटिंग और चार्ल्स बेस्ट ने की थी, और इसमें जस्ता (Zinc) धातु पाई जाती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_68",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who was appointed as the Chairman of the 16th Finance Commission of India?",
+      "hi": "भारत के 16वें वित्त आयोग (16th Finance Commission) के अध्यक्ष के रूप में किसे नियुक्त किया गया?"
+    },
+    "options": {
+      "en": [
+        "N.K. Singh",
+        "Dr. Arvind Panagariya",
+        "Y.V. Reddy",
+        "Vijay Kelkar"
+      ],
+      "hi": [
+        "एन. के. सिंह",
+        "डॉ. अरविंद पनगढ़िया",
+        "वाई. वी. रेड्डी",
+        "विजय केलकर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dr. Arvind Panagariya (former Vice-Chairman of NITI Aayog) was appointed Chairman of the 16th Finance Commission (constituted under Article 280 for the award period 2026–2031).",
+      "hi": "नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को 16वें वित्त आयोग (अवधि: 2026–2031) का अध्यक्ष नियुक्त किया गया।"
+    },
+    "whyWrong": {
+      "en": "N.K. Singh chaired the 15th Finance Commission, Y.V. Reddy the 14th, and Vijay Kelkar the 13th.",
+      "hi": "एन.के. सिंह 15वें, वाई.वी. रेड्डी 14वें और विजय केलकर 13वें वित्त आयोग के अध्यक्ष थे।"
+    },
+    "keyTakeaway": {
+      "en": "Finance Commission = Constitutional quasi-judicial body under Article 280, constituted every 5 years by the President of India.",
+      "hi": "वित्त आयोग अनुच्छेद 280 के तहत राष्ट्रपति द्वारा प्रत्येक 5 वर्ष में गठित एक संवैधानिक निकाय है।"
+    },
+    "didYouKnow": {
+      "en": "The 1st Finance Commission of India (1951) was chaired by K.C. Neogy.",
+      "hi": "भारत के प्रथम वित्त आयोग (1951) के अध्यक्ष के.सी. नियोगी थे।"
+    }
+  },
+  {
+    "id": "q_1796741744223_69",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Mohorovičić (Moho) discontinuity separates which two layers of the Earth?",
+      "hi": "मोहोरोविचिक (Moho) असंबद्धता पृथ्वी की किन दो परतों को अलग करती है?"
+    },
+    "options": {
+      "en": [
+        "Upper Crust and Lower Crust",
+        "Crust and Mantle",
+        "Mantle and Core",
+        "Outer Core and Inner Core"
+      ],
+      "hi": [
+        "ऊपरी भूपर्पटी और निचली भूपर्पटी",
+        "भूपर्पटी (Crust) और मेंटल (Mantle)",
+        "मेंटल और क्रोड (Core)",
+        "बाह्य क्रोड और आंतरिक क्रोड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Mohorovičić (Moho) discontinuity marks the boundary between the Earth's Crust and the Mantle, where seismic wave velocities increase sharply.",
+      "hi": "मोहो (Moho) असंबद्धता पृथ्वी की भूपर्पटी (Crust) और मेंटल (Mantle) के बीच की सीमा है।"
+    },
+    "whyWrong": {
+      "en": "Conrad separates upper/lower crust; Gutenberg separates mantle and core; Lehmann separates outer core and inner core.",
+      "hi": "कॉनराड ऊपरी/निचली भूपर्पटी को, गुटेनबर्ग मेंटल व क्रोड को, और लेहमैन बाह्य व आंतरिक क्रोड को अलग करती है।"
+    },
+    "keyTakeaway": {
+      "en": "Top-to-Bottom Discontinuities (C-M-R-G-L): Conrad → Moho → Repetti → Gutenberg → Lehmann.",
+      "hi": "ऊपर से नीचे असंबद्धता क्रम (C-M-R-G-L): कॉनराड → मोहो → रेपेटी → गुटेनबर्ग → लेहमैन।"
+    },
+    "didYouKnow": {
+      "en": "The Moho discontinuity lies at an average depth of ~35 km beneath continents but only ~5–8 km beneath the ocean floor.",
+      "hi": "मोहो असंबद्धता महाद्वीपों के नीचे लगभग 35 किमी और महासागरों के नीचे मात्र 5–8 किमी की गहराई पर पाई जाती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_70",
+    "subject": "History",
+    "topic": "Bihar Special (Ancient & Medieval)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Where is the tomb of Sher Shah Suri located?",
+      "hi": "शेरशाह सूरी का मकबरा कहाँ स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Patna",
+        "Sasaram",
+        "Bihar Sharif",
+        "Munger"
+      ],
+      "hi": [
+        "पटना",
+        "सासाराम",
+        "बिहार शरीफ",
+        "मुंगेर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The iconic octagonal red sandstone tomb of Sher Shah Suri stands in the middle of an artificial lake at Sasaram (Rohtas district, Bihar), designed by architect Mir Muhammad Aliwal Khan.",
+      "hi": "शेरशाह सूरी का अष्टकोणीय लाल बलुआ पत्थर का मकबरा बिहार के रोहतास जिले के सासाराम में एक कृत्रिम झील के मध्य स्थित है।"
+    },
+    "whyWrong": {
+      "en": "Patna was rebuilt as Pataliputra/Patna by Sher Shah, but his mausoleum is at Sasaram.",
+      "hi": "शेरशाह ने पटना को पुनः बसाया था, लेकिन उनका मकबरा सासाराम में स्थित है।"
+    },
+    "keyTakeaway": {
+      "en": "Sher Shah Suri (Farid Khan) introduced the silver 'Rupiya', Grand Trunk Road (Sadak-e-Azam), and Patta–Qabuliyat revenue system.",
+      "hi": "शेरशाह सूरी ने चाँदी का 'रुपया', ग्रैंड ट्रंक रोड और पट्टा-कबूलियत व्यवस्था शुरू की थी।"
+    },
+    "didYouKnow": {
+      "en": "Sher Shah Suri died in 1545 during the siege of Kalinjar Fort due to an accidental gunpowder explosion.",
+      "hi": "शेरशाह सूरी की मृत्यु 1545 में कालिंजर किले की घेराबंदी के दौरान बारूद विस्फोट में हुई थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_71",
+    "subject": "Science",
+    "topic": "Physics (Electricity & Power)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "1 Kilowatt-hour (1 kWh), the commercial unit of electrical energy, is equal to:",
+      "hi": "विद्युत ऊर्जा की वाणिज्यिक इकाई 1 किलोवाट-घंटा (1 kWh) किसके बराबर होती है?"
+    },
+    "options": {
+      "en": [
+        "3.6 × 10⁵ Joules",
+        "3.6 × 10⁶ Joules",
+        "3.6 × 10⁷ Joules",
+        "3.6 × 10⁴ Joules"
+      ],
+      "hi": [
+        "3.6 × 10⁵ जूल",
+        "3.6 × 10⁶ जूल",
+        "3.6 × 10⁷ जूल",
+        "3.6 × 10⁴ जूल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "1 kWh = 1000 Watts × 3600 seconds = 3,600,000 Joules = 3.6 × 10⁶ Joules (3.6 Megajoules).",
+      "hi": "1 kWh = 1000 वाट × 3600 सेकंड = 36,00,000 जूल = 3.6 × 10⁶ जूल।"
+    },
+    "whyWrong": {
+      "en": "The other powers of 10 (10⁴, 10⁵, 10⁷) are incorrect unit conversions.",
+      "hi": "10 की अन्य घातें गलत गणना को दर्शाती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "1 kWh is commonly called '1 Unit' on household electricity bills, and it measures ENERGY (not power).",
+      "hi": "घरेलू बिजली बिल में 1 kWh को '1 यूनिट' कहा जाता है और यह ऊर्जा (Energy) का मात्रक है, शक्ति का नहीं।"
+    },
+    "didYouKnow": {
+      "en": "1 Horsepower (HP) is equal to 746 Watts.",
+      "hi": "1 अश्वशक्ति (Horsepower) 746 वाट के बराबर होती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_72",
+    "subject": "Economy",
+    "topic": "Balance of Payments & Trade",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following is included in the Current Account of India's Balance of Payments (BoP)?",
+      "hi": "निम्नलिखित में से कौन-सा भारत के भुगतान संतुलन (BoP) के चालू खाते (Current Account) में शामिल होता है?"
+    },
+    "options": {
+      "en": [
+        "Foreign Direct Investment (FDI)",
+        "Foreign Portfolio Investment (FPI)",
+        "Remittances and Trade in Services",
+        "External Commercial Borrowings (ECB)"
+      ],
+      "hi": [
+        "प्रत्यक्ष विदेशी निवेश (FDI)",
+        "विदेशी पोर्टफोलियो निवेश (FPI)",
+        "प्रेषण (Remittances) और सेवाओं का व्यापार",
+        "बाह्य वाणिज्यिक उधार (ECB)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Current Account of BoP records trade in goods (visible), trade in services (invisible), net income, and unilateral transfers like private remittances from abroad.",
+      "hi": "भुगतान संतुलन के चालू खाते (Current Account) में वस्तुओं का व्यापार, सेवाओं का व्यापार और विदेश से प्राप्त प्रेषण (Remittances) शामिल होते हैं।"
+    },
+    "whyWrong": {
+      "en": "FDI, FPI, and External Commercial Borrowings (ECBs) create/alter assets or liabilities and are recorded under the CAPITAL Account, not Current Account.",
+      "hi": "FDI, FPI और ECB पूंजीगत खाते (Capital Account) के अंतर्गत आते हैं, चालू खाते में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Current Account = Goods + Services + Income + Transfers (Remittances); Capital Account = FDI + FPI + Loans/ECBs.",
+      "hi": "चालू खाता = वस्तु + सेवा + प्रेषण; पूंजीगत खाता = FDI + FPI + ऋण।"
+    },
+    "didYouKnow": {
+      "en": "India is consistently the world's largest recipient of international remittances.",
+      "hi": "भारत लगातार विश्व में अंतरराष्ट्रीय प्रेषण (Remittances) प्राप्त करने वाला सबसे बड़ा देश है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_73",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments (GST)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Constitutional Amendment Act introduced the Goods and Services Tax (GST) in India?",
+      "hi": "किस संविधान संशोधन अधिनियम द्वारा भारत में वस्तु एवं सेवा कर (GST) लागू किया गया?"
+    },
+    "options": {
+      "en": [
+        "100th Amendment Act",
+        "101st Amendment Act",
+        "102nd Amendment Act",
+        "103rd Amendment Act"
+      ],
+      "hi": [
+        "100वाँ संशोधन अधिनियम",
+        "101वाँ संशोधन अधिनियम",
+        "102वाँ संशोधन अधिनियम",
+        "103वाँ संशोधन अधिनियम"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The 101st Constitutional Amendment Act (2016) paved the way for GST in India (implemented on 1 July 2017) and inserted Article 279A for the GST Council.",
+      "hi": "101वें संविधान संशोधन अधिनियम (2016) द्वारा भारत में GST (1 जुलाई 2017 से प्रभावी) और अनुच्छेद 279A (GST परिषद) की व्यवस्था की गई।"
+    },
+    "whyWrong": {
+      "en": "100th = India–Bangladesh Land Boundary Agreement; 102nd = Constitutional status to NCBC; 103rd = 10% EWS reservation.",
+      "hi": "100वाँ = भारत-बांग्लादेश भूमि सीमा समझौता; 102वाँ = राष्ट्रीय पिछड़ा वर्ग आयोग (NCBC); 103वाँ = 10% EWS आरक्षण।"
+    },
+    "keyTakeaway": {
+      "en": "101st Amendment = GST • 103rd = EWS (10%) • 106th = Nari Shakti Vandan Adhiniyam (33% Women's Reservation).",
+      "hi": "101वाँ = GST • 103वाँ = EWS • 106वाँ = नारी शक्ति वंदन अधिनियम (33% महिला आरक्षण)।"
+    },
+    "didYouKnow": {
+      "en": "Assam was the first Indian state to ratify the GST Constitutional Amendment Bill, followed by Bihar.",
+      "hi": "असम GST संविधान संशोधन विधेयक की पुष्टि करने वाला भारत का पहला राज्य था, और बिहार दूसरा राज्य था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_74",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The pyrimidine ring structure having two carbonyl (C=O) groups at positions 2 and 4 without a methyl group at position 5 represents which nitrogenous base?",
+      "hi": "2 और 4 स्थान पर दो कार्बोनिल (C=O) समूहों वाली पाइरीमिडीन वलय संरचना (जिसमें 5वें स्थान पर मिथाइल समूह नहीं है) किस नाइट्रोजनी क्षारक की है?"
+    },
+    "options": {
+      "en": [
+        "Adenine",
+        "Uracil",
+        "Thymine",
+        "Cytosine"
+      ],
+      "hi": [
+        "एडेनीन (Adenine)",
+        "यूरेसिल (Uracil)",
+        "थाइमीन (Thymine)",
+        "साइटोसीन (Cytosine)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Uracil (2,4-dioxypyrimidine) is a pyrimidine base found in RNA that has two carbonyl (C=O) groups at C-2 and C-4 and lacks a methyl group at the C-5 position.",
+      "hi": "यूरेसिल (Uracil) आरएनए में पाया जाने वाला पाइरीमिडीन क्षारक है जिसमें 2 और 4 स्थान पर दो C=O समूह होते हैं और 5वें स्थान पर मिथाइल समूह नहीं होता।"
+    },
+    "whyWrong": {
+      "en": "Thymine is 5-methyluracil (it HAS a methyl group at position 5); Adenine is a double-ring Purine; Cytosine has an amino (–NH₂) group at position 4.",
+      "hi": "थाइमीन (5-मिथाइल यूरेसिल) में 5वें स्थान पर मिथाइल समूह होता है; एडेनीन प्यूरीन है; साइटोसीन में 4थे स्थान पर अमीनो समूह होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Purines (double ring) = Adenine & Guanine; Pyrimidines (single ring) = Cytosine, Thymine (DNA), Uracil (RNA).",
+      "hi": "प्यूरीन = एडेनीन व ग्वानीन; पाइरीमिडीन = साइटोसीन, थाइमीन (DNA) और यूरेसिल (RNA)।"
+    },
+    "didYouKnow": {
+      "en": "The presence of Thymine (instead of Uracil) gives DNA greater chemical stability against spontaneous deamination of Cytosine into Uracil.",
+      "hi": "यूरेसिल के स्थान पर थाइमीन की उपस्थिति DNA को अधिक रासायनिक स्थिरता प्रदान करती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_75",
+    "subject": "History",
+    "topic": "Modern India (Governor-Generals)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who introduced the 'Permanent Settlement' (Zamindari System) in Bengal and Bihar in 1793?",
+      "hi": "1793 में बंगाल और बिहार में 'स्थायी बंदोबस्त' (Permanent Settlement) किसने लागू किया था?"
+    },
+    "options": {
+      "en": [
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord Wellesley",
+        "Lord Dalhousie"
+      ],
+      "hi": [
+        "वारेन हेस्टिंग्स",
+        "लॉर्ड कॉर्नवालिस",
+        "लॉर्ड वेलेज़ली",
+        "लॉर्ड डलहौज़ी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Cornwallis introduced the Permanent Settlement in 1793 across Bengal, Bihar, and Orissa (planned with Sir John Shore), making zamindars hereditary landowners with fixed revenue dues.",
+      "hi": "लॉर्ड कॉर्नवालिस ने 1793 में बंगाल, बिहार और उड़ीसा में स्थायी बंदोबस्त लागू किया, जिसमें जमींदारों को भूमि का स्थायी स्वामी बना दिया गया।"
+    },
+    "whyWrong": {
+      "en": "Lord Wellesley introduced Subsidiary Alliance; Lord Dalhousie introduced Doctrine of Lapse; Warren Hastings introduced the Izaredari (farming) system.",
+      "hi": "लॉर्ड वेलेज़ली सहायक संधि से और लॉर्ड डलहौज़ी व्यपगत सिद्धांत (Doctrine of Lapse) से जुड़े हैं।"
+    },
+    "keyTakeaway": {
+      "en": "3 British Land Revenue Systems: Permanent Settlement (Cornwallis, 1793) • Ryotwari (Thomas Munro, 1820) • Mahalwari (Holt Mackenzie, 1822).",
+      "hi": "3 प्रमुख भू-राजस्व व्यवस्थाएँ: स्थायी बंदोबस्त (कॉर्नवालिस) • रैयतवाड़ी (थॉमस मुनरो) • महालवाड़ी (हॉल्ट मैकेंज़ी)।"
+    },
+    "didYouKnow": {
+      "en": "Lord Cornwallis is also known as the 'Father of Civil Services in India'.",
+      "hi": "लॉर्ड कॉर्नवालिस को 'भारत में सिविल सेवा का जनक' भी कहा जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_76",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Ten Degree Channel separates which of the following?",
+      "hi": "दस डिग्री चैनल (Ten Degree Channel) निम्नलिखित में से किन्हें अलग करता है?"
+    },
+    "options": {
+      "en": [
+        "Minicoy and Maldives",
+        "Lakshadweep and Minicoy",
+        "Andaman Islands and Nicobar Islands",
+        "India and Sri Lanka"
+      ],
+      "hi": [
+        "मिनिकॉय और मालदीव",
+        "लक्षद्वीप और मिनिकॉय",
+        "अंडमान द्वीप समूह और निकोबार द्वीप समूह",
+        "भारत और श्रीलंका"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Ten Degree Channel (along 10° N latitude) separates the Andaman Islands (Little Andaman) in the north from the Nicobar Islands (Car Nicobar) in the south.",
+      "hi": "दस डिग्री चैनल (10° उत्तरी अक्षांश) अंडमान द्वीप समूह को निकोबार द्वीप समूह से अलग करता है।"
+    },
+    "whyWrong": {
+      "en": "8° Channel separates Minicoy and Maldives; 9° Channel separates Minicoy and Lakshadweep; Palk Strait separates India and Sri Lanka.",
+      "hi": "8° चैनल मिनिकॉय व मालदीव को, 9° चैनल लक्षद्वीप व मिनिकॉय को और पाक जलसंधि भारत व श्रीलंका को अलग करती है।"
+    },
+    "keyTakeaway": {
+      "en": "Channel Order (South to North): 8° (Maldives–Minicoy) → 9° (Minicoy–Lakshadweep) → 10° (Andaman–Nicobar).",
+      "hi": "चैनल क्रम: 8° (मालदीव-मिनिकॉय) → 9° (मिनिकॉय-लक्षद्वीप) → 10° (अंडमान-निकोबार)।"
+    },
+    "didYouKnow": {
+      "en": "Barren Island in the Andaman Sea is India's only confirmed active volcano.",
+      "hi": "अंडमान सागर में स्थित बैरन द्वीप (Barren Island) भारत का एकमात्र सक्रिय ज्वालामुखी है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_77",
+    "subject": "Science",
+    "topic": "Chemistry (pH Scale)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the normal pH value of human blood?",
+      "hi": "मानव रक्त का सामान्य pH मान कितना होता है?"
+    },
+    "options": {
+      "en": [
+        "6.4",
+        "7.0",
+        "7.4",
+        "8.4"
+      ],
+      "hi": [
+        "6.4",
+        "7.0",
+        "7.4",
+        "8.4"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Human arterial blood is slightly alkaline with a tightly regulated normal pH range of 7.35 to 7.45 (average 7.4).",
+      "hi": "मानव रक्त हल्का क्षारीय (slightly alkaline) होता है और इसका सामान्य pH मान 7.35 से 7.45 (औसत 7.4) होता है।"
+    },
+    "whyWrong": {
+      "en": "7.0 is neutral (pure water); 6.4 is mildly acidic (close to milk/saliva); 8.4 is too alkaline for human survival.",
+      "hi": "7.0 शुद्ध जल का उदासीन pH है; 6.4 अम्लीय है और 8.4 मानव शरीर के लिए अत्यधिक क्षारीय है।"
+    },
+    "keyTakeaway": {
+      "en": "Common pH values: Gastric juice (~1.5–2.0), Lemon (~2.2), Milk (~6.5), Pure water (7.0), Human blood (7.4), Seawater (~8.1).",
+      "hi": "प्रमुख pH मान: जठर रस (~1.5–2.0), दूध (~6.5), शुद्ध जल (7.0), मानव रक्त (7.4)।"
+    },
+    "didYouKnow": {
+      "en": "The pH scale (0 to 14) was introduced by Danish biochemist S.P.L. Sørensen in 1909.",
+      "hi": "pH स्केल की खोज डेनिश रसायनज्ञ एस.पी.एल. सोरेनसन ने 1909 में की थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_78",
+    "subject": "Polity",
+    "topic": "Emergency Provisions",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Financial Emergency in India can be proclaimed under which Article of the Constitution?",
+      "hi": "भारत में वित्तीय आपातकाल (Financial Emergency) संविधान के किस अनुच्छेद के तहत घोषित किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Article 352",
+        "Article 356",
+        "Article 360",
+        "Article 368"
+      ],
+      "hi": [
+        "अनुच्छेद 352",
+        "अनुच्छेद 356",
+        "अनुच्छेद 360",
+        "अनुच्छेद 368"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 360 empowers the President of India to proclaim a Financial Emergency if the financial stability or credit of India (or any part of its territory) is threatened.",
+      "hi": "अनुच्छेद 360 राष्ट्रपति को भारत या उसके किसी भाग की वित्तीय स्थिरता या साख को खतरा होने पर वित्तीय आपातकाल घोषित करने की शक्ति देता है।"
+    },
+    "whyWrong": {
+      "en": "Article 352 is National Emergency, Article 356 is President's Rule (State Emergency), and Article 368 deals with Constitutional Amendment procedure.",
+      "hi": "अनुच्छेद 352 राष्ट्रीय आपातकाल, अनुच्छेद 356 राष्ट्रपति शासन और अनुच्छेद 368 संविधान संशोधन से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "Three Emergencies (+4 pattern): Article 352 (National) → Article 356 (State/President's Rule) → Article 360 (Financial).",
+      "hi": "तीन आपातकाल (+4 का अंतर): अनुच्छेद 352 (राष्ट्रीय) → 356 (राष्ट्रपति शासन) → 360 (वित्तीय)।"
+    },
+    "didYouKnow": {
+      "en": "Financial Emergency (Article 360) has NEVER been declared in India so far, not even during the 1991 Balance of Payments crisis.",
+      "hi": "भारत में अब तक एक बार भी वित्तीय आपातकाल (अनुच्छेद 360) लागू नहीं किया गया है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_79",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Lord Mahavira, the 24th Tirthankara of Jainism, attained Nirvana (Moksha) at which place in Bihar?",
+      "hi": "जैन धर्म के 24वें तीर्थंकर भगवान महावीर को बिहार के किस स्थान पर निर्वाण (मोक्ष) प्राप्त हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Vaishali",
+        "Rajgir",
+        "Pawapuri",
+        "Bodh Gaya"
+      ],
+      "hi": [
+        "वैशाली",
+        "राजगीर",
+        "पावापुरी",
+        "बोधगया"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lord Mahavira attained Nirvana at Pawapuri (in present-day Nalanda district, Bihar) in 527 BCE (or 468 BCE), where the famous Jal Mandir stands today.",
+      "hi": "भगवान महावीर को बिहार के नालंदा जिले में स्थित पावापुरी में निर्वाण प्राप्त हुआ था, जहाँ प्रसिद्ध जल मंदिर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "Kundagrama (Vaishali) was Mahavira's birthplace; Bodh Gaya is where Gautam Buddha attained enlightenment.",
+      "hi": "कुंडग्राम (वैशाली) महावीर की जन्मस्थली थी और बोधगया में गौतम बुद्ध को ज्ञान प्राप्त हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "Mahavira: Birth = Kundagrama (Vaishali); First Sermon = Rajgir (Vipulachala hill); Nirvana = Pawapuri (Nalanda).",
+      "hi": "भगवान महावीर: जन्म = कुंडग्राम (वैशाली); प्रथम उपदेश = राजगीर; निर्वाण = पावापुरी (नालंदा)।"
+    },
+    "didYouKnow": {
+      "en": "Jainism's 23rd Tirthankara, Parshvanatha, attained Nirvana at Sammed Shikharji (Parasnath Hill) in Jharkhand.",
+      "hi": "जैन धर्म के 23वें तीर्थंकर पार्श्वनाथ को झारखंड के सम्मेद शिखरजी (पारसनाथ पहाड़ी) में निर्वाण प्राप्त हुआ था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_80",
+    "subject": "History",
+    "topic": "Vijayanagara Empire",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who among the following Vijayanagara rulers authored the famous Telugu work 'Amuktamalyada'?",
+      "hi": "निम्नलिखित में से किस विजयनगर शासक ने प्रसिद्ध तेलुगु ग्रंथ 'आमुक्तमाल्यद' (Amuktamalyada) की रचना की थी?"
+    },
+    "options": {
+      "en": [
+        "Harihara I",
+        "Devaraya II",
+        "Krishnadevaraya",
+        "Achyuta Deva Raya"
+      ],
+      "hi": [
+        "हरिहर प्रथम",
+        "देवराय द्वितीय",
+        "कृष्णदेवराय",
+        "अच्युत देव राय"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Krishnadevaraya (reigned 1509–1529), the greatest ruler of the Tuluva dynasty of Vijayanagara, wrote 'Amuktamalyada' in Telugu on polity and devotion, as well as the Sanskrit play 'Jambavati Kalyanam'.",
+      "hi": "विजयनगर के तुलुव वंश के महानतम शासक कृष्णदेवराय (1509–1529) ने तेलुगु भाषा में 'आमुक्तमाल्यद' और संस्कृत में 'जाम्बवती कल्याणम्' की रचना की थी।"
+    },
+    "whyWrong": {
+      "en": "Harihara I founded the Sangama dynasty with Bukka I; Devaraya II was a Sangama ruler; Achyuta Deva Raya succeeded Krishnadevaraya.",
+      "hi": "हरिहर प्रथम ने संगम वंश की स्थापना की थी; देवराय द्वितीय संगम वंश के थे और अच्युत देव राय कृष्णदेवराय के उत्तराधिकारी थे।"
+    },
+    "keyTakeaway": {
+      "en": "Krishnadevaraya's court was adorned by the 'Ashtadiggajas' (eight eminent Telugu poets), led by Allasani Peddana.",
+      "hi": "कृष्णदेवराय के दरबार में 'अष्टदिग्गज' (आठ प्रसिद्ध तेलुगु कवि) थे, जिनमें अल्लासानी पेद्दन्ना प्रमुख थे।"
+    },
+    "didYouKnow": {
+      "en": "Portuguese traveller Domingo Paes visited Vijayanagara during Krishnadevaraya's reign and praised Hampi as prosperous as Rome.",
+      "hi": "पुर्तगाली यात्री डोमिंगो पायस कृष्णदेवराय के शासनकाल में विजयनगर आया था और उसने हम्पी की तुलना रोम से की थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_81",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which is the highest peak of the Peninsular Plateau (South India)?",
+      "hi": "प्रायद्वीपीय पठार (दक्षिण भारत) की सबसे ऊँची चोटी कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "Doddabetta",
+        "Anamudi",
+        "Mahendragiri",
+        "Guru Shikhar"
+      ],
+      "hi": [
+        "डोड्डाबेट्टा",
+        "अनाईमुडी (Anamudi)",
+        "महेंद्रगिरि",
+        "गुरु शिखर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Anamudi (2,695 m), located in the Anaimalai Hills (Western Ghats) of Kerala, is the highest peak in Peninsular India.",
+      "hi": "अनाईमुडी (2,695 मी.), जो केरल की अन्नामलाई पहाड़ियों (पश्चिमी घाट) में स्थित है, दक्षिण भारत / प्रायद्वीपीय भारत की सबसे ऊँची चोटी है।"
+    },
+    "whyWrong": {
+      "en": "Doddabetta (2,637 m) is the highest peak of the Nilgiris (2nd highest in South India); Guru Shikhar (1,722 m) is the highest peak of the Aravallis.",
+      "hi": "डोड्डाबेट्टा (2,637 मी.) नीलगिरि की सबसे ऊँची चोटी है और गुरु शिखर (1,722 मी.) अरावली की सबसे ऊँची चोटी है।"
+    },
+    "keyTakeaway": {
+      "en": "South India's Top 2 Peaks: 1. Anamudi (Anaimalai, Kerala) > 2. Doddabetta (Nilgiri, Tamil Nadu).",
+      "hi": "दक्षिण भारत की शीर्ष 2 चोटियाँ: 1. अनाईमुडी (केरल) > 2. डोड्डाबेट्टा (तमिलनाडु)।"
+    },
+    "didYouKnow": {
+      "en": "Anamudi lies inside Eravikulam National Park, which is famous for the endangered Nilgiri Tahr.",
+      "hi": "अनाईमुडी एराविकुलम राष्ट्रीय उद्यान के भीतर स्थित है, जो लुप्तप्राय नीलगिरि तहर के लिए प्रसिद्ध है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_82",
+    "subject": "Polity",
+    "topic": "Attorney General of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Article of the Indian Constitution deals with the Attorney General of India?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद भारत के महान्यायवादी (Attorney General) से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Article 72",
+        "Article 76",
+        "Article 148",
+        "Article 165"
+      ],
+      "hi": [
+        "अनुच्छेद 72",
+        "अनुच्छेद 76",
+        "अनुच्छेद 148",
+        "अनुच्छेद 165"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Article 76 provides for the office of the Attorney General of India—the highest law officer in the country, appointed by the President.",
+      "hi": "अनुच्छेद 76 में भारत के महान्यायवादी (देश के सर्वोच्च विधि अधिकारी) का प्रावधान है, जिनकी नियुक्ति राष्ट्रपति करते हैं।"
+    },
+    "whyWrong": {
+      "en": "Article 72 deals with President's pardoning power, Article 148 with CAG, and Article 165 with the Advocate General of a State.",
+      "hi": "अनुच्छेद 72 राष्ट्रपति की क्षमादान शक्ति से, अनुच्छेद 148 CAG से और अनुच्छेद 165 राज्य के महाधिवक्ता से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "Under Article 88, the Attorney General has the right to speak and take part in proceedings of both Houses of Parliament, but WITHOUT the right to vote.",
+      "hi": "अनुच्छेद 88 के तहत महान्यायवादी को संसद के दोनों सदनों की कार्यवाही में भाग लेने और बोलने का अधिकार है, लेकिन मत देने का अधिकार नहीं।"
+    },
+    "didYouKnow": {
+      "en": "M.C. Setalvad was the first and longest-serving Attorney General of India (1950–1963).",
+      "hi": "एम.सी. सीतलवाड़ भारत के प्रथम और सबसे लंबे समय तक सेवा देने वाले महान्यायवादी थे (1950–1963)।"
+    }
+  },
+  {
+    "id": "q_1796741744223_83",
+    "subject": "Science",
+    "topic": "Chemistry (Noble Gases)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which noble gas is most abundant in Earth's atmosphere?",
+      "hi": "पृथ्वी के वायुमंडल में कौन-सी अक्रिय गैस (Noble gas) सर्वाधिक मात्रा में पाई जाती है?"
+    },
+    "options": {
+      "en": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Krypton"
+      ],
+      "hi": [
+        "हीलियम",
+        "नियॉन",
+        "आर्गन (Argon)",
+        "क्रिप्टॉन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Argon (Ar) makes up about 0.93% of dry air by volume, making it the third most abundant gas in Earth's atmosphere (after Nitrogen ~78% and Oxygen ~21%) and the most abundant noble gas.",
+      "hi": "आर्गन (Ar) वायुमंडल के आयतन का लगभग 0.93% है, जो नाइट्रोजन और ऑक्सीजन के बाद तीसरी सबसे अधिक पाई जाने वाली गैस और सर्वाधिक प्रचुर अक्रिय गैस है।"
+    },
+    "whyWrong": {
+      "en": "Helium, Neon, and Krypton occur only in trace amounts (parts per million) in Earth's atmosphere.",
+      "hi": "हीलियम, नियॉन और क्रिप्टॉन वायुमंडल में अत्यंत सूक्ष्म मात्रा में पाए जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Atmospheric composition: N₂ (78.08%) > O₂ (20.95%) > Ar (0.93%) > CO₂ (~0.04%).",
+      "hi": "वायुमंडलीय संरचना: नाइट्रोजन (78.08%) > ऑक्सीजन (20.95%) > आर्गन (0.93%) > कार्बन डाइऑक्साइड (~0.04%)।"
+    },
+    "didYouKnow": {
+      "en": "Radon (Rn) is the only radioactive noble gas and is practically absent in the normal atmosphere.",
+      "hi": "रेडॉन (Rn) एकमात्र रेडियोधर्मी अक्रिय गैस है जो सामान्य वायुमंडल में नहीं पाई जाती।"
+    }
+  },
+  {
+    "id": "q_1796741744223_84",
+    "subject": "Economy",
+    "topic": "National Income (GDP & GNP)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Net National Product (NNP) is obtained by subtracting which of the following from Gross National Product (GNP)?",
+      "hi": "सकल राष्ट्रीय उत्पाद (GNP) में से निम्नलिखित में से क्या घटाने पर शुद्ध राष्ट्रीय उत्पाद (NNP) प्राप्त होता है?"
+    },
+    "options": {
+      "en": [
+        "Indirect Taxes",
+        "Depreciation",
+        "Subsidies",
+        "Net Factor Income from Abroad"
+      ],
+      "hi": [
+        "अप्रत्यक्ष कर",
+        "मूल्यह्रास (Depreciation)",
+        "सब्सिडी",
+        "विदेश से शुद्ध कारक आय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "NNP = GNP − Depreciation (consumption of fixed capital). Whenever we convert any 'Gross' aggregate to 'Net', we subtract Depreciation.",
+      "hi": "NNP = GNP − मूल्यह्रास (Depreciation)। किसी भी 'सकल' (Gross) मान से 'शुद्ध' (Net) मान निकालने के लिए मूल्यह्रास घटाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Indirect taxes minus subsidies convert Market Price to Factor Cost; Net Factor Income from Abroad converts Domestic (GDP) to National (GNP).",
+      "hi": "अप्रत्यक्ष कर व सब्सिडी का अंतर बाजार मूल्य को साधन लागत में बदलता है, और विदेश से शुद्ध कारक आय GDP को GNP में बदलती है।"
+    },
+    "keyTakeaway": {
+      "en": "National Income of India is officially defined as NNP at Factor Cost (NNP_FC).",
+      "hi": "भारत की राष्ट्रीय आय को आधिकारिक रूप से 'साधन लागत पर शुद्ध राष्ट्रीय उत्पाद' (NNP at Factor Cost) कहा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Dadabhai Naoroji made the first scientific attempt to estimate India's National Income in 1867–68 in his book 'Poverty and Un-British Rule in India'.",
+      "hi": "दादाभाई नौरोजी ने 1867–68 में पहली बार भारत की राष्ट्रीय आय का अनुमान लगाया था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_85",
+    "subject": "History",
+    "topic": "Modern India (Home Rule League)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who started the Home Rule League movement in India in 1916?",
+      "hi": "1916 में भारत में होम रूल लीग आंदोलन की शुरुआत किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi and Sardar Patel",
+        "Bal Gangadhar Tilak and Annie Besant",
+        "Lala Lajpat Rai and Bipin Chandra Pal",
+        "Motilal Nehru and C.R. Das"
+      ],
+      "hi": [
+        "महात्मा गांधी और सरदार पटेल",
+        "बाल गंगाधर तिलक और एनी बेसेंट",
+        "लाला लाजपत राय और बिपिन चंद्र पाल",
+        "मोतीलाल नेहरू और सी.आर. दास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Two separate Home Rule Leagues were launched in 1916: Bal Gangadhar Tilak launched his league in April 1916 (centered in Poona/Maharashtra) and Annie Besant launched hers in September 1916 (centered in Adyar, Madras).",
+      "hi": "1916 में दो अलग-अलग होम रूल लीग शुरू हुईं: अप्रैल 1916 में बाल गंगाधर तिलक ने (पूना) और सितंबर 1916 में एनी बेसेंट ने (मद्रास) इसकी शुरुआत की।"
+    },
+    "whyWrong": {
+      "en": "Motilal Nehru and C.R. Das founded the Swaraj Party in 1923; Gandhi led Champaran in 1917.",
+      "hi": "मोतीलाल नेहरू और सी.आर. दास ने 1923 में स्वराज पार्टी की स्थापना की थी।"
+    },
+    "keyTakeaway": {
+      "en": "Tilak's famous slogan 'Swaraj is my birthright and I shall have it' became the rallying cry of the Home Rule Movement.",
+      "hi": "तिलक का प्रसिद्ध नारा 'स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा' इसी आंदोलन के दौरान लोकप्रिय हुआ।"
+    },
+    "didYouKnow": {
+      "en": "Annie Besant edited two influential newspapers—'New India' and 'Commonweal'—to propagate Home Rule.",
+      "hi": "एनी बेसेंट ने होम रूल के प्रचार के लिए 'न्यू इंडिया' और 'कॉमनवील' नामक दो समाचार पत्र निकाले थे।"
+    }
+  },
+  {
+    "id": "q_1796741744223_86",
+    "subject": "Science",
+    "topic": "Human Nervous System",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which part of the human brain is primarily responsible for maintaining body posture and balance?",
+      "hi": "मानव मस्तिष्क का कौन-सा भाग मुख्य रूप से शरीर की मुद्रा (posture) और संतुलन बनाए रखने के लिए उत्तरदायी है?"
+    },
+    "options": {
+      "en": [
+        "Cerebrum",
+        "Cerebellum",
+        "Medulla oblongata",
+        "Hypothalamus"
+      ],
+      "hi": [
+        "प्रमस्तिष्क (Cerebrum)",
+        "अनुमस्तिष्क (Cerebellum)",
+        "मेडुला ऑब्लॉन्गेटा",
+        "हाइपोथैलेमस"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Cerebellum (hindbrain) coordinates voluntary muscular movements, fine motor skills, body posture, and equilibrium/balance.",
+      "hi": "अनुमस्तिष्क (Cerebellum) ऐच्छिक पेशीय गतियों, शरीर के संतुलन और मुद्रा को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "Cerebrum controls intelligence/memory; Medulla oblongata controls involuntary actions like breathing and heartbeat; Hypothalamus regulates body temperature, hunger, and thirst.",
+      "hi": "प्रमस्तिष्क बुद्धि/स्मृति का, मेडुला अनैच्छिक क्रियाओं (श्वसन/हृदय गति) का और हाइपोथैलेमस ताप व भूख-प्यास का नियंत्रण करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Cerebellum = Balance & Posture; Hypothalamus = Thermostat (Temp, Hunger, Thirst); Medulla = Involuntary vital functions.",
+      "hi": "अनुमस्तिष्क = संतुलन; हाइपोथैलेमस = ताप/भूख-प्यास; मेडुला = अनैच्छिक क्रियाएँ।"
+    },
+    "didYouKnow": {
+      "en": "Alcohol consumption primarily affects the cerebellum first, which is why intoxicated individuals lose balance and coordination.",
+      "hi": "शराब का प्रभाव सबसे पहले अनुमस्तिष्क (Cerebellum) पर पड़ता है, जिससे व्यक्ति का शारीरिक संतुलन बिगड़ जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_87",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The 'Blue Revolution' in India is associated with:",
+      "hi": "भारत में 'नीली क्रांति' (Blue Revolution) का संबंध किससे है?"
+    },
+    "options": {
+      "en": [
+        "Milk production",
+        "Oilseeds production",
+        "Fisheries / Aquaculture production",
+        "Fertilizer production"
+      ],
+      "hi": [
+        "दुग्ध उत्पादन",
+        "तिलहन उत्पादन",
+        "मत्स्य उत्पादन (Fisheries)",
+        "उर्वरक उत्पादन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Blue Revolution (Neel Kranti Mission) in India focuses on rapidly increasing fish and marine/aquaculture production to boost farmers' and fishers' incomes.",
+      "hi": "भारत में नीली क्रांति का संबंध मत्स्य पालन और जलीय कृषि उत्पादन में वृद्धि से है।"
+    },
+    "whyWrong": {
+      "en": "Milk = White Revolution; Oilseeds = Yellow Revolution; Fertilizers = Grey Revolution.",
+      "hi": "दुग्ध = श्वेत क्रांति; तिलहन = पीली क्रांति; उर्वरक = भूरी/धूसर (Grey) क्रांति।"
+    },
+    "keyTakeaway": {
+      "en": "Father of Blue Revolution in India = Dr. Arun Krishnan and Dr. Hiralal Chaudhuri.",
+      "hi": "भारत में नीली क्रांति के जनक डॉ. अरुण कृष्णन और डॉ. हीरालाल चौधरी माने जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Pradhan Mantri Matsya Sampada Yojana (PMMSY) was launched in 2020 to drive the sustainable Blue Revolution in India.",
+      "hi": "नीली क्रांति को गति देने के लिए 2020 में 'प्रधानमंत्री मत्स्य संपदा योजना' (PMMSY) शुरू की गई थी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_88",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which three words were added to the Preamble of the Indian Constitution by the 42nd Constitutional Amendment Act, 1976?",
+      "hi": "42वें संविधान संशोधन अधिनियम, 1976 द्वारा भारतीय संविधान की प्रस्तावना में कौन-से तीन शब्द जोड़े गए?"
+    },
+    "options": {
+      "en": [
+        "Democratic, Republic, Justice",
+        "Socialist, Secular, Integrity",
+        "Liberty, Equality, Fraternity",
+        "Sovereign, Federal, Secular"
+      ],
+      "hi": [
+        "लोकतांत्रिक, गणराज्य, न्याय",
+        "समाजवादी, पंथनिरपेक्ष, अखंडता",
+        "स्वतंत्रता, समता, बंधुता",
+        "संप्रभु, संघीय, पंथनिरपेक्ष"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The 42nd Constitutional Amendment Act (1976) amended the Preamble for the ONLY time so far, inserting three words: 'Socialist', 'Secular', and 'Integrity'.",
+      "hi": "42वें संविधान संशोधन (1976) द्वारा प्रस्तावना में अब तक केवल एक बार संशोधन किया गया और तीन नए शब्द—समाजवादी, पंथनिरपेक्ष और अखंडता—जोड़े गए।"
+    },
+    "whyWrong": {
+      "en": "Sovereign, Democratic, Republic, Justice, Liberty, Equality, and Fraternity were already present in the original Preamble adopted on 26 November 1949.",
+      "hi": "संप्रभु, लोकतांत्रिक, गणराज्य, न्याय, स्वतंत्रता, समता और बंधुता मूल प्रस्तावना में पहले से शामिल थे।"
+    },
+    "keyTakeaway": {
+      "en": "In Kesavananda Bharati Case (1973), the Supreme Court held that the Preamble is an integral part of the Constitution and can be amended without altering its Basic Structure.",
+      "hi": "केशवानंद भारती वाद (1973) में सर्वोच्च न्यायालय ने प्रस्तावना को संविधान का अभिन्न अंग माना।"
+    },
+    "didYouKnow": {
+      "en": "The Preamble is based on the 'Objectives Resolution' drafted and moved by Jawaharlal Nehru on 13 December 1946.",
+      "hi": "प्रस्तावना 13 दिसंबर 1946 को जवाहरलाल नेहरू द्वारा प्रस्तुत 'उद्देश्य प्रस्ताव' पर आधारित है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_89",
+    "subject": "Science",
+    "topic": "Physics (Nuclear Energy)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Heavy water (D₂O) is used in nuclear reactors primarily as a:",
+      "hi": "नाभिकीय रिएक्टरों में भारी जल (D₂O) का उपयोग मुख्य रूप से किस रूप में किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Fuel",
+        "Moderator",
+        "Control rod",
+        "Shielding material"
+      ],
+      "hi": [
+        "ईंधन (Fuel)",
+        "मंदक (Moderator)",
+        "नियंत्रक छड़ (Control rod)",
+        "परिरक्षण सामग्री"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Heavy water (Deuterium Oxide, D₂O) acts as a Moderator (and coolant) in nuclear reactors to slow down fast-moving neutrons produced during fission so they can sustain the chain reaction.",
+      "hi": "भारी जल (D₂O) नाभिकीय रिएक्टरों में मंदक (Moderator) के रूप में तीव्रगामी न्यूट्रॉनों की गति को धीमा करने का कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "Uranium-235/Plutonium-239 are fuels; Cadmium and Boron rods are control rods (absorb excess neutrons); Lead/Concrete is shielding.",
+      "hi": "यूरेनियम-235 ईंधन है, कैडमियम व बोरॉन की छड़ें नियंत्रक छड़ें हैं और सीसा/कंक्रीट परिरक्षण सामग्री है।"
+    },
+    "keyTakeaway": {
+      "en": "Nuclear Reactor Parts: Fuel (U-235) • Moderator (Heavy water D₂O / Graphite) • Control Rods (Cadmium / Boron).",
+      "hi": "नाभिकीय रिएक्टर: ईंधन (U-235) • मंदक (भारी जल/ग्रेफाइट) • नियंत्रक छड़ (कैडमियम/बोरॉन)।"
+    },
+    "didYouKnow": {
+      "en": "Heavy water (D₂O) was discovered by Harold Urey in 1931, for which he won the 1934 Nobel Prize in Chemistry.",
+      "hi": "भारी जल की खोज 1931 में हेरोल्ड यूरे ने की थी, जिसके लिए उन्हें 1934 में रसायन विज्ञान का नोबेल पुरस्कार मिला।"
+    }
+  },
+  {
+    "id": "q_1796741744223_90",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The 1922 Session of the Indian National Congress in Bihar was held at Gaya under the presidentship of:",
+      "hi": "बिहार में 1922 का भारतीय राष्ट्रीय कांग्रेस का गया अधिवेशन किसकी अध्यक्षता में आयोजित हुआ था?"
+    },
+    "options": {
+      "en": [
+        "R.N. Mudholkar",
+        "Chittaranjan Das",
+        "Maulana Abul Kalam Azad",
+        "Rajendra Prasad"
+      ],
+      "hi": [
+        "आर. एन. मुधोलकर",
+        "चित्तरंजन दास (C.R. Das)",
+        "मौलाना अबुल कलाम आज़ाद",
+        "राजेन्द्र प्रसाद"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Deshbandhu Chittaranjan Das (C.R. Das) presided over the 37th INC Session held at Gaya in December 1922, immediately after which he and Motilal Nehru formed the Swaraj Party.",
+      "hi": "दिसंबर 1922 के गया कांग्रेस अधिवेशन की अध्यक्षता देशबंधु चित्तरंजन दास ने की थी, जिसके तुरंत बाद उन्होंने मोतीलाल नेहरू के साथ स्वराज पार्टी बनाई।"
+    },
+    "whyWrong": {
+      "en": "R.N. Mudholkar presided over the 1912 Bankipore (Patna) session; Maulana Azad presided over the 1940 Ramgarh session.",
+      "hi": "आर.एन. मुधोलकर ने 1912 के बांकीपुर (पटना) अधिवेशन और मौलाना आज़ाद ने 1940 के रामगढ़ अधिवेशन की अध्यक्षता की थी।"
+    },
+    "keyTakeaway": {
+      "en": "3 INC Sessions in Undivided Bihar: 1912 Bankipore (R.N. Mudholkar) • 1922 Gaya (C.R. Das) • 1940 Ramgarh (Maulana Azad).",
+      "hi": "अविभाजित बिहार में कांग्रेस के 3 अधिवेशन: 1912 बांकीपुर (मुधोलकर) • 1922 गया (सी.आर. दास) • 1940 रामगढ़ (मौलाना आज़ाद)।"
+    },
+    "didYouKnow": {
+      "en": "The 1912 Bankipore (Patna) session was the very first INC session held in Bihar.",
+      "hi": "1912 का बांकीपुर (पटना) अधिवेशन बिहार में आयोजित होने वाला कांग्रेस का पहला अधिवेशन था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_91",
+    "subject": "Geography",
+    "topic": "Ramsar Wetlands of Bihar",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Kanwar Lake (Kabar Tal), Bihar's first Ramsar Wetland site, is located in which district?",
+      "hi": "बिहार का पहला रामसर आर्द्रभूमि स्थल 'कांवर झील' (Kabar Tal) किस जिले में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Katihar",
+        "Begusarai",
+        "Jamui",
+        "Darbhanga"
+      ],
+      "hi": [
+        "कटिहार",
+        "बेगूसराय",
+        "जमुई",
+        "दरभंगा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Kabar Tal (Kanwar Jheel) is an oxbow lake in Begusarai district of Bihar, designated as Bihar's first Ramsar site in 2020.",
+      "hi": "कांवर झील (कबर ताल) बिहार के बेगूसराय जिले में स्थित एक गोखुर झील (Oxbow lake) है, जिसे 2020 में बिहार का पहला रामसर स्थल घोषित किया गया।"
+    },
+    "whyWrong": {
+      "en": "Jamui has Nagi and Nakti Bird Sanctuaries (designated Ramsar sites in 2024); Katihar has Gogabil Lake.",
+      "hi": "जमुई में नागी और नकटी पक्षी अभयारण्य (2024 में रामसर स्थल) हैं, और कटिहार में गोगाबिल झील स्थित है।"
+    },
+    "keyTakeaway": {
+      "en": "Ramsar Sites in Bihar: Kabar Tal (Begusarai, 2020), Nagi Bird Sanctuary (Jamui, 2024), Nakti Bird Sanctuary (Jamui, 2024).",
+      "hi": "बिहार के प्रमुख रामसर स्थल: कबर ताल (बेगूसराय), नागी और नकटी पक्षी अभयारण्य (जमुई)।"
+    },
+    "didYouKnow": {
+      "en": "Kabar Tal is one of Asia's largest freshwater oxbow lakes, formed by the meandering of the Burhi Gandak river.",
+      "hi": "कांवर झील एशिया की सबसे बड़ी मीठे पानी की गोखुर झीलों में से एक है, जिसका निर्माण बूढ़ी गंडक नदी के विसर्पण से हुआ है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_92",
+    "subject": "Economy",
+    "topic": "NITI Aayog",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "NITI Aayog replaced the Planning Commission of India on:",
+      "hi": "नीति आयोग (NITI Aayog) ने भारत के योजना आयोग का स्थान कब लिया?"
+    },
+    "options": {
+      "en": [
+        "1 January 2014",
+        "1 January 2015",
+        "1 April 2015",
+        "15 August 2014"
+      ],
+      "hi": [
+        "1 जनवरी 2014",
+        "1 जनवरी 2015",
+        "1 अप्रैल 2015",
+        "15 अगस्त 2014"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "NITI Aayog (National Institution for Transforming India) was established via a Union Cabinet resolution on 1 January 2015, replacing the 65-year-old Planning Commission.",
+      "hi": "नीति आयोग की स्थापना 1 जनवरी 2015 को केंद्रीय मंत्रिमंडल के प्रस्ताव द्वारा योजना आयोग के स्थान पर की गई।"
+    },
+    "whyWrong": {
+      "en": "The announcement was made on 15 August 2014, but the institution formally came into existence on 1 January 2015.",
+      "hi": "इसकी घोषणा 15 अगस्त 2014 को हुई थी, लेकिन औपचारिक स्थापना 1 जनवरी 2015 को हुई।"
+    },
+    "keyTakeaway": {
+      "en": "NITI Aayog is an extra-constitutional, non-statutory executive think tank chaired ex-officio by the Prime Minister.",
+      "hi": "नीति आयोग एक गैर-संवैधानिक और गैर-वैधानिक (कार्यकारी) थिंक टैंक है, जिसके पदेन अध्यक्ष प्रधानमंत्री होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "NITI Aayog operates on the principle of 'Cooperative Federalism' with a Governing Council comprising all Chief Ministers and Lt. Governors.",
+      "hi": "नीति आयोग 'सहकारी संघवाद' के सिद्धांत पर कार्य करता है और इसकी शासी परिषद में सभी राज्यों के मुख्यमंत्री शामिल होते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_93",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which gas is primarily responsible for the 'Greenhouse Effect' and global warming due to human activities?",
+      "hi": "मानवीय गतिविधियों के कारण 'ग्रीनहाउस प्रभाव' और ग्लोबल वार्मिंग के लिए मुख्य रूप से कौन-सी गैस उत्तरदायी है?"
+    },
+    "options": {
+      "en": [
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "hi": [
+        "नाइट्रोजन",
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "ऑक्सीजन",
+        "हाइड्रोजन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Carbon dioxide (CO₂), released largely by burning fossil fuels, is the primary anthropogenic greenhouse gas trapping outgoing infrared radiation in Earth's atmosphere.",
+      "hi": "जीवाश्म ईंधन के दहन से उत्सर्जित कार्बन डाइऑक्साइड (CO₂) मानव-जनित ग्रीनहाउस प्रभाव और ग्लोबल वार्मिंग के लिए मुख्य रूप से उत्तरदायी गैस है।"
+    },
+    "whyWrong": {
+      "en": "Nitrogen (N₂) and Oxygen (O₂) are homonuclear diatomic molecules that do NOT absorb infrared radiation and hence are not greenhouse gases.",
+      "hi": "नाइट्रोजन और ऑक्सीजन अवरक्त विकिरण को अवशोषित नहीं करतीं, इसलिए ये ग्रीनहाउस गैसें नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Major Greenhouse Gases: Water vapour (H₂O), Carbon dioxide (CO₂), Methane (CH₄), Nitrous oxide (N₂O), Ozone (O₃), and CFCs/HFCs.",
+      "hi": "प्रमुख ग्रीनहाउस गैसें: जलवाष्प, CO₂, मीथेन (CH₄), नाइट्रस ऑक्साइड (N₂O), ओजोन और CFCs।"
+    },
+    "didYouKnow": {
+      "en": "The Kyoto Protocol (1997) legally targeted 6 greenhouse gases, while the Paris Agreement (2015) aims to limit global warming well below 2°C (preferably 1.5°C).",
+      "hi": "क्योटो प्रोटोकॉल (1997) और पेरिस समझौता (2015) ग्रीनहाउस गैस उत्सर्जन को नियंत्रित करने के प्रमुख वैश्विक समझौते हैं।"
+    }
+  },
+  {
+    "id": "q_1796741744223_94",
+    "subject": "Polity",
+    "topic": "Money Bill (Article 110)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who certifies whether a Bill is a Money Bill or not in the Indian Parliament?",
+      "hi": "भारतीय संसद में कोई विधेयक धन विधेयक (Money Bill) है या नहीं, इसका प्रमाणन कौन करता है?"
+    },
+    "options": {
+      "en": [
+        "President of India",
+        "Finance Minister",
+        "Speaker of the Lok Sabha",
+        "Chairman of the Rajya Sabha"
+      ],
+      "hi": [
+        "भारत के राष्ट्रपति",
+        "वित्त मंत्री",
+        "लोकसभा अध्यक्ष (Speaker)",
+        "राज्यसभा के सभापति"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under Article 110(3) of the Constitution, the decision of the Speaker of the Lok Sabha on whether a bill is a Money Bill is final.",
+      "hi": "संविधान के अनुच्छेद 110(3) के अनुसार, कोई विधेयक धन विधेयक है या नहीं, इस पर लोकसभा अध्यक्ष का निर्णय अंतिम होता है।"
+    },
+    "whyWrong": {
+      "en": "The President gives prior recommendation to introduce a Money Bill, and the Finance Minister may introduce it, but ONLY the Lok Sabha Speaker certifies it.",
+      "hi": "धन विधेयक राष्ट्रपति की पूर्व अनुमति से पेश होता है, लेकिन उसे धन विधेयक के रूप में प्रमाणित केवल लोकसभा अध्यक्ष करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Money Bill (Article 110): Introduced ONLY in Lok Sabha • Rajya Sabha can hold it for maximum 14 days • No Joint Sitting possible.",
+      "hi": "धन विधेयक (अनुच्छेद 110): केवल लोकसभा में पेश • राज्यसभा अधिकतम 14 दिन रोक सकती है • संयुक्त बैठक का प्रावधान नहीं।"
+    },
+    "didYouKnow": {
+      "en": "A Money Bill cannot be returned by the President for reconsideration; the President must either give assent or withhold assent.",
+      "hi": "राष्ट्रपति धन विधेयक को पुनर्विचार के लिए संसद को वापस नहीं लौटा सकते।"
+    }
+  },
+  {
+    "id": "q_1796741744223_95",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who first deciphered the Brahmi script of Emperor Ashoka's inscriptions in 1837?",
+      "hi": "1837 में सम्राट अशोक के अभिलेखों की ब्राह्मी लिपि को सर्वप्रथम किसने पढ़ा था?"
+    },
+    "options": {
+      "en": [
+        "Alexander Cunningham",
+        "James Prinsep",
+        "Sir John Marshall",
+        "William Jones"
+      ],
+      "hi": [
+        "अलेक्जेंडर कनिंघम",
+        "जेम्स प्रिंसेप",
+        "सर जॉन मार्शल",
+        "विलियम जोन्स"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "British scholar and antiquarian James Prinsep first deciphered the Brahmi and Kharosthi scripts of Ashoka's edicts in 1837, identifying 'Devanampiya Piyadassi' with Emperor Ashoka.",
+      "hi": "ब्रिटिश विद्वान जेम्स प्रिंसेप ने 1837 में सर्वप्रथम अशोक के अभिलेखों की ब्राह्मी लिपि को सफलतापूर्वक पढ़ा था।"
+    },
+    "whyWrong": {
+      "en": "Alexander Cunningham was the first Director-General of ASI; Sir John Marshall oversaw the discovery of Harappa/Mohenjo-daro; William Jones founded the Asiatic Society of Bengal (1784).",
+      "hi": "अलेक्जेंडर कनिंघम ASI के प्रथम महानिदेशक थे, जॉन मार्शल सिंधु सभ्यता की खोज से और विलियम जोन्स एशियाटिक सोसायटी (1784) से जुड़े थे।"
+    },
+    "keyTakeaway": {
+      "en": "Ashoka's Major Rock Edict XIII gives a vivid account of the Kalinga War (261 BCE) and his remorse.",
+      "hi": "अशोक के 13वें प्रमुख शिलालेख में कलिंग युद्ध (261 ईसा पूर्व) और उसके पश्चाताप का वर्णन मिलता है।"
+    },
+    "didYouKnow": {
+      "en": "The name 'Ashoka' explicitly appears in only four minor rock edicts: Maski, Gujarra, Nittur, and Udegolam.",
+      "hi": "अशोक का व्यक्तिगत नाम केवल चार लघु शिलालेखों—मास्की, गुर्जरा, निट्टूर और उडेगोलम—में स्पष्ट रूप से मिलता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_96",
+    "subject": "Geography",
+    "topic": "Tropic of Cancer in India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "The Tropic of Cancer (23.5° N) passes through how many states of India?",
+      "hi": "कर्क रेखा (23.5° उत्तरी अक्षांश) भारत के कितने राज्यों से होकर गुजरती है?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "hi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Tropic of Cancer passes through 8 Indian states (West to East): Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों (पश्चिम से पूर्व) से गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम।"
+    },
+    "whyWrong": {
+      "en": "Bihar and Odisha lie north and south of the Tropic of Cancer respectively; the exact count is 8 states.",
+      "hi": "बिहार और ओडिशा से कर्क रेखा नहीं गुजरती; राज्यों की सटीक संख्या 8 है।"
+    },
+    "keyTakeaway": {
+      "en": "Ranchi (capital of Jharkhand) is the state capital located closest to/almost directly on the Tropic of Cancer.",
+      "hi": "झारखंड की राजधानी राँची कर्क रेखा के सबसे निकट (लगभग उसी पर) स्थित राजधानी है।"
+    },
+    "didYouKnow": {
+      "en": "The Mahi River in India is the only river in the world that crosses the Tropic of Cancer TWICE.",
+      "hi": "भारत की माही नदी विश्व की एकमात्र नदी है जो कर्क रेखा को दो बार काटती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_97",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which plant hormone is found in gaseous form and is responsible for the ripening of fruits?",
+      "hi": "कौन-सा पादप हार्मोन गैसीय अवस्था में पाया जाता है और फलों को पकाने के लिए उत्तरदायी है?"
+    },
+    "options": {
+      "en": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin",
+        "Ethylene"
+      ],
+      "hi": [
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "साइटोकाइनिन",
+        "एथिलीन (Ethylene)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ethylene (C₂H₄) is the only naturally occurring gaseous plant hormone; it accelerates fruit ripening and senescence.",
+      "hi": "एथिलीन (C₂H₄) एकमात्र प्राकृतिक गैसीय पादप हार्मोन है जो फलों को पकाने में मुख्य भूमिका निभाता है।"
+    },
+    "whyWrong": {
+      "en": "Auxin promotes cell elongation/apical dominance, Gibberellin promotes stem growth/bolting, and Cytokinin promotes cell division.",
+      "hi": "ऑक्सिन कोशिका दीर्घन, जिबरेलिन तने की वृद्धि और साइटोकाइनिन कोशिका विभाजन को बढ़ावा देता है।"
+    },
+    "keyTakeaway": {
+      "en": "Ethylene = Fruit ripening (gaseous); Abscisic Acid (ABA) = Stress hormone (closes stomata during drought).",
+      "hi": "एथिलीन = फल पकाना (गैसीय); एब्सिसिक एसिड (ABA) = तनाव हार्मोन।"
+    },
+    "didYouKnow": {
+      "en": "Artificially, calcium carbide (which releases acetylene gas) is illegally used to ripen fruits, whereas Ethephon (which releases ethylene) is the safer approved compound.",
+      "hi": "कृत्रिम रूप से फलों को पकाने के लिए सुरक्षित रूप में एथेफॉन (Ethephon) का उपयोग किया जाता है जो एथिलीन गैस छोड़ता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_98",
+    "subject": "Polity",
+    "topic": "Comptroller and Auditor General (CAG)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the tenure of the Comptroller and Auditor General (CAG) of India?",
+      "hi": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) का कार्यकाल कितना होता है?"
+    },
+    "options": {
+      "en": [
+        "5 years or 65 years of age, whichever is earlier",
+        "6 years or 65 years of age, whichever is earlier",
+        "6 years or 62 years of age, whichever is earlier",
+        "5 years or 62 years of age, whichever is earlier"
+      ],
+      "hi": [
+        "5 वर्ष या 65 वर्ष की आयु, जो भी पहले हो",
+        "6 वर्ष या 65 वर्ष की आयु, जो भी पहले हो",
+        "6 वर्ष या 62 वर्ष की आयु, जो भी पहले हो",
+        "5 वर्ष या 62 वर्ष की आयु, जो भी पहले हो"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The CAG holds office for a term of 6 years or up to the age of 65 years, whichever is earlier, and can be removed only in the same manner as a Supreme Court Judge.",
+      "hi": "CAG का कार्यकाल 6 वर्ष या 65 वर्ष की आयु (जो भी पहले हो) तक होता है और उन्हें केवल सर्वोच्च न्यायालय के न्यायाधीश की भाँति हटाया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "6 years/62 years applies to State PSC members; 5 years/65 years is not the CAG's statutory term.",
+      "hi": "6 वर्ष/62 वर्ष राज्य लोक सेवा आयोग (SPSC) के सदस्यों पर लागू होता है, CAG पर नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "6 years or 65 years age applies to: CAG, Chief Election Commissioner (CEC), and UPSC Chairman/Members.",
+      "hi": "6 वर्ष या 65 वर्ष की आयु सीमा लागू होती है: CAG, मुख्य निर्वाचन आयुक्त (CEC) और UPSC अध्यक्ष/सदस्यों पर।"
+    },
+    "didYouKnow": {
+      "en": "After demitting office, the CAG is NOT eligible for further office either under the Government of India or any State Government.",
+      "hi": "पदमुक्त होने के बाद CAG केंद्र या किसी भी राज्य सरकार के अधीन किसी अन्य पद के लिए पात्र नहीं होते।"
+    }
+  },
+  {
+    "id": "q_1796741744223_99",
+    "subject": "Current Affairs",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Bhartiya Janata Party returned to power in Delhi after how many years?",
+      "hi": "भारतीय जनता पार्टी (BJP) कितने वर्षों बाद दिल्ली में सत्ता में लौटी?"
+    },
+    "options": {
+      "en": [
+        "21 years",
+        "24 years",
+        "29 years",
+        "27 years"
+      ],
+      "hi": [
+        "21 वर्ष",
+        "24 वर्ष",
+        "29 वर्ष",
+        "27 वर्ष"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The BJP returned to power in Delhi in February 2025 after a gap of 27 years, having last formed the government in Delhi in 1998 (followed by 15 years of Congress rule under Sheila Dikshit and 12 years of AAP rule).",
+      "hi": "भारतीय जनता पार्टी फरवरी 2025 के दिल्ली विधानसभा चुनाव में जीत के साथ पूरे 27 वर्षों बाद (1998 के बाद) दिल्ली की सत्ता में लौटी।"
+    },
+    "whyWrong": {
+      "en": "Calculating from December 1998 to February 2025 gives ~26.2 years (entering the 27th year, officially cited as 27 years), ruling out 21, 24, and 29 years.",
+      "hi": "1998 से 2025 का अंतर 27 वर्ष है, इसलिए 21, 24 और 29 वर्ष गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Delhi Legislative Assembly has 70 seats; Article 239AA (added by the 69th Constitutional Amendment Act, 1991) gives Delhi its special NCT status.",
+      "hi": "दिल्ली विधानसभा में कुल 70 सीटें हैं और अनुच्छेद 239AA (69वाँ संविधान संशोधन, 1991) दिल्ली को विशेष दर्जा देता है।"
+    },
+    "didYouKnow": {
+      "en": "Rekha Gupta took oath as the Chief Minister of Delhi in February 2025, becoming the fourth woman Chief Minister of Delhi (after Sushma Swaraj, Sheila Dikshit, and Atishi).",
+      "hi": "रेखा गुप्ता ने फरवरी 2025 में दिल्ली के मुख्यमंत्री पद की शपथ ली और वे दिल्ली की चौथी महिला मुख्यमंत्री बनीं।"
+    }
   }
 ];
