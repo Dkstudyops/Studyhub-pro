@@ -62,7 +62,6 @@ function getPrimarySource(q) {
       shift: q.source.shift || q.shift || ''
     };
   }
-  // Fallback for older questions: pick most specific exam name (avoiding clutter)
   let primaryExam = q.subject || 'PYQ';
   if (Array.isArray(q.exams) && q.exams.length) {
     const specific = q.exams.find(e => e.toLowerCase().includes('aedo') || e.toLowerCase().includes('tre') || e.toLowerCase().includes('aso'));
@@ -120,7 +119,7 @@ function closeSourceModal() {
 }
 
 function initApp() {
-  document.getElementById('app-version').textContent = CFG.version || 'v5.4 • Clean Source & Rich Solutions';
+  document.getElementById('app-version').textContent = CFG.version || 'v5.4 • Clean Source & Smart Merger';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Multi-Dimensional Tagging`;
   document.getElementById('merger-cur-cnt').textContent = `${QUESTIONS.length} Questions`;
@@ -742,7 +741,7 @@ function shareScorecard() {
   else navigator.clipboard.writeText(lastShareText).then(() => alert('Scorecard copied to clipboard!'));
 }
 
-// --- ADMIN DATA MERGER LOGIC ---
+// --- SMART ADMIN DATA MERGER LOGIC (Updates Existing IDs + Adds New) ---
 function processAndDownloadMerge() {
   const raw = document.getElementById('merger-input').value.trim();
   const statusBox = document.getElementById('merger-status');
@@ -764,14 +763,15 @@ function processAndDownloadMerge() {
 
     const existingIds = new Set(QUESTIONS.map(q => q.id));
     let addedCount = 0;
+    let updatedCount = 0;
     const merged = [...QUESTIONS];
 
-        parsedNew.forEach((item, idx) => {
+    parsedNew.forEach((item, idx) => {
       if (!item || !item.q || !item.options) return;
       if (item.id && existingIds.has(item.id)) {
         const oldIndex = merged.findIndex(x => x.id === item.id);
         if (oldIndex !== -1) merged[oldIndex] = { ...merged[oldIndex], ...item };
-        addedCount++;
+        updatedCount++;
         return;
       }
       const qId = item.id || `q_${Date.now()}_${idx}`;
@@ -780,8 +780,7 @@ function processAndDownloadMerge() {
       addedCount++;
     });
 
-
-    if (!addedCount) throw new Error('No valid new questions found to merge.');
+    if (!addedCount && !updatedCount) throw new Error('No valid questions found to merge.');
 
     const fileOutput = `window.MASTER_QUESTIONS = ${JSON.stringify(merged, null, 2)};\n`;
     const blob = new Blob([fileOutput], { type: 'application/javascript' });
@@ -793,7 +792,7 @@ function processAndDownloadMerge() {
     document.body.removeChild(a);
 
     statusBox.className = 'merge-status ok';
-    statusBox.innerHTML = `✅ <strong>Success!</strong> Merged <strong>${addedCount}</strong> new questions with <strong>${QUESTIONS.length}</strong> old questions.<br>New Total: <strong>${merged.length} Questions</strong>. Upload the downloaded <code>questions.js</code> to GitHub <code>data/</code> folder.`;
+    statusBox.innerHTML = `✅ <strong>Success!</strong> Updated: <strong>${updatedCount}</strong> | New Added: <strong>${addedCount}</strong><br>New Total: <strong>${merged.length} Questions</strong>. Upload the downloaded <code>questions.js</code> to GitHub <code>data/</code> folder.`;
   } catch (err) {
     statusBox.className = 'merge-status err';
     statusBox.textContent = `❌ Format Error: ${err.message}. Make sure you copied the full code block without missing brackets.`;
