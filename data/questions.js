@@ -33,28 +33,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "'Uparikara' was an extra tax levied on all subjects in addition to the regular land tax 'Bhaga'.",
       "hi": "गुप्त प्रशासन में 'उपरिकारा' नियमित भूमि कर के अतिरिक्त सभी प्रजाजनों पर लगाया जाने वाला एक अतिरिक्त कर था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In Gupta revenue administration, 'Uparikara' was an extra tax (cess) levied on all subjects/temporary tenants in addition to the regular land revenue.",
-      "hi": "गुप्तकालीन राजस्व प्रशासन में 'उपरिकारा' नियमित भूमि कर के अतिरिक्त सभी प्रजाजनों पर लगाया जाने वाला एक अतिरिक्त कर था।"
-    },
-    "whyWrong": {
-      "en": "King's 1/6th share of produce was called 'Bhaga'; periodic supplies of fruits/firewood/flowers was 'Bhoga'; and voluntary offering was 'Bali'.",
-      "hi": "उपज का 1/6वाँ हिस्सा 'भाग' (Bhaga), फल-फूल व लकड़ी की आपूर्ति 'भोग' (Bhoga) और स्वैच्छिक भेंट 'बलि' (Bali) कहलाती थी।"
-    },
-    "keyTakeaway": {
-      "en": "Gupta Taxes: Bhaga (1/6th produce) • Bhoga (fruits/flowers) • Bali (voluntary/religious tax) • Uparikara (extra tax) • Vishti (forced labour).",
-      "hi": "गुप्तकालीन कर: भाग (उपज का 1/6) • भोग (फल-फूल) • बलि (स्वैच्छिक भेंट) • उपरिकारा (अतिरिक्त कर) • विष्टि (बेगार)।"
-    },
-    "didYouKnow": {
-      "en": "The Gupta Empire is widely regarded as the 'Golden Age of India' due to advancements in science (Aryabhata), literature (Kalidasa), and temple architecture.",
-      "hi": "विज्ञान, साहित्य और स्थापत्य कला में अभूतपूर्व प्रगति के कारण गुप्त काल को 'भारत का स्वर्ण युग' कहा जाता है।"
     }
   },
   {
@@ -91,28 +69,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The US designated Kenya as a Major Non-NATO Ally (MNNA), the first sub-Saharan African nation to get this status.",
       "hi": "संयुक्त राज्य अमेरिका ने केन्या को प्रमुख गैर-नाटो सहयोगी (MNNA) घोषित किया है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In June 2024, the United States officially designated Kenya as a Major Non-NATO Ally (MNNA), making it the first sub-Saharan African nation to receive this strategic defence status.",
-      "hi": "जून 2024 में संयुक्त राज्य अमेरिका ने केन्या को प्रमुख गैर-नाटो सहयोगी (MNNA) घोषित किया, जिससे वह यह दर्जा पाने वाला पहला उप-सहारा अफ्रीकी देश बन गया।"
-    },
-    "whyWrong": {
-      "en": "Botswana, Nigeria, and Namibia have not been granted MNNA status by the US.",
-      "hi": "बोत्सवाना, नाइजीरिया और नामीबिया को अमेरिका द्वारा MNNA का दर्जा नहीं दिया गया है।"
-    },
-    "keyTakeaway": {
-      "en": "MNNA status grants defence trade, military research, and security cooperation privileges with the US without a mutual defence pact like NATO's Article 5.",
-      "hi": "MNNA दर्जा नाटो के बाहर के सहयोगी देशों को अमेरिका के साथ विशेष रक्षा और सुरक्षा सहयोग की सुविधा देता है।"
-    },
-    "didYouKnow": {
-      "en": "India is NOT an MNNA; instead, the US designated India as a 'Major Defense Partner' (MDP) in 2016—a unique status created specifically for India.",
-      "hi": "भारत MNNA नहीं है; अमेरिका ने 2016 में विशेष रूप से भारत के लिए 'मेजर डिफेंस पार्टनर' (MDP) का दर्जा बनाया था।"
     }
   },
   {
@@ -150,28 +106,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Established in 1911, Central Bank of India was the first Indian commercial bank wholly owned and managed by Indians.",
       "hi": "1911 में स्थापित सेंट्रल बैंक ऑफ इंडिया पूरी तरह से भारतीयों के स्वामित्व और प्रबंधन वाला पहला भारतीय वाणिज्यिक बैंक था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Established on 21 December 1911 by Sir Sorabji Pochkhanawala (with Sir Pherozeshah Mehta as Chairman), the Central Bank of India was the first Indian commercial bank wholly owned and managed by Indians.",
-      "hi": "21 दिसंबर 1911 को सर सोराबजी पोचखानवाला द्वारा स्थापित सेंट्रल बैंक ऑफ इंडिया पूरी तरह से भारतीयों के स्वामित्व और प्रबंधन वाला पहला भारतीय वाणिज्यिक बैंक था।"
-    },
-    "whyWrong": {
-      "en": "Oudh Commercial Bank (1881) had limited Indian management, and Punjab National Bank (1894) was the first bank founded with purely Indian capital, whereas Central Bank of India is specifically recognized as the first 'Swadeshi' bank wholly owned AND managed by Indians.",
-      "hi": "औध कमर्शियल बैंक (1881) सीमित भारतीय प्रबंधन वाला था और PNB (1894) भारतीय पूंजी से खुला पहला बैंक था, जबकि सेंट्रल बैंक ऑफ इंडिया पूर्ण स्वामित्व और प्रबंधन वाला पहला स्वदेशी बैंक था।"
-    },
-    "keyTakeaway": {
-      "en": "First bank in India = Bank of Hindustan (1770); First purely Indian-capital bank = PNB (1894); First wholly Indian owned & managed = Central Bank of India (1911).",
-      "hi": "भारत का पहला बैंक = बैंक ऑफ हिंदुस्तान (1770); पूर्ण स्वदेशी स्वामित्व व प्रबंधन वाला पहला बैंक = सेंट्रल बैंक ऑफ इंडिया (1911)।"
-    },
-    "didYouKnow": {
-      "en": "State Bank of India (SBI) was formed on 1 July 1955 by nationalizing the Imperial Bank of India (which itself was formed in 1921 by merging the three Presidency Banks).",
-      "hi": "भारतीय स्टेट बैंक (SBI) की स्थापना 1 जुलाई 1955 को इंपीरियल बैंक ऑफ इंडिया के राष्ट्रीयकरण से हुई थी।"
     }
   },
   {
@@ -209,28 +143,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Charaka authored the 'Charaka Samhita', a foundational text of Ayurveda.",
       "hi": "चरक ने आयुर्वेद के प्रमुख ग्रंथ 'चरक संहिता' की रचना की।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Acharya Charaka (court physician of Kushana ruler Kanishka) authored the 'Charaka Samhita', the foundational treatise on Ayurvedic internal medicine.",
-      "hi": "आचार्य चरक (कुषाण शासक कनिष्क के राजवैद्य) ने आयुर्वेद के आधारभूत ग्रंथ 'चरक संहिता' की रचना की।"
-    },
-    "whyWrong": {
-      "en": "Sushruta is known as the 'Father of Surgery' (Sushruta Samhita); Patanjali wrote Yoga Sutras and Mahabhashya; Aryabhata was a mathematician-astronomer.",
-      "hi": "सुश्रुत 'शल्य चिकित्सा के जनक' हैं, पतंजलि ने योगसूत्र लिखा और आर्यभट्ट महान गणितज्ञ व खगोलशास्त्री थे।"
-    },
-    "keyTakeaway": {
-      "en": "Brihattrayi (Great Trio) of Ayurveda: Charaka Samhita (Medicine), Sushruta Samhita (Surgery), and Ashtanga Hridaya (Vagbhata).",
-      "hi": "आयुर्वेद की बृहत्त्रयी: चरक संहिता, सुश्रुत संहिता और अष्टांग हृदय (वाग्भट्ट)।"
-    },
-    "didYouKnow": {
-      "en": "Charaka emphasized prevention over cure and described digestion, metabolism, and immunity centuries before modern medicine.",
-      "hi": "चरक ने रोग के उपचार से अधिक रोग की रोकथाम (Prevention) पर बल दिया था।"
     }
   },
   {
@@ -267,28 +179,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Base years were revised to 2022-23 for GDP, 2023-24 for CPI, and 2022-23 for IIP.",
       "hi": "जीडीपी के लिए 2022-23, सीपीआई के लिए 2023-24 और आईआईपी के लिए 2022-23 आधार वर्ष निर्धारित किया गया।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "MoSPI's base-year revision exercise updated the base years from 2011–12 to: GDP = 2022–23, CPI = 2023–24 (based on HCES 2023–24), and IIP = 2022–23.",
-      "hi": "सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा संशोधित आधार वर्ष हैं: GDP = 2022-23, CPI = 2023-24 और IIP = 2022-23।"
-    },
-    "whyWrong": {
-      "en": "Options A, B, and D mismatch the specific revision years assigned to GDP, CPI, and IIP.",
-      "hi": "विकल्प A, B और D में GDP, CPI और IIP के संशोधित आधार वर्षों का क्रम गलत है।"
-    },
-    "keyTakeaway": {
-      "en": "A 'Base Year' is a normal economic year (free from major shocks like pandemics) used as a benchmark (index = 100) to measure real growth and inflation.",
-      "hi": "आधार वर्ष (Base Year) एक सामान्य आर्थिक वर्ष होता है जिसे वास्तविक विकास और मुद्रास्फीति मापने के लिए मानक बनाया जाता है।"
-    },
-    "didYouKnow": {
-      "en": "Previously, India's GDP, IIP, and WPI all used 2011–12 as their base year, while CPI used 2012.",
-      "hi": "इससे पहले भारत में GDP, IIP और WPI का आधार वर्ष 2011–12 था, जबकि CPI का आधार वर्ष 2012 था।"
     }
   },
   {
@@ -326,28 +216,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "As per the official BPSC answer key for Budget 2025 MSME revision, a, b and c are marked correct.",
       "hi": "केंद्रीय बजट 2025 के अनुसार आधिकारिक उत्तर कुंजी में a, b और c सही माना गया है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Union Budget 2025–26 enhanced MSME investment limits by 2.5 times and turnover limits by 2 times (Micro: ₹2.5 Cr / ₹10 Cr; Small: ₹25 Cr / ₹100 Cr; Medium: ₹125 Cr / ₹500 Cr — in BPSC ASO's official key, all three a, b and c were accepted as correct).",
-      "hi": "केंद्रीय बजट 2025–26 में MSME के निवेश मानदंड 2.5 गुना और टर्नओवर मानदंड 2 गुना बढ़ाए गए। BPSC ASO की आधिकारिक उत्तर-कुंजी में a, b और c तीनों को सही माना गया है।"
-    },
-    "whyWrong": {
-      "en": "Partial combinations (A, C, D) omit one of the categories marked valid in the official key.",
-      "hi": "आंशिक विकल्प (A, C, D) आधिकारिक उत्तर-कुंजी के अनुरूप नहीं हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Budget 2025–26 MSME boost: Investment limit × 2.5 and Turnover limit × 2 to help MSMEs scale up without losing benefits.",
-      "hi": "बजट 2025–26 में MSME निवेश सीमा 2.5 गुना और टर्नओवर सीमा 2 गुना बढ़ाई गई।"
-    },
-    "didYouKnow": {
-      "en": "MSMEs contribute roughly 30% to India's GDP and around 45% of India's total exports.",
-      "hi": "MSME क्षेत्र भारत की GDP में लगभग 30% और कुल निर्यात में लगभग 45% योगदान देता है।"
     }
   },
   {
@@ -384,28 +252,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Statements 1 and 2 are correct; Megasthenes visited during Chandragupta Maurya's reign.",
       "hi": "कथन 1 और 2 सही हैं; मेगास्थनीज चंद्रगुप्त मौर्य के दरबार में आया था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Statement 1 is correct: Chandragupta Maurya overthrew Dhana Nanda (~322 BCE) with Chanakya's help. Statement 2 is correct: Ashoka's rock and pillar edicts propagated his ethical code of 'Dhamma'.",
-      "hi": "कथन 1 और 2 सही हैं: चंद्रगुप्त मौर्य ने चाणक्य की सहायता से नंद वंश को समाप्त किया और अशोक के शिलालेखों ने 'धम्म' का प्रचार किया।"
-    },
-    "whyWrong": {
-      "en": "Statement 3 is incorrect because Megasthenes visited the court of Chandragupta Maurya (not Bindusara); the Greek ambassador to Bindusara was Deimachus.",
-      "hi": "कथन 3 गलत है क्योंकि मेगास्थनीज चंद्रगुप्त मौर्य के दरबार में आया था, जबकि बिंदुसार के दरबार में डाइमेकस आया था।"
-    },
-    "keyTakeaway": {
-      "en": "Mauryan Ambassadors: Chandragupta Maurya → Megasthenes (Indica); Bindusara → Deimachus (Syria) & Dionysius (Egypt).",
-      "hi": "मौर्यकालीन राजदूत: चंद्रगुप्त मौर्य → मेगास्थनीज; बिंदुसार → डाइमेकस।"
-    },
-    "didYouKnow": {
-      "en": "Ashoka appointed special officers called 'Dhamma Mahamattas' (mentioned in Major Rock Edict V) to spread Dhamma.",
-      "hi": "अशोक ने धम्म के प्रचार के लिए 'धम्म महामात्र' नामक विशेष अधिकारियों की नियुक्ति की थी (5वाँ शिलालेख)।"
     }
   },
   {
@@ -443,28 +289,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "RBI launched MuleHunter.AI to detect mule bank accounts used in financial fraud.",
       "hi": "भारतीय रिज़र्व बैंक (RBI) ने म्यूल बैंक खातों का पता लगाने के लिए MuleHunter.AI लॉन्च किया है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Reserve Bank Innovation Hub (RBIH), a wholly owned subsidiary of the Reserve Bank of India (RBI), developed and launched MuleHunter.AI to help banks detect 'mule' accounts used for laundering cyber-fraud money.",
-      "hi": "भारतीय रिज़र्व बैंक (RBI) के इनोवेशन हब (RBIH) ने वित्तीय धोखाधड़ी में इस्तेमाल होने वाले 'म्यूल' बैंक खातों की पहचान के लिए MuleHunter.AI लॉन्च किया है।"
-    },
-    "whyWrong": {
-      "en": "SEBI regulates capital markets, CERT-In handles cybersecurity incidents, and NPCI operates retail payment systems like UPI.",
-      "hi": "SEBI पूंजी बाजार का नियामक है, CERT-In साइबर सुरक्षा से और NPCI UPI जैसी भुगतान प्रणालियों से जुड़ा है।"
-    },
-    "keyTakeaway": {
-      "en": "A 'Money Mule' account is a bank account used by criminals to receive and transfer illegally obtained money.",
-      "hi": "'मनी म्यूल' खाता वह बैंक खाता है जिसका उपयोग साइबर अपराधी अवैध धन को ट्रांसफर करने के लिए करते हैं।"
-    },
-    "didYouKnow": {
-      "en": "RBIH (Reserve Bank Innovation Hub) is headquartered in Bengaluru.",
-      "hi": "रिज़र्व बैंक इनोवेशन हब (RBIH) का मुख्यालय बेंगलुरु में स्थित है।"
     }
   },
   {
@@ -501,28 +325,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Only statement 2 is correct. Harappan script was indigenous and they used the potter's wheel.",
       "hi": "केवल कथन 2 सही है। हड़प्पा लिपि स्वदेशी थी और वे कुम्हार के चाक का उपयोग करते थे।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Only Statement 2 is correct: Harappan chert weights were remarkably standardized across the entire civilization (following binary ratios for lower denominations: 1, 2, 4, 8, 16, and decimal for higher).",
-      "hi": "केवल कथन 2 सही है: पूरी हड़प्पा सभ्यता में चर्ट पत्थर के बने मानक बाट और माप में अद्भुत एकरूपता थी (16 के गुणक में)।"
-    },
-    "whyWrong": {
-      "en": "Statement 1 is false because the Harappan pictographic script was completely indigenous (not copied from Egypt/Mesopotamia). Statement 3 is false because Harappan pottery was predominantly wheel-made (fine red ware painted with black designs).",
-      "hi": "कथन 1 गलत है क्योंकि हड़प्पा की भावचित्रात्मक लिपि पूर्णतः स्वदेशी थी। कथन 3 गलत है क्योंकि हड़प्पा के अधिकांश बर्तन कुम्हार के चाक (Potter's wheel) पर बनाए जाते थे।"
-    },
-    "keyTakeaway": {
-      "en": "Harappan Script = Indigenous, pictographic, Boustrophedon (right-to-left then left-to-right), still undeciphered.",
-      "hi": "हड़प्पा लिपि = स्वदेशी, भावचित्रात्मक, बूस्ट्रोफेडन शैली (अभी तक अपठित)।"
-    },
-    "didYouKnow": {
-      "en": "Standard Harappan bricks across all major cities followed a uniform ratio of 4 : 2 : 1 (Length : Breadth : Thickness).",
-      "hi": "हड़प्पा के सभी प्रमुख शहरों में ईंटों का मानक अनुपात 4 : 2 : 1 (लंबाई : चौड़ाई : मोटाई) था।"
     }
   },
   {
@@ -560,28 +362,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Microscope magnification ∝ 1/fo, while telescope magnification = fo/fe.",
       "hi": "सूक्ष्मदर्शी की आवर्धन शक्ति 1/fo के अनुक्रमानुपाती होती है जबकि दूरबीन की fo/fe होती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "For a compound microscope, magnifying power M ≈ (L / f_o) × (D / f_e), so M ∝ 1/f_o (decreases as f_o increases). For an astronomical telescope, M = f_o / f_e, so M ∝ f_o (increases as f_o increases).",
-      "hi": "संयुक्त सूक्ष्मदर्शी की आवर्धन शक्ति M ∝ 1/f_o होती है (अतः f_o बढ़ने पर घटती है), जबकि दूरबीन की आवर्धन शक्ति M = f_o / f_e होती है (अतः f_o बढ़ने पर बढ़ती है)।"
-    },
-    "whyWrong": {
-      "en": "Options A, C, and D contradict the inverse relationship in microscopes and the direct relationship in telescopes.",
-      "hi": "विकल्प A, C और D दोनों यंत्रों के आवर्धन सूत्रों के विपरीत हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Microscope needs SMALL f_o and SMALL f_e; Telescope needs LARGE f_o and SMALL f_e.",
-      "hi": "सूक्ष्मदर्शी के लिए छोटा f_o और दूरबीन के लिए बड़ा f_o आवश्यक होता है।"
-    },
-    "didYouKnow": {
-      "en": "A telescope's objective lens also has a large aperture (diameter) to gather more light from distant faint stars and improve resolving power.",
-      "hi": "दूरबीन के अभिदृश्यक लेंस का द्वारक (aperture) बड़ा रखा जाता है ताकि दूर के तारों से अधिक प्रकाश एकत्र हो सके।"
     }
   },
   {
@@ -619,28 +399,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "World Investment Report is published by UNCTAD, not WTO.",
       "hi": "'विश्व निवेश रिपोर्ट' UNCTAD द्वारा प्रकाशित की जाती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The 'World Investment Report' (which tracks global FDI trends) is the flagship annual report of UNCTAD (UN Conference on Trade and Development), NOT the WTO.",
-      "hi": "'विश्व निवेश रिपोर्ट' (World Investment Report) UNCTAD द्वारा प्रकाशित की जाती है, WTO द्वारा नहीं।"
-    },
-    "whyWrong": {
-      "en": "World Trade Report and World Trade Statistical Review are flagship publications of the World Trade Organization (WTO).",
-      "hi": "विश्व व्यापार रिपोर्ट और विश्व व्यापार सांख्यिकीय समीक्षा WTO के प्रमुख प्रकाशन हैं।"
-    },
-    "keyTakeaway": {
-      "en": "UNCTAD = World Investment Report; WTO = World Trade Report; IMF = World Economic Outlook; World Bank = World Development Report.",
-      "hi": "UNCTAD = विश्व निवेश रिपोर्ट; WTO = विश्व व्यापार रिपोर्ट; IMF = वर्ल्ड इकोनॉमिक आउटलुक; विश्व बैंक = वर्ल्ड डेवलपमेंट रिपोर्ट।"
-    },
-    "didYouKnow": {
-      "en": "Both WTO and UNCTAD are headquartered in Geneva, Switzerland.",
-      "hi": "WTO और UNCTAD दोनों का मुख्यालय जिनेवा (स्विट्जरलैंड) में स्थित है।"
     }
   },
   {
@@ -678,28 +436,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Chinese Renminbi (Yuan) was added as the fifth currency to the IMF's SDR basket.",
       "hi": "चीनी रेनमिनबी को IMF की SDR बास्केट में पांचवीं मुद्रा के रूप में जोड़ा गया है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Chinese Renminbi (Yuan) became the fifth and most recent currency added to the IMF's SDR basket (effective October 1, 2016).",
-      "hi": "चीनी रेनमिनबी (युआन) IMF की SDR बास्केट में जोड़ी जाने वाली पांचवीं और सबसे नवीनतम मुद्रा है (1 अक्टूबर 2016 से प्रभावी)।"
-    },
-    "whyWrong": {
-      "en": "US Dollar, Euro, British Pound, and Japanese Yen were already part of the SDR basket prior to 2016.",
-      "hi": "डॉलर, यूरो, पाउंड और येन 2016 से पहले ही SDR बास्केट में शामिल थे।"
-    },
-    "keyTakeaway": {
-      "en": "5 Currencies in IMF's SDR Basket ('Paper Gold'): USD, Euro, Chinese Renminbi, Japanese Yen, and British Pound.",
-      "hi": "IMF के SDR बास्केट की 5 मुद्राएँ: अमेरिकी डॉलर, यूरो, चीनी रेनमिनबी, जापानी येन और ब्रिटिश पाउंड।"
-    },
-    "didYouKnow": {
-      "en": "The IMF reviews the composition and weights of the SDR currency basket every 5 years.",
-      "hi": "IMF हर 5 वर्ष में SDR मुद्रा बास्केट की संरचना और भार की समीक्षा करता है।"
     }
   },
   {
@@ -736,28 +472,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "All three statements accurately describe Mughal administrative systems.",
       "hi": "तीनों कथन मुगल प्रशासनिक व्यवस्था के बारे में सही हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "All three statements are historically accurate: Akbar's Mansabdari unified civil and military bureaucracy; Raja Todar Mal formulated the 10-year 'Ain-i-Dahsala' revenue settlement (1580) under Akbar; and Jagirdari assigned revenue-collection rights of land (Jagirs) in lieu of cash salaries.",
-      "hi": "तीनों कथन सही हैं: मनसबदारी ने सैन्य व नागरिक सेवाओं को एकीकृत किया, अकबर के समय राजा टोडरमल ने 'दहसाला प्रणाली' (1580) शुरू की, और जागीरदारी में नकद वेतन के बदले राजस्व अधिकार (जागीर) दिए जाते थे।"
-    },
-    "whyWrong": {
-      "en": "None of the three statements contains an error, making 'All three' the right answer.",
-      "hi": "तीनों ही कथन पूर्णतः सत्य हैं, इसलिए 'तीनों' सही उत्तर है।"
-    },
-    "keyTakeaway": {
-      "en": "Ain-i-Dahsala (1580) = Raja Todar Mal (average produce & prices of past 10 years, state share = 1/3rd).",
-      "hi": "आइन-ए-दहसाला (1580) = राजा टोडरमल (पिछले 10 वर्षों की औसत उपज का 1/3 भाग कर)।"
-    },
-    "didYouKnow": {
-      "en": "Land directly under the Mughal Emperor's treasury (not assigned as Jagirs) was called 'Khalisa' land.",
-      "hi": "जो भूमि सीधे मुगल सम्राट के नियंत्रण में होती थी (जागीर में नहीं दी जाती थी), उसे 'खालसा' भूमि कहा जाता था।"
     }
   },
   {
@@ -795,28 +509,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Wind-pollinated flowers lack colorful petals as they do not need to attract insects.",
       "hi": "बिना पंखुड़ियों वाले फूलों का परागण हवा द्वारा होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Wind-pollinated (Anemophilous) flowers—such as grasses, maize, and wheat—do not need to attract pollinators, so they lack bright petals, nectar, and fragrance, and produce light, non-sticky pollen in large quantities.",
-      "hi": "हवा द्वारा परागित (Anemophilous) फूलों (जैसे घास, मक्का, गेहूँ) को कीटों को आकर्षित करने की आवश्यकता नहीं होती, इसलिए उनमें रंगीन पंखुड़ियाँ और मकरंद नहीं होते।"
-    },
-    "whyWrong": {
-      "en": "Insect-, butterfly-, and bird-pollinated flowers rely on bright colorful petals, fragrance, or nectar to attract animal pollinators.",
-      "hi": "कीट, तितली और पक्षी द्वारा परागित फूलों में उन्हें आकर्षित करने के लिए चमकीली पंखुड़ियाँ और मकरंद होते हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Pollination Terms: Wind = Anemophily; Water = Hydrophily; Insects = Entomophily; Birds = Ornithophily; Bats = Chiropterophily.",
-      "hi": "परागण शब्दावली: हवा = एनीमोफिली; जल = हाइड्रोफिली; कीट = एंटोमोफिली; पक्षी = ऑर्निथोफिली।"
-    },
-    "didYouKnow": {
-      "en": "Corn silk (the long tassels on a maize cob) are actually the feathery stigmas and styles adapted to trap wind-borne pollen grains.",
-      "hi": "मक्के के भुट्टे पर दिखने वाले लंबे रेशे वास्तव में वर्तिकाग्र (Stigma) होते हैं जो हवा में उड़ते परागकणों को पकड़ने के लिए बने होते हैं।"
     }
   },
   {
@@ -854,28 +546,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 192, the Governor decides on disqualification after obtaining the opinion of the Election Commission.",
       "hi": "अनुच्छेद 192 के तहत यह प्रश्न राज्यपाल को निर्णय हेतु भेजा जाता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under Article 192 of the Constitution, any question regarding the disqualification of a State Legislature member (under Article 191) is referred to the Governor, whose decision is final—after obtaining and acting according to the opinion of the Election Commission.",
-      "hi": "संविधान के अनुच्छेद 192 के तहत राज्य विधानमंडल के सदस्य की अयोग्यता का प्रश्न निर्णय हेतु राज्यपाल को भेजा जाता है, जो निर्वाचन आयोग की राय के अनुसार अंतिम निर्णय लेते हैं।"
-    },
-    "whyWrong": {
-      "en": "The Election Commission gives binding advice (does not directly receive the final decision power); the President decides for Members of Parliament (Article 103), not State Legislatures.",
-      "hi": "निर्वाचन आयोग केवल परामर्श देता है, और राष्ट्रपति संसद सदस्यों (अनुच्छेद 103) की अयोग्यता पर निर्णय लेते हैं, राज्य विधानमंडल के सदस्यों पर नहीं।"
-    },
-    "keyTakeaway": {
-      "en": "Disqualification (Non-Defection): MP → President (Art. 103); MLA/MLC → Governor (Art. 192). Disqualification (Anti-Defection, 10th Schedule): Speaker / Chairman.",
-      "hi": "अयोग्यता निर्णय: सांसद → राष्ट्रपति (अनु. 103); विधायक → राज्यपाल (अनु. 192); दल-बदल (10वीं अनुसूची) → अध्यक्ष/सभापति।"
-    },
-    "didYouKnow": {
-      "en": "Unlike regular discretionary advice, the opinion of the Election Commission under Articles 103 and 192 is constitutionally BINDING on the President and Governor.",
-      "hi": "अनुच्छेद 103 और 192 के तहत निर्वाचन आयोग की राय राष्ट्रपति और राज्यपाल के लिए संवैधानिक रूप से बाध्यकारी होती है।"
     }
   },
   {
@@ -913,28 +583,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Glass is an amorphous solid regarded as a supercooled liquid.",
       "hi": "काँच एक अक्रिस्टलीय ठोस या अतिशीतित द्रव है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Glass is an amorphous (non-crystalline) solid formed by rapid cooling of molten silica/silicates, lacking a long-range ordered crystal lattice—hence it is scientifically described as a supercooled liquid.",
-      "hi": "काँच (Glass) एक अक्रिस्टलीय ठोस है जो पिघले सिलिकेट्स को तेजी से ठंडा करके बनाया जाता है; इसमें नियमित क्रिस्टल संरचना नहीं होती, इसलिए इसे 'अतिशीतित द्रव' (Supercooled liquid) कहा जाता है।"
-    },
-    "whyWrong": {
-      "en": "An alloy is a metallic mixture, a gel is a colloidal dispersion, and a eutectic mixture is a specific lowest-melting-point blend of substances.",
-      "hi": "मिश्र धातु धात्विक मिश्रण है, जेल एक कोलाइड है और गलनक्रांतिक मिश्रण निश्चित गलनांक वाला मिश्रण होता है।"
-    },
-    "keyTakeaway": {
-      "en": "Glass = Amorphous solid / Supercooled liquid • Main component = Silica (SiO₂).",
-      "hi": "काँच = अक्रिस्टलीय ठोस / अतिशीतित द्रव • मुख्य घटक = सिलिका (SiO₂)।"
-    },
-    "didYouKnow": {
-      "en": "Because glass is an amorphous solid, it softens gradually over a range of temperatures instead of melting at one sharp melting point.",
-      "hi": "अक्रिस्टलीय होने के कारण काँच किसी एक निश्चित गलनांक पर नहीं पिघलता, बल्कि तापमान की एक सीमा में धीरे-धीरे नरम होता है।"
     }
   },
   {
@@ -972,28 +620,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Pyrolusite, Psilomelane, and Braunite are major ores of Manganese.",
       "hi": "ये सभी मैंगनीज (Manganese) के प्रमुख अयस्क हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Pyrolusite (MnO₂), Psilomelane, and Braunite are the principal oxide ores of Manganese.",
-      "hi": "पाइरोलुसाइट (MnO₂), साइलोमेलेन और ब्रूनाइट मैंगनीज (Manganese) के प्रमुख अयस्क हैं।"
-    },
-    "whyWrong": {
-      "en": "Iron ores are Hematite/Magnetite; Copper ores are Chalcopyrite/Malachite; Bauxite itself is the chief ore of Aluminium.",
-      "hi": "लौह अयस्क हेमेटाइट/मैग्नेटाइट हैं, तांबे का अयस्क चैल्कोपाइराइट है और बॉक्साइट स्वयं एल्युमिनियम का अयस्क है।"
-    },
-    "keyTakeaway": {
-      "en": "Manganese is essential for steel manufacturing (roughly 10 kg of manganese is needed per tonne of steel); Madhya Pradesh, Maharashtra, and Odisha are India's top producers.",
-      "hi": "इस्पात निर्माण में मैंगनीज अत्यंत आवश्यक है; मध्य प्रदेश, महाराष्ट्र और ओडिशा भारत के शीर्ष उत्पादक राज्य हैं।"
-    },
-    "didYouKnow": {
-      "en": "Odisha holds the largest reserves of Manganese ore in India, while Madhya Pradesh (Balaghat mines) is often the leading producer.",
-      "hi": "भारत में मैंगनीज का सर्वाधिक भंडार ओडिशा में है, जबकि मध्य प्रदेश (बालाघाट) प्रमुख उत्पादक है।"
     }
   },
   {
@@ -1031,28 +657,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The edible kernel and water of coconut constitute the Endosperm.",
       "hi": "नारियल का खाने योग्य भाग भ्रूणपोष (Endosperm) होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In coconut (a drupe fruit), both the refreshing coconut water (free-nuclear endosperm) and the white fleshy kernel (cellular endosperm) constitute the Endosperm.",
-      "hi": "नारियल का पानी (मुक्त-केंद्रकीय भ्रूणपोष) और सफेद गूदा (कोशिकीय भ्रूणपोष) दोनों मिलकर 'भ्रूणपोष' (Endosperm) कहलाते हैं।"
-    },
-    "whyWrong": {
-      "en": "The fibrous husk is the mesocarp (part of pericarp), and the hard shell is the endocarp—neither is eaten.",
-      "hi": "नारियल का रेशेदार छिलका मध्यफलभित्ति (Mesocarp) और कठोर खोल अंतःफलभित्ति (Endocarp) होता है, जिन्हें खाया नहीं जाता।"
-    },
-    "keyTakeaway": {
-      "en": "Edible parts: Coconut = Endosperm; Mango = Mesocarp; Apple = Thalamus (False fruit); Litchi = Fleshy Aril.",
-      "hi": "खाने योग्य भाग: नारियल = भ्रूणपोष; आम = मध्यफलभित्ति; सेब = पुष्पासन; लीची = एरिल (Aril)।"
-    },
-    "didYouKnow": {
-      "en": "Tender coconut water is naturally sterile and rich in potassium and cytokinins, making it an excellent natural rehydration drink.",
-      "hi": "कच्चे नारियल का पानी प्राकृतिक रूप से पोटैशियम और साइटोकाइनिन से भरपूर होता है।"
     }
   },
   {
@@ -1089,28 +693,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Budget 2025 launched a 6-year mission focusing on Tur, Urad, and Masoor.",
       "hi": "बजट 2025 में तुअर, उड़द और मसूर पर केंद्रित 6-वर्षीय मिशन की घोषणा की गई।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Union Budget 2025–26 announced a 6-year 'Mission for Aatmanirbharta in Pulses' with a special focus on three deficit pulses: Tur (Arhar), Urad, and Masoor.",
-      "hi": "केंद्रीय बजट 2025–26 में 'दालों में आत्मनिर्भरता मिशन' के तहत तुअर (अरहर), उड़द और मसूर पर केंद्रित 6-वर्षीय मिशन की घोषणा की गई।"
-    },
-    "whyWrong": {
-      "en": "Statement b gives the wrong duration (5 years) and crop (Moong); statement c (Pulse Export Zones in every state) was not announced in Budget 2025.",
-      "hi": "कथन b में अवधि (5 वर्ष) व फसल (मूंग) गलत है, और कथन c (हर राज्य में निर्यात क्षेत्र) बजट में घोषित नहीं था।"
-    },
-    "keyTakeaway": {
-      "en": "Under this 6-year mission, central agencies NAFED and NCCF will procure 100% of Tur, Urad, and Masoor offered by registered farmers for the next 4 years.",
-      "hi": "इस मिशन के तहत केंद्रीय एजेंसियाँ NAFED और NCCF पंजीकृत किसानों से तुअर, उड़द और मसूर की खरीद करेंगी।"
-    },
-    "didYouKnow": {
-      "en": "India is the world's largest producer, consumer, and importer of pulses.",
-      "hi": "भारत विश्व में दालों का सबसे बड़ा उत्पादक, उपभोक्ता और आयातक देश है।"
     }
   },
   {
@@ -1147,28 +729,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 200, 1, 2 and 3 are valid; a Money Bill cannot be returned.",
       "hi": "अनुच्छेद 200 के तहत कथन 1, 2 और 3 सही हैं; धन विधेयक वापस नहीं लौटाया जा सकता।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under Article 200 of the Constitution, when an ordinary bill is presented to the Governor, they may (1) give assent, (2) return it for reconsideration, (3) withhold assent, or (4th option) reserve it for the President's consideration.",
-      "hi": "अनुच्छेद 200 के तहत राज्यपाल विधेयक पर सहमति दे सकता है (1), पुनर्विचार हेतु लौटा सकता है (2), सहमति रोक सकता है (3) या राष्ट्रपति के लिए आरक्षित रख सकता है।"
-    },
-    "whyWrong": {
-      "en": "Statement 4 is incorrect because a Money Bill is introduced only with the Governor's prior recommendation and CANNOT be returned by the Governor for reconsideration.",
-      "hi": "कथन 4 गलत है क्योंकि धन विधेयक (Money Bill) को राज्यपाल पुनर्विचार के लिए वापस नहीं लौटा सकता।"
-    },
-    "keyTakeaway": {
-      "en": "Article 200 = Governor's assent to State Bills; Article 201 = Bills reserved for the President's consideration.",
-      "hi": "अनुच्छेद 200 = राज्य विधेयकों पर राज्यपाल की स्वीकृति; अनुच्छेद 201 = राष्ट्रपति के विचारार्थ आरक्षित विधेयक।"
-    },
-    "didYouKnow": {
-      "en": "If the State Legislature passes a returned ordinary bill again (with or without amendments), the Governor MUST give assent to it.",
-      "hi": "यदि राज्य विधानमंडल लौटाए गए साधारण विधेयक को दोबारा पारित कर दे, तो राज्यपाल को उस पर स्वीकृति देनी ही होती है।"
     }
   },
   {
@@ -1206,28 +766,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Valence electrons in the outermost shell determine chemical reactivity and bonding.",
       "hi": "बाहरी कोश के वैलेंस इलेक्ट्रॉन परमाणु का रासायनिक व्यवहार तय करते हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Chemical reactions involve the sharing, losing, or gaining of electrons in the outermost shell (valence electrons), so valence electrons govern an atom's valency and chemical properties.",
-      "hi": "रासायनिक अभिक्रियाओं में परमाणु के सबसे बाहरी कोश के इलेक्ट्रॉन (वैलेंस इलेक्ट्रॉन) ही भाग लेते हैं, इसलिए वे रासायनिक व्यवहार तय करते हैं।"
-    },
-    "whyWrong": {
-      "en": "Neutron number and mass number affect isotopic mass and nuclear stability, not chemical reactivity.",
-      "hi": "न्यूट्रॉन संख्या और द्रव्यमान संख्या समस्थानिक द्रव्यमान व नाभिकीय स्थिरता को प्रभावित करते हैं, रासायनिक व्यवहार को नहीं।"
-    },
-    "keyTakeaway": {
-      "en": "Elements in the same group of the Periodic Table have the same number of valence electrons and therefore show similar chemical properties.",
-      "hi": "आवर्त सारणी के एक ही वर्ग (Group) के तत्वों में वैलेंस इलेक्ट्रॉनों की संख्या समान होती है, इसलिए उनके रासायनिक गुण समान होते हैं।"
-    },
-    "didYouKnow": {
-      "en": "Isotopes of an element (like ¹²C and ¹⁴C) have different neutron numbers and atomic masses, yet identical chemical properties because they have the same valence electrons.",
-      "hi": "समस्थानिकों (Isotopes) का परमाणु भार अलग होता है, लेकिन समान वैलेंस इलेक्ट्रॉनों के कारण उनके रासायनिक गुण एक जैसे होते हैं।"
     }
   },
   {
@@ -1264,28 +802,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "States' share of taxes (~22%) > Interest (~20%) > Central Sector Schemes (~16%) > Centrally Sponsored Schemes (~8%).",
       "hi": "राज्यों का कर हिस्सा (~22%) > ब्याज (~20%) > केंद्रीय क्षेत्र योजना (~16%) > केंद्र प्रायोजित योजना (~8%)।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In the Union Budget 2025–26 'Rupee Goes To' chart, the descending order of expenditure shares is: States' share of taxes & duties (22%) > Interest payments (20%) > Central Sector Schemes (16%) > Centrally Sponsored Schemes (8%).",
-      "hi": "केंद्रीय बजट 2025–26 ('रुपया कहाँ जाता है') के अनुसार घटता क्रम है: राज्यों का कर हिस्सा (22%) > ब्याज भुगतान (20%) > केंद्रीय क्षेत्र योजनाएँ (16%) > केंद्र प्रायोजित योजनाएँ (8%)।"
-    },
-    "whyWrong": {
-      "en": "Option A swaps States' share (22%) and Interest payments (20%); Options B and D wrongly put Centrally Sponsored Schemes (8%) above Central Sector Schemes (16%).",
-      "hi": "विकल्प A में राज्यों का हिस्सा (22%) और ब्याज (20%) उल्टा है; विकल्प B और D में केंद्र प्रायोजित योजनाओं को ऊपर रखा गया है जो गलत है।"
-    },
-    "keyTakeaway": {
-      "en": "Budget 2025–26 Top 3 Expenditure Outflows: States' Share of Taxes (22%) > Interest Payments (20%) > Central Sector Schemes (16%).",
-      "hi": "बजट 2025–26 में शीर्ष 3 व्यय: राज्यों का कर हिस्सा (22%) > ब्याज भुगतान (20%) > केंद्रीय क्षेत्र योजनाएँ (16%)।"
-    },
-    "didYouKnow": {
-      "en": "On the revenue side ('Rupee Comes From') in Budget 2025–26, Borrowings & Other Liabilities (24%) and Income Tax (22%) were the top two sources.",
-      "hi": "बजट 2025–26 में आय ('रुपया कहाँ से आता है') के शीर्ष दो स्रोत उधार व अन्य देयताएँ (24%) और आयकर (22%) थे।"
     }
   },
   {
@@ -1323,28 +839,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Angiosperm xylem consists of tracheids, vessels, xylem fibers, and xylem parenchyma.",
       "hi": "एंजियोस्पर्म जाइलम वाहिनिकाओं, वाहिकाओं और रेशों से बना होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Xylem in angiosperms (flowering plants) is a complex permanent tissue composed of four elements: tracheids, vessels, xylem fibers, and xylem parenchyma.",
-      "hi": "आवृतबीजी (Angiosperms) पौधों में जाइलम चार तत्वों—वाहिनिकाओं (Tracheids), वाहिकाओं (Vessels), जाइलम रेशों और जाइलम पैरेन्काइमा—से बना होता है।"
-    },
-    "whyWrong": {
-      "en": "Sieve elements belong to Phloem (not Xylem), and options B and D are incomplete because angiosperm xylem characteristically contains BOTH tracheids and vessels.",
-      "hi": "चालनी (Sieve) तत्व फ्लोएम का भाग हैं, और विकल्प B व D अधूरे हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Presence of Xylem Vessels is a characteristic feature of Angiosperms (absent in most Gymnosperms and Pteridophytes).",
-      "hi": "जाइलम वाहिकाओं (Vessels) की उपस्थिति आवृतबीजी (Angiosperms) पौधों की प्रमुख विशेषता है।"
-    },
-    "didYouKnow": {
-      "en": "Among the four components of xylem, ONLY Xylem Parenchyma is living; tracheids, vessels, and xylem fibers are dead at maturity.",
-      "hi": "जाइलम के चार घटकों में केवल 'जाइलम पैरेन्काइमा' जीवित होता है, बाकी तीनों परिपक्व होने पर मृत होते हैं।"
     }
   },
   {
@@ -1382,28 +876,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Persian ruler Nadir Shah looted the Peacock Throne in 1739 after defeating Muhammad Shah.",
       "hi": "फ़ारसी आक्रमणकारी नादिर शाह 1739 में मयूर सिंहासन ले गया था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "After defeating Mughal Emperor Muhammad Shah at the Battle of Karnal (February 1739), Persian invader Nadir Shah sacked Delhi and carried away Shah Jahan's Peacock Throne (Takht-i-Taus) and the Koh-i-Noor diamond.",
-      "hi": "फरवरी 1739 में करनाल के युद्ध में मुहम्मद शाह को हराने के बाद फ़ारसी आक्रमणकारी नादिर शाह दिल्ली से मयूर सिंहासन (तख्त-ए-ताऊस) और कोहिनूर हीरा ले गया।"
-    },
-    "whyWrong": {
-      "en": "Ahmad Shah Abdali invaded later (1748–1761, Third Battle of Panipat); Genghis Khan was from the 13th century.",
-      "hi": "अहमद शाह अब्दाली ने बाद में (1748–1761) आक्रमण किया था, और चंगेज़ खान 13वीं सदी का था।"
-    },
-    "keyTakeaway": {
-      "en": "Battle of Karnal (1739): Nadir Shah ('Napoleon of Iran') defeated Muhammad Shah Rangila.",
-      "hi": "करनाल का युद्ध (1739): नादिर शाह ('ईरान का नेपोलियन') ने मुहम्मद शाह रंगीला को हराया।"
-    },
-    "didYouKnow": {
-      "en": "The chief architect/goldsmith who designed Shah Jahan's Peacock Throne was Bebadal Khan.",
-      "hi": "शाहजहाँ के मयूर सिंहासन का मुख्य शिल्पकार बेबादल खान था।"
     }
   },
   {
@@ -1440,28 +912,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Turkey imposed restrictions/ban on arms exports to India.",
       "hi": "तुर्की ने भारत को हथियारों के निर्यात पर प्रतिबंध लगाया है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Turkey imposed a ban/restriction on the export of arms and defence-related items to India amid geopolitical tensions and its alignment with Pakistan.",
-      "hi": "तुर्की ने भू-राजनीतिक तनावों के बीच भारत को हथियारों और रक्षा संबंधी वस्तुओं के निर्यात पर प्रतिबंध लगाया।"
-    },
-    "whyWrong": {
-      "en": "Russia is India's largest long-standing defence supplier, while UAE and Qatar maintain strategic/economic ties with India.",
-      "hi": "रूस भारत का सबसे बड़ा पारंपरिक रक्षा आपूर्तिकर्ता है, जबकि यूएई और क़तार के साथ भारत के रणनीतिक संबंध हैं।"
-    },
-    "keyTakeaway": {
-      "en": "India's top defence import partners (SIPRI data): Russia, France, Israel, and the USA.",
-      "hi": "भारत के प्रमुख रक्षा आपूर्तिकर्ता देश: रूस, फ्रांस, इज़राइल और अमेरिका।"
-    },
-    "didYouKnow": {
-      "en": "In 2022, Turkey officially changed its English name at the United Nations from 'Turkey' to 'Türkiye'.",
-      "hi": "2022 में तुर्की ने संयुक्त राष्ट्र में अपना आधिकारिक अंग्रेजी नाम बदलकर 'तुर्किये' (Türkiye) कर दिया।"
     }
   },
   {
@@ -1498,28 +948,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Bihar's plain largely falls under Koppen's 'Cwg' (Monsoon with dry winter).",
       "hi": "कोपेन वर्गीकरण के अनुसार बिहार मुख्यतः 'Cwg' जलवायु क्षेत्र में आता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under Koppen's climate classification, most of the Ganga Plain—including North and Central Bihar—falls under the 'Cwg' type (Mesothermal / Monsoon type with dry winter).",
-      "hi": "कोपेन के जलवायु वर्गीकरण के अनुसार गंगा का मैदानी क्षेत्र (बिहार का अधिकांश भाग) 'Cwg' (शुष्क शीत ऋतु वाली मानसूनी जलवायु) के अंतर्गत आता है।"
-    },
-    "whyWrong": {
-      "en": "Aw represents Tropical Savanna (southernmost fringe of Bihar/Peninsular India); Bshw is Semi-arid steppe (Rajasthan); As is Coromandel coast (dry summer).",
-      "hi": "Aw उष्णकटिबंधीय सवाना (दक्षिणी सीमा/प्रायद्वीपीय भारत), Bshw अर्ध-शुष्क (राजस्थान) और As कोरोमंडल तट की जलवायु है।"
-    },
-    "keyTakeaway": {
-      "en": "Koppen's Bihar Climate: North & Central Bihar = Cwg (dominant); Extreme South Bihar = Aw.",
-      "hi": "कोपेन के अनुसार बिहार: अधिकांश भाग (उत्तर व मध्य बिहार) = Cwg; सुदूर दक्षिण बिहार = Aw।"
-    },
-    "didYouKnow": {
-      "en": "In Koppen's code 'Cwg': 'C' = warm temperate, 'w' = dry winter, and 'g' = Ganga-type temperature regime (hottest month occurs before the summer monsoon).",
-      "hi": "'Cwg' में 'g' का अर्थ 'गंगा-प्रकार' (Ganga-type) होता है, जहाँ सबसे गर्म महीना मानसून आने से पहले होता है।"
     }
   },
   {
@@ -1558,28 +986,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "James Clerk Maxwell proved light is an electromagnetic wave.",
       "hi": "जेम्स क्लार्क मैक्सवेल ने यह सिद्धांत दिया था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Scottish physicist James Clerk Maxwell unified electricity and magnetism through Maxwell's equations (1864–65) and predicted that light is a transverse electromagnetic wave.",
-      "hi": "स्कॉटिश भौतिक विज्ञानी जेम्स क्लार्क मैक्सवेल ने विद्युत और चुंबकत्व को एकीकृत कर यह सिद्धांत दिया कि प्रकाश एक विद्युत चुंबकीय तरंग है।"
-    },
-    "whyWrong": {
-      "en": "Newton proposed the corpuscular (particle) theory of light; Oersted discovered magnetic effect of current; Faraday discovered electromagnetic induction.",
-      "hi": "न्यूटन ने प्रकाश का कणिका सिद्धांत दिया, ऑरस्टेड ने धारा का चुंबकीय प्रभाव और फैराडे ने विद्युत चुंबकीय प्रेरण की खोज की।"
-    },
-    "keyTakeaway": {
-      "en": "Maxwell predicted EM waves theoretically; Heinrich Hertz experimentally produced and verified them in 1887.",
-      "hi": "मैक्सवेल ने विद्युत चुंबकीय तरंगों की सैद्धांतिक भविष्यवाणी की और हेनरिक हर्ट्ज़ ने 1887 में इन्हें प्रयोग द्वारा सिद्ध किया।"
-    },
-    "didYouKnow": {
-      "en": "Maxwell's speed of electromagnetic waves in vacuum is given by c = 1 / √(μ₀ε₀) ≈ 3 × 10⁸ m/s.",
-      "hi": "निर्वात में विद्युत चुंबकीय तरंगों की चाल का सूत्र c = 1 / √(μ₀ε₀) है।"
     }
   },
   {
@@ -1617,28 +1023,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Removing the apical bud eliminates auxin inhibition, allowing lateral buds to grow.",
       "hi": "शीर्षस्थ कलियों को हटाने से पार्श्व कलियों की वृद्धि को बढ़ावा मिलता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In apical dominance, Auxin produced at the growing shoot tip (apical bud) inhibits the growth of lateral (axillary) buds. Removing the apical bud (decapitation) removes this inhibition and promotes lateral branching.",
-      "hi": "शीर्षस्थ प्रभुत्व में शीर्षस्थ कली में बनने वाला ऑक्सिन पार्श्व कलियों की वृद्धि को रोकता है। शीर्षस्थ कली को हटाने (Decapitation) से पार्श्व कलियाँ तेजी से बढ़ती हैं।"
-    },
-    "whyWrong": {
-      "en": "Auxin INHIBITS (does not stimulate) lateral buds, whereas Cytokinin counteracts apical dominance and promotes lateral bud growth.",
-      "hi": "ऑक्सिन पार्श्व कलियों को उत्तेजित नहीं बल्कि बाधित करता है, जबकि साइटोकाइनिन पार्श्व वृद्धि को बढ़ावा देता है।"
-    },
-    "keyTakeaway": {
-      "en": "Decapitation (removing shoot tips) is widely used in tea plantations and hedge-making to produce bushy plants.",
-      "hi": "चाय के बागानों और झाड़ियों को घना बनाने के लिए शीर्षस्थ कलियों की छँटाई (Decapitation) की जाती है।"
-    },
-    "didYouKnow": {
-      "en": "Auxin (IAA) was the first plant hormone to be discovered (studied by Charles Darwin and isolated by F.W. Went).",
-      "hi": "ऑक्सिन (IAA) खोजा जाने वाला पहला पादप हार्मोन था।"
     }
   },
   {
@@ -1675,28 +1059,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Both statements a and b are true (from the 2023/24 HDR released in 2024), so neither is false.",
       "hi": "दोनों कथन सत्य हैं, इसलिए न तो a और न ही b असत्य है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Both statements a and b are TRUE as per UNDP's Human Development Report 2023–24 (released in March 2024): its theme was 'Breaking the Gridlock: Reimagining Cooperation in a Polarized World' and India ranked 134th out of 193 countries. Since the question asks which is NOT true, 'Neither a nor b' is correct.",
-      "hi": "UNDP की मानव विकास रिपोर्ट 2023–24 के अनुसार दोनों कथन a और b बिल्कुल सत्य हैं (भारत की रैंक 134 थी)। चूंकि प्रश्न में पूछा गया है कि कौन-सा सत्य 'नहीं' है, इसलिए 'न तो a और न ही b' सही उत्तर है।"
-    },
-    "whyWrong": {
-      "en": "Because neither statement is false, selecting Only a, Only b, or Both a and b is incorrect.",
-      "hi": "कोई भी कथन असत्य नहीं है, इसलिए अन्य विकल्प गलत हैं।"
-    },
-    "keyTakeaway": {
-      "en": "HDI (published by UNDP) is based on 3 dimensions: Life Expectancy at birth (Health), Mean & Expected Years of Schooling (Education), and GNI per capita (PPP).",
-      "hi": "HDI (UNDP द्वारा जारी) के 3 आधार हैं: जीवन प्रत्याशा (स्वास्थ्य), शिक्षा (स्कूली शिक्षा के वर्ष) और प्रति व्यक्ति GNI।"
-    },
-    "didYouKnow": {
-      "en": "The Human Development Index (HDI) was developed in 1990 by Pakistani economist Mahbub ul Haq along with Indian Nobel laureate Amartya Sen.",
-      "hi": "मानव विकास सूचकांक (HDI) को 1990 में महबूब उल हक और भारतीय नोबेल विजेता अमर्त्य सेन ने विकसित किया था।"
     }
   },
   {
@@ -1734,28 +1096,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Nickel, Iron, and Cobalt are ferromagnetic substances.",
       "hi": "निकल एक लौह-चुम्बकीय पदार्थ है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Nickel (Ni), along with Iron (Fe), Cobalt (Co), and Gadolinium (Gd), is strongly attracted by a magnetic field and can be permanently magnetized—making it ferromagnetic.",
-      "hi": "निकल (Ni), लोहा (Fe) और कोबाल्ट (Co) चुंबकीय क्षेत्र द्वारा प्रबल रूप से आकर्षित होते हैं और स्थायी चुंबक बना सकते हैं, इसलिए ये लौह-चुम्बकीय (Ferromagnetic) हैं।"
-    },
-    "whyWrong": {
-      "en": "Gold and wood are diamagnetic (weakly repelled by magnets), while pure manganese is paramagnetic/antiferromagnetic at room temperature.",
-      "hi": "सोना और लकड़ी प्रतिचुम्बकीय (Diamagnetic) हैं, जबकि मैंगनीज सामान्य ताप पर अनुचुम्बकीय होता है।"
-    },
-    "keyTakeaway": {
-      "en": "Classic Ferromagnetic Trio: Iron (Fe), Cobalt (Co), and Nickel (Ni).",
-      "hi": "प्रमुख लौह-चुम्बकीय त्रिक: लोहा (Fe), कोबाल्ट (Co) और निकल (Ni)।"
-    },
-    "didYouKnow": {
-      "en": "Above a specific temperature called the 'Curie Temperature', a ferromagnetic material loses its ferromagnetism and becomes paramagnetic.",
-      "hi": "'क्यूरी ताप' (Curie Temperature) से ऊपर गर्म करने पर लौह-चुम्बकीय पदार्थ अपना लौह-चुम्बकत्व खोकर अनुचुम्बकीय बन जाते हैं।"
     }
   },
   {
@@ -1793,28 +1133,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Questions on matters sub-judice (pending before a court) are inadmissible in Parliament.",
       "hi": "न्यायालय में विचाराधीन (Sub-judice) विषय पर संसद में प्रश्न नहीं पूछा जा सकता।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under the Rules of Procedure and Conduct of Business in Parliament, questions relating to matters that are sub-judice (currently pending adjudication before any court of law) are inadmissible to preserve judicial independence.",
-      "hi": "संसद के प्रक्रिया एवं कार्य संचालन नियमों के अनुसार, जो विषय किसी न्यायालय में विचाराधीन (Sub-judice) हैं, उन पर प्रश्न नहीं पूछा जा सकता ताकि न्यायपालिका की स्वतंत्रता बनी रहे।"
-    },
-    "whyWrong": {
-      "en": "Starred questions (oral answer + supplementary questions allowed), Short Notice questions (urgent public importance), and Supplementary questions are all standard permissible parliamentary tools.",
-      "hi": "तारांकित प्रश्न, अल्प सूचना प्रश्न और पूरक प्रश्न—ये तीनों संसद में प्रश्नकाल के दौरान पूछे जाने वाले वैध प्रश्न प्रकार हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Question Hour (first hour of parliamentary sitting): Starred (oral + supplementary allowed), Unstarred (written, no supplementary), Short Notice (<10 days' notice, oral).",
-      "hi": "प्रश्नकाल: तारांकित (मौखिक + पूरक प्रश्न), अतारांकित (लिखित, पूरक नहीं), अल्प सूचना (10 दिन से कम नोटिस, मौखिक)।"
-    },
-    "didYouKnow": {
-      "en": "Similarly, Article 121 bars Parliament from discussing the conduct of any Supreme Court or High Court judge in the discharge of their duties, except during a removal motion.",
-      "hi": "अनुच्छेद 121 के तहत महाभियोग प्रस्ताव को छोड़कर संसद में किसी न्यायाधीश के आचरण पर चर्चा नहीं की जा सकती।"
     }
   },
   {
@@ -1852,28 +1170,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Sublimation=2, Distillation=1, Evaporation=5, Filtration=4, Condensation=3.",
       "hi": "सही मिलान: i-2, ii-1, iii-5, iv-4, v-3."
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The correct matches are: Sublimation (solid directly to gas, e.g., camphor) = 2; Distillation (separating miscible liquids by boiling points) = 1; Evaporation (liquid to vapour below boiling point) = 5; Filtration (separating insoluble solid from liquid) = 4; Condensation (gas to liquid) = 3.",
-      "hi": "सही मिलान: ऊर्ध्वपातन (ठोस से सीधे गैस) = 2, आसवन = 1, वाष्पीकरण = 5, निस्पंदन = 4, और संघनन (गैस से द्रव) = 3।"
-    },
-    "whyWrong": {
-      "en": "Options A, B, and D mismatch the phase-change and separation definitions of sublimation and condensation.",
-      "hi": "विकल्प A, B और D में ऊर्ध्वपातन और संघनन की परिभाषाओं का मिलान गलत है।"
-    },
-    "keyTakeaway": {
-      "en": "Common sublimable substances asked in exams: Camphor, Naphthalene, Ammonium chloride (NH₄Cl), Iodine, and Dry Ice (solid CO₂).",
-      "hi": "ऊर्ध्वपातन दर्शाने वाले प्रमुख पदार्थ: कपूर, नेफ़थलीन, अमोनियम क्लोराइड, आयोडीन और शुष्क बर्फ (ठोस CO₂)।"
-    },
-    "didYouKnow": {
-      "en": "Fractional distillation is used in oil refineries to separate crude petroleum into petrol, diesel, kerosene, and LPG.",
-      "hi": "तेल शोधनशालाओं में कच्चे पेट्रोलियम से पेट्रोल, डीज़ल व केरोसिन अलग करने के लिए प्रभाजी आसवन (Fractional distillation) का उपयोग होता है।"
     }
   },
   {
@@ -1911,28 +1207,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Temperate zone lies between 40° and 60° latitudes.",
       "hi": "शीतोष्ण (Temperate) जलवायु क्षेत्र 40°–60° अक्षांश के आसपास स्थित है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Temperate Zone lies in the mid-latitudes (broadly between 23.5° and 66.5°, with its core cool-temperate belt around 40°–60° N/S), characterized by moderate temperatures and four distinct seasons.",
-      "hi": "शीतोष्ण (Temperate) जलवायु क्षेत्र मध्य अक्षांशों (मुख्यतः 40°–60° उत्तर/दक्षिण) में स्थित है, जहाँ मध्यम तापमान और चार स्पष्ट ऋतुएँ होती हैं।"
-    },
-    "whyWrong": {
-      "en": "Tropical lies between 0°–23.5°, Subtropical around 23.5°–35°/40°, and Arctic/Polar beyond 66.5° latitude.",
-      "hi": "उष्णकटिबंधीय 0°–23.5°, उपोष्णकटिबंधीय ~23.5°–35° और आर्कटिक/ध्रुवीय क्षेत्र 66.5° के पार स्थित है।"
-    },
-    "keyTakeaway": {
-      "en": "Earth's 3 Heat Zones: Torrid/Tropical (0°–23.5°) • Temperate (23.5°–66.5°) • Frigid/Polar (66.5°–90°).",
-      "hi": "पृथ्वी के 3 ताप कटिबंध: उष्ण (0°–23.5°) • शीतोष्ण (23.5°–66.5°) • शीत (66.5°–90°)।"
-    },
-    "didYouKnow": {
-      "en": "In the Southern Hemisphere between 40°S and 60°S, strong westerly winds blow unimpeded over oceans, famously called the 'Roaring Forties' and 'Furious Fifties'.",
-      "hi": "दक्षिणी गोलार्ध में 40°S–60°S के बीच चलने वाली तीव्र पछुआ पवनों को 'गरजता चालीसा' और 'प्रचंड पचासा' कहा जाता है।"
     }
   },
   {
@@ -1970,28 +1244,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "All three statements about the Vijayanagara Empire are correct.",
       "hi": "विजयनगर साम्राज्य के संबंध में तीनों कथन सही हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "All three statements are correct: Harihara I and Bukka I founded Vijayanagara in 1336 CE on the banks of the Tungabhadra; Krishnadevaraya authored 'Amuktamalyada' in Telugu; and after the Battle of Talikota (1565), the Deccan Sultanates sacked Hampi.",
-      "hi": "तीनों कथन सही हैं: 1336 में हरिहर व बुक्का ने स्थापना की, कृष्णदेवराय ने तेलुगु में 'आमुक्तमाल्यद' लिखा, और 1565 के तालीकोटा युद्ध के बाद हम्पी को लूटा गया।"
-    },
-    "whyWrong": {
-      "en": "Since every statement is historically verified, 'All three' is the correct choice.",
-      "hi": "तीनों कथन ऐतिहासिक रूप से सत्य हैं, इसलिए 'तीनों' सही विकल्प है।"
-    },
-    "keyTakeaway": {
-      "en": "4 Dynasties of Vijayanagara (Chronological): Sangama → Saluva → Tuluva (Krishnadevaraya) → Aravidu.",
-      "hi": "विजयनगर के 4 राजवंश (क्रम से): संगम → सालुव → तुलुव (कृष्णदेवराय) → अराविडु।"
-    },
-    "didYouKnow": {
-      "en": "The Battle of Talikota (January 1565) is also known as the 'Battle of Rakshasa-Tangadi' or 'Battle of Bannihatti'.",
-      "hi": "तालीकोटा के युद्ध (1565) को 'राक्षसी-तंगड़ी का युद्ध' या 'बन्नीहट्टी का युद्ध' भी कहा जाता है।"
     }
   },
   {
@@ -2028,28 +1280,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "India assumed the Chairmanship of ADPC for 2024–25.",
       "hi": "भारत ने 2024-25 के लिए ADPC की अध्यक्षता संभाली है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "India assumed the Chairmanship of the Asian Disaster Preparedness Center (ADPC) for the 2024–25 term from China in July 2024 in Bangkok.",
-      "hi": "भारत ने जुलाई 2024 में बैंकॉक में चीन से 2024-25 कार्यकाल के लिए एशियाई आपदा तैयारी केंद्र (ADPC) की अध्यक्षता ग्रहण की।"
-    },
-    "whyWrong": {
-      "en": "Thailand hosts ADPC's headquarters (Bangkok), but the 2024–25 Chairmanship was assumed by India.",
-      "hi": "थाईलैंड (बैंकॉक) में ADPC का मुख्यालय है, जबकि 2024-25 की अध्यक्षता भारत ने संभाली।"
-    },
-    "keyTakeaway": {
-      "en": "ADPC is an autonomous international organization headquartered in Bangkok, Thailand, with 9 founding member countries including India.",
-      "hi": "ADPC का मुख्यालय बैंकॉक (थाईलैंड) में है और भारत इसके 9 संस्थापक सदस्य देशों में से एक है।"
-    },
-    "didYouKnow": {
-      "en": "India also spearheaded the global Coalition for Disaster Resilient Infrastructure (CDRI), launched by PM Modi at the UN Climate Summit in 2019 (HQ: New Delhi).",
-      "hi": "भारत ने आपदा प्रतिरोधी बुनियादी ढाँचे के लिए गठबंधन (CDRI, मुख्यालय: नई दिल्ली) की भी पहल की है।"
     }
   },
   {
@@ -2087,28 +1317,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "National Turmeric Board headquarters is located at Nizamabad, Telangana.",
       "hi": "राष्ट्रीय हल्दी बोर्ड का मुख्यालय निजामाबाद, तेलंगाना में है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The headquarters of the National Turmeric Board (under the Ministry of Commerce and Industry) is located in Nizamabad, Telangana—one of India's largest turmeric-producing hubs.",
-      "hi": "भारतीय राष्ट्रीय हल्दी बोर्ड (वाणिज्य एवं उद्योग मंत्रालय के अंतर्गत) का मुख्यालय निजामाबाद, तेलंगाना में स्थापित किया गया है।"
-    },
-    "whyWrong": {
-      "en": "Kochi is the HQ of the Spices Board of India; Kolkata is the HQ of the Tea Board of India.",
-      "hi": "कोच्चि में भारतीय मसाला बोर्ड (Spices Board) और कोलकाता में भारतीय चाय बोर्ड (Tea Board) का मुख्यालय है।"
-    },
-    "keyTakeaway": {
-      "en": "Commodity Boards HQs: Turmeric → Nizamabad; Spices → Kochi; Tea → Kolkata; Coffee → Bengaluru; Rubber → Kottayam; Tobacco → Guntur.",
-      "hi": "प्रमुख बोर्ड मुख्यालय: हल्दी → निजामाबाद; मसाला → कोच्चि; चाय → कोलकाता; कॉफी → बेंगलुरु; रबर → कोट्टायम।"
-    },
-    "didYouKnow": {
-      "en": "India is the world's largest producer, consumer, and exporter of turmeric, accounting for over 70% of global production.",
-      "hi": "भारत विश्व में हल्दी का सबसे बड़ा उत्पादक, उपभोक्ता और निर्यातक है (वैश्विक उत्पादन में 70% से अधिक हिस्सा)।"
     }
   },
   {
@@ -2146,28 +1354,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Since H = I²Rt, doubling current makes heat 4 times.",
       "hi": "H = I²Rt के अनुसार धारा दोगुनी करने पर ऊष्मा 4 गुना हो जाती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "By Joule's Law of Heating, H = I²Rt. Since heat (H) is directly proportional to the square of current (I²), doubling the current (2I) produces (2)² = 4 times the original heat.",
-      "hi": "जूल के तापन नियम (H = I²Rt) के अनुसार उत्पन्न ऊष्मा धारा के वर्ग के समानुपाती होती है। अतः धारा दोगुनी (2I) करने पर ऊष्मा (2)² = 4 गुना हो जाती है।"
-    },
-    "whyWrong": {
-      "en": "Heat increases linearly with resistance (R) and time (t), NOT with current (I); therefore 'Twice' is a common mistake.",
-      "hi": "ऊष्मा प्रतिरोध (R) व समय (t) के समानुपाती होती है, लेकिन धारा के वर्ग (I²) के समानुपाती होती है।"
-    },
-    "keyTakeaway": {
-      "en": "Joule's Law of Heating: H = I²Rt = VIt = (V²/R)t.",
-      "hi": "जूल का तापन नियम: H = I²Rt = VIt = (V²/R)t।"
-    },
-    "didYouKnow": {
-      "en": "Electric irons, toasters, and room heaters use Nichrome wire (alloy of Ni, Cr, Mn, Fe) because of its high resistivity and high melting point.",
-      "hi": "इलेक्ट्रिक आयरन और हीटर में नाइक्रोम (Nichrome) तार का प्रयोग उच्च प्रतिरोधकता और उच्च गलनांक के कारण होता है।"
     }
   },
   {
@@ -2204,28 +1390,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Kunwar Singh defeated Captain Le Grand in his final battle in April 1858.",
       "hi": "कुंवर सिंह ने अप्रैल 1858 में कप्तान ले ग्रैंड के खिलाफ अपना अंतिम युद्ध लड़ा था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "On 23 April 1858, despite being severely wounded (having lost his arm while crossing the Ganga at Shivpur Ghat), Babu Kunwar Singh fought his final battle near Jagdishpur and decisively defeated British Captain Le Grand.",
-      "hi": "23 अप्रैल 1858 को गंभीर रूप से घायल होने के बावजूद बाबू कुँवर सिंह ने जगदीशपुर के पास अपना अंतिम युद्ध लड़ा और ब्रिटिश कप्तान ले ग्रैंड को पराजित किया।"
-    },
-    "whyWrong": {
-      "en": "Vincent Eyre fought Kunwar Singh earlier at Bibiganj (Aug 1857); Brigadier Douglas pursued him near the Ganga crossing before he reached Jagdishpur.",
-      "hi": "विंसेंट आयर से पहले बीबीगंज (अगस्त 1857) में और ब्रिगेडियर डगलस से गंगा पार करते समय संघर्ष हुआ था; अंतिम युद्ध ले ग्रैंड के विरुद्ध था।"
-    },
-    "keyTakeaway": {
-      "en": "23 April is celebrated every year in Bihar as 'Vijayotsav Diwas' in honour of Babu Kunwar Singh's victory over Captain Le Grand.",
-      "hi": "कैप्टन ले ग्रैंड पर बाबू कुँवर सिंह की विजय की स्मृति में बिहार में हर वर्ष 23 अप्रैल को 'विजयोत्सव दिवस' मनाया जाता है।"
-    },
-    "didYouKnow": {
-      "en": "After Kunwar Singh's death on 26 April 1858, his younger brother Amar Singh continued guerrilla resistance against the British from the Kaimur hills.",
-      "hi": "26 अप्रैल 1858 को कुँवर सिंह के निधन के बाद उनके छोटे भाई अमर सिंह ने कैमूर की पहाड़ियों से अंग्रेजों के विरुद्ध संघर्ष जारी रखा।"
     }
   },
   {
@@ -2263,28 +1427,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Radio < Infrared < Visible < UV < Gamma in increasing order of frequency.",
       "hi": "बढ़ती आवृत्ति का क्रम: Radio < infrared < visible < uv < gamma."
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In order of increasing frequency (and increasing photon energy E = hν), the electromagnetic spectrum progresses as: Radio waves < Microwaves < Infrared < Visible < Ultraviolet < X-rays < Gamma rays.",
-      "hi": "बढ़ती आवृत्ति (और बढ़ती ऊर्जा) का सही क्रम है: रेडियो < अवरक्त (Infrared) < दृश्य (Visible) < पराबैंगनी (UV) < गामा किरणें।"
-    },
-    "whyWrong": {
-      "en": "Radio waves have the LOWEST frequency (and longest wavelength), so any option not starting with Radio is wrong; Infrared lies below Visible, not above.",
-      "hi": "रेडियो तरंगों की आवृत्ति सबसे कम होती है और अवरक्त (Infrared) की आवृत्ति दृश्य प्रकाश से कम होती है।"
-    },
-    "keyTakeaway": {
-      "en": "Mnemonic (Increasing Frequency): 'Raging Martians Invaded Venus Using X-ray Guns' (Radio → Micro → IR → Visible → UV → X-ray → Gamma).",
-      "hi": "बढ़ती आवृत्ति क्रम: रेडियो → माइक्रोवेव → अवरक्त → दृश्य → पराबैंगनी → एक्स-रे → गामा।"
-    },
-    "didYouKnow": {
-      "en": "Gamma rays have the highest frequency and penetrating power, emitted during radioactive nuclear decay.",
-      "hi": "गामा किरणों की आवृत्ति और भेदन क्षमता सर्वाधिक होती है, जो रेडियोधर्मी नाभिकीय क्षय में उत्सर्जित होती हैं।"
     }
   },
   {
@@ -2322,28 +1464,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 222, the President transfers High Court Judges.",
       "hi": "अनुच्छेद 222 के तहत राष्ट्रपति उच्च न्यायालय के न्यायाधीशों का स्थानांतरण करता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under Article 222 of the Indian Constitution, the President of India has the power to transfer a Judge from one High Court to another after consultation with the Chief Justice of India (and the Supreme Court Collegium).",
-      "hi": "भारतीय संविधान के अनुच्छेद 222 के अंतर्गत राष्ट्रपति भारत के मुख्य न्यायाधीश के परामर्श के बाद किसी न्यायाधीश का एक उच्च न्यायालय से दूसरे उच्च न्यायालय में स्थानांतरण कर सकते हैं।"
-    },
-    "whyWrong": {
-      "en": "Parliament can only establish/extend High Court jurisdiction or pass a removal motion; neither PMO nor a High Court Chief Justice has transfer authority.",
-      "hi": "संसद, प्रधानमंत्री कार्यालय या उच्च न्यायालय के मुख्य न्यायाधीश के पास स्थानांतरण की संवैधानिक शक्ति नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "High Court Judges: Appointment (Art. 217) = President; Transfer (Art. 222) = President; Oath (Art. 219) = Governor of the State.",
-      "hi": "उच्च न्यायालय के न्यायाधीश: नियुक्ति (अनु. 217) = राष्ट्रपति; स्थानांतरण (अनु. 222) = राष्ट्रपति; शपथ (अनु. 219) = राज्यपाल।"
-    },
-    "didYouKnow": {
-      "en": "Patna High Court was established on 3 February 1916, and its first Chief Justice was Sir Edward Maynard Des Champs Chamier.",
-      "hi": "पटना उच्च न्यायालय की स्थापना 3 फरवरी 1916 को हुई थी।"
     }
   },
   {
@@ -2381,28 +1501,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Stratospheric ozone in the upper atmosphere protects life from UV radiation.",
       "hi": "ऊपरी वायुमंडल में ओज़ोन परत हानिकारक UV किरणों से सुरक्षा करती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Statement C is INCORRECT: Ozone in the UPPER atmosphere (Stratosphere) is 'Good Ozone'—it acts as a protective shield absorbing harmful UV radiation from the Sun. It is ground-level (Tropospheric) ozone that is a harmful pollutant.",
-      "hi": "कथन C गलत है: ऊपरी वायुमंडल (समतापमंडल) की ओज़ोन 'अच्छी ओज़ोन' है जो सूर्य की हानिकारक UV किरणों से जीवों की रक्षा करती है (निचले क्षोभमंडल की ओज़ोन हानिकारक होती है)।"
-    },
-    "whyWrong": {
-      "en": "Options A, B, and D are all true NCERT Class 12 Biology statements (natural greenhouse effect keeps Earth at ~15°C instead of −18°C; natural eutrophication is slow aging of lakes).",
-      "hi": "विकल्प A, B और D तीनों NCERT के अनुसार पूर्णतः सत्य कथन हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Stratospheric Ozone = Good (UV shield); Tropospheric Ozone = Bad (secondary air pollutant, component of photochemical smog).",
-      "hi": "समतापमंडलीय ओज़ोन = रक्षक (Good Ozone); क्षोभमंडलीय ओज़ोन = प्रदूषक (Bad Ozone)।"
-    },
-    "didYouKnow": {
-      "en": "World Ozone Day is celebrated every year on 16 September to commemorate the signing of the Montreal Protocol in 1987.",
-      "hi": "1987 के मॉन्ट्रियल प्रोटोकॉल की स्मृति में प्रतिवर्ष 16 सितंबर को 'विश्व ओज़ोन दिवस' मनाया जाता है।"
     }
   },
   {
@@ -2439,28 +1537,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Only Statement 1 is correct; total Bihar plain is ~90,650 sq km (North ~56,980, South ~33,670).",
       "hi": "केवल कथन 1 सही है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Only Statement 1 is correct: excluding the Shivalik/Someshwar hills in West Champaran, the North Bihar plain is a remarkably flat alluvial plain formed by Himalayan rivers.",
-      "hi": "केवल कथन 1 सही है: पश्चिमी चंपारण की सोमेश्वर/शिवालिक पहाड़ियों को छोड़कर उत्तर बिहार का मैदान पूर्णतः समतल जलोढ़ मैदान है।"
-    },
-    "whyWrong": {
-      "en": "Statements 2 and 3 give wrong areas: Bihar's TOTAL geographical area is 94,163 sq km (total plain ~90,650 sq km), of which North Bihar plain is ~56,980 sq km and South Bihar plain is ~33,670 sq km.",
-      "hi": "कथन 2 और 3 गलत हैं क्योंकि पूरे बिहार का कुल क्षेत्रफल ही 94,163 वर्ग किमी है—इसमें उत्तर बिहार का मैदान ~56,980 वर्ग किमी और दक्षिण बिहार का मैदान ~33,670 वर्ग किमी है।"
-    },
-    "keyTakeaway": {
-      "en": "Bihar Total Area = 94,163 sq km (96% is Ganga Plain: North Bihar ~56,980 sq km + South Bihar ~33,670 sq km).",
-      "hi": "बिहार का कुल क्षेत्रफल = 94,163 वर्ग किमी (लगभग 96% मैदानी भाग है)।"
-    },
-    "didYouKnow": {
-      "en": "Someshwar Fort (874 m) in the Someshwar Range of West Champaran is the highest peak in Bihar.",
-      "hi": "पश्चिमी चंपारण की सोमेश्वर श्रेणी में स्थित सोमेश्वर किला (874 मी.) बिहार की सबसे ऊँची चोटी है।"
     }
   },
   {
@@ -2498,28 +1574,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Nymph is the immature form of a cockroach.",
       "hi": "निम्फ तिलचट्टे की युवा अवस्था है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Cockroaches undergo incomplete metamorphosis (paurometabolous development): Egg → Nymph → Adult. The nymph looks like a smaller wingless adult and moults ~13 times to become an adult.",
-      "hi": "तिलचट्टे (Cockroach) में अपूर्ण कायांतरण होता है (अंडा → निम्फ → वयस्क); निम्फ तिलचट्टे की युवा अवस्था है जो लगभग 13 बार निर्मोचन करके वयस्क बनता है।"
-    },
-    "whyWrong": {
-      "en": "Butterflies (caterpillar), beetles (grub), and houseflies (maggot) undergo complete metamorphosis with larval and pupal stages, not a nymph stage.",
-      "hi": "तितली (कैटरपिलर), भृंग (ग्रब) और घरेलू मक्खी (मैगट) में पूर्ण कायांतरण (लार्वा व प्यूपा अवस्था) होता है।"
-    },
-    "keyTakeaway": {
-      "en": "Young stages: Cockroach/Grasshopper = Nymph; Butterfly = Caterpillar; Housefly = Maggot; Mosquito = Wriggler.",
-      "hi": "युवा अवस्थाएँ: तिलचट्टा/टिड्डा = निम्फ; तितली = कैटरपिलर; मक्खी = मैगट।"
-    },
-    "didYouKnow": {
-      "en": "Cockroaches have an open circulatory system with a 13-chambered tubular heart and colourless blood (haemolymph) lacking haemoglobin.",
-      "hi": "तिलचट्टे में 13 कक्षों वाला हृदय और रंगहीन रक्त (हीमोलिम्फ) होता है।"
     }
   },
   {
@@ -2556,28 +1610,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Gogabeel is in Katihar (ii), so it is NOT in i, iii, and iv.",
       "hi": "गोगाबील कटिहार (ii) में स्थित है, अतः i, iii और iv में नहीं है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Gogabeel Lake (Bihar's first Community Reserve) is located in Manihari block of Katihar district (ii). Therefore, it is NOT located in Samastipur (i), Kaimur (iii), and Nalanda (iv).",
-      "hi": "गोगाबील झील पक्षी अभयारण्य कटिहार जिले (ii) में स्थित है। अतः यह समस्तीपुर (i), कैमूर (iii) और नालंदा (iv) में स्थित नहीं है।"
-    },
-    "whyWrong": {
-      "en": "Options A and B mistakenly include Katihar (ii) among the districts where it is NOT located.",
-      "hi": "विकल्प A और B में कटिहार (ii) को भी 'नहीं है' की सूची में शामिल कर दिया गया है, जो गलत है।"
-    },
-    "keyTakeaway": {
-      "en": "Gogabeel Lake (Katihar) = Bihar's first Community Reserve (notified in 2019), formed between the Mahananda and Ganga rivers.",
-      "hi": "गोगाबील झील (कटिहार) बिहार का पहला सामुदायिक रिजर्व (Community Reserve) है।"
-    },
-    "didYouKnow": {
-      "en": "Nalanda has Pant (Rajgir) Wildlife Sanctuary, and Kaimur has Kaimur Wildlife Sanctuary (the largest wildlife sanctuary in Bihar).",
-      "hi": "कैमूर वन्यजीव अभयारण्य क्षेत्रफल की दृष्टि से बिहार का सबसे बड़ा वन्यजीव अभयारण्य है।"
     }
   },
   {
@@ -2615,28 +1647,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "PM JI-VAN Yojana is under Ministry of Petroleum and Natural Gas.",
       "hi": "प्रधानमंत्री जी-वन योजना पेट्रोलियम और प्राकृतिक गैस मंत्रालय के अंतर्गत आती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Pradhan Mantri JI-VAN (Jaiv Indhan-Vatavaran Anukool Fasal Awashesh Nivaran) Yojana was launched in 2019 by the Ministry of Petroleum and Natural Gas to promote 2G (Second Generation) ethanol production from crop residue/biomass.",
-      "hi": "प्रधानमंत्री जी-वन (JI-VAN) योजना 2019 में पेट्रोलियम और प्राकृतिक गैस मंत्रालय द्वारा फसल अवशेषों से 2G एथेनॉल उत्पादन को बढ़ावा देने के लिए शुरू की गई।"
-    },
-    "whyWrong": {
-      "en": "Despite involving biofuels and crop residue, it is administered by the Ministry of Petroleum & Natural Gas (not MNRE or Agriculture).",
-      "hi": "जैव-ईंधन से जुड़े होने के बावजूद इसका संचालन नवीन ऊर्जा या कृषि मंत्रालय नहीं, बल्कि पेट्रोलियम और प्राकृतिक गैस मंत्रालय करता है।"
-    },
-    "keyTakeaway": {
-      "en": "PM JI-VAN Yojana supports commercial 2G bio-ethanol projects; India's Ethanol Blended Petrol (EBP) target is 20% blending (E20) by 2025–26.",
-      "hi": "PM JI-VAN योजना 2G बायो-एथेनॉल परियोजनाओं को वित्तीय सहायता देती है; भारत का लक्ष्य 2025-26 तक पेट्रोल में 20% एथेनॉल मिश्रण (E20) है।"
-    },
-    "didYouKnow": {
-      "en": "Bihar was the first state in India to launch an exclusive 'Ethanol Production Promotion Policy' (2021) and opened India's first grain-based ethanol plant in Purnia.",
-      "hi": "बिहार एथेनॉल उत्पादन संवर्धन नीति (2021) लाने वाला देश का पहला राज्य है और भारत का पहला अनाज-आधारित एथेनॉल प्लांट पूर्णिया में खुला।"
     }
   },
   {
@@ -2674,28 +1684,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Liquid O2, Liquid H2, and Hydrazine are all used in rocket propellants.",
       "hi": "ये सभी रॉकेट प्रणोदकों में उपयोग किए जाते हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "All three are standard rocket propellants: Liquid Hydrogen (LH₂) and Hydrazine (N₂H₄) act as high-energy fuels, while Liquid Oxygen (LOX) acts as the oxidizer (cryogenic propellant pair: LH₂ + LOX).",
-      "hi": "तीनों प्रमुख रॉकेट प्रणोदक हैं: द्रव हाइड्रोजन (LH₂) और हाइड्राज़ीन (N₂H₄) ईंधन के रूप में तथा द्रव ऑक्सीजन (LOX) ऑक्सीकारक के रूप में उपयोग किए जाते हैं।"
-    },
-    "whyWrong": {
-      "en": "Choosing only one of A, B, or C is incomplete because both cryogenic (LH₂/LOX) and hypergolic (Hydrazine) systems are widely used in space launch vehicles.",
-      "hi": "केवल A, B या C चुनना अधूरा है क्योंकि क्रायोजेनिक (LH₂/LOX) और हाइपरगोलिक (हाइड्राज़ीन) दोनों प्रणालियाँ रॉकेटों में प्रयुक्त होती हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Cryogenic Rocket Engine (e.g., ISRO's CE-20 in LVM3) uses Liquid Hydrogen (−253°C) as fuel and Liquid Oxygen (−183°C) as oxidizer.",
-      "hi": "क्रायोजेनिक इंजन (जैसे ISRO का LVM3) में द्रव हाइड्रोजन (−253°C) ईंधन और द्रव ऑक्सीजन (−183°C) ऑक्सीकारक के रूप में प्रयुक्त होती है।"
-    },
-    "didYouKnow": {
-      "en": "ISRO's Vikas Engine (used in PSLV and GSLV) uses UDMH (a derivative of hydrazine) as fuel and Nitrogen Tetroxide (N₂O₄) as oxidizer.",
-      "hi": "ISRO के प्रसिद्ध 'विकास इंजन' में हाइड्राज़ीन के व्युत्पन्न (UDMH) और नाइट्रोजन टेट्राऑक्साइड का उपयोग होता है।"
     }
   },
   {
@@ -2733,28 +1721,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "First Anglo-Mysore War ended with the Treaty of Madras in 1769.",
       "hi": "यह युद्ध 1769 में मद्रास की संधि के साथ समाप्त हुआ था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The First Anglo-Mysore War (1767–1769) ended with the Treaty of Madras (April 1769) on Hyder Ali's terms, providing for mutual restitution of territories and a defensive alliance.",
-      "hi": "प्रथम आंग्ल-मैसूर युद्ध (1767–1769) अप्रैल 1769 में हैदर अली और अंग्रेजों के बीच 'मद्रास की संधि' के साथ समाप्त हुआ।"
-    },
-    "whyWrong": {
-      "en": "Treaty of Mangalore (1784) ended the 2nd Anglo-Mysore War; Treaty of Seringapatam (1792) ended the 3rd Anglo-Mysore War; Treaty of Salbai (1782) ended the 1st Anglo-Maratha War.",
-      "hi": "मैंगलोर की संधि (1784) द्वितीय आंग्ल-मैसूर युद्ध, श्रीरंगपट्टनम की संधि (1792) तृतीय आंग्ल-मैसूर युद्ध और सालबाई की संधि (1782) प्रथम आंग्ल-मराठा युद्ध से जुड़ी है।"
-    },
-    "keyTakeaway": {
-      "en": "Anglo-Mysore Wars Treaties (M-M-S): 1st → Madras (1769) • 2nd → Mangalore (1784) • 3rd → Seringapatam (1792) • 4th (1799) → Tipu Sultan died.",
-      "hi": "आंग्ल-मैसूर युद्ध संधियाँ (M-M-S): प्रथम → मद्रास (1769) • द्वितीय → मैंगलोर (1784) • तृतीय → श्रीरंगपट्टनम (1792) • चतुर्थ (1799) → टीपू सुल्तान की मृत्यु।"
-    },
-    "didYouKnow": {
-      "en": "Hyder Ali established a modern arsenal at Dindigul in 1755 with the help of French experts.",
-      "hi": "हैदर अली ने 1755 में फ्रांसीसी विशेषज्ञों की सहायता से डिंडीगुल में आधुनिक शस्त्रागार स्थापित किया था।"
     }
   },
   {
@@ -2791,28 +1757,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Chloramine-T is widely used as a mild antiseptic and water disinfectant; in NCERT Class 12 Chemistry, it is listed under antiseptics.",
       "hi": "NCERT के अनुसार क्लोरामीन-T एक प्रतिसेपक (Antiseptic) के रूप में उपयोग किया जाता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Chloramine-T is a chlorine-releasing organic compound classified as a mild Antiseptic (applied safely to living tissues/wounds to prevent microbial infection).",
-      "hi": "क्लोरामीन-T एक क्लोरीन-मुक्त करने वाला यौगिक है जिसे NCERT में प्रतिसेपक (Antiseptic) के रूप में वर्गीकृत किया गया है, जिसका उपयोग जीवित ऊतकों/घावों पर संक्रमण रोकने के लिए होता है।"
-    },
-    "whyWrong": {
-      "en": "Antipyretics reduce fever (e.g., Paracetamol), Analgesics relieve pain (e.g., Aspirin), and Disinfectants are generally harsher agents meant for inanimate surfaces.",
-      "hi": "ज्वरनाशक बुखार कम करते हैं, वेदनाशामक दर्द निवारक होते हैं और कीटाणुनाशक निर्जीव सतहों के लिए उपयोग किए जाते हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Antiseptics (for living tissue): Dettol (chloroxylenol + terpineol), Bithionol, Tincture of Iodine, Boric acid, Chloramine-T.",
-      "hi": "प्रमुख प्रतिसेपक (Antiseptics): डेटॉल, बिथियोनॉल, टिंचर आयोडीन, बोरिक अम्ल और क्लोरामीन-T।"
-    },
-    "didYouKnow": {
-      "en": "Phenol can act as both: a 0.2% solution of phenol is an antiseptic, whereas a 1% solution acts as a disinfectant.",
-      "hi": "फिनॉल का 0.2% विलयन प्रतिसेपक (Antiseptic) और 1% विलयन कीटाणुनाशक (Disinfectant) का कार्य करता है।"
     }
   },
   {
@@ -2849,28 +1793,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Free-swimming single cells like mature sperm cells do not form tissue junctions such as gap junctions.",
       "hi": "शुक्राणु कोशिकाएँ स्वतंत्र एकल कोशिकाएँ होती हैं जिनमें गैप जंक्शन अनुपस्थित होते हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Gap junctions are specialized intercellular channels that connect adjacent cells in solid tissues. Mature sperm cells (and red blood cells) are mobile, free-floating single cells, so they completely lack gap junctions.",
-      "hi": "गैप जंक्शन ऊतकों में पास-पास स्थित कोशिकाओं को जोड़ने वाले चैनल होते हैं। परिपक्व शुक्राणु कोशिकाएँ (Sperm cells) स्वतंत्र रूप से तैरने वाली एकल कोशिकाएँ हैं, इसलिए इनमें गैप जंक्शन अनुपस्थित होते हैं।"
-    },
-    "whyWrong": {
-      "en": "Cardiac muscle cells (via intercalated discs) and brain cells (electrical synapses) heavily rely on gap junctions for rapid ionic and electrical signaling.",
-      "hi": "हृदय कोशिकाओं (इंटरकैलेटेड डिस्क) और मस्तिष्क कोशिकाओं में तीव्र विद्युत संकेतों के लिए गैप जंक्शन प्रचुर मात्रा में पाए जाते हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Three main animal cell junctions: Tight junctions (prevent leakage), Adhering junctions (cement cells), and Gap junctions (rapid ion/molecule exchange).",
-      "hi": "तीन प्रमुख कोशिका संधियाँ: दृढ़ संधि (रिसाव रोकना), आसंजी संधि (जोड़ना) और अंतराली/गैप संधि (आयनों का आदान-प्रदान)।"
-    },
-    "didYouKnow": {
-      "en": "Gap junctions in animals are formed by transmembrane proteins called 'Connexins' (forming connexons), and their functional equivalent in plants is Plasmodesmata.",
-      "hi": "जंतुओं में गैप जंक्शन 'कनेक्सिन' प्रोटीन से बनते हैं और पौधों में इनका समकक्ष 'प्लास्मोडेस्मेटा' होता है।"
     }
   },
   {
@@ -2907,28 +1829,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Bihar's decadal growth rate fell from 28.62% (1991-2001) to 25.42% (2001-2011), while its share in India's population rose from 8.07% to 8.60%.",
       "hi": "बिहार की दशकीय वृद्धि दर 28.62% से घटकर 25.42% हुई, जबकि देश की जनसंख्या में हिस्सेदारी 8.07% से बढ़कर 8.60% हो गई।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Between 1991–2001 and 2001–2011, Bihar's decadal population growth rate decreased from 28.62% to 25.42%. However, because Bihar still grew faster than India's national average (17.7%), Bihar's share in India's total population increased from 8.07% to 8.60%.",
-      "hi": "बिहार की दशकीय जनसंख्या वृद्धि दर 28.62% (1991-2001) से घटकर 25.42% (2001-2011) हो गई, लेकिन राष्ट्रीय औसत (17.7%) से अधिक होने के कारण देश की कुल जनसंख्या में बिहार की हिस्सेदारी 8.07% से बढ़कर 8.60% हो गई।"
-    },
-    "whyWrong": {
-      "en": "Options A, B, and C fail to capture the opposite directions of decadal growth rate (fell) and national population share (rose).",
-      "hi": "विकल्प A, B और C में वृद्धि दर और हिस्सेदारी के वास्तविक रुझान (एक घटना और दूसरा बढ़ना) को गलत दर्शाया गया है।"
-    },
-    "keyTakeaway": {
-      "en": "Bihar Census 2011: Population = 10.41 Crore (3rd in India, 8.60% share) • Decadal Growth = 25.42% • Highest Density = 1,106 persons/sq km.",
-      "hi": "बिहार जनगणना 2011: जनसंख्या = 10.41 करोड़ (देश का 8.60%) • दशकीय वृद्धि = 25.42% • जनसंख्या घनत्व = 1,106 व्यक्ति/वर्ग किमी (देश में प्रथम)।"
-    },
-    "didYouKnow": {
-      "en": "In Census 2011, Madhepura recorded the highest decadal population growth rate (31.12%) in Bihar, while Gopalganj recorded the lowest (19.02%).",
-      "hi": "जनगणना 2011 में बिहार में सर्वाधिक दशकीय वृद्धि दर मधेपुरा (31.12%) और सबसे कम गोपालगंज (19.02%) में दर्ज की गई।"
     }
   },
   {
@@ -2966,28 +1866,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Argentina was among the six countries invited at the 2023 Johannesburg BRICS Summit (though it later declined).",
       "hi": "2023 के जोहान्सबर्ग शिखर सम्मेलन में अर्जेंटीना को आधिकारिक रूप से आमंत्रित किया गया था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "At the 15th BRICS Summit in Johannesburg (August 2023), six countries were formally invited to join: Argentina, Egypt, Ethiopia, Iran, Saudi Arabia, and the UAE (though Argentina later declined under President Javier Milei).",
-      "hi": "अगस्त 2023 के 15वें जोहान्सबर्ग BRICS शिखर सम्मेलन में 6 देशों—अर्जेंटीना, मिस्र, इथियोपिया, ईरान, सऊदी अरब और यूएई—को शामिल होने का आधिकारिक निमंत्रण दिया गया था।"
-    },
-    "whyWrong": {
-      "en": "Turkey, Mexico, and Indonesia were NOT among the six countries invited at the 2023 Johannesburg Summit (Indonesia joined BRICS later in January 2025).",
-      "hi": "तुर्की, मैक्सिको और इंडोनेशिया 2023 के जोहान्सबर्ग निमंत्रण में शामिल नहीं थे (इंडोनेशिया बाद में जनवरी 2025 में सदस्य बना)।"
-    },
-    "keyTakeaway": {
-      "en": "BRICS originally = Brazil, Russia, India, China, South Africa (2010); expanded from Jan 2024 with Egypt, Ethiopia, Iran, UAE (and Indonesia in 2025).",
-      "hi": "BRICS के मूल 5 सदस्य: ब्राज़ील, रूस, भारत, चीन और दक्षिण अफ्रीका; 2024 में मिस्र, इथियोपिया, ईरान व यूएई और 2025 में इंडोनेशिया जुड़े।"
-    },
-    "didYouKnow": {
-      "en": "The New Development Bank (NDB), established by BRICS in 2014, is headquartered in Shanghai, China.",
-      "hi": "BRICS द्वारा 2014 में स्थापित न्यू डेवलपमेंट बैंक (NDB) का मुख्यालय शंघाई (चीन) में है।"
     }
   },
   {
@@ -3025,28 +1903,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Greek philosopher Democritus coined the term 'atomos' (indivisible).",
       "hi": "ग्रीक दार्शनिक डेमोक्रिटस ने 'परमाणु' (Atomos) शब्द गढ़ा था।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Around 400 BCE, ancient Greek philosopher Democritus coined the term 'atomos' (meaning 'uncuttable' or 'indivisible') for the smallest indivisible particles of matter.",
-      "hi": "प्राचीन ग्रीक दार्शनिक डेमोक्रिटस ने लगभग 400 ईसा पूर्व पदार्थ के सूक्ष्मतम अविभाज्य कण के लिए 'एटमोस' (Atomos / परमाणु) शब्द गढ़ा था।"
-    },
-    "whyWrong": {
-      "en": "John Dalton proposed the first modern scientific Atomic Theory (1808); J.J. Thomson discovered the electron; Rutherford discovered the atomic nucleus.",
-      "hi": "जॉन डॉल्टन ने आधुनिक परमाणु सिद्धांत (1808) दिया, थॉमसन ने इलेक्ट्रॉन और रदरफोर्ड ने नाभिक की खोज की।"
-    },
-    "keyTakeaway": {
-      "en": "Term 'Atom' = Democritus; Modern Atomic Theory = John Dalton (1808); Ancient Indian counterpart = Maharshi Kanada ('Parmanu').",
-      "hi": "'Atom' शब्द = डेमोक्रिटस; आधुनिक परमाणु सिद्धांत = जॉन डॉल्टन; प्राचीन भारत में 'परमाणु' की अवधारणा = महर्षि कणाद।"
-    },
-    "didYouKnow": {
-      "en": "Long before Democritus, Indian sage Maharshi Kanada (founder of Vaisheshika school) proposed that matter is made of eternal, indivisible particles called 'Parmanu'.",
-      "hi": "प्राचीन भारत में वैशेषिक दर्शन के प्रणेता महर्षि कणाद ने पदार्थ के अविभाज्य कण को 'परमाणु' नाम दिया था।"
     }
   },
   {
@@ -3084,28 +1940,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Swaran Singh Committee is associated with Fundamental Duties.",
       "hi": "स्वर्ण सिंह समिति मौलिक कर्तव्यों से संबंधित है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Sardar Swaran Singh Committee (1976) was constituted to recommend Fundamental Duties (added to Part IV-A, Article 51A via the 42nd Amendment), NOT Panchayati Raj.",
-      "hi": "सरदार स्वर्ण सिंह समिति (1976) का गठन मौलिक कर्तव्यों (42वाँ संविधान संशोधन) की सिफारिश के लिए किया गया था, पंचायती राज के लिए नहीं।"
-    },
-    "whyWrong": {
-      "en": "Ashok Mehta (1977), G.V.K. Rao (1985), and L.M. Singhvi (1986) are all landmark committees specifically on Panchayati Raj Institutions.",
-      "hi": "अशोक मेहता (1977), जी.वी.के. राव (1985) और एल.एम. सिंघवी (1986) तीनों पंचायती राज से संबंधित प्रमुख समितियाँ हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Panchayati Raj Committees (Chronological): Balwant Rai Mehta (1957, 3-tier) → Ashok Mehta (1977, 2-tier) → G.V.K. Rao (1985) → L.M. Singhvi (1986, Constitutional status).",
-      "hi": "पंचायती राज समितियाँ: बलवंत राय मेहता (1957) → अशोक मेहता (1977) → जी.वी.के. राव (1985) → एल.एम. सिंघवी (1986)।"
-    },
-    "didYouKnow": {
-      "en": "National Panchayati Raj Day is celebrated every year on 24 April, marking the date the 73rd Constitutional Amendment Act came into force in 1993.",
-      "hi": "24 अप्रैल 1993 को 73वाँ संविधान संशोधन लागू होने की स्मृति में प्रतिवर्ष 24 अप्रैल को 'राष्ट्रीय पंचायती राज दिवस' मनाया जाता है।"
     }
   },
   {
@@ -3143,28 +1977,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "In bright light, the iris contracts the pupil so less light enters the eye.",
       "hi": "तेज रोशनी में पुतली सिकुड़ कर छोटी हो जाती है ताकि कम प्रकाश आँख में प्रवेश करे।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "When moving from darkness into bright sunlight, the iris muscles contract to decrease the size of the pupil, restricting excess light from damaging the sensitive retina.",
-      "hi": "अंधेरे से तेज धूप में निकलने पर आइरिस की पेशियाँ पुतली (Pupil) का आकार छोटा कर देती हैं ताकि अत्यधिक प्रकाश रेटिना को नुकसान न पहुँचाए।"
-    },
-    "whyWrong": {
-      "en": "A smaller aperture lets in LESS light (not more), and pupil size dynamically changes (does not remain constant).",
-      "hi": "छोटे द्वारक से कम प्रकाश प्रवेश करता है (अधिक नहीं), और प्रकाश के अनुसार पुतली का आकार लगातार बदलता है।"
-    },
-    "keyTakeaway": {
-      "en": "Bright light → Pupil contracts (smaller); Dim light → Pupil dilates (larger). Controlled by the Iris.",
-      "hi": "तेज प्रकाश → पुतली सिकुड़ती है (छोटी); कम प्रकाश → पुतली फैलती है (बड़ी)। नियंत्रण = आइरिस (Iris)।"
-    },
-    "didYouKnow": {
-      "en": "The eye's iris also determines your eye colour (brown, blue, green) based on the amount of melanin pigment present.",
-      "hi": "आँखों का रंग (भूरा, नीला, हरा) आइरिस में मौजूद मेलानिन वर्णक की मात्रा से तय होता है।"
     }
   },
   {
@@ -3202,28 +2014,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "In KMnO4, Manganese has its maximum oxidation state of +7.",
       "hi": "KMnO4 में मैंगनीज अपनी उच्चतम ऑक्सीकरण अवस्था (+7) में होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In Potassium Permanganate (KMnO₄): (+1) + x + 4(−2) = 0 → x = +7. This is the maximum possible oxidation state of Manganese (atomic number 25, 3d⁵ 4s²).",
-      "hi": "पोटैशियम परमैंगनेट (KMnO₄) में मैंगनीज की ऑक्सीकरण अवस्था: (+1) + x + 4(−2) = 0 ⇒ x = +7 है, जो इसकी उच्चतम ऑक्सीकरण अवस्था है।"
-    },
-    "whyWrong": {
-      "en": "Oxidation states of Mn in the other species are: MnO₄²⁻ = +6, MnO₂ = +4, and Mn₂(CO)₁₀ = 0.",
-      "hi": "अन्य यौगिकों में Mn की ऑक्सीकरण अवस्था: MnO₄²⁻ = +6, MnO₂ = +4, और Mn₂(CO)₁₀ = 0 है।"
-    },
-    "keyTakeaway": {
-      "en": "Among 3d-transition metals, Manganese (Mn) exhibits the largest number of oxidation states (from +2 to +7).",
-      "hi": "3d-संक्रमण धातुओं में मैंगनीज (Mn) सर्वाधिक ऑक्सीकरण अवस्थाएँ (+2 से +7 तक) प्रदर्शित करता है।"
-    },
-    "didYouKnow": {
-      "en": "KMnO₄ (commonly called 'Lal Dawai') is a strong oxidising agent used as a water disinfectant and in redox titrations.",
-      "hi": "KMnO₄ को आम भाषा में 'लाल दवा' कहा जाता है, जिसका उपयोग जल को कीटाणुरहित करने में होता है।"
     }
   },
   {
@@ -3260,28 +2050,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Phytochrome is a photoreceptor proteinaceous pigment in plants that detects red/far-red light.",
       "hi": "फाइटोक्रोम पौधों में पाया जाने वाला एक जैविक प्रोटीनयुक्त प्रकाशग्राही वर्णक है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Phytochrome is a biological chromoprotein (proteinaceous photoreceptor pigment) found in plants that absorbs red (660 nm) and far-red (730 nm) light to regulate photoperiodism, flowering, and seed germination.",
-      "hi": "फाइटोक्रोम पौधों में पाया जाने वाला एक जैविक प्रोटीनयुक्त प्रकाशग्राही वर्णक (Chromoprotein) है जो लाल और सुदूर-लाल प्रकाश को अवशोषित कर पुष्पन व बीज अंकुरण को नियंत्रित करता है।"
-    },
-    "whyWrong": {
-      "en": "Phytochrome is a photoreceptor (NOT a photosynthetic pigment like chlorophyll), and it is perceived mainly in leaves rather than produced exclusively in stems.",
-      "hi": "फाइटोक्रोम प्रकाश संश्लेषक वर्णक नहीं है बल्कि प्रकाशग्राही (Photoreceptor) है।"
-    },
-    "keyTakeaway": {
-      "en": "Phytochrome exists in two interconvertible forms: Pr (absorbs Red light, 660 nm) and Pfr (absorbs Far-red light, 730 nm — biologically active form).",
-      "hi": "फाइटोक्रोम के दो रूप होते हैं: Pr (लाल प्रकाश अवशोषी) और Pfr (सुदूर-लाल प्रकाश अवशोषी, जैविक रूप से सक्रिय)।"
-    },
-    "didYouKnow": {
-      "en": "Phytochrome was discovered in 1959 by Sterling Hendricks and Harry Borthwick at the USDA.",
-      "hi": "फाइटोक्रोम की खोज 1959 में स्टर्लिंग हेंड्रिक्स और हैरी बोर्थविक ने की थी।"
     }
   },
   {
@@ -3318,28 +2086,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Indian Councils Act, 1861 integrated the Presidencies into a unified legislative system.",
       "hi": "भारतीय परिषद अधिनियम, 1861 ने तीनों प्रेसीडेंसी को एक सामान्य प्रणाली में लाया।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Indian Councils Act, 1861 initiated legislative decentralization by restoring legislative powers to the Bombay and Madras Presidencies and integrating Bengal, Bombay, and Madras into a common legislative framework under the Viceroy.",
-      "hi": "भारतीय परिषद अधिनियम, 1861 ने बंबई और मद्रास प्रेसीडेंसी की विधायी शक्तियाँ बहाल कर तीनों प्रेसीडेंसी (बंगाल, बंबई, मद्रास) को एक सामान्य विधायी प्रणाली के अंतर्गत लाया।"
-    },
-    "whyWrong": {
-      "en": "Regulating Act 1773 subordinated Bombay/Madras to Bengal in diplomacy; GoI Act 1858 transferred power to the Crown; 1892 Act expanded council functions (budget discussion).",
-      "hi": "1773 के एक्ट ने बंबई व मद्रास को बंगाल के अधीन किया था, 1858 के एक्ट ने शासन क्राउन को सौंपा और 1892 के एक्ट ने बजट पर बहस का अधिकार दिया।"
-    },
-    "keyTakeaway": {
-      "en": "Indian Councils Act 1861 also gave statutory recognition to the 'Portfolio System' (Lord Canning) and empowered the Viceroy to issue Ordinances.",
-      "hi": "1861 के अधिनियम ने लॉर्ड कैनिंग की 'पोर्टफोलियो प्रणाली' को मान्यता दी और वायसराय को अध्यादेश जारी करने की शक्ति दी।"
-    },
-    "didYouKnow": {
-      "en": "Under the 1861 Act, Lord Canning nominated three Indians to his legislative council in 1862: the Raja of Benaras, the Maharaja of Patiala, and Sir Dinkar Rao.",
-      "hi": "1861 के अधिनियम के तहत लॉर्ड कैनिंग ने 1862 में तीन भारतीयों—बनारस के राजा, पटियाला के महाराजा और सर दिनकर राव—को विधान परिषद में मनोनीत किया।"
     }
   },
   {
@@ -3376,28 +2122,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Mannitol and laminarin are stored food in Brown algae (Phaeophyceae), whereas Red algae store Floridean starch.",
       "hi": "मैनिटोल भूरे शैवाल (Phaeophyceae) का संचित भोजन है, लाल शैवाल का नहीं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Statement C is INCORRECT: Mannitol and Laminarin are the stored food reserves of BROWN algae (Phaeophyceae), whereas RED algae (Rhodophyceae) store food as Floridean starch.",
-      "hi": "कथन C गलत है: मैनिटोल और लैमिनेरिन 'भूरे शैवाल' (Phaeophyceae) का संचित भोजन है, जबकि 'लाल शैवाल' (Rhodophyceae) में भोजन फ्लोरिडियन स्टार्च के रूप में संचित होता है।"
-    },
-    "whyWrong": {
-      "en": "Statements A (Algin from brown algae), B (Agar from Gelidium & Gracilaria), and D (protein-rich Chlorella used by space travellers) are all correct NCERT Class 11 Biology facts.",
-      "hi": "कथन A, B और D तीनों NCERT के अनुसार पूर्णतः सही हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Algae Stored Food: Green (Chlorophyceae) = Starch; Brown (Phaeophyceae) = Mannitol & Laminarin; Red (Rhodophyceae) = Floridean Starch.",
-      "hi": "शैवालों का संचित भोजन: हरा = स्टार्च; भूरा = मैनिटोल/लैमिनेरिन; लाल = फ्लोरिडियन स्टार्च।"
-    },
-    "didYouKnow": {
-      "en": "Agar-agar (obtained from red algae Gelidium and Gracilaria) is widely used to grow microbes in laboratories and in making ice-creams and jellies.",
-      "hi": "लाल शैवाल (जेलिडियम व ग्रेसिलेरिया) से प्राप्त 'अगर-अगर' का उपयोग प्रयोगशाला में सूक्ष्मजीव संवर्धन तथा आइसक्रीम व जेली बनाने में होता है।"
     }
   },
   {
@@ -3435,28 +2159,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Bletchley Declaration was signed at the AI Safety Summit at Bletchley Park, UK.",
       "hi": "सुरक्षित AI विकास के लिए 'ब्लेचली घोषणा' (Bletchley Declaration) पर हस्ताक्षर किए गए।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Bletchley Declaration was the world's first major international agreement on Artificial Intelligence safety, signed by 28 countries (including India, USA, UK, and China) and the EU at the AI Safety Summit at Bletchley Park, UK.",
-      "hi": "ब्लेचली घोषणा (Bletchley Declaration) कृत्रिम बुद्धिमत्ता (AI) की सुरक्षा पर विश्व का पहला प्रमुख अंतरराष्ट्रीय समझौता है, जिस पर भारत, USA, UK और चीन सहित 28 देशों व EU ने हस्ताक्षर किए।"
-    },
-    "whyWrong": {
-      "en": "The other three titles are fictional distractors.",
-      "hi": "अन्य तीनों विकल्प काल्पनिक हैं।"
-    },
-    "keyTakeaway": {
-      "en": "AI Safety Summits: 1st = Bletchley Park, UK (Nov 2023) → 2nd = Seoul, South Korea (May 2024) → 3rd (AI Action Summit) = Paris, France (Feb 2025, co-chaired by India).",
-      "hi": "AI शिखर सम्मेलन: प्रथम = ब्लेचली पार्क (UK) → द्वितीय = सियोल (द. कोरिया) → तृतीय (AI एक्शन समिट) = पेरिस (2025, भारत सह-अध्यक्ष)।"
-    },
-    "didYouKnow": {
-      "en": "Bletchley Park in England is famous as the World War II codebreaking center where Alan Turing cracked the German Enigma code.",
-      "hi": "इंग्लैंड का ब्लेचली पार्क द्वितीय विश्व युद्ध के दौरान एलन ट्यूरिंग द्वारा जर्मन 'एनिग्मा कोड' तोड़ने के लिए ऐतिहासिक रूप से प्रसिद्ध है।"
     }
   },
   {
@@ -3494,28 +2196,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Excess glucose in humans is stored as glycogen primarily in the liver and skeletal muscles.",
       "hi": "मानव शरीर में ग्लाइकोजन मुख्यतः यकृत (Liver) और मांसपेशियों में संग्रहित होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Excess blood glucose is converted into glycogen (via glycogenesis, stimulated by insulin) and stored primarily in the Liver and Skeletal Muscles as the body's quick energy reserve.",
-      "hi": "रक्त में अतिरिक्त ग्लूकोज इंसुलिन की सहायता से ग्लाइकोजन में परिवर्तित होकर मुख्यतः यकृत (Liver) और कंकाल मांसपेशियों में संग्रहित होता है।"
-    },
-    "whyWrong": {
-      "en": "Kidneys, lungs, skin, bones, and brain do not serve as major glycogen storage depots.",
-      "hi": "गुर्दे, फेफड़े, त्वचा, हड्डियाँ और मस्तिष्क ग्लाइकोजन के प्रमुख भंडारण अंग नहीं हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Glycogen is called 'Animal Starch' (branched polysaccharide of glucose); Insulin promotes glycogenesis, while Glucagon promotes glycogenolysis.",
-      "hi": "ग्लाइकोजन को 'जंतु स्टार्च' कहा जाता है; इंसुलिन ग्लाइकोजन बनाता है और ग्लूकागन इसे वापस ग्लूकोज में तोड़ता है।"
-    },
-    "didYouKnow": {
-      "en": "Liver glycogen helps maintain blood glucose levels for the entire body, whereas muscle glycogen is used exclusively by the muscles during physical exertion.",
-      "hi": "यकृत का ग्लाइकोजन पूरे शरीर के रक्त शर्करा स्तर को संतुलित रखता है, जबकि मांसपेशियों का ग्लाइकोजन केवल व्यायाम/परिश्रम में प्रयुक्त होता है।"
     }
   },
   {
@@ -3553,28 +2233,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Natural rubber is a linear polymer of cis-1,4-polyisoprene.",
       "hi": "प्राकृतिक रबर सिस-पॉलीआइसोप्रीन (cis-polyisoprene) से बना होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Natural rubber (latex from the rubber tree Hevea brasiliensis) is a linear polymer of isoprene (2-methyl-1,3-butadiene), specifically cis-1,4-polyisoprene, whose cis-configuration gives it high elasticity.",
-      "hi": "प्राकृतिक रबर (Hevea brasiliensis वृक्ष के लैटेक्स से प्राप्त) आइसोप्रीन का एक रेखीय बहुलक 'सिस-1,4-पॉलीआइसोप्रीन' (cis-polyisoprene) है, जिसकी सिस-संरचना इसे उच्च प्रत्यास्थता देती है।"
-    },
-    "whyWrong": {
-      "en": "Polychloroprene is Neoprene (synthetic rubber); trans-polyisoprene is Gutta-percha (hard, non-elastic); Polyisobutylene is butyl rubber.",
-      "hi": "पॉलीक्लोरोप्रीन 'निओप्रीन' (कृत्रिम रबर) है और ट्रांस-पॉलीआइसोप्रीन 'गट्टा-पर्चा' होता है जो कठोर होता है।"
-    },
-    "keyTakeaway": {
-      "en": "Natural Rubber = cis-1,4-polyisoprene; Vulcanization (Charles Goodyear, 1839) heats natural rubber with Sulphur (3–5%) to make it stronger and less sticky.",
-      "hi": "प्राकृतिक रबर = सिस-पॉलीआइसोप्रीन; वल्कनीकरण (सल्फर के साथ गर्म करना) से इसकी मजबूती व प्रत्यास्थता बढ़ाई जाती है।"
-    },
-    "didYouKnow": {
-      "en": "Kerala accounts for over 70% of India's natural rubber production, and the Rubber Board of India is headquartered in Kottayam, Kerala.",
-      "hi": "भारत के कुल प्राकृतिक रबर उत्पादन में केरल का 70% से अधिक योगदान है और भारतीय रबर बोर्ड का मुख्यालय कोट्टायम (केरल) में है।"
     }
   },
   {
@@ -3612,28 +2270,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Hardness of water is caused by dissolved bicarbonates, chlorides, and sulfates of Calcium and Magnesium.",
       "hi": "कठोर जल में कैल्शियम और मैग्नीशियम के लवण अधिक मात्रा में पाए जाते हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Hardness of water is caused by dissolved divalent cations of Calcium (Ca²⁺) and Magnesium (Mg²⁺)—present as bicarbonates (temporary hardness) or chlorides and sulphates (permanent hardness).",
-      "hi": "जल की कठोरता उसमें घुले कैल्शियम (Ca²⁺) और मैग्नीशियम (Mg²⁺) के बाइकार्बोनेट, क्लोराइड और सल्फेट लवणों के कारण होती है।"
-    },
-    "whyWrong": {
-      "en": "Sodium salts (like NaCl) do not cause hardness in water—in fact, ion-exchange softeners replace Ca²⁺ and Mg²⁺ with Na⁺ ions to soften water.",
-      "hi": "सोडियम के लवण जल में कठोरता उत्पन्न नहीं करते; बल्कि जल को मृदु बनाने में Ca²⁺ व Mg²⁺ को Na⁺ आयनों से बदला जाता है।"
-    },
-    "keyTakeaway": {
-      "en": "Temporary hardness (bicarbonates of Ca/Mg) is removed by boiling or Clark's method; Permanent hardness (chlorides/sulphates) is removed by Washing Soda (Na₂CO₃), Calgon, or Ion-exchange.",
-      "hi": "अस्थायी कठोरता उबालने से दूर होती है, जबकि स्थायी कठोरता धोने के सोडे (Na₂CO₃) या आयन-विनिमय विधि से दूर होती है।"
-    },
-    "didYouKnow": {
-      "en": "Hard water does not lather easily with soap because Ca²⁺ and Mg²⁺ react with soap to form an insoluble white precipitate called 'scum'.",
-      "hi": "कठोर जल साबुन के साथ आसानी से झाग नहीं देता क्योंकि कैल्शियम और मैग्नीशियम आयन साबुन से अभिक्रिया कर अघुलनशील अवक्षेप (स्कम) बना लेते हैं।"
     }
   },
   {
@@ -3671,28 +2307,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "At the light compensation point, CO2 uptake in photosynthesis equals CO2 release in respiration.",
       "hi": "जिस बिंदु पर प्रकाश संश्लेषण और श्वसन की दर बराबर होती है, उसे क्षतिपूर्ति बिंदु (Compensation point) कहते हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "At the Compensation Point (typically during dawn or dusk), the rate of CO₂ absorbed in photosynthesis exactly equals the rate of CO₂ released in cellular respiration, resulting in zero net gas exchange.",
-      "hi": "क्षतिपूर्ति बिंदु (Compensation point) वह अवस्था है जहाँ प्रकाश संश्लेषण में प्रयुक्त CO₂ की दर श्वसन में मुक्त CO₂ की दर के बराबर होती है और शुद्ध गैसीय विनिमय शून्य होता है।"
-    },
-    "whyWrong": {
-      "en": "Equivalence point is a titration term in chemistry; Respiratory Quotient (RQ) is the ratio of CO₂ evolved to O₂ consumed.",
-      "hi": "तुल्यता बिंदु रसायन विज्ञान (अनुमापन) से जुड़ा है और श्वसन भागफल (RQ) मुक्त CO₂ व प्रयुक्त O₂ का अनुपात होता है।"
-    },
-    "keyTakeaway": {
-      "en": "Compensation Point = Zero net gaseous exchange (Photosynthesis rate = Respiration rate); C₄ plants have a lower CO₂ compensation point than C₃ plants.",
-      "hi": "क्षतिपूर्ति बिंदु पर शुद्ध गैसीय विनिमय शून्य होता है; C₄ पौधों का CO₂ क्षतिपूर्ति बिंदु C₃ पौधों से कम होता है।"
-    },
-    "didYouKnow": {
-      "en": "For a plant to grow and accumulate biomass, it must spend sufficient time above its light compensation point.",
-      "hi": "किसी पौधे की वास्तविक वृद्धि के लिए प्रकाश संश्लेषण की दर का श्वसन की दर (क्षतिपूर्ति बिंदु) से अधिक होना आवश्यक है।"
     }
   },
   {
@@ -3729,28 +2343,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 243U, statements 1 and 3 are constitutional provisions.",
       "hi": "अनुच्छेद 243U के अनुसार कथन 1 और 3 सही हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under Article 243U (74th Constitutional Amendment Act, 1992), elections to reconstitute a dissolved Municipality must be completed within 6 months (Statement 1), and the newly constituted Municipality serves ONLY for the remainder of the original 5-year term (Statement 3).",
-      "hi": "अनुच्छेद 243U के अनुसार विघटन के 6 माह के भीतर चुनाव कराना अनिवार्य है (कथन 1) और समय से पूर्व विघटन पर गठित नई नगरपालिका केवल शेष अवधि के लिए ही कार्य करती है (कथन 3)।"
-    },
-    "whyWrong": {
-      "en": "Statement 2 is wrong because elections must be completed BEFORE the expiry of the 5-year duration (no '3 months prior' rule exists). Statement 4 is wrong because it runs only for the remaining period, not a fresh 5-year term.",
-      "hi": "कथन 2 गलत है (3 माह पूर्व का कोई नियम नहीं है) और कथन 4 गलत है क्योंकि नई नगरपालिका पूरे 5 वर्ष नहीं बल्कि केवल शेष अवधि के लिए चलती है।"
-    },
-    "keyTakeaway": {
-      "en": "Exception under Article 243U: If the remainder of the period after dissolution is LESS than 6 months, it is NOT necessary to hold a fresh election.",
-      "hi": "अनुच्छेद 243U का अपवाद: यदि विघटन के बाद शेष कार्यकाल 6 माह से कम बचा हो, तो नया चुनाव कराना आवश्यक नहीं होता।"
-    },
-    "didYouKnow": {
-      "en": "The 74th Constitutional Amendment Act (1992) added Part IX-A (Articles 243P–243ZG) and the 12th Schedule containing 18 functional items for Municipalities.",
-      "hi": "74वें संविधान संशोधन (1992) ने भाग IX-A और 12वीं अनुसूची (18 विषय) को संविधान में जोड़ा।"
     }
   },
   {
@@ -3788,28 +2380,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Bryophytes live in soil but depend on water for sexual reproduction (flagellated antherozoids swim to archegonia).",
       "hi": "ब्रायोफाइट्स भूमि पर उगते हैं लेकिन लैंगिक प्रजनन के लिए उन्हें पानी की आवश्यकता होती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Bryophytes (mosses and liverworts) grow on moist terrestrial soil, but they are completely dependent on external water for sexual reproduction because their flagellated male gametes (antherozoids) must swim through water to reach the female egg (archegonium).",
-      "hi": "ब्रायोफाइट्स (मॉस व लिवरवर्ट) स्थलीय मिट्टी पर उगते हैं, लेकिन लैंगिक प्रजनन (निषेचन) के लिए उन्हें जल की अनिवार्य आवश्यकता होती है ताकि नर युग्मक तैरकर मादा युग्मक तक पहुँच सकें।"
-    },
-    "whyWrong": {
-      "en": "Option B is a superficial distractor; NCERT Class 11 Biology explicitly defines the reason as their dependence on water for sexual reproduction.",
-      "hi": "NCERT कक्षा 11 जीव विज्ञान के अनुसार इसका सटीक कारण 'लैंगिक प्रजनन के लिए जल पर निर्भरता' है, न कि केवल जल व थल पर रहना।"
-    },
-    "keyTakeaway": {
-      "en": "Bryophytes = Non-vascular plants (lack true roots, stem, leaves, and xylem/phloem); Examples: Mosses (Funaria, Sphagnum) and Liverworts (Marchantia).",
-      "hi": "ब्रायोफाइट्स संवहनी ऊतक (जाइलम/फ्लोएम) रहित होते हैं; उदाहरण: फ्यूनेरिया, स्फैग्नम (पीट मॉस) और मार्केंशिया।"
-    },
-    "didYouKnow": {
-      "en": "Sphagnum (Peat Moss) has extraordinary water-holding capacity and is used as packing material for trans-shipment of living plants.",
-      "hi": "स्फैग्नम (पीट मॉस) में जल धारण करने की अद्भुत क्षमता होती है, इसलिए इसका उपयोग जीवित पौधों की पैकिंग में किया जाता है।"
     }
   },
   {
@@ -3847,28 +2417,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Louis Pasteur discovered fermentation in 1857.",
       "hi": "लुई पाश्चर ने किण्वन (Fermentation) प्रक्रिया की खोज की थी।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "French microbiologist Louis Pasteur discovered in 1857 that fermentation is a biological process carried out by living microorganisms (such as yeast converting sugar into alcohol and CO₂).",
-      "hi": "फ्रांसीसी सूक्ष्मजीवविज्ञानी लुई पाश्चर ने 1857 में सिद्ध किया कि किण्वन (Fermentation) सूक्ष्मजीवों (जैसे यीस्ट) द्वारा संपन्न होने वाली एक जैविक प्रक्रिया है।"
-    },
-    "whyWrong": {
-      "en": "Joseph Lister pioneered antiseptic surgery; Ernst Haeckel coined the term 'Ecology'; Robert Koch discovered the TB and anthrax bacteria.",
-      "hi": "जोसेफ लिस्टर एंटीसेप्टिक सर्जरी से, अर्नस्ट हेकेल 'इकोलॉजी' शब्द से और रॉबर्ट कोच TB जीवाणु की खोज से जुड़े हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Louis Pasteur: Discovered Fermentation (1857), Pasteurization of milk, Germ Theory of Disease, and Rabies & Anthrax vaccines.",
-      "hi": "लुई पाश्चर की प्रमुख खोजें: किण्वन (1857), पाश्चुरीकरण, रोग का रोगाणु सिद्धांत और रेबीज का टीका।"
-    },
-    "didYouKnow": {
-      "en": "Fermentation is an anaerobic process (occurs without oxygen), used commercially in baking bread, brewing alcohol, and making curd/idli.",
-      "hi": "किण्वन एक अवायवीय (ऑक्सीजन-रहित) प्रक्रिया है जिसका उपयोग ब्रेड, अल्कोहल और दही बनाने में होता है।"
     }
   },
   {
@@ -3905,28 +2453,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "India and France held the Maritime Security Dialogue in 2024 for Indo-Pacific cooperation.",
       "hi": "इंडो-पैसिफिक सहयोग के लिए भारत और फ्रांस के बीच मैरीटाइम सिक्योरिटी डायलॉग 2024 आयोजित हुआ।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "India and France held the 7th round of their Maritime Cooperation/Security Dialogue in Paris in 2024 to deepen strategic and maritime domain awareness cooperation in the Indo-Pacific.",
-      "hi": "इंडो-पैसिफिक क्षेत्र में रणनीतिक और समुद्री सुरक्षा सहयोग बढ़ाने के लिए भारत और फ्रांस के बीच 'मैरीटाइम सिक्योरिटी डायलॉग 2024' आयोजित किया गया।"
-    },
-    "whyWrong": {
-      "en": "The other pairs did not host this specific India-centric Indo-Pacific Maritime Security Dialogue.",
-      "hi": "अन्य देशों के जोड़े इस विशेष इंडो-पैसिफिक समुद्री सुरक्षा संवाद से संबंधित नहीं हैं।"
-    },
-    "keyTakeaway": {
-      "en": "France is a resident power in the Indian Ocean (via Réunion Island and Mayotte) and a key strategic partner of India (Horizon 2047 Roadmap).",
-      "hi": "फ्रांस हिंद महासागर में एक प्रमुख शक्ति है और भारत का महत्वपूर्ण रणनीतिक साझेदार है (होराइजन 2047 रोडमैप)।"
-    },
-    "didYouKnow": {
-      "en": "India and France jointly operate the IFC-IOR (Information Fusion Centre – Indian Ocean Region) liaison framework at Gurugram.",
-      "hi": "गुरुग्राम स्थित IFC-IOR (हिंद महासागर क्षेत्र सूचना संलयन केंद्र) में फ्रांस भारत का प्रमुख साझेदार है।"
     }
   },
   {
@@ -3963,28 +2489,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "In Bihar, overall sex ratio decreased from 919 (2001) to 918 (2011), and child sex ratio (0-6 yrs) fell from 942 to 935.",
       "hi": "बिहार में 2001 से 2011 के बीच कुल लिंगानुपात (919 से 918) और बाल लिंगानुपात (942 से 935) दोनों घटे।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "In Bihar, between Census 2001 and Census 2011, the overall sex ratio declined by 1 point from 919 to 918 (females per 1000 males), and the child sex ratio (0–6 years) declined by 7 points from 942 to 935. Thus, BOTH decreased.",
-      "hi": "बिहार में 2001 से 2011 के बीच कुल लिंगानुपात 919 से घटकर 918 हो गया और बाल लिंगानुपात (0–6 वर्ष) 942 से घटकर 935 हो गया। अतः दोनों घटे।"
-    },
-    "whyWrong": {
-      "en": "At the all-India level, overall sex ratio increased (933 to 943) while child sex ratio decreased (927 to 919)—students often confuse India's trend with Bihar's trend.",
-      "hi": "राष्ट्रीय स्तर पर कुल लिंगानुपात बढ़ा था (933 से 943), लेकिन बिहार में कुल और बाल लिंगानुपात—दोनों घटे थे।"
-    },
-    "keyTakeaway": {
-      "en": "Bihar Census 2011 Sex Ratio: State avg = 918; Highest = Gopalganj (1021, only district >1000); Lowest = Munger (876).",
-      "hi": "बिहार लिंगानुपात (2011): राज्य औसत = 918; सर्वाधिक = गोपालगंज (1021); सबसे कम = मुंगेर (876)।"
-    },
-    "didYouKnow": {
-      "en": "In Bihar's Child Sex Ratio (0–6 years, avg 935), Kishanganj ranked highest (971) and Vaishali ranked lowest (904).",
-      "hi": "बिहार में बाल लिंगानुपात (औसत 935) में किशनगंज सर्वाधिक (971) और वैशाली सबसे कम (904) पर था।"
     }
   },
   {
@@ -4022,28 +2526,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Ciliary muscles (ciliary body) adjust the curvature and focal length of the eye lens.",
       "hi": "सिलियरी बॉडी (पक्ष्माभी पेशियाँ) आँख के लेंस की फोकस दूरी को नियंत्रित करती हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Ciliary Body (ciliary muscles) contracts or relaxes to change the curvature and thickness of the flexible crystalline eye lens, thereby adjusting its focal length (Power of Accommodation).",
-      "hi": "सिलियरी बॉडी (पक्ष्माभी पेशियाँ) सिकुड़कर या शिथिल होकर नेत्र लेंस की वक्रता और फोकस दूरी को बदलती हैं, जिसे आँख की समंजन क्षमता (Accommodation) कहते हैं।"
-    },
-    "whyWrong": {
-      "en": "Iris controls the size of the pupil (amount of light entering), while Cornea performs the initial refraction of light entering the eye.",
-      "hi": "आइरिस पुतली के आकार (प्रकाश की मात्रा) को नियंत्रित करती है और कॉर्निया प्रकाश का प्रारंभिक अपवर्तन करता है।"
-    },
-    "keyTakeaway": {
-      "en": "Weakening of ciliary muscles with old age reduces accommodation, causing Presbyopia (corrected by bifocal lenses).",
-      "hi": "बुढ़ापे में पक्ष्माभी पेशियों के कमजोर होने से 'जरा-दूरदृष्टिता' (Presbyopia) होती है, जिसका निवारण द्वि-फोकसी लेंस से होता है।"
-    },
-    "didYouKnow": {
-      "en": "For a normal young adult human eye, the Near Point (least distance of distinct vision) is 25 cm and the Far Point is Infinity.",
-      "hi": "सामान्य स्वस्थ मानव नेत्र का निकट बिंदु 25 सेमी और दूर बिंदु अनंत (Infinity) होता है।"
     }
   },
   {
@@ -4081,28 +2563,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Taxol, extracted from the bark and needles of the Himalayan Yew (Taxus wallichiana), is used in cancer treatment.",
       "hi": "हिमालयन यू (Himalayan Yew) से प्राप्त 'टैक्सोल' नामक रसायन कैंसर के उपचार में उपयोग होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Himalayan Yew (Taxus wallichiana), a medicinal gymnosperm found in Himachal Pradesh and Arunachal Pradesh, yields a chemical compound called 'Taxol' (Paclitaxel) from its bark, needles, twigs, and roots, which is a world-famous anti-cancer drug.",
-      "hi": "हिमालयन यू (Taxus wallichiana) की छाल, पत्तियों और जड़ों से 'टैक्सोल' (Taxol) नामक रसायन निकाला जाता है, जिसका उपयोग कैंसर के उपचार में किया जाता है।"
-    },
-    "whyWrong": {
-      "en": "Chir-pine yields resin/turpentine, and Himalayan Oak/Birch are timber/paper-bark trees not used as anti-cancer sources.",
-      "hi": "चिर-पाइन से रेजिन/तारपीन प्राप्त होता है; ओक और बिर्च कैंसर की औषधि के स्रोत नहीं हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Himalayan Yew (Taxus wallichiana) → Taxol (Anti-cancer drug) • Over-exploitation has made it Endangered (IUCN).",
-      "hi": "हिमालयन यू → टैक्सोल (कैंसर रोधी दवा) • अत्यधिक दोहन के कारण यह संकटग्रस्त (Endangered) श्रेणी में है।"
-    },
-    "didYouKnow": {
-      "en": "Another famous plant used in anti-cancer chemotherapy is Madagascar Periwinkle (Catharanthus roseus / सदाबहार), which yields Vincristine and Vinblastine.",
-      "hi": "सदाबहार (Catharanthus roseus) के पौधे से भी कैंसर-रोधी दवाएँ (विनक्रिस्टीन व विनब्लास्टीन) प्राप्त होती हैं।"
     }
   },
   {
@@ -4140,28 +2600,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Order of St. Andrew the Apostle is the highest state decoration of the Russian Federation.",
       "hi": "यह रूस का सर्वोच्च नागरिक सम्मान है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Order of St. Andrew the Apostle is the highest state civilian order of the Russian Federation. PM Narendra Modi was formally conferred this award by President Vladimir Putin in July 2024.",
-      "hi": "'ऑर्डर ऑफ सेंट एंड्रयू द एपोस्टल' रूस का सर्वोच्च नागरिक सम्मान है, जिसे जुलाई 2024 में राष्ट्रपति व्लादिमीर पुतिन ने प्रधानमंत्री नरेंद्र मोदी को प्रदान किया।"
-    },
-    "whyWrong": {
-      "en": "France's highest award is the Legion of Honour; Australia's is the Order of Australia; Germany's is the Order of Merit.",
-      "hi": "फ्रांस का सर्वोच्च सम्मान 'लीजन ऑफ ऑनर' और ऑस्ट्रेलिया का 'ऑर्डर ऑफ ऑस्ट्रेलिया' है।"
-    },
-    "keyTakeaway": {
-      "en": "PM Narendra Modi is the first Indian leader to receive Russia's highest civilian honour, the Order of St. Andrew the Apostle.",
-      "hi": "प्रधानमंत्री नरेंद्र मोदी रूस का यह सर्वोच्च सम्मान पाने वाले पहले भारतीय नेता हैं।"
-    },
-    "didYouKnow": {
-      "en": "The Order of St. Andrew the Apostle was originally instituted in 1698 by Tsar Peter the Great of Russia.",
-      "hi": "इस सम्मान की शुरुआत 1698 में रूस के ज़ार पीटर द ग्रेट ने की थी।"
     }
   },
   {
@@ -4199,28 +2637,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Pyrenees mountain range separates the Iberian Peninsula (Spain) from France.",
       "hi": "पाइरेनीज़ पर्वत श्रृंखला स्पेन और फ्रांस के बीच प्राकृतिक सीमा बनाती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Pyrenees is a major European mountain range stretching from the Bay of Biscay to the Mediterranean Sea, forming a natural border between Spain (Iberian Peninsula) and France.",
-      "hi": "पाइरेनीज़ पर्वत श्रृंखला बिस्के की खाड़ी से भूमध्य सागर तक फैली है और स्पेन तथा फ्रांस के बीच प्राकृतिक सीमा बनाती है।"
-    },
-    "whyWrong": {
-      "en": "The other options misstate the countries/water bodies separated by the Pyrenees.",
-      "hi": "अन्य विकल्प पाइरेनीज़ की भौगोलिक स्थिति को गलत दर्शाते हैं।"
-    },
-    "keyTakeaway": {
-      "en": "European Border Mountains: Pyrenees (Spain–France) • Jura (France–Switzerland) • Vosges (France–Germany) • Alps (Italy–France/Switzerland/Austria).",
-      "hi": "यूरोप के सीमावर्ती पर्वत: पाइरेनीज़ (स्पेन-फ्रांस) • जूरा (फ्रांस-स्विट्जरलैंड) • वॉसजेस (फ्रांस-जर्मनी)।"
-    },
-    "didYouKnow": {
-      "en": "The tiny landlocked microstate of Andorra is nestled right inside the eastern Pyrenees between Spain and France.",
-      "hi": "छोटा स्थलबद्ध देश 'अंडोरा' (Andorra) स्पेन और फ्रांस के बीच पाइरेनीज़ पर्वतों में ही बसा हुआ है।"
     }
   },
   {
@@ -4258,28 +2674,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Single C–C bond in ethane (CH3CH3, 154 pm) is longer than double (134 pm) and triple (120 pm) bonds.",
       "hi": "एकल बंध (CH₃CH₃) में कार्बन-कार्बन बंध की लंबाई सबसे अधिक होती है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Bond length is inversely proportional to bond order. Ethane (CH₃–CH₃) has a C–C single bond (bond order = 1) with the greatest bond length of 154 pm.",
-      "hi": "बंध लंबाई बंध क्रम (Bond order) के व्युत्क्रमानुपाती होती है। एथेन (CH₃–CH₃) में एकल बंध (C–C) होने के कारण इसकी लंबाई सर्वाधिक (154 pm) होती है।"
-    },
-    "whyWrong": {
-      "en": "C–C bond lengths in the others are shorter: Benzene C₆H₆ (139 pm, bond order 1.5) > Ethene CH₂=CH₂ (134 pm, double bond) > Ethyne HC≡CH (120 pm, triple bond).",
-      "hi": "अन्य में बंध लंबाई कम है: बेंजीन (139 pm) > एथीन (134 pm) > एथाइन (120 pm)।"
-    },
-    "keyTakeaway": {
-      "en": "Bond Length Order: Single (C–C) > Aromatic (Benzene) > Double (C=C) > Triple (C≡C). Bond Strength order is the exact reverse.",
-      "hi": "बंध लंबाई का क्रम: एकल > बेंजीन > द्वि-बंध > त्रि-बंध (बंध ऊर्जा का क्रम ठीक उल्टा होता है)।"
-    },
-    "didYouKnow": {
-      "en": "In Benzene (C₆H₆), all six carbon-carbon bonds have the exact same intermediate length (139 pm) due to resonance/delocalization of π-electrons.",
-      "hi": "अनुनाद (Resonance) के कारण बेंजीन (C₆H₆) में सभी छह कार्बन-कार्बन बंधों की लंबाई एक समान (139 pm) होती है।"
     }
   },
   {
@@ -4317,28 +2711,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Article 248 deals with Residuary powers of legislation, while Article 249 deals with Parliament's power to legislate on a State List matter in national interest.",
       "hi": "अनुच्छेद 248 अवशिष्ट विधायी शक्तियों से संबंधित है, जबकि राज्य सूची पर संसद की शक्ति अनुच्छेद 249 में है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Pair D is NOT correctly matched: Article 248 deals with RESIDUARY powers of legislation (subjects not in any of the three lists). Parliament's power to legislate on a State List matter in the national interest (via Rajya Sabha resolution) is under Article 249.",
-      "hi": "युग्म D सुमेलित नहीं है: अनुच्छेद 248 'अवशिष्ट विधायी शक्तियों' (Residuary powers) से संबंधित है, जबकि राष्ट्रीय हित में राज्य सूची के विषय पर संसद की कानून बनाने की शक्ति अनुच्छेद 249 में है।"
-    },
-    "whyWrong": {
-      "en": "Articles 301 (Freedom of trade & commerce), 244 (Scheduled & Tribal Areas), and 266 (Consolidated Fund & Public Account) are all accurately matched.",
-      "hi": "अनुच्छेद 301, अनुच्छेद 244 और अनुच्छेद 266 तीनों सही सुमेलित हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Article 248 = Residuary Powers (vested in Parliament); Article 249 = Parliament legislating on State List in National Interest; Article 267 = Contingency Fund.",
-      "hi": "अनुच्छेद 248 = अवशिष्ट शक्तियाँ; अनुच्छेद 249 = राष्ट्रीय हित में राज्य सूची पर संसद का कानून; अनुच्छेद 267 = आकस्मिकता निधि।"
-    },
-    "didYouKnow": {
-      "en": "India borrowed the vesting of Residuary Powers in the Centre from the Canadian Constitution (unlike the USA, where residuary powers lie with the States).",
-      "hi": "भारत ने अवशिष्ट शक्तियों का केंद्र में निहित होना कनाडा के संविधान से अपनाया है।"
     }
   },
   {
@@ -4375,28 +2747,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Neutrophils and Macrophages are the primary phagocytic white blood cells that engulf pathogens.",
       "hi": "न्यूट्रोफिल और मैक्रोफेज प्रमुख भक्षक-कोशिकाएँ हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Neutrophils (PMNL) and Macrophages (derived from Monocytes) are the primary phagocytic white blood cells that engulf and destroy invading bacteria and foreign pathogens as part of cellular barriers of innate immunity.",
-      "hi": "न्यूट्रोफिल और मैक्रोफेज (मोनोसाइट्स से बने) प्रमुख भक्षक-कोशिकाएँ (Phagocytic cells) हैं जो रोगजनकों को निगलकर नष्ट कर देती हैं।"
-    },
-    "whyWrong": {
-      "en": "Mast cells release histamine and serotonin during allergic/inflammatory responses (they are NOT phagocytic); Antibodies are Y-shaped immunoglobulin proteins, not cells.",
-      "hi": "मास्ट कोशिकाएँ एलर्जी के समय हिस्टामाइन स्रावित करती हैं (भक्षक नहीं होतीं) और प्रतिरक्षी (Antibodies) प्रोटीन अणु होते हैं, कोशिकाएँ नहीं।"
-    },
-    "keyTakeaway": {
-      "en": "Most abundant WBC in human blood = Neutrophils (~60–65%); Largest WBC = Monocytes (which mature into Macrophages in tissues).",
-      "hi": "रक्त में सर्वाधिक पाई जाने वाली WBC = न्यूट्रोफिल (~60–65%); सबसे बड़ी WBC = मोनोसाइट (मैक्रोफेज)।"
-    },
-    "didYouKnow": {
-      "en": "Phagocytosis ('cell eating') was discovered by Russian zoologist Élie Metchnikoff, who won the 1908 Nobel Prize in Physiology or Medicine.",
-      "hi": "भक्षकाणुक्रिया (Phagocytosis) की खोज रूसी वैज्ञानिक एली मेचनिकोफ़ ने की थी, जिन्हें 1908 में नोबेल पुरस्कार मिला।"
     }
   },
   {
@@ -4433,28 +2783,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 134, criminal appellate jurisdiction of the Supreme Court is limited to specific conditions (such as High Court reversing an acquittal into death sentence or certifying the case).",
       "hi": "अनुच्छेद 134 के अंतर्गत आपराधिक मामलों में सर्वोच्च न्यायालय का अपीलीय क्षेत्राधिकार सीमित है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under Article 134 of the Constitution, the Supreme Court's criminal appellate jurisdiction is LIMITED to specific circumstances—such as when a High Court reverses an order of acquittal and sentences the accused to death (or imprisonment for life/10+ years via 1970 enlargement Act), withdraws a case from a lower court and awards death, or certifies the case as fit for appeal.",
-      "hi": "संविधान के अनुच्छेद 134 के अंतर्गत आपराधिक मामलों में सर्वोच्च न्यायालय का अपीलीय क्षेत्राधिकार 'सीमित' है—यह केवल विशिष्ट परिस्थितियों (जैसे उच्च न्यायालय द्वारा दोषमुक्ति को पलटकर मृत्युदंड देना या प्रमाणपत्र देना) में ही लागू होता है।"
-    },
-    "whyWrong": {
-      "en": "It is explicitly defined in Article 134 (not undefined), is not restricted to political matters, and is not unlimited as a matter of right.",
-      "hi": "यह अनुच्छेद 134 में स्पष्ट रूप से परिभाषित है और अधिकार के रूप में असीमित नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "Supreme Court Appellate Jurisdiction: Article 132 (Constitutional) • Article 133 (Civil) • Article 134 (Criminal) • Article 136 (Special Leave Petition — discretionary).",
-      "hi": "सर्वोच्च न्यायालय का अपीलीय क्षेत्राधिकार: अनुच्छेद 132 (संवैधानिक) • 133 (दीवानी) • 134 (आपराधिक) • 136 (विशेष अनुमति याचिका - SLP)।"
-    },
-    "didYouKnow": {
-      "en": "Parliament enlarged the Supreme Court's criminal appellate jurisdiction in 1970 to include cases where a High Court reverses an acquittal and awards life imprisonment or imprisonment of 10 years or more.",
-      "hi": "संसद ने 1970 के अधिनियम द्वारा इसे थोड़ा विस्तारित करते हुए आजीवन कारावास या 10+ वर्ष की सजा वाले दोषमुक्ति-उलट मामलों को भी शामिल किया।"
     }
   },
   {
@@ -4492,28 +2820,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "RuBisCO catalyzes the first major step of carbon fixation in the Calvin cycle.",
       "hi": "रुबिस्को कैल्विन चक्र में कार्बन डाइऑक्साइड को स्थिर करके कार्बोहाइड्रेट बनाने में मदद करता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase) catalyzes the first major step of carbon fixation (carboxylation) in the Calvin Cycle (dark reaction), combining CO₂ with RuBP to ultimately synthesize carbohydrates.",
-      "hi": "रुबिस्को (RuBisCO) केल्विन चक्र (अप्रकाशीय अभिक्रिया) में कार्बन स्थिरीकरण के प्रथम चरण को उत्प्रेरित करता है, जिसमें CO₂ को स्थिर करके कार्बोहाइड्रेट (ग्लूकोज) बनाया जाता है।"
-    },
-    "whyWrong": {
-      "en": "Guard cells control stomata; the Oxygen-Evolving Complex (Mn²⁺/PSII) splits water (photolysis); Cytochromes/ATP synthase drive the electron transport chain.",
-      "hi": "रंध्रों का नियंत्रण द्वार कोशिकाएँ करती हैं और जल का प्रकाश-अपघटन PSII में होता है।"
-    },
-    "keyTakeaway": {
-      "en": "RuBisCO operates in the stroma of chloroplasts (Calvin cycle / C₃ pathway) and can bind both CO₂ (carboxylation) and O₂ (photorespiration).",
-      "hi": "रुबिस्को क्लोरोप्लास्ट के स्ट्रोमा में कार्य करता है और CO₂ व O₂ दोनों से बंध सकता है।"
-    },
-    "didYouKnow": {
-      "en": "RuBisCO is the single most abundant enzyme/protein on Earth in the entire biosphere.",
-      "hi": "रुबिस्को संपूर्ण जैवमंडल (पृथ्वी) में पाया जाने वाला सबसे प्रचुर एंजाइम/प्रोटीन है।"
     }
   },
   {
@@ -4551,28 +2857,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 87(1), the President addresses the first session after each general election.",
       "hi": "अनुच्छेद 87(1) के तहत राष्ट्रपति प्रथम सत्र को संबोधित करता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Under Article 87(1) of the Constitution, the President of India delivers a 'Special Address' to both Houses of Parliament assembled together at the commencement of the first session after each general election to the Lok Sabha and at the commencement of the first session of each year.",
-      "hi": "संविधान के अनुच्छेद 87(1) के तहत राष्ट्रपति प्रत्येक लोकसभा आम चुनाव के बाद के प्रथम सत्र और प्रत्येक वर्ष के प्रथम सत्र में संसद के दोनों सदनों की संयुक्त बैठक को संबोधित करते हैं।"
-    },
-    "whyWrong": {
-      "en": "The Speaker presides over Lok Sabha proceedings, and the Prime Minister/Cabinet drafts the text of the President's address, but it is formally delivered by the President.",
-      "hi": "अभिभाषण का पाठ मंत्रिमंडल तैयार करता है, लेकिन संवैधानिक रूप से सदन को संबोधित राष्ट्रपति करते हैं।"
-    },
-    "keyTakeaway": {
-      "en": "President's Special Address = Article 87; Governor's Special Address in State Legislature = Article 176. Followed by a 'Motion of Thanks' (धन्यवाद प्रस्ताव).",
-      "hi": "राष्ट्रपति का विशेष अभिभाषण = अनुच्छेद 87; राज्यपाल का विशेष अभिभाषण = अनुच्छेद 176। इसके बाद 'धन्यवाद प्रस्ताव' पर चर्चा होती है।"
-    },
-    "didYouKnow": {
-      "en": "If the 'Motion of Thanks' on the President's Address is defeated in the Lok Sabha, it amounts to the defeat of the government.",
-      "hi": "यदि लोकसभा में राष्ट्रपति के अभिभाषण पर 'धन्यवाद प्रस्ताव' पारित न हो पाए, तो इसे सरकार की पराजय माना जाता है।"
     }
   },
   {
@@ -4610,28 +2894,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The carbonic acid–bicarbonate buffer system (H2CO3 + HCO3-) maintains blood pH around 7.4.",
       "hi": "कार्बोनिक अम्ल-बाइकार्बोनेट बफर (H₂CO₃ + HCO₃⁻) मानव रक्त का प्रमुख बफर है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Carbonic Acid–Bicarbonate buffer system (H₂CO₃ + HCO₃⁻) is the primary extracellular buffer in human blood plasma, tightly maintaining blood pH at 7.35–7.45.",
-      "hi": "कार्बोनिक अम्ल–बाइकार्बोनेट बफर प्रणाली (H₂CO₃ + HCO₃⁻) मानव रक्त प्लाज्मा का प्रमुख बफर है जो रक्त का pH 7.35–7.45 पर स्थिर रखता है।"
-    },
-    "whyWrong": {
-      "en": "Phosphate buffer (H₂PO₄⁻ / HPO₄²⁻) acts mainly inside cells (intracellular fluid) and renal tubules, while acetate buffer (CH₃COOH + CH₃COONa) is a laboratory buffer not used in human blood.",
-      "hi": "फॉस्फेट बफर मुख्यतः कोशिकाओं के भीतर व गुर्दों में कार्य करता है, और एसीटेट बफर प्रयोगशाला में उपयोग होता है।"
-    },
-    "keyTakeaway": {
-      "en": "Blood's Bicarbonate Buffer works closely with the Lungs (regulating CO₂) and Kidneys (regulating HCO₃⁻) to prevent acidosis and alkalosis.",
-      "hi": "रक्त का बाइकार्बोनेट बफर फेफड़ों (CO₂) और गुर्दों (HCO₃⁻) के साथ मिलकर शरीर का अम्ल-क्षार संतुलन बनाए रखता है।"
-    },
-    "didYouKnow": {
-      "en": "Roughly 70% of carbon dioxide (CO₂) in human blood is transported in the form of bicarbonate ions (HCO₃⁻).",
-      "hi": "मानव रक्त में लगभग 70% कार्बन डाइऑक्साइड का परिवहन बाइकार्बोनेट आयनों (HCO₃⁻) के रूप में होता है।"
     }
   },
   {
@@ -4669,28 +2931,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Monocots lack vascular cambium, which is essential for secondary growth and tissue union during grafting.",
       "hi": "एकबीजपत्री पौधों में कैम्बियम (Cambium) अनुपस्थित होता है, इसलिए उनमें ग्राफ्टिंग संभव नहीं है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Successful grafting requires the vascular cambium of the stock and scion to align, divide, and form new vascular connections. Monocot stems have 'closed' scattered vascular bundles that LACK vascular cambium, making grafting impossible.",
-      "hi": "ग्राफ्टिंग (कलम बांधने) के लिए स्टॉक और सायन के संवहनी ऊतकों का जुड़ना आवश्यक होता है, जो कैम्बियम (Cambium) की सक्रियता से होता है। एकबीजपत्री पौधों में कैम्बियम अनुपस्थित होता है, इसलिए उनमें ग्राफ्टिंग संभव नहीं है।"
-    },
-    "whyWrong": {
-      "en": "Parallel venation is a leaf characteristic of monocots unrelated to stem grafting, and being herbaceous does not by itself prevent grafting if cambium is present.",
-      "hi": "समानांतर शिराविन्यास पत्तियों की विशेषता है, इसका ग्राफ्टिंग से सीधा संबंध नहीं है।"
-    },
-    "keyTakeaway": {
-      "en": "Dicots = Open vascular bundles (Cambium PRESENT → Secondary growth & Grafting possible); Monocots = Closed vascular bundles (Cambium ABSENT).",
-      "hi": "द्विबीजपत्री = कैम्बियम उपस्थित (द्वितीयक वृद्धि व ग्राफ्टिंग संभव); एकबीजपत्री = कैम्बियम अनुपस्थित (ग्राफ्टिंग असंभव)।"
-    },
-    "didYouKnow": {
-      "en": "Grafting is extensively used in horticultural dicot trees like Mango, Rose, Apple, and Citrus to combine disease-resistant roots (stock) with superior fruit varieties (scion).",
-      "hi": "आम, गुलाब, सेब और नींबू जैसे द्विबीजपत्री पौधों में उन्नत किस्में तैयार करने के लिए ग्राफ्टिंग का व्यापक उपयोग किया जाता है।"
     }
   },
   {
@@ -4727,28 +2967,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Primary sewage treatment involves physical removal of particles through filtration and sedimentation.",
       "hi": "तलछट प्रक्रिया (Sedimentation) अपशिष्ट जल के प्राथमिक उपचार का हिस्सा है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Primary treatment of sewage is a purely PHYSICAL process involving sequential Filtration (removing floating debris) and Sedimentation (allowing grit, soil, and small pebbles to settle as primary sludge).",
-      "hi": "अपशिष्ट जल (सीवेज) का प्राथमिक उपचार एक भौतिक प्रक्रिया है जिसमें निस्पंदन (Filtration) और तलछट प्रक्रिया (Sedimentation) द्वारा बड़े व छोटे ठोस कणों को अलग किया जाता है।"
-    },
-    "whyWrong": {
-      "en": "Activated sludge and Trickling filter methods are SECONDARY (biological/microbial) treatments; removal of nitrates/phosphates is a TERTIARY (chemical/advanced) treatment.",
-      "hi": "एक्टिवेटेड स्लज और ट्रिकलिंग फिल्टर द्वितीयक (जैविक) उपचार हैं, जबकि नाइट्रेट्स का निष्कासन तृतीयक (रासायनिक) उपचार है।"
-    },
-    "keyTakeaway": {
-      "en": "Sewage Treatment Stages: Primary = Physical (Filtration + Sedimentation) → Secondary = Biological (Microbes reduce BOD) → Tertiary = Chemical/Disinfection.",
-      "hi": "सीवेज उपचार के चरण: प्राथमिक = भौतिक (निस्पंदन + तलछट) → द्वितीयक = जैविक (BOD घटाना) → तृतीयक = रासायनिक।"
-    },
-    "didYouKnow": {
-      "en": "BOD (Biochemical Oxygen Demand) measures the organic polluting potential of wastewater—the greater the BOD, the more polluted the water.",
-      "hi": "BOD (जैव रासायनिक ऑक्सीजन मांग) जल में कार्बनिक प्रदूषण को मापता है—जितना अधिक BOD, जल उतना ही अधिक प्रदूषित होता है।"
     }
   },
   {
@@ -4785,28 +3003,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Perm, Ufa, and Kuibyshev are major oil-producing centers in Russia's Volga-Ural petroleum region.",
       "hi": "रूस के वोल्गा-यूराल क्षेत्र में स्थित पर्म, ऊफ़ा और कुइबिशेव प्रमुख पेट्रोलियम उत्पादक केंद्र हैं।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Perm, Ufa, and Kuibyshev (modern Samara) are famous petroleum-producing and refining centers located in Russia's historic Volga–Ural oil province (historically nicknamed the 'Second Baku').",
-      "hi": "पर्म, ऊफ़ा और कुइबिशेव (आधुनिक समारा) रूस के प्रसिद्ध वोल्गा–यूराल पेट्रोलियम क्षेत्र (जिसे 'दूसरा बाकू' भी कहा जाता था) के प्रमुख तेल उत्पादक व शोधन केंद्र हैं।"
-    },
-    "whyWrong": {
-      "en": "Russia's major coal fields are Kuznetsk (Kuzbass) and Pechora, and iron ore is concentrated at Kursk Magnetic Anomaly and Magnitogorsk—not Perm/Ufa.",
-      "hi": "रूस के प्रमुख कोयला क्षेत्र कुजनेत्स्क (कुजबास) और लौह अयस्क क्षेत्र कुर्सक/मैग्निटोगोर्स्क हैं, जबकि पर्म, ऊफ़ा और कुइबिशेव पेट्रोलियम के लिए प्रसिद्ध हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Major Oil Regions of Russia/CIS: Volga–Ural (Perm, Ufa, Samara), Western Siberia (Tyumen), and Baku (Azerbaijan, Caspian Sea).",
-      "hi": "रूस के प्रमुख तेल क्षेत्र: वोल्गा-यूराल (पर्म, ऊफ़ा, कुइबिशेव) और पश्चिमी साइबेरिया (ट्यूमेन)।"
-    },
-    "didYouKnow": {
-      "en": "The geological 'Permian Period' (299–252 million years ago) is named after the city/region of Perm in Russia.",
-      "hi": "भूवैज्ञानिक 'पर्मियन युग' (Permian Period) का नाम रूस के इसी पर्म (Perm) क्षेत्र के नाम पर रखा गया है।"
     }
   },
   {
@@ -4843,28 +3039,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Ministry of Mines launched the scheme to reimburse up to 50% of exploration expenses for critical minerals.",
       "hi": "खान मंत्रालय ने अन्वेषण लाइसेंस धारकों के लिए आंशिक व्यय प्रतिपूर्ति योजना शुरू की है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "The Ministry of Mines launched the scheme to reimburse up to 50% of exploration expenses (capped at ₹20 crore) for holders of Exploration Licences (ELs) to encourage private-sector exploration of deep-seated and critical minerals.",
-      "hi": "खान मंत्रालय (Ministry of Mines) ने गहरे और महत्वपूर्ण खनिजों (Critical Minerals) की खोज में निजी क्षेत्र को प्रोत्साहित करने हेतु अन्वेषण लाइसेंस धारकों को 50% तक व्यय प्रतिपूर्ति (अधिकतम ₹20 करोड़) की योजना शुरू की।"
-    },
-    "whyWrong": {
-      "en": "Ministry of Earth Sciences deals with meteorology/oceans, Power with electricity, and Finance with fiscal policy—mineral exploration licensing falls under the Ministry of Mines.",
-      "hi": "खनिज अन्वेषण लाइसेंसिंग और खनन सुधार सीधे खान मंत्रालय के अधीन आते हैं।"
-    },
-    "keyTakeaway": {
-      "en": "The MMDR Amendment Act, 2023 introduced the 'Exploration Licence' (EL) regime for 29 critical and deep-seated minerals, funded via NMET (National Mineral Exploration Trust).",
-      "hi": "MMDR संशोधन अधिनियम, 2023 ने 29 महत्वपूर्ण व गहरे खनिजों के लिए 'अन्वेषण लाइसेंस' (EL) की व्यवस्था शुरू की।"
-    },
-    "didYouKnow": {
-      "en": "Geological Survey of India (GSI), headquartered in Kolkata and founded in 1851, is the premier geoscientific agency attached to the Ministry of Mines.",
-      "hi": "भारतीय भूवैज्ञानिक सर्वेक्षण (GSI, स्थापना 1851, मुख्यालय कोलकाता) खान मंत्रालय के अधीन प्रमुख संस्थान है।"
     }
   },
   {
@@ -4902,28 +3076,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Litmus dye is extracted from lichens.",
       "hi": "लिटमस एक लाइकेन (Lichen) से प्राप्त किया जाता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Litmus is a natural water-soluble purple dye extracted from Lichens (specifically species like Roccella), which belong to the division Thallophyta and represent a symbiotic association of algae and fungi.",
-      "hi": "लिटमस (बैंगनी रंजक) एक प्राकृतिक pH सूचक है जिसे लाइकेन (Lichen — शैवाल और कवक का सहजीवी) से प्राप्त किया जाता है।"
-    },
-    "whyWrong": {
-      "en": "Litmus is not extracted from pure brown algae, red algae, or standalone fungi.",
-      "hi": "लिटमस अकेले भूरे शैवाल, लाल शैवाल या कवक से नहीं, बल्कि लाइकेन से प्राप्त होता है।"
-    },
-    "keyTakeaway": {
-      "en": "Acid turns Blue litmus → RED (ABR); Base turns Red litmus → BLUE (BRB). Neutral litmus solution is Purple.",
-      "hi": "अम्ल नीले लिटमस को लाल (अनिल) और क्षार लाल लिटमस को नीला कर देते हैं; उदासीन लिटमस बैंगनी होता है।"
-    },
-    "didYouKnow": {
-      "en": "Lichens are excellent natural bio-indicators of air pollution—they do NOT grow in areas polluted with Sulphur Dioxide (SO₂).",
-      "hi": "लाइकेन वायु प्रदूषण (विशेषकर सल्फर डाइऑक्साइड — SO₂) के उत्कृष्ट प्राकृतिक जैव-सूचक होते हैं।"
     }
   },
   {
@@ -4961,28 +3113,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Both Pressure (Force/Area) and Energy density (Energy/Volume) have the dimensional formula [M¹ L⁻¹ T⁻²].",
       "hi": "दाब और ऊर्जा प्रति इकाई आयतन दोनों का विमीय सूत्र [M¹ L⁻¹ T⁻²] समान होता है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Pressure = Force / Area = [M L T⁻²] / [L²] = [M¹ L⁻¹ T⁻²]. Energy per unit volume (Energy density) = [M L² T⁻²] / [L³] = [M¹ L⁻¹ T⁻²]. Both have identical dimensions.",
-      "hi": "दाब = बल/क्षेत्रफल = [M¹ L⁻¹ T⁻²], और ऊर्जा प्रति इकाई आयतन = [M L² T⁻²]/[L³] = [M¹ L⁻¹ T⁻²]। अतः दोनों की विमाएँ समान हैं।"
-    },
-    "whyWrong": {
-      "en": "Force = [M L T⁻²], Energy = [M L² T⁻²], and Force per unit volume = [M L⁻² T⁻²]—none matches Pressure.",
-      "hi": "बल, ऊर्जा और बल प्रति इकाई आयतन की विमाएँ दाब की विमा से भिन्न होती हैं।"
-    },
-    "keyTakeaway": {
-      "en": "Quantities sharing the exact same dimension [M¹ L⁻¹ T⁻²]: Pressure, Stress, Young's Modulus (Elasticity), and Energy Density (Energy/Volume).",
-      "hi": "समान विमा [M¹ L⁻¹ T⁻²] वाली राशियाँ: दाब, प्रतिबल (Stress), प्रत्यास्थता गुणांक और ऊर्जा घनत्व (ऊर्जा/आयतन)।"
-    },
-    "didYouKnow": {
-      "en": "The SI unit of pressure is the Pascal (Pa = 1 N/m²), named after French mathematician and physicist Blaise Pascal.",
-      "hi": "दाब का SI मात्रक पास्कल (Pa = N/m²) है, जो फ्रांसीसी वैज्ञानिक ब्लेज़ पास्कल के नाम पर रखा गया है।"
     }
   },
   {
@@ -5019,28 +3149,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Mukhyamantri Nirman Shramik Mrityu evam Divyang Sahayata Yojana is a state welfare scheme of Chhattisgarh.",
       "hi": "यह योजना छत्तीसगढ़ राज्य से संबंधित है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "'Mukhyamantri Nirman Shramik Mrityu evam Divyang Sahayata Yojana' is a flagship labour welfare scheme of the Government of Chhattisgarh, providing ₹1 lakh financial assistance on normal death/permanent disability and ₹5 lakh on workplace accidental death of registered construction workers.",
-      "hi": "'मुख्यमंत्री निर्माण श्रमिक मृत्यु एवं दिव्यांग सहायता योजना' छत्तीसगढ़ सरकार की प्रमुख श्रम कल्याण योजना है, जिसमें पंजीकृत निर्माण श्रमिकों की मृत्यु या दिव्यांगता पर आर्थिक सहायता दी जाती है।"
-    },
-    "whyWrong": {
-      "en": "Jharkhand, Bihar, and Haryana run their own Building & Other Construction Workers (BOCW) welfare boards under different scheme names.",
-      "hi": "झारखंड, बिहार और हरियाणा में श्रमिक कल्याण की अलग नामों से योजनाएँ संचालित हैं; यह विशेष योजना छत्तीसगढ़ की है।"
-    },
-    "keyTakeaway": {
-      "en": "Chhattisgarh's scheme provides ₹1 lakh (general death/permanent disability) and ₹5 lakh (accidental death at worksite) to registered construction workers.",
-      "hi": "छत्तीसगढ़ की इस योजना में सामान्य मृत्यु/स्थायी दिव्यांगता पर ₹1 लाख और कार्यस्थल पर दुर्घटना मृत्यु पर ₹5 लाख की सहायता दी जाती है।"
-    },
-    "didYouKnow": {
-      "en": "Chhattisgarh was carved out of Madhya Pradesh on 1 November 2000 as the 26th state of India.",
-      "hi": "छत्तीसगढ़ 1 नवंबर 2000 को मध्य प्रदेश से अलग होकर भारत का 26वाँ राज्य बना था।"
     }
   },
   {
@@ -5077,28 +3185,6 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Moving from Northeast Siberia southward toward Lake Baikal, the ranges appear in the order: Kolyma → Chersky → Stanovoy → Yablonovy.",
       "hi": "उत्तर-पूर्व साइबेरिया से दक्षिण की ओर बढ़ने पर सही क्रम: कोलिमा → चर्सकी → स्टैनोवॉय → याब्लोनोवी है।"
-    },
-    "source": {
-      "exam": "BPSC ASO",
-      "stage": "Prelims",
-      "date": "2025",
-      "shift": "Set-A"
-    },
-    "whyCorrect": {
-      "en": "Moving from Northeast Siberia southward toward Lake Baikal and the Mongolian border, the mountain ranges lie in the exact North-to-South sequence: Kolyma Mountains → Chersky Range → Stanovoy Range → Yablonovy Range.",
-      "hi": "उत्तर-पूर्वी साइबेरिया से दक्षिण की ओर बैकाल झील व मंगोलिया सीमा की तरफ बढ़ने पर पर्वत श्रेणियों का सही क्रम है: कोलिमा → चर्सकी → स्टैनोवॉय → याब्लोनोवी।"
-    },
-    "whyWrong": {
-      "en": "Option B wrongly puts Stanovoy north of Chersky; Option C swaps Yablonovy and Stanovoy; Option D puts Chersky north of Kolyma.",
-      "hi": "विकल्प B, C और D में इन साइबेरियाई पर्वत श्रेणियों का उत्तर-से-दक्षिण भौगोलिक क्रम गलत है।"
-    },
-    "keyTakeaway": {
-      "en": "East Siberian Ranges (North → South): Kolyma → Chersky → Stanovoy → Yablonovy (just east of Lake Baikal).",
-      "hi": "पूर्वी साइबेरियाई पर्वत (उत्तर से दक्षिण): कोलिमा → चर्सकी → स्टैनोवॉय → याब्लोनोवी।"
-    },
-    "didYouKnow": {
-      "en": "The Verkhoyansk and Chersky ranges in northeastern Siberia surround Oymyakon—widely known as the coldest permanently inhabited place on Earth.",
-      "hi": "पूर्वी साइबेरिया की वर्खोयांस्क और चर्सकी श्रेणियों के पास स्थित 'ओइम्याकोन' पृथ्वी का सबसे ठंडा स्थायी रूप से बसा हुआ स्थान माना जाता है।"
     }
   },
   {
@@ -16809,6 +14895,6358 @@ window.MASTER_QUESTIONS = [
     "didYouKnow": {
       "en": "Rekha Gupta took oath as the Chief Minister of Delhi in February 2025, becoming the fourth woman Chief Minister of Delhi (after Sushma Swaraj, Sheila Dikshit, and Atishi).",
       "hi": "रेखा गुप्ता ने फरवरी 2025 में दिल्ली के मुख्यमंत्री पद की शपथ ली और वे दिल्ली की चौथी महिला मुख्यमंत्री बनीं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_39",
+    "subject": "Science",
+    "topic": "Electricity & Resistance",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "A piece of wire of resistance R is cut into 5 equal parts. These parts are then connected in parallel. If the equivalent resistance of the combination is R', then the ratio R/R' is:",
+      "hi": "प्रतिरोध R के किसी तार के टुकड़े पाँच बराबर भागों में काटे जाते हैं। इन टुकड़ों को फिर पार्श्व क्रम में संयोजित कर देते हैं। यदि संयोजन का तुल्य प्रतिरोध R' है तो R/R' अनुपात का मान क्या होगा?"
+    },
+    "options": {
+      "en": [
+        "1/25",
+        "1/5",
+        "25",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1/25",
+        "1/5",
+        "25",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "When a wire of resistance R is cut into 5 equal parts, each part has resistance r = R/5. Connecting 5 identical resistors of value R/5 in parallel gives equivalent resistance R' = (R/5) / 5 = R/25. Therefore, R / R' = 25.",
+      "hi": "तार को 5 बराबर भागों में काटने पर प्रत्येक भाग का प्रतिरोध R/5 होगा। इन्हें पार्श्व क्रम (समानांतर) में जोड़ने पर तुल्य प्रतिरोध R' = (R/5)/5 = R/25 प्राप्त होता है। अतः R/R' = 25।"
+    },
+    "whyWrong": {
+      "en": "1/25 is the inverse ratio (R'/R), and 1/5 is just the resistance of a single cut piece relative to R.",
+      "hi": "1/25 उल्टा अनुपात (R'/R) है, और 1/5 केवल एक टुकड़े का प्रतिरोध अनुपात है।"
+    },
+    "keyTakeaway": {
+      "en": "If a wire of resistance R is cut into 'n' equal parts and connected in parallel, the equivalent resistance becomes R / n², so R / R' = n².",
+      "hi": "यदि R प्रतिरोध के तार को 'n' बराबर भागों में काटकर समानांतर क्रम में जोड़ा जाए, तो R/R' = n² होता है।"
+    },
+    "didYouKnow": {
+      "en": "This is a direct NCERT Class 10 Science (Chapter: Electricity) exercise question frequently asked in BPSC and Railway exams.",
+      "hi": "यह सीधे NCERT कक्षा 10 विज्ञान (विद्युत अध्याय) के अभ्यास से लिया गया प्रश्न है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_40",
+    "subject": "Science",
+    "topic": "Electricity & Power",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "An electric heater of resistance 8 Ω draws 15 A current from a service mains for 2 hours. What will be the rate at which heat is developed in the heater?",
+      "hi": "8 Ω प्रतिरोध का कोई विद्युत हीटर विद्युत मेन्स से 2 घंटे तक 15 A विद्युतधारा लेता है। हीटर में उत्पन्न ऊष्मा की दर क्या होगी?"
+    },
+    "options": {
+      "en": [
+        "220 watt",
+        "120 watt",
+        "210 watt",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "220 watt",
+        "120 watt",
+        "210 watt",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The rate at which heat is developed is Power: P = I²R = (15)² × 8 = 225 × 8 = 1800 Watt (1800 J/s). Since 1800 W is not listed in options A, B, or C, the correct answer is 'None of the above'.",
+      "hi": "ऊष्मा उत्पन्न होने की दर = शक्ति (P) = I²R = (15)² × 8 = 225 × 8 = 1800 वाट। चूंकि 1800 वाट विकल्प A, B या C में नहीं है, अतः 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "120 watt is obtained by mistakenly multiplying I × R (15 × 8 = 120) instead of I² × R.",
+      "hi": "120 वाट तब आता है जब छात्र गलती से I²R के बजाय केवल I × R (15 × 8) कर देते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Rate of heat development = Electric Power (P = I²R = VI = V²/R), independent of time (2 hours is extra data).",
+      "hi": "ऊष्मा की दर = शक्ति (P = I²R); यहाँ 2 घंटे का समय केवल भ्रमित करने के लिए दिया गया है।"
+    },
+    "didYouKnow": {
+      "en": "1 Watt = 1 Joule per second (1 J/s). If total heat energy in 2 hours were asked, it would be 1800 W × 7200 s = 12.96 MJ (3.6 kWh).",
+      "hi": "1 वाट = 1 जूल प्रति सेकंड होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_41",
+    "subject": "Science",
+    "topic": "Optics & Lenses",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following lenses would you prefer to use while reading small letters found in a dictionary?",
+      "hi": "किसी शब्दकोष में लिखे छोटे अक्षरों को पढ़ते समय आप निम्न में से कौन-सा लेंस पसंद करेंगे?"
+    },
+    "options": {
+      "en": [
+        "A convex lens of 50 cm",
+        "A concave lens of 50 cm",
+        "A concave lens of 5 cm",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "50 cm फोकस दूरी का उत्तल लेंस",
+        "50 cm फोकस दूरी का अवतल लेंस",
+        "5 cm फोकस दूरी का अवतल लेंस",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "To read small letters (as a magnifying glass), we need a CONVEX lens of SHORT focal length (5 cm) because magnifying power M = 1 + D/f is higher for smaller focal length. Since 'a convex lens of 5 cm' is NOT in options A, B, or C (option C says concave), 'None of the above' is correct.",
+      "hi": "छोटे अक्षरों को बड़ा करके पढ़ने (आवर्धक लेंस) के लिए कम फोकस दूरी (5 cm) का 'उत्तल लेंस' (Convex lens) चाहिए। चूंकि विकल्प C में अवतल लेंस दिया है, अतः 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "Concave lenses always form diminished images, and a 50 cm convex lens has too low magnifying power for a hand-held magnifier.",
+      "hi": "अवतल लेंस हमेशा छोटा प्रतिबिंब बनाता है और 50 cm फोकस दूरी के उत्तल लेंस की आवर्धन क्षमता बहुत कम होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Simple Microscope / Magnifying Glass = Convex lens of short focal length (smaller 'f' → greater magnification).",
+      "hi": "आवर्धक काँच (Magnifying glass) = कम फोकस दूरी वाला उत्तल लेंस।"
+    },
+    "didYouKnow": {
+      "en": "Power of a lens P = 1/f (in metres). A convex lens of 5 cm focal length has a high converging power of +20 Dioptres (+20 D).",
+      "hi": "5 cm फोकस दूरी वाले उत्तल लेंस की क्षमता +20 डायोप्टर (+20 D) होती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_42",
+    "subject": "Science",
+    "topic": "Human Eye",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The human eye forms the image of an object at its:",
+      "hi": "मानव नेत्र जिस भाग पर किसी वस्तु का प्रतिबिंब बनाते हैं, वह है:"
+    },
+    "options": {
+      "en": [
+        "Cornea",
+        "Iris",
+        "Retina",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कॉर्निया",
+        "परितारिका (Iris)",
+        "दृष्टि पटल (Retina)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The eye lens forms a real and inverted image of an object on the light-sensitive screen at the back of the eye called the Retina (दृष्टि पटल).",
+      "hi": "नेत्र लेंस वस्तु का वास्तविक और उल्टा प्रतिबिंब आँख के पिछले भाग में स्थित प्रकाश-संवेदनशील पर्दे 'दृष्टि पटल' (Retina) पर बनाता है।"
+    },
+    "whyWrong": {
+      "en": "Cornea refracts incoming light, and Iris regulates the size of the pupil—neither forms the image.",
+      "hi": "कॉर्निया प्रकाश का अपवर्तन करता है और परितारिका (Iris) पुतली के आकार को नियंत्रित करती है।"
+    },
+    "keyTakeaway": {
+      "en": "Image on Retina = Real & Inverted; Optic nerve carries electrical signals to the brain which interprets the image upright.",
+      "hi": "रेटिना पर बना प्रतिबिंब वास्तविक और उल्टा होता है, जिसे मस्तिष्क सीधा करके समझता है।"
+    },
+    "didYouKnow": {
+      "en": "The Retina contains two types of photoreceptor cells: Rods (for dim-light vision) and Cones (for colour vision).",
+      "hi": "रेटिना में दो प्रकार की प्रकाशग्राही कोशिकाएँ होती हैं: शलाकाएँ (Rods — कम रोशनी के लिए) और शंकु (Cones — रंग पहचानने के लिए)।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_43",
+    "subject": "Science",
+    "topic": "Human Reproduction",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is NOT a part of the female reproductive system in human beings?",
+      "hi": "निम्नलिखित में से कौन मादा जनन तंत्र का भाग नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Ovary",
+        "Uterus",
+        "Vas deferens",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अंडाशय",
+        "गर्भाशय",
+        "शुक्रवाहिका (Vas deferens)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Vas deferens (शुक्रवाहिका) is a part of the MALE reproductive system that transports sperm from the testes/epididymis to the urethra.",
+      "hi": "शुक्रवाहिका (Vas deferens) नर जनन तंत्र का भाग है जो शुक्राणुओं को वृषण से मूत्रमार्ग तक ले जाती है।"
+    },
+    "whyWrong": {
+      "en": "Ovary (produces eggs/ova) and Uterus (site of foetal development) are primary parts of the female reproductive system.",
+      "hi": "अंडाशय और गर्भाशय दोनों मादा जनन तंत्र के मुख्य अंग हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Male surgical sterilization (Vasectomy) cuts/ties the Vas deferens; Female sterilization (Tubectomy) cuts/ties the Fallopian tubes.",
+      "hi": "पुरुष नसबंदी (Vasectomy) में शुक्रवाहिका को और महिला नसबंदी (Tubectomy) में फैलोपियन ट्यूब को अवरुद्ध किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "In humans, fertilization of the egg by sperm normally takes place in the ampullary region of the Fallopian tube (oviduct).",
+      "hi": "मनुष्यों में निषेचन (Fertilization) सामान्यतः फैलोपियन ट्यूब (अंडवाहिनी) में होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_44",
+    "subject": "Science",
+    "topic": "Plant Reproduction",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The anther contains:",
+      "hi": "परागकोश (Anther) में होते हैं:"
+    },
+    "options": {
+      "en": [
+        "Sepals",
+        "Ovules",
+        "Pollen grains",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बाह्यदल (Sepals)",
+        "बीजांड / अंडाशय (Ovules)",
+        "परागकण (Pollen grains)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Anther is the bilobed terminal part of the Stamen (male reproductive organ of a flower) that produces and contains Pollen grains (male gametophytes).",
+      "hi": "परागकोश (Anther) पुष्प के नर जननांग (पुंकेसर) का भाग है जिसमें परागकण (Pollen grains) बनते और स्थित होते हैं।"
+    },
+    "whyWrong": {
+      "en": "Sepals form the outer protective calyx, and Ovules are located inside the Ovary (female pistil/carpel).",
+      "hi": "बाह्यदल फूल का बाहरी आवरण है और बीजांड मादा भाग (अंडाशय) के भीतर होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Stamen (Male) = Filament + Anther (Pollen grains); Pistil/Carpel (Female) = Stigma + Style + Ovary (Ovules).",
+      "hi": "पुंकेसर (नर) = पुतंतु + परागकोश (परागकण); स्त्रीकेसर (मादा) = वर्तिकाग्र + वर्तिका + अंडाशय।"
+    },
+    "didYouKnow": {
+      "en": "The tough outer wall (exine) of pollen grains is made of 'Sporopollenin', one of the most resistant organic materials known.",
+      "hi": "परागकणों की बाहरी परत 'स्पोरोपोलेनिन' की बनी होती है, जो अत्यंत प्रतिरोधी कार्बनिक पदार्थ है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_45",
+    "subject": "Science",
+    "topic": "Asexual Reproduction",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Asexual reproduction takes place through budding in:",
+      "hi": "अलैंगिक जनन मुकुलन (Budding) द्वारा होता है:"
+    },
+    "options": {
+      "en": [
+        "Amoeba",
+        "Yeast",
+        "Plasmodium",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अमीबा में",
+        "यीस्ट में",
+        "प्लाज्मोडियम में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Yeast (a unicellular fungus) and Hydra reproduce asexually by Budding (मुकुलन), where a small outgrowth (bud) develops on the parent body and detaches to form a new individual.",
+      "hi": "यीस्ट (एककोशिकीय कवक) और हाइड्रा में अलैंगिक जनन 'मुकुलन' (Budding) द्वारा होता है।"
+    },
+    "whyWrong": {
+      "en": "Amoeba reproduces by Binary Fission, and Plasmodium (malarial parasite) reproduces by Multiple Fission.",
+      "hi": "अमीबा में द्विखंडन (Binary fission) और प्लाज्मोडियम में बहुखंडन (Multiple fission) द्वारा जनन होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Asexual Reproduction Modes: Binary fission (Amoeba, Leishmania) • Multiple fission (Plasmodium) • Budding (Yeast, Hydra) • Regeneration (Planaria).",
+      "hi": "अलैंगिक जनन: द्विखंडन (अमीबा) • बहुखंडन (प्लाज्मोडियम) • मुकुलन (यीस्ट, हाइड्रा) • पुनरुद्भवन (प्लेनेरिया)।"
+    },
+    "didYouKnow": {
+      "en": "Baker's yeast (Saccharomyces cerevisiae) releases CO₂ during anaerobic fermentation, which makes bread dough rise and become fluffy.",
+      "hi": "बेकर्स यीस्ट (Saccharomyces cerevisiae) किण्वन के दौरान CO₂ गैस छोड़ता है जिससे ब्रेड फूली हुई बनती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_46",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which one of the following types of medicines is used for treating indigestion?",
+      "hi": "अपच का उपचार करने के लिए निम्न में से किस औषधि का उपयोग होता है?"
+    },
+    "options": {
+      "en": [
+        "Antibiotic",
+        "Antacid",
+        "Analgesic",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रतिजैविक (Antibiotic)",
+        "प्रतिअम्ल (Antacid)",
+        "पीड़ाहारी (Analgesic)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During indigestion, the stomach produces excess hydrochloric acid (HCl) causing pain and irritation. Mild bases called Antacids (प्रतिअम्ल)—such as Milk of Magnesia [Mg(OH)₂] or Baking Soda (NaHCO₃)—neutralize this excess acid.",
+      "hi": "अपच के समय आमाशय में अत्यधिक हाइड्रोक्लोरिक अम्ल (HCl) बनता है, जिसे उदासीन करने के लिए 'प्रतिअम्ल' (Antacid) जैसे मिल्क ऑफ मैग्नीशिया [Mg(OH)₂] का उपयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Antibiotics kill bacteria (e.g., Penicillin), and Analgesics relieve pain (e.g., Aspirin/Paracetamol).",
+      "hi": "प्रतिजैविक जीवाणुओं को नष्ट करते हैं और पीड़ाहारी दर्द कम करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Milk of Magnesia = Magnesium Hydroxide [Mg(OH)₂] (pH ~10) is the most common antacid.",
+      "hi": "मिल्क ऑफ मैग्नीशिया [Mg(OH)₂] सबसे प्रचलित प्रतिअम्ल (Antacid) है।"
+    },
+    "didYouKnow": {
+      "en": "Modern antihistamine drugs like Ranitidine (Zantac) and Cimetidine prevent the interaction of histamine with stomach wall receptors, stopping excess acid secretion at the source.",
+      "hi": "रैनिटिडीन और सिमेटिडीन जैसी आधुनिक दवाएँ आमाशय की दीवार से अतिरिक्त अम्ल के स्राव को ही रोक देती हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_47",
+    "subject": "Current Affairs",
+    "topic": "Indian Polity & CAA Rules 2024",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The task of processing citizenship applications under the CAA will be undertaken by:",
+      "hi": "CAA के अंतर्गत नागरिकता प्रक्रिया के लिए आवेदन और निष्पादन किसके द्वारा किया जाएगा?"
+    },
+    "options": {
+      "en": [
+        "Postal Department",
+        "Census Department",
+        "Central Security IB",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डाक विभाग द्वारा",
+        "जनगणना विभाग द्वारा",
+        "केंद्रीय सुरक्षा आई.बी. द्वारा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under the Citizenship (Amendment) Rules, 2024 notified in March 2024, applications are verified by a District Level Committee (headed by the Senior Superintendent/Superintendent of Post Offices — Postal Department) and granted by an Empowered Committee (headed by the Director of Census Operations — Census Department), with security clearance involving IB. Hence, 'More than one of the above'.",
+      "hi": "मार्च 2024 में अधिसूचित CAA नियमों के अनुसार, आवेदनों का सत्यापन जिला स्तरीय समिति (डाक विभाग के अधिकारी की अध्यक्षता में) और नागरिकता प्रदान करने का कार्य अधिकार प्राप्त समिति (जनगणना विभाग के निदेशक की अध्यक्षता में) द्वारा किया जाता है। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Selecting only one department misses the multi-agency structure notified under the CAA Rules, 2024.",
+      "hi": "केवल किसी एक विभाग को चुनना अधूरा है क्योंकि डाक और जनगणना विभाग दोनों की सीधी भूमिका है।"
+    },
+    "keyTakeaway": {
+      "en": "CAA 2019 Rules were notified on 11 March 2024, making the entire application process completely online via the MHA portal.",
+      "hi": "CAA 2019 के नियम 11 मार्च 2024 को अधिसूचित किए गए और इसकी प्रक्रिया पूरी तरह ऑनलाइन है।"
+    },
+    "didYouKnow": {
+      "en": "Citizenship is exclusively a Union List subject (Entry 17) under the Seventh Schedule of the Indian Constitution.",
+      "hi": "नागरिकता भारतीय संविधान की सातवीं अनुसूची के तहत पूर्णतः संघ सूची (Union List) का विषय है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_48",
+    "subject": "Current Affairs",
+    "topic": "Digital Payments & UPI Global",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "In which of the following countries did India launch its UPI?",
+      "hi": "निम्न में से किस देश में भारत ने अपना UPI चालू किया है?"
+    },
+    "options": {
+      "en": [
+        "Thailand",
+        "Myanmar",
+        "Mauritius",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "थाईलैंड",
+        "म्यांमार",
+        "मॉरीशस",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "On 12 February 2024, India formally launched Unified Payments Interface (UPI) services in Mauritius and Sri Lanka (along with RuPay card services in Mauritius).",
+      "hi": "12 फरवरी 2024 को भारत ने मॉरीशस और श्रीलंका में आधिकारिक रूप से UPI सेवाएँ शुरू कीं।"
+    },
+    "whyWrong": {
+      "en": "Among the three listed options, Thailand and Myanmar did not have an official UPI launch at that time; Mauritius is the exact match.",
+      "hi": "दिए गए विकल्पों में थाईलैंड और म्यांमार में UPI लॉन्च नहीं हुआ था; सही उत्तर मॉरीशस है।"
+    },
+    "keyTakeaway": {
+      "en": "Major countries accepting Indian UPI: Bhutan, Nepal, Singapore, UAE, France (Eiffel Tower), Sri Lanka, Mauritius, and Peru (agreement).",
+      "hi": "UPI स्वीकार करने वाले प्रमुख देश: भूटान, नेपाल, सिंगापुर, यूएई, फ्रांस, श्रीलंका और मॉरीशस।"
+    },
+    "didYouKnow": {
+      "en": "UPI was developed by the National Payments Corporation of India (NPCI) and launched in April 2016.",
+      "hi": "UPI का विकास भारतीय राष्ट्रीय भुगतान निगम (NPCI) द्वारा किया गया और इसे अप्रैल 2016 में लॉन्च किया गया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_49",
+    "subject": "Current Affairs",
+    "topic": "ISRO & Space Missions",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "What is the name of the spacecraft to be launched by ISRO to carry astronauts?",
+      "hi": "इसरो (ISRO) द्वारा अंतरिक्ष यात्रियों सहित भेजे जाने वाले अंतरिक्षयान का नाम है:"
+    },
+    "options": {
+      "en": [
+        "Akashyan",
+        "Gaganyan",
+        "Bhramyan",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आकाशयान",
+        "गगनयान",
+        "ब्रह्मयान",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Gaganyaan is India's first human spaceflight programme by ISRO, designed to send a crew of 3 astronauts to a 400 km Low Earth Orbit for a 3-day mission and bring them safely back to Earth.",
+      "hi": "गगनयान (Gaganyaan) इसरो का पहला मानवयुक्त अंतरिक्ष मिशन है, जिसका उद्देश्य 3 अंतरिक्ष यात्रियों को 400 किमी की कक्षा में भेजकर सुरक्षित वापस लाना है।"
+    },
+    "whyWrong": {
+      "en": "Akashyan and Bhramyan are fictional distractors.",
+      "hi": "आकाशयान और ब्रह्मयान काल्पनिक नाम हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Gaganyaan uses the Human-Rated LVM3 (HLVM3) launch vehicle, and its uncrewed test flight carries the female humanoid robot 'Vyommitra'.",
+      "hi": "गगनयान में HLVM3 रॉकेट और मानवरहित परीक्षण में 'व्योममित्र' (Vyommitra) नामक ह्यूमनॉइड रोबोट का उपयोग किया जा रहा है।"
+    },
+    "didYouKnow": {
+      "en": "The four IAF astronaut-designates announced for Gaganyaan are Group Captains Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap, and Wing Commander Shubhanshu Shukla.",
+      "hi": "गगनयान के लिए चुने गए चार अंतरिक्ष यात्री प्रशांत नायर, अजीत कृष्णन, अंगद प्रताप और शुभांशु शुक्ला हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_50",
+    "subject": "Current Affairs",
+    "topic": "International Groupings (G7)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which country is NOT a member of G7?",
+      "hi": "कौन-सा देश G7 का सदस्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Russia",
+        "Canada",
+        "USA",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "रूस",
+        "कनाडा",
+        "यू.एस.ए.",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Russia is NOT a member of the G7. It was suspended from the then-G8 in 2014 following the annexation of Crimea, reverting the grouping back to G7.",
+      "hi": "रूस G7 का सदस्य नहीं है। 2014 में क्रीमिया के विलय के बाद रूस को तत्कालीन G8 से निलंबित कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "Both Canada and the USA are full members of the G7.",
+      "hi": "कनाडा और यू.एस.ए. दोनों G7 के पूर्ण सदस्य हैं।"
+    },
+    "keyTakeaway": {
+      "en": "G7 Members Trick ('JUICE with GF'): Japan, USA, Italy, Canada, England (UK), Germany, and France (+ EU as non-enumerated member).",
+      "hi": "G7 के 7 सदस्य: जापान, अमेरिका, इटली, कनाडा, ब्रिटेन (UK), जर्मनी और फ्रांस।"
+    },
+    "didYouKnow": {
+      "en": "The 50th G7 Summit (June 2024) was hosted by Italy in Apulia, where India participated as an Outreach/Guest Country.",
+      "hi": "50वाँ G7 शिखर सम्मेलन (जून 2024) इटली के अपुलिया में आयोजित हुआ था, जिसमें भारत अतिथि देश के रूप में शामिल हुआ।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_51",
+    "subject": "Science",
+    "topic": "Clean Energy (Green Hydrogen)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The process involved in achieving Green Hydrogen is:",
+      "hi": "हरित हाइड्रोजन (Green Hydrogen) प्राप्ति का कौन-सा तरीका है?"
+    },
+    "options": {
+      "en": [
+        "Electrolysis",
+        "Dehydrogenesis",
+        "Dehydration",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इलेक्ट्रोलाइसिस (विद्युत अपघटन)",
+        "डीहाइड्रोजेनेसिस",
+        "निर्जलीकरण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Green Hydrogen is produced by Electrolysis of water (splitting H₂O into H₂ and O₂) using electricity generated exclusively from renewable energy sources like solar or wind power.",
+      "hi": "हरित हाइड्रोजन का उत्पादन सौर या पवन जैसी नवीकरणीय ऊर्जा का उपयोग करके जल के विद्युत अपघटन (Electrolysis) द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Dehydrogenesis and dehydration are chemical removal processes not used for green hydrogen production from water.",
+      "hi": "डीहाइड्रोजेनेसिस और निर्जलीकरण हरित हाइड्रोजन उत्पादन की प्रक्रियाएँ नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Hydrogen Colour Codes: Green = Renewable Electrolysis; Grey = Natural Gas (releases CO₂); Blue = Natural Gas + Carbon Capture (CCUS).",
+      "hi": "हाइड्रोजन के प्रकार: ग्रीन = नवीकरणीय इलेक्ट्रोलाइसिस; ग्रे = प्राकृतिक गैस से; ब्लू = प्राकृतिक गैस + कार्बन कैप्चर।"
+    },
+    "didYouKnow": {
+      "en": "India's National Green Hydrogen Mission (2023) targets 5 Million Metric Tonnes (MMT) of annual green hydrogen production capacity by 2030.",
+      "hi": "भारत के राष्ट्रीय हरित हाइड्रोजन मिशन (2023) का लक्ष्य 2030 तक प्रतिवर्ष 5 मिलियन मीट्रिक टन हरित हाइड्रोजन उत्पादन क्षमता हासिल करना है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_52",
+    "subject": "Current Affairs",
+    "topic": "Emerging Technology (AI & Deepfake)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which technology can be used to revive (digitally recreate) deceased individuals?",
+      "hi": "कौन-सी तकनीक मृत व्यक्ति को पुनर्जीवित (डिजिटल रूप से) दिखा सकती है?"
+    },
+    "options": {
+      "en": [
+        "Deepfake",
+        "AI",
+        "Chatbot",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डीपफेक",
+        "ए.आई. (AI)",
+        "चैटबॉट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Digital resurrection ('griefbots' / virtual avatars of deceased persons) uses Artificial Intelligence (AI), Deepfake video/voice synthesis, and AI Chatbots together. Hence, 'More than one of the above' (Deepfake + AI) is the most accurate choice.",
+      "hi": "मृत व्यक्तियों का डिजिटल अवतार बनाने के लिए आर्टिफिशियल इंटेलिजेंस (AI) और डीपफेक (Deepfake) दोनों तकनीकों का उपयोग किया जाता है। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Deepfake itself is a subset of AI (deep learning + fake media), so both A and B directly apply.",
+      "hi": "डीपफेक स्वयं AI (डीप लर्निंग) पर आधारित है, इसलिए विकल्प A और B दोनों लागू होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Deepfake = Deep Learning + Fake (uses GANs — Generative Adversarial Networks — to synthesize realistic video and audio).",
+      "hi": "डीपफेक (Deepfake) = डीप लर्निंग + फेक, जो GANs तकनीक से यथार्थवादी वीडियो और आवाज़ तैयार करता है।"
+    },
+    "didYouKnow": {
+      "en": "In 2024, AI/Deepfake technology was notably used in India to digitally recreate voices and speeches of deceased political leaders during election campaigns.",
+      "hi": "2024 में भारत में चुनाव अभियानों के दौरान दिवंगत नेताओं की आवाज़ और वीडियो को डिजिटल रूप से पुनर्जीवित करने के लिए AI और डीपफेक का प्रयोग चर्चा में रहा था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_53",
+    "subject": "Current Affairs",
+    "topic": "Global Indices (Cost of Living 2024)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "In the Cost of Living Index parameter 2024, which country is better (cheaper/lower cost) than India?",
+      "hi": "2024 के जीवन यापन लागत सूचकांक (Cost of Living Index) आकलन में कौन-सा देश भारत से बेहतर (सस्ता) है?"
+    },
+    "options": {
+      "en": [
+        "Nigeria",
+        "Pakistan",
+        "Bangladesh",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नाइजीरिया",
+        "पाकिस्तान",
+        "बांग्लादेश",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In the Numbeo Cost of Living Index 2024, both Pakistan (lowest cost globally) and Nigeria had a lower cost of living index score than India. Therefore, 'More than one of the above' is correct.",
+      "hi": "Numbeo कॉस्ट ऑफ लिविंग इंडेक्स 2024 में पाकिस्तान और नाइजीरिया दोनों का जीवन यापन लागत सूचकांक भारत से कम (सस्ता) था। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Selecting only Pakistan or only Nigeria misses that both ranked cheaper than India in the 2024 index.",
+      "hi": "केवल पाकिस्तान या केवल नाइजीरिया चुनना अधूरा है क्योंकि 2024 के सूचकांक में दोनों भारत से नीचे थे।"
+    },
+    "keyTakeaway": {
+      "en": "In the 2024 Numbeo Cost of Living Index, Switzerland was the most expensive country, while Pakistan was the least expensive.",
+      "hi": "2024 के इस सूचकांक में स्विट्जरलैंड सबसे महंगा और पाकिस्तान सबसे सस्ता देश था।"
+    },
+    "didYouKnow": {
+      "en": "Mercer also publishes an annual 'Cost of Living City Ranking' for international expats, where Hong Kong and Singapore consistently top the most expensive list.",
+      "hi": "मर्सर (Mercer) द्वारा जारी शहरों की रैंकिंग में हांगकांग और सिंगापुर लगातार सबसे महंगे शहरों में शीर्ष पर रहते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_54",
+    "subject": "History",
+    "topic": "Champaran Satyagraha (1917)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who supported Gandhiji in the Champaran Satyagraha in 1917 in support of farmers?",
+      "hi": "किसानों के हित में गांधीजी ने 1917 में चंपारण सत्याग्रह किसके सहयोग से किया था?"
+    },
+    "options": {
+      "en": [
+        "Birsa Munda",
+        "Rajendra Prasad",
+        "Satya Narayan Sinha",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बिरसा मुंडा",
+        "राजेन्द्र प्रसाद",
+        "सत्यनारायण सिन्हा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During the 1917 Champaran Satyagraha against the Tinkathia indigo system, Dr. Rajendra Prasad (along with Brajkishore Prasad, Anugrah Narayan Sinha, Mazharul Haq, and J.B. Kripalani) actively supported Mahatma Gandhi.",
+      "hi": "1917 के चंपारण सत्याग्रह (तिनकठिया प्रणाली के विरुद्ध) में डॉ. राजेन्द्र प्रसाद ने महात्मा गांधी को प्रमुख सहयोग दिया था।"
+    },
+    "whyWrong": {
+      "en": "Birsa Munda had passed away in 1900 (17 years before Champaran), and Satya Narayan Sinha became politically active later.",
+      "hi": "बिरसा मुंडा का निधन 1900 में ही हो चुका था।"
+    },
+    "keyTakeaway": {
+      "en": "Champaran Satyagraha (1917): Invitation = Rajkumar Shukla; Key associates = Rajendra Prasad, Anugrah Narayan Sinha, Brajkishore Prasad, J.B. Kripalani.",
+      "hi": "चंपारण सत्याग्रह (1917): निमंत्रण = राजकुमार शुक्ल; प्रमुख सहयोगी = राजेन्द्र प्रसाद, अनुग्रह नारायण सिन्हा, ब्रजकिशोर प्रसाद।"
+    },
+    "didYouKnow": {
+      "en": "Following the Champaran Agrarian Committee's report (of which Gandhi was a member), the Tinkathia system was abolished and 25% of illegally collected money was refunded to the ryots.",
+      "hi": "चंपारण कृषि समिति की रिपोर्ट के बाद तिनकठिया प्रथा समाप्त हुई और किसानों को अवैध वसूली का 25% वापस मिला।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_55",
+    "subject": "Geography",
+    "topic": "Solar System",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which is the moon-like planet?",
+      "hi": "चन्द्रमा सदृश ग्रह कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Mercury",
+        "Mars",
+        "Earth",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बुध",
+        "मंगल",
+        "पृथ्वी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mercury is called the 'moon-like planet' because, just like Earth's Moon, it has a heavily cratered rocky surface, virtually no atmosphere, extreme day-night temperature variations, and no natural satellites.",
+      "hi": "बुध (Mercury) को 'चन्द्रमा सदृश ग्रह' कहा जाता है क्योंकि चन्द्रमा की ही तरह इसकी सतह पर असंख्य क्रेटर (गड्ढे) हैं, वायुमंडल लगभग अनुपस्थित है और इसका कोई उपग्रह नहीं है।"
+    },
+    "whyWrong": {
+      "en": "Mars is called the 'Red Planet' (due to iron oxide), and Earth is the 'Blue Planet'.",
+      "hi": "मंगल को 'लाल ग्रह' और पृथ्वी को 'नीला ग्रह' कहा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Mercury: Smallest planet, closest to the Sun, fastest revolution (88 Earth days), and zero moons (along with Venus).",
+      "hi": "बुध: सबसे छोटा ग्रह, सूर्य के सबसे निकट, सबसे तेज़ परिक्रमण (88 दिन) और शून्य उपग्रह।"
+    },
+    "didYouKnow": {
+      "en": "Even though Mercury is closest to the Sun, Venus is the hottest planet in our Solar System due to its thick CO₂ greenhouse atmosphere.",
+      "hi": "सूर्य के सबसे निकट होने के बावजूद बुध नहीं, बल्कि शुक्र (Venus) सौरमंडल का सबसे गर्म ग्रह है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_56",
+    "subject": "History",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "On the basis of fossils, which is the origin place of man?",
+      "hi": "जीवाश्म के आधार पर मानव उत्पत्ति केन्द्र कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Rift valley of Africa",
+        "Central Asia",
+        "Jerusalem",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अफ्रीका की रिफ्ट घाटी",
+        "मध्य एशिया",
+        "जेरुसलम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Fossil discoveries (such as Australopithecus 'Lucy' in Ethiopia and Homo habilis in Olduvai Gorge, Tanzania) confirm that the East African Rift Valley is the 'Cradle of Humankind' (origin place of humans).",
+      "hi": "इथियोपिया और तंजानिया (ओल्डुवाई गॉर्ज) में मिले प्राचीनतम होमिनिड जीवाश्मों के आधार पर अफ्रीका की रिफ्ट घाटी को मानव की उत्पत्ति का केंद्र ('मानवता का पालना') माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "Central Asia and Jerusalem do not yield the earliest hominin fossils; modern humans migrated to Eurasia later via the Out-of-Africa dispersal.",
+      "hi": "मध्य एशिया और जेरुसलम से प्राचीनतम मानव जीवाश्म नहीं मिले हैं; मानव बाद में अफ्रीका से प्रवास कर यहाँ पहुँचे।"
+    },
+    "keyTakeaway": {
+      "en": "East African Rift Valley = Origin of Homo sapiens (Out-of-Africa Theory).",
+      "hi": "पूर्वी अफ्रीका की रिफ्ट घाटी = मानव उत्पत्ति का प्रमुख केंद्र।"
+    },
+    "didYouKnow": {
+      "en": "In India, the earliest hominin fossil ('Narmada Man' skull cap) was discovered by Arun Sonakia at Hathnora in Madhya Pradesh in 1982.",
+      "hi": "भारत में प्राचीनतम मानव जीवाश्म ('नर्मदा मानव') की खोज 1982 में मध्य प्रदेश के हथनोरा से हुई थी।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_57",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "In India, dry point settlement is found in:",
+      "hi": "भारत में शुष्क बिंदु बस्ती (Dry point settlement) मिलती है:"
+    },
+    "options": {
+      "en": [
+        "Flood prone area",
+        "Bikaner",
+        "Aravali region",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बाढ़ क्षेत्रों में",
+        "बीकानेर में",
+        "अरावली प्रदेश में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A 'Dry Point Settlement' is built on elevated, dry ground (like river levees, mounds, or terraces) inside low-lying, marshy, or flood-prone areas to protect inhabitants from recurring floods.",
+      "hi": "'शुष्क बिंदु बस्ती' (Dry point settlement) बाढ़-प्रवण या दलदली क्षेत्रों के भीतर ऊँचे व सूखे स्थानों (जैसे नदी के तटबंध या टीलों) पर बसाई जाती है ताकि बाढ़ से सुरक्षा मिल सके।"
+    },
+    "whyWrong": {
+      "en": "Bikaner (Thar Desert) has 'Wet Point Settlements' (clustered around water sources/oases), NOT dry point settlements.",
+      "hi": "बीकानेर जैसे मरुस्थलीय क्षेत्रों में जल स्रोतों के पास 'आर्द्र बिंदु बस्ती' (Wet point settlement) मिलती है, शुष्क बिंदु बस्ती नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Dry Point Settlement = Elevated dry spots in flood-prone areas (e.g., Ganga-Brahmaputra plains); Wet Point Settlement = Near water sources in arid/desert areas.",
+      "hi": "शुष्क बिंदु बस्ती = बाढ़ क्षेत्रों में ऊँचे स्थान पर; आर्द्र बिंदु बस्ती = शुष्क/मरुस्थलीय क्षेत्रों में जल स्रोत के पास।"
+    },
+    "didYouKnow": {
+      "en": "In North Bihar's Kosi and Gandak floodplains, traditional villages are classic examples of dry point settlements built on natural levees.",
+      "hi": "उत्तर बिहार के कोसी और गंडक बाढ़ क्षेत्रों में ऊँचे तटबंधों पर बसे गाँव शुष्क बिंदु बस्ती के सटीक उदाहरण हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_58",
+    "subject": "Geography",
+    "topic": "Bihar Agriculture",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "In which district of Bihar is paddy crop production maximum?",
+      "hi": "बिहार के किस जिले में धान का उत्पादन सर्वाधिक होता है?"
+    },
+    "options": {
+      "en": [
+        "Bhojpur",
+        "Rohtas",
+        "Nalanda",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भोजपुर",
+        "रोहतास",
+        "नालंदा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Rohtas district consistently ranks 1st in Bihar in total paddy (rice) as well as wheat production, supported by the Son Canal irrigation network.",
+      "hi": "रोहतास जिला सोन नहर सिंचाई प्रणाली की बदौलत बिहार में धान (चावल) और गेहूँ दोनों के कुल उत्पादन में प्रथम स्थान पर है।"
+    },
+    "whyWrong": {
+      "en": "Bhojpur and Nalanda are also fertile agricultural districts (Aurangabad and Kaimur follow closely), but Rohtas leads the state in paddy production.",
+      "hi": "भोजपुर और नालंदा भी उपजाऊ कृषि जिले हैं, लेकिन धान के सर्वाधिक उत्पादन में रोहतास शीर्ष पर है।"
+    },
+    "keyTakeaway": {
+      "en": "Rohtas = 'Rice Bowl of Bihar' (highest in both Rice and Wheat production).",
+      "hi": "रोहतास को 'बिहार का धान का कटोरा' कहा जाता है (धान व गेहूँ दोनों में प्रथम)।"
+    },
+    "didYouKnow": {
+      "en": "Bihar's famous 'Katarni Rice' (mainly from Bhagalpur, Banka, and Munger) holds a Geographical Indication (GI) tag.",
+      "hi": "बिहार के प्रसिद्ध 'कतरनी चावल' (भागलपुर, बांका, मुंगेर) को जीआई (GI) टैग प्राप्त है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_59",
+    "subject": "Geography",
+    "topic": "World Mountains & Capitals",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "On which mountain is Tehran situated?",
+      "hi": "तेहरान किस पर्वत पर स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Alburz",
+        "Zagros",
+        "Makran",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एलबुर्ज",
+        "जैग्रोस",
+        "मकरान",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Tehran, the capital of Iran, is situated on the southern foothills/slopes of the Alburz (Elburz) Mountain Range in northern Iran.",
+      "hi": "ईरान की राजधानी तेहरान उत्तरी ईरान में एलबुर्ज (Alburz) पर्वत श्रृंखला की दक्षिणी ढलानों/तलहटी पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "The Zagros Mountains run along western/southwestern Iran, and the Makran Range lies in southeastern Iran and southwestern Pakistan.",
+      "hi": "जैग्रोस पर्वत पश्चिमी ईरान में और मकरान श्रेणी दक्षिण-पूर्वी ईरान व पाकिस्तान में स्थित है।"
+    },
+    "keyTakeaway": {
+      "en": "Alburz Mountains (Northern Iran, south of Caspian Sea) → Tehran; Highest peak of Iran = Mount Damavand (in the Alburz range).",
+      "hi": "एलबुर्ज पर्वत (उत्तरी ईरान) → तेहरान; ईरान की सबसे ऊँची चोटी = माउंट दमावंद (एलबुर्ज श्रेणी में)।"
+    },
+    "didYouKnow": {
+      "en": "Mount Damavand (5,610 m) in the Alburz range is the highest volcano in Asia.",
+      "hi": "एलबुर्ज श्रेणी में स्थित माउंट दमावंद (5,610 मी.) एशिया का सबसे ऊँचा ज्वालामुखी है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_60",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The highest peak in the Eastern Ghats of India is:",
+      "hi": "भारत के पूर्वी घाट की सबसे ऊँची चोटी है:"
+    },
+    "options": {
+      "en": [
+        "Anai Mudi",
+        "Kanchenjunga",
+        "Mahendragiri",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अनाई मुडी",
+        "कंचनजंगा",
+        "महेन्द्रगिरि",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Based directly on the NCERT Class 9 Geography textbook (Physical Features of India), Mahendragiri (1,501 m, Odisha) is listed as the highest peak in the Eastern Ghats among the given options.",
+      "hi": "NCERT कक्षा 9 भूगोल (भारत का भौतिक स्वरूप) के अनुसार दिए गए विकल्पों में महेन्द्रगिरि (1,501 मी., ओडिशा) पूर्वी घाट की सबसे ऊँची चोटी है।"
+    },
+    "whyWrong": {
+      "en": "Anai Mudi (2,695 m, Kerala) is the highest peak of the Western Ghats, and Kanchenjunga (8,586 m, Sikkim) is in the Himalayas.",
+      "hi": "अनाई मुडी पश्चिमी घाट की और कंचनजंगा हिमालय की सबसे ऊँची चोटी है।"
+    },
+    "keyTakeaway": {
+      "en": "Western Ghats highest = Anai Mudi; Eastern Ghats (NCERT standard) = Mahendragiri.",
+      "hi": "पश्चिमी घाट की सर्वोच्च चोटी = अनाई मुडी; पूर्वी घाट (NCERT अनुसार) = महेन्द्रगिरि।"
+    },
+    "didYouKnow": {
+      "en": "By modern topographic surveys, Jindhagada Peak (1,690 m) and Arma Konda (1,680 m) in Andhra Pradesh are actually taller than Mahendragiri, though NCERT/BPSC exams traditionally test Mahendragiri.",
+      "hi": "आधुनिक सर्वेक्षणों के अनुसार आंध्र प्रदेश की जिंधागड़ा (1,690 मी.) वास्तव में महेन्द्रगिरि से ऊँची है, लेकिन NCERT आधारित परीक्षाओं में महेन्द्रगिरि ही उत्तर माना जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_61",
+    "subject": "Geography",
+    "topic": "Forest & Wildlife Conservation",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of these statements is NOT a valid reason for the depletion of flora and fauna?",
+      "hi": "इनमें से कौन-सा कथन वनस्पतियों और जीवों की कमी का वैध कारण नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Agricultural expansion",
+        "Large scale development projects",
+        "Grazing and fuel wood collection",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कृषिगत फैलाव",
+        "वृहद पैमाने पर योजनाओं का विकास",
+        "चराई और जलाने की लकड़ी का एकत्रीकरण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "This is a direct NCERT Class 10 Geography (Forest and Wildlife Resources) textbook question: many environmentalists hold that 'Grazing and fuel wood collection' is NOT a major/valid primary cause of forest depletion, because local communities mostly meet fuel-fodder needs by lopping branches rather than felling entire trees.",
+      "hi": "यह सीधे NCERT कक्षा 10 भूगोल का प्रश्न है: पर्यावरणविदों के अनुसार 'चराई और जलाने की लकड़ी का एकत्रीकरण' वन ह्रास का प्रमुख कारण नहीं है क्योंकि स्थानीय समुदाय पूरे पेड़ काटने के बजाय टहनियाँ छाँटकर अपनी जरूरत पूरी करते हैं।"
+    },
+    "whyWrong": {
+      "en": "Agricultural expansion and large-scale development projects (dams, mining, railways) have directly cleared millions of hectares of forest cover.",
+      "hi": "कृषिगत फैलाव और बड़ी विकास परियोजनाओं (बाँध, खनन आदि) से बड़े पैमाने पर वनों का विनाश हुआ है।"
+    },
+    "keyTakeaway": {
+      "en": "Direct NCERT Class 10 Geography MCQ: Grazing and fuel wood collection ≠ primary cause of flora/fauna depletion.",
+      "hi": "NCERT कक्षा 10 का मानक उत्तर: चराई और जलावन लकड़ी एकत्रीकरण वनस्पतियों व जीवों की कमी का वैध प्रमुख कारण नहीं माना जाता।"
+    },
+    "didYouKnow": {
+      "en": "The Wildlife (Protection) Act was enacted in India in 1972, followed by Project Tiger in 1973.",
+      "hi": "भारत में वन्यजीव संरक्षण अधिनियम 1972 में और प्रोजेक्ट टाइगर 1973 में शुरू किया गया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_62",
+    "subject": "Geography",
+    "topic": "Bihar Industries",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "In which district of Bihar is silk textile production maximum?",
+      "hi": "बिहार के किस जिले में रेशमी वस्त्र का उत्पादन सर्वाधिक होता है?"
+    },
+    "options": {
+      "en": [
+        "Madhubani",
+        "Bhagalpur",
+        "Aurangabad",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मधुबनी",
+        "भागलपुर",
+        "औरंगाबाद",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhagalpur is the largest center of silk textile (especially Tussar silk) production in Bihar and is popularly renowned as the 'Silk City of India'.",
+      "hi": "भागलपुर बिहार में रेशमी वस्त्र (विशेषकर तसर रेशम) उत्पादन का सबसे बड़ा केंद्र है और इसे 'सिल्क सिटी' के नाम से जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "Madhubani is famous for Mithila/Madhubani paintings, and Aurangabad (Obra) is known for carpet weaving.",
+      "hi": "मधुबनी मिथिला पेंटिंग के लिए और औरंगाबाद (ओबरा) कालीन उद्योग के लिए प्रसिद्ध है।"
+    },
+    "keyTakeaway": {
+      "en": "Bhagalpur = Silk City of Bihar (famous for Bhagalpuri Tussar Silk, which also holds a GI tag).",
+      "hi": "भागलपुर = बिहार की सिल्क सिटी (भागलपुरी तसर रेशम को GI टैग प्राप्त है)।"
+    },
+    "didYouKnow": {
+      "en": "India is the only country in the world that produces all four commercial varieties of natural silk: Mulberry, Tussar, Eri, and Muga.",
+      "hi": "भारत विश्व का एकमात्र देश है जो प्राकृतिक रेशम की चारों किस्में—शहतूत, तसर, एरी और मूंगा—उत्पादित करता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_63",
+    "subject": "History",
+    "topic": "Indian National Movement (1919)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who was the Viceroy of India during the Jallianwala Bagh massacre?",
+      "hi": "जलियांवाला बाग कांड के दौरान भारत का वायसराय कौन था?"
+    },
+    "options": {
+      "en": [
+        "Lord Curzon",
+        "Lord Chelmsford",
+        "Lord Irwin",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "लॉर्ड कर्जन",
+        "लॉर्ड चेम्सफोर्ड",
+        "लॉर्ड इरविन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Chelmsford (Viceroy from 1916 to 1921) was the Viceroy of India during the Jallianwala Bagh massacre on 13 April 1919 (Baisakhi day) in Amritsar.",
+      "hi": "13 अप्रैल 1919 (बैसाखी के दिन) को हुए जलियांवाला बाग हत्याकांड के समय लॉर्ड चेम्सफोर्ड (1916–1921) भारत के वायसराय थे।"
+    },
+    "whyWrong": {
+      "en": "Lord Curzon was Viceroy during the 1905 Partition of Bengal; Lord Irwin was Viceroy during the 1930 Dandi March and 1931 Gandhi-Irwin Pact.",
+      "hi": "लॉर्ड कर्जन 1905 के बंगाल विभाजन और लॉर्ड इरविन 1930–31 के दांडी मार्च/समझौते के समय वायसराय थे।"
+    },
+    "keyTakeaway": {
+      "en": "Jallianwala Bagh (13 April 1919): Viceroy = Lord Chelmsford; Firing ordered by = Brigadier-General Reginald Dyer; Inquiry = Hunter Commission.",
+      "hi": "जलियांवाला बाग (13 अप्रैल 1919): वायसराय = लॉर्ड चेम्सफोर्ड; गोली चलवाई = जनरल डायर; जाँच = हंटर आयोग।"
+    },
+    "didYouKnow": {
+      "en": "In protest against the Jallianwala Bagh massacre, Rabindranath Tagore renounced his Knighthood and Mahatma Gandhi returned his 'Kaiser-i-Hind' medal.",
+      "hi": "इस हत्याकांड के विरोध में रवींद्रनाथ टैगोर ने 'नाइटहुड' की उपाधि और गांधीजी ने 'कैसर-ए-हिंद' पदक लौटा दिया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_64",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The first President of the Indian National Congress was:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के पहले अध्यक्ष थे:"
+    },
+    "options": {
+      "en": [
+        "Dadabhai Naoroji",
+        "W. C. Bonnerjee",
+        "Badruddin Tyabji",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दादाभाई नौरोजी",
+        "डब्ल्यू. सी. बनर्जी",
+        "बदरुद्दीन तैयबजी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Womesh Chandra Bonnerjee (W. C. Bonnerjee) presided over the first session of the Indian National Congress held in Bombay (Gokuldas Tejpal Sanskrit College) in December 1885, attended by 72 delegates.",
+      "hi": "व्योमेश चंद्र बनर्जी (W. C. Bonnerjee) ने दिसंबर 1885 में बंबई में आयोजित भारतीय राष्ट्रीय कांग्रेस के प्रथम अधिवेशन (72 प्रतिनिधि) की अध्यक्षता की थी।"
+    },
+    "whyWrong": {
+      "en": "Dadabhai Naoroji was the 2nd President (1886, Calcutta), and Badruddin Tyabji was the 3rd President (1887, Madras — first Muslim President).",
+      "hi": "दादाभाई नौरोजी दूसरे (1886) और बदरुद्दीन तैयबजी तीसरे (1887, प्रथम मुस्लिम अध्यक्ष) थे।"
+    },
+    "keyTakeaway": {
+      "en": "First 4 INC Presidents: 1885 W.C. Bonnerjee (Bombay) → 1886 Dadabhai Naoroji (Calcutta) → 1887 Badruddin Tyabji (Madras) → 1888 George Yule (Allahabad, first English President).",
+      "hi": "प्रथम 4 कांग्रेस अध्यक्ष: 1885 डब्ल्यू.सी. बनर्जी → 1886 दादाभाई नौरोजी → 1887 बदरुद्दीन तैयबजी → 1888 जॉर्ज यूल।"
+    },
+    "didYouKnow": {
+      "en": "The Indian National Congress was founded in 1885 by retired British civil servant Allan Octavian Hume (A. O. Hume) during the viceroyalty of Lord Dufferin.",
+      "hi": "कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा लॉर्ड डफरिन के कार्यकाल में हुई थी।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_65",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who among the following is also known as the 'Grand Old Man of India'?",
+      "hi": "निम्नलिखित में से किसको 'ग्रैंड ओल्ड मैन ऑफ इंडिया' के नाम से भी जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Dadabhai Naoroji",
+        "Gopal Krishna Gokhale",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "दादाभाई नौरोजी",
+        "गोपाल कृष्ण गोखले",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dadabhai Naoroji (1825–1917)—a pioneering nationalist, three-time INC President, and author of the Drain of Wealth Theory—is famously known as the 'Grand Old Man of India'.",
+      "hi": "दादाभाई नौरोजी (तीन बार कांग्रेस अध्यक्ष और 'धन के निष्कासन सिद्धांत' के प्रणेता) को 'ग्रैंड ओल्ड मैन ऑफ इंडिया' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "Bal Gangadhar Tilak was known as 'Lokmanya', and Gopal Krishna Gokhale was Mahatma Gandhi's political guru.",
+      "hi": "तिलक को 'लोकमान्य' कहा जाता था और गोखले गांधीजी के राजनीतिक गुरु थे।"
+    },
+    "keyTakeaway": {
+      "en": "Dadabhai Naoroji: First Indian elected to the British House of Commons (1892, Finsbury) • Book: 'Poverty and Un-British Rule in India' (1901).",
+      "hi": "दादाभाई नौरोजी ब्रिटिश संसद (हाउस ऑफ कॉमन्स) के लिए चुने जाने वाले पहले भारतीय थे (1892)।"
+    },
+    "didYouKnow": {
+      "en": "Dadabhai Naoroji was the first to use the word 'Swaraj' from the Congress platform during the 1906 Calcutta Session.",
+      "hi": "दादाभाई नौरोजी ने ही 1906 के कलकत्ता कांग्रेस अधिवेशन में पहली बार 'स्वराज' शब्द का प्रयोग किया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_66",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following movements was/were started by M. K. Gandhi?",
+      "hi": "निम्नलिखित में से कौन-से आंदोलन एम. के. गांधी द्वारा शुरू किए गए थे?"
+    },
+    "options": {
+      "en": [
+        "Quit India Movement",
+        "Non-Cooperation Movement",
+        "Swadeshi Movement",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भारत छोड़ो आंदोलन",
+        "असहयोग आंदोलन",
+        "स्वदेशी आंदोलन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi launched BOTH the Non-Cooperation Movement (1920) and the Quit India Movement (1942). Therefore, 'More than one of the above' is the correct answer.",
+      "hi": "महात्मा गांधी ने असहयोग आंदोलन (1920) और भारत छोड़ो आंदोलन (1942)—दोनों की शुरुआत की थी। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "The Swadeshi Movement (1905) was launched against the Partition of Bengal when Gandhi was still in South Africa.",
+      "hi": "स्वदेशी आंदोलन (1905) बंगाल विभाजन के विरोध में शुरू हुआ था, जब गांधीजी दक्षिण अफ्रीका में थे।"
+    },
+    "keyTakeaway": {
+      "en": "Gandhi's 3 All-India Mass Movements: Non-Cooperation (1920) → Civil Disobedience (1930) → Quit India (1942).",
+      "hi": "गांधीजी के 3 अखिल भारतीय जन आंदोलन: असहयोग (1920) → सविनय अवज्ञा (1930) → भारत छोड़ो (1942)।"
+    },
+    "didYouKnow": {
+      "en": "Mahatma Gandhi returned to India permanently from South Africa on 9 January 1915—celebrated as 'Pravasi Bharatiya Diwas'.",
+      "hi": "महात्मा गांधी 9 जनवरी 1915 को दक्षिण अफ्रीका से भारत लौटे थे—इसी दिन 'प्रवासी भारतीय दिवस' मनाया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_67",
+    "subject": "History",
+    "topic": "Peasant Movements",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who was the leader of the Bardoli Satyagraha?",
+      "hi": "बारदोली सत्याग्रह का नेता कौन था?"
+    },
+    "options": {
+      "en": [
+        "Sardar Vallabhbhai Patel",
+        "Bal Gangadhar Tilak",
+        "Jawaharlal Nehru",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सरदार वल्लभभाई पटेल",
+        "बाल गंगाधर तिलक",
+        "जवाहरलाल नेहरू",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Vallabhbhai Patel led the historic Bardoli Satyagraha (1928) in Gujarat against an unjust 22%–30% hike in land revenue, forcing the British government to roll it back to 6.03%.",
+      "hi": "वल्लभभाई पटेल ने 1928 में गुजरात में भूमि कर में अन्यायपूर्ण वृद्धि के विरुद्ध बारदोली सत्याग्रह का सफल नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "Bal Gangadhar Tilak had passed away in 1920, and Jawaharlal Nehru was not the leader of Bardoli Satyagraha.",
+      "hi": "बाल गंगाधर तिलक का निधन 1920 में हो चुका था और नेहरू बारदोली सत्याग्रह के नेता नहीं थे।"
+    },
+    "keyTakeaway": {
+      "en": "During the Bardoli Satyagraha (1928), the women of Bardoli (on Gandhi's behalf) conferred the title 'Sardar' on Vallabhbhai Patel.",
+      "hi": "बारदोली सत्याग्रह की सफलता के बाद बारदोली की महिलाओं ने वल्लभभाई पटेल को 'सरदार' की उपाधि दी थी।"
+    },
+    "didYouKnow": {
+      "en": "Sardar Patel's birth anniversary (31 October) is celebrated as 'Rashtriya Ekta Diwas' (National Unity Day).",
+      "hi": "सरदार पटेल की जयंती (31 अक्टूबर) को 'राष्ट्रीय एकता दिवस' के रूप में मनाया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_68",
+    "subject": "History",
+    "topic": "Home Rule Movement (1916)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who among the following is NOT associated with the Home Rule Movement?",
+      "hi": "निम्नलिखित में से कौन होम रूल आंदोलन से संबद्ध नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Annie Besant",
+        "Bal Gangadhar Tilak",
+        "Sarojini Naidu",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एनी बेसेंट",
+        "बाल गंगाधर तिलक",
+        "सरोजिनी नायडू",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bal Gangadhar Tilak (April 1916) and Annie Besant (September 1916) were the two founders and principal leaders of the Home Rule Movement; Sarojini Naidu was not among its founders/primary leaders.",
+      "hi": "बाल गंगाधर तिलक और एनी बेसेंट होम रूल आंदोलन (1916) के प्रमुख प्रवर्तक थे; सरोजिनी नायडू इससे मुख्य रूप से संबद्ध नहीं थीं।"
+    },
+    "whyWrong": {
+      "en": "Both Annie Besant and Bal Gangadhar Tilak directly established and led the two Home Rule Leagues.",
+      "hi": "एनी बेसेंट और बाल गंगाधर तिलक दोनों ने ही होम रूल लीग की स्थापना की थी।"
+    },
+    "keyTakeaway": {
+      "en": "Sarojini Naidu ('Nightingale of India') became the first Indian woman President of INC (1925, Kanpur) and first woman Governor of an Indian state (UP).",
+      "hi": "सरोजिनी नायडू कांग्रेस की प्रथम भारतीय महिला अध्यक्ष (1925, कानपुर) और भारत की पहली महिला राज्यपाल (उत्तर प्रदेश) थीं।"
+    },
+    "didYouKnow": {
+      "en": "In Bihar, the Home Rule League was established in December 1916 at Bankipore (Patna) with Mazharul Haq as its President.",
+      "hi": "बिहार में होम रूल लीग की स्थापना दिसंबर 1916 में बांकीपुर (पटना) में मजहरुल हक की अध्यक्षता में हुई थी।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_69",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Who founded the Bihar Provincial Congress Committee in 1920?",
+      "hi": "किसने 1920 ई. में बिहार प्रादेशिक कांग्रेस कमेटी की स्थापना की थी?"
+    },
+    "options": {
+      "en": [
+        "Dr. Rajendra Prasad",
+        "Anugrah Narayan Sinha",
+        "Jai Prakash Narayan",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डॉ. राजेन्द्र प्रसाद",
+        "अनुग्रह नारायण सिन्हा",
+        "जयप्रकाश नारायण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In 1920 (during the Non-Cooperation reorganization), Dr. Rajendra Prasad played the leading role in reorganizing and heading the Bihar Provincial Congress Committee (as accepted in BPSC TRE 3.0 key).",
+      "hi": "1920 में असहयोग आंदोलन के दौरान डॉ. राजेन्द्र प्रसाद ने बिहार प्रादेशिक कांग्रेस कमेटी के पुनर्गठन व संचालन में प्रमुख भूमिका निभाई थी।"
+    },
+    "whyWrong": {
+      "en": "Jai Prakash Narayan became prominent later during the 1930s (Congress Socialist Party, 1934) and 1942 Quit India Movement.",
+      "hi": "जयप्रकाश नारायण 1930 के दशक (कांग्रेस सोशलिस्ट पार्टी) और 1942 के भारत छोड़ो आंदोलन में प्रमुख नेता के रूप में उभरे।"
+    },
+    "keyTakeaway": {
+      "en": "Historical Note: Bihar Provincial Congress Committee (BPCC) was originally established in 1908 at Patna under Syed Hasan Imam; in 1920 it was reorganized under Dr. Rajendra Prasad.",
+      "hi": "ऐतिहासिक नोट: बिहार प्रादेशिक कांग्रेस कमेटी की मूल स्थापना 1908 में पटना में सैयद हसन इमाम की अध्यक्षता में हुई थी, और 1920 में डॉ. राजेन्द्र प्रसाद के नेतृत्व में इसका पुनर्गठन हुआ।"
+    },
+    "didYouKnow": {
+      "en": "Dr. Rajendra Prasad (born at Ziradei, Siwan, Bihar) served as the President of the Constituent Assembly and India's first and longest-serving President (1950–1962).",
+      "hi": "डॉ. राजेन्द्र प्रसाद (जीरादेई, सीवान) संविधान सभा के अध्यक्ष और भारत के प्रथम राष्ट्रपति थे।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_70",
+    "subject": "History",
+    "topic": "Peasant Movements (AIKS)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The All India Kisan Sabha (AIKS) was founded in 1936 under the leadership of:",
+      "hi": "1936 में अखिल भारतीय किसान सभा (AIKS) की स्थापना किसके नेतृत्व में हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Dr. Rajendra Prasad",
+        "Jai Prakash Narayan",
+        "Swami Sahajanand Saraswati",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डॉ. राजेन्द्र प्रसाद",
+        "जयप्रकाश नारायण",
+        "स्वामी सहजानंद सरस्वती",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The All India Kisan Sabha (AIKS) was founded in April 1936 at Lucknow with Swami Sahajanand Saraswati (the pioneer of Bihar's Kisan Sabha movement) as its first President and N. G. Ranga as its first General Secretary.",
+      "hi": "अखिल भारतीय किसान सभा (AIKS) की स्थापना अप्रैल 1936 में लखनऊ में हुई थी, जिसके प्रथम अध्यक्ष स्वामी सहजानंद सरस्वती और महासचिव एन. जी. रंगा थे।"
+    },
+    "whyWrong": {
+      "en": "Dr. Rajendra Prasad and Jai Prakash Narayan were not the founders/first presidents of AIKS.",
+      "hi": "डॉ. राजेन्द्र प्रसाद और जयप्रकाश नारायण अखिल भारतीय किसान सभा के संस्थापक अध्यक्ष नहीं थे।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar Provincial Kisan Sabha = 1929 (Sonepur, Swami Sahajanand); All India Kisan Sabha = 1936 (Lucknow, President: Swami Sahajanand, Gen. Sec.: N.G. Ranga).",
+      "hi": "बिहार प्रांतीय किसान सभा = 1929 (सोनपुर); अखिल भारतीय किसान सभा = 1936 (लखनऊ, अध्यक्ष: स्वामी सहजानंद सरस्वती)।"
+    },
+    "didYouKnow": {
+      "en": "The AIKS issued the famous 'Kisan Manifesto' demanding the abolition of the Zamindari system and reduction of land revenue.",
+      "hi": "AIKS ने जमींदारी उन्मूलन और भू-राजस्व में कमी की मांग करते हुए प्रसिद्ध 'किसान घोषणापत्र' जारी किया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_71",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "States of Matter (Gases)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The critical temperature value obtained from van der Waals equation is:",
+      "hi": "वैन डेर वाल्स समीकरण से प्राप्त क्रांतिक तापमान (Critical temperature) मान है:"
+    },
+    "options": {
+      "en": [
+        "a/Rb",
+        "8a/27Rb",
+        "a/27b²",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "a/Rb",
+        "8a/27Rb",
+        "a/27b²",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "From the van der Waals equation of state for real gases, the critical temperature (Tc) is derived as Tc = 8a / 27Rb, where 'a' and 'b' are van der Waals constants and R is the universal gas constant.",
+      "hi": "वास्तविक गैसों के वैन डेर वाल्स समीकरण से क्रांतिक ताप (Tc) का मान 8a / 27Rb प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "a/Rb is the Boyle temperature (Tb), and a/27b² is the Critical Pressure (Pc), not Critical Temperature.",
+      "hi": "a/Rb बॉयल ताप (Tb) है और a/27b² क्रांतिक दाब (Pc) का सूत्र है, क्रांतिक ताप का नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Critical Constants: Tc = 8a / 27Rb • Pc = a / 27b² • Vc = 3b • Boyle Temp Tb = a / Rb.",
+      "hi": "क्रांतिक स्थिरांक: Tc = 8a/27Rb • Pc = a/27b² • Vc = 3b • बॉयल ताप Tb = a/Rb।"
+    },
+    "didYouKnow": {
+      "en": "At the critical point, the compressibility factor Z = (PcVc) / (RTc) for any van der Waals gas is always a constant equal to 3/8 (0.375).",
+      "hi": "क्रांतिक बिंदु पर किसी भी वैन डेर वाल्स गैस का संपीड्यता गुणांक (Z) सदैव 3/8 (0.375) होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_72",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Kinetic Theory of Gases",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The RMS velocity of oxygen molecule in the lungs at the normal body temperature, 37°C (given R = 8.314 × 10⁷ erg K⁻¹ mol⁻¹) is:",
+      "hi": "शरीर के सामान्य तापमान, 37°C पर फेफड़ों में ऑक्सीजन अणु का RMS वेग है (दिया है R = 8.314 × 10⁷):"
+    },
+    "options": {
+      "en": [
+        "4.92 × 10⁴",
+        "6.63 × 10⁴",
+        "16.6 × 10⁵",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "4.92 × 10⁴",
+        "6.63 × 10⁴",
+        "16.6 × 10⁵",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Using v_rms = √(3RT / M) in CGS units: T = 37 + 273 = 310 K, M(O₂) = 32 g/mol, R = 8.314 × 10⁷. Thus, v_rms = √[(3 × 8.314 × 10⁷ × 310) / 32] = √(24.16 × 10⁸) ≈ 4.92 × 10⁴ cm/s.",
+      "hi": "सूत्र v_rms = √(3RT / M) में T = 310 K, M = 32 g/mol और R = 8.314 × 10⁷ रखने पर v_rms = √(24.16 × 10⁸) ≈ 4.92 × 10⁴ cm/s प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "Options B and C result from calculation errors or using Celsius (37) instead of Kelvin (310 K).",
+      "hi": "विकल्प B और C गणना की त्रुटि या तापमान को केल्विन में न बदलने के कारण गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Molecular Velocity Formulas: v_rms = √(3RT/M) > v_avg = √(8RT/πM) > v_mp = √(2RT/M).",
+      "hi": "आणविक वेग: v_rms = √(3RT/M) > औसत वेग > प्रायिकतम वेग (v_mp)।"
+    },
+    "didYouKnow": {
+      "en": "In SI units (m/s), 4.92 × 10⁴ cm/s equals 492 m/s—faster than the speed of sound in air (~343 m/s).",
+      "hi": "SI मात्रक में 4.92 × 10⁴ cm/s का अर्थ 492 m/s है, जो हवा में ध्वनि की चाल (~343 m/s) से भी अधिक है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_73",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solid State",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following statements about crystalline solids is FALSE?",
+      "hi": "क्रिस्टलीय ठोसों के बारे में निम्नलिखित में से कौन-सा कथन गलत है?"
+    },
+    "options": {
+      "en": [
+        "Definite geometrical shape",
+        "Sharp melting point",
+        "Isotropic in nature",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "निश्चित ज्यामितीय आकार",
+        "तीव्र गलनांक",
+        "प्रकृति में आइसोट्रोपिक (समदैशिक)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Crystalline solids are ANISOTROPIC (विषमदैशिक) in nature—their physical properties like refractive index and electrical resistance vary along different crystal directions. It is AMORPHOUS solids that are isotropic.",
+      "hi": "क्रिस्टलीय ठोस प्रकृति में 'विषमदैशिक' (Anisotropic) होते हैं (उनके भौतिक गुण अलग-अलग दिशाओं में भिन्न होते हैं), न कि समदैशिक (Isotropic)।"
+    },
+    "whyWrong": {
+      "en": "Crystalline solids indeed possess a definite characteristic geometrical shape and a sharp melting point (both A and B are true).",
+      "hi": "निश्चित ज्यामितीय आकार और तीव्र गलनांक दोनों क्रिस्टलीय ठोसों के सत्य गुण हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Crystalline Solids = Long-range order, sharp melting point, Anisotropic. Amorphous Solids = Short-range order, melt over a range, Isotropic.",
+      "hi": "क्रिस्टलीय ठोस = दीर्घ परासी व्यवस्था, विषमदैशिक; अक्रिस्टलीय ठोस = लघु परासी व्यवस्था, समदैशिक।"
+    },
+    "didYouKnow": {
+      "en": "Quartz is a crystalline form of SiO₂, whereas Quartz glass is an amorphous form of the exact same chemical compound.",
+      "hi": "क्वार्ट्ज (SiO₂) क्रिस्टलीय ठोस है, जबकि क्वार्ट्ज काँच उसी यौगिक का अक्रिस्टलीय रूप है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_74",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solid State",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is a network solid?",
+      "hi": "निम्नलिखित में से कौन-सा एक नेटवर्क ठोस (Network solid) है?"
+    },
+    "options": {
+      "en": [
+        "CCl₄",
+        "NaCl",
+        "SiO₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "CCl₄",
+        "NaCl",
+        "SiO₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Silicon dioxide (SiO₂ / Quartz) is a Covalent or Network solid in which silicon and oxygen atoms are linked by strong covalent bonds forming a giant three-dimensional network.",
+      "hi": "सिलिकॉन डाइऑक्साइड (SiO₂ / क्वार्ट्ज) एक सहसंयोजक या नेटवर्क ठोस है जिसमें परमाणु प्रबल सहसंयोजक बंधों द्वारा त्रिविमीय जालक बनाते हैं।"
+    },
+    "whyWrong": {
+      "en": "CCl₄ is a non-polar molecular solid, and NaCl is an ionic solid.",
+      "hi": "CCl₄ एक अध्रुवीय आणविक ठोस है और NaCl एक आयनिक ठोस है।"
+    },
+    "keyTakeaway": {
+      "en": "Classic Covalent/Network Solids (NCERT): Diamond, Graphite, SiO₂ (Quartz), Silicon Carbide (SiC / Carborundum), and Aluminium Nitride (AlN).",
+      "hi": "प्रमुख नेटवर्क ठोस: हीरा, ग्रेफाइट, SiO₂ (क्वार्ट्ज), SiC (कार्बोरंडम) और AlN।"
+    },
+    "didYouKnow": {
+      "en": "Because of their giant covalent network, network solids have extraordinarily high melting points and are very hard (except Graphite, which is soft due to layered structure).",
+      "hi": "विशाल सहसंयोजक नेटवर्क के कारण इनके गलनांक अत्यधिक उच्च होते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_75",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solid State (Crystal Systems)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "What are the possible variations in the tetragonal system?",
+      "hi": "चतुष्कोणीय प्रणाली (Tetragonal system) में संभावित विविधताएँ क्या हैं?"
+    },
+    "options": {
+      "en": [
+        "Primitive",
+        "Body-centred",
+        "Face-centred",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रिमिटिव (आद्य)",
+        "बॉडी-सेंटर्ड (अंतःकेंद्रित)",
+        "फेस-सेंटर्ड (फलक-केंद्रित)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Tetragonal crystal system (a = b ≠ c; α = β = γ = 90°) has TWO Bravais lattice variations: Primitive (A) and Body-centred (B). Hence, 'More than one of the above' is correct.",
+      "hi": "चतुष्कोणीय (Tetragonal) क्रिस्टल तंत्र में दो ब्रेवे जालक विविधताएँ होती हैं: प्रिमिटिव (A) और बॉडी-सेंटर्ड (B)। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Selecting only Primitive or only Body-centred is incomplete, while Face-centred does not exist as a distinct Bravais lattice in the tetragonal system.",
+      "hi": "केवल प्रिमिटिव या केवल बॉडी-सेंटर्ड चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Total 7 Crystal Systems → 14 Bravais Lattices: Cubic (3: P, BCC, FCC), Tetragonal (2: P, BCC), Orthorhombic (4: P, BCC, FCC, ECC), Monoclinic (2: P, ECC), Hexagonal/Rhombohedral/Triclinic (1 each: P).",
+      "hi": "7 क्रिस्टल तंत्र = 14 ब्रेवे जालक; चतुष्कोणीय (Tetragonal) में 2 (प्रिमिटिव व बॉडी-सेंटर्ड) होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Common examples of Tetragonal crystals are White Tin (Sn), SnO₂, TiO₂ (Rutile), and CaSO₄.",
+      "hi": "सफेद टिन (Sn), SnO₂, TiO₂ और CaSO₄ चतुष्कोणीय क्रिस्टल के प्रमुख उदाहरण हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_76",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solid State (Magnetic Properties)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following species is ferromagnetic?",
+      "hi": "निम्नलिखित में से कौन-सी प्रजाति लौहचुम्बकीय (Ferromagnetic) है?"
+    },
+    "options": {
+      "en": [
+        "O₂",
+        "C₆H₆",
+        "CrO₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "O₂",
+        "C₆H₆",
+        "CrO₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Chromium dioxide (CrO₂) is a well-known ferromagnetic substance (along with Fe, Co, Ni, and Gd) whose magnetic domains align permanently in the direction of a magnetic field.",
+      "hi": "क्रोमियम डाइऑक्साइड (CrO₂) एक प्रसिद्ध लौहचुम्बकीय पदार्थ है, जिसके चुंबकीय डोमेन चुंबकीय क्षेत्र की दिशा में स्थायी रूप से संरेखित हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "O₂ is paramagnetic (two unpaired electrons in π* orbitals), and Benzene (C₆H₆) is diamagnetic.",
+      "hi": "O₂ अनुचुम्बकीय (Paramagnetic) है और बेंजीन (C₆H₆) प्रतिचुम्बकीय (Diamagnetic) है।"
+    },
+    "keyTakeaway": {
+      "en": "NCERT Ferromagnetic Examples: Fe, Co, Ni, Gd, and CrO₂. Antiferromagnetic: MnO. Ferrimagnetic: Fe₃O₄ (Magnetite) and Ferrites.",
+      "hi": "लौहचुम्बकीय: Fe, Co, Ni, Gd, CrO₂; प्रतिलौहचुम्बकीय: MnO; फेरीचुम्बकीय: Fe₃O₄।"
+    },
+    "didYouKnow": {
+      "en": "CrO₂ is widely used to make high-quality magnetic audio/video recording tapes.",
+      "hi": "CrO₂ का उपयोग उच्च गुणवत्ता वाले चुंबकीय रिकॉर्डिंग टेप बनाने में किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_77",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Kinetics",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "For a chemical reaction, with a rise in temperature by 10°, the rate constant is nearly:",
+      "hi": "तापमान में 10° की वृद्धि के साथ एक रासायनिक प्रतिक्रिया के लिए, दर स्थिरांक लगभग हो जाता है:"
+    },
+    "options": {
+      "en": [
+        "Half",
+        "Double",
+        "Zero",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आधा (Half)",
+        "दोगुना (Double)",
+        "शून्य (Zero)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "For most chemical reactions, raising the temperature by 10°C (or 10 K) nearly DOUBLES (2 to 3 times) the rate constant, because the fraction of molecules possessing energy ≥ Activation Energy (Ea) doubles.",
+      "hi": "अधिकांश रासायनिक अभिक्रियाओं में तापमान 10°C बढ़ाने पर वेग स्थिरांक लगभग दोगुना (Double) हो जाता है, क्योंकि सक्रियण ऊर्जा (Ea) से अधिक ऊर्जा वाले अणुओं की संख्या दोगुनी हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "Increasing temperature increases kinetic energy and effective collisions, so the rate constant never halves or drops to zero.",
+      "hi": "तापमान बढ़ाने से प्रभावी टक्करें बढ़ती हैं, इसलिए दर स्थिरांक घटता या शून्य नहीं होता।"
+    },
+    "keyTakeaway": {
+      "en": "Temperature Coefficient = k_(T+10) / k_T ≈ 2 to 3. Quantitative dependence is given by the Arrhenius Equation: k = A e^(−Ea/RT).",
+      "hi": "ताप गुणांक = k_(T+10)/k_T ≈ 2 से 3; मात्रात्मक संबंध आरहीनियस समीकरण (k = A e^(−Ea/RT)) से दिया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The Arrhenius equation was proposed by Swedish chemist Svante Arrhenius in 1889 (Nobel Prize in Chemistry, 1903).",
+      "hi": "आरहीनियस समीकरण 1889 में स्वीडिश रसायनज्ञ स्वांते आरहीनियस द्वारा दिया गया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_78",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Kinetics & Catalysis",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The substance which reduces the rate of reaction is:",
+      "hi": "वह पदार्थ जो प्रतिक्रिया की दर को कम करता है, वह है:"
+    },
+    "options": {
+      "en": [
+        "Inhibitor",
+        "Catalyst",
+        "Collision frequency",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अवरोधक (Inhibitor)",
+        "उत्प्रेरक (Catalyst)",
+        "टकराव की आवृत्ति",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "An Inhibitor (also called a negative catalyst) is a substance that slows down or reduces the rate of a chemical reaction, usually by increasing the activation energy barrier or blocking active sites.",
+      "hi": "अवरोधक (Inhibitor / ऋणात्मक उत्प्रेरक) वह पदार्थ है जो किसी रासायनिक अभिक्रिया की दर को कम कर देता है।"
+    },
+    "whyWrong": {
+      "en": "A Catalyst (positive catalyst) increases the rate of reaction by lowering activation energy; Collision frequency is a kinetic parameter, not a substance.",
+      "hi": "उत्प्रेरक अभिक्रिया की दर को बढ़ाता है, और टकराव की आवृत्ति कोई पदार्थ नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "Catalyst → Lowers Ea (speeds up reaction); Inhibitor → Slows down reaction; Promoters (e.g., Mo in Haber process) enhance catalyst activity.",
+      "hi": "उत्प्रेरक = दर बढ़ाता है; अवरोधक = दर घटाता है; वर्धक (Promoter) = उत्प्रेरक की सक्रियता बढ़ाता है।"
+    },
+    "didYouKnow": {
+      "en": "Small amounts of phosphoric acid or glycerol are added as inhibitors to H₂O₂ bottles to slow down its spontaneous decomposition.",
+      "hi": "हाइड्रोजन परॉक्साइड (H₂O₂) के स्वतः विघटन को रोकने के लिए उसमें फॉस्फोरिक अम्ल या ग्लिसरॉल अवरोधक के रूप में मिलाया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_79",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Kinetics",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following statements is FALSE?",
+      "hi": "निम्न कथनों में से कौन-सा गलत है?"
+    },
+    "options": {
+      "en": [
+        "Mathematical representation of rate of a reaction is given by rate law",
+        "Rate constant is the proportionality factor in the rate law",
+        "Molecularity can be zero or an integer",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "किसी प्रतिक्रिया की दर का गणितीय निरूपण दर नियम द्वारा दिया जाता है",
+        "दर स्थिरांक दर नियम में आनुपातिकता कारक है",
+        "आणविकता शून्य या पूर्णांक हो सकती है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statement C is FALSE: Molecularity (the number of reacting species colliding simultaneously in an elementary step) can NEVER be zero, negative, or fractional—it is always a small positive integer (1, 2, or 3). It is ORDER of reaction that can be zero or fractional.",
+      "hi": "कथन C गलत है: आणविकता (Molecularity) कभी भी शून्य, ऋणात्मक या भिन्नात्मक नहीं हो सकती—यह सदैव एक धनात्मक पूर्णांक (1, 2, 3) होती है। अभिक्रिया की 'कोटि' (Order) शून्य हो सकती है।"
+    },
+    "whyWrong": {
+      "en": "Statements A and B are exact NCERT definitions of Rate Law and Rate Constant.",
+      "hi": "कथन A और B दोनों दर नियम और दर स्थिरांक की सही परिभाषाएँ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Order = Experimental (can be 0, fraction, integer); Molecularity = Theoretical for elementary steps (only positive integers: 1, 2, 3).",
+      "hi": "कोटि (Order) = प्रायोगिक (0, भिन्न या पूर्णांक); आणविकता (Molecularity) = सैद्धांतिक (केवल धनात्मक पूर्णांक)।"
+    },
+    "didYouKnow": {
+      "en": "Molecularity greater than 3 is extremely rare because the probability of more than three molecules colliding simultaneously with proper orientation is almost zero.",
+      "hi": "तीन से अधिक अणुओं के एक साथ टकराने की प्रायिकता नगण्य होने के कारण आणविकता 3 से अधिक नहीं होती।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_80",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Kinetics",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The rate of a reaction was found to be equal to its rate constant at any concentration of the reactant. The order of the reaction is:",
+      "hi": "किसी अभिक्रिया का वेग अभिकारक की किसी भी सांद्रता पर उसके वेग स्थिरांक के बराबर पाया गया। उस अभिक्रिया की कोटि है:"
+    },
+    "options": {
+      "en": [
+        "First order",
+        "Zero order",
+        "Second order",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रथम कोटि",
+        "शून्य कोटि",
+        "द्वितीय कोटि",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "From the rate law, Rate = k [R]ⁿ. For Rate to equal k at ANY concentration [R], [R]ⁿ must equal 1, which requires n = 0 (Zero Order reaction).",
+      "hi": "वेग नियम Rate = k [R]ⁿ के अनुसार, किसी भी सांद्रता पर Rate = k तभी होगा जब [R]ⁿ = 1 हो, अर्थात n = 0 (शून्य कोटि अभिक्रिया)।"
+    },
+    "whyWrong": {
+      "en": "In first-order and second-order reactions, the rate depends directly on [R] and [R]² respectively.",
+      "hi": "प्रथम और द्वितीय कोटि की अभिक्रियाओं में वेग सांद्रता पर निर्भर करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Zero-Order Reaction: Rate = k • Unit of k = mol L⁻¹ s⁻¹ (same as rate) • Half-life t₁/₂ = [R]₀ / 2k.",
+      "hi": "शून्य कोटि अभिक्रिया: वेग = k • k का मात्रक = mol L⁻¹ s⁻¹ • अर्धायु t₁/₂ = [R]₀ / 2k।"
+    },
+    "didYouKnow": {
+      "en": "Thermal decomposition of NH₃ on a hot platinum surface and enzyme-catalyzed reactions at high substrate concentrations are classic Zero-Order reactions.",
+      "hi": "गर्म प्लैटिनम सतह पर अमोनिया (NH₃) का विघटन शून्य कोटि अभिक्रिया का प्रसिद्ध उदाहरण है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_81",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solutions",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is an example of solid solutions?",
+      "hi": "निम्नलिखित में से कौन-सा ठोस विलयन (Solid solution) का उदाहरण है?"
+    },
+    "options": {
+      "en": [
+        "Camphor in nitrogen gas",
+        "Oxygen dissolved in water",
+        "Hydrogen in palladium",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नाइट्रोजन गैस में कपूर",
+        "पानी में घुली हुई ऑक्सीजन",
+        "पैलेडियम में हाइड्रोजन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hydrogen dissolved/occluded in Palladium is a Gas-in-Solid type of Solid Solution (since the solvent, Palladium, is a solid).",
+      "hi": "पैलेडियम में हाइड्रोजन (ठोस में गैस) एक 'ठोस विलयन' का उदाहरण है क्योंकि इसमें विलायक (पैलेडियम) ठोस अवस्था में है।"
+    },
+    "whyWrong": {
+      "en": "Camphor in nitrogen gas is a Gaseous solution (solid in gas), and Oxygen dissolved in water is a Liquid solution (gas in liquid).",
+      "hi": "नाइट्रोजन गैस में कपूर गैसीय विलयन है, और पानी में घुली ऑक्सीजन द्रव विलयन है।"
+    },
+    "keyTakeaway": {
+      "en": "The physical state of a solution is always determined by the state of the SOLVENT: Gas in Solid (H₂ in Pd), Liquid in Solid (Hg in Na amalgam), Solid in Solid (Alloys like Brass).",
+      "hi": "विलयन की अवस्था विलायक से तय होती है: ठोस विलयन के उदाहरण = पैलेडियम में H₂, अमलगम, और मिश्रधातुएँ।"
+    },
+    "didYouKnow": {
+      "en": "Palladium can absorb up to 900 times its own volume of hydrogen gas at room temperature—a phenomenon called 'Occlusion'.",
+      "hi": "पैलेडियम कमरे के ताप पर अपने आयतन का लगभग 900 गुना हाइड्रोजन गैस अवशोषित कर सकता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_82",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solutions (Concentration)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The molarity of a solution containing 5 g of NaOH in 450 mL solution is:",
+      "hi": "450 mL घोल में 5 ग्राम NaOH वाले घोल की मोलरता (Molarity) है:"
+    },
+    "options": {
+      "en": [
+        "0.278 M",
+        "0.378 M",
+        "0.478 M",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "0.278 M",
+        "0.378 M",
+        "0.478 M",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Molar mass of NaOH = 23 + 16 + 1 = 40 g/mol. Moles of NaOH = 5 / 40 = 0.125 mol. Volume = 450 mL = 0.450 L. Molarity (M) = 0.125 / 0.450 = 0.278 M.",
+      "hi": "NaOH का मोलर द्रव्यमान = 40 g/mol; मोल = 5/40 = 0.125; आयतन = 0.450 L। मोलरता (M) = 0.125 / 0.450 = 0.278 M।"
+    },
+    "whyWrong": {
+      "en": "Options B and C are incorrect numerical values.",
+      "hi": "विकल्प B और C गलत मान हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Molarity (M) = (Weight in g × 1000) / (Molar Mass × Volume in mL); Molarity changes with temperature because volume expands on heating.",
+      "hi": "मोलरता (M) तापमान पर निर्भर करती है, जबकि मोललता (m) तापमान से स्वतंत्र होती है।"
+    },
+    "didYouKnow": {
+      "en": "This exact numerical is Solved Example 2.2 from NCERT Class 12 Chemistry (Chapter: Solutions).",
+      "hi": "यह प्रश्न सीधे NCERT कक्षा 12 रसायन विज्ञान (विलयन अध्याय) के उदाहरण 2.2 से लिया गया है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_83",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solutions (Colligative Properties)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Isotonic solutions have the same:",
+      "hi": "संपरासारी विलयन (Isotonic solutions) के समान होते हैं:"
+    },
+    "options": {
+      "en": [
+        "Osmotic pressure",
+        "Lowering of vapour pressure",
+        "Depression of freezing point",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "परासरण दाब (Osmotic pressure)",
+        "वाष्प दाब का अवनमन",
+        "हिमांक का अवनमन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "By definition, two solutions having the SAME Osmotic Pressure (π₁ = π₂) at a given temperature are called Isotonic solutions; no net osmosis occurs when they are separated by a semipermeable membrane.",
+      "hi": "समान तापमान पर जिन दो विलयनों का परासरण दाब (Osmotic pressure) समान होता है, वे संपरासारी विलयन (Isotonic solutions) कहलाते हैं।"
+    },
+    "whyWrong": {
+      "en": "While colligative properties depend on solute particle concentration, 'Isotonic' specifically defines equal Osmotic Pressure.",
+      "hi": "'संपरासारी' (Isotonic) की मानक परिभाषा विशेष रूप से समान परासरण दाब (Osmotic pressure) से जुड़ी है।"
+    },
+    "keyTakeaway": {
+      "en": "0.9% (mass/volume) NaCl solution (Normal Saline) is isotonic with fluid inside human red blood cells (RBCs).",
+      "hi": "0.9% (w/v) NaCl विलयन मानव लाल रक्त कोशिकाओं (RBCs) के भीतर के द्रव के साथ संपरासारी होता है।"
+    },
+    "didYouKnow": {
+      "en": "Placing RBCs in a hypertonic solution (>0.9% NaCl) causes them to shrink (plasmolysis/crenation), while a hypotonic solution (<0.9% NaCl) causes them to swell and burst.",
+      "hi": "0.9% से अधिक NaCl वाले विलयन में RBC सिकुड़ जाती हैं और कम सांद्रता वाले विलयन में फूलकर फट सकती हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_84",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Classification of Elements & Oxides",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following oxides is/are amphoteric?",
+      "hi": "निम्नलिखित में से कौन-सा/से ऑक्साइड उभयधर्मी (Amphoteric) है/हैं?"
+    },
+    "options": {
+      "en": [
+        "SnO₂",
+        "CaO",
+        "Al₂O₃",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "टिन ऑक्साइड (SnO₂)",
+        "कैल्शियम ऑक्साइड (CaO)",
+        "एल्युमीनियम ऑक्साइड (Al₂O₃)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "BOTH Tin dioxide (SnO₂) and Aluminium oxide (Al₂O₃) are Amphoteric oxides—they react with both acids and bases to form salt and water. Hence, 'More than one of the above' is correct.",
+      "hi": "टिन ऑक्साइड (SnO₂) और एल्युमीनियम ऑक्साइड (Al₂O₃) दोनों उभयधर्मी (Amphoteric) ऑक्साइड हैं जो अम्ल और क्षार दोनों से अभिक्रिया करते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "CaO (Quicklime) is a strongly basic oxide, and choosing only A or only C ignores the other amphoteric oxide.",
+      "hi": "CaO एक क्षारीय ऑक्साइड है, और केवल A या C चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Common Amphoteric Oxides Trick: ZnO, Al₂O₃, BeO, SnO, SnO₂, PbO, PbO₂, Ga₂O₃, Cr₂O₃.",
+      "hi": "प्रमुख उभयधर्मी ऑक्साइड: ZnO, Al₂O₃, BeO, SnO₂, PbO₂।"
+    },
+    "didYouKnow": {
+      "en": "Neutral oxides (neither acidic nor basic) are only three common ones in NCERT: CO, NO, and N₂O.",
+      "hi": "उदासीन ऑक्साइड (Neutral oxides) के तीन प्रमुख उदाहरण हैं: CO, NO और N₂O।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_85",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Periodic Properties",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is an INCORRECT order of property as indicated?",
+      "hi": "निम्नलिखित में से कौन-सा गुणों के अनुसार गलत क्रम है?"
+    },
+    "options": {
+      "en": [
+        "Na < Al < Si < Mg : Ionisation enthalpy",
+        "I < Br < Cl < F : Electron affinity",
+        "Na⁺ < F⁻ < O²⁻ < Ne : Atomic size",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Na < Al < Si < Mg : आयनीकरण एन्थैल्पी",
+        "I < Br < Cl < F : इलेक्ट्रॉन बन्धुता",
+        "Na⁺ < F⁻ < O²⁻ < Ne : परमाणु आकार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "BOTH A and B are incorrect! (A) Correct 1st IE order is Na < Al < Mg < Si (Si > Mg, not Mg > Si). (B) Correct Electron Affinity order of halogens is I < Br < F < Cl (Chlorine has higher electron affinity than Fluorine due to compact 2p inter-electronic repulsion in F). Hence, 'More than one of the above'.",
+      "hi": "कथन A और B दोनों गलत हैं! (A) सही आयनीकरण एन्थैल्पी क्रम Na < Al < Mg < Si है। (B) सही इलेक्ट्रॉन बंधुता क्रम I < Br < F < Cl है (क्लोरीन की इलेक्ट्रॉन बंधुता फ्लोरीन से अधिक होती है)। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Choosing only A or only B misses that both standard periodic-table exceptions are violated.",
+      "hi": "केवल A या B चुनना गलत है क्योंकि दोनों क्रम आवर्त सारणी के मानक नियमों के विपरीत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Highest Electron Affinity in entire Periodic Table = Chlorine (Cl); Highest Electronegativity = Fluorine (F).",
+      "hi": "पूरी आवर्त सारणी में सर्वाधिक इलेक्ट्रॉन बंधुता = क्लोरीन (Cl); सर्वाधिक विद्युतऋणात्मकता = फ्लोरीन (F)।"
+    },
+    "didYouKnow": {
+      "en": "Magnesium (3s²) has a higher first ionisation enthalpy than Aluminium (3s² 3p¹) because removing an electron from a fully filled 3s orbital requires more energy than from a single 3p electron.",
+      "hi": "पूर्णतः भरे 3s² कक्षक के कारण मैग्नीशियम की प्रथम आयनीकरण एन्थैल्पी एल्युमिनियम से अधिक होती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_86",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Bonding & Thermodynamics",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following parameters CANNOT be estimated by the Born–Haber cycle?",
+      "hi": "बोर्न-हैबर चक्र (Born-Haber cycle) द्वारा निम्नलिखित में से किस पैरामीटर को नहीं निकाला जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Hydration energy",
+        "Lattice energy",
+        "Electronegativity",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जलयोजन ऊर्जा (Hydration energy)",
+        "जालक ऊर्जा (Lattice energy)",
+        "विद्युतऋणात्मकता (Electronegativity)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Born–Haber cycle (an application of Hess's Law) is used to calculate the Lattice Energy (or Electron Affinity/Enthalpy of formation) of an ionic crystal. Neither Hydration Energy (A) nor Electronegativity (C) is estimated by the standard Born–Haber cycle. Hence, 'More than one of the above'.",
+      "hi": "बोर्न-हैबर चक्र (हेस के नियम का अनुप्रयोग) आयनिक ठोसों की जालक ऊर्जा (Lattice energy) ज्ञात करने के लिए प्रयुक्त होता है; इससे जलयोजन ऊर्जा (A) और विद्युतऋणात्मकता (C) दोनों नहीं निकाली जा सकतीं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Lattice energy (B) IS the primary parameter calculated using the Born–Haber cycle.",
+      "hi": "जालक ऊर्जा (B) ही बोर्न-हैबर चक्र द्वारा ज्ञात किया जाने वाला मुख्य पैरामीटर है।"
+    },
+    "keyTakeaway": {
+      "en": "Born–Haber Cycle links: ΔH_f = ΔH_sub + IE + (1/2)ΔH_diss + EA + Lattice Energy (U).",
+      "hi": "बोर्न-हैबर चक्र में ऊर्ध्वपातन, आयनीकरण, वियोजन, इलेक्ट्रॉन बंधुता और जालक ऊर्जा शामिल होती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Enthalpy of Solution relates Lattice Energy and Hydration Energy: ΔH_sol = ΔH_lattice + ΔH_hydration.",
+      "hi": "विलयन की एन्थैल्पी जालक ऊर्जा और जलयोजन ऊर्जा के योग के बराबर होती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_87",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "s-Block & Hydration Energy",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The hydration energy of Mg²⁺ ion is less than that of:",
+      "hi": "Mg²⁺ आयन की जलयोजन ऊर्जा (Hydration energy) किससे कम होती है?"
+    },
+    "options": {
+      "en": [
+        "Al³⁺",
+        "Ba²⁺",
+        "Na⁺",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Al³⁺",
+        "Ba²⁺",
+        "Na⁺",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Hydration energy is directly proportional to ionic charge and inversely proportional to ionic radius (charge density = q/r). Al³⁺ has a higher positive charge (+3) and smaller ionic size than Mg²⁺ (+2), so Al³⁺ has a significantly higher hydration energy than Mg²⁺.",
+      "hi": "जलयोजन ऊर्जा आयनिक आवेश के समानुपाती और आयनिक त्रिज्या के व्युत्क्रमानुपाती होती है। Al³⁺ पर अधिक आवेश (+3) और छोटा आकार होने के कारण इसकी जलयोजन ऊर्जा Mg²⁺ से अधिक होती है।"
+    },
+    "whyWrong": {
+      "en": "Both Ba²⁺ (larger size, same +2 charge) and Na⁺ (smaller +1 charge, larger size) have lower charge density and therefore lower hydration energy than Mg²⁺.",
+      "hi": "Ba²⁺ (बड़ा आकार) और Na⁺ (कम आवेश +1) दोनों की जलयोजन ऊर्जा Mg²⁺ से कम होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Hydration Energy ∝ (Charge / Size) • Among alkali metals: Li⁺ > Na⁺ > K⁺ > Rb⁺ > Cs⁺; among alkaline earth metals: Be²⁺ > Mg²⁺ > Ca²⁺ > Sr²⁺ > Ba²⁺.",
+      "hi": "जलयोजन ऊर्जा ∝ (आवेश / आकार) • छोटा आकार और अधिक आवेश ⇒ अधिक जलयोजन ऊर्जा।"
+    },
+    "didYouKnow": {
+      "en": "Due to its extremely high hydration energy, Li⁺ has the largest hydrated radius in water and therefore the lowest ionic mobility among alkali metal ions.",
+      "hi": "अत्यधिक जलयोजन ऊर्जा के कारण जल में Li⁺ की जलयोजित त्रिज्या सबसे बड़ी और आयनिक गतिशीलता सबसे कम होती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_88",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solid State",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which one of the following is/are a molecular solid?",
+      "hi": "निम्नलिखित में से कौन-सा/से आणविक ठोस (Molecular solid) है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Silica",
+        "Calcium fluoride",
+        "Methane",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सिलिका",
+        "कैल्शियम फ्लोराइड",
+        "मीथेन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Solid Methane (CH₄) is a non-polar molecular solid whose molecules are held together by weak London dispersion (van der Waals) forces.",
+      "hi": "ठोस मीथेन (CH₄) एक अध्रुवीय आणविक ठोस है जिसके अणु दुर्बल लंदन परिक्षेपण बलों द्वारा जुड़े होते हैं।"
+    },
+    "whyWrong": {
+      "en": "Silica (SiO₂) is a covalent/network solid, and Calcium fluoride (CaF₂) is an ionic solid.",
+      "hi": "सिलिका (SiO₂) सहसंयोजक/नेटवर्क ठोस है और कैल्शियम फ्लोराइड (CaF₂) आयनिक ठोस है।"
+    },
+    "keyTakeaway": {
+      "en": "Types of Molecular Solids: Non-polar (CH₄, I₂, CCl₄, solid CO₂) • Polar (solid SO₂, solid HCl) • Hydrogen-bonded (Ice H₂O).",
+      "hi": "आणविक ठोस के प्रकार: अध्रुवीय (CH₄, I₂, शुष्क बर्फ) • ध्रुवीय (ठोस SO₂) • हाइड्रोजन-बंधित (बर्फ)।"
+    },
+    "didYouKnow": {
+      "en": "Molecular solids are generally soft, have low melting points, and are poor conductors of electricity.",
+      "hi": "आणविक ठोस सामान्यतः मुलायम, निम्न गलनांक वाले और विद्युत के कुचालक होते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_89",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Bonding (Lattice Energy)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Among the following oxides, which has the maximum lattice energy?",
+      "hi": "निम्नलिखित ऑक्साइडों में से किसकी जालक ऊर्जा (Lattice energy) अधिकतम है?"
+    },
+    "options": {
+      "en": [
+        "CaO",
+        "MgO",
+        "BaO",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कैल्शियम ऑक्साइड (CaO)",
+        "मैग्नीशियम ऑक्साइड (MgO)",
+        "बेरियम ऑक्साइड (BaO)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lattice energy U ∝ (q₁ × q₂) / (r₊ + r₋). All three oxides have the same ionic charges (+2 and −2), so lattice energy depends inversely on cation size. Since Mg²⁺ is the smallest cation (Mg²⁺ < Ca²⁺ < Ba²⁺), MgO has the maximum lattice energy.",
+      "hi": "तीनों ऑक्साइडों में आयनों पर आवेश समान (+2, −2) है, इसलिए जालक ऊर्जा धनायन के आकार के व्युत्क्रमानुपाती होगी। Mg²⁺ का आकार सबसे छोटा होने के कारण MgO की जालक ऊर्जा अधिकतम है।"
+    },
+    "whyWrong": {
+      "en": "Ca²⁺ and Ba²⁺ have larger ionic radii than Mg²⁺, resulting in greater inter-ionic distances and lower lattice energies.",
+      "hi": "Ca²⁺ और Ba²⁺ की आयनिक त्रिज्या बड़ी होने के कारण CaO और BaO की जालक ऊर्जा MgO से कम होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Lattice Energy Order for Group 2 Oxides: BeO > MgO > CaO > SrO > BaO.",
+      "hi": "वर्ग-2 के ऑक्साइडों की जालक ऊर्जा क्रम: BeO > MgO > CaO > SrO > BaO।"
+    },
+    "didYouKnow": {
+      "en": "Because of its very high lattice energy (~3795 kJ/mol) and high melting point (~2852°C), MgO is used as a refractory lining inside industrial furnaces.",
+      "hi": "उच्च जालक ऊर्जा व उच्च गलनांक (~2852°C) के कारण MgO का उपयोग औद्योगिक भट्टियों के अस्तर (Refractory lining) में किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_90",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solutions (Colligative Properties)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following solvents has the lowest freezing point depression constant (Kf)?",
+      "hi": "निम्नलिखित में से किस विलायक का हिमांक अवनमन स्थिरांक (Kf) सबसे कम है?"
+    },
+    "options": {
+      "en": [
+        "Cyclohexane",
+        "Ethanol",
+        "Benzene",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "साइक्लोहेक्सेन",
+        "इथेनॉल",
+        "बेंजीन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Standard cryoscopic constant (Kf) values are: Ethanol ≈ 1.99 K kg mol⁻¹, Benzene ≈ 5.12 K kg mol⁻¹, and Cyclohexane ≈ 20.0 K kg mol⁻¹. Thus, Ethanol has the lowest Kf.",
+      "hi": "मानक हिमांक अवनमन स्थिरांक (Kf) मान हैं: इथेनॉल ≈ 1.99, बेंजीन ≈ 5.12, और साइक्लोहेक्सेन ≈ 20.0 K kg mol⁻¹। अतः इथेनॉल का Kf सबसे कम है।"
+    },
+    "whyWrong": {
+      "en": "Benzene (5.12) and especially Cyclohexane (20.0) have much higher Kf values than Ethanol.",
+      "hi": "बेंजीन (5.12) और साइक्लोहेक्सेन (20.0) के Kf मान इथेनॉल से काफी अधिक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Kf = (R × M₁ × Tf²) / (1000 × ΔH_fus); Water has Kf = 1.86 K kg mol⁻¹ and Kb = 0.52 K kg mol⁻¹.",
+      "hi": "जल के लिए Kf = 1.86 K kg mol⁻¹ और Kb = 0.52 K kg mol⁻¹ होता है।"
+    },
+    "didYouKnow": {
+      "en": "Camphor has an exceptionally high Kf (~39.7 K kg mol⁻¹), making it ideal for determining molar masses of organic compounds by the Rast method.",
+      "hi": "कपूर का Kf मान अत्यधिक उच्च (~39.7) होता है, जिसका उपयोग 'रास्ट विधि' में मोलर द्रव्यमान ज्ञात करने के लिए किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_91",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Solutions (van't Hoff Factor)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The value of van't Hoff factor approaches 4 for which of the following strong electrolytes as the solution becomes very dilute?",
+      "hi": "निम्नलिखित प्रबल विद्युत-अपघट्यों में से किसके लिए अति तनु विलयन में वैन्ट हॉफ कारक (i) का मान 4 तक पहुँच जाता है?"
+    },
+    "options": {
+      "en": [
+        "KCl",
+        "NaCl",
+        "MgSO₄",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पोटैशियम क्लोराइड (KCl)",
+        "सोडियम क्लोराइड (NaCl)",
+        "मैग्नीशियम सल्फेट (MgSO₄)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At infinite dilution, strong electrolytes dissociate completely into ions: KCl → K⁺ + Cl⁻ (i = 2), NaCl → Na⁺ + Cl⁻ (i = 2), and MgSO₄ → Mg²⁺ + SO₄²⁻ (i = 2). Since NONE of them gives 4 ions (i = 4), 'None of the above' is correct.",
+      "hi": "अति तनु विलयन में KCl (2 आयन), NaCl (2 आयन) और MgSO₄ (2 आयन)—तीनों के लिए वैन्ट हॉफ कारक (i) का मान 2 होता है, 4 नहीं। अतः 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "Electrolytes whose van't Hoff factor approaches 4 are AB₃ or A₃B types like AlCl₃, FeCl₃, or K₃[Fe(CN)₆], none of which is listed.",
+      "hi": "i = 4 वाले विद्युत-अपघट्य AlCl₃ या K₃[Fe(CN)₆] जैसे होते हैं, जो विकल्पों में नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "For complete dissociation of strong electrolytes: NaCl / KCl / MgSO₄ → i = 2; K₂SO₄ / CaCl₂ → i = 3; AlCl₃ / K₃[Fe(CN)₆] → i = 4; Al₂(SO₄)₃ / K₄[Fe(CN)₆] → i = 5.",
+      "hi": "पूर्ण वियोजन पर i के मान: NaCl/MgSO₄ = 2; K₂SO₄ = 3; AlCl₃ = 4; Al₂(SO₄)₃ = 5।"
+    },
+    "didYouKnow": {
+      "en": "For solutes that undergo dimerization (like acetic acid in benzene), the van't Hoff factor 'i' becomes less than 1 (approaching 0.5).",
+      "hi": "बेंजीन में एसिटिक अम्ल के द्विलकीकरण (Dimerization) के कारण वैन्ट हॉफ कारक i < 1 (लगभग 0.5) हो जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_92",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Organic Chemistry (Isomerism)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following molecules shows metamerism?",
+      "hi": "निम्नलिखित में से कौन-सा अणु मध्यावयवता (Metamerism) दर्शाता है?"
+    },
+    "options": {
+      "en": [
+        "C₄H₁₀O",
+        "C₅H₁₂",
+        "C₃H₈O",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "C₄H₁₀O",
+        "C₅H₁₂",
+        "C₃H₈O",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Metamerism arises from unequal distribution of carbon atoms on either side of a polyvalent functional group (like –O–, –S–, –NH–, –CO–). C₄H₁₀O forms two metameric ethers: Diethyl ether (CH₃CH₂–O–CH₂CH₃) and Methyl propyl ether (CH₃–O–CH₂CH₂CH₃).",
+      "hi": "मध्यावयवता (Metamerism) द्विसंयोजी क्रियात्मक समूह (जैसे ईथर –O–) के दोनों ओर अलग-अलग एल्किल समूहों के कारण होती है। C₄H₁₀O डाइएथिल ईथर और मिथाइल प्रोपिल ईथर के रूप में मध्यावयवता दर्शाता है।"
+    },
+    "whyWrong": {
+      "en": "C₅H₁₂ is an alkane (only shows chain isomerism); C₃H₈O forms only one ether (CH₃–O–C₂H₅), so it cannot have a metamer.",
+      "hi": "C₅H₁₂ एल्केन है (केवल श्रृंखला समावयवता) और C₃H₈O से केवल एक ही ईथर बनता है, इसलिए ये मध्यावयवता नहीं दर्शाते।"
+    },
+    "keyTakeaway": {
+      "en": "Minimum carbon atoms required for Metamerism: Ethers (4 C, C₄H₁₀O) • Ketones (5 C, C₅H₁₀O) • Secondary Amines (4 C).",
+      "hi": "मध्यावयवता के लिए न्यूनतम कार्बन: ईथर = 4 (C₄H₁₀O) • कीटोन = 5 (C₅H₁₀O)।"
+    },
+    "didYouKnow": {
+      "en": "C₄H₁₀O also shows Functional Isomerism between Alcohols (e.g., Butan-1-ol) and Ethers (e.g., Ethoxyethane).",
+      "hi": "C₄H₁₀O अल्कोहल और ईथर के बीच क्रियात्मक समावयवता (Functional isomerism) भी दर्शाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_93",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Noble Gases)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The structure of the noble gas compound XeF₄ is:",
+      "hi": "उत्कृष्ट गैस यौगिक XeF₄ की संरचना है:"
+    },
+    "options": {
+      "en": [
+        "Square planar",
+        "Distorted octahedral",
+        "Tetrahedral",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वर्गाकार तलीय (Square planar)",
+        "विकृत अष्टफलकीय",
+        "चतुष्फलकीय",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In XeF₄, Xenon has 8 valence electrons: 4 form sigma bonds with F atoms and 4 remain as 2 lone pairs (steric number = 6 → sp³d² hybridization). With 2 lone pairs occupying axial positions, the molecular geometry is Square Planar.",
+      "hi": "XeF₄ में sp³d² संकरण (4 बंध युग्म + 2 एकाकी युग्म) होता है। दोनों एकाकी युग्म अक्षीय स्थिति में रहते हैं, जिससे अणु की आकृति 'वर्गाकार तलीय' (Square planar) होती है।"
+    },
+    "whyWrong": {
+      "en": "Distorted octahedral is the shape of XeF₆ (6 bp + 1 lp), and Tetrahedral is the shape of XeO₄.",
+      "hi": "विकृत अष्टफलकीय XeF₆ की और चतुष्फलकीय XeO₄ की संरचना होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Xenon Compounds Shapes: XeF₂ = Linear • XeF₄ = Square planar • XeF₆ = Distorted octahedral • XeO₃ = Pyramidal • XeOF₄ = Square pyramidal.",
+      "hi": "ज़ेनॉन यौगिकों की संरचना: XeF₂ = रैखिक • XeF₄ = वर्गाकार तलीय • XeF₆ = विकृत अष्टफलकीय • XeO₃ = पिरामिडीय।"
+    },
+    "didYouKnow": {
+      "en": "Neil Bartlett prepared the first-ever noble gas compound, Xe⁺[PtF₆]⁻, in 1962 after noticing that O₂ and Xe have nearly identical first ionisation enthalpies.",
+      "hi": "नील बार्टलेट ने 1962 में पहला उत्कृष्ट गैस यौगिक Xe⁺[PtF₆]⁻ तैयार किया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_94",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Ammonia forms complex [Cu(NH₃)₄]²⁺ with copper ions in alkaline solution but not in acidic solution. The reason is:",
+      "hi": "अमोनिया क्षारीय घोल में कॉपर आयनों के साथ कॉम्प्लेक्स [Cu(NH₃)₄]²⁺ बनाता है लेकिन अम्लीय घोल में नहीं। इसका कारण है:"
+    },
+    "options": {
+      "en": [
+        "In an acidic solution hydration protects Cu²⁺ ions",
+        "In acidic solution protons are coordinated with ammonia molecules forming NH₄⁺ ions",
+        "Copper hydroxide is an amphoteric substance",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अम्लीय घोल में जलयोजन Cu²⁺ आयनों की रक्षा करता है",
+        "अम्लीय घोल में प्रोटॉन अमोनिया अणुओं के साथ समन्वयित होकर NH₄⁺ आयन बनाते हैं",
+        "कॉपर हाइड्रॉक्साइड उभयधर्मी पदार्थ है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In acidic solution, H⁺ ions (protons) readily protonate ammonia molecules (NH₃ + H⁺ → NH₄⁺). Since NH₄⁺ has no lone pair of electrons left on nitrogen, it cannot act as a ligand to coordinate with Cu²⁺.",
+      "hi": "अम्लीय विलयन में H⁺ आयन अमोनिया के एकाकी इलेक्ट्रॉन युग्म से जुड़कर NH₄⁺ आयन बना लेते हैं, जिससे अमोनिया Cu²⁺ के साथ उपसहसंयोजक बंध नहीं बना पाता।"
+    },
+    "whyWrong": {
+      "en": "Hydration of Cu²⁺ happens in both media, and Cu(OH)₂ is basic (not the reason for absence of complex formation in acid).",
+      "hi": "अम्लीय माध्यम में जटिल न बनने का सीधा कारण NH₃ का प्रोटॉनीकरण (NH₄⁺ बनना) है।"
+    },
+    "keyTakeaway": {
+      "en": "NH₃ is a neutral monodentate ligand (has 1 lone pair), whereas NH₄⁺ has ZERO lone pairs and CANNOT act as a ligand.",
+      "hi": "NH₃ एक लिगैंड है, लेकिन NH₄⁺ के पास कोई एकाकी युग्म न होने से वह लिगैंड नहीं बन सकता।"
+    },
+    "didYouKnow": {
+      "en": "The deep royal-blue complex [Cu(NH₃)₄]²⁺ (Schweizer's reagent) is famous for its ability to dissolve cellulose (used in making rayon).",
+      "hi": "गहरे नीले रंग का [Cu(NH₃)₄]²⁺ (श्वेत्ज़र अभिकर्मक) सेलुलोज़ को घोलने में सक्षम होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_95",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds (Double Salts)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Identify the INCORRECT statement about potash alum:",
+      "hi": "पोटाश फिटकरी (Potash alum) के बारे में गलत कथन को पहचानें:"
+    },
+    "options": {
+      "en": [
+        "Its aqueous solution gives test of three types of ions",
+        "Its aqueous solution is acidic in nature",
+        "Its constituent ions lose their identity in aqueous solution",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इसका जलीय घोल तीन प्रकार के आयनों का परीक्षण देता है",
+        "इसका जलीय घोल अम्लीय प्रकृति का होता है",
+        "इसके घटक आयन जलीय घोल में अपनी पहचान खो देते हैं",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statement C is INCORRECT: Potash alum [K₂SO₄·Al₂(SO₄)₃·24H₂O] is a DOUBLE SALT, which dissociates completely in water into K⁺, Al³⁺, and SO₄²⁻ ions—so its constituent ions RETAIN (do not lose) their individual identities. (It is coordination complexes whose complex ions retain identity while individual ligands/metal lose simple ion tests.)",
+      "hi": "कथन C गलत है: पोटाश फिटकरी एक 'द्विक लवण' (Double salt) है जो जल में पूर्णतः वियोजित होकर K⁺, Al³⁺ और SO₄²⁻ आयन देता है—अतः इसके घटक आयन अपनी पहचान नहीं खोते।"
+    },
+    "whyWrong": {
+      "en": "Statement A is true (gives tests for K⁺, Al³⁺, SO₄²⁻), and Statement B is true (aqueous solution is acidic due to hydrolysis of Al³⁺).",
+      "hi": "कथन A और B दोनों सत्य हैं (यह तीन आयनों का परीक्षण देता है और Al³⁺ के जल-अपघटन से अम्लीय होता है)।"
+    },
+    "keyTakeaway": {
+      "en": "Double Salts (Mohr's salt, Potash alum, Carnallite) dissociate completely into simple ions in water; Coordination Compounds (e.g., K₄[Fe(CN)₆]) do NOT.",
+      "hi": "द्विक लवण (फिटकरी, मोहर लवण) जल में सरल आयनों में टूट जाते हैं, जबकि उपसहसंयोजक यौगिक नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Potash alum is used to stop minor bleeding (after shaving) because its Al³⁺ ions coagulate negatively charged blood colloids.",
+      "hi": "फिटकरी के Al³⁺ आयन रक्त के कोलाइडी कणों का स्कंदन करके मामूली रक्तस्राव रोक देते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_96",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds (Metal Carbonyls)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following statements about metal carbonyls, M(CO)₆, is FALSE?",
+      "hi": "धातु कार्बोनिल्स, M(CO)₆ के बारे में निम्नलिखित में से कौन-सा कथन गलत है?"
+    },
+    "options": {
+      "en": [
+        "CO acts as a Lewis base and Lewis acid",
+        "Metal acts as Lewis base and Lewis acid",
+        "pπ–pπ back bonding takes place",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "CO लुईस क्षार और लुईस अम्ल के रूप में कार्य करता है",
+        "धातु लुईस क्षार और लुईस अम्ल के रूप में कार्य करती है",
+        "pπ–pπ बैक बॉन्डिंग होती है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statement C is FALSE: In metal carbonyls, synergic back bonding occurs by donation of electrons from filled d-orbitals of the metal into vacant antibonding π* (pπ) orbitals of CO—this is dπ–pπ (or dπ–π*) back bonding, NOT pπ–pπ back bonding.",
+      "hi": "कथन C गलत है: धातु कार्बोनिल्स में धातु के भरे हुए d-कक्षक से CO के रिक्त π* कक्षक में इलेक्ट्रॉन दान होता है, जिसे dπ–pπ बैक बॉन्डिंग कहते हैं, न कि pπ–pπ।"
+    },
+    "whyWrong": {
+      "en": "Because of synergic bonding (σ-donation from CO → Metal and π-back donation from Metal → CO), both CO and the Metal act as both Lewis acid and Lewis base (A and B are true).",
+      "hi": "सिनर्जिक आबंधन के कारण धातु और CO दोनों लुईस अम्ल व लुईस क्षार दोनों की तरह व्यवहार करते हैं (A और B सत्य हैं)।"
+    },
+    "keyTakeaway": {
+      "en": "Synergic Bonding in Metal Carbonyls: M ← CO (σ bond) + M → CO (dπ–π* back bond); this strengthens the M–C bond and weakens the C≡O bond.",
+      "hi": "सिनर्जिक आबंधन से M–C बंध मजबूत और C≡O बंध थोड़ा कमजोर हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Examples of homoleptic metal carbonyls: Ni(CO)₄ (tetrahedral), Fe(CO)₅ (trigonal bipyramidal), and Cr(CO)₆ (octahedral).",
+      "hi": "प्रमुख धातु कार्बोनिल्स: Ni(CO)₄ (चतुष्फलकीय), Fe(CO)₅ (त्रिकोणीय द्विपिरामिडीय) और Cr(CO)₆ (अष्टफलकीय)।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_97",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds (IUPAC Naming)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "IUPAC name of H₂[PtCl₆] is:",
+      "hi": "H₂[PtCl₆] का IUPAC नाम है:"
+    },
+    "options": {
+      "en": [
+        "Hydrogen hexachloroplatinic (IV) acid",
+        "Dihydrogen hexachloroplatinate (IV)",
+        "Hexachloroplatinic (IV) acid",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "हाइड्रोजन हेक्साक्लोरोप्लाटिनिक (IV) एसिड",
+        "डाइहाइड्रोजन हेक्साक्लोरोप्लेटिनेट (IV)",
+        "हेक्साक्लोरोप्लाटिनिक (IV) एसिड",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "For coordination acids (where H⁺ is the counter cation), the word 'Hydrogen' is omitted and the anionic metal suffix '-ate' is replaced by '-ic acid'. Oxidation state of Pt: 2(+1) + x + 6(−1) = 0 → x = +4. Hence: Hexachloroplatinic (IV) acid.",
+      "hi": "उपसहसंयोजक अम्लों के IUPAC नामकरण में 'हाइड्रोजन' नहीं लिखा जाता और '-ate' के स्थान पर '-ic acid' लगाया जाता है। Pt की ऑक्सीकरण अवस्था +4 है, अतः सही नाम 'हेक्साक्लोरोप्लाटिनिक (IV) एसिड' है।"
+    },
+    "whyWrong": {
+      "en": "Option A redundantly includes both 'Hydrogen' and 'acid'; Option B uses the salt-naming convention instead of the standard coordination acid name.",
+      "hi": "विकल्प A में 'हाइड्रोजन' और 'एसिड' दोनों एक साथ अनावश्यक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "H₂[PtCl₆] = Hexachloroplatinic(IV) acid (also called Chloroplatinic acid); Oxidation state of Pt = +4.",
+      "hi": "H₂[PtCl₆] में प्लैटिनम की ऑक्सीकरण अवस्था +4 होती है।"
+    },
+    "didYouKnow": {
+      "en": "Hexachloroplatinic(IV) acid is formed when metallic Platinum dissolves in Aqua Regia (3 parts conc. HCl + 1 part conc. HNO₃).",
+      "hi": "जब प्लैटिनम धातु अम्लराज (Aqua Regia) में घुलती है, तो यही हेक्साक्लोरोप्लाटिनिक(IV) अम्ल बनता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_98",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds (CFT & Colour)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "A [M(H₂O)₆]²⁺ complex typically absorbs at around 600 nm. On treatment with ammonia, it forms a new complex [M(NH₃)₆]²⁺ which should have absorption at:",
+      "hi": "एक [M(H₂O)₆]²⁺ कॉम्प्लेक्स आमतौर पर लगभग 600 nm पर अवशोषित होता है। अमोनिया के साथ प्रतिक्रिया करने पर, यह एक नया कॉम्प्लेक्स [M(NH₃)₆]²⁺ बनाता है जिसका अवशोषण होना चाहिए:"
+    },
+    "options": {
+      "en": [
+        "800 nm",
+        "580 nm",
+        "620 nm",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "800 nm",
+        "580 nm",
+        "620 nm",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the Spectrochemical Series, NH₃ is a stronger field ligand than H₂O. Replacing H₂O with NH₃ increases the crystal field splitting energy (Δ₀). Since E = hc / λ, higher Δ₀ corresponds to a SHORTER wavelength (< 600 nm), which is 580 nm.",
+      "hi": "स्पेक्ट्रोरासायनिक श्रेणी में NH₃, H₂O की तुलना में प्रबल क्षेत्र लिगैंड है। अतः क्रिस्टल क्षेत्र विपाटन ऊर्जा (Δ₀) बढ़ जाती है और E = hc/λ के अनुसार अवशोषण तरंगदैर्घ्य 600 nm से कम (580 nm) हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "800 nm and 620 nm are longer wavelengths (lower energy), which would only happen if a weaker ligand replaced H₂O.",
+      "hi": "800 nm और 620 nm अधिक तरंगदैर्घ्य (कम ऊर्जा) को दर्शाते हैं, जो गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Stronger Ligand → Larger Δ₀ → Higher Energy absorbed → Shorter Wavelength (λ) absorbed.",
+      "hi": "प्रबल लिगैंड ⇒ अधिक ऊर्जा (Δ₀) ⇒ कम तरंगदैर्घ्य (λ) का अवशोषण।"
+    },
+    "didYouKnow": {
+      "en": "Spectrochemical Series (Weak to Strong): I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < NO₂⁻ < CN⁻ < CO.",
+      "hi": "स्पेक्ट्रोरासायनिक श्रेणी में CO और CN⁻ सबसे प्रबल क्षेत्र लिगैंड हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_99",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds (Optical Isomerism)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which complex is likely to show optical activity?",
+      "hi": "कौन-सा कॉम्प्लेक्स प्रकाशिक सक्रियता (Optical activity) दिखाने की संभावना रखता है?"
+    },
+    "options": {
+      "en": [
+        "cis-[Co(NH₃)₂(en)₂]",
+        "trans-[Co(NH₃)₄Cl₂]⁺",
+        "[Cr(H₂O)₆]³⁺",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "cis-[Co(NH₃)₂(en)₂]",
+        "trans-[Co(NH₃)₄Cl₂]⁺",
+        "[Cr(H₂O)₆]³⁺",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Octahedral complexes of the type cis-[M(AA)₂b₂] (here cis-[Co(NH₃)₂(en)₂]³⁺) are chiral—they lack a plane of symmetry and form non-superimposable mirror images (d- and l-isomers), making them optically active.",
+      "hi": "cis-[Co(NH₃)₂(en)₂] प्रकार के अष्टफलकीय संकुल में सममिति का तल (Plane of symmetry) अनुपस्थित होता है और इसके दर्पण प्रतिबिंब अध्यारोपित नहीं होते, अतः यह प्रकाशिक सक्रिय होता है।"
+    },
+    "whyWrong": {
+      "en": "Both trans-[Co(NH₃)₄Cl₂]⁺ and [Cr(H₂O)₆]³⁺ possess planes of symmetry and are therefore optically inactive.",
+      "hi": "trans-[Co(NH₃)₄Cl₂]⁺ और [Cr(H₂O)₆]³⁺ में सममिति तल मौजूद होने के कारण ये प्रकाशिक अक्रिय होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "In [M(en)₂X₂] complexes: ONLY the cis-isomer is optically active; the trans-isomer is optically inactive (has a plane of symmetry).",
+      "hi": "[M(en)₂X₂] संकुलों में केवल cis-समावयवी प्रकाशिक सक्रिय होता है, trans-समावयवी नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Bidentate chelating ligands like ethylenediamine ('en') and oxalate ('ox') are the most common cause of optical isomerism in octahedral complexes.",
+      "hi": "द्विदंतुर कीलेटिंग लिगैंड (जैसे 'en' और ऑक्सालेट) अष्टफलकीय संकुलों में प्रकाशिक समावयवता के प्रमुख कारण हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_100",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds (Isomerism)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Complex [Cr(NH₃)₄(NO₂)₂]Cl can show:",
+      "hi": "कॉम्प्लेक्स [Cr(NH₃)₄(NO₂)₂]Cl दिखा सकता है:"
+    },
+    "options": {
+      "en": [
+        "Ionisation isomerism",
+        "Linkage isomerism",
+        "Optical isomerism",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आयनीकरण समावयवता",
+        "लिंकेज समावयवता",
+        "प्रकाशिक समावयवता",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "This complex shows BOTH: (1) Ionisation isomerism, by exchanging Cl⁻ and NO₂⁻ to give [Cr(NH₃)₄(NO₂)Cl]NO₂; and (2) Linkage isomerism, because NO₂⁻ is an ambidentate ligand (can bind via N as –NO₂ or via O as –ONO). Hence, 'More than one of the above'.",
+      "hi": "यह संकुल दोनों दर्शाता है: (1) आयनीकरण समावयवता (Cl⁻ और NO₂⁻ के विनिमय से) और (2) लिंकेज समावयवता (क्योंकि NO₂⁻ एक उभयदंतुर लिगैंड है)। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Choosing only Ionisation or only Linkage isomerism misses the second valid structural isomerism.",
+      "hi": "केवल आयनीकरण या केवल लिंकेज चुनना अधूरा है क्योंकि दोनों समावयवताएँ संभव हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Ambidentate Ligands (cause Linkage Isomerism): NO₂⁻ / ONO⁻, SCN⁻ / NCS⁻, CN⁻ / NC⁻.",
+      "hi": "उभयदंतुर लिगैंड (लिंकेज समावयवता): NO₂⁻/ONO⁻, SCN⁻/NCS⁻, CN⁻/NC⁻।"
+    },
+    "didYouKnow": {
+      "en": "This complex [MA₄B₂] also shows Geometrical (cis-trans) isomerism, though neither its cis nor trans form is optically active.",
+      "hi": "[MA₄B₂] प्रकार का यह संकुल ज्यामितीय (cis-trans) समावयवता भी दर्शाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_101",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Metallurgy (Thermite Process)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Thermite is a mixture of:",
+      "hi": "थर्माइट (Thermite) किसका मिश्रण है?"
+    },
+    "options": {
+      "en": [
+        "Fe powder and Al₂O₃",
+        "Al powder and Fe₂O₃",
+        "Zn powder and Cr₂O₃",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Fe पाउडर और Al₂O₃",
+        "Al पाउडर और Fe₂O₃",
+        "Zn पाउडर और Cr₂O₃",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Thermite is a mixture of Aluminium powder (Al) and Iron(III) oxide (Fe₂O₃) in a 1 : 3 ratio by mass. Upon ignition, the highly exothermic reaction Fe₂O₃ + 2Al → 2Fe (molten) + Al₂O₃ + Heat takes place.",
+      "hi": "थर्माइट एल्युमीनियम पाउडर (Al) और फेरिक ऑक्साइड (Fe₂O₃) का मिश्रण है। इस अत्यधिक ऊष्माक्षेपी अभिक्रिया में पिघला हुआ लोहा प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "Option A lists the PRODUCTS (Fe + Al₂O₃) rather than the starting thermite mixture.",
+      "hi": "विकल्प A में अभिक्रिया के उत्पाद (Fe + Al₂O₃) दिए गए हैं, प्रारंभिक मिश्रण नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Thermite Reaction (Fe₂O₃ + 2Al → 2Fe + Al₂O₃) is used to weld cracked railway tracks and heavy machine parts.",
+      "hi": "थर्माइट अभिक्रिया का उपयोग टूटी हुई रेल पटरियों और भारी मशीनों के पुर्जों को जोड़ने (वेल्डिंग) में किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The Goldschmidt aluminothermic process was patented by German chemist Hans Goldschmidt in 1895.",
+      "hi": "थर्माइट (एल्युमिनोथर्मिक) प्रक्रिया का पेटेंट 1895 में जर्मन रसायनज्ञ हांस गोल्डश्मिट ने कराया था।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_102",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Metallurgy (Ores)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is NOT an ore of magnesium?",
+      "hi": "निम्नलिखित में से कौन-सा मैग्नीशियम का अयस्क नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Gypsum",
+        "Magnesite",
+        "Dolomite",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जिप्सम",
+        "मैग्नेसाइट",
+        "डोलोमाइट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Gypsum (CaSO₄·2H₂O) is an ore of CALCIUM (calcium sulphate dihydrate), NOT magnesium.",
+      "hi": "जिप्सम (CaSO₄·2H₂O) कैल्शियम का अयस्क है, मैग्नीशियम का नहीं।"
+    },
+    "whyWrong": {
+      "en": "Magnesite (MgCO₃) and Dolomite (CaCO₃·MgCO₃) are both important ores of Magnesium.",
+      "hi": "मैग्नेसाइट (MgCO₃) और डोलोमाइट (CaCO₃·MgCO₃) दोनों मैग्नीशियम के प्रमुख अयस्क हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Major Ores of Magnesium: Magnesite (MgCO₃), Dolomite (CaCO₃·MgCO₃), Carnallite (KCl·MgCl₂·6H₂O), and Epsomite/Epsom salt (MgSO₄·7H₂O).",
+      "hi": "मैग्नीशियम के प्रमुख अयस्क: मैग्नेसाइट, डोलोमाइट, कार्नेलाइट और एप्सम लवण।"
+    },
+    "didYouKnow": {
+      "en": "Heating Gypsum (CaSO₄·2H₂O) at 373 K (100°C) produces Plaster of Paris (CaSO₄·½H₂O).",
+      "hi": "जिप्सम को 373 K पर गर्म करने पर प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) प्राप्त होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_103",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Metallurgy (Self-Reduction)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following metal(s) is/are commercially extracted by self-reduction method from their corresponding ore?",
+      "hi": "निम्नलिखित में से कौन-सी धातु अपने संगत अयस्क से स्व-अपचयन विधि (Self-reduction) द्वारा व्यावसायिक रूप से निकाली जाती है?"
+    },
+    "options": {
+      "en": [
+        "Cu",
+        "Pb",
+        "Fe",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कॉपर (Cu)",
+        "लेड (Pb)",
+        "आयरन (Fe)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "BOTH Copper (Cu) and Lead (Pb) are commercially extracted by self-reduction (auto-reduction) of their sulphide ores: Cu₂S + 2Cu₂O → 6Cu + SO₂ and PbS + 2PbO → 3Pb + SO₂. Hence, 'More than one of the above' is correct.",
+      "hi": "कॉपर (Cu) और लेड (Pb) दोनों अपने सल्फाइड अयस्कों से स्व-अपचयन (Auto-reduction) विधि द्वारा निकाले जाते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Iron (Fe) is extracted by carbon/CO reduction in a blast furnace (smelting), not self-reduction; selecting only Cu or only Pb is incomplete.",
+      "hi": "आयरन (Fe) का निष्कर्षण वात्या भट्टी में कार्बन/CO अपचयन से होता है, और केवल Cu या Pb चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Self-reduction (Auto-reduction) is used for sulphide ores of less electropositive metals: Cu, Pb, and Hg (no external reducing agent needed).",
+      "hi": "स्व-अपचयन विधि कम विद्युत-धनात्मक धातुओं (Cu, Pb, Hg) के सल्फाइड अयस्कों के लिए प्रयुक्त होती है।"
+    },
+    "didYouKnow": {
+      "en": "During Copper self-reduction, escaping SO₂ gas bubbles leave blister-like marks on the solidifying metal surface, giving it the name 'Blister Copper' (~98% pure).",
+      "hi": "कॉपर के स्व-अपचयन के दौरान निकलने वाली SO₂ गैस के बुलबुलों से सतह पर फफोले बन जाते हैं, जिसे 'फफोलेदार तांबा' (Blister Copper) कहते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_104",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Metallurgy (Blast Furnace)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The smelting of iron in a blast furnace involves the following processes:",
+      "hi": "ब्लास्ट फर्नेस (वात्या भट्टी) में लोहे को गलाने में निम्नलिखित प्रक्रियाएँ शामिल होती हैं:"
+    },
+    "options": {
+      "en": [
+        "Reduction",
+        "Slag formation",
+        "Sublimation",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अपचयन (Reduction)",
+        "धातुमल निर्माण (Slag formation)",
+        "ऊर्ध्वपातन (Sublimation)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Smelting of iron ore (Haematite, Fe₂O₃) in a blast furnace involves BOTH Reduction (Fe₂O₃ reduced to molten iron by CO/C) and Slag formation (limestone CaCO₃ decomposes to CaO, which combines with silica SiO₂ gangue to form molten CaSiO₃ slag). Hence, 'More than one of the above'.",
+      "hi": "वात्या भट्टी में अपचयन (CO/C द्वारा Fe₂O₃ से लोहा बनना) और धातुमल निर्माण (CaO + SiO₂ → CaSiO₃) दोनों प्रक्रियाएँ होती हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Sublimation does not occur in iron smelting, and choosing only A or only B misses the other essential blast-furnace reaction.",
+      "hi": "वात्या भट्टी में ऊर्ध्वपातन नहीं होता, और केवल A या B चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Blast Furnace Charge = Iron ore (Fe₂O₃) + Coke (C, fuel & reducing agent) + Limestone (CaCO₃, flux) → Pig Iron (~4% C) + CaSiO₃ (Slag).",
+      "hi": "वात्या भट्टी में लौह अयस्क + कोक + चूना पत्थर (गालक) डाला जाता है, जिससे कच्चा लोहा (Pig Iron) और कैल्शियम सिलिकेट धातुमल बनता है।"
+    },
+    "didYouKnow": {
+      "en": "Wrought iron (पिटवाँ लोहा) is the purest commercial form of iron, containing less than 0.2% carbon.",
+      "hi": "पिटवाँ लोहा (Wrought iron) लोहे का सबसे शुद्ध व्यावसायिक रूप है जिसमें कार्बन की मात्रा 0.2% से कम होती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_105",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Qualitative Inorganic Analysis",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is sparingly soluble in cold water and fairly soluble in hot water?",
+      "hi": "निम्नलिखित में से कौन-सा ठंडे पानी में अल्प घुलनशील और गर्म पानी में काफी घुलनशील है?"
+    },
+    "options": {
+      "en": [
+        "PbCl₂",
+        "PbSO₄",
+        "Pb(NO₃)₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "लेड क्लोराइड (PbCl₂)",
+        "लेड सल्फेट (PbSO₄)",
+        "लेड नाइट्रेट (Pb(NO₃)₂)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Lead(II) chloride (PbCl₂) is sparingly soluble in cold water (precipitates in Group I cation analysis with dil. HCl) but dissolves readily in hot/boiling water, recrystallizing as white needles on cooling.",
+      "hi": "लेड क्लोराइड (PbCl₂) ठंडे जल में अल्प घुलनशील होता है लेकिन गर्म जल में आसानी से घुल जाता है (और ठंडा करने पर पुनः सफेद क्रिस्टल बनाता है)।"
+    },
+    "whyWrong": {
+      "en": "PbSO₄ is practically insoluble in both cold and hot water, whereas Pb(NO₃)₂ is freely soluble in both cold and hot water.",
+      "hi": "PbSO₄ ठंडे व गर्म दोनों जल में अघुलनशील है, जबकि Pb(NO₃)₂ दोनों में आसानी से घुल जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Group I Cations (Ag⁺, Hg₂²⁺, Pb²⁺) precipitate as chlorides with dil. HCl; ONLY PbCl₂ dissolves in hot water, separating Pb²⁺ from AgCl and Hg₂Cl₂.",
+      "hi": "समूह-I के धनायनों के क्लोराइडों (AgCl, Hg₂Cl₂, PbCl₂) में केवल PbCl₂ गर्म जल में घुलनशील होता है।"
+    },
+    "didYouKnow": {
+      "en": "Adding KI to the hot aqueous solution of PbCl₂ produces sparkling golden-yellow spangles (crystals) of Lead Iodide (PbI₂)—the famous 'Golden Rain' experiment.",
+      "hi": "PbCl₂ के गर्म विलयन में KI मिलाने पर लेड आयोडाइड (PbI₂) के सुनहरे पीले क्रिस्टल बनते हैं, जिसे 'गोल्डन रेन' प्रयोग कहते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_106",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "s-Block Elements (Alkali Metals)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Among the carbonates of alkali metals, which one has the highest thermal stability?",
+      "hi": "क्षार धातुओं के कार्बोनेटों में से किसकी तापीय स्थिरता (Thermal stability) सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Cs₂CO₃",
+        "K₂CO₃",
+        "Na₂CO₃",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सीज़ियम कार्बोनेट (Cs₂CO₃)",
+        "पोटैशियम कार्बोनेट (K₂CO₃)",
+        "सोडियम कार्बोनेट (Na₂CO₃)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Thermal stability of alkali metal carbonates increases down the group as the cation size increases and its polarizing power decreases (larger cations stabilize the large CO₃²⁻ anion better). Hence, Cs₂CO₃ has the highest thermal stability.",
+      "hi": "वर्ग में नीचे जाने पर धनायन का आकार बढ़ने और ध्रुवण क्षमता घटने से क्षार धातु कार्बोनेटों की तापीय स्थिरता बढ़ती है। अतः Cs₂CO₃ की तापीय स्थिरता सर्वाधिक है।"
+    },
+    "whyWrong": {
+      "en": "Na₂CO₃ and K₂CO₃ have smaller cations than Cs⁺ and therefore lower thermal stability than Cs₂CO₃.",
+      "hi": "Na⁺ और K⁺ का आकार Cs⁺ से छोटा होने के कारण उनकी तापीय स्थिरता Cs₂CO₃ से कम होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Thermal Stability Order: Li₂CO₃ < Na₂CO₃ < K₂CO₃ < Rb₂CO₃ < Cs₂CO₃. Only Li₂CO₃ decomposes easily on heating (to Li₂O + CO₂).",
+      "hi": "तापीय स्थिरता क्रम: Li₂CO₃ < Na₂CO₃ < K₂CO₃ < Rb₂CO₃ < Cs₂CO₃।"
+    },
+    "didYouKnow": {
+      "en": "Na₂CO₃, K₂CO₃, Rb₂CO₃, and Cs₂CO₃ are so thermally stable that they melt without decomposing even at red heat.",
+      "hi": "Li₂CO₃ को छोड़कर अन्य सभी क्षार धातु कार्बोनेट इतने स्थिर होते हैं कि लाल-तप्त करने पर भी विघटित नहीं होते।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_107",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "s-Block Elements (Alkali Metals)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Potassium, when heated strongly in oxygen, forms:",
+      "hi": "पोटैशियम को ऑक्सीजन में तीव्रता से गर्म करने पर बनता है:"
+    },
+    "options": {
+      "en": [
+        "K₂O",
+        "KO₂",
+        "K₂O₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "K₂O",
+        "KO₂",
+        "K₂O₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Larger alkali metals (K, Rb, Cs) stabilize the large superoxide ion (O₂⁻) through lattice energy effects. Thus, heating Potassium strongly in excess oxygen yields Potassium Superoxide (KO₂).",
+      "hi": "बड़े आकार की क्षार धातुएँ (K, Rb, Cs) बड़े सुपरऑक्साइड आयन (O₂⁻) को स्थायी बनाती हैं। अतः पोटैशियम को ऑक्सीजन में गर्म करने पर पोटैशियम सुपरऑक्साइड (KO₂) बनता है।"
+    },
+    "whyWrong": {
+      "en": "Normal oxide (M₂O) is the main product for Lithium (Li₂O), and Peroxide (M₂O₂) is the main product for Sodium (Na₂O₂).",
+      "hi": "लिथियम मुख्यतः सामान्य ऑक्साइड (Li₂O) और सोडियम परॉक्साइड (Na₂O₂) बनाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Alkali Metals + Excess O₂: Li → Li₂O (oxide) • Na → Na₂O₂ (peroxide) • K, Rb, Cs → MO₂ (superoxide).",
+      "hi": "क्षार धातु + O₂: Li → Li₂O (ऑक्साइड) • Na → Na₂O₂ (परॉक्साइड) • K/Rb/Cs → MO₂ (सुपरऑक्साइड)।"
+    },
+    "didYouKnow": {
+      "en": "KO₂ is paramagnetic (due to 1 unpaired electron in O₂⁻) and is used in submarine/spacecraft breathing masks because it absorbs CO₂ and releases O₂.",
+      "hi": "KO₂ अनुचुम्बकीय होता है और पनडुब्बियों व अंतरिक्ष यानों में श्वसन मास्क के रूप में प्रयुक्त होता है क्योंकि यह CO₂ सोखकर O₂ छोड़ता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_108",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "s-Block Elements (Redox Properties)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is the most important factor in making lithium metal the strongest reducing agent?",
+      "hi": "लिथियम धातु को सबसे मजबूत अपचायक (Strongest reducing agent) बनाने में निम्नलिखित में से कौन-सा सबसे महत्वपूर्ण कारक है?"
+    },
+    "options": {
+      "en": [
+        "Ionisation enthalpy",
+        "Hydration enthalpy",
+        "Heat of sublimation",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आयनीकरण एन्थैल्पी",
+        "जलयोजन एन्थैल्पी (Hydration enthalpy)",
+        "ऊर्ध्वपातन की ऊष्मा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Even though Lithium has the highest ionisation enthalpy among alkali metals, the tiny Li⁺ ion has an extraordinarily high negative Hydration Enthalpy, which more than compensates for its high IE and gives Li the most negative standard electrode potential (E° = −3.04 V).",
+      "hi": "यद्यपि लिथियम की आयनीकरण एन्थैल्पी क्षार धातुओं में सर्वाधिक है, फिर भी छोटे Li⁺ आयन की अत्यधिक ऋणात्मक जलयोजन एन्थैल्पी (Hydration enthalpy) इसे जलीय विलयन में सबसे प्रबल अपचायक (E° = −3.04 V) बनाती है।"
+    },
+    "whyWrong": {
+      "en": "High ionisation enthalpy and sublimation enthalpy actually oppose oxidation; only the massive exothermic hydration enthalpy drives the process forward.",
+      "hi": "उच्च आयनीकरण और ऊर्ध्वपातन एन्थैल्पी ऑक्सीकरण का विरोध करती हैं; केवल उच्च जलयोजन एन्थैल्पी इसे प्रबल अपचायक बनाती है।"
+    },
+    "keyTakeaway": {
+      "en": "Strongest reducing agent in aqueous solution = Lithium (Li, E° = −3.04 V) due to highest Hydration Enthalpy; in gaseous phase = Caesium (Cs) due to lowest IE.",
+      "hi": "जलीय विलयन में प्रबलतम अपचायक = लिथियम (उच्च जलयोजन एन्थैल्पी); गैसीय अवस्था में = सीज़ियम (न्यूनतम IE)।"
+    },
+    "didYouKnow": {
+      "en": "Lithium is the lightest metal in the periodic table (density = 0.53 g/cm³) and can easily float on water and kerosene.",
+      "hi": "लिथियम आवर्त सारणी की सबसे हल्की धातु है (घनत्व 0.53 g/cm³)।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_109",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "s-Block Elements (Alkaline Earth Metals)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following alkaline earth metal hydroxides is the least soluble in water?",
+      "hi": "निम्नलिखित में से कौन-सा क्षारीय मृदा धातु हाइड्रॉक्साइड पानी में सबसे कम घुलनशील है?"
+    },
+    "options": {
+      "en": [
+        "Be(OH)₂",
+        "Mg(OH)₂",
+        "Ca(OH)₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Be(OH)₂",
+        "Mg(OH)₂",
+        "Ca(OH)₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "For alkaline earth metal hydroxides (small OH⁻ anion), lattice energy decreases faster than hydration energy down the group. Therefore, solubility INCREASES down the group: Be(OH)₂ < Mg(OH)₂ < Ca(OH)₂ < Sr(OH)₂ < Ba(OH)₂. Thus, Be(OH)₂ is the least soluble.",
+      "hi": "क्षारीय मृदा धातु हाइड्रॉक्साइडों की जल में विलेयता वर्ग में नीचे जाने पर बढ़ती है: Be(OH)₂ < Mg(OH)₂ < Ca(OH)₂ < Sr(OH)₂ < Ba(OH)₂। अतः Be(OH)₂ सबसे कम घुलनशील है।"
+    },
+    "whyWrong": {
+      "en": "Mg(OH)₂ and Ca(OH)₂ are more soluble than Be(OH)₂.",
+      "hi": "Mg(OH)₂ और Ca(OH)₂, Be(OH)₂ की तुलना में अधिक घुलनशील हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Group 2 Solubility Trends: Hydroxides & Fluorides INCREASE down the group; Sulphates & Carbonates DECREASE down the group.",
+      "hi": "वर्ग-2 विलेयता: हाइड्रॉक्साइड ऊपर से नीचे बढ़ते हैं, जबकि सल्फेट और कार्बोनेट ऊपर से नीचे घटते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Be(OH)₂ is amphoteric in nature (dissolves in both acids and alkalis), whereas all other Group 2 hydroxides are basic.",
+      "hi": "Be(OH)₂ उभयधर्मी (Amphoteric) होता है, जबकि वर्ग-2 के अन्य सभी हाइड्रॉक्साइड क्षारीय होते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_110",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "s-Block Elements (Magnesium)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "A metal is burnt in air and the ash on moistening smells of NH₃. The metal is:",
+      "hi": "एक धातु को हवा में जलाया जाता है और राख को गीला करने पर NH₃ की गंध आती है। धातु है:"
+    },
+    "options": {
+      "en": [
+        "Na",
+        "Mg",
+        "Fe",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सोडियम (Na)",
+        "मैग्नीशियम (Mg)",
+        "आयरन (Fe)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "When Magnesium (Mg) is burnt in air, it reacts with both O₂ and N₂ to form MgO and Magnesium Nitride (Mg₃N₂). On moistening with water, Mg₃N₂ hydrolyzes to liberate pungent Ammonia (NH₃) gas: Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃↑.",
+      "hi": "मैग्नीशियम (Mg) को हवा में जलाने पर MgO के साथ मैग्नीशियम नाइट्राइड (Mg₃N₂) बनता है। पानी डालने पर Mg₃N₂ जल-अपघटित होकर अमोनिया (NH₃) गैस छोड़ता है।"
+    },
+    "whyWrong": {
+      "en": "Sodium (Na) and Iron (Fe) do not directly form nitrides when burnt in air.",
+      "hi": "सोडियम और आयरन हवा में जलने पर सीधे नाइट्राइड नहीं बनाते।"
+    },
+    "keyTakeaway": {
+      "en": "Among alkali metals, ONLY Lithium (Li → Li₃N) reacts directly with N₂ in air (diagonal relationship with Magnesium, Mg → Mg₃N₂).",
+      "hi": "क्षार धातुओं में केवल लिथियम (Li₃N) और क्षारीय मृदा धातुओं में मैग्नीशियम (Mg₃N₂) वायु की नाइट्रोजन से सीधा नाइट्राइड बनाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Magnesium burns with a dazzling brilliant white flame, which is why it is used in fireworks, flares, and incendiary bombs.",
+      "hi": "मैग्नीशियम चमकदार सफेद लौ के साथ जलता है, इसलिए इसका उपयोग आतिशबाजी और फ्लेयर्स में किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_111",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Geochemistry & Rocks",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Examples of igneous and sedimentary rocks are:",
+      "hi": "आग्नेय (Igneous) एवं अवसादी (Sedimentary) चट्टानों के उदाहरण हैं:"
+    },
+    "options": {
+      "en": [
+        "Granite and limestone",
+        "Granite and sandstone",
+        "Granite and clay",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ग्रेनाइट और चूना पत्थर",
+        "ग्रेनाइट और बलुआ पत्थर",
+        "ग्रेनाइट और मिट्टी (Clay)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Granite is a classic intrusive igneous rock, while Limestone (A), Sandstone (B), and Clay/Shale (C) are all sedimentary rocks/deposits. Hence, 'More than one of the above' is correct.",
+      "hi": "ग्रेनाइट एक आग्नेय चट्टान है, जबकि चूना पत्थर (A), बलुआ पत्थर (B) और मिट्टी/शेल (C) सभी अवसादी चट्टानों के उदाहरण हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Selecting only one of A, B, or C ignores the other equally valid igneous–sedimentary pairs.",
+      "hi": "केवल A, B या C चुनना अधूरा है क्योंकि एक से अधिक जोड़े सही हैं।"
+    },
+    "keyTakeaway": {
+      "en": "3 Rock Types: Igneous (Granite, Basalt) • Sedimentary (Limestone, Sandstone, Shale, Coal) • Metamorphic (Marble, Quartzite, Slate, Gneiss).",
+      "hi": "3 चट्टानें: आग्नेय (ग्रेनाइट, बेसाल्ट) • अवसादी (चूना पत्थर, बलुआ पत्थर) • रूपांतरित (संगमरमर, क्वार्टजाइट, स्लेट)।"
+    },
+    "didYouKnow": {
+      "en": "Under high heat and pressure, Limestone metamorphoses into Marble, Sandstone into Quartzite, and Granite into Gneiss.",
+      "hi": "अत्यधिक ताप व दाब से चूना पत्थर संगमरमर में, बलुआ पत्थर क्वार्टजाइट में और ग्रेनाइट नीस (Gneiss) में बदल जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_112",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "s-Block Elements (Thermal Decomposition)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Nitrogen dioxide (NO₂) CANNOT be obtained by heating:",
+      "hi": "नाइट्रोजन डाइऑक्साइड (NO₂) किसे गर्म करके प्राप्त नहीं किया जा सकता?"
+    },
+    "options": {
+      "en": [
+        "KNO₃",
+        "NaNO₃",
+        "LiNO₃",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "KNO₃",
+        "NaNO₃",
+        "LiNO₃",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "On heating, BOTH KNO₃ and NaNO₃ decompose to form metal nitrites and oxygen (2MNO₃ → 2MNO₂ + O₂), without releasing NO₂ gas. Only LiNO₃ (due to diagonal relationship with Mg) decomposes to give NO₂ (4LiNO₃ → 2Li₂O + 4NO₂ + O₂). Hence, 'More than one of the above'.",
+      "hi": "KNO₃ और NaNO₃ दोनों को गर्म करने पर केवल नाइट्राइट (KNO₂/NaNO₂) और O₂ गैस बनती है, NO₂ गैस नहीं निकलती। केवल LiNO₃ गर्म करने पर NO₂ देता है। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Choosing only KNO₃ or only NaNO₃ misses that both behave identically on heating.",
+      "hi": "केवल KNO₃ या केवल NaNO₃ चुनना अधूरा है क्योंकि दोनों NO₂ नहीं देते।"
+    },
+    "keyTakeaway": {
+      "en": "Alkali Nitrates on heating: NaNO₃, KNO₃, RbNO₃, CsNO₃ → Nitrite + O₂ (NO₂ NOT formed); LiNO₃ & all Group 2/heavy metal nitrates (e.g., Pb(NO₃)₂) → Oxide + NO₂ (brown fumes) + O₂.",
+      "hi": "NaNO₃ व KNO₃ गर्म करने पर नाइट्राइट + O₂ देते हैं; LiNO₃ और Pb(NO₃)₂ गर्म करने पर भूरी NO₂ गैस देते हैं।"
+    },
+    "didYouKnow": {
+      "en": "NaNO₃ is naturally found as 'Chile Saltpetre', while KNO₃ is known as 'Indian Saltpetre' (शोरा), used in gunpowder.",
+      "hi": "NaNO₃ को 'चिली साल्टपीटर' और KNO₃ को 'इंडियन साल्टपीटर' (शोरा) कहा जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_113",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Metallurgy (Refining of Metals)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following methods is used for the purification of zirconium?",
+      "hi": "जिरकोनियम (Zirconium) के शुद्धिकरण के लिए निम्नलिखित में से किस विधि का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Van Arkel",
+        "Mond process",
+        "Zone refining",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वैन आर्केल (Van Arkel)",
+        "मोंड प्रक्रिया (Mond process)",
+        "जोन रिफाइनिंग (Zone refining)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Van Arkel method (vapour phase refining) is used to obtain ultra-pure Zirconium (Zr) and Titanium (Ti) by converting impure metal into volatile tetraiodide (ZrI₄) and decomposing it on a hot tungsten filament (~1800 K).",
+      "hi": "वैन आर्केल विधि (वाष्प प्रावस्था परिष्करण) का उपयोग जिरकोनियम (Zr) और टाइटेनियम (Ti) के अति-शुद्धिकरण के लिए किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Mond process is used for Nickel (via volatile Ni(CO)₄), and Zone refining is used for semiconductors like Si, Ge, Ga, B, and In.",
+      "hi": "मोंड प्रक्रिया निकल (Ni) के लिए और जोन रिफाइनिंग अर्धचालकों (Si, Ge, Ga) के लिए प्रयुक्त होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Vapour Phase Refining: Mond Process → Nickel (Ni); Van Arkel Method → Zirconium (Zr) & Titanium (Ti).",
+      "hi": "वाष्प प्रावस्था परिष्करण: मोंड विधि → निकल (Ni); वैन आर्केल विधि → जिरकोनियम (Zr) व टाइटेनियम (Ti)।"
+    },
+    "didYouKnow": {
+      "en": "Van Arkel method effectively removes trace oxygen and nitrogen impurities that otherwise make zirconium brittle.",
+      "hi": "वैन आर्केल विधि जिरकोनियम से ऑक्सीजन और नाइट्रोजन की सूक्ष्म अशुद्धियों को पूरी तरह हटा देती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_114",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Halogens)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following halogens disproportionates in water?",
+      "hi": "निम्नलिखित में से कौन-सा हैलोजन पानी में असमानुपातन (Disproportionation) दर्शाता है?"
+    },
+    "options": {
+      "en": [
+        "F₂",
+        "Cl₂",
+        "I₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "फ्लोरीन (F₂)",
+        "क्लोरीन (Cl₂)",
+        "आयोडीन (I₂)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Chlorine (Cl₂) (and Br₂) disproportionates in water: Cl₂(0) + H₂O → HCl(−1) + HOCl(+1), simultaneously undergoing both reduction and oxidation.",
+      "hi": "क्लोरीन (Cl₂) जल में असमानुपातन अभिक्रिया दर्शाता है: Cl₂(0) + H₂O → HCl(−1) + HOCl(+1), जहाँ यह एक साथ ऑक्सीकृत और अपचयित होता है।"
+    },
+    "whyWrong": {
+      "en": "Fluorine (F₂) NEVER disproportionates because it is the most electronegative element (cannot show positive oxidation state)—it oxidizes water to O₂. I₂'s reaction with water is non-spontaneous.",
+      "hi": "फ्लोरीन (F₂) कभी असमानुपातन नहीं दर्शाता (यह जल को O₂ में ऑक्सीकृत कर देता है), और आयोडीन (I₂) की जल से अभिक्रिया स्वतः नहीं होती।"
+    },
+    "keyTakeaway": {
+      "en": "F₂ oxidizes H₂O → O₂; Cl₂ & Br₂ disproportionate in H₂O → HX + HOX; I₂ does not react spontaneously with H₂O.",
+      "hi": "F₂ जल से O₂ मुक्त करता है; Cl₂ व Br₂ जल में असमानुपातन दर्शाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The hypochlorous acid (HOCl) formed when Cl₂ dissolves in water is what gives chlorine its powerful bleaching and water-disinfecting action.",
+      "hi": "जल में क्लोरीन घुलने से बनने वाला हाइपोक्लोरस अम्ल (HOCl) ही इसके विरंजन और जल-शुद्धिकरण गुण का कारण है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_115",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Acids of Halogens)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "In which of the following cases is the order of acidic strength NOT correct?",
+      "hi": "निम्नलिखित में से किस स्थिति में अम्लीय शक्ति का क्रम सही नहीं है?"
+    },
+    "options": {
+      "en": [
+        "HI > HBr > HCl",
+        "HIO₄ > HBrO₄ > HClO₄",
+        "HClO₄ > HClO₃ > HClO₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "HI > HBr > HCl",
+        "HIO₄ > HBrO₄ > HClO₄",
+        "HClO₄ > HClO₃ > HClO₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Order B is INCORRECT: For oxoacids with the same oxidation state (+7), acidic strength increases with the electronegativity of the central halogen atom. Therefore, the correct order is HClO₄ > HBrO₄ > HIO₄ (NOT HIO₄ > HBrO₄ > HClO₄).",
+      "hi": "क्रम B गलत है: समान ऑक्सीकरण अवस्था (+7) वाले ऑक्सीअम्लों में केंद्रीय परमाणु की विद्युतऋणात्मकता बढ़ने पर अम्लीय शक्ति बढ़ती है। अतः सही क्रम HClO₄ > HBrO₄ > HIO₄ है।"
+    },
+    "whyWrong": {
+      "en": "Order A (HI > HBr > HCl, due to weaker H–I bond dissociation energy) and Order C (HClO₄ > HClO₃ > HClO₂, due to higher oxidation state of Cl) are both completely correct.",
+      "hi": "क्रम A (कम बंध ऊर्जा के कारण HI सबसे प्रबल) और क्रम C (उच्च ऑक्सीकरण अवस्था के कारण HClO₄ सबसे प्रबल) दोनों बिल्कुल सही हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Perchloric acid (HClO₄) is the strongest known mineral oxoacid of halogens.",
+      "hi": "परक्लोरिक अम्ल (HClO₄) हैलोजनों का सबसे प्रबल ऑक्सीअम्ल है।"
+    },
+    "didYouKnow": {
+      "en": "In hydrohalic acids (HX), bond strength dominates: HF < HCl < HBr < HI (HF is a weak acid in water due to strong H–F bond and H-bonding).",
+      "hi": "हाइड्रोहैलिक अम्लों में अम्लीय शक्ति का क्रम HF < HCl < HBr < HI होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_116",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Hydrogen & Hydrogen Peroxide",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The dipole moment of H₂O₂ is more than that of H₂O, yet H₂O₂ is not a good solvent because:",
+      "hi": "H₂O₂ का द्विध्रुव आघूर्ण H₂O से अधिक है, लेकिन H₂O₂ एक अच्छा विलायक नहीं है क्योंकि:"
+    },
+    "options": {
+      "en": [
+        "It has a very high dielectric constant",
+        "It dissociates easily and acts as an oxidising agent",
+        "It acts as a reducing agent",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इसका परावैद्युत नियतांक बहुत अधिक है",
+        "यह आसानी से विघटित हो जाता है और ऑक्सीकरण एजेंट के रूप में कार्य करता है",
+        "यह अपचायक के रूप में कार्य करता है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Although H₂O₂ has a higher dipole moment (2.1 D) than water (1.84 D), it is thermally unstable, decomposes easily (2H₂O₂ → 2H₂O + O₂), and acts as a strong oxidising agent that chemically reacts with solutes rather than merely dissolving them.",
+      "hi": "यद्यपि H₂O₂ का द्विध्रुव आघूर्ण (2.1 D) जल (1.84 D) से अधिक है, लेकिन यह अस्थायी होता है, आसानी से विघटित हो जाता है और प्रबल ऑक्सीकारक के रूप में विलेय से अभिक्रिया कर लेता है।"
+    },
+    "whyWrong": {
+      "en": "A high dielectric constant actually helps a liquid be a GOOD solvent (like water), not a bad one.",
+      "hi": "उच्च परावैद्युत नियतांक किसी द्रव को अच्छा विलायक बनाता है, खराब नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "H₂O₂ has a non-planar 'Open Book' structure; Oxygen is in −1 oxidation state (acts as both oxidising and reducing agent).",
+      "hi": "H₂O₂ की संरचना 'खुली किताब' (Open book) जैसी होती है और इसमें ऑक्सीजन की ऑक्सीकरण अवस्था −1 होती है।"
+    },
+    "didYouKnow": {
+      "en": "H₂O₂ is always stored in wax-lined glass or dark plastic bottles because light and rough alkali glass surfaces catalyze its decomposition.",
+      "hi": "प्रकाश और काँच की खुरदरी सतह H₂O₂ के विघटन को उत्प्रेरित करती है, इसलिए इसे मोम-लेपित या गहरे रंग की बोतलों में रखा जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_117",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Bonding (VSEPR Theory)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following xenon compounds has the same number of lone pairs (on the central atom) as in I₃⁻?",
+      "hi": "निम्नलिखित में से किस ज़ेनॉन यौगिक में केंद्रीय परमाणु पर I₃⁻ के समान एकाकी युग्मों (Lone pairs) की संख्या है?"
+    },
+    "options": {
+      "en": [
+        "XeO₄",
+        "XeF₄",
+        "XeF₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "XeO₄",
+        "XeF₄",
+        "XeF₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In I₃⁻, the central iodine atom has 7 + 1 = 8 valence electrons: 2 form bonds with terminal I atoms and 6 remain as 3 LONE PAIRS (sp³d, linear). Similarly, in XeF₂, Xenon has 8 valence electrons: 2 form bonds with F atoms and 6 remain as 3 LONE PAIRS (sp³d, linear).",
+      "hi": "I₃⁻ के केंद्रीय आयोडीन परमाणु पर 3 एकाकी युग्म (sp³d, रैखिक) होते हैं। ठीक इसी प्रकार XeF₂ में भी केंद्रीय Xe परमाणु पर 3 एकाकी युग्म (sp³d, रैखिक) होते हैं।"
+    },
+    "whyWrong": {
+      "en": "XeO₄ has 0 lone pairs on Xe (tetrahedral), and XeF₄ has 2 lone pairs on Xe (square planar).",
+      "hi": "XeO₄ में 0 एकाकी युग्म और XeF₄ में 2 एकाकी युग्म होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Isoelectronic & Isostructural pair: I₃⁻ and XeF₂ (both have sp³d hybridization, 2 bond pairs, 3 lone pairs, and Linear geometry).",
+      "hi": "I₃⁻ और XeF₂ दोनों में sp³d संकरण, 3 एकाकी युग्म और रैखिक (Linear) आकृति होती है।"
+    },
+    "didYouKnow": {
+      "en": "In trigonal bipyramidal (sp³d) geometry, lone pairs always occupy the equatorial positions first to minimize 90° repulsions.",
+      "hi": "sp³d संकरण में एकाकी युग्म न्यूनतम प्रतिकर्षण के लिए सदैव विषुवतीय (Equatorial) स्थितियों पर रहते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_118",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Boron & Borax)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Find the INCORRECT statement about borax:",
+      "hi": "बोरेक्स (Borax) के बारे में गलत कथन ढूँढ़ें:"
+    },
+    "options": {
+      "en": [
+        "It is a useful primary standard for titrating acids",
+        "One mole of borax contains 4 B–O–B bonds",
+        "Aqueous solution of borax can be used as buffer",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "यह अम्ल अनुमापन के लिए एक उपयोगी प्राथमिक मानक है",
+        "बोरेक्स के एक मोल में 4 B–O–B बंध होते हैं",
+        "बोरेक्स के जलीय घोल को बफर के रूप में उपयोग किया जा सकता है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Statement B is INCORRECT: Borax has the tetranuclear formula Na₂[B₄O₅(OH)₄]·8H₂O. Its [B₄O₅(OH)₄]²⁻ anion contains FIVE (5) B–O–B bonds (4 along the outer ring + 1 central bridging B–O–B bond), NOT 4.",
+      "hi": "कथन B गलत है: बोरेक्स Na₂[B₄O₅(OH)₄]·8H₂O की संरचना में 4 नहीं, बल्कि कुल पाँच (5) B–O–B बंध होते हैं।"
+    },
+    "whyWrong": {
+      "en": "Statements A and C are both true: borax is a standard primary standard for acidimetry, and its aqueous solution forms an equimolar mixture of weak boric acid (H₃BO₃) and its salt (NaBO₂), acting as an effective buffer.",
+      "hi": "कथन A और C दोनों सत्य हैं (बोरेक्स प्राथमिक मानक और बफर विलयन दोनों के रूप में कार्य करता है)।"
+    },
+    "keyTakeaway": {
+      "en": "Borax Structure Na₂[B₄O₅(OH)₄]·8H₂O: 5 B–O–B bonds • 4 B–OH bonds • Two sp² borons + Two sp³ borons • 8 water of crystallization.",
+      "hi": "बोरेक्स संरचना: 5 B–O–B बंध • 4 B–OH बंध • दो sp² और दो sp³ बोरॉन परमाणु।"
+    },
+    "didYouKnow": {
+      "en": "On heating borax strongly, it loses water and forms a transparent glassy bead (NaBO₂ + B₂O₃) used in the 'Borax Bead Test' to identify coloured transition metal ions.",
+      "hi": "बोरेक्स को तेज गर्म करने पर पारदर्शी काँच जैसा मनका बनता है, जिसका उपयोग 'बोरेक्स बीड परीक्षण' में संक्रमण धातु आयनों की पहचान के लिए होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_119",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Oxoacids of Phosphorus)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following oxyacids contains both P–H and P–P bond simultaneously?",
+      "hi": "निम्नलिखित में से किस ऑक्सीएसिड में P–H और P–P दोनों बंध एक साथ होते हैं?"
+    },
+    "options": {
+      "en": [
+        "H₄P₂O₅",
+        "H₄P₂O₇",
+        "H₄P₂O₆",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "H₄P₂O₅",
+        "H₄P₂O₇",
+        "H₄P₂O₆",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "None of the given oxyacids has BOTH P–H and P–P bonds together: H₄P₂O₅ (Pyrophosphorous acid) has two P–H bonds and one P–O–P bond (no P–P); H₄P₂O₇ (Pyrophosphoric acid) has a P–O–P bond (no P–H or P–P); H₄P₂O₆ (Hypophosphoric acid) has a P–P bond but NO P–H bond. Hence, 'None of the above'.",
+      "hi": "दिए गए किसी भी अम्ल में P–H और P–P बंध एक साथ नहीं हैं: H₄P₂O₅ में P–H और P–O–P बंध है, H₄P₂O₇ में केवल P–O–P बंध है, और H₄P₂O₆ में P–P बंध है लेकिन P–H बंध नहीं है। अतः 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "Students often confuse H₄P₂O₅ (which has P–H) with H₄P₂O₆ (which has P–P), missing that neither contains both simultaneously.",
+      "hi": "H₄P₂O₅ में P–H है पर P–P नहीं, और H₄P₂O₆ में P–P है पर P–H नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Oxoacids of Phosphorus: H₄P₂O₅ (2 P–H, 1 P–O–P) • H₄P₂O₆ (1 P–P, 0 P–H) • H₄P₂O₇ (1 P–O–P, 0 P–H).",
+      "hi": "फॉस्फोरस के ऑक्सीअम्ल: H₄P₂O₅ (P–H + P–O–P) • H₄P₂O₆ (P–P बंध) • H₄P₂O₇ (P–O–P बंध)।"
+    },
+    "didYouKnow": {
+      "en": "Oxoacids of phosphorus containing P–H bonds (like H₃PO₂ and H₃PO₃) act as strong reducing agents because P–H bonds easily release hydrogen.",
+      "hi": "जिन फॉस्फोरस ऑक्सीअम्लों में P–H बंध होता है (जैसे H₃PO₂, H₃PO₃), वे प्रबल अपचायक (Reducing agent) होते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_120",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Chemical Bonding & Oxoacids",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Calculate x + y + z for H₃PO₃ acid, where x is the number of lone pairs, y is the number of σ-bonds, and z is the number of π-bonds:",
+      "hi": "H₃PO₃ अम्ल के लिए x + y + z की गणना करें, जहाँ x एकाकी युग्मों की संख्या, y σ-बंधों की संख्या और z π-बंधों की संख्या है:"
+    },
+    "options": {
+      "en": [
+        "5",
+        "13",
+        "14",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "5",
+        "13",
+        "14",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In H₃PO₃ (Phosphorous acid), P is bonded to one =O, one –H, and two –OH groups. Lone pairs (x) = 3 oxygen atoms × 2 = 6; σ-bonds (y) = 1(P=O) + 1(P–H) + 2(P–O) + 2(O–H) = 6; π-bonds (z) = 1 (in P=O). Therefore, x + y + z = 6 + 6 + 1 = 13.",
+      "hi": "H₃PO₃ की संरचना में 3 ऑक्सीजन पर कुल 6 एकाकी युग्म (x = 6), 6 सिग्मा बंध (y = 6), और 1 पाई बंध (z = 1) होता है। अतः x + y + z = 6 + 6 + 1 = 13।"
+    },
+    "whyWrong": {
+      "en": "Options A (5) and C (14) result from miscounting lone pairs on oxygen or miscounting O–H σ-bonds.",
+      "hi": "विकल्प A और C ऑक्सीजन के एकाकी युग्मों या O–H सिग्मा बंधों की गलत गिनती के कारण गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "H₃PO₃ is DIBASIC (has only 2 ionisable –OH protons and 1 non-ionisable P–H bond), NOT tribasic.",
+      "hi": "H₃PO₃ एक द्विक्षारीय (Dibasic) अम्ल है क्योंकि इसमें केवल दो –OH समूह होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "On heating, H₃PO₃ undergoes disproportionation to give Orthophosphoric acid (H₃PO₄) and Phosphine (PH₃) gas.",
+      "hi": "H₃PO₃ को गर्म करने पर यह असमानुपातन होकर H₃PO₄ और फॉस्फीन (PH₃) गैस देता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_121",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Halogens)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following properties of halogens increase with increasing atomic number?",
+      "hi": "हैलोजन का निम्नलिखित में से कौन-सा गुण परमाणु क्रमांक बढ़ने के साथ बढ़ता है?"
+    },
+    "options": {
+      "en": [
+        "Ionisation enthalpy",
+        "Ionic radius",
+        "Enthalpy of vapourisation",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आयनीकरण एन्थैल्पी",
+        "आयनिक त्रिज्या",
+        "वाष्पीकरण की एन्थैल्पी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Going down Group 17 (F → Cl → Br → I), BOTH Ionic radius (B, due to addition of new electron shells) and Enthalpy of vapourisation (C, due to stronger van der Waals dispersion forces with increasing molar mass) INCREASE. Hence, 'More than one of the above'.",
+      "hi": "वर्ग-17 में परमाणु क्रमांक बढ़ने पर (F से I तक) आयनिक त्रिज्या (B) और वाष्पीकरण की एन्थैल्पी (C, वैन डेर वाल्स बल बढ़ने से) दोनों बढ़ते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Ionisation enthalpy (A) DECREASES down the group as atomic size increases; choosing only B or only C is incomplete.",
+      "hi": "आयनीकरण एन्थैल्पी ऊपर से नीचे घटती है, और केवल B या C चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Down Group 17: Atomic/Ionic radius, Boiling point, Melting point, and ΔH_vap INCREASE; Ionisation enthalpy and Electronegativity DECREASE.",
+      "hi": "हैलोजन वर्ग में नीचे जाने पर त्रिज्या, क्वथनांक और वाष्पीकरण एन्थैल्पी बढ़ती है, जबकि IE और विद्युतऋणात्मकता घटती है।"
+    },
+    "didYouKnow": {
+      "en": "Due to increasing van der Waals forces down the group, F₂ and Cl₂ are gases, Br₂ is a liquid, and I₂ is a solid at room temperature.",
+      "hi": "बढ़ते वैन डेर वाल्स बलों के कारण कमरे के ताप पर F₂ व Cl₂ गैस, Br₂ द्रव और I₂ ठोस अवस्था में होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_122",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Noble Gases)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following noble gases does NOT form clathrates?",
+      "hi": "निम्नलिखित में से कौन-सी उत्कृष्ट गैस क्लैथ्रेट (Clathrate) नहीं बनाती है?"
+    },
+    "options": {
+      "en": [
+        "Kr",
+        "Ne",
+        "Xe",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "क्रिप्टॉन (Kr)",
+        "नियॉन (Ne)",
+        "ज़ेनॉन (Xe)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Helium (He) and Neon (Ne) do NOT form clathrate (cage) compounds because their atomic sizes are too small—they easily escape through the cavities of the host crystal lattice (like quinol or ice).",
+      "hi": "हीलियम (He) और नियॉन (Ne) क्लैथ्रेट (पिंजरा यौगिक) नहीं बनाते क्योंकि उनका परमाणु आकार इतना छोटा होता है कि वे मेजबान क्रिस्टल जालक की रिक्तियों से बाहर निकल जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "Larger noble gases—Argon (Ar), Krypton (Kr), and Xenon (Xe)—fit snugly inside host cavities and readily form clathrates.",
+      "hi": "आर्गन, क्रिप्टॉन (Kr) और ज़ेनॉन (Xe) का आकार उपयुक्त होने के कारण वे क्लैथ्रेट बनाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Clathrate formation in Noble Gases: He & Ne = NO; Ar, Kr, Xe = YES (trapped via weak van der Waals forces, no chemical bond).",
+      "hi": "He और Ne क्लैथ्रेट नहीं बनाते; Ar, Kr और Xe क्लैथ्रेट बनाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Clathrates are also called 'cage compounds' and are used to safely store radioactive isotopes of Krypton and Xenon.",
+      "hi": "क्लैथ्रेट को 'पिंजरा यौगिक' (Cage compounds) भी कहा जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_123",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block Elements (Group 15 Hydrides)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following does NOT have the tendency to act as a ligand during complex formation?",
+      "hi": "निम्नलिखित में से किसमें संकुल निर्माण के दौरान लिगैंड के रूप में कार्य करने की प्रवृत्ति नहीं होती है?"
+    },
+    "options": {
+      "en": [
+        "BiH₃",
+        "PH₃",
+        "AsH₃",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "BiH₃",
+        "PH₃",
+        "AsH₃",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Basicity and lone-pair donating ability of Group 15 hydrides decrease sharply down the group (NH₃ > PH₃ > AsH₃ > SbH₃ > BiH₃). In BiH₃ (Bismuthine), the lone pair resides in a very diffuse, inert 6s orbital and BiH₃ is thermally unstable, so it has virtually no tendency to act as a ligand.",
+      "hi": "वर्ग-15 के हाइड्राइडों में ऊपर से नीचे जाने पर एकाकी युग्म दान करने की क्षमता तेजी से घटती है। BiH₃ में एकाकी युग्म अत्यंत विस्तृत 6s कक्षक में होता है (अक्रिय युग्म प्रभाव), इसलिए यह लिगैंड के रूप में कार्य नहीं करता।"
+    },
+    "whyWrong": {
+      "en": "PH₃ (phosphine) and AsH₃ (arsine) both possess lone pairs and vacant d-orbitals, allowing them to act as π-acceptor ligands in transition metal complexes.",
+      "hi": "PH₃ और AsH₃ दोनों संक्रमण धातु संकुलों में लिगैंड के रूप में कार्य करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Group 15 Hydrides Basicity & Ligand Strength: NH₃ > PH₃ > AsH₃ > SbH₃ > BiH₃; Reducing character is the exact opposite (BiH₃ is the strongest reducing agent).",
+      "hi": "क्षारीयता क्रम: NH₃ > PH₃ > AsH₃ > SbH₃ > BiH₃; अपचायक क्षमता का क्रम ठीक उल्टा होता है।"
+    },
+    "didYouKnow": {
+      "en": "BiH₃ is so unstable that it decomposes into metallic Bismuth and H₂ gas even at room temperature.",
+      "hi": "BiH₃ इतना अस्थायी है कि कमरे के तापमान पर भी विघटित हो जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_124",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Redox Reactions",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following acts as an oxidising as well as a reducing agent?",
+      "hi": "निम्नलिखित में से कौन ऑक्सीकारक के साथ-साथ अपचायक के रूप में भी कार्य करता है?"
+    },
+    "options": {
+      "en": [
+        "HNO₂",
+        "H₂O₂",
+        "H₂S",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "HNO₂",
+        "H₂O₂",
+        "H₂S",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "A compound acts as both oxidising and reducing agent when its central atom is in an INTERMEDIATE oxidation state. In HNO₂, N is in +3 (range: −3 to +5), and in H₂O₂, O is in −1 (range: −2 to 0). Thus, BOTH A and B act as both oxidising and reducing agents. Hence, 'More than one of the above'.",
+      "hi": "HNO₂ में नाइट्रोजन (+3) और H₂O₂ में ऑक्सीजन (−1) दोनों मध्यवर्ती ऑक्सीकरण अवस्था में हैं। अतः HNO₂ और H₂O₂ दोनों ऑक्सीकारक व अपचायक दोनों की तरह कार्य करते हैं। इसलिए 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "In H₂S, sulphur is in its lowest oxidation state (−2), so it can ONLY act as a reducing agent; choosing only A or only B is incomplete.",
+      "hi": "H₂S में सल्फर अपनी न्यूनतम अवस्था (−2) में है, इसलिए यह केवल अपचायक है।"
+    },
+    "keyTakeaway": {
+      "en": "Dual Redox Agents (Intermediate OS): HNO₂ (+3), H₂O₂ (−1), SO₂ (+4), O₃. Only Oxidising (Max OS): HNO₃ (+5), KMnO₄ (+7). Only Reducing (Min OS): H₂S (−2), NH₃ (−3).",
+      "hi": "ऑक्सीकारक व अपचायक दोनों: HNO₂, H₂O₂, SO₂; केवल अपचायक: H₂S, NH₃; केवल ऑक्सीकारक: HNO₃, KMnO₄।"
+    },
+    "didYouKnow": {
+      "en": "SO₂ is another classic exam favorite that acts as both an oxidising and reducing agent because Sulphur is in the +4 state (between −2 and +6).",
+      "hi": "सल्फर डाइऑक्साइड (SO₂) भी +4 मध्यवर्ती अवस्था के कारण ऑक्सीकारक और अपचायक दोनों का कार्य करता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_125",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Redox & Halogen Chemistry",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Iodine is formed when potassium iodide (KI) reacts with:",
+      "hi": "पोटैशियम आयोडाइड (KI) के साथ प्रतिक्रिया करने पर आयोडीन (I₂) बनता है:"
+    },
+    "options": {
+      "en": [
+        "ZnSO₄",
+        "CuSO₄",
+        "Cl₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ZnSO₄",
+        "CuSO₄",
+        "Cl₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Iodine (I₂) is liberated in BOTH reactions: (B) 2CuSO₄ + 4KI → Cu₂I₂↓ + I₂ + 2K₂SO₄ (Cu²⁺ oxidizes I⁻ to I₂); and (C) 2KI + Cl₂ → 2KCl + I₂ (more reactive Cl₂ displaces I₂). Hence, 'More than one of the above'.",
+      "hi": "KI की CuSO₄ (2CuSO₄ + 4KI → Cu₂I₂ + I₂ + 2K₂SO₄) और Cl₂ (2KI + Cl₂ → 2KCl + I₂)—दोनों से अभिक्रिया करने पर आयोडीन (I₂) मुक्त होती है। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "ZnSO₄ does not oxidize I⁻, and choosing only B or only C ignores the other valid reaction.",
+      "hi": "ZnSO₄ आयोडाइड को ऑक्सीकृत नहीं करता, और केवल B या C चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "CuI₂ is unstable and spontaneously decomposes into white Cu₂I₂ + I₂; this reaction is the basis of iodometric titration of Copper.",
+      "hi": "CuSO₄ + KI अभिक्रिया कॉपर के आयोडोमितीय अनुमापन (Iodometric titration) का आधार है।"
+    },
+    "didYouKnow": {
+      "en": "Halogen displacement order: F₂ > Cl₂ > Br₂ > I₂ (a halogen higher in Group 17 displaces halide ions below it from aqueous solutions).",
+      "hi": "हैलोजन विस्थापन क्रम: F₂ > Cl₂ > Br₂ > I₂।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_126",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "d-Block Elements (Passivity of Iron)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Iron is rendered passive by treatment with:",
+      "hi": "किसके उपचार से आयरन (लोहा) निष्क्रिय (Passive) हो जाता है?"
+    },
+    "options": {
+      "en": [
+        "conc. HNO₃",
+        "dil. H₂SO₄",
+        "HCl",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सांद्र HNO₃",
+        "तनु H₂SO₄",
+        "HCl",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Concentrated Nitric Acid (conc. HNO₃) is a strong oxidising agent that forms an ultra-thin, impervious protective layer of iron oxide (Fe₃O₄) on the surface of iron, preventing further reaction and rendering it passive.",
+      "hi": "सांद्र नाइट्रिक अम्ल (conc. HNO₃) लोहे की सतह पर ऑक्साइड (Fe₃O₄) की एक अत्यंत पतली रक्षी परत बना देता है, जिससे लोहा आगे अभिक्रिया नहीं करता और निष्क्रिय (Passive) हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "Dilute H₂SO₄ and HCl react briskly with iron to form FeSO₄/FeCl₂ and liberate H₂ gas.",
+      "hi": "तनु H₂SO₄ और HCl लोहे से अभिक्रिया करके हाइड्रोजन गैस मुक्त करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Metals rendered passive by conc. HNO₃: Iron (Fe), Aluminium (Al), Chromium (Cr), Nickel (Ni), and Cobalt (Co).",
+      "hi": "सांद्र HNO₃ द्वारा निष्क्रिय होने वाली धातुएँ: Fe, Al, Cr, Ni और Co।"
+    },
+    "didYouKnow": {
+      "en": "Because conc. HNO₃ renders Aluminium passive, concentrated nitric acid is safely transported in Aluminium containers.",
+      "hi": "निष्क्रियता (Passivity) के कारण ही सांद्र HNO₃ का परिवहन एल्युमीनियम के कंटेनरों में किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_127",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Coordination Compounds (Photography)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The solubility of silver bromide in hypo solution is due to the formation of:",
+      "hi": "हाइपो घोल (Hypo solution) में सिल्वर ब्रोमाइड की घुलनशीलता किसके बनने के कारण होती है?"
+    },
+    "options": {
+      "en": [
+        "Ag₂S₂O₃",
+        "[Ag(S₂O₃)]⁻",
+        "[Ag(S₂O₃)₂]³⁻",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Ag₂S₂O₃",
+        "[Ag(S₂O₃)]⁻",
+        "[Ag(S₂O₃)₂]³⁻",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In black-and-white photography fixing, undecomposed Silver Bromide (AgBr) dissolves in Hypo solution (Sodium thiosulphate, Na₂S₂O₃) by forming the soluble dithiosulphatoargentate(I) complex ion: AgBr + 2S₂O₃²⁻ → [Ag(S₂O₃)₂]³⁻ + Br⁻.",
+      "hi": "फोटोग्राफी में अघुलनशील AgBr, हाइपो विलयन (Na₂S₂O₃) में घुलनशील संकुल आयन [Ag(S₂O₃)₂]³⁻ बनाकर घुल जाता है।"
+    },
+    "whyWrong": {
+      "en": "Ag₂S₂O₃ is an unstable white precipitate (not soluble), and [Ag(S₂O₃)]⁻ is not the final stable soluble complex.",
+      "hi": "Ag₂S₂O₃ अघुलनशील अवक्षेप है और अंतिम स्थायी घुलनशील संकुल [Ag(S₂O₃)₂]³⁻ होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Hypo = Sodium Thiosulphate (Na₂S₂O₃·5H₂O); Complex formed with AgBr = Na₃[Ag(S₂O₃)₂].",
+      "hi": "हाइपो = सोडियम थायोसल्फेट (Na₂S₂O₃·5H₂O); AgBr के साथ बना संकुल = [Ag(S₂O₃)₂]³⁻।"
+    },
+    "didYouKnow": {
+      "en": "Hypo is also used as an 'antichlor' in the textile industry to remove excess chlorine after bleaching.",
+      "hi": "वस्त्र उद्योग में विरंजन के बाद अतिरिक्त क्लोरीन हटाने के लिए हाइपो का उपयोग 'एंटीक्लोर' के रूप में किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_128",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "d-Block Elements (Mercury)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Mercury is the only metal which is liquid at 0°C. This is due to its:",
+      "hi": "पारा (Mercury) एकमात्र ऐसी धातु है जो 0°C पर द्रव अवस्था में रहती है। इसका कारण है:"
+    },
+    "options": {
+      "en": [
+        "Very high ionisation enthalpy and weak metallic bond",
+        "Low ionisation energy",
+        "High vapour pressure",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बहुत उच्च आयनीकरण एन्थैल्पी और कमजोर धात्विक बंधन",
+        "कम आयनीकरण ऊर्जा",
+        "उच्च वाष्प दबाव",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mercury (Hg: [Xe] 4f¹⁴ 5d¹⁰ 6s²) has completely filled d- and s-subshells and experiences strong relativistic contraction of its 6s electrons. This leads to very high ionisation enthalpy and extremely weak metallic bonding between Hg atoms, giving it a melting point of −38.8°C.",
+      "hi": "पारा (Hg) में पूर्णतः भरे 5d¹⁰ 6s² कक्षकों और उच्च आयनीकरण एन्थैल्पी के कारण इलेक्ट्रॉन आसानी से साझा नहीं होते, जिससे इसके परमाणुओं के बीच अत्यंत कमजोर धात्विक बंधन बनता है और यह −38.8°C पर ही पिघल जाता है।"
+    },
+    "whyWrong": {
+      "en": "Mercury has a VERY HIGH (not low) ionisation energy, and vapour pressure is a consequence of weak bonding, not the root cause.",
+      "hi": "पारे की आयनीकरण ऊर्जा कम नहीं बल्कि बहुत उच्च होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Group 12 elements (Zn, Cd, Hg) have no unpaired d-electrons (d¹⁰ configuration), so they are NOT true transition metals and have low melting points.",
+      "hi": "वर्ग-12 के तत्व (Zn, Cd, Hg) पूर्णतः भरे d¹⁰ विन्यास के कारण वास्तविक संक्रमण धातु नहीं माने जाते।"
+    },
+    "didYouKnow": {
+      "en": "Mercury's freezing point is −38.83°C; its chief ore is Cinnabar (HgS), and alloys of mercury with other metals are called Amalgams (Iron does not form an amalgam).",
+      "hi": "पारे का प्रमुख अयस्क सिनेबार (HgS) है और लोहा पारे के साथ अमलगम नहीं बनाता।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_129",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Qualitative Inorganic Analysis",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Hard",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following metal nitrates produces a gaseous product when it reacts with KCN solution?",
+      "hi": "KCN विलयन के साथ प्रतिक्रिया करने पर निम्नलिखित में से कौन-सा धातु नाइट्रेट गैसीय उत्पाद उत्पन्न करता है?"
+    },
+    "options": {
+      "en": [
+        "Cu(NO₃)₂",
+        "AgNO₃",
+        "Cd(NO₃)₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Cu(NO₃)₂",
+        "AgNO₃",
+        "Cd(NO₃)₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "When Cu(NO₃)₂ reacts with KCN, unstable Cu(CN)₂ is formed first, which immediately decomposes into CuCN and toxic Cyanogen gas (CN)₂↑: 2Cu(CN)₂ → 2CuCN + (CN)₂↑ (with excess KCN, CuCN dissolves to form K₃[Cu(CN)₄]).",
+      "hi": "Cu(NO₃)₂ की KCN से अभिक्रिया में अस्थायी Cu(CN)₂ बनता है, जो तुरंत विघटित होकर CuCN और सायनोजन गैस (CN)₂↑ मुक्त करता है।"
+    },
+    "whyWrong": {
+      "en": "AgNO₃ and Cd(NO₃)₂ simply form stable soluble cyano complexes ([Ag(CN)₂]⁻ and [Cd(CN)₄]²⁻) without liberating any gas.",
+      "hi": "AgNO₃ और Cd(NO₃)₂ केवल स्थायी संकुल ([Ag(CN)₂]⁻, [Cd(CN)₄]²⁻) बनाते हैं, कोई गैस नहीं छोड़ते।"
+    },
+    "keyTakeaway": {
+      "en": "Cu²⁺ + KCN → liberates Cyanogen gas (CN)₂↑ and forms colourless [Cu(CN)₄]³⁻ (Cu in +1 oxidation state).",
+      "hi": "Cu²⁺ + KCN अभिक्रिया में सायनोजन गैस (CN)₂↑ निकलती है और Cu(+1) संकुल बनता है।"
+    },
+    "didYouKnow": {
+      "en": "In qualitative analysis, KCN is used to separate Cu²⁺ and Cd²⁺: passing H₂S through their KCN solution precipitates ONLY yellow CdS, while [Cu(CN)₄]³⁻ remains in solution.",
+      "hi": "गुणात्मक विश्लेषण में Cu²⁺ और Cd²⁺ को अलग करने के लिए KCN + H₂S परीक्षण का उपयोग किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_130",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "p-Block & d-Block Oxides",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following compounds does NOT liberate oxygen gas on warming with conc. H₂SO₄?",
+      "hi": "निम्नलिखित में से कौन-सा यौगिक सांद्र H₂SO₄ के साथ गर्म करने पर ऑक्सीजन गैस मुक्त नहीं करता है?"
+    },
+    "options": {
+      "en": [
+        "SO₃",
+        "PbO₂",
+        "MnO₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "SO₃",
+        "PbO₂",
+        "MnO₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "SO₃ simply dissolves in concentrated H₂SO₄ to form Oleum (Pyrosulphuric acid, H₂S₂O₇) without liberating any O₂ gas.",
+      "hi": "SO₃ सांद्र H₂SO₄ में घुलकर ओलियम (H₂S₂O₇) बनाता है और कोई ऑक्सीजन गैस मुक्त नहीं करता।"
+    },
+    "whyWrong": {
+      "en": "Both PbO₂ and MnO₂ are strong oxidising dioxides that liberate O₂ gas when warmed with conc. H₂SO₄ (2MO₂ + 2H₂SO₄ → 2MSO₄ + 2H₂O + O₂↑).",
+      "hi": "PbO₂ और MnO₂ दोनों सांद्र H₂SO₄ के साथ गर्म करने पर O₂ गैस मुक्त करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Contact Process for H₂SO₄: SO₃ + conc. H₂SO₄ → H₂S₂O₇ (Oleum), which is then diluted with water to get desired H₂SO₄.",
+      "hi": "संपर्क विधि में SO₃ को सांद्र H₂SO₄ में घोलकर ओलियम (H₂S₂O₇) बनाया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "SO₃ is NOT absorbed directly in water during the Contact Process because it forms a dense, hard-to-condense acid mist.",
+      "hi": "संपर्क विधि में SO₃ को सीधे जल में नहीं घोला जाता क्योंकि इससे अम्ल का घना कोहरा (Acid mist) बन जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_131",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Qualitative Inorganic Analysis",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Cobalt salt + KNO₂ + CH₃COOH → yellow precipitate. The yellow precipitate is:",
+      "hi": "कोबाल्ट लवण + KNO₂ + CH₃COOH → पीला अवक्षेप। यह पीला अवक्षेप है:"
+    },
+    "options": {
+      "en": [
+        "Potassium cobaltinitrite",
+        "Potassium cobaltonitrate",
+        "Cobalt nitrate",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पोटैशियम कोबाल्टिनाइट्राइट",
+        "पोटैशियम कोबाल्टोनाइट्रेट",
+        "कोबाल्ट नाइट्रेट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In acetic acid medium, Co²⁺ is oxidized by nitrite (NO₂⁻) to Co³⁺ and precipitates as a characteristic canary-yellow complex salt called Potassium cobaltinitrite, K₃[Co(NO₂)₆] (Fischer's salt).",
+      "hi": "एसिटिक अम्ल माध्यम में कोबाल्ट लवण KNO₂ से अभिक्रिया करके 'पोटैशियम कोबाल्टिनाइट्राइट' K₃[Co(NO₂)₆] (फिशर लवण) का पीला अवक्षेप बनाता है।"
+    },
+    "whyWrong": {
+      "en": "Potassium cobaltonitrate and cobalt nitrate are not formed in this nitrite-based confirmatory test.",
+      "hi": "इस परीक्षण में नाइट्रेट नहीं बल्कि नाइट्राइट संकुल (कोबाल्टिनाइट्राइट) बनता है।"
+    },
+    "keyTakeaway": {
+      "en": "Confirmatory test for Co²⁺ (and K⁺): Yellow precipitate of Potassium hexanitritocobaltate(III), K₃[Co(NO₂)₆] (Fischer's Salt).",
+      "hi": "Co²⁺ का पुष्टिकरण परीक्षण: पोटैशियम कोबाल्टिनाइट्राइट K₃[Co(NO₂)₆] का पीला अवक्षेप।"
+    },
+    "didYouKnow": {
+      "en": "Potassium cobaltinitrite (K₃[Co(NO₂)₆]) is also used as a bright yellow artist's pigment known as 'Aureolin' or 'Cobalt Yellow'.",
+      "hi": "पोटैशियम कोबाल्टिनाइट्राइट का उपयोग चित्रकारी में 'कोबाल्ट येलो' (ऑरियोलिन) वर्णक के रूप में भी किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_132",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Qualitative Inorganic Analysis (Brown Ring Test)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following salts will NOT give a positive brown ring test?",
+      "hi": "निम्नलिखित में से कौन-सा लवण सकारात्मक ब्राउन रिंग परीक्षण (Brown ring test) नहीं देगा?"
+    },
+    "options": {
+      "en": [
+        "Cu(NO₃)₂",
+        "Pb(NO₃)₂",
+        "Zn(NO₃)₂",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Cu(NO₃)₂",
+        "Pb(NO₃)₂",
+        "Zn(NO₃)₂",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the Brown Ring Test for nitrate (NO₃⁻), freshly prepared FeSO₄ and conc. H₂SO₄ are added. With Pb(NO₃)₂, Pb²⁺ immediately reacts with SO₄²⁻ to form a dense white precipitate of insoluble Lead Sulphate (PbSO₄), interfering with and preventing a clear brown ring.",
+      "hi": "ब्राउन रिंग परीक्षण में FeSO₄ और सांद्र H₂SO₄ का उपयोग होता है। Pb(NO₃)₂ में उपस्थित Pb²⁺ आयन SO₄²⁻ से जुड़कर अघुलनशील सफेद PbSO₄ का अवक्षेप बना लेते हैं, जिससे यह परीक्षण बाधित हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "CuSO₄ and ZnSO₄ are water-soluble, so Cu(NO₃)₂ and Zn(NO₃)₂ do not form interfering sulphate precipitates.",
+      "hi": "CuSO₄ और ZnSO₄ जल में घुलनशील हैं, इसलिए Cu(NO₃)₂ और Zn(NO₃)₂ में ऐसा अवरोध नहीं होता।"
+    },
+    "keyTakeaway": {
+      "en": "Brown Ring Complex formula: [Fe(H₂O)₅(NO)]²⁺ (Iron is in +1 oxidation state, paramagnetic with 3 unpaired electrons).",
+      "hi": "ब्राउन रिंग संकुल का सूत्र: [Fe(H₂O)₅(NO)]²⁺ (इसमें आयरन की ऑक्सीकरण अवस्था +1 होती है)।"
+    },
+    "didYouKnow": {
+      "en": "Ba(NO₃)₂ also interferes with the brown ring test for the exact same reason—forming insoluble white BaSO₄ precipitate.",
+      "hi": "बेरियम नाइट्रेट Ba(NO₃)₂ भी अघुलनशील BaSO₄ अवक्षेप बनाने के कारण ब्राउन रिंग परीक्षण में बाधा डालता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_133",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Organic Chemistry (Named Reactions)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following reactions is the Wurtz reaction?",
+      "hi": "निम्नलिखित में से कौन-सी प्रतिक्रिया वुर्ट्ज़ प्रतिक्रिया (Wurtz reaction) है?"
+    },
+    "options": {
+      "en": [
+        "C₂H₄ + H₂/Pd → C₂H₆",
+        "2CH₃Br + 2Na/ether → C₂H₆ + 2NaBr",
+        "CH₃Cl + H₂/Zn → CH₄ + HCl",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "C₂H₄ + H₂/Pd → C₂H₆",
+        "2CH₃Br + 2Na/ईथर → C₂H₆ + 2NaBr",
+        "CH₃Cl + H₂/Zn → CH₄ + HCl",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Wurtz reaction couples two molecules of an alkyl halide (R–X) with metallic Sodium (Na) in dry ether to produce a higher symmetrical alkane (R–R): 2CH₃Br + 2Na (dry ether) → CH₃–CH₃ + 2NaBr.",
+      "hi": "वुर्ट्ज़ अभिक्रिया में शुष्क ईथर की उपस्थिति में एल्किल हैलाइड (2CH₃Br) की सोडियम (2Na) से अभिक्रिया कराने पर सममित उच्चतर एल्केन (C₂H₆) प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "Option A is catalytic hydrogenation (Sabatier–Senderens reduction), and Option C is simple reduction of an alkyl halide.",
+      "hi": "विकल्प A उत्प्रेरकीय हाइड्रोजनीकरण है और विकल्प C सामान्य अपचयन अभिक्रिया है।"
+    },
+    "keyTakeaway": {
+      "en": "Wurtz Reaction: 2R–X + 2Na (dry ether) → R–R + 2NaX. Methane (CH₄) CANNOT be prepared by the Wurtz reaction.",
+      "hi": "वुर्ट्ज़ अभिक्रिया से मीथेन (CH₄) नहीं बनाया जा सकता क्योंकि इसमें कम से कम 2 कार्बन वाला एल्केन बनता है।"
+    },
+    "didYouKnow": {
+      "en": "Dry ether is essential in the Wurtz reaction because Sodium reacts violently with moisture/water to form NaOH and H₂ gas.",
+      "hi": "शुष्क ईथर आवश्यक है क्योंकि सोडियम नमी या जल से विस्फोटक अभिक्रिया कर लेता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_134",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "General Organic Chemistry (Inductive Effect)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "In which C–C bond of CH₃CH₂CH₂Br is the inductive effect expected to be the least?",
+      "hi": "CH₃CH₂CH₂Br के किस C–C आबंध में प्रेरणिक प्रभाव (Inductive effect) सबसे कम होने की उम्मीद है?"
+    },
+    "options": {
+      "en": [
+        "C₁–C₂",
+        "C₂–C₃",
+        "C₁–C₃",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "C₁–C₂",
+        "C₂–C₃",
+        "C₁–C₃",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In 1-bromopropane (C₃H₃–C₂H₂–C₁H₂–Br), the electronegative –Br group is attached to C₁. Because the inductive (−I) effect operates through σ-bonds and weakens rapidly with distance, it is weakest (least) at the farthest C–C bond, i.e., C₂–C₃.",
+      "hi": "1-ब्रोमोप्रोपेन (C₃H₃–C₂H₂–C₁H₂–Br) में प्रेरणिक प्रभाव (Inductive effect) दूरी बढ़ने के साथ तेजी से घटता है। चूंकि –Br समूह C₁ से जुड़ा है, इसलिए सबसे दूर स्थित C₂–C₃ बंध पर प्रेरणिक प्रभाव सबसे कम होगा।"
+    },
+    "whyWrong": {
+      "en": "C₁–C₂ is directly adjacent to the –Br atom (strongest inductive effect), and there is no direct C₁–C₃ covalent bond.",
+      "hi": "C₁–C₂ बंध –Br के सबसे निकट है (अधिकतम प्रभाव), और C₁–C₃ के बीच कोई सीधा बंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "Inductive effect is a permanent, distance-dependent σ-bond polarization effect that becomes virtually negligible after 3 carbon atoms.",
+      "hi": "प्रेरणिक प्रभाव एक स्थायी, दूरी-निर्भर प्रभाव है जो 3 कार्बन परमाणुओं के बाद लगभग नगण्य हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "This exact question is from NCERT Class 11 Chemistry (Organic Chemistry – Some Basic Principles and Techniques, Exercise Q.12.11).",
+      "hi": "यह प्रश्न सीधे NCERT कक्षा 11 रसायन विज्ञान के अभ्यास से लिया गया है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_135",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "General Organic Chemistry (Hyperconjugation)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Hyperconjugation is possible in:",
+      "hi": "हाइपरकंजुगेशन (अतिसंयुग्मन) किसमें संभव है?"
+    },
+    "options": {
+      "en": [
+        "Alkanes",
+        "Alkenes",
+        "Ethyl cation",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एल्केन्स (Alkanes)",
+        "एल्कीन्स (Alkenes)",
+        "इथाइल धनायन (Ethyl cation)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Hyperconjugation ('no-bond resonance') requires α-C–H bonds adjacent to an sp²-hybridized carbon (carbocation, free radical, or alkene). BOTH Alkenes (e.g., propene, CH₃–CH=CH₂) and Ethyl cation (CH₃–CH₂⁺, having 3 α-hydrogens) exhibit hyperconjugation. Hence, 'More than one of the above'.",
+      "hi": "हाइपरकंजुगेशन (अतिसंयुग्मन) के लिए sp² कार्बन के बगल में α-हाइड्रोजन होना आवश्यक है। एल्कीन्स (जैसे प्रोपीन) और इथाइल धनायन (CH₃–CH₂⁺) दोनों में यह संभव है। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Alkanes lack an empty p-orbital or π-bond, so they do not show hyperconjugation; choosing only B or only C is incomplete.",
+      "hi": "एल्केन्स में रिक्त p-कक्षक या π-बंध नहीं होता, और केवल B या C चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Hyperconjugation occurs in: Carbocations, Free radicals, and Alkenes containing at least one α-Hydrogen. More α-H → Greater stability.",
+      "hi": "अधिक α-हाइड्रोजन ⇒ अधिक अतिसंयुग्मन संरचनाएँ ⇒ अधिक स्थायित्व।"
+    },
+    "didYouKnow": {
+      "en": "Hyperconjugation is also known as the 'Baker–Nathan Effect' or 'No-bond Resonance'.",
+      "hi": "हाइपरकंजुगेशन को 'बेकर-नाथन प्रभाव' या 'बिना-बंध अनुनाद' (No-bond resonance) भी कहा जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_136",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Organic Chemistry (Bond Counting)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Calculate the number of sigma and pi bonds in 2,8-dimethyl-3,6-decadiene:",
+      "hi": "2,8-डाइमिथाइल-3,6-डेकाडीन में सिग्मा (σ) और पाई (π) बंधों की संख्या की गणना करें:"
+    },
+    "options": {
+      "en": [
+        "33 sigma and 2 pi bonds",
+        "22 sigma and 2 pi bonds",
+        "11 sigma and 2 pi bonds",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "33 सिग्मा और 2 पाई बंध",
+        "22 सिग्मा और 2 पाई बंध",
+        "11 सिग्मा और 2 पाई बंध",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "2,8-dimethyl-3,6-decadiene is an acyclic alkadiene with 10 + 2 = 12 carbons (formula C₁₂H₂₂). Total σ-bonds = (12 − 1) C–C bonds + 22 C–H bonds = 11 + 22 = 33 σ-bonds. Two double bonds ('diene') give 2 π-bonds.",
+      "hi": "2,8-डाइमिथाइल-3,6-डेकाडीन का अणुसूत्र C₁₂H₂₂ है। कुल सिग्मा बंध = 11 (C–C) + 22 (C–H) = 33 सिग्मा बंध, और दो द्वि-बंधों के कारण 2 पाई बंध होते हैं।"
+    },
+    "whyWrong": {
+      "en": "22 is only the number of C–H bonds, and 11 is only the number of C–C bonds.",
+      "hi": "22 केवल C–H बंधों की संख्या है और 11 केवल C–C बंधों की संख्या है।"
+    },
+    "keyTakeaway": {
+      "en": "Quick Formula for any acyclic hydrocarbon CₓHᵧ: Total σ-bonds = (x + y) − 1.",
+      "hi": "किसी भी अचक्रीय हाइड्रोकार्बन CₓHᵧ में कुल सिग्मा बंध = (x + y) − 1 (यहाँ 12 + 22 − 1 = 33)।"
+    },
+    "didYouKnow": {
+      "en": "Every single bond has 1 σ; every double bond has 1 σ + 1 π; every triple bond has 1 σ + 2 π.",
+      "hi": "एकल बंध = 1σ; द्वि-बंध = 1σ + 1π; त्रि-बंध = 1σ + 2π।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_137",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Organic Chemistry (Geometrical Isomerism)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following compounds will show cis-trans isomerism?",
+      "hi": "निम्नलिखित में से कौन-सा यौगिक सिस-ट्रांस समावयवता (cis-trans isomerism) दिखाएगा?"
+    },
+    "options": {
+      "en": [
+        "(CH₃)₂C=CH–C₂H₅",
+        "C₆H₅CH=CH–CH₃",
+        "CH₃CH=CClCH₃",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "(CH₃)₂C=CH–C₂H₅",
+        "C₆H₅CH=CH–CH₃",
+        "CH₃CH=CClCH₃",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "For geometrical (cis-trans) isomerism, each doubly bonded carbon must carry two DIFFERENT groups. Both (B) C₆H₅–CH=CH–CH₃ and (C) CH₃–CH=C(Cl)(CH₃) satisfy this condition. Hence, 'More than one of the above'.",
+      "hi": "सिस-ट्रांस समावयवता के लिए द्वि-बंध से जुड़े प्रत्येक कार्बन पर दो भिन्न समूह होने चाहिए। विकल्प (B) और (C) दोनों इस शर्त को पूरा करते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "In (A) (CH₃)₂C=CH–C₂H₅, one alkene carbon has two identical –CH₃ groups, so it cannot show cis-trans isomerism.",
+      "hi": "विकल्प (A) में एक कार्बन पर दो समान –CH₃ समूह जुड़े होने के कारण यह सिस-ट्रांस समावयवता नहीं दर्शाता।"
+    },
+    "keyTakeaway": {
+      "en": "Condition for Geometrical Isomerism in alkenes (abC=Cde): a ≠ b AND d ≠ e.",
+      "hi": "एल्कीन में ज्यामितीय समावयवता की शर्त: द्वि-बंध के दोनों कार्बनों पर अलग-अलग समूह जुड़े होने चाहिए।"
+    },
+    "didYouKnow": {
+      "en": "When all four groups on an alkene are different, the E–Z (Entgegen–Zusammen) nomenclature system based on CIP priority rules is used instead of cis-trans.",
+      "hi": "जब द्वि-बंध पर चारों समूह अलग हों, तो सिस-ट्रांस के स्थान पर E–Z नामकरण प्रणाली का उपयोग किया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_138",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Aromatic Compounds (Directing Effects)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following groups is/are meta-directing group(s)?",
+      "hi": "निम्नलिखित में से कौन-सा समूह मेटा-निर्देशन समूह (Meta-directing group) है/हैं?"
+    },
+    "options": {
+      "en": [
+        "–OH",
+        "–NO₂",
+        "–CHO",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "–OH",
+        "–NO₂",
+        "–CHO",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "BOTH –NO₂ (nitro) and –CHO (aldehyde) are electron-withdrawing (−R / −M) deactivating groups that reduce electron density at ortho and para positions, directing incoming electrophiles to the META position. Hence, 'More than one of the above'.",
+      "hi": "–NO₂ और –CHO दोनों इलेक्ट्रॉन-आकर्षी (−R) और वलय-निष्क्रियक समूह हैं जो आने वाले इलेक्ट्रॉनस्नेही को मेटा स्थिति पर निर्देशित करते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "–OH is a strongly activating ortho/para-directing group (+R effect); choosing only B or only C is incomplete.",
+      "hi": "–OH एक ऑर्थो/पैरा-निर्देशन समूह है, और केवल B या C चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Meta-directing groups (−M): –NO₂, –CN, –CHO, –COR, –COOH, –COOR, –SO₃H. Ortho/Para-directing: –OH, –NH₂, –OR, –R, and Halogens (–Cl, –Br).",
+      "hi": "मेटा-निर्देशन समूह: –NO₂, –CN, –CHO, –COOH, –SO₃H; ऑर्थो/पैरा-निर्देशन: –OH, –NH₂, –CH₃, हैलोजन।"
+    },
+    "didYouKnow": {
+      "en": "All meta-directing groups are ring-deactivating, whereas halogens are the unique exception that are ring-deactivating yet ortho/para-directing.",
+      "hi": "सभी मेटा-निर्देशन समूह वलय को निष्क्रिय करते हैं, जबकि हैलोजन निष्क्रियक होने के बावजूद ऑर्थो/पैरा-निर्देशन होते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_139",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Haloalkanes & Nucleophiles",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Among the following, which one is/are ambidentate nucleophiles?",
+      "hi": "निम्नलिखित में से कौन-सा/से उभयदंतुर नाभिकस्नेही (Ambidentate nucleophiles) है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Cyanide ion",
+        "Nitrite ion",
+        "Hydroxyl ion",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "साइनाइड आयन (CN⁻)",
+        "नाइट्राइट आयन (NO₂⁻)",
+        "हाइड्रॉक्सिल आयन (OH⁻)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ambidentate nucleophiles possess TWO nucleophilic (donor) sites. BOTH Cyanide ion (CN⁻: can attack via C to form cyanides or via N to form isocyanides) and Nitrite ion (NO₂⁻: can attack via O to form alkyl nitrites or via N to form nitroalkanes) are ambidentate nucleophiles. Hence, 'More than one of the above'.",
+      "hi": "साइनाइड आयन (CN⁻ — C या N से) और नाइट्राइट आयन (NO₂⁻ — O या N से) दोनों में दो दाता परमाणु होते हैं, इसलिए दोनों उभयदंतुर नाभिकस्नेही हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Hydroxyl ion (OH⁻) has only one nucleophilic donor atom (Oxygen).",
+      "hi": "हाइड्रॉक्सिल आयन (OH⁻) में केवल एक ही दाता परमाणु (ऑक्सीजन) होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Haloalkane + KCN → Alkyl cyanide (R–CN); Haloalkane + AgCN → Alkyl isocyanide (R–NC). Similarly, KNO₂ → R–ONO; AgNO₂ → R–NO₂.",
+      "hi": "KCN से साइनाइड (R–CN) और AgCN से आइसोसाइनाइड (R–NC) बनता है।"
+    },
+    "didYouKnow": {
+      "en": "KCN is predominantly ionic (free C⁻ attacks), whereas AgCN is predominantly covalent (only N's lone pair is free to attack).",
+      "hi": "KCN आयनिक होता है (C से आक्रमण) जबकि AgCN सहसंयोजक होता है (N के एकाकी युग्म से आक्रमण)।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_140",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Haloalkanes (SN1 Mechanism)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which one is the most reactive species in an SN1 reaction?",
+      "hi": "SN1 प्रतिक्रिया में सबसे अधिक प्रतिक्रियाशील प्रजाति कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "(CH₃)₃CBr",
+        "CH₃CH₂CHBrCH₃",
+        "(CH₃)₂CHCH₂Br",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "(CH₃)₃CBr",
+        "CH₃CH₂CHBrCH₃",
+        "(CH₃)₂CHCH₂Br",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The rate of an SN1 reaction depends directly on the stability of the intermediate carbocation formed. (CH₃)₃CBr (tert-butyl bromide) is a 3° alkyl halide that forms the highly stable tertiary carbocation (CH₃)₃C⁺ (9 α-H), making it the most reactive.",
+      "hi": "SN1 अभिक्रिया की दर बनने वाले कार्बधनायन के स्थायित्व पर निर्भर करती है। (CH₃)₃CBr एक तृतीयक (3°) एल्किल हैलाइड है जो सबसे स्थायी 3° कार्बधनायन बनाता है, अतः यह सर्वाधिक क्रियाशील है।"
+    },
+    "whyWrong": {
+      "en": "CH₃CH₂CHBrCH₃ is secondary (2°) and (CH₃)₂CHCH₂Br is primary (1°), both less reactive in SN1 than 3°.",
+      "hi": "विकल्प B द्वितीयक (2°) और विकल्प C प्राथमिक (1°) हैलाइड है, जो SN1 में 3° से कम क्रियाशील हैं।"
+    },
+    "keyTakeaway": {
+      "en": "SN1 Reactivity Order: 3° > 2° > 1° > CH₃X (favoured by polar protic solvents). SN2 Order is the exact reverse: CH₃X > 1° > 2° > 3°.",
+      "hi": "SN1 क्रियाशीलता क्रम: 3° > 2° > 1°; SN2 क्रियाशीलता क्रम: 1° > 2° > 3°।"
+    },
+    "didYouKnow": {
+      "en": "An SN1 reaction of an optically active chiral alkyl halide proceeds through a planar carbocation, resulting in racemization.",
+      "hi": "प्रकाशिक सक्रिय एल्किल हैलाइड की SN1 अभिक्रिया समतलीय कार्बधनायन के कारण रेसिमीकरण (Racemization) दर्शाती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_141",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Haloarenes (Directing Effect)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Although chlorine is an electron-withdrawing group, yet it is ortho-, para-directing. The reason is:",
+      "hi": "यद्यपि क्लोरीन एक इलेक्ट्रॉन-आकर्षी समूह है, फिर भी यह ऑर्थो-, पैरा-निर्देशन है। इसका कारण है:"
+    },
+    "options": {
+      "en": [
+        "Inductive effect",
+        "Resonance effect",
+        "Mesomeric effect",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रेरणिक प्रभाव (Inductive effect)",
+        "अनुनाद प्रभाव (Resonance effect)",
+        "मेसोमेरिक प्रभाव (Mesomeric effect)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In chlorobenzene, the −I (inductive) effect destabilizes the ring (making it deactivating), while the lone pairs on chlorine delocalize into the benzene ring via the +R (Resonance effect) / +M (Mesomeric effect), increasing electron density at ortho and para positions. Since Resonance effect and Mesomeric effect refer to the same π-electron delocalization phenomenon, 'More than one of the above' (B and C) is correct.",
+      "hi": "क्लोरोबेंजीन में क्लोरीन का −I प्रभाव वलय को निष्क्रिय करता है, लेकिन इसका +R (अनुनाद प्रभाव) / +M (मेसोमेरिक प्रभाव) ऑर्थो और पैरा स्थितियों पर इलेक्ट्रॉन घनत्व बढ़ाता है। चूंकि अनुनाद और मेसोमेरिक प्रभाव एक ही घटना को दर्शाते हैं, अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "The Inductive effect (−I) explains deactivation (reactivity), NOT the ortho/para orientation.",
+      "hi": "प्रेरणिक प्रभाव (−I) केवल वलय की निष्क्रियता की व्याख्या करता है, ऑर्थो/पैरा निर्देशन की नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "In Haloarenes: Reactivity (Deactivation) is controlled by stronger −I effect; Orientation (o/p-directing) is controlled by +R/+M effect.",
+      "hi": "हैलोएरीन में: क्रियाशीलता −I प्रभाव से और ऑर्थो/पैरा अभिविन्यास +R/+M प्रभाव से नियंत्रित होता है।"
+    },
+    "didYouKnow": {
+      "en": "Because of partial double-bond character in the C–Cl bond due to resonance, chlorobenzene is much less reactive toward nucleophilic substitution than chloroalkanes.",
+      "hi": "अनुनाद के कारण C–Cl बंध में आंशिक द्वि-बंध गुण आ जाता है, जिससे क्लोरोबेंजीन नाभिकस्नेही प्रतिस्थापन के प्रति कम क्रियाशील होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_142",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Alcohols (Physical Properties)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following compounds possesses the highest boiling point?",
+      "hi": "निम्नलिखित में से किस यौगिक का क्वथनांक उच्चतम होता है?"
+    },
+    "options": {
+      "en": [
+        "Methanol",
+        "Ethanol",
+        "Propan-1-ol",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मेथनॉल",
+        "इथेनॉल",
+        "प्रोपेन-1-ऑल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "All three are primary alcohols capable of intermolecular hydrogen bonding, so boiling point increases with increasing molecular mass (stronger van der Waals forces): Methanol (64.7°C) < Ethanol (78.4°C) < Propan-1-ol (97.2°C).",
+      "hi": "तीनों प्राथमिक अल्कोहल में हाइड्रोजन आबंधन होता है, इसलिए अणुभार (और वैन डेर वाल्स बल) बढ़ने के साथ क्वथनांक बढ़ता है: मेथनॉल (64.7°C) < इथेनॉल (78.4°C) < प्रोपेन-1-ऑल (97.2°C)।"
+    },
+    "whyWrong": {
+      "en": "Methanol and Ethanol have lower molecular masses and smaller surface areas than Propan-1-ol.",
+      "hi": "मेथनॉल और इथेनॉल का अणुभार प्रोपेन-1-ऑल से कम होने के कारण उनके क्वथनांक कम हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Boiling Point of Alcohols: Increases with carbon chain length; Decreases with branching (e.g., n-butanol > isobutanol > tert-butanol).",
+      "hi": "अल्कोहल का क्वथनांक कार्बन श्रृंखला बढ़ने पर बढ़ता है और शाखन (Branching) बढ़ने पर घटता है।"
+    },
+    "didYouKnow": {
+      "en": "Alcohols have much higher boiling points than isomeric ethers or alkanes of comparable molar mass due to intermolecular H-bonding.",
+      "hi": "अंतराआणविक हाइड्रोजन आबंधन के कारण अल्कोहल का क्वथनांक समान अणुभार वाले ईथर और एल्केन से काफी अधिक होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_143",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Aromaticity (Hückel's Rule)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following is non-aromatic based on Hückel's rule?",
+      "hi": "हकेल के नियम (Hückel's rule) के आधार पर निम्नलिखित में से कौन-सा नॉन-एरोमैटिक है?"
+    },
+    "options": {
+      "en": [
+        "Naphthalene",
+        "Anthracene",
+        "Phenanthrene",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नेफ़थलीन",
+        "एन्थ्रासीन",
+        "फेनैनथ्रीन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Hückel's rule requires a cyclic, planar, fully conjugated system with (4n + 2) π-electrons. Naphthalene (10 π e⁻, n = 2), Anthracene (14 π e⁻, n = 3), and Phenanthrene (14 π e⁻, n = 3) are ALL AROMATIC. Therefore, none is non-aromatic → 'None of the above'.",
+      "hi": "हकेल के (4n + 2) π इलेक्ट्रॉन नियम के अनुसार नेफ़थलीन (10 π), एन्थ्रासीन (14 π) और फेनैनथ्रीन (14 π)—तीनों एरोमैटिक हैं। अतः कोई भी नॉन-एरोमैटिक नहीं है → 'उपर्युक्त में से कोई नहीं'।"
+    },
+    "whyWrong": {
+      "en": "All three are classic polycyclic aromatic hydrocarbons (PAHs) listed in NCERT Class 11 Chemistry.",
+      "hi": "तीनों प्रसिद्ध पॉलीसाइक्लिक एरोमैटिक हाइड्रोकार्बन हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Hückel's Aromaticity (4n + 2 π e⁻): 2, 6 (Benzene), 10 (Naphthalene), 14 (Anthracene & Phenanthrene). Anti-aromatic = 4n π e⁻ (planar, e.g., cyclobutadiene).",
+      "hi": "एरोमैटिक (4n+2 π): बेंजीन (6), नेफ़थलीन (10), एन्थ्रासीन व फेनैनथ्रीन (14)।"
+    },
+    "didYouKnow": {
+      "en": "Cyclooctatetraene (8 π electrons) avoids anti-aromatic instability by adopting a non-planar 'tub-shaped' conformation, making it non-aromatic.",
+      "hi": "साइक्लोऑक्टाटेट्राएन (8 π इलेक्ट्रॉन) टब-आकार (असमतलीय) संरचना अपनाकर नॉन-एरोमैटिक बन जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_144",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Alcohols & Phenols (Acidity)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Among the following, which one is the correct increasing order of acid strength?",
+      "hi": "निम्नलिखित में से अम्ल शक्ति का सही बढ़ता हुआ क्रम कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Propan-1-ol < 4-methylphenol < phenol",
+        "4-Methylphenol < phenol < propan-1-ol",
+        "Phenol < propan-1-ol < 4-methylphenol",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रोपेन-1-ऑल < 4-मिथाइलफिनॉल < फिनॉल",
+        "4-मिथाइलफिनॉल < फिनॉल < प्रोपेन-1-ऑल",
+        "फिनॉल < प्रोपेन-1-ऑल < 4-मिथाइलफिनॉल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Phenols are much more acidic than aliphatic alcohols (propan-1-ol) because the phenoxide ion is resonance-stabilized. In 4-methylphenol (p-cresol), the electron-donating –CH₃ group (+I/+H) destabilizes the phenoxide ion, making it slightly weaker than unsubstituted phenol. Order: Propan-1-ol < 4-methylphenol < phenol.",
+      "hi": "फिनॉक्साइड आयन के अनुनाद स्थायित्व के कारण फिनॉल, अल्कोहल (प्रोपेन-1-ऑल) से अधिक अम्लीय होते हैं। 4-मिथाइलफिनॉल में इलेक्ट्रॉन-दाता –CH₃ समूह अम्लता को फिनॉल से थोड़ा कम कर देता है। अतः क्रम: प्रोपेन-1-ऑल < 4-मिथाइलफिनॉल < फिनॉल।"
+    },
+    "whyWrong": {
+      "en": "Options B and C wrongly place aliphatic alcohol (propan-1-ol) above phenol.",
+      "hi": "विकल्प B और C में अल्कोहल को फिनॉल से अधिक अम्लीय बताया गया है, जो गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "In Phenols: Electron-withdrawing groups (–NO₂) INCREASE acidity (Picric acid is very strong); Electron-donating groups (–CH₃, –OCH₃) DECREASE acidity.",
+      "hi": "फिनॉल में: इलेक्ट्रॉन-आकर्षी समूह (–NO₂) अम्लता बढ़ाते हैं और इलेक्ट्रॉन-दाता समूह (–CH₃) अम्लता घटाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "This exact question is directly adapted from NCERT Class 12 Chemistry (Chapter: Alcohols, Phenols and Ethers, Intext/Example).",
+      "hi": "यह प्रश्न सीधे NCERT कक्षा 12 रसायन विज्ञान (अल्कोहल, फिनॉल और ईथर) से लिया गया है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_145",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Aldehydes & Ketones",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Aldehydes are easily oxidised to carboxylic acids by mild oxidising reagents:",
+      "hi": "एल्डिहाइड हल्के ऑक्सीकरण अभिकर्मकों द्वारा आसानी से कार्बोक्सिलिक अम्ल में ऑक्सीकृत हो जाते हैं:"
+    },
+    "options": {
+      "en": [
+        "Tollens' reagent",
+        "Fehling's reagent",
+        "Grignard reagent",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "टॉलेंस अभिकर्मक (Tollens' reagent)",
+        "फेहलिंग अभिकर्मक (Fehling's reagent)",
+        "ग्रिग्नार्ड अभिकर्मक (Grignard reagent)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "BOTH Tollens' reagent (ammoniacal silver nitrate, gives silver mirror) and Fehling's reagent (alkaline CuSO₄ + Rochelle salt, gives reddish-brown Cu₂O precipitate) are mild oxidising agents that oxidise aldehydes to carboxylate/carboxylic acids. Hence, 'More than one of the above'.",
+      "hi": "टॉलेंस अभिकर्मक (रजत दर्पण परीक्षण) और फेहलिंग अभिकर्मक (लाल-भूरा Cu₂O अवक्षेप)—दोनों हल्के ऑक्सीकारक हैं जो एल्डिहाइड को कार्बोक्सिलिक अम्ल/लवण में ऑक्सीकृत करते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Grignard reagent (R–MgX) is a nucleophilic organometallic reagent (adds to aldehydes to give secondary alcohols), not an oxidising reagent.",
+      "hi": "ग्रिग्नार्ड अभिकर्मक (R–MgX) एक नाभिकस्नेही अभिकर्मक है, ऑक्सीकारक नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Tollens' test is given by BOTH aliphatic & aromatic aldehydes; Fehling's test is given ONLY by aliphatic aldehydes (aromatic aldehydes like benzaldehyde do NOT respond to Fehling's).",
+      "hi": "टॉलेंस परीक्षण एलिफैटिक व एरोमैटिक दोनों एल्डिहाइड देते हैं, जबकि फेहलिंग परीक्षण केवल एलिफैटिक एल्डिहाइड देते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Ketones do NOT react with mild oxidising agents like Tollens' or Fehling's reagent, which makes these tests ideal for distinguishing aldehydes from ketones.",
+      "hi": "कीटोन टॉलेंस या फेहलिंग अभिकर्मक से अभिक्रिया नहीं करते, इसलिए ये परीक्षण एल्डिहाइड और कीटोन में अंतर करने के काम आते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_146",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Amines (Physical Properties)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following statements is INCORRECT?",
+      "hi": "निम्नलिखित में से कौन-सा कथन गलत है?"
+    },
+    "options": {
+      "en": [
+        "Lower aliphatic amines are soluble in water",
+        "Higher amines are essentially insoluble in water",
+        "Amines are more polar than alcohols",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "निम्न एलिफैटिक ऐमीन पानी में घुलनशील होते हैं",
+        "उच्च ऐमीन अनिवार्य रूप से पानी में अघुलनशील होते हैं",
+        "ऐमीन अल्कोहल की तुलना में अधिक ध्रुवीय होते हैं",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statement C is INCORRECT: Oxygen (EN = 3.5) is more electronegative than Nitrogen (EN = 3.0). Therefore, the O–H bond in alcohols is MORE polar than the N–H bond in amines—meaning alcohols are more polar and form stronger hydrogen bonds than amines.",
+      "hi": "कथन C गलत है: ऑक्सीजन की विद्युतऋणात्मकता (3.5) नाइट्रोजन (3.0) से अधिक होने के कारण अल्कोहल (O–H), ऐमीन (N–H) की तुलना में अधिक ध्रुवीय होते हैं, न कि ऐमीन।"
+    },
+    "whyWrong": {
+      "en": "Statements A and B are true: lower amines dissolve in water via H-bonding, while higher amines become insoluble as the hydrophobic alkyl chain grows.",
+      "hi": "कथन A और B दोनों सत्य हैं (निम्न ऐमीन जल में घुलनशील और उच्च ऐमीन अघुलनशील होते हैं)।"
+    },
+    "keyTakeaway": {
+      "en": "Polarity & H-bond Strength: Alcohols (R–OH) > Amines (R–NH₂) > Alkanes (R–H). Hence, alcohols have higher boiling points and higher water solubility than comparable amines.",
+      "hi": "ध्रुवीयता व हाइड्रोजन बंध शक्ति: अल्कोहल > ऐमीन > एल्केन।"
+    },
+    "didYouKnow": {
+      "en": "Among isomeric amines, boiling point order is: Primary (1°) > Secondary (2°) > Tertiary (3°), because 3° amines have no N–H hydrogen for intermolecular H-bonding.",
+      "hi": "समावयवी ऐमीनों के क्वथनांक का क्रम 1° > 2° > 3° होता है क्योंकि 3° ऐमीन में अंतराआणविक हाइड्रोजन बंध नहीं बनता।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_147",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Amines (Basicity)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "The correct order of basicity of aliphatic amines is:",
+      "hi": "एलिफैटिक ऐमीन की क्षारकता (Basicity) का सही क्रम क्या है?"
+    },
+    "options": {
+      "en": [
+        "Primary > secondary > tertiary",
+        "Secondary > tertiary > primary",
+        "Tertiary > secondary > primary",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्राथमिक > द्वितीयक > तृतीयक",
+        "द्वितीयक > तृतीयक > प्राथमिक",
+        "तृतीयक > द्वितीयक > प्राथमिक",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Since the medium is not specified, BOTH (B) and (C) are standard correct orders in NCERT: in the GAS phase, basicity follows Tertiary > Secondary > Primary (C) purely due to +I effect; in AQUEOUS solution for ethylamines, the combined +I, solvation, and steric effects give Secondary > Tertiary > Primary (B). Hence, 'More than one of the above'.",
+      "hi": "माध्यम का उल्लेख न होने के कारण दोनों क्रम सही हैं: गैसीय अवस्था में तृतीयक > द्वितीयक > प्राथमिक (C) और जलीय विलयन में एथिलऐमीन के लिए द्वितीयक > तृतीयक > प्राथमिक (B)। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Primary > secondary > tertiary (A) is never the basicity order of aliphatic amines.",
+      "hi": "प्राथमिक > द्वितीयक > तृतीयक (A) कभी भी एलिफैटिक ऐमीनों की क्षारकता का क्रम नहीं होता।"
+    },
+    "keyTakeaway": {
+      "en": "NCERT Basicity Orders: Gas phase = 3° > 2° > 1° • Aqueous Methylamines = 2° > 1° > 3° (213) • Aqueous Ethylamines = 2° > 3° > 1° (231).",
+      "hi": "NCERT क्षारकता क्रम: गैस = 3° > 2° > 1° • जलीय मिथाइलऐमीन = 213 • जलीय एथिलऐमीन = 231।"
+    },
+    "didYouKnow": {
+      "en": "Aromatic amines like Aniline are much weaker bases than ammonia and aliphatic amines because the nitrogen lone pair is delocalized into the benzene ring.",
+      "hi": "बेंजीन वलय में एकाकी युग्म के विस्थानीकरण के कारण एनिलीन (एरोमैटिक ऐमीन) एलिफैटिक ऐमीनों से बहुत कमजोर क्षार होता है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_148",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Biomolecules (Amino Acids)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Essential amino acids which cannot be synthesized by our body are:",
+      "hi": "आवश्यक अमीनो अम्ल (Essential amino acids) जो हमारे शरीर द्वारा संश्लेषित नहीं किए जा सकते हैं:"
+    },
+    "options": {
+      "en": [
+        "Tyrosine",
+        "Tryptophan",
+        "Histidine",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "टायरोसिन",
+        "ट्रिप्टोफैन",
+        "हिस्टिडीन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "BOTH Tryptophan (B) and Histidine (C) are Essential Amino Acids that must be obtained through the diet. Hence, 'More than one of the above'.",
+      "hi": "ट्रिप्टोफैन (B) और हिस्टिडीन (C) दोनों आवश्यक अमीनो अम्ल हैं जो हमारे शरीर में नहीं बनते और भोजन से लेने पड़ते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Tyrosine (A) is a non-essential amino acid (synthesized in the body from phenylalanine); choosing only B or only C is incomplete.",
+      "hi": "टायरोसिन एक अनावश्यक अमीनो अम्ल है, और केवल B या C चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "10 Essential Amino Acids Trick ('PVT TIM HALL'): Phenylalanine, Valine, Threonine, Tryptophan, Isoleucine, Methionine, Histidine, Arginine, Leucine, Lysine.",
+      "hi": "10 आवश्यक अमीनो अम्ल की ट्रिक: PVT TIM HALL।"
+    },
+    "didYouKnow": {
+      "en": "Glycine is the simplest and the ONLY optically inactive (achiral) naturally occurring α-amino acid.",
+      "hi": "ग्लाइसिन सबसे सरल और एकमात्र प्रकाशिक अक्रिय (Achiral) प्राकृतिक अमीनो अम्ल है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_149",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following vitamins are fat soluble?",
+      "hi": "निम्नलिखित में से कौन-से विटामिन वसा में घुलनशील (Fat soluble) हैं?"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin C",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विटामिन A",
+        "विटामिन D",
+        "विटामिन C",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "BOTH Vitamin A (Retinol) and Vitamin D (Calciferol) are fat-soluble vitamins (stored in the liver and adipose tissues). Hence, 'More than one of the above'.",
+      "hi": "विटामिन A और विटामिन D दोनों वसा में घुलनशील विटामिन हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Vitamin C (Ascorbic acid) is water-soluble (along with the Vitamin B-complex).",
+      "hi": "विटामिन C (और विटामिन B समूह) जल में घुलनशील होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Fat-Soluble Vitamins Trick: 'KEDA' (Vitamins K, E, D, A). Water-Soluble Vitamins: B-complex and C.",
+      "hi": "वसा में घुलनशील विटामिन = K, E, D, A ('कीड़ा'); जल में घुलनशील = B और C।"
+    },
+    "didYouKnow": {
+      "en": "Vitamin B₁₂ (Cyanocobalamin) is the only water-soluble vitamin that can be stored in the human liver for years, and it contains the metal Cobalt (Co).",
+      "hi": "विटामिन B₁₂ (सायनोकोबालामीन) एकमात्र जल-घुलनशील विटामिन है जो यकृत में संग्रहित हो सकता है और इसमें कोबाल्ट धातु होती है।"
+    }
+  },
+  {
+    "id": "bpsc_tre3_11_12_chem_2024_150",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Polymers (Biodegradable Polymers)",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
+      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12 Chemistry)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which of the following polymers is biodegradable?",
+      "hi": "निम्नलिखित में से कौन-सा पॉलिमर बायोडिग्रेडेबल (जैवनिम्नीकरणीय) है?"
+    },
+    "options": {
+      "en": [
+        "Buna-N",
+        "Buna-S",
+        "Nylon 2-nylon-6",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बुना-N",
+        "बुना-S",
+        "नायलॉन 2-नायलॉन-6",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nylon 2–nylon 6 is an alternating polyamide copolymer of Glycine (H₂N–CH₂–COOH) and Aminocaproic acid [H₂N–(CH₂)₅–COOH], and it is a classic biodegradable polymer.",
+      "hi": "नायलॉन 2-नायलॉन-6 (ग्लाइसिन और अमीनो कैप्रोइक अम्ल का सहबहुलक) एक प्रमुख बायोडिग्रेडेबल (जैवनिम्नीकरणीय) पॉलिमर है।"
+    },
+    "whyWrong": {
+      "en": "Buna-N and Buna-S are synthetic, non-biodegradable rubbers.",
+      "hi": "बुना-N और बुना-S संश्लेषित, अजैवनिम्नीकरणीय रबर हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Two NCERT Biodegradable Polymers: (1) PHBV (Poly β-hydroxybutyrate-co-β-hydroxyvalerate) and (2) Nylon 2–nylon 6.",
+      "hi": "दो प्रमुख बायोडिग्रेडेबल पॉलिमर: PHBV और नायलॉन 2-नायलॉन-6।"
+    },
+    "didYouKnow": {
+      "en": "PHBV is used in orthopaedic devices, specialty packaging, and controlled release of drugs.",
+      "hi": "PHBV का उपयोग ऑर्थोपेडिक उपकरणों और दवाओं के नियंत्रित विमोचन (Controlled drug release) में किया जाता है।"
     }
   }
 ];
