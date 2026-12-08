@@ -741,7 +741,7 @@ function shareScorecard() {
   else navigator.clipboard.writeText(lastShareText).then(() => alert('Scorecard copied to clipboard!'));
 }
 
-// --- SMART ADMIN DATA MERGER LOGIC (Updates Existing IDs + Adds New) ---
+// --- SMART ADMIN DATA MERGER + AUTO-CLEAN LOGIC ---
 function processAndDownloadMerge() {
   const raw = document.getElementById('merger-input').value.trim();
   const statusBox = document.getElementById('merger-status');
@@ -749,7 +749,58 @@ function processAndDownloadMerge() {
 
   if (!raw) {
     statusBox.className = 'merge-status err';
-    statusBox.textContent = 'Please paste the new questions code first.';
+    statusBox.textContent = 'Please paste the new questions code first (or type CLEAN to remove old shallow duplicates).';
+    return;
+  }
+
+  // --- AUTO-CLEAN MODE: Removes ONLY old shallow AEDO duplicates, keeps ALL Deep Explanation questions safe ---
+  if (raw.toUpperCase() === 'CLEAN') {
+    const beforeCount = QUESTIONS.length;
+    const isDeep = (q) => Boolean(q && (q.whyCorrect || q.whyWrong || q.keyTakeaway));
+
+    // Step 1: Drop ONLY old shallow Phase-I AEDO entries (ID starts with bpsc_aedo_2026_ AND no deep explanation)
+    let cleaned = QUESTIONS.filter(q => {
+      const idStr = String(q.id || '');
+      if (idStr.startsWith('bpsc_aedo_2026_') && !isDeep(q)) {
+        return false;
+      }
+      return true;
+    });
+
+    // Step 2: Safety dedupe by exact question text (always preserves Deep Explanation version)
+    const seenMap = new Map();
+    const finalMerged = [];
+    cleaned.forEach(q => {
+      const key = (typeof q.q === 'string' ? q.q : (q.q?.en || q.q?.hi || '')).trim().toLowerCase();
+      if (!key) {
+        finalMerged.push(q);
+        return;
+      }
+      if (!seenMap.has(key)) {
+        seenMap.set(key, finalMerged.length);
+        finalMerged.push(q);
+      } else {
+        const existingIdx = seenMap.get(key);
+        if (isDeep(q) && !isDeep(finalMerged[existingIdx])) {
+          finalMerged[existingIdx] = q;
+        }
+      }
+    });
+
+    const removedCount = beforeCount - finalMerged.length;
+    const deepCount = finalMerged.filter(isDeep).length;
+
+    const fileOutput = `window.MASTER_QUESTIONS = ${JSON.stringify(finalMerged, null, 2)};\n`;
+    const blob = new Blob([fileOutput], { type: 'application/javascript' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'questions.js';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+
+    statusBox.className = 'merge-status ok';
+    statusBox.innerHTML = `✅ <strong>Auto-Clean Done!</strong> Removed <strong>${removedCount}</strong> old shallow duplicates.<br>🛡️ Deep Explanation Questions Safe: <strong>${deepCount}</strong> | New Total: <strong>${finalMerged.length} Questions</strong>.<br>Upload the downloaded <code>questions.js</code> to GitHub <code>data/</code> folder.`;
     return;
   }
 
