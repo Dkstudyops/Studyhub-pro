@@ -33,6 +33,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "'Uparikara' was an extra tax levied on all subjects in addition to the regular land tax 'Bhaga'.",
       "hi": "गुप्त प्रशासन में 'उपरिकारा' नियमित भूमि कर के अतिरिक्त सभी प्रजाजनों पर लगाया जाने वाला एक अतिरिक्त कर था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In Gupta revenue administration, 'Uparikara' was an extra tax (cess) levied on all subjects/temporary tenants in addition to the regular land revenue.",
+      "hi": "गुप्तकालीन राजस्व प्रशासन में 'उपरिकारा' नियमित भूमि कर के अतिरिक्त सभी प्रजाजनों पर लगाया जाने वाला एक अतिरिक्त कर था।"
+    },
+    "whyWrong": {
+      "en": "King's 1/6th share of produce was called 'Bhaga'; periodic supplies of fruits/firewood/flowers was 'Bhoga'; and voluntary offering was 'Bali'.",
+      "hi": "उपज का 1/6वाँ हिस्सा 'भाग' (Bhaga), फल-फूल व लकड़ी की आपूर्ति 'भोग' (Bhoga) और स्वैच्छिक भेंट 'बलि' (Bali) कहलाती थी।"
+    },
+    "keyTakeaway": {
+      "en": "Gupta Taxes: Bhaga (1/6th produce) • Bhoga (fruits/flowers) • Bali (voluntary/religious tax) • Uparikara (extra tax) • Vishti (forced labour).",
+      "hi": "गुप्तकालीन कर: भाग (उपज का 1/6) • भोग (फल-फूल) • बलि (स्वैच्छिक भेंट) • उपरिकारा (अतिरिक्त कर) • विष्टि (बेगार)।"
+    },
+    "didYouKnow": {
+      "en": "The Gupta Empire is widely regarded as the 'Golden Age of India' due to advancements in science (Aryabhata), literature (Kalidasa), and temple architecture.",
+      "hi": "विज्ञान, साहित्य और स्थापत्य कला में अभूतपूर्व प्रगति के कारण गुप्त काल को 'भारत का स्वर्ण युग' कहा जाता है।"
     }
   },
   {
@@ -69,6 +91,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The US designated Kenya as a Major Non-NATO Ally (MNNA), the first sub-Saharan African nation to get this status.",
       "hi": "संयुक्त राज्य अमेरिका ने केन्या को प्रमुख गैर-नाटो सहयोगी (MNNA) घोषित किया है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In June 2024, the United States officially designated Kenya as a Major Non-NATO Ally (MNNA), making it the first sub-Saharan African nation to receive this strategic defence status.",
+      "hi": "जून 2024 में संयुक्त राज्य अमेरिका ने केन्या को प्रमुख गैर-नाटो सहयोगी (MNNA) घोषित किया, जिससे वह यह दर्जा पाने वाला पहला उप-सहारा अफ्रीकी देश बन गया।"
+    },
+    "whyWrong": {
+      "en": "Botswana, Nigeria, and Namibia have not been granted MNNA status by the US.",
+      "hi": "बोत्सवाना, नाइजीरिया और नामीबिया को अमेरिका द्वारा MNNA का दर्जा नहीं दिया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "MNNA status grants defence trade, military research, and security cooperation privileges with the US without a mutual defence pact like NATO's Article 5.",
+      "hi": "MNNA दर्जा नाटो के बाहर के सहयोगी देशों को अमेरिका के साथ विशेष रक्षा और सुरक्षा सहयोग की सुविधा देता है।"
+    },
+    "didYouKnow": {
+      "en": "India is NOT an MNNA; instead, the US designated India as a 'Major Defense Partner' (MDP) in 2016—a unique status created specifically for India.",
+      "hi": "भारत MNNA नहीं है; अमेरिका ने 2016 में विशेष रूप से भारत के लिए 'मेजर डिफेंस पार्टनर' (MDP) का दर्जा बनाया था।"
     }
   },
   {
@@ -106,6 +150,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Established in 1911, Central Bank of India was the first Indian commercial bank wholly owned and managed by Indians.",
       "hi": "1911 में स्थापित सेंट्रल बैंक ऑफ इंडिया पूरी तरह से भारतीयों के स्वामित्व और प्रबंधन वाला पहला भारतीय वाणिज्यिक बैंक था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Established on 21 December 1911 by Sir Sorabji Pochkhanawala (with Sir Pherozeshah Mehta as Chairman), the Central Bank of India was the first Indian commercial bank wholly owned and managed by Indians.",
+      "hi": "21 दिसंबर 1911 को सर सोराबजी पोचखानवाला द्वारा स्थापित सेंट्रल बैंक ऑफ इंडिया पूरी तरह से भारतीयों के स्वामित्व और प्रबंधन वाला पहला भारतीय वाणिज्यिक बैंक था।"
+    },
+    "whyWrong": {
+      "en": "Oudh Commercial Bank (1881) had limited Indian management, and Punjab National Bank (1894) was the first bank founded with purely Indian capital, whereas Central Bank of India is specifically recognized as the first 'Swadeshi' bank wholly owned AND managed by Indians.",
+      "hi": "औध कमर्शियल बैंक (1881) सीमित भारतीय प्रबंधन वाला था और PNB (1894) भारतीय पूंजी से खुला पहला बैंक था, जबकि सेंट्रल बैंक ऑफ इंडिया पूर्ण स्वामित्व और प्रबंधन वाला पहला स्वदेशी बैंक था।"
+    },
+    "keyTakeaway": {
+      "en": "First bank in India = Bank of Hindustan (1770); First purely Indian-capital bank = PNB (1894); First wholly Indian owned & managed = Central Bank of India (1911).",
+      "hi": "भारत का पहला बैंक = बैंक ऑफ हिंदुस्तान (1770); पूर्ण स्वदेशी स्वामित्व व प्रबंधन वाला पहला बैंक = सेंट्रल बैंक ऑफ इंडिया (1911)।"
+    },
+    "didYouKnow": {
+      "en": "State Bank of India (SBI) was formed on 1 July 1955 by nationalizing the Imperial Bank of India (which itself was formed in 1921 by merging the three Presidency Banks).",
+      "hi": "भारतीय स्टेट बैंक (SBI) की स्थापना 1 जुलाई 1955 को इंपीरियल बैंक ऑफ इंडिया के राष्ट्रीयकरण से हुई थी।"
     }
   },
   {
@@ -143,6 +209,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Charaka authored the 'Charaka Samhita', a foundational text of Ayurveda.",
       "hi": "चरक ने आयुर्वेद के प्रमुख ग्रंथ 'चरक संहिता' की रचना की।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Acharya Charaka (court physician of Kushana ruler Kanishka) authored the 'Charaka Samhita', the foundational treatise on Ayurvedic internal medicine.",
+      "hi": "आचार्य चरक (कुषाण शासक कनिष्क के राजवैद्य) ने आयुर्वेद के आधारभूत ग्रंथ 'चरक संहिता' की रचना की।"
+    },
+    "whyWrong": {
+      "en": "Sushruta is known as the 'Father of Surgery' (Sushruta Samhita); Patanjali wrote Yoga Sutras and Mahabhashya; Aryabhata was a mathematician-astronomer.",
+      "hi": "सुश्रुत 'शल्य चिकित्सा के जनक' हैं, पतंजलि ने योगसूत्र लिखा और आर्यभट्ट महान गणितज्ञ व खगोलशास्त्री थे।"
+    },
+    "keyTakeaway": {
+      "en": "Brihattrayi (Great Trio) of Ayurveda: Charaka Samhita (Medicine), Sushruta Samhita (Surgery), and Ashtanga Hridaya (Vagbhata).",
+      "hi": "आयुर्वेद की बृहत्त्रयी: चरक संहिता, सुश्रुत संहिता और अष्टांग हृदय (वाग्भट्ट)।"
+    },
+    "didYouKnow": {
+      "en": "Charaka emphasized prevention over cure and described digestion, metabolism, and immunity centuries before modern medicine.",
+      "hi": "चरक ने रोग के उपचार से अधिक रोग की रोकथाम (Prevention) पर बल दिया था।"
     }
   },
   {
@@ -179,6 +267,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Base years were revised to 2022-23 for GDP, 2023-24 for CPI, and 2022-23 for IIP.",
       "hi": "जीडीपी के लिए 2022-23, सीपीआई के लिए 2023-24 और आईआईपी के लिए 2022-23 आधार वर्ष निर्धारित किया गया।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "MoSPI's base-year revision exercise updated the base years from 2011–12 to: GDP = 2022–23, CPI = 2023–24 (based on HCES 2023–24), and IIP = 2022–23.",
+      "hi": "सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा संशोधित आधार वर्ष हैं: GDP = 2022-23, CPI = 2023-24 और IIP = 2022-23।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D mismatch the specific revision years assigned to GDP, CPI, and IIP.",
+      "hi": "विकल्प A, B और D में GDP, CPI और IIP के संशोधित आधार वर्षों का क्रम गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "A 'Base Year' is a normal economic year (free from major shocks like pandemics) used as a benchmark (index = 100) to measure real growth and inflation.",
+      "hi": "आधार वर्ष (Base Year) एक सामान्य आर्थिक वर्ष होता है जिसे वास्तविक विकास और मुद्रास्फीति मापने के लिए मानक बनाया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Previously, India's GDP, IIP, and WPI all used 2011–12 as their base year, while CPI used 2012.",
+      "hi": "इससे पहले भारत में GDP, IIP और WPI का आधार वर्ष 2011–12 था, जबकि CPI का आधार वर्ष 2012 था।"
     }
   },
   {
@@ -216,6 +326,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "As per the official BPSC answer key for Budget 2025 MSME revision, a, b and c are marked correct.",
       "hi": "केंद्रीय बजट 2025 के अनुसार आधिकारिक उत्तर कुंजी में a, b और c सही माना गया है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Union Budget 2025–26 enhanced MSME investment limits by 2.5 times and turnover limits by 2 times (Micro: ₹2.5 Cr / ₹10 Cr; Small: ₹25 Cr / ₹100 Cr; Medium: ₹125 Cr / ₹500 Cr — in BPSC ASO's official key, all three a, b and c were accepted as correct).",
+      "hi": "केंद्रीय बजट 2025–26 में MSME के निवेश मानदंड 2.5 गुना और टर्नओवर मानदंड 2 गुना बढ़ाए गए। BPSC ASO की आधिकारिक उत्तर-कुंजी में a, b और c तीनों को सही माना गया है।"
+    },
+    "whyWrong": {
+      "en": "Partial combinations (A, C, D) omit one of the categories marked valid in the official key.",
+      "hi": "आंशिक विकल्प (A, C, D) आधिकारिक उत्तर-कुंजी के अनुरूप नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Budget 2025–26 MSME boost: Investment limit × 2.5 and Turnover limit × 2 to help MSMEs scale up without losing benefits.",
+      "hi": "बजट 2025–26 में MSME निवेश सीमा 2.5 गुना और टर्नओवर सीमा 2 गुना बढ़ाई गई।"
+    },
+    "didYouKnow": {
+      "en": "MSMEs contribute roughly 30% to India's GDP and around 45% of India's total exports.",
+      "hi": "MSME क्षेत्र भारत की GDP में लगभग 30% और कुल निर्यात में लगभग 45% योगदान देता है।"
     }
   },
   {
@@ -252,6 +384,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Statements 1 and 2 are correct; Megasthenes visited during Chandragupta Maurya's reign.",
       "hi": "कथन 1 और 2 सही हैं; मेगास्थनीज चंद्रगुप्त मौर्य के दरबार में आया था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Statement 1 is correct: Chandragupta Maurya overthrew Dhana Nanda (~322 BCE) with Chanakya's help. Statement 2 is correct: Ashoka's rock and pillar edicts propagated his ethical code of 'Dhamma'.",
+      "hi": "कथन 1 और 2 सही हैं: चंद्रगुप्त मौर्य ने चाणक्य की सहायता से नंद वंश को समाप्त किया और अशोक के शिलालेखों ने 'धम्म' का प्रचार किया।"
+    },
+    "whyWrong": {
+      "en": "Statement 3 is incorrect because Megasthenes visited the court of Chandragupta Maurya (not Bindusara); the Greek ambassador to Bindusara was Deimachus.",
+      "hi": "कथन 3 गलत है क्योंकि मेगास्थनीज चंद्रगुप्त मौर्य के दरबार में आया था, जबकि बिंदुसार के दरबार में डाइमेकस आया था।"
+    },
+    "keyTakeaway": {
+      "en": "Mauryan Ambassadors: Chandragupta Maurya → Megasthenes (Indica); Bindusara → Deimachus (Syria) & Dionysius (Egypt).",
+      "hi": "मौर्यकालीन राजदूत: चंद्रगुप्त मौर्य → मेगास्थनीज; बिंदुसार → डाइमेकस।"
+    },
+    "didYouKnow": {
+      "en": "Ashoka appointed special officers called 'Dhamma Mahamattas' (mentioned in Major Rock Edict V) to spread Dhamma.",
+      "hi": "अशोक ने धम्म के प्रचार के लिए 'धम्म महामात्र' नामक विशेष अधिकारियों की नियुक्ति की थी (5वाँ शिलालेख)।"
     }
   },
   {
@@ -289,6 +443,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "RBI launched MuleHunter.AI to detect mule bank accounts used in financial fraud.",
       "hi": "भारतीय रिज़र्व बैंक (RBI) ने म्यूल बैंक खातों का पता लगाने के लिए MuleHunter.AI लॉन्च किया है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Reserve Bank Innovation Hub (RBIH), a wholly owned subsidiary of the Reserve Bank of India (RBI), developed and launched MuleHunter.AI to help banks detect 'mule' accounts used for laundering cyber-fraud money.",
+      "hi": "भारतीय रिज़र्व बैंक (RBI) के इनोवेशन हब (RBIH) ने वित्तीय धोखाधड़ी में इस्तेमाल होने वाले 'म्यूल' बैंक खातों की पहचान के लिए MuleHunter.AI लॉन्च किया है।"
+    },
+    "whyWrong": {
+      "en": "SEBI regulates capital markets, CERT-In handles cybersecurity incidents, and NPCI operates retail payment systems like UPI.",
+      "hi": "SEBI पूंजी बाजार का नियामक है, CERT-In साइबर सुरक्षा से और NPCI UPI जैसी भुगतान प्रणालियों से जुड़ा है।"
+    },
+    "keyTakeaway": {
+      "en": "A 'Money Mule' account is a bank account used by criminals to receive and transfer illegally obtained money.",
+      "hi": "'मनी म्यूल' खाता वह बैंक खाता है जिसका उपयोग साइबर अपराधी अवैध धन को ट्रांसफर करने के लिए करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "RBIH (Reserve Bank Innovation Hub) is headquartered in Bengaluru.",
+      "hi": "रिज़र्व बैंक इनोवेशन हब (RBIH) का मुख्यालय बेंगलुरु में स्थित है।"
     }
   },
   {
@@ -325,6 +501,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Only statement 2 is correct. Harappan script was indigenous and they used the potter's wheel.",
       "hi": "केवल कथन 2 सही है। हड़प्पा लिपि स्वदेशी थी और वे कुम्हार के चाक का उपयोग करते थे।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Only Statement 2 is correct: Harappan chert weights were remarkably standardized across the entire civilization (following binary ratios for lower denominations: 1, 2, 4, 8, 16, and decimal for higher).",
+      "hi": "केवल कथन 2 सही है: पूरी हड़प्पा सभ्यता में चर्ट पत्थर के बने मानक बाट और माप में अद्भुत एकरूपता थी (16 के गुणक में)।"
+    },
+    "whyWrong": {
+      "en": "Statement 1 is false because the Harappan pictographic script was completely indigenous (not copied from Egypt/Mesopotamia). Statement 3 is false because Harappan pottery was predominantly wheel-made (fine red ware painted with black designs).",
+      "hi": "कथन 1 गलत है क्योंकि हड़प्पा की भावचित्रात्मक लिपि पूर्णतः स्वदेशी थी। कथन 3 गलत है क्योंकि हड़प्पा के अधिकांश बर्तन कुम्हार के चाक (Potter's wheel) पर बनाए जाते थे।"
+    },
+    "keyTakeaway": {
+      "en": "Harappan Script = Indigenous, pictographic, Boustrophedon (right-to-left then left-to-right), still undeciphered.",
+      "hi": "हड़प्पा लिपि = स्वदेशी, भावचित्रात्मक, बूस्ट्रोफेडन शैली (अभी तक अपठित)।"
+    },
+    "didYouKnow": {
+      "en": "Standard Harappan bricks across all major cities followed a uniform ratio of 4 : 2 : 1 (Length : Breadth : Thickness).",
+      "hi": "हड़प्पा के सभी प्रमुख शहरों में ईंटों का मानक अनुपात 4 : 2 : 1 (लंबाई : चौड़ाई : मोटाई) था।"
     }
   },
   {
@@ -362,6 +560,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Microscope magnification ∝ 1/fo, while telescope magnification = fo/fe.",
       "hi": "सूक्ष्मदर्शी की आवर्धन शक्ति 1/fo के अनुक्रमानुपाती होती है जबकि दूरबीन की fo/fe होती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "For a compound microscope, magnifying power M ≈ (L / f_o) × (D / f_e), so M ∝ 1/f_o (decreases as f_o increases). For an astronomical telescope, M = f_o / f_e, so M ∝ f_o (increases as f_o increases).",
+      "hi": "संयुक्त सूक्ष्मदर्शी की आवर्धन शक्ति M ∝ 1/f_o होती है (अतः f_o बढ़ने पर घटती है), जबकि दूरबीन की आवर्धन शक्ति M = f_o / f_e होती है (अतः f_o बढ़ने पर बढ़ती है)।"
+    },
+    "whyWrong": {
+      "en": "Options A, C, and D contradict the inverse relationship in microscopes and the direct relationship in telescopes.",
+      "hi": "विकल्प A, C और D दोनों यंत्रों के आवर्धन सूत्रों के विपरीत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Microscope needs SMALL f_o and SMALL f_e; Telescope needs LARGE f_o and SMALL f_e.",
+      "hi": "सूक्ष्मदर्शी के लिए छोटा f_o और दूरबीन के लिए बड़ा f_o आवश्यक होता है।"
+    },
+    "didYouKnow": {
+      "en": "A telescope's objective lens also has a large aperture (diameter) to gather more light from distant faint stars and improve resolving power.",
+      "hi": "दूरबीन के अभिदृश्यक लेंस का द्वारक (aperture) बड़ा रखा जाता है ताकि दूर के तारों से अधिक प्रकाश एकत्र हो सके।"
     }
   },
   {
@@ -399,6 +619,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "World Investment Report is published by UNCTAD, not WTO.",
       "hi": "'विश्व निवेश रिपोर्ट' UNCTAD द्वारा प्रकाशित की जाती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The 'World Investment Report' (which tracks global FDI trends) is the flagship annual report of UNCTAD (UN Conference on Trade and Development), NOT the WTO.",
+      "hi": "'विश्व निवेश रिपोर्ट' (World Investment Report) UNCTAD द्वारा प्रकाशित की जाती है, WTO द्वारा नहीं।"
+    },
+    "whyWrong": {
+      "en": "World Trade Report and World Trade Statistical Review are flagship publications of the World Trade Organization (WTO).",
+      "hi": "विश्व व्यापार रिपोर्ट और विश्व व्यापार सांख्यिकीय समीक्षा WTO के प्रमुख प्रकाशन हैं।"
+    },
+    "keyTakeaway": {
+      "en": "UNCTAD = World Investment Report; WTO = World Trade Report; IMF = World Economic Outlook; World Bank = World Development Report.",
+      "hi": "UNCTAD = विश्व निवेश रिपोर्ट; WTO = विश्व व्यापार रिपोर्ट; IMF = वर्ल्ड इकोनॉमिक आउटलुक; विश्व बैंक = वर्ल्ड डेवलपमेंट रिपोर्ट।"
+    },
+    "didYouKnow": {
+      "en": "Both WTO and UNCTAD are headquartered in Geneva, Switzerland.",
+      "hi": "WTO और UNCTAD दोनों का मुख्यालय जिनेवा (स्विट्जरलैंड) में स्थित है।"
     }
   },
   {
@@ -436,6 +678,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Chinese Renminbi (Yuan) was added as the fifth currency to the IMF's SDR basket.",
       "hi": "चीनी रेनमिनबी को IMF की SDR बास्केट में पांचवीं मुद्रा के रूप में जोड़ा गया है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Chinese Renminbi (Yuan) became the fifth and most recent currency added to the IMF's SDR basket (effective October 1, 2016).",
+      "hi": "चीनी रेनमिनबी (युआन) IMF की SDR बास्केट में जोड़ी जाने वाली पांचवीं और सबसे नवीनतम मुद्रा है (1 अक्टूबर 2016 से प्रभावी)।"
+    },
+    "whyWrong": {
+      "en": "US Dollar, Euro, British Pound, and Japanese Yen were already part of the SDR basket prior to 2016.",
+      "hi": "डॉलर, यूरो, पाउंड और येन 2016 से पहले ही SDR बास्केट में शामिल थे।"
+    },
+    "keyTakeaway": {
+      "en": "5 Currencies in IMF's SDR Basket ('Paper Gold'): USD, Euro, Chinese Renminbi, Japanese Yen, and British Pound.",
+      "hi": "IMF के SDR बास्केट की 5 मुद्राएँ: अमेरिकी डॉलर, यूरो, चीनी रेनमिनबी, जापानी येन और ब्रिटिश पाउंड।"
+    },
+    "didYouKnow": {
+      "en": "The IMF reviews the composition and weights of the SDR currency basket every 5 years.",
+      "hi": "IMF हर 5 वर्ष में SDR मुद्रा बास्केट की संरचना और भार की समीक्षा करता है।"
     }
   },
   {
@@ -472,6 +736,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "All three statements accurately describe Mughal administrative systems.",
       "hi": "तीनों कथन मुगल प्रशासनिक व्यवस्था के बारे में सही हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "All three statements are historically accurate: Akbar's Mansabdari unified civil and military bureaucracy; Raja Todar Mal formulated the 10-year 'Ain-i-Dahsala' revenue settlement (1580) under Akbar; and Jagirdari assigned revenue-collection rights of land (Jagirs) in lieu of cash salaries.",
+      "hi": "तीनों कथन सही हैं: मनसबदारी ने सैन्य व नागरिक सेवाओं को एकीकृत किया, अकबर के समय राजा टोडरमल ने 'दहसाला प्रणाली' (1580) शुरू की, और जागीरदारी में नकद वेतन के बदले राजस्व अधिकार (जागीर) दिए जाते थे।"
+    },
+    "whyWrong": {
+      "en": "None of the three statements contains an error, making 'All three' the right answer.",
+      "hi": "तीनों ही कथन पूर्णतः सत्य हैं, इसलिए 'तीनों' सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "Ain-i-Dahsala (1580) = Raja Todar Mal (average produce & prices of past 10 years, state share = 1/3rd).",
+      "hi": "आइन-ए-दहसाला (1580) = राजा टोडरमल (पिछले 10 वर्षों की औसत उपज का 1/3 भाग कर)।"
+    },
+    "didYouKnow": {
+      "en": "Land directly under the Mughal Emperor's treasury (not assigned as Jagirs) was called 'Khalisa' land.",
+      "hi": "जो भूमि सीधे मुगल सम्राट के नियंत्रण में होती थी (जागीर में नहीं दी जाती थी), उसे 'खालसा' भूमि कहा जाता था।"
     }
   },
   {
@@ -509,6 +795,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Wind-pollinated flowers lack colorful petals as they do not need to attract insects.",
       "hi": "बिना पंखुड़ियों वाले फूलों का परागण हवा द्वारा होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Wind-pollinated (Anemophilous) flowers—such as grasses, maize, and wheat—do not need to attract pollinators, so they lack bright petals, nectar, and fragrance, and produce light, non-sticky pollen in large quantities.",
+      "hi": "हवा द्वारा परागित (Anemophilous) फूलों (जैसे घास, मक्का, गेहूँ) को कीटों को आकर्षित करने की आवश्यकता नहीं होती, इसलिए उनमें रंगीन पंखुड़ियाँ और मकरंद नहीं होते।"
+    },
+    "whyWrong": {
+      "en": "Insect-, butterfly-, and bird-pollinated flowers rely on bright colorful petals, fragrance, or nectar to attract animal pollinators.",
+      "hi": "कीट, तितली और पक्षी द्वारा परागित फूलों में उन्हें आकर्षित करने के लिए चमकीली पंखुड़ियाँ और मकरंद होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Pollination Terms: Wind = Anemophily; Water = Hydrophily; Insects = Entomophily; Birds = Ornithophily; Bats = Chiropterophily.",
+      "hi": "परागण शब्दावली: हवा = एनीमोफिली; जल = हाइड्रोफिली; कीट = एंटोमोफिली; पक्षी = ऑर्निथोफिली।"
+    },
+    "didYouKnow": {
+      "en": "Corn silk (the long tassels on a maize cob) are actually the feathery stigmas and styles adapted to trap wind-borne pollen grains.",
+      "hi": "मक्के के भुट्टे पर दिखने वाले लंबे रेशे वास्तव में वर्तिकाग्र (Stigma) होते हैं जो हवा में उड़ते परागकणों को पकड़ने के लिए बने होते हैं।"
     }
   },
   {
@@ -546,6 +854,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 192, the Governor decides on disqualification after obtaining the opinion of the Election Commission.",
       "hi": "अनुच्छेद 192 के तहत यह प्रश्न राज्यपाल को निर्णय हेतु भेजा जाता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under Article 192 of the Constitution, any question regarding the disqualification of a State Legislature member (under Article 191) is referred to the Governor, whose decision is final—after obtaining and acting according to the opinion of the Election Commission.",
+      "hi": "संविधान के अनुच्छेद 192 के तहत राज्य विधानमंडल के सदस्य की अयोग्यता का प्रश्न निर्णय हेतु राज्यपाल को भेजा जाता है, जो निर्वाचन आयोग की राय के अनुसार अंतिम निर्णय लेते हैं।"
+    },
+    "whyWrong": {
+      "en": "The Election Commission gives binding advice (does not directly receive the final decision power); the President decides for Members of Parliament (Article 103), not State Legislatures.",
+      "hi": "निर्वाचन आयोग केवल परामर्श देता है, और राष्ट्रपति संसद सदस्यों (अनुच्छेद 103) की अयोग्यता पर निर्णय लेते हैं, राज्य विधानमंडल के सदस्यों पर नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Disqualification (Non-Defection): MP → President (Art. 103); MLA/MLC → Governor (Art. 192). Disqualification (Anti-Defection, 10th Schedule): Speaker / Chairman.",
+      "hi": "अयोग्यता निर्णय: सांसद → राष्ट्रपति (अनु. 103); विधायक → राज्यपाल (अनु. 192); दल-बदल (10वीं अनुसूची) → अध्यक्ष/सभापति।"
+    },
+    "didYouKnow": {
+      "en": "Unlike regular discretionary advice, the opinion of the Election Commission under Articles 103 and 192 is constitutionally BINDING on the President and Governor.",
+      "hi": "अनुच्छेद 103 और 192 के तहत निर्वाचन आयोग की राय राष्ट्रपति और राज्यपाल के लिए संवैधानिक रूप से बाध्यकारी होती है।"
     }
   },
   {
@@ -583,6 +913,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Glass is an amorphous solid regarded as a supercooled liquid.",
       "hi": "काँच एक अक्रिस्टलीय ठोस या अतिशीतित द्रव है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Glass is an amorphous (non-crystalline) solid formed by rapid cooling of molten silica/silicates, lacking a long-range ordered crystal lattice—hence it is scientifically described as a supercooled liquid.",
+      "hi": "काँच (Glass) एक अक्रिस्टलीय ठोस है जो पिघले सिलिकेट्स को तेजी से ठंडा करके बनाया जाता है; इसमें नियमित क्रिस्टल संरचना नहीं होती, इसलिए इसे 'अतिशीतित द्रव' (Supercooled liquid) कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "An alloy is a metallic mixture, a gel is a colloidal dispersion, and a eutectic mixture is a specific lowest-melting-point blend of substances.",
+      "hi": "मिश्र धातु धात्विक मिश्रण है, जेल एक कोलाइड है और गलनक्रांतिक मिश्रण निश्चित गलनांक वाला मिश्रण होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Glass = Amorphous solid / Supercooled liquid • Main component = Silica (SiO₂).",
+      "hi": "काँच = अक्रिस्टलीय ठोस / अतिशीतित द्रव • मुख्य घटक = सिलिका (SiO₂)।"
+    },
+    "didYouKnow": {
+      "en": "Because glass is an amorphous solid, it softens gradually over a range of temperatures instead of melting at one sharp melting point.",
+      "hi": "अक्रिस्टलीय होने के कारण काँच किसी एक निश्चित गलनांक पर नहीं पिघलता, बल्कि तापमान की एक सीमा में धीरे-धीरे नरम होता है।"
     }
   },
   {
@@ -620,6 +972,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Pyrolusite, Psilomelane, and Braunite are major ores of Manganese.",
       "hi": "ये सभी मैंगनीज (Manganese) के प्रमुख अयस्क हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Pyrolusite (MnO₂), Psilomelane, and Braunite are the principal oxide ores of Manganese.",
+      "hi": "पाइरोलुसाइट (MnO₂), साइलोमेलेन और ब्रूनाइट मैंगनीज (Manganese) के प्रमुख अयस्क हैं।"
+    },
+    "whyWrong": {
+      "en": "Iron ores are Hematite/Magnetite; Copper ores are Chalcopyrite/Malachite; Bauxite itself is the chief ore of Aluminium.",
+      "hi": "लौह अयस्क हेमेटाइट/मैग्नेटाइट हैं, तांबे का अयस्क चैल्कोपाइराइट है और बॉक्साइट स्वयं एल्युमिनियम का अयस्क है।"
+    },
+    "keyTakeaway": {
+      "en": "Manganese is essential for steel manufacturing (roughly 10 kg of manganese is needed per tonne of steel); Madhya Pradesh, Maharashtra, and Odisha are India's top producers.",
+      "hi": "इस्पात निर्माण में मैंगनीज अत्यंत आवश्यक है; मध्य प्रदेश, महाराष्ट्र और ओडिशा भारत के शीर्ष उत्पादक राज्य हैं।"
+    },
+    "didYouKnow": {
+      "en": "Odisha holds the largest reserves of Manganese ore in India, while Madhya Pradesh (Balaghat mines) is often the leading producer.",
+      "hi": "भारत में मैंगनीज का सर्वाधिक भंडार ओडिशा में है, जबकि मध्य प्रदेश (बालाघाट) प्रमुख उत्पादक है।"
     }
   },
   {
@@ -657,6 +1031,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The edible kernel and water of coconut constitute the Endosperm.",
       "hi": "नारियल का खाने योग्य भाग भ्रूणपोष (Endosperm) होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In coconut (a drupe fruit), both the refreshing coconut water (free-nuclear endosperm) and the white fleshy kernel (cellular endosperm) constitute the Endosperm.",
+      "hi": "नारियल का पानी (मुक्त-केंद्रकीय भ्रूणपोष) और सफेद गूदा (कोशिकीय भ्रूणपोष) दोनों मिलकर 'भ्रूणपोष' (Endosperm) कहलाते हैं।"
+    },
+    "whyWrong": {
+      "en": "The fibrous husk is the mesocarp (part of pericarp), and the hard shell is the endocarp—neither is eaten.",
+      "hi": "नारियल का रेशेदार छिलका मध्यफलभित्ति (Mesocarp) और कठोर खोल अंतःफलभित्ति (Endocarp) होता है, जिन्हें खाया नहीं जाता।"
+    },
+    "keyTakeaway": {
+      "en": "Edible parts: Coconut = Endosperm; Mango = Mesocarp; Apple = Thalamus (False fruit); Litchi = Fleshy Aril.",
+      "hi": "खाने योग्य भाग: नारियल = भ्रूणपोष; आम = मध्यफलभित्ति; सेब = पुष्पासन; लीची = एरिल (Aril)।"
+    },
+    "didYouKnow": {
+      "en": "Tender coconut water is naturally sterile and rich in potassium and cytokinins, making it an excellent natural rehydration drink.",
+      "hi": "कच्चे नारियल का पानी प्राकृतिक रूप से पोटैशियम और साइटोकाइनिन से भरपूर होता है।"
     }
   },
   {
@@ -693,6 +1089,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Budget 2025 launched a 6-year mission focusing on Tur, Urad, and Masoor.",
       "hi": "बजट 2025 में तुअर, उड़द और मसूर पर केंद्रित 6-वर्षीय मिशन की घोषणा की गई।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Union Budget 2025–26 announced a 6-year 'Mission for Aatmanirbharta in Pulses' with a special focus on three deficit pulses: Tur (Arhar), Urad, and Masoor.",
+      "hi": "केंद्रीय बजट 2025–26 में 'दालों में आत्मनिर्भरता मिशन' के तहत तुअर (अरहर), उड़द और मसूर पर केंद्रित 6-वर्षीय मिशन की घोषणा की गई।"
+    },
+    "whyWrong": {
+      "en": "Statement b gives the wrong duration (5 years) and crop (Moong); statement c (Pulse Export Zones in every state) was not announced in Budget 2025.",
+      "hi": "कथन b में अवधि (5 वर्ष) व फसल (मूंग) गलत है, और कथन c (हर राज्य में निर्यात क्षेत्र) बजट में घोषित नहीं था।"
+    },
+    "keyTakeaway": {
+      "en": "Under this 6-year mission, central agencies NAFED and NCCF will procure 100% of Tur, Urad, and Masoor offered by registered farmers for the next 4 years.",
+      "hi": "इस मिशन के तहत केंद्रीय एजेंसियाँ NAFED और NCCF पंजीकृत किसानों से तुअर, उड़द और मसूर की खरीद करेंगी।"
+    },
+    "didYouKnow": {
+      "en": "India is the world's largest producer, consumer, and importer of pulses.",
+      "hi": "भारत विश्व में दालों का सबसे बड़ा उत्पादक, उपभोक्ता और आयातक देश है।"
     }
   },
   {
@@ -729,6 +1147,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 200, 1, 2 and 3 are valid; a Money Bill cannot be returned.",
       "hi": "अनुच्छेद 200 के तहत कथन 1, 2 और 3 सही हैं; धन विधेयक वापस नहीं लौटाया जा सकता।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under Article 200 of the Constitution, when an ordinary bill is presented to the Governor, they may (1) give assent, (2) return it for reconsideration, (3) withhold assent, or (4th option) reserve it for the President's consideration.",
+      "hi": "अनुच्छेद 200 के तहत राज्यपाल विधेयक पर सहमति दे सकता है (1), पुनर्विचार हेतु लौटा सकता है (2), सहमति रोक सकता है (3) या राष्ट्रपति के लिए आरक्षित रख सकता है।"
+    },
+    "whyWrong": {
+      "en": "Statement 4 is incorrect because a Money Bill is introduced only with the Governor's prior recommendation and CANNOT be returned by the Governor for reconsideration.",
+      "hi": "कथन 4 गलत है क्योंकि धन विधेयक (Money Bill) को राज्यपाल पुनर्विचार के लिए वापस नहीं लौटा सकता।"
+    },
+    "keyTakeaway": {
+      "en": "Article 200 = Governor's assent to State Bills; Article 201 = Bills reserved for the President's consideration.",
+      "hi": "अनुच्छेद 200 = राज्य विधेयकों पर राज्यपाल की स्वीकृति; अनुच्छेद 201 = राष्ट्रपति के विचारार्थ आरक्षित विधेयक।"
+    },
+    "didYouKnow": {
+      "en": "If the State Legislature passes a returned ordinary bill again (with or without amendments), the Governor MUST give assent to it.",
+      "hi": "यदि राज्य विधानमंडल लौटाए गए साधारण विधेयक को दोबारा पारित कर दे, तो राज्यपाल को उस पर स्वीकृति देनी ही होती है।"
     }
   },
   {
@@ -766,6 +1206,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Valence electrons in the outermost shell determine chemical reactivity and bonding.",
       "hi": "बाहरी कोश के वैलेंस इलेक्ट्रॉन परमाणु का रासायनिक व्यवहार तय करते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Chemical reactions involve the sharing, losing, or gaining of electrons in the outermost shell (valence electrons), so valence electrons govern an atom's valency and chemical properties.",
+      "hi": "रासायनिक अभिक्रियाओं में परमाणु के सबसे बाहरी कोश के इलेक्ट्रॉन (वैलेंस इलेक्ट्रॉन) ही भाग लेते हैं, इसलिए वे रासायनिक व्यवहार तय करते हैं।"
+    },
+    "whyWrong": {
+      "en": "Neutron number and mass number affect isotopic mass and nuclear stability, not chemical reactivity.",
+      "hi": "न्यूट्रॉन संख्या और द्रव्यमान संख्या समस्थानिक द्रव्यमान व नाभिकीय स्थिरता को प्रभावित करते हैं, रासायनिक व्यवहार को नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Elements in the same group of the Periodic Table have the same number of valence electrons and therefore show similar chemical properties.",
+      "hi": "आवर्त सारणी के एक ही वर्ग (Group) के तत्वों में वैलेंस इलेक्ट्रॉनों की संख्या समान होती है, इसलिए उनके रासायनिक गुण समान होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Isotopes of an element (like ¹²C and ¹⁴C) have different neutron numbers and atomic masses, yet identical chemical properties because they have the same valence electrons.",
+      "hi": "समस्थानिकों (Isotopes) का परमाणु भार अलग होता है, लेकिन समान वैलेंस इलेक्ट्रॉनों के कारण उनके रासायनिक गुण एक जैसे होते हैं।"
     }
   },
   {
@@ -802,6 +1264,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "States' share of taxes (~22%) > Interest (~20%) > Central Sector Schemes (~16%) > Centrally Sponsored Schemes (~8%).",
       "hi": "राज्यों का कर हिस्सा (~22%) > ब्याज (~20%) > केंद्रीय क्षेत्र योजना (~16%) > केंद्र प्रायोजित योजना (~8%)।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In the Union Budget 2025–26 'Rupee Goes To' chart, the descending order of expenditure shares is: States' share of taxes & duties (22%) > Interest payments (20%) > Central Sector Schemes (16%) > Centrally Sponsored Schemes (8%).",
+      "hi": "केंद्रीय बजट 2025–26 ('रुपया कहाँ जाता है') के अनुसार घटता क्रम है: राज्यों का कर हिस्सा (22%) > ब्याज भुगतान (20%) > केंद्रीय क्षेत्र योजनाएँ (16%) > केंद्र प्रायोजित योजनाएँ (8%)।"
+    },
+    "whyWrong": {
+      "en": "Option A swaps States' share (22%) and Interest payments (20%); Options B and D wrongly put Centrally Sponsored Schemes (8%) above Central Sector Schemes (16%).",
+      "hi": "विकल्प A में राज्यों का हिस्सा (22%) और ब्याज (20%) उल्टा है; विकल्प B और D में केंद्र प्रायोजित योजनाओं को ऊपर रखा गया है जो गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "Budget 2025–26 Top 3 Expenditure Outflows: States' Share of Taxes (22%) > Interest Payments (20%) > Central Sector Schemes (16%).",
+      "hi": "बजट 2025–26 में शीर्ष 3 व्यय: राज्यों का कर हिस्सा (22%) > ब्याज भुगतान (20%) > केंद्रीय क्षेत्र योजनाएँ (16%)।"
+    },
+    "didYouKnow": {
+      "en": "On the revenue side ('Rupee Comes From') in Budget 2025–26, Borrowings & Other Liabilities (24%) and Income Tax (22%) were the top two sources.",
+      "hi": "बजट 2025–26 में आय ('रुपया कहाँ से आता है') के शीर्ष दो स्रोत उधार व अन्य देयताएँ (24%) और आयकर (22%) थे।"
     }
   },
   {
@@ -839,6 +1323,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Angiosperm xylem consists of tracheids, vessels, xylem fibers, and xylem parenchyma.",
       "hi": "एंजियोस्पर्म जाइलम वाहिनिकाओं, वाहिकाओं और रेशों से बना होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Xylem in angiosperms (flowering plants) is a complex permanent tissue composed of four elements: tracheids, vessels, xylem fibers, and xylem parenchyma.",
+      "hi": "आवृतबीजी (Angiosperms) पौधों में जाइलम चार तत्वों—वाहिनिकाओं (Tracheids), वाहिकाओं (Vessels), जाइलम रेशों और जाइलम पैरेन्काइमा—से बना होता है।"
+    },
+    "whyWrong": {
+      "en": "Sieve elements belong to Phloem (not Xylem), and options B and D are incomplete because angiosperm xylem characteristically contains BOTH tracheids and vessels.",
+      "hi": "चालनी (Sieve) तत्व फ्लोएम का भाग हैं, और विकल्प B व D अधूरे हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Presence of Xylem Vessels is a characteristic feature of Angiosperms (absent in most Gymnosperms and Pteridophytes).",
+      "hi": "जाइलम वाहिकाओं (Vessels) की उपस्थिति आवृतबीजी (Angiosperms) पौधों की प्रमुख विशेषता है।"
+    },
+    "didYouKnow": {
+      "en": "Among the four components of xylem, ONLY Xylem Parenchyma is living; tracheids, vessels, and xylem fibers are dead at maturity.",
+      "hi": "जाइलम के चार घटकों में केवल 'जाइलम पैरेन्काइमा' जीवित होता है, बाकी तीनों परिपक्व होने पर मृत होते हैं।"
     }
   },
   {
@@ -876,6 +1382,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Persian ruler Nadir Shah looted the Peacock Throne in 1739 after defeating Muhammad Shah.",
       "hi": "फ़ारसी आक्रमणकारी नादिर शाह 1739 में मयूर सिंहासन ले गया था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "After defeating Mughal Emperor Muhammad Shah at the Battle of Karnal (February 1739), Persian invader Nadir Shah sacked Delhi and carried away Shah Jahan's Peacock Throne (Takht-i-Taus) and the Koh-i-Noor diamond.",
+      "hi": "फरवरी 1739 में करनाल के युद्ध में मुहम्मद शाह को हराने के बाद फ़ारसी आक्रमणकारी नादिर शाह दिल्ली से मयूर सिंहासन (तख्त-ए-ताऊस) और कोहिनूर हीरा ले गया।"
+    },
+    "whyWrong": {
+      "en": "Ahmad Shah Abdali invaded later (1748–1761, Third Battle of Panipat); Genghis Khan was from the 13th century.",
+      "hi": "अहमद शाह अब्दाली ने बाद में (1748–1761) आक्रमण किया था, और चंगेज़ खान 13वीं सदी का था।"
+    },
+    "keyTakeaway": {
+      "en": "Battle of Karnal (1739): Nadir Shah ('Napoleon of Iran') defeated Muhammad Shah Rangila.",
+      "hi": "करनाल का युद्ध (1739): नादिर शाह ('ईरान का नेपोलियन') ने मुहम्मद शाह रंगीला को हराया।"
+    },
+    "didYouKnow": {
+      "en": "The chief architect/goldsmith who designed Shah Jahan's Peacock Throne was Bebadal Khan.",
+      "hi": "शाहजहाँ के मयूर सिंहासन का मुख्य शिल्पकार बेबादल खान था।"
     }
   },
   {
@@ -912,6 +1440,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Turkey imposed restrictions/ban on arms exports to India.",
       "hi": "तुर्की ने भारत को हथियारों के निर्यात पर प्रतिबंध लगाया है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Turkey imposed a ban/restriction on the export of arms and defence-related items to India amid geopolitical tensions and its alignment with Pakistan.",
+      "hi": "तुर्की ने भू-राजनीतिक तनावों के बीच भारत को हथियारों और रक्षा संबंधी वस्तुओं के निर्यात पर प्रतिबंध लगाया।"
+    },
+    "whyWrong": {
+      "en": "Russia is India's largest long-standing defence supplier, while UAE and Qatar maintain strategic/economic ties with India.",
+      "hi": "रूस भारत का सबसे बड़ा पारंपरिक रक्षा आपूर्तिकर्ता है, जबकि यूएई और क़तार के साथ भारत के रणनीतिक संबंध हैं।"
+    },
+    "keyTakeaway": {
+      "en": "India's top defence import partners (SIPRI data): Russia, France, Israel, and the USA.",
+      "hi": "भारत के प्रमुख रक्षा आपूर्तिकर्ता देश: रूस, फ्रांस, इज़राइल और अमेरिका।"
+    },
+    "didYouKnow": {
+      "en": "In 2022, Turkey officially changed its English name at the United Nations from 'Turkey' to 'Türkiye'.",
+      "hi": "2022 में तुर्की ने संयुक्त राष्ट्र में अपना आधिकारिक अंग्रेजी नाम बदलकर 'तुर्किये' (Türkiye) कर दिया।"
     }
   },
   {
@@ -948,6 +1498,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Bihar's plain largely falls under Koppen's 'Cwg' (Monsoon with dry winter).",
       "hi": "कोपेन वर्गीकरण के अनुसार बिहार मुख्यतः 'Cwg' जलवायु क्षेत्र में आता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under Koppen's climate classification, most of the Ganga Plain—including North and Central Bihar—falls under the 'Cwg' type (Mesothermal / Monsoon type with dry winter).",
+      "hi": "कोपेन के जलवायु वर्गीकरण के अनुसार गंगा का मैदानी क्षेत्र (बिहार का अधिकांश भाग) 'Cwg' (शुष्क शीत ऋतु वाली मानसूनी जलवायु) के अंतर्गत आता है।"
+    },
+    "whyWrong": {
+      "en": "Aw represents Tropical Savanna (southernmost fringe of Bihar/Peninsular India); Bshw is Semi-arid steppe (Rajasthan); As is Coromandel coast (dry summer).",
+      "hi": "Aw उष्णकटिबंधीय सवाना (दक्षिणी सीमा/प्रायद्वीपीय भारत), Bshw अर्ध-शुष्क (राजस्थान) और As कोरोमंडल तट की जलवायु है।"
+    },
+    "keyTakeaway": {
+      "en": "Koppen's Bihar Climate: North & Central Bihar = Cwg (dominant); Extreme South Bihar = Aw.",
+      "hi": "कोपेन के अनुसार बिहार: अधिकांश भाग (उत्तर व मध्य बिहार) = Cwg; सुदूर दक्षिण बिहार = Aw।"
+    },
+    "didYouKnow": {
+      "en": "In Koppen's code 'Cwg': 'C' = warm temperate, 'w' = dry winter, and 'g' = Ganga-type temperature regime (hottest month occurs before the summer monsoon).",
+      "hi": "'Cwg' में 'g' का अर्थ 'गंगा-प्रकार' (Ganga-type) होता है, जहाँ सबसे गर्म महीना मानसून आने से पहले होता है।"
     }
   },
   {
@@ -986,6 +1558,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "James Clerk Maxwell proved light is an electromagnetic wave.",
       "hi": "जेम्स क्लार्क मैक्सवेल ने यह सिद्धांत दिया था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Scottish physicist James Clerk Maxwell unified electricity and magnetism through Maxwell's equations (1864–65) and predicted that light is a transverse electromagnetic wave.",
+      "hi": "स्कॉटिश भौतिक विज्ञानी जेम्स क्लार्क मैक्सवेल ने विद्युत और चुंबकत्व को एकीकृत कर यह सिद्धांत दिया कि प्रकाश एक विद्युत चुंबकीय तरंग है।"
+    },
+    "whyWrong": {
+      "en": "Newton proposed the corpuscular (particle) theory of light; Oersted discovered magnetic effect of current; Faraday discovered electromagnetic induction.",
+      "hi": "न्यूटन ने प्रकाश का कणिका सिद्धांत दिया, ऑरस्टेड ने धारा का चुंबकीय प्रभाव और फैराडे ने विद्युत चुंबकीय प्रेरण की खोज की।"
+    },
+    "keyTakeaway": {
+      "en": "Maxwell predicted EM waves theoretically; Heinrich Hertz experimentally produced and verified them in 1887.",
+      "hi": "मैक्सवेल ने विद्युत चुंबकीय तरंगों की सैद्धांतिक भविष्यवाणी की और हेनरिक हर्ट्ज़ ने 1887 में इन्हें प्रयोग द्वारा सिद्ध किया।"
+    },
+    "didYouKnow": {
+      "en": "Maxwell's speed of electromagnetic waves in vacuum is given by c = 1 / √(μ₀ε₀) ≈ 3 × 10⁸ m/s.",
+      "hi": "निर्वात में विद्युत चुंबकीय तरंगों की चाल का सूत्र c = 1 / √(μ₀ε₀) है।"
     }
   },
   {
@@ -1023,6 +1617,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Removing the apical bud eliminates auxin inhibition, allowing lateral buds to grow.",
       "hi": "शीर्षस्थ कलियों को हटाने से पार्श्व कलियों की वृद्धि को बढ़ावा मिलता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In apical dominance, Auxin produced at the growing shoot tip (apical bud) inhibits the growth of lateral (axillary) buds. Removing the apical bud (decapitation) removes this inhibition and promotes lateral branching.",
+      "hi": "शीर्षस्थ प्रभुत्व में शीर्षस्थ कली में बनने वाला ऑक्सिन पार्श्व कलियों की वृद्धि को रोकता है। शीर्षस्थ कली को हटाने (Decapitation) से पार्श्व कलियाँ तेजी से बढ़ती हैं।"
+    },
+    "whyWrong": {
+      "en": "Auxin INHIBITS (does not stimulate) lateral buds, whereas Cytokinin counteracts apical dominance and promotes lateral bud growth.",
+      "hi": "ऑक्सिन पार्श्व कलियों को उत्तेजित नहीं बल्कि बाधित करता है, जबकि साइटोकाइनिन पार्श्व वृद्धि को बढ़ावा देता है।"
+    },
+    "keyTakeaway": {
+      "en": "Decapitation (removing shoot tips) is widely used in tea plantations and hedge-making to produce bushy plants.",
+      "hi": "चाय के बागानों और झाड़ियों को घना बनाने के लिए शीर्षस्थ कलियों की छँटाई (Decapitation) की जाती है।"
+    },
+    "didYouKnow": {
+      "en": "Auxin (IAA) was the first plant hormone to be discovered (studied by Charles Darwin and isolated by F.W. Went).",
+      "hi": "ऑक्सिन (IAA) खोजा जाने वाला पहला पादप हार्मोन था।"
     }
   },
   {
@@ -1059,6 +1675,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Both statements a and b are true (from the 2023/24 HDR released in 2024), so neither is false.",
       "hi": "दोनों कथन सत्य हैं, इसलिए न तो a और न ही b असत्य है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Both statements a and b are TRUE as per UNDP's Human Development Report 2023–24 (released in March 2024): its theme was 'Breaking the Gridlock: Reimagining Cooperation in a Polarized World' and India ranked 134th out of 193 countries. Since the question asks which is NOT true, 'Neither a nor b' is correct.",
+      "hi": "UNDP की मानव विकास रिपोर्ट 2023–24 के अनुसार दोनों कथन a और b बिल्कुल सत्य हैं (भारत की रैंक 134 थी)। चूंकि प्रश्न में पूछा गया है कि कौन-सा सत्य 'नहीं' है, इसलिए 'न तो a और न ही b' सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "Because neither statement is false, selecting Only a, Only b, or Both a and b is incorrect.",
+      "hi": "कोई भी कथन असत्य नहीं है, इसलिए अन्य विकल्प गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "HDI (published by UNDP) is based on 3 dimensions: Life Expectancy at birth (Health), Mean & Expected Years of Schooling (Education), and GNI per capita (PPP).",
+      "hi": "HDI (UNDP द्वारा जारी) के 3 आधार हैं: जीवन प्रत्याशा (स्वास्थ्य), शिक्षा (स्कूली शिक्षा के वर्ष) और प्रति व्यक्ति GNI।"
+    },
+    "didYouKnow": {
+      "en": "The Human Development Index (HDI) was developed in 1990 by Pakistani economist Mahbub ul Haq along with Indian Nobel laureate Amartya Sen.",
+      "hi": "मानव विकास सूचकांक (HDI) को 1990 में महबूब उल हक और भारतीय नोबेल विजेता अमर्त्य सेन ने विकसित किया था।"
     }
   },
   {
@@ -1096,6 +1734,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Nickel, Iron, and Cobalt are ferromagnetic substances.",
       "hi": "निकल एक लौह-चुम्बकीय पदार्थ है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Nickel (Ni), along with Iron (Fe), Cobalt (Co), and Gadolinium (Gd), is strongly attracted by a magnetic field and can be permanently magnetized—making it ferromagnetic.",
+      "hi": "निकल (Ni), लोहा (Fe) और कोबाल्ट (Co) चुंबकीय क्षेत्र द्वारा प्रबल रूप से आकर्षित होते हैं और स्थायी चुंबक बना सकते हैं, इसलिए ये लौह-चुम्बकीय (Ferromagnetic) हैं।"
+    },
+    "whyWrong": {
+      "en": "Gold and wood are diamagnetic (weakly repelled by magnets), while pure manganese is paramagnetic/antiferromagnetic at room temperature.",
+      "hi": "सोना और लकड़ी प्रतिचुम्बकीय (Diamagnetic) हैं, जबकि मैंगनीज सामान्य ताप पर अनुचुम्बकीय होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Classic Ferromagnetic Trio: Iron (Fe), Cobalt (Co), and Nickel (Ni).",
+      "hi": "प्रमुख लौह-चुम्बकीय त्रिक: लोहा (Fe), कोबाल्ट (Co) और निकल (Ni)।"
+    },
+    "didYouKnow": {
+      "en": "Above a specific temperature called the 'Curie Temperature', a ferromagnetic material loses its ferromagnetism and becomes paramagnetic.",
+      "hi": "'क्यूरी ताप' (Curie Temperature) से ऊपर गर्म करने पर लौह-चुम्बकीय पदार्थ अपना लौह-चुम्बकत्व खोकर अनुचुम्बकीय बन जाते हैं।"
     }
   },
   {
@@ -1133,6 +1793,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Questions on matters sub-judice (pending before a court) are inadmissible in Parliament.",
       "hi": "न्यायालय में विचाराधीन (Sub-judice) विषय पर संसद में प्रश्न नहीं पूछा जा सकता।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under the Rules of Procedure and Conduct of Business in Parliament, questions relating to matters that are sub-judice (currently pending adjudication before any court of law) are inadmissible to preserve judicial independence.",
+      "hi": "संसद के प्रक्रिया एवं कार्य संचालन नियमों के अनुसार, जो विषय किसी न्यायालय में विचाराधीन (Sub-judice) हैं, उन पर प्रश्न नहीं पूछा जा सकता ताकि न्यायपालिका की स्वतंत्रता बनी रहे।"
+    },
+    "whyWrong": {
+      "en": "Starred questions (oral answer + supplementary questions allowed), Short Notice questions (urgent public importance), and Supplementary questions are all standard permissible parliamentary tools.",
+      "hi": "तारांकित प्रश्न, अल्प सूचना प्रश्न और पूरक प्रश्न—ये तीनों संसद में प्रश्नकाल के दौरान पूछे जाने वाले वैध प्रश्न प्रकार हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Question Hour (first hour of parliamentary sitting): Starred (oral + supplementary allowed), Unstarred (written, no supplementary), Short Notice (<10 days' notice, oral).",
+      "hi": "प्रश्नकाल: तारांकित (मौखिक + पूरक प्रश्न), अतारांकित (लिखित, पूरक नहीं), अल्प सूचना (10 दिन से कम नोटिस, मौखिक)।"
+    },
+    "didYouKnow": {
+      "en": "Similarly, Article 121 bars Parliament from discussing the conduct of any Supreme Court or High Court judge in the discharge of their duties, except during a removal motion.",
+      "hi": "अनुच्छेद 121 के तहत महाभियोग प्रस्ताव को छोड़कर संसद में किसी न्यायाधीश के आचरण पर चर्चा नहीं की जा सकती।"
     }
   },
   {
@@ -1170,6 +1852,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Sublimation=2, Distillation=1, Evaporation=5, Filtration=4, Condensation=3.",
       "hi": "सही मिलान: i-2, ii-1, iii-5, iv-4, v-3."
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The correct matches are: Sublimation (solid directly to gas, e.g., camphor) = 2; Distillation (separating miscible liquids by boiling points) = 1; Evaporation (liquid to vapour below boiling point) = 5; Filtration (separating insoluble solid from liquid) = 4; Condensation (gas to liquid) = 3.",
+      "hi": "सही मिलान: ऊर्ध्वपातन (ठोस से सीधे गैस) = 2, आसवन = 1, वाष्पीकरण = 5, निस्पंदन = 4, और संघनन (गैस से द्रव) = 3।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D mismatch the phase-change and separation definitions of sublimation and condensation.",
+      "hi": "विकल्प A, B और D में ऊर्ध्वपातन और संघनन की परिभाषाओं का मिलान गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "Common sublimable substances asked in exams: Camphor, Naphthalene, Ammonium chloride (NH₄Cl), Iodine, and Dry Ice (solid CO₂).",
+      "hi": "ऊर्ध्वपातन दर्शाने वाले प्रमुख पदार्थ: कपूर, नेफ़थलीन, अमोनियम क्लोराइड, आयोडीन और शुष्क बर्फ (ठोस CO₂)।"
+    },
+    "didYouKnow": {
+      "en": "Fractional distillation is used in oil refineries to separate crude petroleum into petrol, diesel, kerosene, and LPG.",
+      "hi": "तेल शोधनशालाओं में कच्चे पेट्रोलियम से पेट्रोल, डीज़ल व केरोसिन अलग करने के लिए प्रभाजी आसवन (Fractional distillation) का उपयोग होता है।"
     }
   },
   {
@@ -1207,6 +1911,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Temperate zone lies between 40° and 60° latitudes.",
       "hi": "शीतोष्ण (Temperate) जलवायु क्षेत्र 40°–60° अक्षांश के आसपास स्थित है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Temperate Zone lies in the mid-latitudes (broadly between 23.5° and 66.5°, with its core cool-temperate belt around 40°–60° N/S), characterized by moderate temperatures and four distinct seasons.",
+      "hi": "शीतोष्ण (Temperate) जलवायु क्षेत्र मध्य अक्षांशों (मुख्यतः 40°–60° उत्तर/दक्षिण) में स्थित है, जहाँ मध्यम तापमान और चार स्पष्ट ऋतुएँ होती हैं।"
+    },
+    "whyWrong": {
+      "en": "Tropical lies between 0°–23.5°, Subtropical around 23.5°–35°/40°, and Arctic/Polar beyond 66.5° latitude.",
+      "hi": "उष्णकटिबंधीय 0°–23.5°, उपोष्णकटिबंधीय ~23.5°–35° और आर्कटिक/ध्रुवीय क्षेत्र 66.5° के पार स्थित है।"
+    },
+    "keyTakeaway": {
+      "en": "Earth's 3 Heat Zones: Torrid/Tropical (0°–23.5°) • Temperate (23.5°–66.5°) • Frigid/Polar (66.5°–90°).",
+      "hi": "पृथ्वी के 3 ताप कटिबंध: उष्ण (0°–23.5°) • शीतोष्ण (23.5°–66.5°) • शीत (66.5°–90°)।"
+    },
+    "didYouKnow": {
+      "en": "In the Southern Hemisphere between 40°S and 60°S, strong westerly winds blow unimpeded over oceans, famously called the 'Roaring Forties' and 'Furious Fifties'.",
+      "hi": "दक्षिणी गोलार्ध में 40°S–60°S के बीच चलने वाली तीव्र पछुआ पवनों को 'गरजता चालीसा' और 'प्रचंड पचासा' कहा जाता है।"
     }
   },
   {
@@ -1244,6 +1970,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "All three statements about the Vijayanagara Empire are correct.",
       "hi": "विजयनगर साम्राज्य के संबंध में तीनों कथन सही हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "All three statements are correct: Harihara I and Bukka I founded Vijayanagara in 1336 CE on the banks of the Tungabhadra; Krishnadevaraya authored 'Amuktamalyada' in Telugu; and after the Battle of Talikota (1565), the Deccan Sultanates sacked Hampi.",
+      "hi": "तीनों कथन सही हैं: 1336 में हरिहर व बुक्का ने स्थापना की, कृष्णदेवराय ने तेलुगु में 'आमुक्तमाल्यद' लिखा, और 1565 के तालीकोटा युद्ध के बाद हम्पी को लूटा गया।"
+    },
+    "whyWrong": {
+      "en": "Since every statement is historically verified, 'All three' is the correct choice.",
+      "hi": "तीनों कथन ऐतिहासिक रूप से सत्य हैं, इसलिए 'तीनों' सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "4 Dynasties of Vijayanagara (Chronological): Sangama → Saluva → Tuluva (Krishnadevaraya) → Aravidu.",
+      "hi": "विजयनगर के 4 राजवंश (क्रम से): संगम → सालुव → तुलुव (कृष्णदेवराय) → अराविडु।"
+    },
+    "didYouKnow": {
+      "en": "The Battle of Talikota (January 1565) is also known as the 'Battle of Rakshasa-Tangadi' or 'Battle of Bannihatti'.",
+      "hi": "तालीकोटा के युद्ध (1565) को 'राक्षसी-तंगड़ी का युद्ध' या 'बन्नीहट्टी का युद्ध' भी कहा जाता है।"
     }
   },
   {
@@ -1280,6 +2028,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "India assumed the Chairmanship of ADPC for 2024–25.",
       "hi": "भारत ने 2024-25 के लिए ADPC की अध्यक्षता संभाली है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "India assumed the Chairmanship of the Asian Disaster Preparedness Center (ADPC) for the 2024–25 term from China in July 2024 in Bangkok.",
+      "hi": "भारत ने जुलाई 2024 में बैंकॉक में चीन से 2024-25 कार्यकाल के लिए एशियाई आपदा तैयारी केंद्र (ADPC) की अध्यक्षता ग्रहण की।"
+    },
+    "whyWrong": {
+      "en": "Thailand hosts ADPC's headquarters (Bangkok), but the 2024–25 Chairmanship was assumed by India.",
+      "hi": "थाईलैंड (बैंकॉक) में ADPC का मुख्यालय है, जबकि 2024-25 की अध्यक्षता भारत ने संभाली।"
+    },
+    "keyTakeaway": {
+      "en": "ADPC is an autonomous international organization headquartered in Bangkok, Thailand, with 9 founding member countries including India.",
+      "hi": "ADPC का मुख्यालय बैंकॉक (थाईलैंड) में है और भारत इसके 9 संस्थापक सदस्य देशों में से एक है।"
+    },
+    "didYouKnow": {
+      "en": "India also spearheaded the global Coalition for Disaster Resilient Infrastructure (CDRI), launched by PM Modi at the UN Climate Summit in 2019 (HQ: New Delhi).",
+      "hi": "भारत ने आपदा प्रतिरोधी बुनियादी ढाँचे के लिए गठबंधन (CDRI, मुख्यालय: नई दिल्ली) की भी पहल की है।"
     }
   },
   {
@@ -1317,6 +2087,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "National Turmeric Board headquarters is located at Nizamabad, Telangana.",
       "hi": "राष्ट्रीय हल्दी बोर्ड का मुख्यालय निजामाबाद, तेलंगाना में है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The headquarters of the National Turmeric Board (under the Ministry of Commerce and Industry) is located in Nizamabad, Telangana—one of India's largest turmeric-producing hubs.",
+      "hi": "भारतीय राष्ट्रीय हल्दी बोर्ड (वाणिज्य एवं उद्योग मंत्रालय के अंतर्गत) का मुख्यालय निजामाबाद, तेलंगाना में स्थापित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "Kochi is the HQ of the Spices Board of India; Kolkata is the HQ of the Tea Board of India.",
+      "hi": "कोच्चि में भारतीय मसाला बोर्ड (Spices Board) और कोलकाता में भारतीय चाय बोर्ड (Tea Board) का मुख्यालय है।"
+    },
+    "keyTakeaway": {
+      "en": "Commodity Boards HQs: Turmeric → Nizamabad; Spices → Kochi; Tea → Kolkata; Coffee → Bengaluru; Rubber → Kottayam; Tobacco → Guntur.",
+      "hi": "प्रमुख बोर्ड मुख्यालय: हल्दी → निजामाबाद; मसाला → कोच्चि; चाय → कोलकाता; कॉफी → बेंगलुरु; रबर → कोट्टायम।"
+    },
+    "didYouKnow": {
+      "en": "India is the world's largest producer, consumer, and exporter of turmeric, accounting for over 70% of global production.",
+      "hi": "भारत विश्व में हल्दी का सबसे बड़ा उत्पादक, उपभोक्ता और निर्यातक है (वैश्विक उत्पादन में 70% से अधिक हिस्सा)।"
     }
   },
   {
@@ -1354,6 +2146,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Since H = I²Rt, doubling current makes heat 4 times.",
       "hi": "H = I²Rt के अनुसार धारा दोगुनी करने पर ऊष्मा 4 गुना हो जाती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "By Joule's Law of Heating, H = I²Rt. Since heat (H) is directly proportional to the square of current (I²), doubling the current (2I) produces (2)² = 4 times the original heat.",
+      "hi": "जूल के तापन नियम (H = I²Rt) के अनुसार उत्पन्न ऊष्मा धारा के वर्ग के समानुपाती होती है। अतः धारा दोगुनी (2I) करने पर ऊष्मा (2)² = 4 गुना हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "Heat increases linearly with resistance (R) and time (t), NOT with current (I); therefore 'Twice' is a common mistake.",
+      "hi": "ऊष्मा प्रतिरोध (R) व समय (t) के समानुपाती होती है, लेकिन धारा के वर्ग (I²) के समानुपाती होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Joule's Law of Heating: H = I²Rt = VIt = (V²/R)t.",
+      "hi": "जूल का तापन नियम: H = I²Rt = VIt = (V²/R)t।"
+    },
+    "didYouKnow": {
+      "en": "Electric irons, toasters, and room heaters use Nichrome wire (alloy of Ni, Cr, Mn, Fe) because of its high resistivity and high melting point.",
+      "hi": "इलेक्ट्रिक आयरन और हीटर में नाइक्रोम (Nichrome) तार का प्रयोग उच्च प्रतिरोधकता और उच्च गलनांक के कारण होता है।"
     }
   },
   {
@@ -1390,6 +2204,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Kunwar Singh defeated Captain Le Grand in his final battle in April 1858.",
       "hi": "कुंवर सिंह ने अप्रैल 1858 में कप्तान ले ग्रैंड के खिलाफ अपना अंतिम युद्ध लड़ा था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "On 23 April 1858, despite being severely wounded (having lost his arm while crossing the Ganga at Shivpur Ghat), Babu Kunwar Singh fought his final battle near Jagdishpur and decisively defeated British Captain Le Grand.",
+      "hi": "23 अप्रैल 1858 को गंभीर रूप से घायल होने के बावजूद बाबू कुँवर सिंह ने जगदीशपुर के पास अपना अंतिम युद्ध लड़ा और ब्रिटिश कप्तान ले ग्रैंड को पराजित किया।"
+    },
+    "whyWrong": {
+      "en": "Vincent Eyre fought Kunwar Singh earlier at Bibiganj (Aug 1857); Brigadier Douglas pursued him near the Ganga crossing before he reached Jagdishpur.",
+      "hi": "विंसेंट आयर से पहले बीबीगंज (अगस्त 1857) में और ब्रिगेडियर डगलस से गंगा पार करते समय संघर्ष हुआ था; अंतिम युद्ध ले ग्रैंड के विरुद्ध था।"
+    },
+    "keyTakeaway": {
+      "en": "23 April is celebrated every year in Bihar as 'Vijayotsav Diwas' in honour of Babu Kunwar Singh's victory over Captain Le Grand.",
+      "hi": "कैप्टन ले ग्रैंड पर बाबू कुँवर सिंह की विजय की स्मृति में बिहार में हर वर्ष 23 अप्रैल को 'विजयोत्सव दिवस' मनाया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "After Kunwar Singh's death on 26 April 1858, his younger brother Amar Singh continued guerrilla resistance against the British from the Kaimur hills.",
+      "hi": "26 अप्रैल 1858 को कुँवर सिंह के निधन के बाद उनके छोटे भाई अमर सिंह ने कैमूर की पहाड़ियों से अंग्रेजों के विरुद्ध संघर्ष जारी रखा।"
     }
   },
   {
@@ -1427,6 +2263,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Radio < Infrared < Visible < UV < Gamma in increasing order of frequency.",
       "hi": "बढ़ती आवृत्ति का क्रम: Radio < infrared < visible < uv < gamma."
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In order of increasing frequency (and increasing photon energy E = hν), the electromagnetic spectrum progresses as: Radio waves < Microwaves < Infrared < Visible < Ultraviolet < X-rays < Gamma rays.",
+      "hi": "बढ़ती आवृत्ति (और बढ़ती ऊर्जा) का सही क्रम है: रेडियो < अवरक्त (Infrared) < दृश्य (Visible) < पराबैंगनी (UV) < गामा किरणें।"
+    },
+    "whyWrong": {
+      "en": "Radio waves have the LOWEST frequency (and longest wavelength), so any option not starting with Radio is wrong; Infrared lies below Visible, not above.",
+      "hi": "रेडियो तरंगों की आवृत्ति सबसे कम होती है और अवरक्त (Infrared) की आवृत्ति दृश्य प्रकाश से कम होती है।"
+    },
+    "keyTakeaway": {
+      "en": "Mnemonic (Increasing Frequency): 'Raging Martians Invaded Venus Using X-ray Guns' (Radio → Micro → IR → Visible → UV → X-ray → Gamma).",
+      "hi": "बढ़ती आवृत्ति क्रम: रेडियो → माइक्रोवेव → अवरक्त → दृश्य → पराबैंगनी → एक्स-रे → गामा।"
+    },
+    "didYouKnow": {
+      "en": "Gamma rays have the highest frequency and penetrating power, emitted during radioactive nuclear decay.",
+      "hi": "गामा किरणों की आवृत्ति और भेदन क्षमता सर्वाधिक होती है, जो रेडियोधर्मी नाभिकीय क्षय में उत्सर्जित होती हैं।"
     }
   },
   {
@@ -1464,6 +2322,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 222, the President transfers High Court Judges.",
       "hi": "अनुच्छेद 222 के तहत राष्ट्रपति उच्च न्यायालय के न्यायाधीशों का स्थानांतरण करता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under Article 222 of the Indian Constitution, the President of India has the power to transfer a Judge from one High Court to another after consultation with the Chief Justice of India (and the Supreme Court Collegium).",
+      "hi": "भारतीय संविधान के अनुच्छेद 222 के अंतर्गत राष्ट्रपति भारत के मुख्य न्यायाधीश के परामर्श के बाद किसी न्यायाधीश का एक उच्च न्यायालय से दूसरे उच्च न्यायालय में स्थानांतरण कर सकते हैं।"
+    },
+    "whyWrong": {
+      "en": "Parliament can only establish/extend High Court jurisdiction or pass a removal motion; neither PMO nor a High Court Chief Justice has transfer authority.",
+      "hi": "संसद, प्रधानमंत्री कार्यालय या उच्च न्यायालय के मुख्य न्यायाधीश के पास स्थानांतरण की संवैधानिक शक्ति नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "High Court Judges: Appointment (Art. 217) = President; Transfer (Art. 222) = President; Oath (Art. 219) = Governor of the State.",
+      "hi": "उच्च न्यायालय के न्यायाधीश: नियुक्ति (अनु. 217) = राष्ट्रपति; स्थानांतरण (अनु. 222) = राष्ट्रपति; शपथ (अनु. 219) = राज्यपाल।"
+    },
+    "didYouKnow": {
+      "en": "Patna High Court was established on 3 February 1916, and its first Chief Justice was Sir Edward Maynard Des Champs Chamier.",
+      "hi": "पटना उच्च न्यायालय की स्थापना 3 फरवरी 1916 को हुई थी।"
     }
   },
   {
@@ -1501,6 +2381,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Stratospheric ozone in the upper atmosphere protects life from UV radiation.",
       "hi": "ऊपरी वायुमंडल में ओज़ोन परत हानिकारक UV किरणों से सुरक्षा करती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Statement C is INCORRECT: Ozone in the UPPER atmosphere (Stratosphere) is 'Good Ozone'—it acts as a protective shield absorbing harmful UV radiation from the Sun. It is ground-level (Tropospheric) ozone that is a harmful pollutant.",
+      "hi": "कथन C गलत है: ऊपरी वायुमंडल (समतापमंडल) की ओज़ोन 'अच्छी ओज़ोन' है जो सूर्य की हानिकारक UV किरणों से जीवों की रक्षा करती है (निचले क्षोभमंडल की ओज़ोन हानिकारक होती है)।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D are all true NCERT Class 12 Biology statements (natural greenhouse effect keeps Earth at ~15°C instead of −18°C; natural eutrophication is slow aging of lakes).",
+      "hi": "विकल्प A, B और D तीनों NCERT के अनुसार पूर्णतः सत्य कथन हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Stratospheric Ozone = Good (UV shield); Tropospheric Ozone = Bad (secondary air pollutant, component of photochemical smog).",
+      "hi": "समतापमंडलीय ओज़ोन = रक्षक (Good Ozone); क्षोभमंडलीय ओज़ोन = प्रदूषक (Bad Ozone)।"
+    },
+    "didYouKnow": {
+      "en": "World Ozone Day is celebrated every year on 16 September to commemorate the signing of the Montreal Protocol in 1987.",
+      "hi": "1987 के मॉन्ट्रियल प्रोटोकॉल की स्मृति में प्रतिवर्ष 16 सितंबर को 'विश्व ओज़ोन दिवस' मनाया जाता है।"
     }
   },
   {
@@ -1537,6 +2439,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Only Statement 1 is correct; total Bihar plain is ~90,650 sq km (North ~56,980, South ~33,670).",
       "hi": "केवल कथन 1 सही है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Only Statement 1 is correct: excluding the Shivalik/Someshwar hills in West Champaran, the North Bihar plain is a remarkably flat alluvial plain formed by Himalayan rivers.",
+      "hi": "केवल कथन 1 सही है: पश्चिमी चंपारण की सोमेश्वर/शिवालिक पहाड़ियों को छोड़कर उत्तर बिहार का मैदान पूर्णतः समतल जलोढ़ मैदान है।"
+    },
+    "whyWrong": {
+      "en": "Statements 2 and 3 give wrong areas: Bihar's TOTAL geographical area is 94,163 sq km (total plain ~90,650 sq km), of which North Bihar plain is ~56,980 sq km and South Bihar plain is ~33,670 sq km.",
+      "hi": "कथन 2 और 3 गलत हैं क्योंकि पूरे बिहार का कुल क्षेत्रफल ही 94,163 वर्ग किमी है—इसमें उत्तर बिहार का मैदान ~56,980 वर्ग किमी और दक्षिण बिहार का मैदान ~33,670 वर्ग किमी है।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar Total Area = 94,163 sq km (96% is Ganga Plain: North Bihar ~56,980 sq km + South Bihar ~33,670 sq km).",
+      "hi": "बिहार का कुल क्षेत्रफल = 94,163 वर्ग किमी (लगभग 96% मैदानी भाग है)।"
+    },
+    "didYouKnow": {
+      "en": "Someshwar Fort (874 m) in the Someshwar Range of West Champaran is the highest peak in Bihar.",
+      "hi": "पश्चिमी चंपारण की सोमेश्वर श्रेणी में स्थित सोमेश्वर किला (874 मी.) बिहार की सबसे ऊँची चोटी है।"
     }
   },
   {
@@ -1574,6 +2498,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Nymph is the immature form of a cockroach.",
       "hi": "निम्फ तिलचट्टे की युवा अवस्था है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Cockroaches undergo incomplete metamorphosis (paurometabolous development): Egg → Nymph → Adult. The nymph looks like a smaller wingless adult and moults ~13 times to become an adult.",
+      "hi": "तिलचट्टे (Cockroach) में अपूर्ण कायांतरण होता है (अंडा → निम्फ → वयस्क); निम्फ तिलचट्टे की युवा अवस्था है जो लगभग 13 बार निर्मोचन करके वयस्क बनता है।"
+    },
+    "whyWrong": {
+      "en": "Butterflies (caterpillar), beetles (grub), and houseflies (maggot) undergo complete metamorphosis with larval and pupal stages, not a nymph stage.",
+      "hi": "तितली (कैटरपिलर), भृंग (ग्रब) और घरेलू मक्खी (मैगट) में पूर्ण कायांतरण (लार्वा व प्यूपा अवस्था) होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Young stages: Cockroach/Grasshopper = Nymph; Butterfly = Caterpillar; Housefly = Maggot; Mosquito = Wriggler.",
+      "hi": "युवा अवस्थाएँ: तिलचट्टा/टिड्डा = निम्फ; तितली = कैटरपिलर; मक्खी = मैगट।"
+    },
+    "didYouKnow": {
+      "en": "Cockroaches have an open circulatory system with a 13-chambered tubular heart and colourless blood (haemolymph) lacking haemoglobin.",
+      "hi": "तिलचट्टे में 13 कक्षों वाला हृदय और रंगहीन रक्त (हीमोलिम्फ) होता है।"
     }
   },
   {
@@ -1610,6 +2556,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Gogabeel is in Katihar (ii), so it is NOT in i, iii, and iv.",
       "hi": "गोगाबील कटिहार (ii) में स्थित है, अतः i, iii और iv में नहीं है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Gogabeel Lake (Bihar's first Community Reserve) is located in Manihari block of Katihar district (ii). Therefore, it is NOT located in Samastipur (i), Kaimur (iii), and Nalanda (iv).",
+      "hi": "गोगाबील झील पक्षी अभयारण्य कटिहार जिले (ii) में स्थित है। अतः यह समस्तीपुर (i), कैमूर (iii) और नालंदा (iv) में स्थित नहीं है।"
+    },
+    "whyWrong": {
+      "en": "Options A and B mistakenly include Katihar (ii) among the districts where it is NOT located.",
+      "hi": "विकल्प A और B में कटिहार (ii) को भी 'नहीं है' की सूची में शामिल कर दिया गया है, जो गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "Gogabeel Lake (Katihar) = Bihar's first Community Reserve (notified in 2019), formed between the Mahananda and Ganga rivers.",
+      "hi": "गोगाबील झील (कटिहार) बिहार का पहला सामुदायिक रिजर्व (Community Reserve) है।"
+    },
+    "didYouKnow": {
+      "en": "Nalanda has Pant (Rajgir) Wildlife Sanctuary, and Kaimur has Kaimur Wildlife Sanctuary (the largest wildlife sanctuary in Bihar).",
+      "hi": "कैमूर वन्यजीव अभयारण्य क्षेत्रफल की दृष्टि से बिहार का सबसे बड़ा वन्यजीव अभयारण्य है।"
     }
   },
   {
@@ -1647,6 +2615,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "PM JI-VAN Yojana is under Ministry of Petroleum and Natural Gas.",
       "hi": "प्रधानमंत्री जी-वन योजना पेट्रोलियम और प्राकृतिक गैस मंत्रालय के अंतर्गत आती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Pradhan Mantri JI-VAN (Jaiv Indhan-Vatavaran Anukool Fasal Awashesh Nivaran) Yojana was launched in 2019 by the Ministry of Petroleum and Natural Gas to promote 2G (Second Generation) ethanol production from crop residue/biomass.",
+      "hi": "प्रधानमंत्री जी-वन (JI-VAN) योजना 2019 में पेट्रोलियम और प्राकृतिक गैस मंत्रालय द्वारा फसल अवशेषों से 2G एथेनॉल उत्पादन को बढ़ावा देने के लिए शुरू की गई।"
+    },
+    "whyWrong": {
+      "en": "Despite involving biofuels and crop residue, it is administered by the Ministry of Petroleum & Natural Gas (not MNRE or Agriculture).",
+      "hi": "जैव-ईंधन से जुड़े होने के बावजूद इसका संचालन नवीन ऊर्जा या कृषि मंत्रालय नहीं, बल्कि पेट्रोलियम और प्राकृतिक गैस मंत्रालय करता है।"
+    },
+    "keyTakeaway": {
+      "en": "PM JI-VAN Yojana supports commercial 2G bio-ethanol projects; India's Ethanol Blended Petrol (EBP) target is 20% blending (E20) by 2025–26.",
+      "hi": "PM JI-VAN योजना 2G बायो-एथेनॉल परियोजनाओं को वित्तीय सहायता देती है; भारत का लक्ष्य 2025-26 तक पेट्रोल में 20% एथेनॉल मिश्रण (E20) है।"
+    },
+    "didYouKnow": {
+      "en": "Bihar was the first state in India to launch an exclusive 'Ethanol Production Promotion Policy' (2021) and opened India's first grain-based ethanol plant in Purnia.",
+      "hi": "बिहार एथेनॉल उत्पादन संवर्धन नीति (2021) लाने वाला देश का पहला राज्य है और भारत का पहला अनाज-आधारित एथेनॉल प्लांट पूर्णिया में खुला।"
     }
   },
   {
@@ -1684,6 +2674,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Liquid O2, Liquid H2, and Hydrazine are all used in rocket propellants.",
       "hi": "ये सभी रॉकेट प्रणोदकों में उपयोग किए जाते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "All three are standard rocket propellants: Liquid Hydrogen (LH₂) and Hydrazine (N₂H₄) act as high-energy fuels, while Liquid Oxygen (LOX) acts as the oxidizer (cryogenic propellant pair: LH₂ + LOX).",
+      "hi": "तीनों प्रमुख रॉकेट प्रणोदक हैं: द्रव हाइड्रोजन (LH₂) और हाइड्राज़ीन (N₂H₄) ईंधन के रूप में तथा द्रव ऑक्सीजन (LOX) ऑक्सीकारक के रूप में उपयोग किए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "Choosing only one of A, B, or C is incomplete because both cryogenic (LH₂/LOX) and hypergolic (Hydrazine) systems are widely used in space launch vehicles.",
+      "hi": "केवल A, B या C चुनना अधूरा है क्योंकि क्रायोजेनिक (LH₂/LOX) और हाइपरगोलिक (हाइड्राज़ीन) दोनों प्रणालियाँ रॉकेटों में प्रयुक्त होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Cryogenic Rocket Engine (e.g., ISRO's CE-20 in LVM3) uses Liquid Hydrogen (−253°C) as fuel and Liquid Oxygen (−183°C) as oxidizer.",
+      "hi": "क्रायोजेनिक इंजन (जैसे ISRO का LVM3) में द्रव हाइड्रोजन (−253°C) ईंधन और द्रव ऑक्सीजन (−183°C) ऑक्सीकारक के रूप में प्रयुक्त होती है।"
+    },
+    "didYouKnow": {
+      "en": "ISRO's Vikas Engine (used in PSLV and GSLV) uses UDMH (a derivative of hydrazine) as fuel and Nitrogen Tetroxide (N₂O₄) as oxidizer.",
+      "hi": "ISRO के प्रसिद्ध 'विकास इंजन' में हाइड्राज़ीन के व्युत्पन्न (UDMH) और नाइट्रोजन टेट्राऑक्साइड का उपयोग होता है।"
     }
   },
   {
@@ -1721,6 +2733,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "First Anglo-Mysore War ended with the Treaty of Madras in 1769.",
       "hi": "यह युद्ध 1769 में मद्रास की संधि के साथ समाप्त हुआ था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The First Anglo-Mysore War (1767–1769) ended with the Treaty of Madras (April 1769) on Hyder Ali's terms, providing for mutual restitution of territories and a defensive alliance.",
+      "hi": "प्रथम आंग्ल-मैसूर युद्ध (1767–1769) अप्रैल 1769 में हैदर अली और अंग्रेजों के बीच 'मद्रास की संधि' के साथ समाप्त हुआ।"
+    },
+    "whyWrong": {
+      "en": "Treaty of Mangalore (1784) ended the 2nd Anglo-Mysore War; Treaty of Seringapatam (1792) ended the 3rd Anglo-Mysore War; Treaty of Salbai (1782) ended the 1st Anglo-Maratha War.",
+      "hi": "मैंगलोर की संधि (1784) द्वितीय आंग्ल-मैसूर युद्ध, श्रीरंगपट्टनम की संधि (1792) तृतीय आंग्ल-मैसूर युद्ध और सालबाई की संधि (1782) प्रथम आंग्ल-मराठा युद्ध से जुड़ी है।"
+    },
+    "keyTakeaway": {
+      "en": "Anglo-Mysore Wars Treaties (M-M-S): 1st → Madras (1769) • 2nd → Mangalore (1784) • 3rd → Seringapatam (1792) • 4th (1799) → Tipu Sultan died.",
+      "hi": "आंग्ल-मैसूर युद्ध संधियाँ (M-M-S): प्रथम → मद्रास (1769) • द्वितीय → मैंगलोर (1784) • तृतीय → श्रीरंगपट्टनम (1792) • चतुर्थ (1799) → टीपू सुल्तान की मृत्यु।"
+    },
+    "didYouKnow": {
+      "en": "Hyder Ali established a modern arsenal at Dindigul in 1755 with the help of French experts.",
+      "hi": "हैदर अली ने 1755 में फ्रांसीसी विशेषज्ञों की सहायता से डिंडीगुल में आधुनिक शस्त्रागार स्थापित किया था।"
     }
   },
   {
@@ -1757,6 +2791,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Chloramine-T is widely used as a mild antiseptic and water disinfectant; in NCERT Class 12 Chemistry, it is listed under antiseptics.",
       "hi": "NCERT के अनुसार क्लोरामीन-T एक प्रतिसेपक (Antiseptic) के रूप में उपयोग किया जाता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Chloramine-T is a chlorine-releasing organic compound classified as a mild Antiseptic (applied safely to living tissues/wounds to prevent microbial infection).",
+      "hi": "क्लोरामीन-T एक क्लोरीन-मुक्त करने वाला यौगिक है जिसे NCERT में प्रतिसेपक (Antiseptic) के रूप में वर्गीकृत किया गया है, जिसका उपयोग जीवित ऊतकों/घावों पर संक्रमण रोकने के लिए होता है।"
+    },
+    "whyWrong": {
+      "en": "Antipyretics reduce fever (e.g., Paracetamol), Analgesics relieve pain (e.g., Aspirin), and Disinfectants are generally harsher agents meant for inanimate surfaces.",
+      "hi": "ज्वरनाशक बुखार कम करते हैं, वेदनाशामक दर्द निवारक होते हैं और कीटाणुनाशक निर्जीव सतहों के लिए उपयोग किए जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Antiseptics (for living tissue): Dettol (chloroxylenol + terpineol), Bithionol, Tincture of Iodine, Boric acid, Chloramine-T.",
+      "hi": "प्रमुख प्रतिसेपक (Antiseptics): डेटॉल, बिथियोनॉल, टिंचर आयोडीन, बोरिक अम्ल और क्लोरामीन-T।"
+    },
+    "didYouKnow": {
+      "en": "Phenol can act as both: a 0.2% solution of phenol is an antiseptic, whereas a 1% solution acts as a disinfectant.",
+      "hi": "फिनॉल का 0.2% विलयन प्रतिसेपक (Antiseptic) और 1% विलयन कीटाणुनाशक (Disinfectant) का कार्य करता है।"
     }
   },
   {
@@ -1793,6 +2849,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Free-swimming single cells like mature sperm cells do not form tissue junctions such as gap junctions.",
       "hi": "शुक्राणु कोशिकाएँ स्वतंत्र एकल कोशिकाएँ होती हैं जिनमें गैप जंक्शन अनुपस्थित होते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Gap junctions are specialized intercellular channels that connect adjacent cells in solid tissues. Mature sperm cells (and red blood cells) are mobile, free-floating single cells, so they completely lack gap junctions.",
+      "hi": "गैप जंक्शन ऊतकों में पास-पास स्थित कोशिकाओं को जोड़ने वाले चैनल होते हैं। परिपक्व शुक्राणु कोशिकाएँ (Sperm cells) स्वतंत्र रूप से तैरने वाली एकल कोशिकाएँ हैं, इसलिए इनमें गैप जंक्शन अनुपस्थित होते हैं।"
+    },
+    "whyWrong": {
+      "en": "Cardiac muscle cells (via intercalated discs) and brain cells (electrical synapses) heavily rely on gap junctions for rapid ionic and electrical signaling.",
+      "hi": "हृदय कोशिकाओं (इंटरकैलेटेड डिस्क) और मस्तिष्क कोशिकाओं में तीव्र विद्युत संकेतों के लिए गैप जंक्शन प्रचुर मात्रा में पाए जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Three main animal cell junctions: Tight junctions (prevent leakage), Adhering junctions (cement cells), and Gap junctions (rapid ion/molecule exchange).",
+      "hi": "तीन प्रमुख कोशिका संधियाँ: दृढ़ संधि (रिसाव रोकना), आसंजी संधि (जोड़ना) और अंतराली/गैप संधि (आयनों का आदान-प्रदान)।"
+    },
+    "didYouKnow": {
+      "en": "Gap junctions in animals are formed by transmembrane proteins called 'Connexins' (forming connexons), and their functional equivalent in plants is Plasmodesmata.",
+      "hi": "जंतुओं में गैप जंक्शन 'कनेक्सिन' प्रोटीन से बनते हैं और पौधों में इनका समकक्ष 'प्लास्मोडेस्मेटा' होता है।"
     }
   },
   {
@@ -1829,6 +2907,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Bihar's decadal growth rate fell from 28.62% (1991-2001) to 25.42% (2001-2011), while its share in India's population rose from 8.07% to 8.60%.",
       "hi": "बिहार की दशकीय वृद्धि दर 28.62% से घटकर 25.42% हुई, जबकि देश की जनसंख्या में हिस्सेदारी 8.07% से बढ़कर 8.60% हो गई।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Between 1991–2001 and 2001–2011, Bihar's decadal population growth rate decreased from 28.62% to 25.42%. However, because Bihar still grew faster than India's national average (17.7%), Bihar's share in India's total population increased from 8.07% to 8.60%.",
+      "hi": "बिहार की दशकीय जनसंख्या वृद्धि दर 28.62% (1991-2001) से घटकर 25.42% (2001-2011) हो गई, लेकिन राष्ट्रीय औसत (17.7%) से अधिक होने के कारण देश की कुल जनसंख्या में बिहार की हिस्सेदारी 8.07% से बढ़कर 8.60% हो गई।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and C fail to capture the opposite directions of decadal growth rate (fell) and national population share (rose).",
+      "hi": "विकल्प A, B और C में वृद्धि दर और हिस्सेदारी के वास्तविक रुझान (एक घटना और दूसरा बढ़ना) को गलत दर्शाया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar Census 2011: Population = 10.41 Crore (3rd in India, 8.60% share) • Decadal Growth = 25.42% • Highest Density = 1,106 persons/sq km.",
+      "hi": "बिहार जनगणना 2011: जनसंख्या = 10.41 करोड़ (देश का 8.60%) • दशकीय वृद्धि = 25.42% • जनसंख्या घनत्व = 1,106 व्यक्ति/वर्ग किमी (देश में प्रथम)।"
+    },
+    "didYouKnow": {
+      "en": "In Census 2011, Madhepura recorded the highest decadal population growth rate (31.12%) in Bihar, while Gopalganj recorded the lowest (19.02%).",
+      "hi": "जनगणना 2011 में बिहार में सर्वाधिक दशकीय वृद्धि दर मधेपुरा (31.12%) और सबसे कम गोपालगंज (19.02%) में दर्ज की गई।"
     }
   },
   {
@@ -1866,6 +2966,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Argentina was among the six countries invited at the 2023 Johannesburg BRICS Summit (though it later declined).",
       "hi": "2023 के जोहान्सबर्ग शिखर सम्मेलन में अर्जेंटीना को आधिकारिक रूप से आमंत्रित किया गया था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "At the 15th BRICS Summit in Johannesburg (August 2023), six countries were formally invited to join: Argentina, Egypt, Ethiopia, Iran, Saudi Arabia, and the UAE (though Argentina later declined under President Javier Milei).",
+      "hi": "अगस्त 2023 के 15वें जोहान्सबर्ग BRICS शिखर सम्मेलन में 6 देशों—अर्जेंटीना, मिस्र, इथियोपिया, ईरान, सऊदी अरब और यूएई—को शामिल होने का आधिकारिक निमंत्रण दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "Turkey, Mexico, and Indonesia were NOT among the six countries invited at the 2023 Johannesburg Summit (Indonesia joined BRICS later in January 2025).",
+      "hi": "तुर्की, मैक्सिको और इंडोनेशिया 2023 के जोहान्सबर्ग निमंत्रण में शामिल नहीं थे (इंडोनेशिया बाद में जनवरी 2025 में सदस्य बना)।"
+    },
+    "keyTakeaway": {
+      "en": "BRICS originally = Brazil, Russia, India, China, South Africa (2010); expanded from Jan 2024 with Egypt, Ethiopia, Iran, UAE (and Indonesia in 2025).",
+      "hi": "BRICS के मूल 5 सदस्य: ब्राज़ील, रूस, भारत, चीन और दक्षिण अफ्रीका; 2024 में मिस्र, इथियोपिया, ईरान व यूएई और 2025 में इंडोनेशिया जुड़े।"
+    },
+    "didYouKnow": {
+      "en": "The New Development Bank (NDB), established by BRICS in 2014, is headquartered in Shanghai, China.",
+      "hi": "BRICS द्वारा 2014 में स्थापित न्यू डेवलपमेंट बैंक (NDB) का मुख्यालय शंघाई (चीन) में है।"
     }
   },
   {
@@ -1903,6 +3025,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Greek philosopher Democritus coined the term 'atomos' (indivisible).",
       "hi": "ग्रीक दार्शनिक डेमोक्रिटस ने 'परमाणु' (Atomos) शब्द गढ़ा था।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Around 400 BCE, ancient Greek philosopher Democritus coined the term 'atomos' (meaning 'uncuttable' or 'indivisible') for the smallest indivisible particles of matter.",
+      "hi": "प्राचीन ग्रीक दार्शनिक डेमोक्रिटस ने लगभग 400 ईसा पूर्व पदार्थ के सूक्ष्मतम अविभाज्य कण के लिए 'एटमोस' (Atomos / परमाणु) शब्द गढ़ा था।"
+    },
+    "whyWrong": {
+      "en": "John Dalton proposed the first modern scientific Atomic Theory (1808); J.J. Thomson discovered the electron; Rutherford discovered the atomic nucleus.",
+      "hi": "जॉन डॉल्टन ने आधुनिक परमाणु सिद्धांत (1808) दिया, थॉमसन ने इलेक्ट्रॉन और रदरफोर्ड ने नाभिक की खोज की।"
+    },
+    "keyTakeaway": {
+      "en": "Term 'Atom' = Democritus; Modern Atomic Theory = John Dalton (1808); Ancient Indian counterpart = Maharshi Kanada ('Parmanu').",
+      "hi": "'Atom' शब्द = डेमोक्रिटस; आधुनिक परमाणु सिद्धांत = जॉन डॉल्टन; प्राचीन भारत में 'परमाणु' की अवधारणा = महर्षि कणाद।"
+    },
+    "didYouKnow": {
+      "en": "Long before Democritus, Indian sage Maharshi Kanada (founder of Vaisheshika school) proposed that matter is made of eternal, indivisible particles called 'Parmanu'.",
+      "hi": "प्राचीन भारत में वैशेषिक दर्शन के प्रणेता महर्षि कणाद ने पदार्थ के अविभाज्य कण को 'परमाणु' नाम दिया था।"
     }
   },
   {
@@ -1940,6 +3084,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Swaran Singh Committee is associated with Fundamental Duties.",
       "hi": "स्वर्ण सिंह समिति मौलिक कर्तव्यों से संबंधित है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Sardar Swaran Singh Committee (1976) was constituted to recommend Fundamental Duties (added to Part IV-A, Article 51A via the 42nd Amendment), NOT Panchayati Raj.",
+      "hi": "सरदार स्वर्ण सिंह समिति (1976) का गठन मौलिक कर्तव्यों (42वाँ संविधान संशोधन) की सिफारिश के लिए किया गया था, पंचायती राज के लिए नहीं।"
+    },
+    "whyWrong": {
+      "en": "Ashok Mehta (1977), G.V.K. Rao (1985), and L.M. Singhvi (1986) are all landmark committees specifically on Panchayati Raj Institutions.",
+      "hi": "अशोक मेहता (1977), जी.वी.के. राव (1985) और एल.एम. सिंघवी (1986) तीनों पंचायती राज से संबंधित प्रमुख समितियाँ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Panchayati Raj Committees (Chronological): Balwant Rai Mehta (1957, 3-tier) → Ashok Mehta (1977, 2-tier) → G.V.K. Rao (1985) → L.M. Singhvi (1986, Constitutional status).",
+      "hi": "पंचायती राज समितियाँ: बलवंत राय मेहता (1957) → अशोक मेहता (1977) → जी.वी.के. राव (1985) → एल.एम. सिंघवी (1986)।"
+    },
+    "didYouKnow": {
+      "en": "National Panchayati Raj Day is celebrated every year on 24 April, marking the date the 73rd Constitutional Amendment Act came into force in 1993.",
+      "hi": "24 अप्रैल 1993 को 73वाँ संविधान संशोधन लागू होने की स्मृति में प्रतिवर्ष 24 अप्रैल को 'राष्ट्रीय पंचायती राज दिवस' मनाया जाता है।"
     }
   },
   {
@@ -1977,6 +3143,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "In bright light, the iris contracts the pupil so less light enters the eye.",
       "hi": "तेज रोशनी में पुतली सिकुड़ कर छोटी हो जाती है ताकि कम प्रकाश आँख में प्रवेश करे।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "When moving from darkness into bright sunlight, the iris muscles contract to decrease the size of the pupil, restricting excess light from damaging the sensitive retina.",
+      "hi": "अंधेरे से तेज धूप में निकलने पर आइरिस की पेशियाँ पुतली (Pupil) का आकार छोटा कर देती हैं ताकि अत्यधिक प्रकाश रेटिना को नुकसान न पहुँचाए।"
+    },
+    "whyWrong": {
+      "en": "A smaller aperture lets in LESS light (not more), and pupil size dynamically changes (does not remain constant).",
+      "hi": "छोटे द्वारक से कम प्रकाश प्रवेश करता है (अधिक नहीं), और प्रकाश के अनुसार पुतली का आकार लगातार बदलता है।"
+    },
+    "keyTakeaway": {
+      "en": "Bright light → Pupil contracts (smaller); Dim light → Pupil dilates (larger). Controlled by the Iris.",
+      "hi": "तेज प्रकाश → पुतली सिकुड़ती है (छोटी); कम प्रकाश → पुतली फैलती है (बड़ी)। नियंत्रण = आइरिस (Iris)।"
+    },
+    "didYouKnow": {
+      "en": "The eye's iris also determines your eye colour (brown, blue, green) based on the amount of melanin pigment present.",
+      "hi": "आँखों का रंग (भूरा, नीला, हरा) आइरिस में मौजूद मेलानिन वर्णक की मात्रा से तय होता है।"
     }
   },
   {
@@ -2014,6 +3202,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "In KMnO4, Manganese has its maximum oxidation state of +7.",
       "hi": "KMnO4 में मैंगनीज अपनी उच्चतम ऑक्सीकरण अवस्था (+7) में होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In Potassium Permanganate (KMnO₄): (+1) + x + 4(−2) = 0 → x = +7. This is the maximum possible oxidation state of Manganese (atomic number 25, 3d⁵ 4s²).",
+      "hi": "पोटैशियम परमैंगनेट (KMnO₄) में मैंगनीज की ऑक्सीकरण अवस्था: (+1) + x + 4(−2) = 0 ⇒ x = +7 है, जो इसकी उच्चतम ऑक्सीकरण अवस्था है।"
+    },
+    "whyWrong": {
+      "en": "Oxidation states of Mn in the other species are: MnO₄²⁻ = +6, MnO₂ = +4, and Mn₂(CO)₁₀ = 0.",
+      "hi": "अन्य यौगिकों में Mn की ऑक्सीकरण अवस्था: MnO₄²⁻ = +6, MnO₂ = +4, और Mn₂(CO)₁₀ = 0 है।"
+    },
+    "keyTakeaway": {
+      "en": "Among 3d-transition metals, Manganese (Mn) exhibits the largest number of oxidation states (from +2 to +7).",
+      "hi": "3d-संक्रमण धातुओं में मैंगनीज (Mn) सर्वाधिक ऑक्सीकरण अवस्थाएँ (+2 से +7 तक) प्रदर्शित करता है।"
+    },
+    "didYouKnow": {
+      "en": "KMnO₄ (commonly called 'Lal Dawai') is a strong oxidising agent used as a water disinfectant and in redox titrations.",
+      "hi": "KMnO₄ को आम भाषा में 'लाल दवा' कहा जाता है, जिसका उपयोग जल को कीटाणुरहित करने में होता है।"
     }
   },
   {
@@ -2050,6 +3260,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Phytochrome is a photoreceptor proteinaceous pigment in plants that detects red/far-red light.",
       "hi": "फाइटोक्रोम पौधों में पाया जाने वाला एक जैविक प्रोटीनयुक्त प्रकाशग्राही वर्णक है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Phytochrome is a biological chromoprotein (proteinaceous photoreceptor pigment) found in plants that absorbs red (660 nm) and far-red (730 nm) light to regulate photoperiodism, flowering, and seed germination.",
+      "hi": "फाइटोक्रोम पौधों में पाया जाने वाला एक जैविक प्रोटीनयुक्त प्रकाशग्राही वर्णक (Chromoprotein) है जो लाल और सुदूर-लाल प्रकाश को अवशोषित कर पुष्पन व बीज अंकुरण को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "Phytochrome is a photoreceptor (NOT a photosynthetic pigment like chlorophyll), and it is perceived mainly in leaves rather than produced exclusively in stems.",
+      "hi": "फाइटोक्रोम प्रकाश संश्लेषक वर्णक नहीं है बल्कि प्रकाशग्राही (Photoreceptor) है।"
+    },
+    "keyTakeaway": {
+      "en": "Phytochrome exists in two interconvertible forms: Pr (absorbs Red light, 660 nm) and Pfr (absorbs Far-red light, 730 nm — biologically active form).",
+      "hi": "फाइटोक्रोम के दो रूप होते हैं: Pr (लाल प्रकाश अवशोषी) और Pfr (सुदूर-लाल प्रकाश अवशोषी, जैविक रूप से सक्रिय)।"
+    },
+    "didYouKnow": {
+      "en": "Phytochrome was discovered in 1959 by Sterling Hendricks and Harry Borthwick at the USDA.",
+      "hi": "फाइटोक्रोम की खोज 1959 में स्टर्लिंग हेंड्रिक्स और हैरी बोर्थविक ने की थी।"
     }
   },
   {
@@ -2086,6 +3318,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Indian Councils Act, 1861 integrated the Presidencies into a unified legislative system.",
       "hi": "भारतीय परिषद अधिनियम, 1861 ने तीनों प्रेसीडेंसी को एक सामान्य प्रणाली में लाया।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Indian Councils Act, 1861 initiated legislative decentralization by restoring legislative powers to the Bombay and Madras Presidencies and integrating Bengal, Bombay, and Madras into a common legislative framework under the Viceroy.",
+      "hi": "भारतीय परिषद अधिनियम, 1861 ने बंबई और मद्रास प्रेसीडेंसी की विधायी शक्तियाँ बहाल कर तीनों प्रेसीडेंसी (बंगाल, बंबई, मद्रास) को एक सामान्य विधायी प्रणाली के अंतर्गत लाया।"
+    },
+    "whyWrong": {
+      "en": "Regulating Act 1773 subordinated Bombay/Madras to Bengal in diplomacy; GoI Act 1858 transferred power to the Crown; 1892 Act expanded council functions (budget discussion).",
+      "hi": "1773 के एक्ट ने बंबई व मद्रास को बंगाल के अधीन किया था, 1858 के एक्ट ने शासन क्राउन को सौंपा और 1892 के एक्ट ने बजट पर बहस का अधिकार दिया।"
+    },
+    "keyTakeaway": {
+      "en": "Indian Councils Act 1861 also gave statutory recognition to the 'Portfolio System' (Lord Canning) and empowered the Viceroy to issue Ordinances.",
+      "hi": "1861 के अधिनियम ने लॉर्ड कैनिंग की 'पोर्टफोलियो प्रणाली' को मान्यता दी और वायसराय को अध्यादेश जारी करने की शक्ति दी।"
+    },
+    "didYouKnow": {
+      "en": "Under the 1861 Act, Lord Canning nominated three Indians to his legislative council in 1862: the Raja of Benaras, the Maharaja of Patiala, and Sir Dinkar Rao.",
+      "hi": "1861 के अधिनियम के तहत लॉर्ड कैनिंग ने 1862 में तीन भारतीयों—बनारस के राजा, पटियाला के महाराजा और सर दिनकर राव—को विधान परिषद में मनोनीत किया।"
     }
   },
   {
@@ -2122,6 +3376,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Mannitol and laminarin are stored food in Brown algae (Phaeophyceae), whereas Red algae store Floridean starch.",
       "hi": "मैनिटोल भूरे शैवाल (Phaeophyceae) का संचित भोजन है, लाल शैवाल का नहीं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Statement C is INCORRECT: Mannitol and Laminarin are the stored food reserves of BROWN algae (Phaeophyceae), whereas RED algae (Rhodophyceae) store food as Floridean starch.",
+      "hi": "कथन C गलत है: मैनिटोल और लैमिनेरिन 'भूरे शैवाल' (Phaeophyceae) का संचित भोजन है, जबकि 'लाल शैवाल' (Rhodophyceae) में भोजन फ्लोरिडियन स्टार्च के रूप में संचित होता है।"
+    },
+    "whyWrong": {
+      "en": "Statements A (Algin from brown algae), B (Agar from Gelidium & Gracilaria), and D (protein-rich Chlorella used by space travellers) are all correct NCERT Class 11 Biology facts.",
+      "hi": "कथन A, B और D तीनों NCERT के अनुसार पूर्णतः सही हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Algae Stored Food: Green (Chlorophyceae) = Starch; Brown (Phaeophyceae) = Mannitol & Laminarin; Red (Rhodophyceae) = Floridean Starch.",
+      "hi": "शैवालों का संचित भोजन: हरा = स्टार्च; भूरा = मैनिटोल/लैमिनेरिन; लाल = फ्लोरिडियन स्टार्च।"
+    },
+    "didYouKnow": {
+      "en": "Agar-agar (obtained from red algae Gelidium and Gracilaria) is widely used to grow microbes in laboratories and in making ice-creams and jellies.",
+      "hi": "लाल शैवाल (जेलिडियम व ग्रेसिलेरिया) से प्राप्त 'अगर-अगर' का उपयोग प्रयोगशाला में सूक्ष्मजीव संवर्धन तथा आइसक्रीम व जेली बनाने में होता है।"
     }
   },
   {
@@ -2159,6 +3435,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Bletchley Declaration was signed at the AI Safety Summit at Bletchley Park, UK.",
       "hi": "सुरक्षित AI विकास के लिए 'ब्लेचली घोषणा' (Bletchley Declaration) पर हस्ताक्षर किए गए।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Bletchley Declaration was the world's first major international agreement on Artificial Intelligence safety, signed by 28 countries (including India, USA, UK, and China) and the EU at the AI Safety Summit at Bletchley Park, UK.",
+      "hi": "ब्लेचली घोषणा (Bletchley Declaration) कृत्रिम बुद्धिमत्ता (AI) की सुरक्षा पर विश्व का पहला प्रमुख अंतरराष्ट्रीय समझौता है, जिस पर भारत, USA, UK और चीन सहित 28 देशों व EU ने हस्ताक्षर किए।"
+    },
+    "whyWrong": {
+      "en": "The other three titles are fictional distractors.",
+      "hi": "अन्य तीनों विकल्प काल्पनिक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "AI Safety Summits: 1st = Bletchley Park, UK (Nov 2023) → 2nd = Seoul, South Korea (May 2024) → 3rd (AI Action Summit) = Paris, France (Feb 2025, co-chaired by India).",
+      "hi": "AI शिखर सम्मेलन: प्रथम = ब्लेचली पार्क (UK) → द्वितीय = सियोल (द. कोरिया) → तृतीय (AI एक्शन समिट) = पेरिस (2025, भारत सह-अध्यक्ष)।"
+    },
+    "didYouKnow": {
+      "en": "Bletchley Park in England is famous as the World War II codebreaking center where Alan Turing cracked the German Enigma code.",
+      "hi": "इंग्लैंड का ब्लेचली पार्क द्वितीय विश्व युद्ध के दौरान एलन ट्यूरिंग द्वारा जर्मन 'एनिग्मा कोड' तोड़ने के लिए ऐतिहासिक रूप से प्रसिद्ध है।"
     }
   },
   {
@@ -2196,6 +3494,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Excess glucose in humans is stored as glycogen primarily in the liver and skeletal muscles.",
       "hi": "मानव शरीर में ग्लाइकोजन मुख्यतः यकृत (Liver) और मांसपेशियों में संग्रहित होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Excess blood glucose is converted into glycogen (via glycogenesis, stimulated by insulin) and stored primarily in the Liver and Skeletal Muscles as the body's quick energy reserve.",
+      "hi": "रक्त में अतिरिक्त ग्लूकोज इंसुलिन की सहायता से ग्लाइकोजन में परिवर्तित होकर मुख्यतः यकृत (Liver) और कंकाल मांसपेशियों में संग्रहित होता है।"
+    },
+    "whyWrong": {
+      "en": "Kidneys, lungs, skin, bones, and brain do not serve as major glycogen storage depots.",
+      "hi": "गुर्दे, फेफड़े, त्वचा, हड्डियाँ और मस्तिष्क ग्लाइकोजन के प्रमुख भंडारण अंग नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Glycogen is called 'Animal Starch' (branched polysaccharide of glucose); Insulin promotes glycogenesis, while Glucagon promotes glycogenolysis.",
+      "hi": "ग्लाइकोजन को 'जंतु स्टार्च' कहा जाता है; इंसुलिन ग्लाइकोजन बनाता है और ग्लूकागन इसे वापस ग्लूकोज में तोड़ता है।"
+    },
+    "didYouKnow": {
+      "en": "Liver glycogen helps maintain blood glucose levels for the entire body, whereas muscle glycogen is used exclusively by the muscles during physical exertion.",
+      "hi": "यकृत का ग्लाइकोजन पूरे शरीर के रक्त शर्करा स्तर को संतुलित रखता है, जबकि मांसपेशियों का ग्लाइकोजन केवल व्यायाम/परिश्रम में प्रयुक्त होता है।"
     }
   },
   {
@@ -2233,6 +3553,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Natural rubber is a linear polymer of cis-1,4-polyisoprene.",
       "hi": "प्राकृतिक रबर सिस-पॉलीआइसोप्रीन (cis-polyisoprene) से बना होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Natural rubber (latex from the rubber tree Hevea brasiliensis) is a linear polymer of isoprene (2-methyl-1,3-butadiene), specifically cis-1,4-polyisoprene, whose cis-configuration gives it high elasticity.",
+      "hi": "प्राकृतिक रबर (Hevea brasiliensis वृक्ष के लैटेक्स से प्राप्त) आइसोप्रीन का एक रेखीय बहुलक 'सिस-1,4-पॉलीआइसोप्रीन' (cis-polyisoprene) है, जिसकी सिस-संरचना इसे उच्च प्रत्यास्थता देती है।"
+    },
+    "whyWrong": {
+      "en": "Polychloroprene is Neoprene (synthetic rubber); trans-polyisoprene is Gutta-percha (hard, non-elastic); Polyisobutylene is butyl rubber.",
+      "hi": "पॉलीक्लोरोप्रीन 'निओप्रीन' (कृत्रिम रबर) है और ट्रांस-पॉलीआइसोप्रीन 'गट्टा-पर्चा' होता है जो कठोर होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Natural Rubber = cis-1,4-polyisoprene; Vulcanization (Charles Goodyear, 1839) heats natural rubber with Sulphur (3–5%) to make it stronger and less sticky.",
+      "hi": "प्राकृतिक रबर = सिस-पॉलीआइसोप्रीन; वल्कनीकरण (सल्फर के साथ गर्म करना) से इसकी मजबूती व प्रत्यास्थता बढ़ाई जाती है।"
+    },
+    "didYouKnow": {
+      "en": "Kerala accounts for over 70% of India's natural rubber production, and the Rubber Board of India is headquartered in Kottayam, Kerala.",
+      "hi": "भारत के कुल प्राकृतिक रबर उत्पादन में केरल का 70% से अधिक योगदान है और भारतीय रबर बोर्ड का मुख्यालय कोट्टायम (केरल) में है।"
     }
   },
   {
@@ -2270,6 +3612,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Hardness of water is caused by dissolved bicarbonates, chlorides, and sulfates of Calcium and Magnesium.",
       "hi": "कठोर जल में कैल्शियम और मैग्नीशियम के लवण अधिक मात्रा में पाए जाते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Hardness of water is caused by dissolved divalent cations of Calcium (Ca²⁺) and Magnesium (Mg²⁺)—present as bicarbonates (temporary hardness) or chlorides and sulphates (permanent hardness).",
+      "hi": "जल की कठोरता उसमें घुले कैल्शियम (Ca²⁺) और मैग्नीशियम (Mg²⁺) के बाइकार्बोनेट, क्लोराइड और सल्फेट लवणों के कारण होती है।"
+    },
+    "whyWrong": {
+      "en": "Sodium salts (like NaCl) do not cause hardness in water—in fact, ion-exchange softeners replace Ca²⁺ and Mg²⁺ with Na⁺ ions to soften water.",
+      "hi": "सोडियम के लवण जल में कठोरता उत्पन्न नहीं करते; बल्कि जल को मृदु बनाने में Ca²⁺ व Mg²⁺ को Na⁺ आयनों से बदला जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Temporary hardness (bicarbonates of Ca/Mg) is removed by boiling or Clark's method; Permanent hardness (chlorides/sulphates) is removed by Washing Soda (Na₂CO₃), Calgon, or Ion-exchange.",
+      "hi": "अस्थायी कठोरता उबालने से दूर होती है, जबकि स्थायी कठोरता धोने के सोडे (Na₂CO₃) या आयन-विनिमय विधि से दूर होती है।"
+    },
+    "didYouKnow": {
+      "en": "Hard water does not lather easily with soap because Ca²⁺ and Mg²⁺ react with soap to form an insoluble white precipitate called 'scum'.",
+      "hi": "कठोर जल साबुन के साथ आसानी से झाग नहीं देता क्योंकि कैल्शियम और मैग्नीशियम आयन साबुन से अभिक्रिया कर अघुलनशील अवक्षेप (स्कम) बना लेते हैं।"
     }
   },
   {
@@ -2307,6 +3671,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "At the light compensation point, CO2 uptake in photosynthesis equals CO2 release in respiration.",
       "hi": "जिस बिंदु पर प्रकाश संश्लेषण और श्वसन की दर बराबर होती है, उसे क्षतिपूर्ति बिंदु (Compensation point) कहते हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "At the Compensation Point (typically during dawn or dusk), the rate of CO₂ absorbed in photosynthesis exactly equals the rate of CO₂ released in cellular respiration, resulting in zero net gas exchange.",
+      "hi": "क्षतिपूर्ति बिंदु (Compensation point) वह अवस्था है जहाँ प्रकाश संश्लेषण में प्रयुक्त CO₂ की दर श्वसन में मुक्त CO₂ की दर के बराबर होती है और शुद्ध गैसीय विनिमय शून्य होता है।"
+    },
+    "whyWrong": {
+      "en": "Equivalence point is a titration term in chemistry; Respiratory Quotient (RQ) is the ratio of CO₂ evolved to O₂ consumed.",
+      "hi": "तुल्यता बिंदु रसायन विज्ञान (अनुमापन) से जुड़ा है और श्वसन भागफल (RQ) मुक्त CO₂ व प्रयुक्त O₂ का अनुपात होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Compensation Point = Zero net gaseous exchange (Photosynthesis rate = Respiration rate); C₄ plants have a lower CO₂ compensation point than C₃ plants.",
+      "hi": "क्षतिपूर्ति बिंदु पर शुद्ध गैसीय विनिमय शून्य होता है; C₄ पौधों का CO₂ क्षतिपूर्ति बिंदु C₃ पौधों से कम होता है।"
+    },
+    "didYouKnow": {
+      "en": "For a plant to grow and accumulate biomass, it must spend sufficient time above its light compensation point.",
+      "hi": "किसी पौधे की वास्तविक वृद्धि के लिए प्रकाश संश्लेषण की दर का श्वसन की दर (क्षतिपूर्ति बिंदु) से अधिक होना आवश्यक है।"
     }
   },
   {
@@ -2343,6 +3729,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 243U, statements 1 and 3 are constitutional provisions.",
       "hi": "अनुच्छेद 243U के अनुसार कथन 1 और 3 सही हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under Article 243U (74th Constitutional Amendment Act, 1992), elections to reconstitute a dissolved Municipality must be completed within 6 months (Statement 1), and the newly constituted Municipality serves ONLY for the remainder of the original 5-year term (Statement 3).",
+      "hi": "अनुच्छेद 243U के अनुसार विघटन के 6 माह के भीतर चुनाव कराना अनिवार्य है (कथन 1) और समय से पूर्व विघटन पर गठित नई नगरपालिका केवल शेष अवधि के लिए ही कार्य करती है (कथन 3)।"
+    },
+    "whyWrong": {
+      "en": "Statement 2 is wrong because elections must be completed BEFORE the expiry of the 5-year duration (no '3 months prior' rule exists). Statement 4 is wrong because it runs only for the remaining period, not a fresh 5-year term.",
+      "hi": "कथन 2 गलत है (3 माह पूर्व का कोई नियम नहीं है) और कथन 4 गलत है क्योंकि नई नगरपालिका पूरे 5 वर्ष नहीं बल्कि केवल शेष अवधि के लिए चलती है।"
+    },
+    "keyTakeaway": {
+      "en": "Exception under Article 243U: If the remainder of the period after dissolution is LESS than 6 months, it is NOT necessary to hold a fresh election.",
+      "hi": "अनुच्छेद 243U का अपवाद: यदि विघटन के बाद शेष कार्यकाल 6 माह से कम बचा हो, तो नया चुनाव कराना आवश्यक नहीं होता।"
+    },
+    "didYouKnow": {
+      "en": "The 74th Constitutional Amendment Act (1992) added Part IX-A (Articles 243P–243ZG) and the 12th Schedule containing 18 functional items for Municipalities.",
+      "hi": "74वें संविधान संशोधन (1992) ने भाग IX-A और 12वीं अनुसूची (18 विषय) को संविधान में जोड़ा।"
     }
   },
   {
@@ -2380,6 +3788,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Bryophytes live in soil but depend on water for sexual reproduction (flagellated antherozoids swim to archegonia).",
       "hi": "ब्रायोफाइट्स भूमि पर उगते हैं लेकिन लैंगिक प्रजनन के लिए उन्हें पानी की आवश्यकता होती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Bryophytes (mosses and liverworts) grow on moist terrestrial soil, but they are completely dependent on external water for sexual reproduction because their flagellated male gametes (antherozoids) must swim through water to reach the female egg (archegonium).",
+      "hi": "ब्रायोफाइट्स (मॉस व लिवरवर्ट) स्थलीय मिट्टी पर उगते हैं, लेकिन लैंगिक प्रजनन (निषेचन) के लिए उन्हें जल की अनिवार्य आवश्यकता होती है ताकि नर युग्मक तैरकर मादा युग्मक तक पहुँच सकें।"
+    },
+    "whyWrong": {
+      "en": "Option B is a superficial distractor; NCERT Class 11 Biology explicitly defines the reason as their dependence on water for sexual reproduction.",
+      "hi": "NCERT कक्षा 11 जीव विज्ञान के अनुसार इसका सटीक कारण 'लैंगिक प्रजनन के लिए जल पर निर्भरता' है, न कि केवल जल व थल पर रहना।"
+    },
+    "keyTakeaway": {
+      "en": "Bryophytes = Non-vascular plants (lack true roots, stem, leaves, and xylem/phloem); Examples: Mosses (Funaria, Sphagnum) and Liverworts (Marchantia).",
+      "hi": "ब्रायोफाइट्स संवहनी ऊतक (जाइलम/फ्लोएम) रहित होते हैं; उदाहरण: फ्यूनेरिया, स्फैग्नम (पीट मॉस) और मार्केंशिया।"
+    },
+    "didYouKnow": {
+      "en": "Sphagnum (Peat Moss) has extraordinary water-holding capacity and is used as packing material for trans-shipment of living plants.",
+      "hi": "स्फैग्नम (पीट मॉस) में जल धारण करने की अद्भुत क्षमता होती है, इसलिए इसका उपयोग जीवित पौधों की पैकिंग में किया जाता है।"
     }
   },
   {
@@ -2417,6 +3847,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Louis Pasteur discovered fermentation in 1857.",
       "hi": "लुई पाश्चर ने किण्वन (Fermentation) प्रक्रिया की खोज की थी।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "French microbiologist Louis Pasteur discovered in 1857 that fermentation is a biological process carried out by living microorganisms (such as yeast converting sugar into alcohol and CO₂).",
+      "hi": "फ्रांसीसी सूक्ष्मजीवविज्ञानी लुई पाश्चर ने 1857 में सिद्ध किया कि किण्वन (Fermentation) सूक्ष्मजीवों (जैसे यीस्ट) द्वारा संपन्न होने वाली एक जैविक प्रक्रिया है।"
+    },
+    "whyWrong": {
+      "en": "Joseph Lister pioneered antiseptic surgery; Ernst Haeckel coined the term 'Ecology'; Robert Koch discovered the TB and anthrax bacteria.",
+      "hi": "जोसेफ लिस्टर एंटीसेप्टिक सर्जरी से, अर्नस्ट हेकेल 'इकोलॉजी' शब्द से और रॉबर्ट कोच TB जीवाणु की खोज से जुड़े हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Louis Pasteur: Discovered Fermentation (1857), Pasteurization of milk, Germ Theory of Disease, and Rabies & Anthrax vaccines.",
+      "hi": "लुई पाश्चर की प्रमुख खोजें: किण्वन (1857), पाश्चुरीकरण, रोग का रोगाणु सिद्धांत और रेबीज का टीका।"
+    },
+    "didYouKnow": {
+      "en": "Fermentation is an anaerobic process (occurs without oxygen), used commercially in baking bread, brewing alcohol, and making curd/idli.",
+      "hi": "किण्वन एक अवायवीय (ऑक्सीजन-रहित) प्रक्रिया है जिसका उपयोग ब्रेड, अल्कोहल और दही बनाने में होता है।"
     }
   },
   {
@@ -2453,6 +3905,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "India and France held the Maritime Security Dialogue in 2024 for Indo-Pacific cooperation.",
       "hi": "इंडो-पैसिफिक सहयोग के लिए भारत और फ्रांस के बीच मैरीटाइम सिक्योरिटी डायलॉग 2024 आयोजित हुआ।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "India and France held the 7th round of their Maritime Cooperation/Security Dialogue in Paris in 2024 to deepen strategic and maritime domain awareness cooperation in the Indo-Pacific.",
+      "hi": "इंडो-पैसिफिक क्षेत्र में रणनीतिक और समुद्री सुरक्षा सहयोग बढ़ाने के लिए भारत और फ्रांस के बीच 'मैरीटाइम सिक्योरिटी डायलॉग 2024' आयोजित किया गया।"
+    },
+    "whyWrong": {
+      "en": "The other pairs did not host this specific India-centric Indo-Pacific Maritime Security Dialogue.",
+      "hi": "अन्य देशों के जोड़े इस विशेष इंडो-पैसिफिक समुद्री सुरक्षा संवाद से संबंधित नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "France is a resident power in the Indian Ocean (via Réunion Island and Mayotte) and a key strategic partner of India (Horizon 2047 Roadmap).",
+      "hi": "फ्रांस हिंद महासागर में एक प्रमुख शक्ति है और भारत का महत्वपूर्ण रणनीतिक साझेदार है (होराइजन 2047 रोडमैप)।"
+    },
+    "didYouKnow": {
+      "en": "India and France jointly operate the IFC-IOR (Information Fusion Centre – Indian Ocean Region) liaison framework at Gurugram.",
+      "hi": "गुरुग्राम स्थित IFC-IOR (हिंद महासागर क्षेत्र सूचना संलयन केंद्र) में फ्रांस भारत का प्रमुख साझेदार है।"
     }
   },
   {
@@ -2489,6 +3963,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "In Bihar, overall sex ratio decreased from 919 (2001) to 918 (2011), and child sex ratio (0-6 yrs) fell from 942 to 935.",
       "hi": "बिहार में 2001 से 2011 के बीच कुल लिंगानुपात (919 से 918) और बाल लिंगानुपात (942 से 935) दोनों घटे।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "In Bihar, between Census 2001 and Census 2011, the overall sex ratio declined by 1 point from 919 to 918 (females per 1000 males), and the child sex ratio (0–6 years) declined by 7 points from 942 to 935. Thus, BOTH decreased.",
+      "hi": "बिहार में 2001 से 2011 के बीच कुल लिंगानुपात 919 से घटकर 918 हो गया और बाल लिंगानुपात (0–6 वर्ष) 942 से घटकर 935 हो गया। अतः दोनों घटे।"
+    },
+    "whyWrong": {
+      "en": "At the all-India level, overall sex ratio increased (933 to 943) while child sex ratio decreased (927 to 919)—students often confuse India's trend with Bihar's trend.",
+      "hi": "राष्ट्रीय स्तर पर कुल लिंगानुपात बढ़ा था (933 से 943), लेकिन बिहार में कुल और बाल लिंगानुपात—दोनों घटे थे।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar Census 2011 Sex Ratio: State avg = 918; Highest = Gopalganj (1021, only district >1000); Lowest = Munger (876).",
+      "hi": "बिहार लिंगानुपात (2011): राज्य औसत = 918; सर्वाधिक = गोपालगंज (1021); सबसे कम = मुंगेर (876)।"
+    },
+    "didYouKnow": {
+      "en": "In Bihar's Child Sex Ratio (0–6 years, avg 935), Kishanganj ranked highest (971) and Vaishali ranked lowest (904).",
+      "hi": "बिहार में बाल लिंगानुपात (औसत 935) में किशनगंज सर्वाधिक (971) और वैशाली सबसे कम (904) पर था।"
     }
   },
   {
@@ -2526,6 +4022,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Ciliary muscles (ciliary body) adjust the curvature and focal length of the eye lens.",
       "hi": "सिलियरी बॉडी (पक्ष्माभी पेशियाँ) आँख के लेंस की फोकस दूरी को नियंत्रित करती हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Ciliary Body (ciliary muscles) contracts or relaxes to change the curvature and thickness of the flexible crystalline eye lens, thereby adjusting its focal length (Power of Accommodation).",
+      "hi": "सिलियरी बॉडी (पक्ष्माभी पेशियाँ) सिकुड़कर या शिथिल होकर नेत्र लेंस की वक्रता और फोकस दूरी को बदलती हैं, जिसे आँख की समंजन क्षमता (Accommodation) कहते हैं।"
+    },
+    "whyWrong": {
+      "en": "Iris controls the size of the pupil (amount of light entering), while Cornea performs the initial refraction of light entering the eye.",
+      "hi": "आइरिस पुतली के आकार (प्रकाश की मात्रा) को नियंत्रित करती है और कॉर्निया प्रकाश का प्रारंभिक अपवर्तन करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Weakening of ciliary muscles with old age reduces accommodation, causing Presbyopia (corrected by bifocal lenses).",
+      "hi": "बुढ़ापे में पक्ष्माभी पेशियों के कमजोर होने से 'जरा-दूरदृष्टिता' (Presbyopia) होती है, जिसका निवारण द्वि-फोकसी लेंस से होता है।"
+    },
+    "didYouKnow": {
+      "en": "For a normal young adult human eye, the Near Point (least distance of distinct vision) is 25 cm and the Far Point is Infinity.",
+      "hi": "सामान्य स्वस्थ मानव नेत्र का निकट बिंदु 25 सेमी और दूर बिंदु अनंत (Infinity) होता है।"
     }
   },
   {
@@ -2563,6 +4081,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Taxol, extracted from the bark and needles of the Himalayan Yew (Taxus wallichiana), is used in cancer treatment.",
       "hi": "हिमालयन यू (Himalayan Yew) से प्राप्त 'टैक्सोल' नामक रसायन कैंसर के उपचार में उपयोग होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Himalayan Yew (Taxus wallichiana), a medicinal gymnosperm found in Himachal Pradesh and Arunachal Pradesh, yields a chemical compound called 'Taxol' (Paclitaxel) from its bark, needles, twigs, and roots, which is a world-famous anti-cancer drug.",
+      "hi": "हिमालयन यू (Taxus wallichiana) की छाल, पत्तियों और जड़ों से 'टैक्सोल' (Taxol) नामक रसायन निकाला जाता है, जिसका उपयोग कैंसर के उपचार में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Chir-pine yields resin/turpentine, and Himalayan Oak/Birch are timber/paper-bark trees not used as anti-cancer sources.",
+      "hi": "चिर-पाइन से रेजिन/तारपीन प्राप्त होता है; ओक और बिर्च कैंसर की औषधि के स्रोत नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Himalayan Yew (Taxus wallichiana) → Taxol (Anti-cancer drug) • Over-exploitation has made it Endangered (IUCN).",
+      "hi": "हिमालयन यू → टैक्सोल (कैंसर रोधी दवा) • अत्यधिक दोहन के कारण यह संकटग्रस्त (Endangered) श्रेणी में है।"
+    },
+    "didYouKnow": {
+      "en": "Another famous plant used in anti-cancer chemotherapy is Madagascar Periwinkle (Catharanthus roseus / सदाबहार), which yields Vincristine and Vinblastine.",
+      "hi": "सदाबहार (Catharanthus roseus) के पौधे से भी कैंसर-रोधी दवाएँ (विनक्रिस्टीन व विनब्लास्टीन) प्राप्त होती हैं।"
     }
   },
   {
@@ -2600,6 +4140,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Order of St. Andrew the Apostle is the highest state decoration of the Russian Federation.",
       "hi": "यह रूस का सर्वोच्च नागरिक सम्मान है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Order of St. Andrew the Apostle is the highest state civilian order of the Russian Federation. PM Narendra Modi was formally conferred this award by President Vladimir Putin in July 2024.",
+      "hi": "'ऑर्डर ऑफ सेंट एंड्रयू द एपोस्टल' रूस का सर्वोच्च नागरिक सम्मान है, जिसे जुलाई 2024 में राष्ट्रपति व्लादिमीर पुतिन ने प्रधानमंत्री नरेंद्र मोदी को प्रदान किया।"
+    },
+    "whyWrong": {
+      "en": "France's highest award is the Legion of Honour; Australia's is the Order of Australia; Germany's is the Order of Merit.",
+      "hi": "फ्रांस का सर्वोच्च सम्मान 'लीजन ऑफ ऑनर' और ऑस्ट्रेलिया का 'ऑर्डर ऑफ ऑस्ट्रेलिया' है।"
+    },
+    "keyTakeaway": {
+      "en": "PM Narendra Modi is the first Indian leader to receive Russia's highest civilian honour, the Order of St. Andrew the Apostle.",
+      "hi": "प्रधानमंत्री नरेंद्र मोदी रूस का यह सर्वोच्च सम्मान पाने वाले पहले भारतीय नेता हैं।"
+    },
+    "didYouKnow": {
+      "en": "The Order of St. Andrew the Apostle was originally instituted in 1698 by Tsar Peter the Great of Russia.",
+      "hi": "इस सम्मान की शुरुआत 1698 में रूस के ज़ार पीटर द ग्रेट ने की थी।"
     }
   },
   {
@@ -2637,6 +4199,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Pyrenees mountain range separates the Iberian Peninsula (Spain) from France.",
       "hi": "पाइरेनीज़ पर्वत श्रृंखला स्पेन और फ्रांस के बीच प्राकृतिक सीमा बनाती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Pyrenees is a major European mountain range stretching from the Bay of Biscay to the Mediterranean Sea, forming a natural border between Spain (Iberian Peninsula) and France.",
+      "hi": "पाइरेनीज़ पर्वत श्रृंखला बिस्के की खाड़ी से भूमध्य सागर तक फैली है और स्पेन तथा फ्रांस के बीच प्राकृतिक सीमा बनाती है।"
+    },
+    "whyWrong": {
+      "en": "The other options misstate the countries/water bodies separated by the Pyrenees.",
+      "hi": "अन्य विकल्प पाइरेनीज़ की भौगोलिक स्थिति को गलत दर्शाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "European Border Mountains: Pyrenees (Spain–France) • Jura (France–Switzerland) • Vosges (France–Germany) • Alps (Italy–France/Switzerland/Austria).",
+      "hi": "यूरोप के सीमावर्ती पर्वत: पाइरेनीज़ (स्पेन-फ्रांस) • जूरा (फ्रांस-स्विट्जरलैंड) • वॉसजेस (फ्रांस-जर्मनी)।"
+    },
+    "didYouKnow": {
+      "en": "The tiny landlocked microstate of Andorra is nestled right inside the eastern Pyrenees between Spain and France.",
+      "hi": "छोटा स्थलबद्ध देश 'अंडोरा' (Andorra) स्पेन और फ्रांस के बीच पाइरेनीज़ पर्वतों में ही बसा हुआ है।"
     }
   },
   {
@@ -2674,6 +4258,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Single C–C bond in ethane (CH3CH3, 154 pm) is longer than double (134 pm) and triple (120 pm) bonds.",
       "hi": "एकल बंध (CH₃CH₃) में कार्बन-कार्बन बंध की लंबाई सबसे अधिक होती है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Bond length is inversely proportional to bond order. Ethane (CH₃–CH₃) has a C–C single bond (bond order = 1) with the greatest bond length of 154 pm.",
+      "hi": "बंध लंबाई बंध क्रम (Bond order) के व्युत्क्रमानुपाती होती है। एथेन (CH₃–CH₃) में एकल बंध (C–C) होने के कारण इसकी लंबाई सर्वाधिक (154 pm) होती है।"
+    },
+    "whyWrong": {
+      "en": "C–C bond lengths in the others are shorter: Benzene C₆H₆ (139 pm, bond order 1.5) > Ethene CH₂=CH₂ (134 pm, double bond) > Ethyne HC≡CH (120 pm, triple bond).",
+      "hi": "अन्य में बंध लंबाई कम है: बेंजीन (139 pm) > एथीन (134 pm) > एथाइन (120 pm)।"
+    },
+    "keyTakeaway": {
+      "en": "Bond Length Order: Single (C–C) > Aromatic (Benzene) > Double (C=C) > Triple (C≡C). Bond Strength order is the exact reverse.",
+      "hi": "बंध लंबाई का क्रम: एकल > बेंजीन > द्वि-बंध > त्रि-बंध (बंध ऊर्जा का क्रम ठीक उल्टा होता है)।"
+    },
+    "didYouKnow": {
+      "en": "In Benzene (C₆H₆), all six carbon-carbon bonds have the exact same intermediate length (139 pm) due to resonance/delocalization of π-electrons.",
+      "hi": "अनुनाद (Resonance) के कारण बेंजीन (C₆H₆) में सभी छह कार्बन-कार्बन बंधों की लंबाई एक समान (139 pm) होती है।"
     }
   },
   {
@@ -2711,6 +4317,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Article 248 deals with Residuary powers of legislation, while Article 249 deals with Parliament's power to legislate on a State List matter in national interest.",
       "hi": "अनुच्छेद 248 अवशिष्ट विधायी शक्तियों से संबंधित है, जबकि राज्य सूची पर संसद की शक्ति अनुच्छेद 249 में है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Pair D is NOT correctly matched: Article 248 deals with RESIDUARY powers of legislation (subjects not in any of the three lists). Parliament's power to legislate on a State List matter in the national interest (via Rajya Sabha resolution) is under Article 249.",
+      "hi": "युग्म D सुमेलित नहीं है: अनुच्छेद 248 'अवशिष्ट विधायी शक्तियों' (Residuary powers) से संबंधित है, जबकि राष्ट्रीय हित में राज्य सूची के विषय पर संसद की कानून बनाने की शक्ति अनुच्छेद 249 में है।"
+    },
+    "whyWrong": {
+      "en": "Articles 301 (Freedom of trade & commerce), 244 (Scheduled & Tribal Areas), and 266 (Consolidated Fund & Public Account) are all accurately matched.",
+      "hi": "अनुच्छेद 301, अनुच्छेद 244 और अनुच्छेद 266 तीनों सही सुमेलित हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Article 248 = Residuary Powers (vested in Parliament); Article 249 = Parliament legislating on State List in National Interest; Article 267 = Contingency Fund.",
+      "hi": "अनुच्छेद 248 = अवशिष्ट शक्तियाँ; अनुच्छेद 249 = राष्ट्रीय हित में राज्य सूची पर संसद का कानून; अनुच्छेद 267 = आकस्मिकता निधि।"
+    },
+    "didYouKnow": {
+      "en": "India borrowed the vesting of Residuary Powers in the Centre from the Canadian Constitution (unlike the USA, where residuary powers lie with the States).",
+      "hi": "भारत ने अवशिष्ट शक्तियों का केंद्र में निहित होना कनाडा के संविधान से अपनाया है।"
     }
   },
   {
@@ -2747,6 +4375,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Neutrophils and Macrophages are the primary phagocytic white blood cells that engulf pathogens.",
       "hi": "न्यूट्रोफिल और मैक्रोफेज प्रमुख भक्षक-कोशिकाएँ हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Neutrophils (PMNL) and Macrophages (derived from Monocytes) are the primary phagocytic white blood cells that engulf and destroy invading bacteria and foreign pathogens as part of cellular barriers of innate immunity.",
+      "hi": "न्यूट्रोफिल और मैक्रोफेज (मोनोसाइट्स से बने) प्रमुख भक्षक-कोशिकाएँ (Phagocytic cells) हैं जो रोगजनकों को निगलकर नष्ट कर देती हैं।"
+    },
+    "whyWrong": {
+      "en": "Mast cells release histamine and serotonin during allergic/inflammatory responses (they are NOT phagocytic); Antibodies are Y-shaped immunoglobulin proteins, not cells.",
+      "hi": "मास्ट कोशिकाएँ एलर्जी के समय हिस्टामाइन स्रावित करती हैं (भक्षक नहीं होतीं) और प्रतिरक्षी (Antibodies) प्रोटीन अणु होते हैं, कोशिकाएँ नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Most abundant WBC in human blood = Neutrophils (~60–65%); Largest WBC = Monocytes (which mature into Macrophages in tissues).",
+      "hi": "रक्त में सर्वाधिक पाई जाने वाली WBC = न्यूट्रोफिल (~60–65%); सबसे बड़ी WBC = मोनोसाइट (मैक्रोफेज)।"
+    },
+    "didYouKnow": {
+      "en": "Phagocytosis ('cell eating') was discovered by Russian zoologist Élie Metchnikoff, who won the 1908 Nobel Prize in Physiology or Medicine.",
+      "hi": "भक्षकाणुक्रिया (Phagocytosis) की खोज रूसी वैज्ञानिक एली मेचनिकोफ़ ने की थी, जिन्हें 1908 में नोबेल पुरस्कार मिला।"
     }
   },
   {
@@ -2783,6 +4433,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 134, criminal appellate jurisdiction of the Supreme Court is limited to specific conditions (such as High Court reversing an acquittal into death sentence or certifying the case).",
       "hi": "अनुच्छेद 134 के अंतर्गत आपराधिक मामलों में सर्वोच्च न्यायालय का अपीलीय क्षेत्राधिकार सीमित है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under Article 134 of the Constitution, the Supreme Court's criminal appellate jurisdiction is LIMITED to specific circumstances—such as when a High Court reverses an order of acquittal and sentences the accused to death (or imprisonment for life/10+ years via 1970 enlargement Act), withdraws a case from a lower court and awards death, or certifies the case as fit for appeal.",
+      "hi": "संविधान के अनुच्छेद 134 के अंतर्गत आपराधिक मामलों में सर्वोच्च न्यायालय का अपीलीय क्षेत्राधिकार 'सीमित' है—यह केवल विशिष्ट परिस्थितियों (जैसे उच्च न्यायालय द्वारा दोषमुक्ति को पलटकर मृत्युदंड देना या प्रमाणपत्र देना) में ही लागू होता है।"
+    },
+    "whyWrong": {
+      "en": "It is explicitly defined in Article 134 (not undefined), is not restricted to political matters, and is not unlimited as a matter of right.",
+      "hi": "यह अनुच्छेद 134 में स्पष्ट रूप से परिभाषित है और अधिकार के रूप में असीमित नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "Supreme Court Appellate Jurisdiction: Article 132 (Constitutional) • Article 133 (Civil) • Article 134 (Criminal) • Article 136 (Special Leave Petition — discretionary).",
+      "hi": "सर्वोच्च न्यायालय का अपीलीय क्षेत्राधिकार: अनुच्छेद 132 (संवैधानिक) • 133 (दीवानी) • 134 (आपराधिक) • 136 (विशेष अनुमति याचिका - SLP)।"
+    },
+    "didYouKnow": {
+      "en": "Parliament enlarged the Supreme Court's criminal appellate jurisdiction in 1970 to include cases where a High Court reverses an acquittal and awards life imprisonment or imprisonment of 10 years or more.",
+      "hi": "संसद ने 1970 के अधिनियम द्वारा इसे थोड़ा विस्तारित करते हुए आजीवन कारावास या 10+ वर्ष की सजा वाले दोषमुक्ति-उलट मामलों को भी शामिल किया।"
     }
   },
   {
@@ -2820,6 +4492,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "RuBisCO catalyzes the first major step of carbon fixation in the Calvin cycle.",
       "hi": "रुबिस्को कैल्विन चक्र में कार्बन डाइऑक्साइड को स्थिर करके कार्बोहाइड्रेट बनाने में मदद करता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase) catalyzes the first major step of carbon fixation (carboxylation) in the Calvin Cycle (dark reaction), combining CO₂ with RuBP to ultimately synthesize carbohydrates.",
+      "hi": "रुबिस्को (RuBisCO) केल्विन चक्र (अप्रकाशीय अभिक्रिया) में कार्बन स्थिरीकरण के प्रथम चरण को उत्प्रेरित करता है, जिसमें CO₂ को स्थिर करके कार्बोहाइड्रेट (ग्लूकोज) बनाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Guard cells control stomata; the Oxygen-Evolving Complex (Mn²⁺/PSII) splits water (photolysis); Cytochromes/ATP synthase drive the electron transport chain.",
+      "hi": "रंध्रों का नियंत्रण द्वार कोशिकाएँ करती हैं और जल का प्रकाश-अपघटन PSII में होता है।"
+    },
+    "keyTakeaway": {
+      "en": "RuBisCO operates in the stroma of chloroplasts (Calvin cycle / C₃ pathway) and can bind both CO₂ (carboxylation) and O₂ (photorespiration).",
+      "hi": "रुबिस्को क्लोरोप्लास्ट के स्ट्रोमा में कार्य करता है और CO₂ व O₂ दोनों से बंध सकता है।"
+    },
+    "didYouKnow": {
+      "en": "RuBisCO is the single most abundant enzyme/protein on Earth in the entire biosphere.",
+      "hi": "रुबिस्को संपूर्ण जैवमंडल (पृथ्वी) में पाया जाने वाला सबसे प्रचुर एंजाइम/प्रोटीन है।"
     }
   },
   {
@@ -2857,6 +4551,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Under Article 87(1), the President addresses the first session after each general election.",
       "hi": "अनुच्छेद 87(1) के तहत राष्ट्रपति प्रथम सत्र को संबोधित करता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Under Article 87(1) of the Constitution, the President of India delivers a 'Special Address' to both Houses of Parliament assembled together at the commencement of the first session after each general election to the Lok Sabha and at the commencement of the first session of each year.",
+      "hi": "संविधान के अनुच्छेद 87(1) के तहत राष्ट्रपति प्रत्येक लोकसभा आम चुनाव के बाद के प्रथम सत्र और प्रत्येक वर्ष के प्रथम सत्र में संसद के दोनों सदनों की संयुक्त बैठक को संबोधित करते हैं।"
+    },
+    "whyWrong": {
+      "en": "The Speaker presides over Lok Sabha proceedings, and the Prime Minister/Cabinet drafts the text of the President's address, but it is formally delivered by the President.",
+      "hi": "अभिभाषण का पाठ मंत्रिमंडल तैयार करता है, लेकिन संवैधानिक रूप से सदन को संबोधित राष्ट्रपति करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "President's Special Address = Article 87; Governor's Special Address in State Legislature = Article 176. Followed by a 'Motion of Thanks' (धन्यवाद प्रस्ताव).",
+      "hi": "राष्ट्रपति का विशेष अभिभाषण = अनुच्छेद 87; राज्यपाल का विशेष अभिभाषण = अनुच्छेद 176। इसके बाद 'धन्यवाद प्रस्ताव' पर चर्चा होती है।"
+    },
+    "didYouKnow": {
+      "en": "If the 'Motion of Thanks' on the President's Address is defeated in the Lok Sabha, it amounts to the defeat of the government.",
+      "hi": "यदि लोकसभा में राष्ट्रपति के अभिभाषण पर 'धन्यवाद प्रस्ताव' पारित न हो पाए, तो इसे सरकार की पराजय माना जाता है।"
     }
   },
   {
@@ -2894,6 +4610,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The carbonic acid–bicarbonate buffer system (H2CO3 + HCO3-) maintains blood pH around 7.4.",
       "hi": "कार्बोनिक अम्ल-बाइकार्बोनेट बफर (H₂CO₃ + HCO₃⁻) मानव रक्त का प्रमुख बफर है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Carbonic Acid–Bicarbonate buffer system (H₂CO₃ + HCO₃⁻) is the primary extracellular buffer in human blood plasma, tightly maintaining blood pH at 7.35–7.45.",
+      "hi": "कार्बोनिक अम्ल–बाइकार्बोनेट बफर प्रणाली (H₂CO₃ + HCO₃⁻) मानव रक्त प्लाज्मा का प्रमुख बफर है जो रक्त का pH 7.35–7.45 पर स्थिर रखता है।"
+    },
+    "whyWrong": {
+      "en": "Phosphate buffer (H₂PO₄⁻ / HPO₄²⁻) acts mainly inside cells (intracellular fluid) and renal tubules, while acetate buffer (CH₃COOH + CH₃COONa) is a laboratory buffer not used in human blood.",
+      "hi": "फॉस्फेट बफर मुख्यतः कोशिकाओं के भीतर व गुर्दों में कार्य करता है, और एसीटेट बफर प्रयोगशाला में उपयोग होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Blood's Bicarbonate Buffer works closely with the Lungs (regulating CO₂) and Kidneys (regulating HCO₃⁻) to prevent acidosis and alkalosis.",
+      "hi": "रक्त का बाइकार्बोनेट बफर फेफड़ों (CO₂) और गुर्दों (HCO₃⁻) के साथ मिलकर शरीर का अम्ल-क्षार संतुलन बनाए रखता है।"
+    },
+    "didYouKnow": {
+      "en": "Roughly 70% of carbon dioxide (CO₂) in human blood is transported in the form of bicarbonate ions (HCO₃⁻).",
+      "hi": "मानव रक्त में लगभग 70% कार्बन डाइऑक्साइड का परिवहन बाइकार्बोनेट आयनों (HCO₃⁻) के रूप में होता है।"
     }
   },
   {
@@ -2931,6 +4669,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Monocots lack vascular cambium, which is essential for secondary growth and tissue union during grafting.",
       "hi": "एकबीजपत्री पौधों में कैम्बियम (Cambium) अनुपस्थित होता है, इसलिए उनमें ग्राफ्टिंग संभव नहीं है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Successful grafting requires the vascular cambium of the stock and scion to align, divide, and form new vascular connections. Monocot stems have 'closed' scattered vascular bundles that LACK vascular cambium, making grafting impossible.",
+      "hi": "ग्राफ्टिंग (कलम बांधने) के लिए स्टॉक और सायन के संवहनी ऊतकों का जुड़ना आवश्यक होता है, जो कैम्बियम (Cambium) की सक्रियता से होता है। एकबीजपत्री पौधों में कैम्बियम अनुपस्थित होता है, इसलिए उनमें ग्राफ्टिंग संभव नहीं है।"
+    },
+    "whyWrong": {
+      "en": "Parallel venation is a leaf characteristic of monocots unrelated to stem grafting, and being herbaceous does not by itself prevent grafting if cambium is present.",
+      "hi": "समानांतर शिराविन्यास पत्तियों की विशेषता है, इसका ग्राफ्टिंग से सीधा संबंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "Dicots = Open vascular bundles (Cambium PRESENT → Secondary growth & Grafting possible); Monocots = Closed vascular bundles (Cambium ABSENT).",
+      "hi": "द्विबीजपत्री = कैम्बियम उपस्थित (द्वितीयक वृद्धि व ग्राफ्टिंग संभव); एकबीजपत्री = कैम्बियम अनुपस्थित (ग्राफ्टिंग असंभव)।"
+    },
+    "didYouKnow": {
+      "en": "Grafting is extensively used in horticultural dicot trees like Mango, Rose, Apple, and Citrus to combine disease-resistant roots (stock) with superior fruit varieties (scion).",
+      "hi": "आम, गुलाब, सेब और नींबू जैसे द्विबीजपत्री पौधों में उन्नत किस्में तैयार करने के लिए ग्राफ्टिंग का व्यापक उपयोग किया जाता है।"
     }
   },
   {
@@ -2967,6 +4727,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Primary sewage treatment involves physical removal of particles through filtration and sedimentation.",
       "hi": "तलछट प्रक्रिया (Sedimentation) अपशिष्ट जल के प्राथमिक उपचार का हिस्सा है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Primary treatment of sewage is a purely PHYSICAL process involving sequential Filtration (removing floating debris) and Sedimentation (allowing grit, soil, and small pebbles to settle as primary sludge).",
+      "hi": "अपशिष्ट जल (सीवेज) का प्राथमिक उपचार एक भौतिक प्रक्रिया है जिसमें निस्पंदन (Filtration) और तलछट प्रक्रिया (Sedimentation) द्वारा बड़े व छोटे ठोस कणों को अलग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Activated sludge and Trickling filter methods are SECONDARY (biological/microbial) treatments; removal of nitrates/phosphates is a TERTIARY (chemical/advanced) treatment.",
+      "hi": "एक्टिवेटेड स्लज और ट्रिकलिंग फिल्टर द्वितीयक (जैविक) उपचार हैं, जबकि नाइट्रेट्स का निष्कासन तृतीयक (रासायनिक) उपचार है।"
+    },
+    "keyTakeaway": {
+      "en": "Sewage Treatment Stages: Primary = Physical (Filtration + Sedimentation) → Secondary = Biological (Microbes reduce BOD) → Tertiary = Chemical/Disinfection.",
+      "hi": "सीवेज उपचार के चरण: प्राथमिक = भौतिक (निस्पंदन + तलछट) → द्वितीयक = जैविक (BOD घटाना) → तृतीयक = रासायनिक।"
+    },
+    "didYouKnow": {
+      "en": "BOD (Biochemical Oxygen Demand) measures the organic polluting potential of wastewater—the greater the BOD, the more polluted the water.",
+      "hi": "BOD (जैव रासायनिक ऑक्सीजन मांग) जल में कार्बनिक प्रदूषण को मापता है—जितना अधिक BOD, जल उतना ही अधिक प्रदूषित होता है।"
     }
   },
   {
@@ -3003,6 +4785,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Perm, Ufa, and Kuibyshev are major oil-producing centers in Russia's Volga-Ural petroleum region.",
       "hi": "रूस के वोल्गा-यूराल क्षेत्र में स्थित पर्म, ऊफ़ा और कुइबिशेव प्रमुख पेट्रोलियम उत्पादक केंद्र हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Perm, Ufa, and Kuibyshev (modern Samara) are famous petroleum-producing and refining centers located in Russia's historic Volga–Ural oil province (historically nicknamed the 'Second Baku').",
+      "hi": "पर्म, ऊफ़ा और कुइबिशेव (आधुनिक समारा) रूस के प्रसिद्ध वोल्गा–यूराल पेट्रोलियम क्षेत्र (जिसे 'दूसरा बाकू' भी कहा जाता था) के प्रमुख तेल उत्पादक व शोधन केंद्र हैं।"
+    },
+    "whyWrong": {
+      "en": "Russia's major coal fields are Kuznetsk (Kuzbass) and Pechora, and iron ore is concentrated at Kursk Magnetic Anomaly and Magnitogorsk—not Perm/Ufa.",
+      "hi": "रूस के प्रमुख कोयला क्षेत्र कुजनेत्स्क (कुजबास) और लौह अयस्क क्षेत्र कुर्सक/मैग्निटोगोर्स्क हैं, जबकि पर्म, ऊफ़ा और कुइबिशेव पेट्रोलियम के लिए प्रसिद्ध हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Major Oil Regions of Russia/CIS: Volga–Ural (Perm, Ufa, Samara), Western Siberia (Tyumen), and Baku (Azerbaijan, Caspian Sea).",
+      "hi": "रूस के प्रमुख तेल क्षेत्र: वोल्गा-यूराल (पर्म, ऊफ़ा, कुइबिशेव) और पश्चिमी साइबेरिया (ट्यूमेन)।"
+    },
+    "didYouKnow": {
+      "en": "The geological 'Permian Period' (299–252 million years ago) is named after the city/region of Perm in Russia.",
+      "hi": "भूवैज्ञानिक 'पर्मियन युग' (Permian Period) का नाम रूस के इसी पर्म (Perm) क्षेत्र के नाम पर रखा गया है।"
     }
   },
   {
@@ -3039,6 +4843,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "The Ministry of Mines launched the scheme to reimburse up to 50% of exploration expenses for critical minerals.",
       "hi": "खान मंत्रालय ने अन्वेषण लाइसेंस धारकों के लिए आंशिक व्यय प्रतिपूर्ति योजना शुरू की है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "The Ministry of Mines launched the scheme to reimburse up to 50% of exploration expenses (capped at ₹20 crore) for holders of Exploration Licences (ELs) to encourage private-sector exploration of deep-seated and critical minerals.",
+      "hi": "खान मंत्रालय (Ministry of Mines) ने गहरे और महत्वपूर्ण खनिजों (Critical Minerals) की खोज में निजी क्षेत्र को प्रोत्साहित करने हेतु अन्वेषण लाइसेंस धारकों को 50% तक व्यय प्रतिपूर्ति (अधिकतम ₹20 करोड़) की योजना शुरू की।"
+    },
+    "whyWrong": {
+      "en": "Ministry of Earth Sciences deals with meteorology/oceans, Power with electricity, and Finance with fiscal policy—mineral exploration licensing falls under the Ministry of Mines.",
+      "hi": "खनिज अन्वेषण लाइसेंसिंग और खनन सुधार सीधे खान मंत्रालय के अधीन आते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "The MMDR Amendment Act, 2023 introduced the 'Exploration Licence' (EL) regime for 29 critical and deep-seated minerals, funded via NMET (National Mineral Exploration Trust).",
+      "hi": "MMDR संशोधन अधिनियम, 2023 ने 29 महत्वपूर्ण व गहरे खनिजों के लिए 'अन्वेषण लाइसेंस' (EL) की व्यवस्था शुरू की।"
+    },
+    "didYouKnow": {
+      "en": "Geological Survey of India (GSI), headquartered in Kolkata and founded in 1851, is the premier geoscientific agency attached to the Ministry of Mines.",
+      "hi": "भारतीय भूवैज्ञानिक सर्वेक्षण (GSI, स्थापना 1851, मुख्यालय कोलकाता) खान मंत्रालय के अधीन प्रमुख संस्थान है।"
     }
   },
   {
@@ -3076,6 +4902,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Litmus dye is extracted from lichens.",
       "hi": "लिटमस एक लाइकेन (Lichen) से प्राप्त किया जाता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Litmus is a natural water-soluble purple dye extracted from Lichens (specifically species like Roccella), which belong to the division Thallophyta and represent a symbiotic association of algae and fungi.",
+      "hi": "लिटमस (बैंगनी रंजक) एक प्राकृतिक pH सूचक है जिसे लाइकेन (Lichen — शैवाल और कवक का सहजीवी) से प्राप्त किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Litmus is not extracted from pure brown algae, red algae, or standalone fungi.",
+      "hi": "लिटमस अकेले भूरे शैवाल, लाल शैवाल या कवक से नहीं, बल्कि लाइकेन से प्राप्त होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Acid turns Blue litmus → RED (ABR); Base turns Red litmus → BLUE (BRB). Neutral litmus solution is Purple.",
+      "hi": "अम्ल नीले लिटमस को लाल (अनिल) और क्षार लाल लिटमस को नीला कर देते हैं; उदासीन लिटमस बैंगनी होता है।"
+    },
+    "didYouKnow": {
+      "en": "Lichens are excellent natural bio-indicators of air pollution—they do NOT grow in areas polluted with Sulphur Dioxide (SO₂).",
+      "hi": "लाइकेन वायु प्रदूषण (विशेषकर सल्फर डाइऑक्साइड — SO₂) के उत्कृष्ट प्राकृतिक जैव-सूचक होते हैं।"
     }
   },
   {
@@ -3113,6 +4961,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Both Pressure (Force/Area) and Energy density (Energy/Volume) have the dimensional formula [M¹ L⁻¹ T⁻²].",
       "hi": "दाब और ऊर्जा प्रति इकाई आयतन दोनों का विमीय सूत्र [M¹ L⁻¹ T⁻²] समान होता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Pressure = Force / Area = [M L T⁻²] / [L²] = [M¹ L⁻¹ T⁻²]. Energy per unit volume (Energy density) = [M L² T⁻²] / [L³] = [M¹ L⁻¹ T⁻²]. Both have identical dimensions.",
+      "hi": "दाब = बल/क्षेत्रफल = [M¹ L⁻¹ T⁻²], और ऊर्जा प्रति इकाई आयतन = [M L² T⁻²]/[L³] = [M¹ L⁻¹ T⁻²]। अतः दोनों की विमाएँ समान हैं।"
+    },
+    "whyWrong": {
+      "en": "Force = [M L T⁻²], Energy = [M L² T⁻²], and Force per unit volume = [M L⁻² T⁻²]—none matches Pressure.",
+      "hi": "बल, ऊर्जा और बल प्रति इकाई आयतन की विमाएँ दाब की विमा से भिन्न होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Quantities sharing the exact same dimension [M¹ L⁻¹ T⁻²]: Pressure, Stress, Young's Modulus (Elasticity), and Energy Density (Energy/Volume).",
+      "hi": "समान विमा [M¹ L⁻¹ T⁻²] वाली राशियाँ: दाब, प्रतिबल (Stress), प्रत्यास्थता गुणांक और ऊर्जा घनत्व (ऊर्जा/आयतन)।"
+    },
+    "didYouKnow": {
+      "en": "The SI unit of pressure is the Pascal (Pa = 1 N/m²), named after French mathematician and physicist Blaise Pascal.",
+      "hi": "दाब का SI मात्रक पास्कल (Pa = N/m²) है, जो फ्रांसीसी वैज्ञानिक ब्लेज़ पास्कल के नाम पर रखा गया है।"
     }
   },
   {
@@ -3149,6 +5019,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Mukhyamantri Nirman Shramik Mrityu evam Divyang Sahayata Yojana is a state welfare scheme of Chhattisgarh.",
       "hi": "यह योजना छत्तीसगढ़ राज्य से संबंधित है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "'Mukhyamantri Nirman Shramik Mrityu evam Divyang Sahayata Yojana' is a flagship labour welfare scheme of the Government of Chhattisgarh, providing ₹1 lakh financial assistance on normal death/permanent disability and ₹5 lakh on workplace accidental death of registered construction workers.",
+      "hi": "'मुख्यमंत्री निर्माण श्रमिक मृत्यु एवं दिव्यांग सहायता योजना' छत्तीसगढ़ सरकार की प्रमुख श्रम कल्याण योजना है, जिसमें पंजीकृत निर्माण श्रमिकों की मृत्यु या दिव्यांगता पर आर्थिक सहायता दी जाती है।"
+    },
+    "whyWrong": {
+      "en": "Jharkhand, Bihar, and Haryana run their own Building & Other Construction Workers (BOCW) welfare boards under different scheme names.",
+      "hi": "झारखंड, बिहार और हरियाणा में श्रमिक कल्याण की अलग नामों से योजनाएँ संचालित हैं; यह विशेष योजना छत्तीसगढ़ की है।"
+    },
+    "keyTakeaway": {
+      "en": "Chhattisgarh's scheme provides ₹1 lakh (general death/permanent disability) and ₹5 lakh (accidental death at worksite) to registered construction workers.",
+      "hi": "छत्तीसगढ़ की इस योजना में सामान्य मृत्यु/स्थायी दिव्यांगता पर ₹1 लाख और कार्यस्थल पर दुर्घटना मृत्यु पर ₹5 लाख की सहायता दी जाती है।"
+    },
+    "didYouKnow": {
+      "en": "Chhattisgarh was carved out of Madhya Pradesh on 1 November 2000 as the 26th state of India.",
+      "hi": "छत्तीसगढ़ 1 नवंबर 2000 को मध्य प्रदेश से अलग होकर भारत का 26वाँ राज्य बना था।"
     }
   },
   {
@@ -3185,6 +5077,28 @@ window.MASTER_QUESTIONS = [
     "explanation": {
       "en": "Moving from Northeast Siberia southward toward Lake Baikal, the ranges appear in the order: Kolyma → Chersky → Stanovoy → Yablonovy.",
       "hi": "उत्तर-पूर्व साइबेरिया से दक्षिण की ओर बढ़ने पर सही क्रम: कोलिमा → चर्सकी → स्टैनोवॉय → याब्लोनोवी है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "Moving from Northeast Siberia southward toward Lake Baikal and the Mongolian border, the mountain ranges lie in the exact North-to-South sequence: Kolyma Mountains → Chersky Range → Stanovoy Range → Yablonovy Range.",
+      "hi": "उत्तर-पूर्वी साइबेरिया से दक्षिण की ओर बैकाल झील व मंगोलिया सीमा की तरफ बढ़ने पर पर्वत श्रेणियों का सही क्रम है: कोलिमा → चर्सकी → स्टैनोवॉय → याब्लोनोवी।"
+    },
+    "whyWrong": {
+      "en": "Option B wrongly puts Stanovoy north of Chersky; Option C swaps Yablonovy and Stanovoy; Option D puts Chersky north of Kolyma.",
+      "hi": "विकल्प B, C और D में इन साइबेरियाई पर्वत श्रेणियों का उत्तर-से-दक्षिण भौगोलिक क्रम गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "East Siberian Ranges (North → South): Kolyma → Chersky → Stanovoy → Yablonovy (just east of Lake Baikal).",
+      "hi": "पूर्वी साइबेरियाई पर्वत (उत्तर से दक्षिण): कोलिमा → चर्सकी → स्टैनोवॉय → याब्लोनोवी।"
+    },
+    "didYouKnow": {
+      "en": "The Verkhoyansk and Chersky ranges in northeastern Siberia surround Oymyakon—widely known as the coldest permanently inhabited place on Earth.",
+      "hi": "पूर्वी साइबेरिया की वर्खोयांस्क और चर्सकी श्रेणियों के पास स्थित 'ओइम्याकोन' पृथ्वी का सबसे ठंडा स्थायी रूप से बसा हुआ स्थान माना जाता है।"
     }
   },
   {
