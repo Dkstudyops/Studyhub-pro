@@ -23162,5 +23162,5335 @@ window.MASTER_QUESTIONS = [
       "en": "PHBV is used in orthopaedic devices, specialty packaging, and controlled release of drugs.",
       "hi": "PHBV का उपयोग ऑर्थोपेडिक उपकरणों और दवाओं के नियंत्रित विमोचन (Controlled drug release) में किया जाता है।"
     }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_1",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Considering the Tropic of Cancer, which of the following Iron & Steel plants is different (odd one)?",
+      "hi": "कर्क रेखा (Tropic of Cancer) को ध्यान में रखते हुए, निम्नलिखित में से कौन-सा लौह एवं इस्पात संयंत्र भिन्न (विषम) है?"
+    },
+    "options": {
+      "en": [
+        "Rourkela",
+        "Bhilai",
+        "Bokaro",
+        "Jamshedpur"
+      ],
+      "hi": [
+        "राउरकेला",
+        "भिलाई",
+        "बोकारो",
+        "जमशेदपुर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Tropic of Cancer runs along 23°30' N (23.5° N) latitude across central India, passing right through Jharkhand near Ranchi. Among the four integrated steel plants, Bokaro Steel Plant (Jharkhand, located at ~23°40' N in the Damodar basin) is the ONLY one situated NORTH of the Tropic of Cancer, making it the geographical odd one out.",
+      "hi": "कर्क रेखा 23°30' उत्तरी अक्षांश (23.5° N) पर मध्य भारत (झारखंड में राँची के निकट) से गुजरती है। दिए गए चारों लौह एवं इस्पात संयंत्रों में केवल बोकारो स्टील प्लांट (झारखंड, ~23°40' N) कर्क रेखा के उत्तर में स्थित है, जबकि बाकी तीनों इसके दक्षिण में स्थित हैं।"
+    },
+    "whyWrong": {
+      "en": "All three remaining plants lie SOUTH of the Tropic of Cancer: Jamshedpur (TISCO, Jharkhand) sits at ~22°48' N; Rourkela (Odisha, set up with West German collaboration) lies at ~22°15' N; and Bhilai (Chhattisgarh, set up with Soviet collaboration) lies furthest south at ~21°12' N.",
+      "hi": "अन्य तीनों संयंत्र कर्क रेखा के दक्षिण में स्थित हैं: जमशेदपुर (झारखंड, ~22°48' N), राउरकेला (ओडिशा, जर्मनी के सहयोग से, ~22°15' N) और भिलाई (छत्तीसगढ़, सोवियत सहयोग से, ~21°12' N)।"
+    },
+    "keyTakeaway": {
+      "en": "Tropic of Cancer passes through 8 Indian states (Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram). Map Tip: Bokaro & Hazaribagh lie NORTH of it; Ranchi sits right ON it; Jamshedpur lies SOUTH of it.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों से गुजरती है। मैप ट्रिक: बोकारो व हज़ारीबाग कर्क रेखा के उत्तर में, राँची ठीक रेखा पर और जमशेदपुर इसके दक्षिण में स्थित है।"
+    },
+    "didYouKnow": {
+      "en": "Bokaro Steel Plant was established in 1964 during the Third Five-Year Plan with USSR collaboration as India's first swadeshi-equipment-heavy public sector steel plant, whereas Bhilai (USSR), Rourkela (Germany), and Durgapur (UK) were established during the Second Five-Year Plan (1956–61).",
+      "hi": "बोकारो स्टील प्लांट की स्थापना तृतीय पंचवर्षीय योजना (1964) में सोवियत संघ के सहयोग से हुई थी, जबकि भिलाई (रूस), राउरकेला (जर्मनी) और दुर्गापुर (ब्रिटेन) की स्थापना द्वितीय पंचवर्षीय योजना में हुई थी।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_2",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Given below are two statements: one is labeled as Assertion (A) and the other is labeled as Reason (R):\nAssertion (A): Monsoon forests are called par excellence.\nReason (R): As they form the natural cover almost all over India.\nChoose the most appropriate answer:",
+      "hi": "नीचे दो कथन दिए गए हैं: एक को अभिकथन (A) और दूसरे को कारण (R) कहा गया है:\nअभिकथन (A): मानसूनी वनों को उत्कृष्ट (par excellence) कहा जाता है।\nकारण (R): क्योंकि वे लगभग पूरे भारत में प्राकृतिक आवरण बनाते हैं।\nसबसे उपयुक्त उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Both (A) & (R) are correct and (R) is correct Explanation of (A)",
+        "(A) is correct but (R) is not correct",
+        "(A) is not correct but (R) is correct",
+        "None of the above"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) सही है लेकिन (R) सही नहीं है",
+        "(A) सही नहीं है लेकिन (R) सही है",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Tropical Deciduous Forests (popularly termed Monsoon Forests) thrive in regions receiving 70–200 cm of annual rainfall—which covers the vast majority of India's landmass (~65% of India's total forest cover). Because they represent the signature, dominant natural vegetation across almost the entire country, geographers refer to them as India's forests 'par excellence', making Reason (R) the direct explanation of Assertion (A).",
+      "hi": "उष्णकटिबंधीय पर्णपाती वन (मानसूनी वन) 70–200 सेमी वार्षिक वर्षा वाले क्षेत्रों में पाए जाते हैं और भारत के कुल वन क्षेत्र के लगभग 65% भाग पर फैले हैं। चूंकि ये लगभग संपूर्ण भारत का प्रमुख प्राकृतिक वन आवरण बनाते हैं, इसलिए इन्हें भारत का 'उत्कृष्ट (par excellence)' वन कहा जाता है। अतः (R), (A) की सही व्याख्या है।"
+    },
+    "whyWrong": {
+      "en": "Options B, C, and D are incorrect because both Assertion (A) and Reason (R) are standard NCERT/Indian Geography statements where the pan-Indian dominance of deciduous forests directly explains their 'par excellence' title.",
+      "hi": "विकल्प B, C और D गलत हैं क्योंकि दोनों कथन भूगोल की मानक अवधारणा के अनुसार सत्य हैं और आपस में कारण-परिणाम संबंध रखते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Tropical Deciduous Forests have 2 subtypes: (1) Moist Deciduous (100–200 cm: Teak, Sal, Shisham, Mahua, Sandalwood, Semul — found in Himalayan foothills, Jharkhand, Odisha, Western Ghats eastern slope); (2) Dry Deciduous (70–100 cm: Tendu, Palas, Amaltas, Bel, Khair — found in UP, Bihar plains, Peninsular plateau).",
+      "hi": "पर्णपाती वन के 2 प्रकार: (1) आर्द्र पर्णपाती (100–200 सेमी: सागौन, साल, शीशम, महुआ, चंदन); (2) शुष्क पर्णपाती (70–100 सेमी: तेंदू, पलाश, अमलतास, बेल, खैर — बिहार के मैदानी भाग में प्रमुख)।"
+    },
+    "didYouKnow": {
+      "en": "Trees in monsoon forests shed their leaves synchronously for about 6–8 weeks during the dry pre-monsoon summer to minimize water loss through transpiration—giving the forest a bare, parkland-like appearance before bursting green with the first monsoon showers.",
+      "hi": "मानसूनी वनों के वृक्ष शुष्क ग्रीष्म ऋतु में वाष्पोत्सर्जन से जल की हानि रोकने के लिए 6–8 सप्ताह के लिए अपनी पत्तियाँ गिरा देते हैं, और ये आर्थिक रूप से भारत के सबसे उपयोगी (इमारती लकड़ी वाले) वन हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_3",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Match List-I with List-II:\na) Typical Hogback Topography | I. Himadri\nb) Flat floored structural valleys | II. Lesser Himalayas\nc) Broad synclinal valleys | III. Between Himadri and Himachal\nd) Hispar glacier | IV. Between Siwalik and Himachal",
+      "hi": "सूची-I को सूची-II से सुमेलित कीजिए:\na) विशिष्ट हॉगबैक स्थलाकृति | I. हिमाद्री\nb) समतल तल वाली संरचनात्मक घाटियाँ | II. लघु हिमालय\nc) चौड़ी अभिनति (Synclinal) घाटियाँ | III. हिमाद्री और हिमाचल के बीच\nd) हिसपर ग्लेशियर | IV. शिवालिक और हिमाचल के बीच"
+    },
+    "options": {
+      "en": [
+        "a-II, b-IV, c-III, d-I",
+        "a-I, b-II, c-III, d-IV",
+        "a-III, b-I, c-IV, d-II",
+        "a-IV, b-III, c-I, d-II"
+      ],
+      "hi": [
+        "a-II, b-IV, c-III, d-I",
+        "a-I, b-II, c-III, d-IV",
+        "a-III, b-I, c-IV, d-II",
+        "a-IV, b-III, c-I, d-II"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Each Himalayan zone has a distinct landform signature: (a-II) The Lesser Himalayas (Himachal — Pir Panjal, Dhauladhar, Mahabharat ranges) show classic Hogback topography (steep, asymmetrical ridges formed by steeply tilted sedimentary strata); (b-IV) Flat-floored longitudinal structural valleys called 'Duns' (Dehra Dun, Patli Dun) lie between the Siwaliks and Lesser Himalayas; (c-III) Broad synclinal valleys like Kashmir Valley and Kathmandu Valley lie between the Greater Himalayas (Himadri) and Lesser Himalayas (Himachal); (d-I) Hispar Glacier lies in the high-altitude snowbound Himadri/Karakoram glaciated belt.",
+      "hi": "हिमालय की प्रत्येक श्रेणी की विशिष्ट स्थलाकृति होती है: (a-II) लघु हिमालय (हिमाचल — पीर पंजाल, धौलाधार) में खड़ी ढाल वाली 'हॉगबैक स्थलाकृति' मिलती है; (b-IV) शिवालिक व हिमाचल के बीच समतल तल वाली संरचनात्मक 'दून' घाटियाँ स्थित हैं; (c-III) हिमाद्री व हिमाचल के बीच कश्मीर व काठमांडू जैसी चौड़ी अभिनति घाटियाँ हैं; (d-I) हिसपर ग्लेशियर उच्च हिमाद्री/काराकोरम हिमनद क्षेत्र में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "Options B, C, and D incorrectly swap the glacial Himadri belt with foothill Dun valleys and misplace hogback ridges outside the intensely folded Lesser Himalayas.",
+      "hi": "विकल्प B, C और D में हिसपर ग्लेशियर को निचले हिमालयी क्षेत्रों से और दून घाटियों को उच्च श्रेणियों से गलत सुमेलित किया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "Himalayan Structural Thrusts (North → South): ITSZ (Indus-Tsangpo Suture Zone, separates Trans-Himalaya & Himadri) → MCT (Main Central Thrust, separates Himadri & Himachal) → MBT (Main Boundary Thrust, separates Himachal & Siwalik) → HFF (Himalayan Frontal Fault, separates Siwalik & Ganga Plain).",
+      "hi": "हिमालय के प्रमुख भ्रंश (उत्तर से दक्षिण): ITSZ → MCT (हिमाद्री व हिमाचल के बीच) → MBT (हिमाचल व शिवालिक के बीच) → HFF (शिवालिक व मैदान के बीच)।"
+    },
+    "didYouKnow": {
+      "en": "The Kashmir Valley (lying between the Pir Panjal and Greater Himalayas) contains lacustrine deposits called 'Karewas'—famous for cultivating Zafran (high-grade Kashmiri saffron), almonds, and apples.",
+      "hi": "हिमाद्री और पीर पंजाल के बीच स्थित कश्मीर घाटी में 'करेवा' (Karewa) नामक झील-निक्षेप पाए जाते हैं, जो विश्व प्रसिद्ध कश्मीरी केसर (ज़ाफ़रान) की खेती के लिए जाने जाते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_4",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following states are almost identical in their shapes?",
+      "hi": "निम्नलिखित में से कौन-से राज्य अपने आकार (Shape) में लगभग एक समान हैं?"
+    },
+    "options": {
+      "en": [
+        "Uttarakhand & Himachal Pradesh",
+        "Bihar and Jharkhand",
+        "Chhattisgarh and Odisha",
+        "None of the above"
+      ],
+      "hi": [
+        "उत्तराखंड और हिमाचल प्रदेश",
+        "बिहार और झारखंड",
+        "छत्तीसगढ़ और ओडिशा",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "On the political map of India, Bihar (East–West 483 km × North–South 345 km; compact rectangular shape) and Jharkhand (East–West 463 km × North–South 380 km; compact quadrilateral shape) exhibit nearly identical East–West elongated quadrilateral proportions and overall visual geometry.",
+      "hi": "भारत के राजनीतिक मानचित्र पर बिहार (पूर्व-पश्चिम 483 किमी × उत्तर-दक्षिण 345 किमी; आयताकार) और झारखंड (पूर्व-पश्चिम 463 किमी × उत्तर-दक्षिण 380 किमी; चतुर्भुजाकार) की लंबाई-चौड़ाई का अनुपात और समग्र ज्यामितीय आकृति लगभग एक समान है।"
+    },
+    "whyWrong": {
+      "en": "Chhattisgarh has a distinctly elongated North–South 'seahorse' shape completely different from broad coastal Odisha. Uttarakhand forms a tilted NW–SE parallelogram/rectangle with a pointed Kumaon tail, whereas Himachal Pradesh has a broader triangular/diamond-like outline.",
+      "hi": "छत्तीसगढ़ का आकार उत्तर-दक्षिण दिशा में लंबा (सी-हॉर्स जैसा) है जो चौड़े तटीय ओडिशा से बिल्कुल भिन्न है; इसी प्रकार उत्तराखंड और हिमाचल प्रदेश की आकृतियाँ भी एक-दूसरे से अलग हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar Dimensions (Frequent BPSC Fact): North–South = 345 km | East–West = 483 km | Shape = Rectangular | Area = 94,163 sq km (12th largest state in India by area after J&K reorganization).",
+      "hi": "बिहार का विस्तार: उत्तर से दक्षिण = 345 किमी | पूर्व से पश्चिम = 483 किमी | आकृति = आयताकार | क्षेत्रफल = 94,163 वर्ग किमी (भारत में 12वाँ सबसे बड़ा राज्य)।"
+    },
+    "didYouKnow": {
+      "en": "In 2000, three new Indian states were carved out within 15 days: Chhattisgarh from MP (1 Nov 2000 — 26th state), Uttarakhand from UP (9 Nov 2000 — 27th state), and Jharkhand from Bihar (15 Nov 2000 — 28th state).",
+      "hi": "वर्ष 2000 में 15 दिनों के भीतर तीन नए राज्य बने: छत्तीसगढ़ (1 नवंबर — 26वाँ), उत्तराखंड (9 नवंबर — 27वाँ) और झारखंड (15 नवंबर — 28वाँ राज्य)।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_5",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following statements is NOT correct?\nI. Satpura runs west–east\nII. Satpura is known as Mahadeo hills in the central part of India\nIII. Satpura is northern boundary of Peninsular plateaus\nIV. Satpura is longer than Vindhya ranges",
+      "hi": "निम्नलिखित में से कौन-सा कथन सही नहीं है?\nI. सतपुड़ा पश्चिम से पूर्व की ओर फैला है\nII. मध्य भारत में सतपुड़ा को महादेव पहाड़ियों के रूप में जाना जाता है\nIII. सतपुड़ा प्रायद्वीपीय पठार की उत्तरी सीमा है\nIV. सतपुड़ा विंध्य श्रेणी से अधिक लंबा है"
+    },
+    "options": {
+      "en": [
+        "I",
+        "III",
+        "II",
+        "IV"
+      ],
+      "hi": [
+        "I",
+        "III",
+        "II",
+        "IV"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Statement IV is NOT correct: The Vindhya Range stretches for roughly 1,050–1,200 km from Jobat (Gujarat) through Madhya Pradesh and Uttar Pradesh all the way to Sasaram (Kaimur Hills in Bihar), whereas the Satpura Range is shorter at about 900 km (from Gujarat's Rajpipla Hills to Chhattisgarh's Maikal Range).",
+      "hi": "कथन IV असत्य है: विंध्य पर्वत श्रेणी गुजरात से मध्य प्रदेश और उत्तर प्रदेश होते हुए बिहार के सासाराम (कैमूर पहाड़ियों) तक लगभग 1,050–1,200 किमी लंबी है, जबकि सतपुड़ा श्रेणी उससे छोटी (~900 किमी, राजपीपला से मैकाल तक) है।"
+    },
+    "whyWrong": {
+      "en": "Statements I, II, and III are all geographically correct: Satpura runs in a west–east alignment parallel to the Vindhyas between the Narmada and Tapi rift valleys (I); its central segment in Madhya Pradesh is called the Mahadeo Hills (II); and it serves as the prominent northern structural boundary of the Deccan/Peninsular plateau block south of the Narmada (III).",
+      "hi": "कथन I, II और III सही हैं: सतपुड़ा पश्चिम से पूर्व की ओर नर्मदा व तापी की भ्रंश घाटियों के बीच स्थित है (I), मध्य भाग में इसे महादेव पहाड़ियाँ कहा जाता है (II) और यह दक्कन/प्रायद्वीपीय पठार की उत्तरी सीमा बनाता है (III)।"
+    },
+    "keyTakeaway": {
+      "en": "Satpura Sub-Ranges (West → East): Rajpipla Hills (Gujarat) → Gawilgarh Hills → Mahadeo Hills (MP; Highest peak: Dhupgarh, 1,350 m near Pachmarhi) → Maikal Range (Amarkantak, 1,064 m — radial origin of Narmada & Son).",
+      "hi": "सतपुड़ा की उप-श्रेणियाँ (पश्चिम से पूर्व): राजपीपला → ग्वालीगढ़ → महादेव पहाड़ियाँ (सर्वोच्च चोटी: धूपगढ़, 1,350 मी., पचमढ़ी) → मैकाल श्रेणी (अमरकंटक — नर्मदा व सोन का उद्गम)।"
+    },
+    "didYouKnow": {
+      "en": "Geologically, Satpura is a classic 'Block Mountain' (Horst) uplifted between two parallel rift valleys (Grabens)—Narmada to the north and Tapi to the south—which is why both rivers flow westward into the Arabian Sea.",
+      "hi": "भूवैज्ञानिक रूप से सतपुड़ा एक ब्लॉक पर्वत (हॉर्स्ट) है जिसके उत्तर में नर्मदा और दक्षिण में तापी की भ्रंश घाटियाँ हैं—इसी कारण ये दोनों नदियाँ पश्चिम की ओर बहकर अरब सागर में गिरती हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_6",
+    "subject": "Geography",
+    "topic": "Indian Desert (Thar)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "What is 'Marusthali' in the Thar desert?",
+      "hi": "थार मरुस्थल में 'मरुस्थली' (Marusthali) क्या है?"
+    },
+    "options": {
+      "en": [
+        "Fertile land developed by rivers",
+        "Region of moving sands and low rainfall",
+        "Both Sand Dunes and Dune",
+        "Transverse Dune"
+      ],
+      "hi": [
+        "नदियों द्वारा विकसित उपजाऊ भूमि",
+        "चलती रेत और कम वर्षा वाला क्षेत्र",
+        "बालू के टीले और ड्यून दोनों",
+        "अनुप्रस्थ बालू का टीला"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "'Marusthali' (literally 'Region of Death') refers to the true hyper-arid western desert core of Rajasthan (Jaisalmer, Barmer, Bikaner), characterized by an arid climate (< 25 cm annual rainfall), sparse xerophytic vegetation, and vast expanses of shifting/moving sand dunes locally known as 'Dhrians'.",
+      "hi": "'मरुस्थली' (शाब्दिक अर्थ: मृत भूमि) थार मरुस्थल का वास्तविक और अत्यधिक शुष्क पश्चिमी भाग है (जैसलमेर, बाड़मेर, बीकानेर), जहाँ वार्षिक वर्षा 25 सेमी से कम होती है और पवन के साथ स्थानांतरित होने वाले बालू के टीले (स्थानीय नाम: धरियन) पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "Option A describes 'Rohi'—the fertile alluvial tracts formed by seasonal mountain streams in the semi-arid eastern Rajasthan Bagar (not Marusthali). Options C and D describe individual dune landforms (like Barkhans or Seifs) rather than the regional physiographic division of Marusthali.",
+      "hi": "विकल्प A पूर्वी अर्ध-शुष्क राजस्थान बांगर के उपजाऊ 'रोही' मैदानों को दर्शाता है, जबकि विकल्प C और D संपूर्ण क्षेत्र के बजाय केवल बालू के टीलों के प्रकार बताते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Rajasthan Desert 2 Divisions (separated by 25 cm isohyet): West of 25 cm = Marusthali (true sandy desert, Barkhans & Dhrians) | Between 25 cm & 50 cm (Aravalli) = Rajasthan Bagar (semi-arid steppe, Luni River basin, Rohi fertile plains).",
+      "hi": "25 सेमी समवर्षा रेखा थार को दो भागों में बाँटती है: पश्चिम में 'मरुस्थली' (वास्तविक मरुस्थल) और पूर्व में 'राजस्थान बांगर' (अर्ध-शुष्क, लूनी बेसिन व रोही मैदान)।"
+    },
+    "didYouKnow": {
+      "en": "Saline temporary lakes in the Thar Desert are called 'Playas' or 'Dhands'—the largest being Sambhar Lake (India's largest inland saltwater lake, accounting for ~9% of India's salt production), along with Didwana and Pachpadra.",
+      "hi": "थार मरुस्थल में स्थित खारे पानी की अस्थायी झीलों को 'प्लाया' या 'ढाँड' कहा जाता है; सांभर झील भारत की सबसे बड़ी अंतर्देशीय खारे पानी की झील है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_7",
+    "subject": "Geography",
+    "topic": "Rivers of Bihar",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Match List-I (River) with List-II (Origin):\nI. Mahananda | a) Shivpuri Range (Nepal)\nII. Bagmati | b) Mahabharat Range (Nepal)\nIII. Kamala | c) Nampa (Nepal)\nIV. Ghaghara | d) Sikkim",
+      "hi": "सूची-I (नदी) को सूची-II (उद्गम) से सुमेलित कीजिए:\nI. महानंदा | a) शिवपुरी श्रेणी (नेपाल)\nII. बागमती | b) महाभारत श्रेणी (नेपाल)\nIII. कमला | c) नाम्पा (नेपाल)\nIV. घाघरा | d) सिक्किम"
+    },
+    "options": {
+      "en": [
+        "I-d, II-a, III-b, IV-c",
+        "I-a, II-b, III-c, IV-d",
+        "I-a, II-d, III-b, IV-c",
+        "I-d, II-c, III-b, IV-a"
+      ],
+      "hi": [
+        "I-d, II-a, III-b, IV-c",
+        "I-a, II-b, III-c, IV-d",
+        "I-a, II-d, III-b, IV-c",
+        "I-d, II-c, III-b, IV-a"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "All four North Bihar rivers match their exact Himalayan origins: (I-d) Mahananda originates in the Darjeeling–Sikkim hills (Mahaldiram/Paglajhora) and enters Bihar through Kishanganj; (II-a) Bagmati rises from the Shivpuri Range north of Kathmandu (Nepal), enters Bihar at Sitamarhi, and joins the Kosi; (III-b) Kamala originates in the Mahabharat Range (Sindhuli Garhi, Nepal), enters Bihar at Jaynagar (Madhubani), and joins Bagmati/Kosi; (IV-c) Ghaghara (Karnali in Nepal) originates near Mapchachungo glacier / Nampa region of Nepal-Tibet and joins the Ganga at Chhapra (Saran).",
+      "hi": "उत्तर बिहार की चारों नदियों का सही उद्गम मिलान है: (I-d) महानंदा → सिक्किम/दार्जिलिंग की पहाड़ियाँ (किशनगंज से बिहार में प्रवेश); (II-a) बागमती → शिवपुरी श्रेणी, नेपाल (सीतामढ़ी से प्रवेश); (III-b) कमला → महाभारत श्रेणी, नेपाल (जयनगर, मधुबनी से प्रवेश); (IV-c) घाघरा (नेपाल में करनाली) → नाम्पा/मापचाचुंगो क्षेत्र (छपरा के पास गंगा में मिलन)।"
+    },
+    "whyWrong": {
+      "en": "Options B and C wrongly assign Mahananda to Shivpuri Range; Option D swaps Bagmati's Shivpuri origin with Ghaghara's Nampa region.",
+      "hi": "विकल्प B और C में महानंदा को शिवपुरी श्रेणी से जोड़ा गया है, और विकल्प D में बागमती व घाघरा के उद्गम आपस में बदल दिए गए हैं।"
+    },
+    "keyTakeaway": {
+      "en": "North Bihar Left-Bank Tributaries of Ganga (West → East): Ghaghara (joins at Chhapra) → Gandak (joins at Sonpur/Hajipur) → Burhi Gandak (joins at Khagaria/Munger) → Bagmati + Kamala + Kosi (joins at Kursela, Katihar) → Mahananda (easternmost).",
+      "hi": "उत्तर बिहार की नदियाँ (पश्चिम से पूर्व): घाघरा (छपरा) → गंडक (सोनपुर) → बूढ़ी गंडक (खगड़िया) → बागमती-कमला-कोसी (कुरसेला, कटिहार) → महानंदा (सबसे पूर्वी)।"
+    },
+    "didYouKnow": {
+      "en": "Among the Himalayan tributaries of the Ganga in Bihar, Burhi Gandak is the ONLY one that originates within Bihar itself—from the Chautarwa Chaur near Bishambharpur in the Someshwar Hills of West Champaran.",
+      "hi": "उत्तर बिहार की हिमालयी नदियों में 'बूढ़ी गंडक' एकमात्र नदी है जिसका उद्गम बिहार के भीतर ही पश्चिमी चंपारण की सोमेश्वर पहाड़ी (चौतरवा चौर) से होता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_8",
+    "subject": "Geography",
+    "topic": "Bihar Administrative Geography",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "How many districts of Bihar have the same name for their headquarters as the name of the district?",
+      "hi": "बिहार के कितने जिलों का मुख्यालय का नाम उनके जिले के नाम के समान है?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "31",
+        "29",
+        "35"
+      ],
+      "hi": [
+        "30",
+        "31",
+        "29",
+        "35"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bihar has a total of 38 districts. Exactly 8 districts have headquarters with a name DIFFERENT from the district name: (1) West Champaran → Bettiah, (2) East Champaran → Motihari, (3) Saran → Chhapra, (4) Vaishali → Hajipur, (5) Bhojpur → Arrah, (6) Kaimur → Bhabua, (7) Rohtas → Sasaram, and (8) Nalanda → Bihar Sharif. Subtracting these 8 from 38 gives 30 districts whose headquarters share the exact same name as the district.",
+      "hi": "बिहार में कुल 38 जिले हैं, जिनमें से ठीक 8 जिलों का मुख्यालय नाम जिले के नाम से अलग है: (1) पश्चिमी चंपारण → बेतिया, (2) पूर्वी चंपारण → मोतिहारी, (3) सारण → छपरा, (4) वैशाली → हाजीपुर, (5) भोजपुर → आरा, (6) कैमूर → भभुआ, (7) रोहतास → सासाराम, और (8) नालंदा → बिहारशरीफ। अतः 38 − 8 = 30 जिलों का नाम और मुख्यालय समान है।"
+    },
+    "whyWrong": {
+      "en": "Options 31, 29, and 35 are distractors catching students who forget one of the 8 exceptions (most commonly forgetting Vaishali–Hajipur or Nalanda–Bihar Sharif).",
+      "hi": "विकल्प 31, 29 और 35 उन छात्रों को भ्रमित करने के लिए दिए गए हैं जो इन 8 अपवादों (विशेषकर वैशाली-हाजीपुर या नालंदा-बिहारशरीफ) में से किसी एक को भूल जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Memorize the 8 Different-HQ Districts of Bihar in pairs: Champaran pair (Bettiah, Motihari) • Ganga-Gandak pair (Saran–Chhapra, Vaishali–Hajipur) • Shahabad trio (Bhojpur–Arrah, Rohtas–Sasaram, Kaimur–Bhabua) • Magadh (Nalanda–Bihar Sharif).",
+      "hi": "बिहार के 8 अलग मुख्यालय वाले जिले याद करने की ट्रिक: चंपारण युग्म (बेतिया, मोतिहारी) • सारण-वैशाली (छपरा, हाजीपुर) • शाहाबाद त्रयी (आरा, सासाराम, भभुआ) • नालंदा (बिहारशरीफ)।"
+    },
+    "didYouKnow": {
+      "en": "Among Bihar's 9 Administrative Divisions (प्रमंडल), Tirhut (HQ: Muzaffarpur), Magadh (HQ: Gaya), Saran (HQ: Chhapra), Kosi (HQ: Saharsa), and Munger/Patna/Bhagalpur/Darbhanga/Purnia cover all 38 districts—with Arwal (2001, carved from Jehanabad) being the 38th and youngest district.",
+      "hi": "बिहार में 9 प्रमंडल, 38 जिले, 101 अनुमंडल और 534 प्रखंड हैं; अगस्त 2001 में जहानाबाद से अलग होकर बना 'अरवल' बिहार का 38वाँ और नवीनतम जिला है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_9",
+    "subject": "Geography",
+    "topic": "Bihar Physiography & Extent",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "What is the position of Bihar after the separation of Jharkhand? Consider the following statements:\n1. Longitudinal extension remained the same.\n2. Latitudinal extension reduced by 2° 30'.\n3. It comprises 54.15% area of undivided Bihar.\nHow many of the statements given above are correct?",
+      "hi": "झारखंड के अलग होने के बाद बिहार की स्थिति क्या है? निम्नलिखित कथनों पर विचार कीजिए:\n1. देशांतरीय विस्तार समान रहा।\n2. अक्षांशीय विस्तार 2° 30' कम हो गया।\n3. इसमें अविभाजित बिहार का 54.15% क्षेत्रफल शामिल है।\nऊपर दिए गए कथनों में से कितने सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only one and three",
+        "All three",
+        "Only one",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल एक और तीन",
+        "तीनों",
+        "केवल एक",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Statement 1 is correct: Undivided Bihar's longitudinal extent (83°19'50\" E at Kaimur to 88°17'40\" E at Kishanganj) remained completely unchanged after Jharkhand's separation on 15 Nov 2000 because the bifurcation cut horizontally across the south. Statement 3 is also mathematically exact: Present Bihar (94,163 sq km) ÷ Undivided Bihar (1,73,877 sq km) = 54.15% (while Jharkhand got 79,714 sq km or 45.85%).",
+      "hi": "कथन 1 सही है: 15 नवंबर 2000 को दक्षिणी भाग अलग होने के कारण बिहार का देशांतरीय विस्तार (83°19'50\" E से 88°17'40\" E) बिल्कुल अपरिवर्तित रहा। कथन 3 भी सटीक है: वर्तमान बिहार (94,163 वर्ग किमी) अविभाजित बिहार (1,73,877 वर्ग किमी) का ठीक 54.15% है (झारखंड को 45.85% मिला)।"
+    },
+    "whyWrong": {
+      "en": "Statement 2 is factually inaccurate: Undivided Bihar's southern tip lay at 21°58'10\" N (in present-day West Singhbhum, Jharkhand), while present Bihar's southern tip lies at 24°20'10\" N (Gaya). The actual latitudinal reduction is 24°20'10\" − 21°58'10\" = 2°22'00\", NOT 2°30'—eliminating Option B ('All three').",
+      "hi": "कथन 2 गलत है: अविभाजित बिहार का दक्षिणी बिंदु 21°58'10\" N पर था और वर्तमान बिहार का दक्षिणी बिंदु 24°20'10\" N (गया) पर है। अतः अक्षांशीय विस्तार में वास्तविक कमी 2°22' की हुई है, न कि 2°30' की। इसलिए 'तीनों' गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "Present Bihar Extreme Districts: Northernmost = West Champaran (27°31'15\" N) • Southernmost = Gaya (24°20'10\" N) • Westernmost = Kaimur (83°19'50\" E) • Easternmost = Kishanganj (88°17'40\" E).",
+      "hi": "वर्तमान बिहार के चार चरम जिले: सबसे उत्तरी = प. चंपारण • सबसे दक्षिणी = गया • सबसे पश्चिमी = कैमूर • सबसे पूर्वी = किशनगंज।"
+    },
+    "didYouKnow": {
+      "en": "When Jharkhand separated in 2000, Bihar lost almost 95% of its mineral wealth and all major heavy industries (Jamshedpur, Bokaro, Dhanbad coalfields, Ranchi HEC), turning Bihar into a predominantly agrarian economy with only ~2.86% of India's land area but 8.60% of its population.",
+      "hi": "झारखंड के अलग होने से बिहार के लगभग 95% खनिज संसाधन और प्रमुख भारी उद्योग झारखंड में चले गए; आज बिहार के पास देश की केवल 2.86% भूमि है, लेकिन 8.60% जनसंख्या निवास करती है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_10",
+    "subject": "Geography",
+    "topic": "Himalayan Valleys (Duns)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following Duns is in the west of Dun valley?",
+      "hi": "निम्नलिखित में से कौन-सा दून, दून घाटी (देहरादून) के पश्चिम में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Patli Dun",
+        "Kotli Dun",
+        "Pijori Dun",
+        "None of the above"
+      ],
+      "hi": [
+        "पाटली दून",
+        "कोटली दून",
+        "पिंजौर (पिजोरी) दून",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Pinjore Dun (printed as 'Pijori Dun' in the question paper)—located along the Himachal Pradesh–Haryana Siwalik foothills (near Panchkula/Kalka)—lies directly to the WEST of the Dehra Dun valley (Uttarakhand). Moving West to East along the Siwalik–Himachal trough, the sequence is Pinjore Dun → Dehra Dun → Kotli Dun → Patli Dun.",
+      "hi": "पिंजौर दून (प्रश्न-पत्र में 'पिजोरी दून') हरियाणा-हिमाचल सीमा (कालका/पंचकूला क्षेत्र) में स्थित है, जो देहरादून घाटी (उत्तराखंड) के ठीक पश्चिम में है। पश्चिम से पूर्व का क्रम है: पिंजौर दून → देहरादून → कोटली दून → पाटली दून।"
+    },
+    "whyWrong": {
+      "en": "Both Kotli Dun and Patli Dun (situated in the Ramganga valley inside Jim Corbett National Park, Nainital/Pauri Garhwal) lie to the EAST of Dehra Dun in Uttarakhand—not to its west.",
+      "hi": "कोटली दून और पाटली दून (जिम कॉर्बेट राष्ट्रीय उद्यान, रामगंगा घाटी क्षेत्र) दोनों उत्तराखंड में देहरादून के पूर्व में स्थित हैं, पश्चिम में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Dehra Dun is the largest Dun valley in India (~35–45 km long, 22–25 km wide), bounded by the Yamuna in the west and the Ganga in the east. Duns were formed when rising Siwaliks temporarily dammed Himalayan rivers into lakes that later filled with alluvium and drained.",
+      "hi": "देहरादून भारत की सबसे बड़ी दून घाटी है (~35–45 किमी लंबी), जिसके पश्चिम में यमुना और पूर्व में गंगा नदी बहती है।"
+    },
+    "didYouKnow": {
+      "en": "In Bihar's West Champaran district, the famous 'Harha Valley' (also called Dun Valley of Bihar, ~24 km long) lies right between the Someshwar Range and the Ramnagar Dun hills!",
+      "hi": "बिहार के पश्चिमी चंपारण जिले में भी सोमेश्वर श्रेणी और रामनगर दून के बीच 'हरहा घाटी' (दून घाटी, ~24 किमी लंबी) स्थित है!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_11",
+    "subject": "History",
+    "topic": "Vedic Period",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following Gods is referred to as 'Ritasya Gopa' in the Rigveda?",
+      "hi": "ऋग्वेद में निम्नलिखित में से किस देवता को 'ऋतस्य गोपा' (Ritasya Gopa) कहा गया है?"
+    },
+    "options": {
+      "en": [
+        "Varuna",
+        "Marut",
+        "Indra",
+        "Agni"
+      ],
+      "hi": [
+        "वरुण",
+        "मरुत",
+        "इंद्र",
+        "अग्नि"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the Rigveda, Lord Varuna (the sovereign deity of cosmic waters, sky, and truth, invoked in ~30 hymns) is specifically honoured with the epithet 'Ritasya Gopa'—the supreme upholder and guardian of 'Rita' (the universal natural, cosmic, and moral order). He watches over human deeds through his spies (Spasha) and binds violators of moral law with his noose (Pasha).",
+      "hi": "ऋग्वेद में वरुण देवता (जल, आकाश और नैतिकता के अधिष्ठाता) को 'ऋतस्य गोपा' कहा गया है, जिसका अर्थ है 'ऋत' (प्राकृतिक, ब्रह्मांडीय एवं नैतिक व्यवस्था) का संरक्षक। वे अपने गुप्तचरों ('स्पश') के माध्यम से मनुष्यों के कर्मों पर दृष्टि रखते हैं और पापियों को दंड देते हैं।"
+    },
+    "whyWrong": {
+      "en": "Each of the other three Rigvedic gods had distinct titles and roles: Indra (250 hymns — most prominent) was 'Purandara' (breaker of forts), 'Vritrahan' (slayer of drought demon Vritra), and war/rain god; Agni (200 hymns — 2nd most prominent) was the 'Purohita' and sacred mediator carrying offerings between humans and gods; Maruts were the fierce storm-gods accompanying Indra.",
+      "hi": "अन्य देवताओं की भूमिकाएँ भिन्न थीं: इंद्र (250 सूक्त) को 'पुरंदर' (किलों को तोड़ने वाला) व युद्ध-वर्षा का देवता; अग्नि (200 सूक्त) को मनुष्यों व देवताओं के बीच मध्यस्थ; और मरुत को आंधी-तूफान का देवता कहा गया है।"
+    },
+    "keyTakeaway": {
+      "en": "Rigvedic Deity Epithets: Varuna = Ritasya Gopa (Cosmic Order) • Indra = Purandara & Somapa • Soma = Lord of Plants (entire 9th Mandala dedicated to Soma) • Pushan = God of Cattle/Shudras • Savitri = Solar deity (Gayatri Mantra in 3rd Mandala by Vishwamitra).",
+      "hi": "ऋग्वैदिक उपाधियाँ: वरुण = ऋतस्य गोपा • इंद्र = पुरंदर • सोम = वनस्पति का देवता (पूरा 9वाँ मंडल समर्पित) • पूषन = पशुओं का देवता • सवितृ = गायत्री मंत्र (3रा मंडल)।"
+    },
+    "didYouKnow": {
+      "en": "The Boghazkoi inscription (c. 1400 BCE, Asia Minor / modern Turkey)—recording a peace treaty between the Hittites and Mitannis—names four Vedic deities as witnesses: Indra, Varuna, Mitra, and Nasatya (Ashvins), serving as crucial evidence for Indo-Aryan antiquity.",
+      "hi": "बोगजकोई अभिलेख (लगभग 1400 ईसा पूर्व, तुर्की) में हित्ती और मितन्नी राजाओं की संधि के साक्षी के रूप में इंद्र, वरुण, मित्र और नासत्य (अश्विनीकुमार) का उल्लेख मिलता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_12",
+    "subject": "History",
+    "topic": "Foreign Invasions (Alexander)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which area did Alexander grant to King Pururaj (Porus)?",
+      "hi": "सिकंदर ने राजा पुरु (पोरस) को कौन-सा क्षेत्र प्रदान किया था?"
+    },
+    "options": {
+      "en": [
+        "Between Beas and Jhelum",
+        "Between Sindh and Jhelum",
+        "Between Ravi and Jhelum",
+        "Between Jhelum and Chenab"
+      ],
+      "hi": [
+        "ब्यास और झेलम के बीच",
+        "सिंधु और झेलम के बीच",
+        "रावी और झेलम के बीच",
+        "झेलम और चिनाब के बीच"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "After defeating King Porus (Pururaj) in the fiercely contested Battle of the Hydaspes (Jhelum/Vitasta, May 326 BCE), Alexander was deeply impressed by Porus's courage and royal bearing (when asked how he wished to be treated, Porus replied: 'Like a king'). Alexander not only restored Porus's ancestral realm but made him a trusted ally/satrap and granted him the vast territory stretching all the way from the Jhelum (Hydaspes) east to the Beas (Hyphasis)—covering ~7 nations and over 2,000 towns.",
+      "hi": "मई 326 ईसा पूर्व में हाइडेस्पीज (झेलम/वितस्ता) के भीषण युद्ध के बाद पोरस की वीरता और स्वाभिमान ('एक राजा को दूसरे राजा जैसा व्यवहार करना चाहिए') से प्रभावित होकर सिकंदर ने न केवल उसका राज्य लौटाया, बल्कि उसे मित्र बनाकर झेलम से लेकर ब्यास (हाइफेसिस) नदी के बीच का विशाल क्षेत्र (लगभग 7 गणराज्य व 2,000 से अधिक नगर) सौंप दिया।"
+    },
+    "whyWrong": {
+      "en": "'Between Jhelum and Chenab' (Option D) is a classic exam trap: that was Porus's ORIGINAL kingdom BEFORE the battle, whereas Alexander's post-war grant expanded it eastward up to the Beas. 'Between Sindh (Indus) and Jhelum' (Option B) was granted to King Ambhi of Taxila, who had surrendered to Alexander without a fight.",
+      "hi": "'झेलम और चिनाब के बीच' (विकल्प D) सबसे बड़ा ट्रैप है—यह युद्ध से पहले पोरस का मूल राज्य था, जबकि सिकंदर ने विजय के बाद उसे ब्यास तक विस्तारित कर दिया। वहीं 'सिंधु और झेलम के बीच' (विकल्प B) का क्षेत्र तक्षशिला के राजा आंभि को दिया गया था।"
+    },
+    "keyTakeaway": {
+      "en": "Alexander's Indian Campaign (326–325 BCE): Crossed Khyber Pass → Ambhi of Taxila surrendered (Indus–Jhelum) → Battle of Hydaspes vs Porus (granted Jhelum–Beas) → Macedonian troops mutinied at Beas (Hyphasis) fearing the huge Nanda army (Dhana Nanda) of Magadha → Stayed in India for 19 months.",
+      "hi": "सिकंदर का भारत अभियान (326–325 ईसा पूर्व): तक्षशिला के आंभि का समर्पण → झेलम का युद्ध (पोरस को झेलम-ब्यास क्षेत्र मिला) → मगध की विशाल नंद सेना के भय से ब्यास नदी पर सेना का विद्रोह → भारत में कुल 19 महीने रहा।"
+    },
+    "didYouKnow": {
+      "en": "Greek accounts record that Alexander founded two cities along the Jhelum—Nikaia (celebrating his victory) and Boukephala (named after his beloved warhorse Bucephalus, who died after the battle). His naval admiral Nearchus led the sea return from the Indus mouth to the Persian Gulf.",
+      "hi": "सिकंदर ने झेलम तट पर दो नगर बसाए: निकाइया (विजय के उपलक्ष्य में) और बुकेफाला (अपने प्रिय घोड़े के नाम पर); उसका जल सेनापति 'निर्याकस' (Nearchus) था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_13",
+    "subject": "History",
+    "topic": "Mauryan Empire (Ashoka)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Ashoka's high officers went on 'Nirikshatan' (Anusamyana) for administrative inspection in Ujjaini and Taxila in every ____ years.",
+      "hi": "अशोक के उच्च अधिकारी उज्जयिनी और तक्षशिला में प्रशासनिक निरीक्षण ('अनुसंयान') के लिए प्रत्येक ____ वर्ष में जाते थे।"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "hi": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In Separate Kalinga Rock Edict I (inscribed at Dhauli and Jaugada in Odisha), Emperor Ashoka explicitly directs that while regular imperial inspection tours (Anusamyana) happen every 5 years, the royal princes (Kumaras) stationed at the sensitive provincial capitals of Ujjaini and Taxila must dispatch gentle, non-harsh high officers (Mahamattas) on inspection tours every 3 years ('not exceeding three years') to curb administrative corruption and unjust imprisonment.",
+      "hi": "पृथक कलिंग शिलालेख-I (धौली एवं जौगढ़, ओडिशा) में सम्राट अशोक ने स्पष्ट आदेश दिया है कि सामान्य साम्राज्य में 5 वर्ष के बजाय उज्जयिनी और तक्षशिला के संवेदनशील प्रांतों में कुमार (राजकुमार-राज्यपाल) प्रत्येक 3 वर्ष में ('तीन वर्ष से अधिक न हो') उदार व निष्पक्ष महामात्रों को निरीक्षण दौरे ('अनुसंयान') पर भेजेंगे ताकि प्रजा के साथ अन्याय और उत्पीड़न न हो।"
+    },
+    "whyWrong": {
+      "en": "'5 years' (Option D) is the biggest trap in Mauryan history questions: Major Rock Edict III prescribes a 5-year tour (Anusamyana) for Yuktas, Rajukas, and Pradesikas in the REST of the empire (and Tosali/Kalinga), whereas Ujjaini and Taxila specifically had a stricter 3-year cycle. Options 2 and 4 have no epigraphic basis.",
+      "hi": "'5 वर्ष' (विकल्प D) सबसे बड़ा ट्रैप है: तृतीय वृहद शिलालेख के अनुसार युक्त, रज्जुक और प्रादेशिक का 5-वर्षीय दौरा सामान्य साम्राज्य के लिए था, जबकि उज्जयिनी व तक्षशिला के लिए विशेष रूप से 3 वर्ष की अवधि तय की गई थी।"
+    },
+    "keyTakeaway": {
+      "en": "Ashoka's Anusamyana (Official Inspection Tour): General Empire (MRE III) = Every 5 years | Ujjaini & Taxila (Separate Kalinga Edict I) = Every 3 years. Famous line of Separate Kalinga Edict I: 'All men are my children' (Sabe Munise Paja Mama).",
+      "hi": "अशोक का अनुसंयान: सामान्य साम्राज्य = प्रत्येक 5 वर्ष | उज्जयिनी व तक्षशिला = प्रत्येक 3 वर्ष। इसी पृथक कलिंग शिलालेख में अशोक ने कहा है—'सभी मनुष्य मेरी संतान हैं'।"
+    },
+    "didYouKnow": {
+      "en": "Taxila had witnessed violent provincial revolts against oppressive Mauryan officials ('Dushtamatyas') during Bindusara's reign—which Ashoka himself had suppressed as Crown Prince—explaining why Ashoka enforced a tighter 3-year oversight cycle there.",
+      "hi": "बिंदुसार के शासनकाल में तक्षशिला के भ्रष्ट अधिकारियों ('दुष्टामात्यों') के विरुद्ध दो बार विद्रोह हुए थे, जिन्हें स्वयं अशोक ने दबाया था—यही कारण था कि सम्राट बनने पर उसने वहाँ 3 वर्ष का सख्त निरीक्षण नियम लागू किया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_14",
+    "subject": "History",
+    "topic": "Kushana Dynasty (Kanishka)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which one of the following scholars was associated with King Kanishka?",
+      "hi": "निम्नलिखित में से कौन-सा विद्वान राजा कनिष्क से जुड़ा था?"
+    },
+    "options": {
+      "en": [
+        "Vasubandhu",
+        "Dignaga",
+        "Buddhaghosa",
+        "Ashvaghosha"
+      ],
+      "hi": [
+        "वसुबंधु",
+        "दिग्नाग",
+        "बुद्धघोष",
+        "अश्वघोष"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ashvaghosha—one of the greatest Sanskrit poets, dramatists, and Mahayana Buddhist philosophers—was a chief luminary of Kushana Emperor Kanishka's court (78–101 CE). According to Buddhist tradition, Kanishka brought Ashvaghosha from Pataliputra to Purushapura (Peshawar) and appointed him Vice-President of the Fourth Buddhist Council at Kundalvana (Kashmir), where Ashvaghosha helped compile the Mahavibhasha Shastra.",
+      "hi": "महान संस्कृत कवि, नाटककार एवं बौद्ध दार्शनिक अश्वघोष कुषाण सम्राट कनिष्क (78–101 ईस्वी) के दरबार के प्रमुख रत्न थे। परंपरा के अनुसार कनिष्क उन्हें पाटलिपुत्र से पुरुषपुर (पेशावर) ले गया था और उन्हें कश्मीर के कुंडलवन में आयोजित चतुर्थ बौद्ध संगीति का उपाध्यक्ष नियुक्त किया था।"
+    },
+    "whyWrong": {
+      "en": "All three other Buddhist scholars belonged to the much later Gupta / Post-Gupta era (4th–6th century CE): Vasubandhu (4th–5th c. CE, author of 'Abhidharmakosha' and co-founder of Yogacara/Vijnanavada with his brother Asanga) lived during the Gupta period; Dignaga (5th–6th c. CE, author of 'Pramanasamuccaya') is hailed as the 'Father of Buddhist Logic'; and Buddhaghosa (5th c. CE, author of 'Visuddhimagga') was a renowned Theravada Pali commentator in Sri Lanka.",
+      "hi": "अन्य तीनों विद्वान बहुत बाद (गुप्त व गुप्तोत्तर काल, 4थी–6ठी सदी ईस्वी) के हैं: वसुबंधु ('अभिधर्मकोश' के लेखक, गुप्तकाल), दिग्नाग ('बौद्ध न्यायशास्त्र के जनक', 5वीं–6ठी सदी) और बुद्धघोष ('विसुद्धिमग्ग' के लेखक, 5वीं सदी के थेरवादी पाली भाष्यकार)।"
+    },
+    "keyTakeaway": {
+      "en": "Kanishka's Court Scholars: Ashvaghosha (Buddhacharita, Saundarananda, Sariputraprakarana — earliest known Sanskrit play) • Vasumitra (President of 4th Council) • Nagarjuna (Madhyamika / Shunyavada — 'Einstein of India') • Charaka (Charaka Samhita) • Parshva.",
+      "hi": "कनिष्क के दरबारी विद्वान: अश्वघोष (बुद्धचरित, सौंदरानंद, शारिपुत्रप्रकरण) • वसुमित्र • नागार्जुन (शून्यवाद / भारत का आइंस्टीन) • चरक (चरक संहिता) • पार्श्व।"
+    },
+    "didYouKnow": {
+      "en": "Kanishka started the Shaka Era in 78 CE—which the Government of India adopted as its official National Calendar in 1957—and his empire had two capitals: Purushapura (Peshawar) and Mathura (patronizing both Gandhara and Mathura schools of art).",
+      "hi": "कनिष्क ने 78 ईस्वी में 'शक संवत' चलाया था (जिसे भारत सरकार ने 1957 में राष्ट्रीय पंचांग के रूप में अपनाया), और उसने गांधार व मथुरा दोनों कला शैलियों को संरक्षण दिया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_15",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "On which victory was Alauddin Khalji granted the governorship of Awadh in addition to Kara?",
+      "hi": "किस विजय के उपलक्ष्य में अलाउद्दीन खिलजी को कड़ा के अतिरिक्त अवध की सूबेदारी (गवर्नरशिप) प्रदान की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Chittor",
+        "Gujarat",
+        "Bhilsa",
+        "Devagiri"
+      ],
+      "hi": [
+        "चित्तौड़",
+        "गुजरात",
+        "भिलसा",
+        "देवगिरि"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In 1292 CE, while serving as the Iqtedar (Governor) of Kara-Manikpur under his uncle and father-in-law Sultan Jalaluddin Firuz Khalji, Alauddin Khalji obtained royal permission to raid Bhilsa (modern Vidisha in Malwa). Returning victorious with massive wealth and plundered treasures presented directly to the Sultan in Delhi, Alauddin was rewarded with the post of 'Ariz-i-Mamalik' (Minister of War) and granted the governorship (iqta) of Awadh in addition to Kara.",
+      "hi": "1292 ईस्वी में अपने चाचा व ससुर सुल्तान जलालुद्दीन फिरोज खिलजी के अधीन कड़ा-मानिकपुर के सूबेदार रहते हुए अलाउद्दीन खिलजी ने मालवा के भिलसा (आधुनिक विदिशा) पर सफल आक्रमण किया और अपार धन-संपत्ति दिल्ली में सुल्तान को भेंट की। इससे प्रसन्न होकर जलालुद्दीन ने उसे 'आरिज़-ए-ममालिक' (सैन्य मंत्री) का पद और कड़ा के साथ अवध की सूबेदारी भी प्रदान कर दी।"
+    },
+    "whyWrong": {
+      "en": "Devagiri (1296 CE) was raided by Alauddin SECRETLY without Jalaluddin's permission (defeating Yadava king Ramachandradeva) and resulted directly in Alauddin assassinating Jalaluddin on the banks of the Ganga at Kara to seize the throne. Gujarat (1299 CE, defeating Vaghela king Rai Karan and acquiring Malik Kafur) and Chittor (1303 CE, defeating Rawal Ratan Singh and renaming it Khizrabad) were imperial conquests carried out AFTER Alauddin had already become Sultan of Delhi.",
+      "hi": "देवगिरि (1296 ईस्वी) पर अलाउद्दीन ने सुल्तान की अनुमति के बिना गुप्त आक्रमण किया था, जिसके बाद उसने कड़ा में जलालुद्दीन की हत्या कर दी। वहीं गुजरात (1299, राय कर्ण बघेला के विरुद्ध, मलिक काफूर की प्राप्ति) और चित्तौड़ (1303, रावल रतन सिंह के विरुद्ध, नाम बदलकर खिज्राबाद) अलाउद्दीन के सुल्तान बनने के बाद की विजय थीं।"
+    },
+    "keyTakeaway": {
+      "en": "Alauddin's Rise & Major Campaigns Chronology: Bhilsa Raid (1292 → got Awadh) → Devagiri Raid (1296 → murdered Jalaluddin, became Sultan) → Gujarat (1299) → Ranthambore (1301) → Chittor (1303) → Malwa (1305) → Siwana (1308) → Jalore (1311).",
+      "hi": "अलाउद्दीन के अभियानों का क्रम: भिलसा (1292 → अवध मिला) → देवगिरि (1296 → सुल्तान बना) → गुजरात (1299) → रणथंभौर (1301) → चित्तौड़ (1303) → मालवा (1305)।"
+    },
+    "didYouKnow": {
+      "en": "It was during the 1292 Bhilsa expedition that Alauddin first heard accounts of the legendary wealth of the Yadava kingdom of Devagiri in the Deccan—inspiring the first-ever Delhi Sultanate military incursion south of the Vindhyas in 1296.",
+      "hi": "1292 के भिलसा अभियान के दौरान ही अलाउद्दीन ने पहली बार दक्षिण के समृद्ध देवगिरि राज्य के बारे में सुना था, जिसने 1296 में विंध्य के दक्षिण में दिल्ली सल्तनत के पहले ऐतिहासिक आक्रमण की नींव रखी।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_16",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Under which Sultan of Delhi had Muhammad Bin Tughlaq worked before becoming the ruler?",
+      "hi": "शासक बनने से पहले मुहम्मद बिन तुगलक ने दिल्ली के किस सुल्तान के अधीन कार्य किया था?"
+    },
+    "options": {
+      "en": [
+        "Balban",
+        "Alauddin Khilji",
+        "Kaiqubad",
+        "Khusrau Shah"
+      ],
+      "hi": [
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "कैकुबाद",
+        "खुसरो शाह"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Before ascending the throne in 1325 CE, Muhammad bin Tughlaq (original name: Jauna Khan / Fakhruddin Jauna) served as 'Amir-i-Akhur' (Master of the Royal Stables/Horses) under Sultan Nasiruddin Khusrau Shah (1320 CE). He later escaped from Delhi to Dipalpur to join his father, Ghazi Malik (Ghiyasuddin Tughlaq), in overthrowing Khusrau Shah at the Battle of Lahrawat (September 1320) and establishing the Tughlaq Dynasty.",
+      "hi": "1325 ईस्वी में सुल्तान बनने से पहले मुहम्मद बिन तुगलक (मूल नाम: जौना खान) ने सुल्तान नासिरुद्दीन खुसरो शाह (1320 ईस्वी) के अधीन 'अमीर-ए-आखूर' (शाही अश्वशाला का प्रमुख) के रूप में कार्य किया था। बाद में वह दिल्ली से निकलकर दीपालपुर में अपने पिता गाज़ी मलिक (गयासुद्दीन तुगलक) से जा मिला और सितंबर 1320 में लहरावत के युद्ध में खुसरो शाह को हराकर तुगलक वंश की स्थापना में भूमिका निभाई।"
+    },
+    "whyWrong": {
+      "en": "Balban (1266–1287) and his grandson Kaiqubad (1287–1290) belonged to the Slave (Mamluk) Dynasty—decades before Jauna Khan's active administrative career. Alauddin Khilji (1296–1316) had employed Jauna Khan's father Ghazi Malik as Warden of the Marches at Dipalpur, not Jauna Khan as a Delhi court officer.",
+      "hi": "बलबन (1266–1287) और उसका पौत्र कैकुबाद (1287–1290) गुलाम वंश के शासक थे, जो जौना खान के समय से काफी पहले थे। अलाउद्दीन खिलजी (1296–1316) के अधीन जौना खान के पिता गाज़ी मलिक सीमांत रक्षक के रूप में कार्यरत थे, न कि स्वयं जौना खान।"
+    },
+    "keyTakeaway": {
+      "en": "Jauna Khan → Amir-i-Akhur under Khusrau Shah (1320) → Crown Prince 'Ulugh Khan' under Ghiyasuddin Tughlaq (1320–25) → Sultan Muhammad bin Tughlaq (1325–51).",
+      "hi": "जौना खान का क्रम: खुसरो शाह के अधीन अमीर-ए-आखूर → गयासुद्दीन तुगलक के समय 'उलूग खान' (युवराज) → 1325 में सुल्तान मुहम्मद बिन तुगलक।"
+    },
+    "didYouKnow": {
+      "en": "In the Rajahmundry inscription (1324 CE), Jauna Khan (Ulugh Khan) is hailed as the 'Khan of the World' (Duniya ka Khan). Later, Moroccan traveler Ibn Battuta visited his court in 1333 and served as Qazi of Delhi for 8 years.",
+      "hi": "राजमुंदरी अभिलेख (1324 ईस्वी) में जौना खान (उलूग खान) को 'दुनिया का खान' कहा गया है। उनके शासनकाल में 1333 ईस्वी में मोरक्को का यात्री इब्न बतूता भारत आया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_17",
+    "subject": "History",
+    "topic": "Mughal Empire (Akbar & Rajput Policy)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who led the Mughal army in the Battle of Haldighati? (Select the correct answer using the code)\n(1) Bhagwan Das\n(2) Man Singh\n(3) Akbar\n(4) Asaf Khan",
+      "hi": "हल्दीघाटी के युद्ध में मुगल सेना का नेतृत्व किसने किया था? (नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनें)\n(1) भगवान दास\n(2) मान सिंह\n(3) अकबर\n(4) आसफ खान"
+    },
+    "options": {
+      "en": [
+        "Only 3",
+        "Only 2",
+        "Both 2 and 4",
+        "1, 2 and 4"
+      ],
+      "hi": [
+        "केवल 3",
+        "केवल 2",
+        "2 और 4 दोनों",
+        "1, 2 और 4"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In the Battle of Haldighati (18 June 1576) fought against Maharana Pratap of Mewar, Emperor Akbar did not participate personally; he entrusted the command of the imperial Mughal army jointly to Raja Man Singh I of Amber (Chief Commander) and Mirza Ghiyasuddin Ali Asaf Khan (Deputy/co-commander).",
+      "hi": "18 जून 1576 को मेवाड़ के महाराणा प्रताप के विरुद्ध लड़े गए हल्दीघाटी के युद्ध में सम्राट अकबर स्वयं शामिल नहीं हुआ था। उसने शाही मुगल सेना का नेतृत्व आमेर के राजा मान सिंह प्रथम (मुख्य सेनापति) और मिर्ज़ा गयासुद्दीन अली आसफ खान को संयुक्त रूप से सौंपा था।"
+    },
+    "whyWrong": {
+      "en": "Akbar (3) remained stationed at Ajmer during the battle. Raja Bhagwan Das (1, father of Man Singh) had earlier been sent by Akbar as one of the diplomatic envoys to persuade Maharana Pratap to accept Mughal suzerainty, but he did not command the Mughal forces on the Haldighati battlefield.",
+      "hi": "अकबर (3) युद्ध के दौरान अजमेर में रुका हुआ था। राजा भगवान दास (1) को अकबर ने पहले शांति दूत बनाकर महाराणा प्रताप के पास भेजा था, लेकिन हल्दीघाटी के युद्धक्षेत्र में सेना की कमान मान सिंह और आसफ खान के हाथ में थी।"
+    },
+    "keyTakeaway": {
+      "en": "Battle of Haldighati (18 June 1576): Mughal Commanders = Man Singh & Asaf Khan | Mewar Vanguard Commander = Hakim Khan Sur (Afghan general supporting Maharana Pratap).",
+      "hi": "हल्दीघाटी का युद्ध (18 जून 1576): मुगल नेतृत्व = मान सिंह व आसफ खान | महाराणा प्रताप की हरावल (अग्रिम) टुकड़ी का नेतृत्व = हकीम खान सूर।"
+    },
+    "didYouKnow": {
+      "en": "Contemporary historian Abdul Qadir Badauni (author of Muntakhab-ut-Tawarikh) was physically present as an eyewitness in the Battle of Haldighati and famously wrote that he dyed his beard in Rajput blood during the chaos.",
+      "hi": "समकालीन इतिहासकार अब्दुल कादिर बदायूनी (मुंतखब-उत-तवारीख के लेखक) हल्दीघाटी के युद्ध में प्रत्यक्षदर्शी के रूप में मौजूद था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_18",
+    "subject": "History",
+    "topic": "Sur Empire (Sher Shah Suri)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which field was the terminology 'Rai' connected during Sher Shah's period?",
+      "hi": "शेरशाह के शासनकाल के दौरान 'रई' (Rai) शब्दावली किस क्षेत्र से जुड़ी थी?"
+    },
+    "options": {
+      "en": [
+        "Judiciary",
+        "Revenue",
+        "Army",
+        "Religion"
+      ],
+      "hi": [
+        "न्यायपालिका",
+        "राजस्व",
+        "सेना",
+        "धर्म"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During Sher Shah Suri's reign (1540–1545), 'Rai' (or Ray) was the official Crop-Rate Schedule prepared for land revenue assessment. Agricultural land was measured using the Sikandari Gaz (32 digits) and classified into Good, Middling, and Bad categories; their average yield per bigha was recorded in the 'Rai', and 1/3rd of this average produce was fixed as the state's revenue share.",
+      "hi": "शेरशाह सूरी (1540–1545) के शासनकाल में 'रई' (Rai) भू-राजस्व निर्धारण के लिए तैयार की गई आधिकारिक 'फसल दर सूची' (Crop-rate schedule) थी। भूमि की पैमाइश सिकंदरी गज से करके उसे उत्तम, मध्यम और निम्न श्रेणियों में बाँटा गया था; 'रई' में प्रति बीघा औसत उपज दर्ज होती थी और उसका 1/3 भाग लगान के रूप में लिया जाता था।"
+    },
+    "whyWrong": {
+      "en": "Sher Shah's Judiciary was headed by the Qazi and Mir-i-Adl; his Army reforms revived Alauddin Khilji's 'Dagh' (branding of horses) and 'Chehra/Huliya' (descriptive roll of soldiers); 'Rai' had no link with religion.",
+      "hi": "न्यायपालिका में काज़ी व मीर-ए-अदल, तथा सेना में 'दाग' (घोड़े दागना) और 'हुलिया/चेहरा' प्रथा प्रसिद्ध थी; 'रई' का संबंध सीधे राजस्व व्यवस्था से था।"
+    },
+    "keyTakeaway": {
+      "en": "Sher Shah's Revenue Trio: 'Rai' (crop-rate schedule) + 'Patta' (title deed stating area & tax) + 'Qabuliyat' (peasant's written agreement). This system became the blueprint for Akbar's Todar Mal settlement.",
+      "hi": "शेरशाह की राजस्व त्रिमूर्ति: 'रई' (फसल दर सूची) + 'पट्टा' (भूमि व कर का दस्तावेज) + 'कबूलियत' (किसान का स्वीकृति-पत्र)।"
+    },
+    "didYouKnow": {
+      "en": "Sher Shah also standardized the silver coin 'Rupiya' (178 grains) and copper 'Dam', and built the Sadak-i-Azam (Grand Trunk Road) from Sonargaon (Bengal) to Peshawar, dotted with 1,700 Sarais (rest houses).",
+      "hi": "शेरशाह ने 178 ग्रेन का शुद्ध चाँदी का 'रुपया' और तांबे का 'दाम' चलाया था तथा बंगाल के सोनारगाँव से पेशावर तक सड़क-ए-आज़म (जी.टी. रोड) का निर्माण कराया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_19",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which one of the following is NOT correctly matched?\n(Institutions — Year of establishment)",
+      "hi": "निम्नलिखित में से कौन-सा एक सही सुमेलित नहीं है?\n(संस्थान — स्थापना वर्ष)"
+    },
+    "options": {
+      "en": [
+        "Sanskrit College at Benaras — 1791",
+        "Calcutta Hindu College — 1798",
+        "Calcutta Madarsa — 1781",
+        "Fort William College — 1800"
+      ],
+      "hi": [
+        "बनारस में संस्कृत कॉलेज — 1791",
+        "कलकत्ता हिंदू कॉलेज — 1798",
+        "कलकत्ता मदरसा — 1781",
+        "फोर्ट विलियम कॉलेज — 1800"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Option B is NOT correctly matched: Hindu College, Calcutta (later renamed Presidency College in 1855 and now Presidency University) was established on 20 January 1817 (NOT 1798) through the joint efforts of Raja Ram Mohan Roy, David Hare, Sir Edward Hyde East, and Radhakanta Deb to impart modern Western education in English.",
+      "hi": "विकल्प B सुमेलित नहीं है: कलकत्ता हिंदू कॉलेज (जो 1855 में प्रेसीडेंसी कॉलेज बना) की स्थापना 1798 में नहीं, बल्कि 20 जनवरी 1817 को राजा राममोहन राय, डेविड हेयर, एडवर्ड हाइड ईस्ट और राधाकांत देव के प्रयासों से हुई थी।"
+    },
+    "whyWrong": {
+      "en": "All three remaining pairs are 100% correct: Calcutta Madarsa was founded by Warren Hastings in 1781 (for Muslim law/Persian-Arabic); Sanskrit College at Benaras by Jonathan Duncan in 1791 (for Hindu law & philosophy); and Fort William College at Calcutta by Lord Wellesley in 1800 (to train Company civil servants in Indian languages).",
+      "hi": "अन्य तीनों युग्म पूर्णतः सही हैं: कलकत्ता मदरसा (1781, वारेन हेस्टिंग्स), बनारस संस्कृत कॉलेज (1791, जोनाथन डंकन) और फोर्ट विलियम कॉलेज (1800, लॉर्ड वेलेजली)।"
+    },
+    "keyTakeaway": {
+      "en": "Early Colonial Educational Chronology: Calcutta Madarsa (1781) → Asiatic Society of Bengal (1784) → Benaras Sanskrit College (1791) → Fort William College (1800) → Hindu College, Calcutta (1817).",
+      "hi": "प्रारंभिक शिक्षा संस्थान क्रम: कलकत्ता मदरसा (1781) → एशियाटिक सोसाइटी (1784) → बनारस संस्कृत कॉलेज (1791) → फोर्ट विलियम कॉलेज (1800) → हिंदू कॉलेज (1817)।"
+    },
+    "didYouKnow": {
+      "en": "Henry Vivian Derozio, the charismatic leader of the radical 'Young Bengal Movement', taught English literature and history at Hindu College, Calcutta (1826–1831).",
+      "hi": "'यंग बंगाल आंदोलन' के प्रणेता हेनरी विवियन डेरोजियो इसी कलकत्ता हिंदू कॉलेज (1826–1831) में प्राध्यापक थे।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_20",
+    "subject": "History",
+    "topic": "British Foreign Policy (Lord Wellesley)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who of the following were sent to the court of the Shah of Persia (Iran) as British envoy during Lord Wellesley's period from India?\n(1) John Malcolm\n(2) Mehdi Ali Khan\n(3) Raja Shiv Prasad",
+      "hi": "लॉर्ड वेलेजली के कार्यकाल के दौरान भारत से निम्नलिखित में से किन्हें ब्रिटिश दूत के रूप में फारस (ईरान) के शाह के दरबार में भेजा गया था?\n(1) जॉन मैल्कम\n(2) मेहदी अली खान\n(3) राजा शिव प्रसाद"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "1, 2 and 3"
+      ],
+      "hi": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "1, 2 और 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Fearing a joint Franco-Afghan threat (Napoleon Bonaparte's eastern designs and Zaman Shah Durrani's threatened invasion of India), Governor-General Lord Wellesley (1798–1805) first dispatched Mehdi Ali Khan (1798–99, a naturalized Persian in Company service) and then Captain John Malcolm (1799–1800) to the court of Fath-Ali Shah Qajar of Persia, culminating in the Anglo-Persian Political and Commercial Treaties of 1801.",
+      "hi": "नेपोलियन के पूर्वी विस्तार और अफगान शासक ज़मान शाह के संभावित आक्रमण को रोकने के लिए गवर्नर-जनरल लॉर्ड वेलेजली (1798–1805) ने पहले मेहदी अली खान (1798–99) और फिर जॉन मैल्कम (1799–1800) को ईरान के शाह फतह-अली शाह के दरबार में दूत बनाकर भेजा, जिसके परिणामस्वरूप 1801 की आंग्ल-फारसी संधि हुई।"
+    },
+    "whyWrong": {
+      "en": "Raja Shiv Prasad 'Sitare-Hind' (1823–1895)—a famous Hindi writer, educationist, and British loyalist from Banaras—was not even born during Lord Wellesley's tenure (1798–1805), eliminating Option D. Selecting only 1 or only 2 omits one of the two documented Wellesley envoys.",
+      "hi": "राजा शिव प्रसाद 'सितारे-हिंद' (1823–1895) का जन्म लॉर्ड वेलेजली के कार्यकाल (1798–1805) के बहुत बाद हुआ था, इसलिए विकल्प D गलत है। केवल 1 या केवल 2 चुनना अधूरा है।"
+    },
+    "keyTakeaway": {
+      "en": "Wellesley's Persian Diplomacy: Mehdi Ali Khan (1799) & John Malcolm (1800) → Anglo-Persian Treaty (1801) to neutralize Zaman Shah of Afghanistan and keep the French out of Persia.",
+      "hi": "वेलेजली की फारस कूटनीति: मेहदी अली खान (1799) और जॉन मैल्कम (1800) → 1801 की आंग्ल-फारसी संधि।"
+    },
+    "didYouKnow": {
+      "en": "A few years later, during Lord Minto I's tenure (1808–09), Sir John Malcolm was sent again to Persia alongside Mountstuart Elphinstone (to Kabul) and Charles Metcalfe (to Maharaja Ranjit Singh at Lahore — Treaty of Amritsar, 1809).",
+      "hi": "बाद में लॉर्ड मिंटो प्रथम (1808–09) के समय चार्ल्स मेटकॉफ को रणजीत सिंह के पास (अमृतसर की संधि, 1809) और एलफिंस्टन को काबुल भेजा गया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_21",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Under whose Chairmanship was an Irrigation Commission set up in 1901?",
+      "hi": "1901 में किसकी अध्यक्षता में एक सिंचाई आयोग (Irrigation Commission) का गठन किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Sir Anthony Macdonnell",
+        "Sir Colin Scott Moncrieff",
+        "Sir Andrew Fraser",
+        "Lord Kitchener"
+      ],
+      "hi": [
+        "सर एंथोनी मैकडॉनेल",
+        "सर कॉलिन स्कॉट मॉनक्रीफ",
+        "सर एंड्रयू फ्रेज़र",
+        "लॉर्ड किचनर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In 1901, Viceroy Lord Curzon appointed the First Indian Irrigation Commission under the chairmanship of Sir Colin Scott-Moncrieff (an eminent hydraulic engineer) to evaluate protective and productive irrigation works across India and combat recurring famines. Its 1903 report recommended a 20-year ₹44-crore canal expansion plan.",
+      "hi": "1901 में वायसराय लॉर्ड कर्जन ने अकाल से निपटने और सिंचाई परियोजनाओं के विस्तार हेतु सर कॉलिन स्कॉट मॉनक्रीफ की अध्यक्षता में प्रथम भारतीय सिंचाई आयोग का गठन किया था।"
+    },
+    "whyWrong": {
+      "en": "Every other option is a major Curzon-era personality/commission: Sir Anthony Macdonnell headed the Famine Commission (1900–01); Sir Andrew Fraser headed the Police Commission (1902, which recommended CID); and Lord Kitchener was Commander-in-Chief of the Indian Army (whose dispute with Curzon over the Military Member post forced Curzon's resignation in 1905).",
+      "hi": "बाकी तीनों भी कर्जन काल से जुड़े हैं: सर एंथोनी मैकडॉनेल → अकाल आयोग (1900–01); सर एंड्रयू फ्रेज़र → पुलिस आयोग (1902, CID की सिफारिश); लॉर्ड किचनर → भारतीय सेना का कमांडर-इन-चीफ (कर्जन-किचनर विवाद)।"
+    },
+    "keyTakeaway": {
+      "en": "Curzon's Big 4 Commissions: Macdonnell (Famine, 1900) • Scott-Moncrieff (Irrigation, 1901) • Thomas Raleigh (Universities, 1902) • Andrew Fraser (Police, 1902).",
+      "hi": "कर्जन के 4 प्रमुख आयोग: मैकडॉनेल (अकाल, 1900) • मॉनक्रीफ (सिंचाई, 1901) • रैले (विश्वविद्यालय, 1902) • फ्रेज़र (पुलिस, 1902)।"
+    },
+    "didYouKnow": {
+      "en": "Following the Scott-Moncrieff Commission's recommendations, major irrigation works like the Triple Canal Project in Punjab and the Tribeni Canal in Bihar (Champaran) received decisive funding.",
+      "hi": "मॉनक्रीफ आयोग की सिफारिशों के बाद ही बिहार के चंपारण क्षेत्र में त्रिवेणी नहर और पंजाब में ट्रिपल कैनाल जैसी बड़ी सिंचाई परियोजनाओं को गति मिली।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_22",
+    "subject": "History",
+    "topic": "Mauryan Art & Bihar History",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "To which religion/sect did Ashoka grant the Barabar caves situated in Bihar?",
+      "hi": "अशोक ने बिहार में स्थित बराबर की गुफाएँ किस धर्म/संप्रदाय को दान में दी थीं?"
+    },
+    "options": {
+      "en": [
+        "Buddhism",
+        "Jainism",
+        "Ajivakas",
+        "Hinduism"
+      ],
+      "hi": [
+        "बौद्ध धर्म",
+        "जैन धर्म",
+        "आजीवक संप्रदाय",
+        "हिंदू धर्म"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Emperor Ashoka excavated rock-cut caves in the Barabar Hills (modern Jehanabad district, near Gaya, Bihar) out of hard granite with mirror-like 'Mauryan polish' and donated them to the ascetic monks of the Ajivika sect (founded by Makkhali Gosala, a contemporary of Buddha and Mahavira) as monsoon shelters.",
+      "hi": "सम्राट अशोक ने बिहार के जहानाबाद (गया के निकट) स्थित बराबर की पहाड़ियों में कठोर ग्रेनाइट को काटकर चमकीली मौर्य पॉलिश वाली गुफाएँ बनवाईं और उन्हें आजीवक संप्रदाय (संस्थापक: मक्खलि गोसाल) के भिक्षुओं को वर्षावास हेतु दान में दिया।"
+    },
+    "whyWrong": {
+      "en": "Although Ashoka personally embraced Buddhism after the Kalinga War (261 BCE), he practiced religious tolerance ('Dhamma') and donated the Barabar caves specifically to the non-Buddhist Ajivikas—not to Buddhists, Jains, or Hindus.",
+      "hi": "यद्यपि अशोक स्वयं बौद्ध धर्म का अनुयायी था, लेकिन धार्मिक सहिष्णुता के तहत उसने बराबर की गुफाएँ बौद्ध या जैन भिक्षुओं को नहीं, बल्कि आजीवक संप्रदाय को दान की थीं।"
+    },
+    "keyTakeaway": {
+      "en": "4 Barabar Caves (Ashoka): Sudama, Karan Chaupar, Lomas Rishi, and Visvakarma (Viswa Zopri) — oldest surviving rock-cut caves in India. 3 Nagarjuni Caves (Grandson Dasharatha): Gopika, Vahiyaka, and Vadathika — also given to Ajivikas.",
+      "hi": "बराबर की 4 गुफाएँ (अशोक): सुदामा, कर्ण चौपर, लोमश ऋषि व विश्व झोंपड़ी (भारत की प्राचीनतम शैलकृत गुफाएँ); नागार्जुनी गुफाएँ अशोक के पौत्र दशरथ ने भी आजीवकों को दान की थीं।"
+    },
+    "didYouKnow": {
+      "en": "The Ajivika philosophy was strictly fatalistic ('Niyativada' — absolute predestination), believing that human effort cannot alter destiny. Ashoka's father, Bindusara, was also a patron of the Ajivika sect.",
+      "hi": "आजीवक संप्रदाय 'नियतिवाद' (भाग्य ही सब कुछ है) में विश्वास रखता था। अशोक के पिता बिंदुसार भी आजीवक संप्रदाय के संरक्षक थे।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_23",
+    "subject": "History",
+    "topic": "Magadha Empire & Mahajanapadas",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following rulers merged Avanti into the Magadha Empire after victory?",
+      "hi": "निम्नलिखित में से किस शासक ने विजय के बाद अवंती को मगध साम्राज्य में मिला लिया था?"
+    },
+    "options": {
+      "en": [
+        "Shishunag",
+        "Kalashok",
+        "Bimbisar",
+        "Ajatshatru"
+      ],
+      "hi": [
+        "शिशुनाग",
+        "कालाशोक",
+        "बिंबिसार",
+        "अजातशत्रु"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Shishunaga (founder of the Shishunaga Dynasty, ~412 BCE, who overthrew the last Haryanka ruler Nagadasaka) achieved the greatest military triumph of his reign by defeating the Pradyota dynasty of Avanti (capital: Ujjayini) and permanently annexing Avanti into the Magadha Empire, ending a century-long geopolitical rivalry.",
+      "hi": "शिशुनाग वंश के संस्थापक शिशुनाग (~412 ईसा पूर्व) ने अपने शासनकाल की सबसे बड़ी सैन्य उपलब्धि के रूप में अवंती के प्रद्योत वंश को पराजित किया और अवंती को स्थायी रूप से मगध साम्राज्य में मिलाकर सौ वर्षों से चली आ रही प्रतिद्वंद्विता समाप्त कर दी।"
+    },
+    "whyWrong": {
+      "en": "Bimbisara annexed Anga (Champa) and maintained friendly ties with Avanti's king Chand-Pradyota (sending royal physician Jivaka to cure his jaundice). Ajatashatru annexed Vajji (Vaishali) and Kosala. Kalashoka (Shishunaga's son) convened the Second Buddhist Council at Vaishali (383 BCE).",
+      "hi": "बिंबिसार ने अंग को जीता था और अवंती से मैत्रीपूर्ण संबंध रखे थे। अजातशत्रु ने वज्जि और कोसल को मिलाया, जबकि कालाशोक ने वैशाली में द्वितीय बौद्ध संगीति (383 ईसा पूर्व) का आयोजन कराया था।"
+    },
+    "keyTakeaway": {
+      "en": "Magadha Expansion Map: Bimbisara → Anga | Ajatashatru → Vajji & Kosala | Shishunaga → Avanti & Vatsa | Mahapadma Nanda → Kalinga.",
+      "hi": "मगध विस्तार: बिंबिसार → अंग | अजातशत्रु → वज्जि व कोसल | शिशुनाग → अवंती व वत्स | महापद्मनंद → कलिंग।"
+    },
+    "didYouKnow": {
+      "en": "Shishunaga temporarily shifted Magadha's capital from Pataliputra to Vaishali, and his successor Kalashoka (Kakavarna) permanently moved it back to Pataliputra.",
+      "hi": "शिशुनाग ने मगध की राजधानी पाटलिपुत्र से वैशाली स्थानांतरित की थी, जिसे उसके पुत्र कालाशोक ने पुनः पाटलिपुत्र स्थापित किया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_24",
+    "subject": "History",
+    "topic": "Bihar in Freedom Struggle (Non-Cooperation)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "At which place was the Bihar Provincial Congress Conference held in 1920?",
+      "hi": "1920 में बिहार प्रांतीय कांग्रेस सम्मेलन किस स्थान पर आयोजित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Patna",
+        "Bhagalpur",
+        "Muzaffarpur",
+        "Gaya"
+      ],
+      "hi": [
+        "पटना",
+        "भागलपुर",
+        "मुजफ्फरपुर",
+        "गया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The historic 12th Session of the Bihar Provincial Conference was held at Bhagalpur on 28–29 August 1920 under the presidentship of Dr. Rajendra Prasad. In this session, Bihar formally passed the Non-Cooperation resolution (moved by Dharnidhar Prasad and supported by Shah Muhammad Zubair and Gorakh Prasad)—making Bihar the very first province to endorse Gandhi's Non-Cooperation programme even before the Special Calcutta Session of INC in September 1920.",
+      "hi": "बिहार प्रांतीय सम्मेलन का ऐतिहासिक 12वाँ अधिवेशन 28–29 अगस्त 1920 को भागलपुर में डॉ. राजेन्द्र प्रसाद की अध्यक्षता में आयोजित हुआ था। इसी अधिवेशन में बिहार ने सितंबर 1920 के कलकत्ता विशेष कांग्रेस अधिवेशन से भी पहले गांधीजी के असहयोग आंदोलन का प्रस्ताव पारित कर दिया था।"
+    },
+    "whyWrong": {
+      "en": "Patna hosted the 1st Bihar Provincial Conference in 1908 (President: Syed Ali Imam) and the 27th INC National Session in 1912 (Bankipore). Gaya hosted the 37th INC National Session in December 1922 (President: C.R. Das). Muzaffarpur hosted the 3rd Bihar Provincial Conference in 1910.",
+      "hi": "पटना में पहला प्रांतीय सम्मेलन (1908) व 1912 का राष्ट्रीय कांग्रेस अधिवेशन हुआ था; मुजफ्फरपुर में तीसरा प्रांतीय सम्मेलन (1910) और गया में 1922 का राष्ट्रीय कांग्रेस अधिवेशन (अध्यक्ष: सी.आर. दास) हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "1920 Bhagalpur Provincial Conference (President: Dr. Rajendra Prasad) → Passed Non-Cooperation resolution in August 1920 before the all-India INC Calcutta Special Session (Sept 1920).",
+      "hi": "1920 भागलपुर प्रांतीय सम्मेलन (अध्यक्ष: डॉ. राजेन्द्र प्रसाद) → असहयोग प्रस्ताव पारित करने वाला पहला प्रांत।"
+    },
+    "didYouKnow": {
+      "en": "During the same Non-Cooperation wave in Bihar, Mazharul Haq founded the Sadaqat Ashram in Patna (on land donated by Khairu Miyan) and started the nationalist newspaper 'The Motherland' (30 Sept 1921), while Bihar Vidyapeeth was inaugurated by Gandhi on 6 Feb 1921.",
+      "hi": "इसी असहयोग आंदोलन के दौरान पटना में मजहरुल हक ने सदाकत आश्रम की स्थापना की और 'द मदरलैंड' अखबार निकाला, तथा 6 फरवरी 1921 को गांधीजी ने बिहार विद्यापीठ का उद्घाटन किया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_25",
+    "subject": "History",
+    "topic": "Revolutionary Nationalism & Bihar",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "On whom was an attempt to murder made at Muzaffarpur in 1908?",
+      "hi": "1908 में मुजफ्फरपुर में किसकी हत्या का प्रयास किया गया था?"
+    },
+    "options": {
+      "en": [
+        "William Curzon Wyllie",
+        "Mr. Jackson",
+        "Mr. Kingsford",
+        "Lord Hardinge"
+      ],
+      "hi": [
+        "विलियम कर्जन वाइली",
+        "मिस्टर जैक्सन",
+        "मिस्टर किंग्सफोर्ड",
+        "लॉर्ड हार्डिंग"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "On 30 April 1908, young revolutionaries Khudiram Bose and Prafulla Chaki (deputed by the Jugantar/Anushilan group) threw a bomb at a horse carriage outside the European Club in Muzaffarpur aiming to assassinate Douglas Kingsford—the notoriously harsh District Judge of Muzaffarpur (formerly Chief Presidency Magistrate of Calcutta). Tragically, the carriage carried Mrs. and Miss Kennedy (wife and daughter of sympathetic British barrister Pringle Kennedy), who were killed instead.",
+      "hi": "30 अप्रैल 1908 को क्रांतिकारी खुदीराम बोस और प्रफुल्ल चाकी ने मुजफ्फरपुर के कुख्यात जिला जज डगलस किंग्सफोर्ड की हत्या के उद्देश्य से उसकी बग्घी पर बम फेंका था। दुर्भाग्य से उस बग्घी में किंग्सफोर्ड के बजाय भारतीयों से सहानुभूति रखने वाले वकील प्रिंगल कैनेडी की पत्नी और बेटी थीं, जिनकी मृत्यु हो गई।"
+    },
+    "whyWrong": {
+      "en": "All three other options belong to separate famous revolutionary incidents: William Curzon Wyllie was shot dead in London (1909) by Madan Lal Dhingra; A.M.T. Jackson (District Magistrate of Nasik) was assassinated in 1909 by Anant Laxman Kanhere (Nasik Conspiracy); and Viceroy Lord Hardinge was targeted in the Delhi Conspiracy bomb case (1912) planned by Rash Behari Bose.",
+      "hi": "अन्य तीनों अलग क्रांतिकारी घटनाओं से जुड़े हैं: कर्जन वाइली की हत्या मदन लाल धींगरा ने लंदन (1909) में की; जैक्सन की हत्या अनंत लक्ष्मण कान्हेरे ने नासिक (1909) में की; और लॉर्ड हार्डिंग पर 1912 में दिल्ली में रास बिहारी बोस के नेतृत्व में बम फेंका गया।"
+    },
+    "keyTakeaway": {
+      "en": "Muzaffarpur Bomb Case (30 April 1908): Target = Judge Kingsford | Revolutionaries = Khudiram Bose (hanged on 11 Aug 1908 at Muzaffarpur Jail, aged 18) & Prafulla Chaki (shot himself at Mokama Ghat station).",
+      "hi": "मुजफ्फरपुर बम कांड (30 अप्रैल 1908): लक्ष्य = किंग्सफोर्ड | प्रफुल्ल चाकी ने मोकामा स्टेशन पर स्वयं को गोली मार ली और खुदीराम बोस को 11 अगस्त 1908 को फाँसी दी गई।"
+    },
+    "didYouKnow": {
+      "en": "Following the Muzaffarpur bombing, the British uncovered the Manicktala bomb factory in Calcutta, leading to the famous Alipore Conspiracy Case (1908) in which Aurobindo Ghosh was defended and acquitted by Chittaranjan Das (C.R. Das).",
+      "hi": "इसी घटना के बाद कलकत्ता के मणिकतल्ला में बम फैक्ट्री का भंडाफोड़ हुआ और 'अलीपुर षड्यंत्र केस' (1908) चला, जिसमें सी.आर. दास ने अरविंद घोष का बचाव किया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_26",
+    "subject": "History",
+    "topic": "Pre-Congress Political Organizations",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who was the first President of the Indian National Conference held in December 1883?",
+      "hi": "दिसंबर 1883 में आयोजित 'इंडियन नेशनल कॉन्फ्रेंस' (भारतीय राष्ट्रीय सम्मेलन) के पहले अध्यक्ष कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Surendranath Banerjee",
+        "Ananda Mohan Bose",
+        "W.C. Banerjee",
+        "M.G. Ranade"
+      ],
+      "hi": [
+        "सुरेन्द्रनाथ बनर्जी",
+        "आनंद मोहन बोस",
+        "डब्ल्यू.सी. बनर्जी",
+        "एम.जी. रानाडे"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Organized by the Indian Association of Calcutta in December 1883 (28–30 Dec, Albert Hall, Calcutta) as a direct precursor to the Indian National Congress, the Indian National Conference was spearheaded by Surendranath Banerjee (along with co-founder Ananda Mohan Bose). Note: Historically, veteran educator Ramtanu Lahiri chaired the opening session while Ananda Mohan Bose delivered the inaugural address—since Ramtanu Lahiri is absent from the options, Surendranath Banerjee (the chief architect of the Conference) is accepted as the standard exam answer.",
+      "hi": "दिसंबर 1883 में कलकत्ता के अल्बर्ट हॉल में इंडियन एसोसिएशन द्वारा आयोजित 'इंडियन नेशनल कॉन्फ्रेंस' (जिसे कांग्रेस का पूर्वगामी माना जाता है) के प्रमुख प्रणेता सुरेन्द्रनाथ बनर्जी थे। (ऐतिहासिक नोट: पहले दिन की अध्यक्षता रामतनू लाहिड़ी ने की थी और उद्घाटन भाषण आनंद मोहन बोस ने दिया था; विकल्पों में रामतनू लाहिड़ी न होने के कारण परीक्षा की मानक कुंजी में सुरेन्द्रनाथ बनर्जी सही उत्तर है।)"
+    },
+    "whyWrong": {
+      "en": "W.C. Bonnerjee was the first President of the Indian National Congress (Bombay, Dec 1885), NOT the 1883 Conference. M.G. Ranade was associated with the Poona Sarvajanik Sabha (1870) in Maharashtra. Ananda Mohan Bose co-founded the Indian Association (1876) and later presided over the 1898 Madras INC session.",
+      "hi": "डब्ल्यू.सी. बनर्जी 1885 में भारतीय राष्ट्रीय कांग्रेस (INC) के पहले अध्यक्ष थे; एम.जी. रानाडे पूना सार्वजनिक सभा (1870) से जुड़े थे; और आनंद मोहन बोस इंडियन एसोसिएशन के सह-संस्थापक व 1898 मद्रास कांग्रेस के अध्यक्ष थे।"
+    },
+    "keyTakeaway": {
+      "en": "Indian Association (1876) → Organized 1st Indian National Conference (1883, Calcutta) & 2nd Conference (Dec 1885, Calcutta—which is why Surendranath Banerjee missed the 1st INC session in Bombay) → Merged with INC in 1886 (Calcutta).",
+      "hi": "1885 में कलकत्ता में दूसरे नेशनल कॉन्फ्रेंस के आयोजन में व्यस्त होने के कारण ही सुरेन्द्रनाथ बनर्जी बंबई के प्रथम कांग्रेस अधिवेशन (1885) में शामिल नहीं हो पाए थे; 1886 में इसका कांग्रेस में विलय हो गया।"
+    },
+    "didYouKnow": {
+      "en": "Surendranath Banerjee—called 'Rashtraguru' and 'Indian Burke'—authored the classic autobiography 'A Nation in Making' (1925) and edited the influential newspaper 'The Bengalee'.",
+      "hi": "सुरेन्द्रनाथ बनर्जी को 'राष्ट्रगुरु' और 'बिना ताज का बादशाह' कहा जाता था; उनकी प्रसिद्ध आत्मकथा 'ए नेशन इन मेकिंग' (1925) है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_27",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which Indian freedom fighter said, \"We will not achieve any success in our labour if we croak once a year like a frog\"?",
+      "hi": "किस भारतीय स्वतंत्रता सेनानी ने कहा था, \"यदि हम वर्ष में एक बार मेंढक की तरह टर्राएँगे, तो हमें अपने श्रम में कोई सफलता नहीं मिलेगी\"?"
+    },
+    "options": {
+      "en": [
+        "Bipin Chandra Pal",
+        "Lala Lajpat Rai",
+        "Aurobindo Ghosh",
+        "Bal Gangadhar Tilak"
+      ],
+      "hi": [
+        "बिपिन चंद्र पाल",
+        "लाला लाजपत राय",
+        "अरविंद घोष",
+        "बाल गंगाधर तिलक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Lokmanya Bal Gangadhar Tilak made this sharp remark to criticize the Moderate leadership of the Indian National Congress for limiting political activity to a ceremonial three-day annual December session ('Three-day Tamasha') based on 'Prayer, Petition, and Protest' instead of sustained year-round mass agitation.",
+      "hi": "लोकमान्य बाल गंगाधर तिलक ने कांग्रेस के नरमपंथी नेतृत्व की अनुनय-विनय की राजनीति और वर्ष में केवल एक बार दिसंबर में तीन दिवसीय अधिवेशन करने की कार्यशैली की आलोचना करते हुए यह प्रसिद्ध कथन कहा था।"
+    },
+    "whyWrong": {
+      "en": "Other famous critics had distinct quotes: Ashwini Kumar Dutt called Congress sessions a 'three-day tamasha'; Lala Lajpat Rai called them 'annual national festivals of educated Indians' and propounded the 'Safety Valve' theory; Aurobindo Ghosh criticized Moderates in his essay series 'New Lamps for Old' (1893–94, Indu Prakash); Bipin Chandra Pal called the Congress a 'begging institution'.",
+      "hi": "अन्य प्रसिद्ध कथन: अश्विनी कुमार दत्त → 'तीन दिनों का तमाशा'; लाला लाजपत राय → 'शिक्षित भारतीयों का वार्षिक राष्ट्रीय मेला'; अरविंद घोष → 'न्यू लैंप्स फॉर ओल्ड' लेखमाला; बिपिन चंद्र पाल → 'याचना संस्था'।"
+    },
+    "keyTakeaway": {
+      "en": "Tilak's Famous Contributions: Newspapers 'Kesari' (Marathi) & 'Mahratta' (English) • Ganapati (1893) & Shivaji (1895) festivals • Books: 'Gita Rahasya' (written in Mandalay Jail) & 'The Arctic Home in the Vedas'.",
+      "hi": "तिलक के प्रमुख कार्य: 'केसरी' (मराठी) व 'मराठा' (अंग्रेजी) पत्र • गणपति (1893) व शिवाजी उत्सव (1895) • पुस्तकें: 'गीता रहस्य' (मांडले जेल) और 'आर्कटिक होम इन द वेदाज'।"
+    },
+    "didYouKnow": {
+      "en": "British journalist Valentine Chirol called Bal Gangadhar Tilak the 'Father of Indian Unrest' in his book 'Indian Unrest' (1910), prompting Tilak to travel to London to file a defamation case against him.",
+      "hi": "ब्रिटिश पत्रकार वैलेंटाइन शिरोल ने अपनी पुस्तक में तिलक को 'भारतीय अशांति का जनक' (Father of Indian Unrest) कहा था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_28",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which Viceroy's period was called a period of \"Missions, Omissions and Commissions\"?",
+      "hi": "किस वायसराय के कार्यकाल को \"मिशनों, चूकों और आयोगों\" (Missions, Omissions and Commissions) का काल कहा गया?"
+    },
+    "options": {
+      "en": [
+        "Lytton",
+        "Curzon",
+        "Irwin",
+        "Ripon"
+      ],
+      "hi": [
+        "लिटन",
+        "कर्जन",
+        "इरविन",
+        "रिपन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Curzon's seven-year viceroyalty (1899–1905) was famously described as a reign of 'Commissions, Omissions, and Missions': 'Commissions' for his relentless administrative probes (Macdonnell Famine, Scott-Moncrieff Irrigation, Raleigh University, Fraser Police); 'Missions' for aggressive frontier diplomacy like the Younghusband Mission to Tibet (1904); and 'Omissions' for completely ignoring Indian nationalist opinion—culminating in the unpopular Partition of Bengal (1905) and Calcutta Corporation Act (1899).",
+      "hi": "लॉर्ड कर्जन के सात वर्षीय कार्यकाल (1899–1905) को 'मिशनों, चूकों और आयोगों' का काल कहा गया: 'आयोग' (अकाल, सिंचाई, विश्वविद्यालय, पुलिस आयोग), 'मिशन' (1904 का तिब्बत यंगहसबैंड मिशन), और 'चूकें' (भारतीय जनमत की अनदेखी कर 1905 का बंगाल विभाजन व कलकत्ता कॉर्पोरेशन एक्ट)।"
+    },
+    "whyWrong": {
+      "en": "Lord Lytton (1876–80) is known for the Vernacular Press Act (1878), Arms Act (1878), and 1877 Delhi Durbar. Lord Ripon (1880–84) is hailed as the 'Father of Local Self-Government' (1882) and repealed the Vernacular Press Act. Lord Irwin (1926–31) is linked to the Simon Commission, Dandi March, and Gandhi-Irwin Pact.",
+      "hi": "लॉर्ड लिटन (1876–80) वर्नाक्यूलर प्रेस एक्ट व आर्म्स एक्ट के लिए, लॉर्ड रिपन (1880–84) स्थानीय स्वशासन के जनक के रूप में, और लॉर्ड इरविन (1926–31) साइमन कमीशन व गांधी-इरविन समझौते के लिए जाने जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Gopal Krishna Gokhale famously compared Lord Curzon's centralized, insensitive rule to that of Mughal Emperor Aurangzeb.",
+      "hi": "गोपाल कृष्ण गोखले ने लॉर्ड कर्जन के प्रशासन की तुलना मुगल सम्राट औरंगजेब के शासन से की थी।"
+    },
+    "didYouKnow": {
+      "en": "Despite his reactionary politics, Curzon passed the Ancient Monuments Preservation Act (1904) and revitalized the Archaeological Survey of India (ASI) under Sir John Marshall, saving sites like the Taj Mahal and Sanchi Stupa.",
+      "hi": "प्रतिक्रियावादी नीतियों के बावजूद कर्जन ने 1904 में 'प्राचीन स्मारक संरक्षण अधिनियम' पारित किया और सर जॉन मार्शल के नेतृत्व में भारतीय पुरातत्व सर्वेक्षण (ASI) को पुनर्जीवित किया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_29",
+    "subject": "History",
+    "topic": "Lucknow Session & Lucknow Pact (1916)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Consider the following statements regarding the Lucknow Pact, 1916:\n1. This was marked for reunion of Moderate and Extremist parties.\n2. B. G. Tilak and Annie Besant dominated the Lucknow session.\n3. The Congress and League pact was done for a United Scheme of Constitutional Reforms.\n4. Pherozeshah Mehta participated in this session.\nSelect the correct statements from the above:",
+      "hi": "लखनऊ समझौता (1916) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह नरमपंथी और गरमपंथी दलों के पुनर्मिलन के लिए जाना जाता है।\n2. बी. जी. तिलक और एनी बेसेंट का लखनऊ अधिवेशन पर प्रभाव रहा।\n3. कांग्रेस और लीग का समझौता संवैधानिक सुधारों की संयुक्त योजना के लिए किया गया था।\n4. फिरोजशाह मेहता ने इस अधिवेशन में भाग लिया था।\nउपर्युक्त में से सही कथनों का चयन कीजिए:"
+    },
+    "options": {
+      "en": [
+        "1 and 2",
+        "2, 3 and 4",
+        "1, 2 and 3",
+        "All the above"
+      ],
+      "hi": [
+        "1 और 2",
+        "2, 3 और 4",
+        "1, 2 और 3",
+        "उपरोक्त सभी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statements 1, 2, and 3 are completely correct: At the December 1916 Lucknow Session (presided over by Ambica Charan Mazumdar), (1) Moderates and Extremists reunited 9 years after the 1907 Surat Split; (2) Bal Gangadhar Tilak and Annie Besant (energized by the 1916 Home Rule Movement) played the decisive leading role; and (3) INC and the All-India Muslim League signed the Lucknow Pact presenting a joint constitutional reform demand (19 Memoranda / United Scheme) to the British.",
+      "hi": "कथन 1, 2 और 3 बिल्कुल सही हैं: दिसंबर 1916 के लखनऊ अधिवेशन (अध्यक्ष: अंबिका चरण मजूमदार) में 1907 के सूरत विभाजन के बाद नरमपंथी व गरमपंथी पुनः एक हुए, तिलक और एनी बेसेंट की प्रमुख भूमिका रही, तथा कांग्रेस और मुस्लिम लीग ने संवैधानिक सुधारों की संयुक्त योजना पर समझौता किया।"
+    },
+    "whyWrong": {
+      "en": "Statement 4 is factually FALSE because Sir Pherozeshah Mehta had passed away on 5 November 1915 (and Gopal Krishna Gokhale on 19 February 1915). In fact, the death of these two staunch Moderate opponents was a major reason why the Extremists could be readmitted into Congress in 1916.",
+      "hi": "कथन 4 गलत है क्योंकि फिरोजशाह मेहता का निधन 5 नवंबर 1915 को (और गोपाल कृष्ण गोखले का 19 फरवरी 1915 को) हो चुका था। वास्तव में इन दोनों के निधन के बाद ही गरमपंथियों की कांग्रेस में वापसी का रास्ता साफ हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "Lucknow Session (1916): President = Ambica Charan Mazumdar | Key flaw of Lucknow Pact = INC formally accepted Separate Electorates for Muslims (introduced by Morley-Minto Act, 1909) | Rajkumar Shukla also met Gandhi here to invite him to Champaran.",
+      "hi": "लखनऊ अधिवेशन (1916): अध्यक्ष = अंबिका चरण मजूमदार | कांग्रेस ने मुस्लिम लीग की पृथक निर्वाचन की माँग स्वीकार की | यहीं राजकुमार शुक्ल ने गांधीजी को चंपारण आने का निमंत्रण दिया था।"
+    },
+    "didYouKnow": {
+      "en": "For his central role alongside Tilak in forging Congress–League unity in 1916, Sarojini Naidu hailed Muhammad Ali Jinnah as the 'Ambassador of Hindu–Muslim Unity'.",
+      "hi": "1916 में कांग्रेस-लीग एकता स्थापित करने में प्रमुख भूमिका के कारण सरोजिनी नायडू ने मुहम्मद अली जिन्ना को 'हिंदू-मुस्लिम एकता का दूत' कहा था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_30",
+    "subject": "History",
+    "topic": "Partition of Bengal & Swadeshi Movement (1905)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which month of 1905 was the 'Partition of Bengal' declared?",
+      "hi": "1905 के किस महीने में 'बंगाल विभाजन' की घोषणा की गई थी?"
+    },
+    "options": {
+      "en": [
+        "July",
+        "August",
+        "September",
+        "October"
+      ],
+      "hi": [
+        "जुलाई",
+        "अगस्त",
+        "सितंबर",
+        "अक्टूबर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The official declaration/announcement of the Partition of Bengal by Viceroy Lord Curzon's government took place on 19–20 July 1905 (dividing Bengal into Western Bengal including Bihar & Orissa, and Eastern Bengal & Assam with Dacca as capital).",
+      "hi": "वायसराय लॉर्ड कर्जन की सरकार द्वारा बंगाल विभाजन की आधिकारिक घोषणा 19–20 जुलाई 1905 को की गई थी (जिसके तहत बंगाल को पश्चिमी बंगाल—बिहार व उड़ीसा सहित—और पूर्वी बंगाल व असम में बाँटा गया)।"
+    },
+    "whyWrong": {
+      "en": "7 August 1905 was the date the formal Boycott/Swadeshi Resolution was passed at Calcutta Town Hall—not the partition declaration. 16 October 1905 is the classic exam trap: that was the date the Partition CAME INTO EFFECT (implemented), NOT when it was declared.",
+      "hi": "7 अगस्त 1905 को कलकत्ता टाउन हॉल से स्वदेशी व बहिष्कार आंदोलन की औपचारिक शुरुआत हुई थी। 16 अक्टूबर 1905 सबसे बड़ा एग्जाम ट्रैप है—इस दिन बंगाल विभाजन 'लागू' (प्रभावी) हुआ था, न कि घोषित।"
+    },
+    "keyTakeaway": {
+      "en": "1905 Bengal Partition 3 Must-Know Dates: 19/20 July 1905 (Declared) → 7 August 1905 (Swadeshi Movement launched at Town Hall) → 16 October 1905 (Implemented / Observed as National Mourning Day & Raksha Bandhan Day).",
+      "hi": "1905 की 3 प्रमुख तिथियाँ: 19/20 जुलाई (घोषणा) → 7 अगस्त (स्वदेशी आंदोलन की शुरुआत) → 16 अक्टूबर (विभाजन लागू / शोक दिवस एवं रक्षाबंधन दिवस)।"
+    },
+    "didYouKnow": {
+      "en": "The Partition of Bengal was annulled on 12 December 1911 at the Delhi Durbar by King George V (Viceroy: Lord Hardinge II), at the same time announcing the shifting of India's capital from Calcutta to Delhi and the separation of Bihar & Orissa from Bengal (effective 1 April 1912).",
+      "hi": "12 दिसंबर 1911 के दिल्ली दरबार में सम्राट जॉर्ज पंचम ने बंगाल विभाजन रद्द किया, राजधानी कलकत्ता से दिल्ली स्थानांतरित की और बिहार-उड़ीसा को बंगाल से अलग प्रांत बनाने की घोषणा की।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_31",
+    "subject": "History",
+    "topic": "Revolutionary Movements Abroad (Ghadar Party)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which language was the first issue of 'Gadar' magazine published?",
+      "hi": "'गदर' (Gadar) पत्रिका का पहला अंक किस भाषा में प्रकाशित हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Gurumukhi",
+        "Hindi",
+        "Urdu",
+        "English"
+      ],
+      "hi": [
+        "गुरुमुखी",
+        "हिंदी",
+        "उर्दू",
+        "अंग्रेजी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The very first issue of the revolutionary weekly newspaper 'Ghadar' (meaning 'Revolt') was published on 1 November 1913 from the Yugantar Ashram (headquarters of the Ghadar Party) in San Francisco, USA, in URDU. It carried the bold masthead 'Angrezi Raj Ka Dushman' (Enemy of British Rule) and aimed to incite armed mutiny against British colonial rule in India.",
+      "hi": "क्रांतिकारी साप्ताहिक पत्र 'गदर' (अर्थ: विद्रोह) का सर्वप्रथम अंक 1 नवंबर 1913 को अमेरिका के सैन फ्रांसिस्को स्थित 'युगांतर आश्रम' (गदर पार्टी का मुख्यालय) से 'उर्दू' भाषा में प्रकाशित हुआ था। इसके मुख्य पृष्ठ पर 'अंग्रेजी राज का दुश्मन' छपा होता था।"
+    },
+    "whyWrong": {
+      "en": "Gurumukhi (Punjabi) is the most common exam trap—the Gurumukhi edition was launched slightly later on 9 December 1913 (over a month after the Urdu inaugural issue). Editions in Hindi, Gujarati, Marathi, and Pushto were introduced subsequently to reach diverse Indian diaspora and soldiers.",
+      "hi": "गुरुमुखी (पंजाबी) सबसे बड़ा एग्जाम ट्रैप है—गुरुमुखी संस्करण उर्दू के एक महीने बाद 9 दिसंबर 1913 को शुरू हुआ था। हिंदी, गुजराती, मराठी और पश्तो संस्करण बाद में शुरू किए गए।"
+    },
+    "keyTakeaway": {
+      "en": "Ghadar Party (1913, San Francisco): Originally founded as 'Pacific Coast Hindustan Association' | President = Sohan Singh Bhakna | General Secretary / Chief ideologue = Lala Hardayal | HQ = Yugantar Ashram | 1st Issue of Ghadar = 1 Nov 1913 (Urdu) → 9 Dec 1913 (Gurmukhi).",
+      "hi": "गदर पार्टी (1913, सैन फ्रांसिस्को): अध्यक्ष = सोहन सिंह भकना | महामंत्री = लाला हरदयाल | मुख्यालय = युगांतर आश्रम | पहला अंक = 1 नवंबर 1913 (उर्दू) → 9 दिसंबर 1913 (गुरुमुखी)।"
+    },
+    "didYouKnow": {
+      "en": "Every issue of 'Ghadar' carried a hard-hitting front-page column titled 'Angrezi Raj Ka Kaccha Chittha' (The Expose of British Rule), listing 14 concrete economic and political indictments of British imperialism—such as ₹50 crore annual drain of wealth and recurring famines.",
+      "hi": "'गदर' के हर अंक के पहले पृष्ठ पर 'अंग्रेजी राज का कच्चा चिट्ठा' नामक स्तंभ छपता था, जिसमें ब्रिटिश शासन के 14 आर्थिक व राजनीतिक शोषणों का प्रमाण सहित विवरण होता था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_32",
+    "subject": "History",
+    "topic": "Komagata Maru Incident (1914)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who hired the 'Komagata Maru' ship to go to Vancouver?",
+      "hi": "वैंकूवर जाने के लिए 'कोमागाटा मारू' (Komagata Maru) जहाज़ किसने किराए पर लिया था?"
+    },
+    "options": {
+      "en": [
+        "Gurdit Singh",
+        "Kartar Singh Sarabha",
+        "Balwant Singh",
+        "Sohan Singh"
+      ],
+      "hi": [
+        "गुरदित सिंह",
+        "करतार सिंह सराभा",
+        "बलवंत सिंह",
+        "सोहन सिंह"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In April 1914, Baba Gurdit Singh (a prosperous Sikh contractor and businessman based in Singapore/Malaya) chartered the Japanese steamship 'Komagata Maru' (which he renamed 'Guru Nanak Jahaz') to transport 376 Indian passengers (mostly Punjabi Sikhs, along with 24 Muslims and 12 Hindus) from Hong Kong to Vancouver, Canada, directly challenging Canada's discriminatory 'Continuous Journey Regulation' (1908).",
+      "hi": "अप्रैल 1914 में सिंगापुर में बसे समृद्ध सिख व्यवसायी बाबा गुरदित सिंह ने कनाडा के भेदभावपूर्ण 'निरंतर यात्रा नियम' (1908) को चुनौती देने के लिए जापानी भाप-जहाज 'कोमागाटा मारू' (जिसे उन्होंने 'गुरु नानक जहाज' नाम दिया) किराए पर लिया और 376 भारतीय यात्रियों के साथ हांगकांग से वैंकूवर (कनाडा) के लिए रवाना हुए।"
+    },
+    "whyWrong": {
+      "en": "Kartar Singh Sarabha was the 19-year-old Ghadar hero and editor of the Gurumukhi edition of Ghadar (hanged in the First Lahore Conspiracy Case, Nov 1915, and Bhagat Singh's personal role model). Sohan Singh Bhakna was the founding President of the Ghadar Party. Bhai Balwant Singh was a prominent Ghadarite priest/activist in Vancouver (part of the Shore Committee that fought legally for the passengers).",
+      "hi": "करतार सिंह सराभा गदर पार्टी के 19 वर्षीय युवा क्रांतिकारी थे (प्रथम लाहौर षड्यंत्र केस, 1915 में फाँसी); सोहन सिंह भकना गदर पार्टी के प्रथम अध्यक्ष थे; और भाई बलवंत सिंह वैंकूवर में यात्रियों की सहायता करने वाली 'शोर कमेटी' (तटीय समिति) के प्रमुख सदस्य थे।"
+    },
+    "keyTakeaway": {
+      "en": "Komagata Maru Tragedy (1914): Chartered by Baba Gurdit Singh (376 passengers) → Denied entry at Vancouver → Forced back to Budge Budge (Calcutta) on 27–29 Sept 1914 → British police opened fire, killing ~20 passengers. This outrage directly fueled the 1915 Ghadar uprising.",
+      "hi": "कोमागाटा मारू कांड (1914): बाबा गुरदित सिंह द्वारा किराए पर लिया गया जापानी जहाज → वैंकूवर में प्रवेश से इनकार → सितंबर 1914 में कलकत्ता के बजबज (Budge Budge) बंदरगाह पर पुलिस गोलीबारी में लगभग 20 यात्री शहीद।"
+    },
+    "didYouKnow": {
+      "en": "In Vancouver, a local 'Shore Committee' led by Husain Rahim, Sohan Lal Pathak, and Balwant Singh raised funds and fought legal battles for the stranded passengers, while in May 2016 Canadian Prime Minister Justin Trudeau issued a formal official apology in the Canadian Parliament for the Komagata Maru incident.",
+      "hi": "वैंकूवर में यात्रियों के अधिकारों के लिए हुसैन रहीम, सोहन लाल पाठक और बलवंत सिंह के नेतृत्व में 'शोर कमेटी' बनी थी; मई 2016 में कनाडा के प्रधानमंत्री जस्टिन ट्रूडो ने संसद में इस घटना के लिए आधिकारिक माफ़ी माँगी थी।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_33",
+    "subject": "History",
+    "topic": "Mahatma Gandhi & Early Life",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "What was the age of Mahatma Gandhi when he returned to India from South Africa?",
+      "hi": "दक्षिण अफ्रीका से भारत लौटते समय महात्मा गांधी की आयु कितनी थी?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "hi": [
+        "42",
+        "43",
+        "44",
+        "45"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mohandas Karamchand Gandhi was born on 2 October 1869 at Porbandar (Gujarat). He permanently returned to India from South Africa aboard the ship SS Arabia, landing at Apollo Bunder, Bombay, on 9 January 1915. On 2 October 1914 he had completed 45 years (1914 − 1869 = 45), so on 9 January 1915 his exact age was 45 years, 3 months, and 7 days—making 45 the exact answer.",
+      "hi": "महात्मा गांधी का जन्म 2 अक्टूबर 1869 को पोरबंदर (गुजरात) में हुआ था और वे दक्षिण अफ्रीका से स्थायी रूप से 9 जनवरी 1915 को एस.एस. अरेबिया जहाज से बंबई (अपोलो बंदर) लौटे। 2 अक्टूबर 1914 को उन्होंने 45 वर्ष (1914 − 1869 = 45) पूरे कर लिए थे, अतः 9 जनवरी 1915 को उनकी आयु 45 वर्ष थी।"
+    },
+    "whyWrong": {
+      "en": "Options 42, 43, and 44 are close numerical distractors; students often miscalculate by subtracting 1869 from 1915 (= 46) or confuse his 1901 temporary visit with his permanent 1915 return.",
+      "hi": "विकल्प 42, 43 और 44 नजदीकी संख्यात्मक भ्रम के लिए दिए गए हैं; जन्म के महीने (अक्टूबर) और वापसी के महीने (जनवरी) का अंतर न देखने पर अक्सर 44 या 46 की गणना त्रुटि हो जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "Gandhi's South Africa Timeline: Went in 1893 (aged 23, for Dada Abdullah's legal case) → Stayed ~21 years → Founded Natal Indian Congress (1894), Indian Opinion (1903), Phoenix Farm (1904), Tolstoy Farm (1910) → Returned permanently on 9 Jan 1915 (aged 45, celebrated as Pravasi Bharatiya Diwas since 2003).",
+      "hi": "गांधीजी का दक्षिण अफ्रीका काल: 1893 में गए (दादा अब्दुल्ला का मुकदमा, आयु 23 वर्ष) → लगभग 21 वर्ष रहे → 9 जनवरी 1915 को स्थायी वापसी (आयु 45 वर्ष — इसी दिन प्रवासी भारतीय दिवस मनाया जाता है)।"
+    },
+    "didYouKnow": {
+      "en": "Upon his return in 1915, Gandhi's political guru Gopal Krishna Gokhale advised him to tour British India for one full year with 'his ears open and mouth shut' before entering active politics—and in May 1915 Gandhi established the Kochrab (later Sabarmati) Ashram in Ahmedabad.",
+      "hi": "1915 में भारत लौटने पर उनके राजनीतिक गुरु गोपाल कृष्ण गोखले ने उन्हें सक्रिय राजनीति से पहले एक वर्ष तक 'कान खुले और मुँह बंद रखकर' पूरे भारत का भ्रमण करने की सलाह दी थी।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_34",
+    "subject": "History",
+    "topic": "Non-Cooperation Movement (1920)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who of the following died on the day of commencement of the Non-Cooperation Movement?",
+      "hi": "असहयोग आंदोलन शुरू होने के दिन निम्नलिखित में से किसका निधन हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Madan Mohan Malaviya",
+        "Aurobindo Ghosh",
+        "Bal Gangadhar Tilak",
+        "Annie Besant"
+      ],
+      "hi": [
+        "मदन मोहन मालवीय",
+        "अरविंद घोष",
+        "बाल गंगाधर तिलक",
+        "एनी बेसेंट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Non-Cooperation Movement was formally launched by Mahatma Gandhi and the Khilafat Committee on 1 August 1920—the exact morning Lokmanya Bal Gangadhar Tilak passed away in Bombay (Sardar Griha). Paying tribute, Gandhi called him 'The Maker of Modern India', and both Mahatma Gandhi and Maulana Shaukat Ali shouldered Tilak's bier as a symbol of Hindu–Muslim unity.",
+      "hi": "असहयोग आंदोलन की औपचारिक शुरुआत 1 अगस्त 1920 को हुई थी—ठीक उसी सुबह बंबई (सरदार गृह) में लोकमान्य बाल गंगाधर तिलक का निधन हो गया। श्रद्धांजलि देते हुए गांधीजी ने उन्हें 'आधुनिक भारत का निर्माता' कहा था तथा गांधीजी और शौकत अली ने उनकी अर्थी को कंधा दिया था।"
+    },
+    "whyWrong": {
+      "en": "All three remaining leaders lived for many years after 1920: Annie Besant died in 1933 (Adyar, Madras); Pandit Madan Mohan Malaviya (founder of BHU, 1916) died in 1946; and Sri Aurobindo Ghosh (who retired to Pondicherry Ashram in 1910) died in 1950.",
+      "hi": "अन्य तीनों नेता 1920 के काफी बाद तक जीवित रहे: एनी बेसेंट का निधन 1933 में, मदन मोहन मालवीय (BHU संस्थापक) का 1946 में और अरविंद घोष का निधन 1950 में पांडिचेरी में हुआ।"
+    },
+    "keyTakeaway": {
+      "en": "1 August 1920 = Launch of Non-Cooperation Movement + Death of B.G. Tilak → Sept 1920 (Calcutta Special Session, Pres: Lala Lajpat Rai) approved NCM → Dec 1920 (Nagpur Annual Session, Pres: C. Vijayaraghavachariar) ratified NCM & restructured Congress.",
+      "hi": "1 अगस्त 1920 = असहयोग आंदोलन प्रारंभ + तिलक का निधन → सितंबर 1920 कलकत्ता विशेष अधिवेशन में प्रस्ताव स्वीकृत → दिसंबर 1920 नागपुर अधिवेशन में पूर्ण अनुमोदन।"
+    },
+    "didYouKnow": {
+      "en": "In memory of Lokmanya Tilak, the Congress launched the 'Tilak Swaraj Fund' during the Bezwada (Vijayawada) AICC Session in March 1921 with a target of ₹1 crore—and patriotic Indians oversubscribed it within just 6 months!",
+      "hi": "तिलक की स्मृति में मार्च 1921 में 'तिलक स्वराज फंड' (₹1 करोड़ का लक्ष्य) शुरू किया गया, जिसमें मात्र 6 महीनों के भीतर लक्ष्य से अधिक धनराशि एकत्र हो गई थी।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_35",
+    "subject": "History",
+    "topic": "Partition & Transfer of Power (1946)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which date was observed as 'Direct Action Day' by the Muslim League in 1946?",
+      "hi": "1946 में मुस्लिम लीग द्वारा किस तिथि को 'प्रत्यक्ष कार्यवाही दिवस' (Direct Action Day) के रूप में मनाया गया?"
+    },
+    "options": {
+      "en": [
+        "14 August",
+        "15 August",
+        "16 August",
+        "18 August"
+      ],
+      "hi": [
+        "14 अगस्त",
+        "15 अगस्त",
+        "16 अगस्त",
+        "18 अगस्त"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "After withdrawing its acceptance of the Cabinet Mission Plan (1946) following Jawaharlal Nehru's 10 July press statement on the sovereign powers of the Constituent Assembly, Muhammad Ali Jinnah and the All-India Muslim League declared 16 August 1946 as 'Direct Action Day' (Yaum-e-Rast Iqdam) to achieve a separate sovereign Pakistan. It unleashed horrific communal violence in Calcutta ('Great Calcutta Killings', ~4,000–5,000 dead in 72 hours) under Bengal Premier H.S. Suhrawardy.",
+      "hi": "कैबिनेट मिशन योजना (1946) की स्वीकृति वापस लेने के बाद मुहम्मद अली जिन्ना और मुस्लिम लीग ने अलग पाकिस्तान की माँग मनवाने के लिए 16 अगस्त 1946 को 'प्रत्यक्ष कार्यवाही दिवस' (Direct Action Day) घोषित किया। इससे कलकत्ता में भीषण सांप्रदायिक दंगे ('ग्रेट कलकत्ता किलिंग्स') भड़क उठे, जहाँ उस समय बंगाल के प्रधानमंत्री एच.एस. सुहरावर्दी थे।"
+    },
+    "whyWrong": {
+      "en": "14 August 1947 and 15 August 1947 are the Independence Days of Pakistan and India respectively (one year later), not the 1946 Direct Action Day; 18 August is a distractor.",
+      "hi": "14 अगस्त और 15 अगस्त 1947 क्रमशः पाकिस्तान और भारत के स्वतंत्रता दिवस हैं, जबकि प्रत्यक्ष कार्यवाही दिवस 16 अगस्त 1946 को मनाया गया था।"
+    },
+    "keyTakeaway": {
+      "en": "1946 Chronology: Cabinet Mission arrives (24 March 1946) → Direct Action Day (16 Aug 1946) → Interim Government formed under Nehru (2 Sept 1946) → Muslim League joins Interim Govt (26 Oct 1946) → Constituent Assembly 1st sitting (9 Dec 1946).",
+      "hi": "1946 का प्रमुख घटनाक्रम: कैबिनेट मिशन आगमन (24 मार्च) → प्रत्यक्ष कार्यवाही दिवस (16 अगस्त) → अंतरिम सरकार गठन (2 सितंबर) → संविधान सभा की पहली बैठक (9 दिसंबर)।"
+    },
+    "didYouKnow": {
+      "en": "The Calcutta violence quickly spread to Noakhali (East Bengal, Oct 1946), Bihar (Oct–Nov 1946), and Garhmukteshwar (UP). Mahatma Gandhi walked barefoot across riot-torn Noakhali and later camped in Bihar (March–May 1947) to restore communal harmony—prompting Lord Mountbatten to call him a 'One-Man Boundary Force'.",
+      "hi": "कलकत्ता के बाद दंगे नोआखाली और बिहार तक फैल गए। नोआखाली और बिहार में अकेले शांति बहाल करने के गांधीजी के प्रयासों को देखकर लॉर्ड माउंटबेटन ने उन्हें 'वन-मैन बाउंड्री फोर्स' कहा था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_36",
+    "subject": "Polity",
+    "topic": "Structure & Articles of the Indian Constitution",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which order are the following placed in the Constitution of India?\n(i) Right to freedom of religion\n(ii) Change of state name\n(iii) Imposition of President's rule in a state\n(iv) Mention about the Indian Administrative Service",
+      "hi": "भारत के संविधान में निम्नलिखित को किस क्रम में रखा गया है?\n(i) धर्म की स्वतंत्रता का अधिकार\n(ii) राज्य के नाम में परिवर्तन\n(iii) किसी राज्य में राष्ट्रपति शासन लागू करना\n(iv) भारतीय प्रशासनिक सेवा (IAS) का उल्लेख"
+    },
+    "options": {
+      "en": [
+        "(iv), (ii), (iii), (i)",
+        "(ii), (i), (iv), (iii)",
+        "(iii), (iv), (ii), (i)",
+        "(i), (iii), (iv), (ii)"
+      ],
+      "hi": [
+        "(iv), (ii), (iii), (i)",
+        "(ii), (i), (iv), (iii)",
+        "(iii), (iv), (ii), (i)",
+        "(i), (iii), (iv), (ii)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Arranging the four constitutional provisions strictly by their Part and Article numbers gives the exact ascending sequence (ii) → (i) → (iv) → (iii):\n• (ii) Change of state name = Part I, Article 3 (Parliament can alter area, boundaries, or name of any State by simple majority)\n• (i) Right to Freedom of Religion = Part III (Fundamental Rights), Articles 25 to 28\n• (iv) Mention of Indian Administrative Service (IAS) & IPS = Part XIV (Services under the Union and States), Article 312(2)\n• (iii) Imposition of President's Rule = Part XVIII (Emergency Provisions), Article 356.",
+      "hi": "संविधान के भाग एवं अनुच्छेदों के आरोही क्रम में सही व्यवस्था (ii) → (i) → (iv) → (iii) है:\n• (ii) राज्य के नाम में परिवर्तन = भाग I, अनुच्छेद 3\n• (i) धर्म की स्वतंत्रता का अधिकार = भाग III (मौलिक अधिकार), अनुच्छेद 25 से 28\n• (iv) भारतीय प्रशासनिक सेवा (IAS) का उल्लेख = भाग XIV, अनुच्छेद 312(2)\n• (iii) राज्य में राष्ट्रपति शासन = भाग XVIII (आपात उपबंध), अनुच्छेद 356।"
+    },
+    "whyWrong": {
+      "en": "Options A, C, and D violate the constitutional article sequence—only Option B begins with Part I (Article 3) and ends with Part XVIII (Article 356).",
+      "hi": "विकल्प A, C और D में अनुच्छेदों का क्रम गलत है; केवल विकल्प B भाग I (अनुच्छेद 3) से शुरू होकर भाग XVIII (अनुच्छेद 356) पर समाप्त होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Article 312(2) explicitly deems ONLY two existing services at the commencement of the Constitution as All-India Services created by Parliament: the Indian Administrative Service (IAS) and the Indian Police Service (IPS). Indian Forest Service (IFoS) was created later in 1966 under the All-India Services Act, 1951.",
+      "hi": "अनुच्छेद 312(2) में मूल संविधान के समय केवल दो सेवाओं—IAS और IPS—को अखिल भारतीय सेवा माना गया था; भारतीय वन सेवा (IFoS) का गठन बाद में 1966 में किया गया।"
+    },
+    "didYouKnow": {
+      "en": "Under Article 3, a Bill to change a State's name or boundaries can ONLY be introduced in Parliament with the prior recommendation of the President, and while the President must refer it to the concerned State Legislature for its views, Parliament is NOT bound by those views.",
+      "hi": "अनुच्छेद 3 के तहत राज्य के नाम या सीमा में परिवर्तन वाला विधेयक राष्ट्रपति की पूर्व अनुमति से ही संसद में पेश किया जा सकता है, और संबंधित राज्य विधानमंडल की राय संसद पर बाध्यकारी नहीं होती।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_37",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments (93rd Amendment)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The 93rd Amendment of the Constitution relates to:",
+      "hi": "संविधान का 93वाँ संशोधन निम्नलिखित में से किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Panchayati Raj Institutions",
+        "Reservation for women in legislative assemblies",
+        "Reservation for Other Backward Classes in educational institutions",
+        "Fundamental Duties"
+      ],
+      "hi": [
+        "पंचायती राज संस्थाएँ",
+        "विधानसभाओं में महिलाओं के लिए आरक्षण",
+        "शैक्षणिक संस्थानों में अन्य पिछड़ा वर्ग (OBC) के लिए आरक्षण",
+        "मौलिक कर्तव्य"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The 93rd Constitutional Amendment Act, 2005 (effective 20 January 2006) inserted Clause (5) into Article 15, empowering the State to make special provisions—including reservation—for the admission of Socially and Educationally Backward Classes (OBCs), SCs, and STs to educational institutions, including private aided or unaided institutions (explicitly exempting minority educational institutions under Article 30(1)). It paved the way for the Central Educational Institutions (Reservation in Admission) Act, 2006 granting 27% OBC quota in IITs, IIMs, and Central Universities.",
+      "hi": "93वें संविधान संशोधन अधिनियम, 2005 (जनवरी 2006 से लागू) ने अनुच्छेद 15 में खंड (5) जोड़ा, जिसने राज्य को शैक्षणिक संस्थानों (निजी सहायता प्राप्त व गैर-सहायता प्राप्त सहित, अल्पसंख्यक संस्थानों को छोड़कर) में सामाजिक व शैक्षणिक रूप से पिछड़े वर्गों (OBC), SC और ST के प्रवेश हेतु आरक्षण देने की शक्ति प्रदान की। इसी के तहत IIT, IIM और केंद्रीय विश्वविद्यालयों में 27% OBC आरक्षण लागू हुआ।"
+    },
+    "whyWrong": {
+      "en": "Each of the other three options corresponds to a distinct landmark amendment: Panchayati Raj Institutions = 73rd Amendment Act (1992); Women's Reservation (33%) in Lok Sabha & State Assemblies = 106th Amendment Act (2023, Nari Shakti Vandan Adhiniyam); Fundamental Duties = 42nd Amendment Act (1976, 10 duties) & 86th Amendment Act (2002, 11th duty).",
+      "hi": "अन्य तीनों विकल्प अलग संशोधनों से जुड़े हैं: पंचायती राज = 73वाँ संशोधन (1992); लोकसभा व विधानसभाओं में महिला आरक्षण = 106वाँ संशोधन (2023, नारी शक्ति वंदन अधिनियम); मौलिक कर्तव्य = 42वाँ संशोधन (1976) व 86वाँ संशोधन (2002)।"
+    },
+    "keyTakeaway": {
+      "en": "Key Reservation Amendments: 77th (1995, SC/ST promotion) • 81st (2000, carry-forward backlog) • 93rd (2005, Art. 15(5) OBC education quota) • 102nd (2018, NCBC constitutional status Art. 338B) • 103rd (2019, 10% EWS quota Art. 15(6) & 16(6)).",
+      "hi": "प्रमुख आरक्षण संशोधन: 77वाँ (पदोन्नति में आरक्षण) • 93वाँ (अनु. 15(5), शिक्षा में OBC आरक्षण) • 102वाँ (NCBC को संवैधानिक दर्जा) • 103वाँ (10% EWS आरक्षण)।"
+    },
+    "didYouKnow": {
+      "en": "The 93rd Amendment was passed to nullify the Supreme Court's 2005 P.A. Inamdar judgment (which had barred state quotas in private unaided colleges), and its constitutional validity was subsequently upheld by a 5-judge bench in Ashoka Kumar Thakur v. Union of India (2008)—with the 'Creamy Layer' exclusion applied to OBCs.",
+      "hi": "सर्वोच्च न्यायालय ने 'अशोक कुमार ठाकुर बनाम भारत संघ' (2008) मामले में 93वें संविधान संशोधन और 27% OBC आरक्षण की संवैधानिक वैधता को ('क्रीमी लेयर' को बाहर रखते हुए) बरकरार रखा।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_38",
+    "subject": "Polity",
+    "topic": "Constitutional Bodies & Articles",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Consider the following provisions given in the Indian Constitution:\n1. Article 280 — Election Commission of India\n2. Article 315 — Union Public Service Commission\n3. Article 324 — Finance Commission\nWhich of the above statements is/are NOT correct?",
+      "hi": "भारतीय संविधान में दिए गए निम्नलिखित प्रावधानों पर विचार कीजिए:\n1. अनुच्छेद 280 — भारत का निर्वाचन आयोग\n2. अनुच्छेद 315 — संघ लोक सेवा आयोग\n3. अनुच्छेद 324 — वित्त आयोग\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Only one",
+        "Only one and three",
+        "All three",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल एक",
+        "केवल एक और तीन",
+        "तीनों",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Statements 1 and 3 have their constitutional bodies deliberately SWAPPED—making BOTH 1 and 3 NOT correct:\n• Article 280 establishes the FINANCE COMMISSION (constituted every 5 years by the President to recommend Centre–State tax devolution), NOT the Election Commission.\n• Article 324 establishes the ELECTION COMMISSION OF INDIA (superintendence, direction, and control of elections to Parliament, State Legislatures, President, and Vice-President), NOT the Finance Commission.\n• Statement 2 is CORRECT: Article 315 provides for Public Service Commissions for the Union (UPSC) and for the States (SPSC).",
+      "hi": "कथन 1 और 3 आपस में उलट दिए गए हैं, इसलिए दोनों सही नहीं हैं:\n• अनुच्छेद 280 में 'वित्त आयोग' (Finance Commission) का प्रावधान है, न कि निर्वाचन आयोग का।\n• अनुच्छेद 324 में 'भारत का निर्वाचन आयोग' (Election Commission) का प्रावधान है, न कि वित्त आयोग का।\n• कथन 2 सही है: अनुच्छेद 315 में संघ (UPSC) और राज्यों (SPSC) के लिए लोक सेवा आयोग का प्रावधान है।"
+    },
+    "whyWrong": {
+      "en": "Because Statement 2 (Article 315 — UPSC) is completely accurate and both 1 and 3 are swapped, Options A, C, and D are eliminated.",
+      "hi": "कथन 2 सही होने और 1 व 3 दोनों गलत होने के कारण विकल्प A, C और D गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Must-Remember Constitutional Bodies Articles: Attorney General (Art. 76) • CAG (Art. 148) • Finance Commission (Art. 280) • GST Council (Art. 279A) • UPSC/SPSC (Art. 315) • Election Commission (Art. 324) • NCSC (Art. 338) • NCST (Art. 338A) • NCBC (Art. 338B).",
+      "hi": "प्रमुख संवैधानिक निकाय: महान्यायवादी (76) • CAG (148) • GST परिषद (279A) • वित्त आयोग (280) • UPSC (315) • निर्वाचन आयोग (324) • SC/ST/BC आयोग (338/338A/338B)।"
+    },
+    "didYouKnow": {
+      "en": "The 16th Finance Commission was constituted by the President on 31 December 2023 under the chairmanship of Dr. Arvind Panagariya (former Vice-Chairman of NITI Aayog) for the five-year award period starting 1 April 2026.",
+      "hi": "16वें वित्त आयोग का गठन 31 दिसंबर 2023 को डॉ. अरविंद पनगढ़िया की अध्यक्षता में किया गया था, जिसकी सिफारिशें 1 अप्रैल 2026 से पांच वर्षों के लिए लागू होंगी।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_39",
+    "subject": "Polity",
+    "topic": "Political Thinkers & Books",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who is the author of 'Rethinking Democracy'?",
+      "hi": "'रीथिंकिंग डेमोक्रेसी' (Rethinking Democracy) पुस्तक के लेखक कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Sunil Khilnani",
+        "Granville Austin",
+        "A.P.J. Abdul Kalam",
+        "Rajni Kothari"
+      ],
+      "hi": [
+        "सुनील खिलनानी",
+        "ग्रैनविल ऑस्टिन",
+        "ए.पी.जे. अब्दुल कलाम",
+        "रजनी कोठारी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Renowned Indian political scientist and public intellectual Prof. Rajni Kothari (1928–2015)—founder of the Centre for the Study of Developing Societies (CSDS, 1963) and Lokayan—authored 'Rethinking Democracy' (2005). In this work, he critically examined how electoral democracy, centralization, globalization, and institutional erosion affect marginalized citizens and called for grassroots participatory democracy.",
+      "hi": "प्रख्यात भारतीय राजनीति विज्ञानी प्रो. रजनी कोठारी (CSDS एवं लोकायन के संस्थापक) ने 'रीथिंकिंग डेमोक्रेसी' (2005) पुस्तक लिखी थी, जिसमें उन्होंने भारत में लोकतंत्र की चुनौतियों, केंद्रीकरण और जमीनी सहभागी लोकतंत्र की आवश्यकता का गहरा विश्लेषण किया है।"
+    },
+    "whyWrong": {
+      "en": "Each of the other three authors is famous for different landmark books: Sunil Khilnani wrote 'The Idea of India' (1997); Granville Austin (American constitutional historian) wrote 'The Indian Constitution: Cornerstone of a Nation' (1966) and 'Working a Democratic Constitution' (1999); Dr. A.P.J. Abdul Kalam wrote 'Wings of Fire', 'Ignited Minds', and 'India 2020'.",
+      "hi": "अन्य लेखकों की प्रसिद्ध पुस्तकें: सुनील खिलनानी → 'द आइडिया ऑफ इंडिया'; ग्रैनविल ऑस्टिन → 'द इंडियन कॉन्स्टिट्यूशन: कॉर्नरस्टोन ऑफ ए नेशन' (जिन्होंने भारतीय संविधान को 'सामाजिक दस्तावेज' कहा); डॉ. ए.पी.जे. अब्दुल कलाम → 'विंग्स ऑफ फायर' व 'इग्नाइटेड माइंड्स'।"
+    },
+    "keyTakeaway": {
+      "en": "Rajni Kothari's 3 Most-Asked Books/Concepts in PCS: 'Politics in India' (1970 — coined the term 'Congress System' / one-party dominance) • 'Caste in Indian Politics' (1970 — 'Politicisation of Caste') • 'Rethinking Democracy' (2005).",
+      "hi": "रजनी कोठारी की 3 प्रमुख कृतियाँ/अवधारणाएँ: 'पॉलिटिक्स इन इंडिया' ('कांग्रेस प्रणाली' की अवधारणा) • 'कास्ट इन इंडियन पॉलिटिक्स' ('जाति का राजनीतिकरण') • 'रीथिंकिंग डेमोक्रेसी'।"
+    },
+    "didYouKnow": {
+      "en": "Rajni Kothari's Lokayan initiative won the prestigious Right Livelihood Award (often called the 'Alternative Nobel Prize') in 1985 for linking grassroots social movements with democratic scholarship.",
+      "hi": "रजनी कोठारी के 'लोकायन' आंदोलन को 1985 में प्रतिष्ठित 'राइट लाइवलीहुड अवार्ड' (वैकल्पिक नोबेल पुरस्कार) से सम्मानित किया गया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_40",
+    "subject": "Polity",
+    "topic": "Constitutional Review Commissions",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "During which Prime Minister's tenure was the National Commission to Review the Working of the Constitution formed?",
+      "hi": "किस प्रधानमंत्री के कार्यकाल के दौरान 'संविधान की कार्यप्रणाली की समीक्षा के लिए राष्ट्रीय आयोग' (NCRWC) का गठन किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Morarji Desai",
+        "V.P. Singh",
+        "Atal Bihari Vajpayee",
+        "Manmohan Singh"
+      ],
+      "hi": [
+        "मोरारजी देसाई",
+        "वी.पी. सिंह",
+        "अटल बिहारी वाजपेयी",
+        "मनमोहन सिंह"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "To mark 50 years of the Indian Constitution, the NDA Government led by Prime Minister Atal Bihari Vajpayee constituted the 11-member 'National Commission to Review the Working of the Constitution' (NCRWC) by an executive resolution on 22 February 2000 under the chairmanship of former Chief Justice of India Justice M.N. Venkatachaliah. Its mandate was to suggest reforms strictly within the framework of Parliamentary Democracy and without interfering with the 'Basic Structure' of the Constitution.",
+      "hi": "भारतीय संविधान के 50 वर्ष पूरे होने के अवसर पर प्रधानमंत्री अटल बिहारी वाजपेयी के नेतृत्व वाली सरकार ने 22 फरवरी 2000 को पूर्व मुख्य न्यायाधीश न्यायमूर्ति एम.एन. वेंकटचलैया की अध्यक्षता में 11-सदस्यीय 'संविधान समीक्षा आयोग' (NCRWC) का गठन किया था, जिसका कार्य संविधान के 'मूल ढाँचे' से छेड़छाड़ किए बिना सुधारों की सिफारिश करना था।"
+    },
+    "whyWrong": {
+      "en": "Major commissions under the other three PMs: Morarji Desai (1977–79) appointed the Mandal Commission (1979, 2nd Backward Classes Commission) & Shah Commission (Emergency excesses); V.P. Singh (1989–90) implemented Mandal Commission (27% OBC quota) & established the Inter-State Council (1990); Dr. Manmohan Singh (2004–14) set up the Punchhi Commission (2007, Centre–State Relations) & 2nd Administrative Reforms Commission (2005, Veerappa Moily).",
+      "hi": "अन्य प्रधानमंत्रियों के प्रमुख आयोग: मोरारजी देसाई → मंडल आयोग (1979) व शाह आयोग; वी.पी. सिंह → अंतर-राज्य परिषद गठन (1990) व मंडल लागू करना; मनमोहन सिंह → पुंछी आयोग (2007, केंद्र-राज्य संबंध) व द्वितीय प्रशासनिक सुधार आयोग (2005)।"
+    },
+    "keyTakeaway": {
+      "en": "NCRWC (2000–2002): PM = Atal Bihari Vajpayee | Chairman = Justice M.N. Venkatachaliah | Report submitted = 31 March 2002 (249 recommendations, including right to privacy, right to safe drinking water, and constructive vote of no-confidence).",
+      "hi": "संविधान समीक्षा आयोग (NCRWC, 2000–2002): प्रधानमंत्री = अटल बिहारी वाजपेयी | अध्यक्ष = न्यायमूर्ति एम.एन. वेंकटचलैया | रिपोर्ट = 31 मार्च 2002।"
+    },
+    "didYouKnow": {
+      "en": "Because NCRWC was created by a Government resolution rather than an Act of Parliament or Constitutional article, it was an extra-constitutional / non-statutory advisory body. Notably, former Lok Sabha Speaker P.A. Sangma, Soli Sorabjee, and Justice R.S. Sarkaria were among its 11 members.",
+      "hi": "यह आयोग कार्यपालिका के प्रस्ताव द्वारा गठित एक गैर-संवैधानिक व गैर-सांविधिक सलाहकार निकाय था, जिसके सदस्यों में पी.ए. संगमा, सोली सोराबजी और न्यायमूर्ति आर.एस. सरकारिया भी शामिल थे।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_41",
+    "subject": "Polity",
+    "topic": "Supreme Court & Article 21 (Procedure Established by Law)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Assertion (A): The Supreme Court of India cannot declare a bad law valid.\nReason (R): The Supreme Court of India follows the procedure established by law.",
+      "hi": "अभिकथन (A): भारत का सर्वोच्च न्यायालय किसी बुरे कानून को वैध घोषित नहीं कर सकता।\nकारण (R): भारत का सर्वोच्च न्यायालय 'विधि द्वारा स्थापित प्रक्रिया' (Procedure established by law) का पालन करता है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are correct; but (R) is not the correct explanation of (A)",
+        "(A) is correct but (R) is wrong",
+        "(A) is wrong but (R) is correct"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) सही है लेकिन (R) गलत है",
+        "(A) गलत है लेकिन (R) सही है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under the strict constitutional doctrine of 'Procedure Established by Law' (explicitly written in Article 21 and borrowed from the Japanese Constitution), the Court examines ONLY whether a law was duly enacted by a competent legislature following proper procedure—NOT the wisdom or moral goodness of the law. Therefore, as originally held in A.K. Gopalan v. State of Madras (1950), if a harsh or 'bad' law follows proper legislative procedure and stays within constitutional competence, the Supreme Court CAN uphold it as valid (it cannot strike it down merely for being unwise). Hence, Assertion (A) is WRONG, while Reason (R) is CORRECT.",
+      "hi": "संविधान के अनुच्छेद 21 में स्पष्ट रूप से वर्णित 'विधि द्वारा स्थापित प्रक्रिया' (जापान के संविधान से गृहीत) के पारंपरिक सिद्धांत के तहत न्यायालय केवल यह जाँचता है कि कानून सक्षम विधायिका द्वारा निर्धारित प्रक्रिया से बना है या नहीं—उसके नैतिक औचित्य की नहीं। अतः यदि कोई 'बुरा' या कठोर कानून संवैधानिक प्रक्रिया से पारित हो, तो सर्वोच्च न्यायालय उसे वैध ठहरा सकता है (ए.के. गोपालन मामला, 1950)। इसलिए अभिकथन (A) गलत है, जबकि कारण (R) सही है।"
+    },
+    "whyWrong": {
+      "en": "Options A and B fail because under 'procedure established by law' (R), a court does NOT acquire the power to strike down substantively bad laws—that broader power belongs to the American doctrine of 'Due Process of Law'. Thus (R) actually contradicts (A) rather than supporting it.",
+      "hi": "विकल्प A और B गलत हैं क्योंकि 'विधि द्वारा स्थापित प्रक्रिया' (R) न्यायालय को केवल प्रक्रियागत जाँच तक सीमित रखती है, जबकि बुरे या अनुचित कानून को रद्द करने की व्यापक शक्ति अमेरिकी सिद्धांत 'विधि की सम्यक प्रक्रिया' (Due Process of Law) में निहित है।"
+    },
+    "keyTakeaway": {
+      "en": "Evolution of Article 21: A.K. Gopalan Case (1950) → Narrow literal 'Procedure Established by Law' (protects only against arbitrary executive action) | Maneka Gandhi Case (1978) → Substantive 'Due Process of Law' introduced (any procedure must be 'fair, just, and reasonable', protecting against arbitrary legislative action too).",
+      "hi": "अनुच्छेद 21 का विकास: ए.के. गोपालन केस (1950) → संकीर्ण 'विधि द्वारा स्थापित प्रक्रिया' | मेनका गांधी केस (1978) → 'विधि की सम्यक प्रक्रिया' (प्रक्रिया का न्यायसंगत, उचित और तर्कसंगत होना आवश्यक)।"
+    },
+    "didYouKnow": {
+      "en": "In the Constituent Assembly, Sir B.N. Rau (Constitutional Advisor) visited US Supreme Court Justice Felix Frankfurter, who warned him against inserting the American 'Due Process' clause—leading the Drafting Committee to choose 'Procedure Established by Law' from the 1946 Japanese Constitution instead.",
+      "hi": "संविधान सभा के संवैधानिक सलाहकार सर बी.एन. राव को अमेरिकी न्यायाधीश फेलिक्स फ्रैंकफर्टर ने 'ड्यू प्रोसेस' के बजाय 'विधि द्वारा स्थापित प्रक्रिया' अपनाने का सुझाव दिया था, जिसे जापान के संविधान से लिया गया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_42",
+    "subject": "Polity",
+    "topic": "Parliamentary Committees",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Match List-I with List-II:\n(a) Estimates Committee | (i) Examination of Appropriation Accounts\n(b) Public Accounts Committee | (ii) Suggestions for Economy in Expenditure\n(c) Subordinate Legislation Committee | (iii) Examination of rules made by executive departments under laws passed by the legislature\n(d) Public Sector Undertakings Committee | (iv) Review of the performance of public sector undertakings",
+      "hi": "सूची-I को सूची-II से सुमेलित कीजिए:\n(a) प्राक्कलन समिति | (i) विनियोग लेखाओं की जाँच\n(b) लोक लेखा समिति | (ii) व्यय में मितव्ययिता के सुझाव\n(c) अधीनस्थ विधान समिति | (iii) विधायिका द्वारा पारित कानूनों के अधीन कार्यपालिका विभागों द्वारा बनाए गए नियमों की जाँच\n(d) सार्वजनिक उपक्रम समिति | (iv) सार्वजनिक क्षेत्र के उपक्रमों के प्रदर्शन की समीक्षा"
+    },
+    "options": {
+      "en": [
+        "a-(i), b-(ii), c-(iv), d-(iii)",
+        "a-(ii), b-(i), c-(iii), d-(iv)",
+        "a-(iii), b-(iv), c-(i), d-(ii)",
+        "a-(iv), b-(iii), c-(ii), d-(i)"
+      ],
+      "hi": [
+        "a-(i), b-(ii), c-(iv), d-(iii)",
+        "a-(ii), b-(i), c-(iii), d-(iv)",
+        "a-(iii), b-(iv), c-(i), d-(ii)",
+        "a-(iv), b-(iii), c-(ii), d-(i)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "All four Parliamentary Standing Committees match their exact mandates:\n• (a-ii) Estimates Committee (30 members, ALL from Lok Sabha — largest parliamentary committee) examines budget estimates and suggests economies and administrative efficiency—hence nicknamed the 'Continuous Economy Committee'.\n• (b-i) Public Accounts Committee (PAC: 22 members = 15 LS + 7 RS, chaired by an Opposition MP by convention since 1967) examines the annual CAG audit reports on Appropriation Accounts and Finance Accounts.\n• (c-iii) Committee on Subordinate Legislation (15 members in each House) checks whether executive rules/regulations stay within the authority delegated by Parliament.\n• (d-iv) Committee on Public Undertakings (COPU: 22 members = 15 LS + 7 RS, created in 1964 on Krishna Menon Committee's recommendation) reviews the reports and efficiency of PSUs.",
+      "hi": "चारों संसदीय समितियों का सटीक मिलान:\n• (a-ii) प्राक्कलन समिति (30 सदस्य, सभी लोकसभा से — सबसे बड़ी समिति) बजट अनुमानों की जाँच कर व्यय में मितव्ययिता के सुझाव देती है ('स्थायी मितव्ययिता समिति')।\n• (b-i) लोक लेखा समिति (22 सदस्य: 15 लोकसभा + 7 राज्यसभा) CAG की रिपोर्ट व विनियोग लेखाओं की जाँच करती है।\n• (c-iii) अधीनस्थ विधान समिति कार्यपालिका द्वारा बनाए गए उप-नियमों की जाँच करती है।\n• (d-iv) सार्वजनिक उपक्रम समिति (22 सदस्य, 1964 में कृष्ण मेनन समिति की सिफारिश पर गठित) PSU के प्रदर्शन की समीक्षा करती है।"
+    },
+    "whyWrong": {
+      "en": "Option A swaps Estimates Committee with Public Accounts Committee; Options C and D mismatch all four parliamentary committees.",
+      "hi": "विकल्प A में प्राक्कलन और लोक लेखा समिति को आपस में बदल दिया गया है, जबकि विकल्प C और D में सभी मिलान गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "3 Financial Committees of Parliament (NO Minister can be a member; tenure = 1 year): PAC (22: 15 LS + 7 RS, est. 1921) • Estimates Committee (30: ALL LS, est. 1950 on John Matthai's recommendation) • COPU (22: 15 LS + 7 RS, est. 1964).",
+      "hi": "संसद की 3 वित्तीय समितियाँ (कोई मंत्री सदस्य नहीं हो सकता; कार्यकाल 1 वर्ष): PAC (22: 15+7, 1921) • प्राक्कलन समिति (30: सभी लोकसभा, 1950) • सार्वजनिक उपक्रम समिति (22: 15+7, 1964)।"
+    },
+    "didYouKnow": {
+      "en": "The Comptroller and Auditor General (CAG) acts as the 'Friend, Philosopher, and Guide' to the Public Accounts Committee, and the Estimates Committee and PAC are popularly known as the 'Twin Sisters' of Indian parliamentary finance.",
+      "hi": "नियंत्रक एवं महालेखा परीक्षक (CAG) को लोक लेखा समिति का 'मित्र, दार्शनिक और मार्गदर्शक' कहा जाता है, तथा प्राक्कलन व लोक लेखा समिति को 'जुड़वाँ बहनें' कहा जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_43",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Assertion (A): According to Article 312 of the Indian Constitution, the Rajya Sabha can create new All-India Services in the national interest.\nReason (R): The Rajya Sabha can define national interest in a comprehensive manner.",
+      "hi": "अभिकथन (A): भारतीय संविधान के अनुच्छेद 312 के अनुसार, राज्यसभा राष्ट्रीय हित में नई अखिल भारतीय सेवाओं का सृजन कर सकती है।\nकारण (R): राज्यसभा राष्ट्रीय हित को व्यापक रूप से परिभाषित कर सकती है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true; but (R) is not the correct explanation of (A)",
+        "(A) is true but (R) is false",
+        "(A) is false but (R) is true"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सत्य हैं, लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) सत्य है लेकिन (R) असत्य है",
+        "(A) असत्य है लेकिन (R) सत्य है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under Article 312 of the Constitution, the Rajya Sabha holds the exclusive constitutional power to initiate the creation of one or more new All-India Services (common to the Union and the States) by passing a resolution supported by not less than two-thirds of the members present and voting declaring it necessary or expedient in the national interest—making Assertion (A) TRUE in standard exam usage. However, Reason (R) is FALSE: the Constitution does NOT define 'national interest', nor is this power vested in Rajya Sabha because it defines national interest more comprehensively—rather, because Rajya Sabha represents the States (Council of States), its 2/3rd resolution serves as federal consent of the States before creating a service that affects State administration.",
+      "hi": "संविधान के अनुच्छेद 312 के तहत राज्यसभा को उपस्थित और मतदान करने वाले सदस्यों के कम-से-कम दो-तिहाई (2/3) बहुमत से प्रस्ताव पारित कर राष्ट्रीय हित में नई अखिल भारतीय सेवा के सृजन की अनन्य शक्ति प्राप्त है (अतः अभिकथन A सत्य है)। लेकिन कारण (R) असत्य है क्योंकि राज्यसभा को यह अधिकार 'राष्ट्रीय हित को व्यापक रूप से परिभाषित करने' के लिए नहीं, बल्कि राज्यों के प्रतिनिधि सदन (संघीय सहमति) के रूप में दिया गया है—और संविधान में 'राष्ट्रीय हित' की कोई परिभाषा नहीं है।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D incorrectly assume Reason (R) to be true; the directly elected Lok Sabha represents the people of the nation as a whole, whereas Rajya Sabha's special role under Articles 249 and 312 stems solely from its federal character as the protector of States' rights.",
+      "hi": "विकल्प A, B और D कारण (R) को सही मानते हैं, जो संवैधानिक सिद्धांत के विरुद्ध है; अनुच्छेद 249 व 312 में राज्यसभा की विशेष भूमिका राज्यों के हितों की संघीय रक्षा से जुड़ी है।"
+    },
+    "keyTakeaway": {
+      "en": "3 Exclusive Constitutional Powers of Rajya Sabha: (1) Article 249 — Authorize Parliament to legislate on State List in national interest (2/3rd present & voting); (2) Article 312 — Authorize creation of new All-India Services (2/3rd present & voting); (3) Article 67(b) — Removal resolution of Vice-President can ONLY be initiated in Rajya Sabha. (Note: Under Art. 312, after Rajya Sabha's resolution, PARLIAMENT formally creates the service by law.)",
+      "hi": "राज्यसभा की 3 अनन्य शक्तियाँ: (1) अनुच्छेद 249 (राज्य सूची पर कानून), (2) अनुच्छेद 312 (नई अखिल भारतीय सेवा — राज्यसभा के 2/3 प्रस्ताव के बाद संसद कानून द्वारा सृजन करती है), (3) अनुच्छेद 67(b) (उपराष्ट्रपति को हटाने का प्रस्ताव केवल राज्यसभा में)।"
+    },
+    "didYouKnow": {
+      "en": "The 42nd Constitutional Amendment Act (1976) amended Article 312 to explicitly include the creation of an 'All-India Judicial Service' (AIJS, not below the rank of District Judge), though no law has yet been enacted to operationalize it.",
+      "hi": "42वें संविधान संशोधन (1976) द्वारा अनुच्छेद 312 में 'अखिल भारतीय न्यायिक सेवा' (AIJS) के सृजन का प्रावधान जोड़ा गया था, हालांकि इसे अभी तक लागू नहीं किया गया है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_44",
+    "subject": "Economy",
+    "topic": "Flagship Central Government Schemes",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "With reference to the Modi government, consider the following statements:\n1. The Swachh Bharat Abhiyan, a nationwide cleanliness campaign, was launched on 2 October 2014.\n2. The Agnipath scheme for the Indian armed forces was launched in 2022.\n3. PM Mudra Yojana scheme was launched in 2015 to provide loans to Micro and Small Enterprises.\nHow many of the statements given above are correct?",
+      "hi": "मोदी सरकार के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. राष्ट्रव्यापी स्वच्छता अभियान 'स्वच्छ भारत अभियान' 2 अक्टूबर 2014 को शुरू किया गया था।\n2. भारतीय सशस्त्र बलों के लिए 'अग्निपथ योजना' 2022 में शुरू की गई थी।\n3. सूक्ष्म एवं लघु उद्यमों को ऋण प्रदान करने के लिए 'पीएम मुद्रा योजना' 2015 में शुरू की गई थी।\nउपर्युक्त में से कितने कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only one",
+        "Only one and three",
+        "All three",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल एक",
+        "केवल एक और तीन",
+        "तीनों",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "All three flagship schemes and their launch years are completely correct:\n1. Swachh Bharat Mission (SBM) was launched by PM Narendra Modi at Rajghat on 2 October 2014 (Gandhi's 145th birth anniversary) to achieve an Open Defecation Free (ODF) India by 2 October 2019 (150th birth anniversary).\n2. Agnipath Scheme was unveiled on 14 June 2022 for short-term (4-year) recruitment of youth (aged 17.5–21 years) as 'Agniveers' into the Army, Navy, and Air Force, with 25% retained for regular cadre.\n3. Pradhan Mantri MUDRA Yojana (PMMY) was launched on 8 April 2015 to extend institutional, collateral-free credit to non-corporate, non-farm micro and small enterprises.",
+      "hi": "तीनों कथन पूर्णतः सही हैं:\n1. स्वच्छ भारत अभियान 2 अक्टूबर 2014 (गांधी जयंती) को शुरू किया गया था।\n2. भारतीय सशस्त्र बलों के लिए अग्निपथ योजना (4 वर्षीय 'अग्निवीर' भर्ती) 14 जून 2022 को शुरू की गई थी।\n3. प्रधानमंत्री मुद्रा योजना (PMMY) सूक्ष्म एवं लघु उद्यमों को बिना गारंटी ऋण देने के लिए 8 अप्रैल 2015 को शुरू की गई थी।"
+    },
+    "whyWrong": {
+      "en": "Since every single statement accurately states the scheme's launch year and core objective, Options A, B, and D are ruled out.",
+      "hi": "तीनों योजनाओं के प्रारंभ वर्ष और उद्देश्य सही होने के कारण अन्य विकल्प गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "PMMY (MUDRA) 4 Loan Categories (Updated Budget 2024): Shishu (up to ₹50,000) • Kishore (₹50,000 – ₹5 lakh) • Tarun (₹5 lakh – ₹10 lakh) • Tarun Plus (₹10 lakh – ₹20 lakh, added in Oct 2024 for entrepreneurs who repaid previous Tarun loans).",
+      "hi": "मुद्रा योजना की 4 श्रेणियाँ (अपडेटेड): शिशु (₹50,000 तक) • किशोर (₹50,000–₹5 लाख) • तरुण (₹5–₹10 लाख) • तरुण प्लस (₹10–₹20 लाख, 2024 में जोड़ा गया)।"
+    },
+    "didYouKnow": {
+      "en": "Under the Agnipath Scheme, Agniveers contribute 30% of their monthly pay to the 'Seva Nidhi' corpus (matched equally by the Government) and receive ~₹11.71 lakh (income-tax free) upon completing 4 years of service.",
+      "hi": "अग्निपथ योजना के तहत 4 वर्ष की सेवा पूर्ण करने पर अग्निवीरों को 'सेवा निधि' पैकेज के रूप में लगभग ₹11.71 लाख (आयकर-मुक्त) प्रदान किए जाते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_45",
+    "subject": "Polity",
+    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which Article is the provision on reservation of Scheduled Castes and Scheduled Tribes in Panchayats given?",
+      "hi": "पंचायतों में अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के आरक्षण का प्रावधान किस अनुच्छेद में दिया गया है?"
+    },
+    "options": {
+      "en": [
+        "243 A",
+        "243 B",
+        "243 C",
+        "243 D"
+      ],
+      "hi": [
+        "243 A",
+        "243 B",
+        "243 C",
+        "243 D"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Article 243D (added to Part IX by the 73rd Constitutional Amendment Act, 1992) mandates reservation of seats for Scheduled Castes (SCs) and Scheduled Tribes (STs) in every Panchayat at all three levels in direct proportion to their population in that Panchayat area. It also mandates that not less than one-third (33%) of the total seats (including SC/ST reserved seats) and chairperson offices must be reserved for women, while leaving OBC reservation to the discretion of State Legislatures.",
+      "hi": "73वें संविधान संशोधन (1992) द्वारा भाग IX में जोड़े गए अनुच्छेद 243D के अंतर्गत प्रत्येक पंचायत के तीनों स्तरों पर अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के लिए उनकी जनसंख्या के अनुपात में स्थानों का आरक्षण अनिवार्य किया गया है। साथ ही कुल स्थानों का कम-से-कम एक-तिहाई (33%) महिलाओं के लिए आरक्षित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "Every single adjacent article in Part IX is a favorite BPSC question:\n• Article 243A = Gram Sabha (body of all registered voters in the village)\n• Article 243B = Constitution of Panchayats (uniform 3-tier system: Village, Intermediate, District; intermediate tier optional for states with population < 20 lakh)\n• Article 243C = Composition of Panchayats (direct election of all members).",
+      "hi": "अन्य तीनों अनुच्छेद अलग प्रावधानों से संबंधित हैं:\n• अनुच्छेद 243A = ग्राम सभा\n• अनुच्छेद 243B = पंचायतों का गठन (त्रि-स्तरीय व्यवस्था)\n• अनुच्छेद 243C = पंचायतों की संरचना।"
+    },
+    "keyTakeaway": {
+      "en": "Part IX Quick Article Map: 243A (Gram Sabha) • 243B (Constitution) • 243C (Composition) • 243D (Reservation) • 243E (Duration — 5 yrs) • 243F (Disqualification — min age 21 yrs) • 243G (Powers — 11th Schedule, 29 subjects) • 243I (State Finance Commission) • 243K (State Election Commission).",
+      "hi": "पंचायती राज अनुच्छेद ट्रिक: 243A (ग्राम सभा) • B (गठन) • C (संरचना) • D (आरक्षण) • E (कार्यकाल 5 वर्ष) • F (न्यूनतम आयु 21 वर्ष) • G (29 विषय) • I (राज्य वित्त आयोग) • K (राज्य निर्वाचन आयोग)।"
+    },
+    "didYouKnow": {
+      "en": "Bihar became the FIRST state in India to grant 50% reservation to women in Panchayati Raj Institutions through the Bihar Panchayati Raj Act, 2006 (exceeding the constitutional floor of 33% under Article 243D). Meanwhile, the 83rd Amendment Act (2000) exempted Arunachal Pradesh from SC reservation in Panchayats as the state has no indigenous SC population.",
+      "hi": "बिहार पंचायती राज अधिनियम, 2006 के माध्यम से पंचायतों में महिलाओं को 50% आरक्षण देने वाला भारत का पहला राज्य बना था; वहीं 83वें संशोधन (2000) ने अरुणाचल प्रदेश को पंचायतों में SC आरक्षण से छूट दी है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_46",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In January 2015, who among the following was appointed as the first C.E.O. of NITI Aayog of India?",
+      "hi": "जनवरी 2015 में निम्नलिखित में से किसे भारत के नीति आयोग (NITI Aayog) का पहला मुख्य कार्यकारी अधिकारी (C.E.O.) नियुक्त किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Sindhushree Khullar",
+        "B.V.R. Subrahmanyam",
+        "Cyrus Mistry",
+        "S. S. Mundra"
+      ],
+      "hi": [
+        "सिंधुश्री खुल्लर",
+        "बी.वी.आर. सुब्रह्मण्यम",
+        "साइरस मिस्त्री",
+        "एस. एस. मुंद्रा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Following the replacement of the 65-year-old Planning Commission by NITI Aayog (National Institution for Transforming India) on 1 January 2015, retired 1975-batch IAS officer Sindhushree Khullar (who had previously served as Secretary to the Planning Commission) was appointed as the very first Chief Executive Officer (CEO) of NITI Aayog on 10 January 2015. Simultaneously, economist Arvind Panagariya was appointed its first Vice-Chairperson.",
+      "hi": "1 जनवरी 2015 को योजना आयोग के स्थान पर नीति आयोग (NITI Aayog) के गठन के बाद, 1975 बैच की सेवानिवृत्त IAS अधिकारी सिंधुश्री खुल्लर (जो पूर्व में योजना आयोग की सचिव थीं) को 10 जनवरी 2015 को नीति आयोग का प्रथम C.E.O. नियुक्त किया गया था, जबकि अरविंद पनगढ़िया इसके प्रथम उपाध्यक्ष बने थे।"
+    },
+    "whyWrong": {
+      "en": "B.V.R. Subrahmanyam is a much later CEO of NITI Aayog (appointed in February 2023, succeeding Parameswaran Iyer and Amitabh Kant). Cyrus Mistry was the former Chairman of Tata Sons (2012–2016). S. S. Mundra served as Deputy Governor of the Reserve Bank of India (2014–2017) and later Chairman of BSE.",
+      "hi": "बी.वी.आर. सुब्रह्मण्यम नीति आयोग के बाद के CEO (फरवरी 2023 में नियुक्त) हैं। साइरस मिस्त्री टाटा संस के पूर्व अध्यक्ष थे और एस. एस. मुंद्रा भारतीय रिज़र्व बैंक (RBI) के पूर्व डिप्टी गवर्नर थे।"
+    },
+    "keyTakeaway": {
+      "en": "NITI Aayog CEO Chronology: 1st Sindhushree Khullar (2015–16) → 2nd Amitabh Kant (2016–22) → 3rd Parameswaran Iyer (2022–23) → 4th B.V.R. Subrahmanyam (2023–present). Vice-Chairpersons: Arvind Panagariya → Rajiv Kumar → Suman Bery.",
+      "hi": "नीति आयोग CEO क्रम: प्रथम सिंधुश्री खुल्लर → अमिताभ कांत → परमेश्वरन अय्यर → बी.वी.आर. सुब्रह्मण्यम। उपाध्यक्ष क्रम: अरविंद पनगढ़िया → राजीव कुमार → सुमन बेरी।"
+    },
+    "didYouKnow": {
+      "en": "Just like the former Planning Commission, NITI Aayog is an extra-constitutional and non-statutory executive body (created by a Union Cabinet resolution) functioning on the principle of 'Cooperative Federalism' with the Prime Minister as its ex-officio Chairperson.",
+      "hi": "योजना आयोग की तरह ही नीति आयोग भी एक गैर-संवैधानिक एवं गैर-सांविधिक निकाय है, जो 'सहकारी संघवाद' के सिद्धांत पर कार्य करता है और प्रधानमंत्री इसके पदेन अध्यक्ष होते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_47",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which one of the following committees is NOT related to tax-reforms in India?",
+      "hi": "निम्नलिखित में से कौन-सी समिति भारत में कर-सुधारों (Tax reforms) से संबंधित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Chelliah Committee",
+        "Taraporewala Committee",
+        "Kelkar Committee",
+        "Tax Reforms Commission"
+      ],
+      "hi": [
+        "चेलैया समिति",
+        "तारापोरवाला (तारापोर) समिति",
+        "केलकर समिति",
+        "कर सुधार आयोग (Reforms Commission)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Tarapore Committee (headed by former RBI Deputy Governor S. S. Tarapore in 1997 and again in 2006; printed as 'Taraporewala Committee' in the paper) was constituted by the RBI exclusively to prepare a roadmap for 'Fuller Capital Account Convertibility' (CAC) of the Indian Rupee—it had NO mandate over domestic tax reforms.",
+      "hi": "तारापोर समिति (पूर्व RBI डिप्टी गवर्नर एस. एस. तारापोर की अध्यक्षता में 1997 व 2006 में गठित; प्रश्न में 'तारापोरवाला समिति' मुद्रित) का संबंध भारतीय रुपये की 'पूर्ण पूँजी खाता परिवर्तनीयता' (Capital Account Convertibility) से है, न कि कर-सुधारों से।"
+    },
+    "whyWrong": {
+      "en": "All three remaining bodies are directly associated with Indian tax reforms: Raja J. Chelliah Committee (1991–93) laid the post-LPG blueprint for lowering income/corporate tax rates, introducing Service Tax (1994), and rationalizing customs/excise; Vijay Kelkar Task Force/Committee (2002) proposed sweeping direct & indirect tax reforms and formally recommended a nationwide Goods and Services Tax (GST); and the Taxation Enquiry/Tax Reforms Commission (1953, John Matthai) & subsequent commissions specifically addressed tax structure.",
+      "hi": "अन्य तीनों सीधे कर-सुधारों से संबंधित हैं: राजा चेलैया समिति (1991 — सेवा कर की शुरुआत व आयकर दरों में सुधार), विजय केलकर समिति (2002 — प्रत्यक्ष व अप्रत्यक्ष कर सुधार एवं GST की सिफारिश), और कर सुधार आयोग।"
+    },
+    "keyTakeaway": {
+      "en": "High-Yield Economic Committees: Tax Reforms = Chelliah (1991), Kelkar (2002), Parthasarathi Shome (GAAR, 2012), Wanchoo (Direct Taxes, 1971), L.K. Jha (Indirect Taxes/MODVAT) | Capital Account Convertibility = S.S. Tarapore (1997 & 2006) | Banking Reforms = Narasimham (1991 & 1998).",
+      "hi": "प्रमुख आर्थिक समितियाँ: कर सुधार = चेलैया, केलकर, वांचू, एल.के. झा | पूँजी खाता परिवर्तनीयता = तारापोर | बैंकिंग सुधार = नरसिंहम समिति।"
+    },
+    "didYouKnow": {
+      "en": "India achieved full Current Account Convertibility of the Rupee in August 1994 (accepting IMF Article VIII obligations), while Capital Account Convertibility remains partial (regulated by RBI/FEMA) following the cautious preconditions set by the Tarapore Committee.",
+      "hi": "भारत ने अगस्त 1994 में रुपये को 'चालू खाते' (Current Account) पर पूर्ण परिवर्तनीय बना दिया था, जबकि पूँजी खाते पर यह अभी भी आंशिक रूप से परिवर्तनीय है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_48",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which one of the following indicates that India is a fast-growing economy?",
+      "hi": "निम्नलिखित में से कौन-सा दर्शाता है कि भारत एक तेजी से बढ़ती हुई अर्थव्यवस्था है?"
+    },
+    "options": {
+      "en": [
+        "Policy Reforms",
+        "Digital Transformation",
+        "Increasing FDI",
+        "All the above"
+      ],
+      "hi": [
+        "नीतिगत सुधार (Policy Reforms)",
+        "डिजिटल परिवर्तन (Digital Transformation)",
+        "बढ़ता प्रत्यक्ष विदेशी निवेश (Increasing FDI)",
+        "उपरोक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "All three factors collectively drive and signal India's status as the world's fastest-growing major economy:\n• Policy Reforms: Structural shifts like GST (2017), Insolvency and Bankruptcy Code (IBC, 2016), corporate tax cuts, and Production-Linked Incentive (PLI) schemes boosted formalization and Ease of Doing Business.\n• Digital Transformation: India's Digital Public Infrastructure (DPI — JAM Trinity, UPI, ONDC, DigiLocker) revolutionized financial inclusion, low-cost payments, and productivity.\n• Increasing FDI: Liberalized FDI norms (automatic route in most sectors) attracted record cumulative foreign capital inflows, reflecting global investor confidence.",
+      "hi": "तीनों कारक मिलकर भारत की तीव्र आर्थिक वृद्धि के प्रमुख संकेतक और चालक हैं:\n• नीतिगत सुधार: GST, IBC (दिवाला संहिता) और PLI योजनाओं ने व्यापार सुगमता व औपचारिकीकरण बढ़ाया।\n• डिजिटल परिवर्तन: UPI, JAM त्रयी और डिजिटल पब्लिक इंफ्रास्ट्रक्चर (DPI) ने वित्तीय समावेशन व लेनदेन की गति में क्रांति ला दी।\n• बढ़ता FDI: उदार विदेशी निवेश नीतियों से भारत में रिकॉर्ड विदेशी पूँजी आई है। अतः 'उपरोक्त सभी' सही है।"
+    },
+    "whyWrong": {
+      "en": "Selecting any single option (A, B, or C) ignores the other two equally valid structural pillars of India's macroeconomic expansion.",
+      "hi": "केवल A, B या C चुनना अधूरा है क्योंकि ये तीनों भारत की तीव्र आर्थिक विकास दर के समान रूप से महत्वपूर्ण स्तंभ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "India's Digital Public Infrastructure (DPI / 'India Stack') rests on 3 core layers: Identity (Aadhaar), Payments (UPI), and Data Empowerment (Account Aggregator / DigiLocker).",
+      "hi": "भारत के डिजिटल पब्लिक इंफ्रास्ट्रक्चर (India Stack) की तीन परतें हैं: पहचान, भुगतान (UPI) और डेटा सशक्तिकरण (DigiLocker)।"
+    },
+    "didYouKnow": {
+      "en": "India's Unified Payments Interface (UPI) alone accounts for nearly half of all real-time digital payment transactions globally, and India crossed $1 trillion in cumulative FDI inflows since April 2000.",
+      "hi": "भारत का UPI अकेले विश्व के लगभग आधे रियल-टाइम डिजिटल लेनदेन का संचालन करता है, और अप्रैल 2000 के बाद भारत का संचयी FDI प्रवाह 1 ट्रिलियन डॉलर के पार पहुँच चुका है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_49",
+    "subject": "Economy",
+    "topic": "Sectors of Indian Economy (Services)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which one of the following is NOT a driving factor for the increase in the contribution of the service sector in India?",
+      "hi": "निम्नलिखित में से कौन-सा भारत में सेवा क्षेत्र (Service sector) के योगदान में वृद्धि का प्रेरक कारक नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Globalization and Liberalization",
+        "Technological advancement",
+        "Urbanization",
+        "Decrease in core industries"
+      ],
+      "hi": [
+        "वैश्वीकरण और उदारीकरण",
+        "तकनीकी उन्नति",
+        "शहरीकरण",
+        "कोर उद्योगों (Core industries) में कमी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "'Decrease in core industries' is NOT a driving factor for the growth of India's service sector. In fact, India's eight core industries (coal, crude oil, natural gas, refinery products, fertilizers, steel, cement, and electricity) have expanded steadily over the decades, and strong industrial/infrastructure output actually supports logistics, banking, transport, and trade services—a decline in core industries would dampen economic growth rather than drive services.",
+      "hi": "'कोर उद्योगों (Core industries) में कमी' भारत के सेवा क्षेत्र की वृद्धि का कारक नहीं है। इसके विपरीत, भारत के आठ कोर उद्योगों (कोयला, कच्चा तेल, प्राकृतिक गैस, रिफाइनरी, उर्वरक, इस्पात, सीमेंट व बिजली) में निरंतर विस्तार हुआ है जो परिवहन, बैंकिंग और लॉजिस्टिक्स जैसी सेवाओं को बल देता है।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and C are the three classic textbook drivers of India's tertiary/service sector boom (~55% of India's GVA): 1991 LPG reforms opened banking, telecom, aviation, and global IT/BPO outsourcing (A); IT, internet, AI, and telecom revolutions enabled software exports and Global Capability Centres (B); and rising urbanization and per-capita income fueled demand for healthcare, education, hospitality, retail, and real estate (C).",
+      "hi": "विकल्प A, B और C तीनों सेवा क्षेत्र (~55% GVA योगदान) के वास्तविक प्रेरक कारक हैं: 1991 के उदारीकरण व वैश्वीकरण से IT/BPO व दूरसंचार को बढ़ावा मिला (A), तकनीकी उन्नति से सॉफ्टवेयर निर्यात बढ़ा (B), और शहरीकरण से स्वास्थ्य, शिक्षा, खुदरा व परिवहन सेवाओं की माँग बढ़ी (C)।"
+    },
+    "keyTakeaway": {
+      "en": "Eight Core Industries (40.27% weight in IIP — Index of Industrial Production): Refinery Products (highest weight ~28%), Electricity (~19.85%), Steel (~17.92%), Coal, Crude Oil, Natural Gas, Cement, and Fertilizers (lowest weight ~2.63%).",
+      "hi": "आठ कोर उद्योग (IIP में 40.27% भारांश): रिफाइनरी उत्पाद (सर्वाधिक भारांश), बिजली, इस्पात, कोयला, कच्चा तेल, प्राकृतिक गैस, सीमेंट और उर्वरक (सबसे कम भारांश)।"
+    },
+    "didYouKnow": {
+      "en": "Unlike China or Western economies—which transitioned sequentially from Agriculture → Manufacturing → Services—India experienced a 'Service-Led Structural Transformation' (bypassing a massive manufacturing boom), with services contributing over 54% of GVA while agriculture still employs ~45% of the workforce.",
+      "hi": "चीन और पश्चिमी देशों के विपरीत (जहाँ कृषि → विनिर्माण → सेवा का क्रम रहा), भारत में विनिर्माण के बड़े उछाल के बिना सीधे 'सेवा-आधारित संरचनात्मक परिवर्तन' हुआ, जहाँ सेवा क्षेत्र GVA में 54% से अधिक योगदान देता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_50",
+    "subject": "Economy",
+    "topic": "Financial Inclusion Schemes",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Select the scheme which is NOT related to financial inclusion in India:",
+      "hi": "उस योजना का चयन कीजिए जो भारत में वित्तीय समावेशन (Financial inclusion) से संबंधित नहीं है:"
+    },
+    "options": {
+      "en": [
+        "PM Jeevan Jyoti Bima Yojana",
+        "Mudra Yojana",
+        "PM Suraksha Yojana",
+        "Pradhan Mantri Suraksha Bima Yojana"
+      ],
+      "hi": [
+        "पीएम जीवन ज्योति बीमा योजना",
+        "मुद्रा योजना",
+        "पीएम सुरक्षा योजना",
+        "प्रधानमंत्री सुरक्षा बीमा योजना"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Financial inclusion encompasses affordable access to banking, credit, insurance, and pension services for underserved citizens. Among the four choices, 'PM Suraksha Yojana' (Option C; not a recognized financial inclusion scheme—often confused with health schemes like Pradhan Mantri Swasthya Suraksha Yojana, PMSSY, for setting up AIIMS) is NOT a financial inclusion scheme, whereas the exact insurance scheme under India's financial inclusion umbrella is 'Pradhan Mantri Suraksha Bima Yojana' (Option D, printed as 'Mantri Suraksha Bima Yojana').",
+      "hi": "वित्तीय समावेशन के अंतर्गत आम नागरिकों को सस्ती बैंकिंग, ऋण, बीमा और पेंशन सेवाएँ उपलब्ध कराई जाती हैं। विकल्प C में दिया गया 'पीएम सुरक्षा योजना' (जिसे अक्सर स्वास्थ्य क्षेत्र की प्रधानमंत्री स्वास्थ्य सुरक्षा योजना — PMSSY से जोड़ा जाता है) वित्तीय समावेशन की योजना नहीं है, जबकि वास्तविक दुर्घटना बीमा योजना 'प्रधानमंत्री सुरक्षा बीमा योजना' (विकल्प D) है।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D are the core pillars of India's National Mission for Financial Inclusion:\n• PM Jeevan Jyoti Bima Yojana (PMJJBY, 9 May 2015): ₹2 lakh life insurance cover (age 18–50 yrs, annual premium ₹436).\n• PM MUDRA Yojana (PMMY, 8 April 2015): Collateral-free institutional credit up to ₹10–20 lakh for micro-entrepreneurs.\n• Pradhan Mantri Suraksha Bima Yojana (PMSBY, 9 May 2015): ₹2 lakh accidental death/disability cover (age 18–70 yrs, annual premium ₹20).",
+      "hi": "विकल्प A, B और D भारत के वित्तीय समावेशन के मुख्य स्तंभ हैं: पीएम जीवन ज्योति बीमा योजना (₹436/वर्ष पर ₹2 लाख जीवन बीमा), मुद्रा योजना (बिना गारंटी सूक्ष्म ऋण), और प्रधानमंत्री सुरक्षा बीमा योजना (₹20/वर्ष पर ₹2 लाख दुर्घटना बीमा)।"
+    },
+    "keyTakeaway": {
+      "en": "India's 5 Core Financial Inclusion Schemes: PM Jan Dhan Yojana (PMJDY, 28 Aug 2014 — Banking) • PM MUDRA Yojana (8 Apr 2015 — Credit) • PMJJBY + PMSBY + Atal Pension Yojana (all 3 launched together on 9 May 2015 in Kolkata — Insurance & Pension).",
+      "hi": "वित्तीय समावेशन की 5 मुख्य योजनाएँ: जन धन योजना (28 अगस्त 2014) • मुद्रा योजना (8 अप्रैल 2015) • जीवन ज्योति बीमा, सुरक्षा बीमा व अटल पेंशन योजना (तीनों 9 मई 2015 को कोलकाता से शुरू)।"
+    },
+    "didYouKnow": {
+      "en": "In June 2022, the Central Government revised the annual premiums of PMSBY from ₹12 to ₹20 and PMJJBY from ₹330 to ₹436 to make both micro-insurance schemes actuarially sustainable.",
+      "hi": "जून 2022 में केंद्र सरकार ने PMSBY का वार्षिक प्रीमियम ₹12 से बढ़ाकर ₹20 और PMJJBY का ₹330 से बढ़ाकर ₹436 कर दिया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_51",
+    "subject": "Economy",
+    "topic": "Employment & PLFS Data (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "India's National unemployment rate in July 2025 (printed as 'July, 2005' in the paper) was:",
+      "hi": "जुलाई 2025 (प्रश्न-पत्र में 'जुलाई, 2005' मुद्रित) में भारत की राष्ट्रीय बेरोजगारी दर थी:"
+    },
+    "options": {
+      "en": [
+        "3.6 percent",
+        "4.8 percent",
+        "5.2 percent",
+        "6.4 percent"
+      ],
+      "hi": [
+        "3.6 प्रतिशत",
+        "4.8 प्रतिशत",
+        "5.2 प्रतिशत",
+        "6.4 प्रतिशत"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Note: 'July, 2005' in the question booklet is a printing typo for 'July, 2025' (matching the 2025–26 current-affairs cycle of this April 2026 exam). According to the Monthly Periodic Labour Force Survey (PLFS) Bulletin released by MoSPI (Ministry of Statistics and Programme Implementation), India's national unemployment rate (for persons aged 15 years and above in Current Weekly Status — CWS) eased to 5.2% in July 2025 (down from 5.6% in both May and June 2025).",
+      "hi": "नोट: प्रश्न-पत्र में 'जुलाई, 2005' वास्तव में 'जुलाई, 2025' का मुद्रण त्रुटि (Typo) है। सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा जारी मासिक आवधिक श्रम बल सर्वेक्षण (PLFS) बुलेटिन के अनुसार, जुलाई 2025 में भारत की राष्ट्रीय बेरोजगारी दर (15+ वर्ष आयु, CWS आधार पर) घटकर 5.2% रही (जो मई व जून 2025 में 5.6% थी)।"
+    },
+    "whyWrong": {
+      "en": "Options 3.6%, 4.8%, and 6.4% do not match the July 2025 national CWS unemployment figure (3.2% was the earlier 2023–24 annual Usual Status unemployment rate, whereas monthly CWS figures run higher around 5.1%–5.6%).",
+      "hi": "3.6%, 4.8% और 6.4% जुलाई 2025 के मासिक PLFS आँकड़े से मेल नहीं खाते (जुलाई 2025 में ग्रामीण बेरोजगारी 4.4% और शहरी बेरोजगारी 7.2% के साथ कुल राष्ट्रीय दर 5.2% थी)।"
+    },
+    "keyTakeaway": {
+      "en": "In 2025, MoSPI revamped the PLFS framework to release MONTHLY nationwide (both rural & urban) labour force and unemployment bulletins for the first time—reporting 5.1% (Apr 2025), 5.6% (May & June 2025), and 5.2% (July 2025).",
+      "hi": "2025 में MoSPI ने पहली बार पूरे देश (ग्रामीण + शहरी) के लिए मासिक PLFS बुलेटिन जारी करना शुरू किया, जिसमें जुलाई 2025 की दर 5.2% दर्ज की गई।"
+    },
+    "didYouKnow": {
+      "en": "The PLFS measures employment using three standard reference-period approaches: Usual Status (365 days), Current Weekly Status / CWS (7 days prior to survey), and Current Daily Status (each day of the reference week).",
+      "hi": "PLFS में रोजगार का मापन तीन आधारों पर होता है: सामान्य स्थिति (365 दिन), वर्तमान साप्ताहिक स्थिति / CWS (पिछले 7 दिन) और वर्तमान दैनिक स्थिति।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_52",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which one of the following is NOT an example of infrastructure in a country?",
+      "hi": "निम्नलिखित में से कौन-सा किसी देश में बुनियादी ढाँचे (Infrastructure) का उदाहरण नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Private houses",
+        "Transportation",
+        "Telecommunication",
+        "Public Services"
+      ],
+      "hi": [
+        "निजी घर (Private houses)",
+        "परिवहन (Transportation)",
+        "दूरसंचार (Telecommunication)",
+        "सार्वजनिक सेवाएँ (Public Services)"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Infrastructure refers to the foundational physical and institutional facilities that support broad economic production, distribution, and societal well-being (classified into Economic Infrastructure and Social Infrastructure). 'Private houses' are personal/private residential consumer assets meant for individual household dwelling—not shared public or systemic national infrastructure.",
+      "hi": "बुनियादी ढाँचा (Infrastructure) उन मूलभूत भौतिक व संस्थागत सुविधाओं को कहते हैं जो संपूर्ण अर्थव्यवस्था के उत्पादन, वितरण और समाज के संचालन का आधार बनती हैं। 'निजी घर' (Private houses) व्यक्तिगत आवासीय संपत्तियाँ हैं, किसी देश का साझा बुनियादी ढाँचा नहीं।"
+    },
+    "whyWrong": {
+      "en": "Transportation (roads, railways, ports, airports) and Telecommunication (5G, optical fiber, satellites) are textbook examples of Economic Infrastructure, while Public Services (schools, hospitals, water supply, sanitation, judiciary) constitute Social Infrastructure.",
+      "hi": "परिवहन और दूरसंचार 'आर्थिक बुनियादी ढाँचे' (Economic Infrastructure) के प्रमुख उदाहरण हैं, जबकि सार्वजनिक सेवाएँ (शिक्षा, स्वास्थ्य, पेयजल आदि) 'सामाजिक बुनियादी ढाँचे' (Social Infrastructure) के अंतर्गत आती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Two Pillars of Infrastructure (NCERT Class 11 Indian Economic Development): Economic Infrastructure (Energy, Transport, Communication, Banking) + Social Infrastructure (Education, Health, Public Housing/Sanitation).",
+      "hi": "बुनियादी ढाँचे के दो स्तंभ: आर्थिक बुनियादी ढाँचा (ऊर्जा, परिवहन, संचार) + सामाजिक बुनियादी ढाँचा (शिक्षा, स्वास्थ्य, स्वच्छता)।"
+    },
+    "didYouKnow": {
+      "en": "To accelerate integrated multi-modal infrastructure across India, the Government launched 'PM Gati Shakti – National Master Plan' in October 2021, bringing 16 ministries (including Railways and Roadways) onto a single GIS digital platform.",
+      "hi": "भारत में एकीकृत बुनियादी ढाँचे के विकास हेतु अक्टूबर 2021 में 'पीएम गति शक्ति – राष्ट्रीय मास्टर प्लान' शुरू किया गया, जो 16 मंत्रालयों को एक डिजिटल प्लेटफॉर्म पर जोड़ता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_53",
+    "subject": "Economy",
+    "topic": "Bihar Economic Survey 2024–25 (Urban Development)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "As per 'Bihar Economic Survey, 2024–25', how many 'designated smart cities' are in Bihar?",
+      "hi": "'बिहार आर्थिक सर्वेक्षण, 2024–25' के अनुसार, बिहार में कितने 'नामित स्मार्ट शहर' (Designated smart cities) हैं?"
+    },
+    "options": {
+      "en": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "hi": [
+        "तीन",
+        "चार",
+        "पाँच",
+        "छह"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under the Government of India's Smart Cities Mission (launched on 25 June 2015 covering 100 cities nationwide) and highlighted in the Bihar Economic Survey 2024–25 (Urban Development chapter), Bihar has exactly FOUR (4) designated Smart Cities: (1) Bhagalpur (selected first in May 2016), (2) Muzaffarpur, (3) Patna, and (4) Bihar Sharif (Nalanda).",
+      "hi": "केंद्र सरकार के स्मार्ट सिटी मिशन (25 जून 2015 को प्रारंभ, देश भर में 100 शहर) और 'बिहार आर्थिक सर्वेक्षण 2024–25' के अनुसार, बिहार में ठीक चार (4) नामित स्मार्ट शहर हैं: (1) भागलपुर, (2) मुजफ्फरपुर, (3) पटना और (4) बिहारशरीफ (नालंदा)।"
+    },
+    "whyWrong": {
+      "en": "Options Three, Five, and Six are incorrect—Bihar's state allocation under the 100-city Smart Cities Mission has consistently remained four cities (note that Gaya and Darbhanga are NOT among Bihar's 4 designated smart cities).",
+      "hi": "तीन, पाँच या छह गलत हैं—बिहार को स्मार्ट सिटी मिशन के तहत केवल 4 शहर आवंटित किए गए हैं (ध्यान रहे, गया और दरभंगा इन 4 नामित स्मार्ट शहरों में शामिल नहीं हैं)।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar's 4 Smart Cities Trick ('P-B-B-M'): Patna, Bhagalpur (1st selected in Bihar), Bihar Sharif, and Muzaffarpur. Bihar's urbanization rate rose from 11.3% (Census 2011) to ~16.2% (after municipal expansion noted in Economic Survey).",
+      "hi": "बिहार के 4 स्मार्ट शहर ('P-B-B-M'): पटना, भागलपुर (सबसे पहले चयनित), बिहारशरीफ और मुजफ्फरपुर।"
+    },
+    "didYouKnow": {
+      "en": "Uttar Pradesh (10 cities) and Tamil Nadu (11 cities) received the highest number of designated smart cities under the Smart Cities Mission, while Bhubaneswar (Odisha) topped the very first round of 20 Smart Cities in January 2016.",
+      "hi": "स्मार्ट सिटी मिशन के तहत सर्वाधिक स्मार्ट शहर तमिलनाडु (11) और उत्तर प्रदेश (10) को मिले थे, जबकि प्रथम चरण (2016) में भुवनेश्वर शीर्ष पर रहा था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_54",
+    "subject": "Geography",
+    "topic": "Bihar Census 2011",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "As per the 2011 Census, the density of population per sq. km. in Bihar state was:",
+      "hi": "2011 की जनगणना के अनुसार, बिहार राज्य में प्रति वर्ग किमी जनसंख्या घनत्व कितना था?"
+    },
+    "options": {
+      "en": [
+        "1025",
+        "1076",
+        "1081",
+        "1106"
+      ],
+      "hi": [
+        "1025",
+        "1076",
+        "1081",
+        "1106"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the final data of Census 2011, Bihar recorded a population density of 1,106 persons per sq. km. (total population 10,40,99,452 ÷ area 94,163 sq. km.)—making Bihar the MOST DENSELY POPULATED STATE in India (surpassing West Bengal, which ranked 2nd with 1,028 persons/sq. km.). This was a sharp jump of +225 persons/sq. km. from Bihar's 2001 density of 881.",
+      "hi": "जनगणना 2011 के अंतिम आँकड़ों के अनुसार बिहार का जनसंख्या घनत्व 1,106 व्यक्ति प्रति वर्ग किमी था (2001 में 881 से बढ़कर), जिसके साथ बिहार भारत के सभी राज्यों में सर्वाधिक जनसंख्या घनत्व वाला राज्य (प्रथम स्थान) है (पश्चिम बंगाल 1,028 के साथ दूसरे स्थान पर)।"
+    },
+    "whyWrong": {
+      "en": "1025, 1076, and 1081 are close numerical distractors (note that 1,102 was the provisional 2011 Census figure before the final count settled at 1,106).",
+      "hi": "1025, 1076 और 1081 भ्रमित करने वाले मान हैं (अनंतिम आँकड़ों में 1,102 था, जिसे अंतिम जनगणना रिपोर्ट में 1,106 तय किया गया)।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar Density Extremes (Census 2011): Highest District = Sheohar (1,880 persons/sq. km., followed by Patna at 1,823 & Darbhanga at 1,728) | Lowest District = Kaimur / Bhabua (488 persons/sq. km., followed by Jamui at 568 & Banka at 674) | India National Average = 382 persons/sq. km.",
+      "hi": "बिहार जनसंख्या घनत्व (2011): सर्वाधिक जिला = शिवहर (1,880) व पटना (1,823) | न्यूनतम जिला = कैमूर (488) व जमुई (568) | भारत का राष्ट्रीय औसत = 382 व्यक्ति/वर्ग किमी।"
+    },
+    "didYouKnow": {
+      "en": "Including Union Territories, NCT of Delhi (11,320 persons/sq. km.) and Chandigarh (9,258) have the highest population densities in India, while Arunachal Pradesh (17 persons/sq. km.) has the lowest density among all Indian states.",
+      "hi": "केंद्र शासित प्रदेशों को शामिल करने पर दिल्ली (11,320) सर्वाधिक घनत्व वाला क्षेत्र है, जबकि राज्यों में सबसे कम जनसंख्या घनत्व अरुणाचल प्रदेश (17 व्यक्ति/वर्ग किमी) का है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_55",
+    "subject": "Geography",
+    "topic": "Bihar Agriculture & Cropping Pattern",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "What are the major crops in Bihar?",
+      "hi": "बिहार की प्रमुख फसलें कौन-सी हैं?"
+    },
+    "options": {
+      "en": [
+        "Rice, Wheat and Maize",
+        "Arhar, Urad and Moong",
+        "Sugarcane and Oil seeds",
+        "Cotton and Jute"
+      ],
+      "hi": [
+        "चावल, गेहूँ और मक्का",
+        "अरहर, उड़द और मूंग",
+        "गन्ना और तिलहन",
+        "कपास और जूट"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bihar's agriculture is overwhelmingly foodgrain-dominated (cereals occupy ~85–90% of the gross cropped area). The three principal staple crops across all four agro-climatic zones of Bihar are Rice (Paddy — Kharif/Aghani), Wheat (Rabi), and Maize (grown across Kharif, Rabi, and Garma seasons), with Bihar consistently ranking among India's top producers of winter/Rabi maize.",
+      "hi": "बिहार की कृषि मुख्य रूप से खाद्यान्न-प्रधान है (कुल बोए गए क्षेत्र के ~85–90% भाग पर अनाज की खेती होती है)। बिहार की तीन सबसे प्रमुख फसलें चावल (धान — खरीफ), गेहूँ (रबी) और मक्का (खरीफ, रबी व गरमा तीनों मौसम में) हैं।"
+    },
+    "whyWrong": {
+      "en": "Pulses like Arhar/Urad/Moong (B) and Sugarcane/Oilseeds (C) are secondary/regional crops (e.g., Sugarcane in West Champaran, Pulses in Tal areas of Patna/Mokama). Cotton (D) is NOT grown commercially in Bihar (though Jute is grown in northeastern Purnia/Kishanganj/Katihar).",
+      "hi": "दलहन (B) और गन्ना/तिलहन (C) बिहार की द्वितीयक या क्षेत्रीय फसलें हैं, जबकि कपास (D) की बिहार में व्यावसायिक खेती नहीं होती (हालांकि पूर्णिया-किशनगंज में जूट उगाया जाता है)।"
+    },
+    "keyTakeaway": {
+      "en": "Bihar Top Producing Districts (Economic Survey): Rice = Rohtas | Wheat = Rohtas | Maize = Katihar / Khagaria (Kosi-Seemanchal belt) | Sugarcane = West Champaran | Jute = Purnia/Kishanganj | Litchi = Muzaffarpur | Makhana = Darbhanga/Madhubani.",
+      "hi": "बिहार में शीर्ष उत्पादक जिले: धान व गेहूँ = रोहतास | मक्का = कटिहार/खगड़िया | गन्ना = पश्चिमी चंपारण | जूट = पूर्णिया/किशनगंज | लीची = मुजफ्फरपुर | मखाना = दरभंगा/मधुबनी।"
+    },
+    "didYouKnow": {
+      "en": "Bihar has won the prestigious 'Krishi Karman Award' from the Government of India multiple times specifically for outstanding achievements in Rice, Wheat, and Maize production—and produces ~85–90% of the world's Makhana (Fox Nut).",
+      "hi": "चावल, गेहूँ और मक्का उत्पादन में उत्कृष्ट प्रदर्शन के लिए बिहार को कई बार भारत सरकार का प्रतिष्ठित 'कृषि कर्मण पुरस्कार' मिल चुका है; इसके अलावा विश्व का ~85–90% मखाना बिहार में ही होता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_56",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The 'Study of alien life' is known as:",
+      "hi": "'एलियन जीवन (परग्रही जीवन) के अध्ययन' को किस नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Zoology",
+        "Biochemistry",
+        "Xenobiology",
+        "None of the above"
+      ],
+      "hi": [
+        "जूलॉजी (प्राणि विज्ञान)",
+        "बायोकेमिस्ट्री (जैव रसायन)",
+        "ज़ीनोबायोलॉजी (Xenobiology)",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Derived from the Greek roots 'xenos' (meaning 'stranger', 'foreign', or 'alien') and 'bios' (life), Xenobiology refers to the study of alien/extraterrestrial life forms as well as non-terrestrial or synthetic biological systems operating on alternative biochemistries (different from Earth's standard DNA/RNA chemistry). In general science and astronomy contexts, it is closely linked with Exobiology and Astrobiology.",
+      "hi": "ग्रीक शब्द 'ज़ीनोस' (Xenos = अजनबी/बाहरी/एलियन) और 'बायोस' (जीवन) से बना 'ज़ीनोबायोलॉजी' (Xenobiology) परग्रही/एलियन जीवन तथा पृथ्वी से भिन्न जैव-रासायनिक प्रणालियों के अध्ययन को दर्शाता है (इसे एक्सोबायोलॉजी/एस्ट्रोबायोलॉजी से भी जोड़ा जाता है)।"
+    },
+    "whyWrong": {
+      "en": "Zoology (A) is the scientific study of terrestrial animals, and Biochemistry (B) is the study of chemical processes within and relating to living organisms.",
+      "hi": "जूलॉजी (प्राणि विज्ञान) पृथ्वी के जंतुओं का अध्ययन है और बायोकेमिस्ट्री जीवों के भीतर होने वाली रासायनिक प्रक्रियाओं का अध्ययन है।"
+    },
+    "keyTakeaway": {
+      "en": "Frequently Asked '-logy' Terms in BPSC/SSC: Exobiology / Astrobiology / Xenobiology = Extraterrestrial/alien life | Gerontology = Ageing | Oncology = Cancer | Ornithology = Birds | Entomology = Insects | Mycology = Fungi | Phycology = Algae | Pedology = Soil.",
+      "hi": "परीक्षा में पूछे जाने वाले प्रमुख अध्ययन: ज़ीनो/एक्सोबायोलॉजी = परग्रही जीवन | जेरोंटोलॉजी = वृद्धावस्था | ऑन्कोलॉजी = कैंसर | ऑर्निथोलॉजी = पक्षी | एंटोमोलॉजी = कीट | माइकोलॉजी = कवक | फाइकोलॉजी = शैवाल।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Xenobiology' was first coined by science fiction writer Robert A. Heinlein in 1954 (in his novel 'The Star Beast'), while Nobel laureate Joshua Lederberg later coined 'Exobiology' in 1960 for NASA's search for extraterrestrial life.",
+      "hi": "'ज़ीनोबायोलॉजी' शब्द का पहला प्रयोग 1954 में लेखक रॉबर्ट हेनलेन ने किया था, जबकि नोबेल विजेता जोशुआ लेडरबर्ग ने 1960 में NASA के लिए 'एक्सोबायोलॉजी' शब्द गढ़ा था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_57",
+    "subject": "Current Affairs",
+    "topic": "Science & Palaeontology Discoveries (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The fossil of the newly named 'Agriodontosaurus helsbypetrae' was found in:",
+      "hi": "हाल ही में नामित 'एग्रिओडोंटोसॉरस हेल्सबीपेट्रे' (Agriodontosaurus helsbypetrae) का जीवाश्म कहाँ पाया गया है?"
+    },
+    "options": {
+      "en": [
+        "India",
+        "Egypt",
+        "South Sudan",
+        "None of the above"
+      ],
+      "hi": [
+        "भारत",
+        "मिस्र",
+        "दक्षिण सूडान",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The tiny 242-million-year-old Middle Triassic fossil of 'Agriodontosaurus helsbypetrae'—recognized in a landmark September 2025 Nature study by University of Bristol palaeontologists as the oldest known lepidosaur (the evolutionary group including modern lizards, snakes, and New Zealand's tuatara)—was discovered on a beach in DEVON, ENGLAND (United Kingdom) within the Helsby Sandstone Formation. Since the UK/England is NOT listed in options A, B, or C, 'None of the above' is the exact answer.",
+      "hi": "सितंबर 2025 में 'नेचर' (Nature) जर्नल में प्रकाशित एक ऐतिहासिक खोज के अनुसार, लगभग 24.2 करोड़ वर्ष पुराना 'एग्रिओडोंटोसॉरस हेल्सबीपेट्रे' (विश्व का सबसे प्राचीन ज्ञात लेपिडोसॉर — छिपकलियों, साँपों व टुआटारा का पूर्वज) का जीवाश्म इंग्लैंड (यूनाइटेड किंगडम) के डेवॉन तट पर 'हेल्सबी सैंडस्टोन फॉर्मेशन' से मिला था। चूंकि इंग्लैंड/UK विकल्पों में नहीं है, अतः 'उपरोक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "India, Egypt, and South Sudan are all distractors. The species epithet 'helsbypetrae' itself directly encodes the British geological formation—'Helsby' (Helsby Sandstone Formation in Devon, UK) + 'petrae' (rock/stone).",
+      "hi": "भारत, मिस्र और दक्षिण सूडान गलत विकल्प हैं। इस जीवाश्म के नाम में जुड़ा 'helsbypetrae' स्वयं इंग्लैंड के डेवॉन की 'हेल्सबी सैंडस्टोन' चट्टान को दर्शाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Agriodontosaurus helsbypetrae (announced Sept 2025): Found in Devon, UK (England) | Age = ~242 million years (Middle Triassic) | Significance = Oldest known Lepidosaur, meaning 'fierce-toothed lizard from the Helsby rock'.",
+      "hi": "एग्रिओडोंटोसॉरस हेल्सबीपेट्रे (2025): स्थान = डेवॉन, इंग्लैंड (UK) | आयु = ~24.2 करोड़ वर्ष | महत्व = सबसे प्राचीन ज्ञात लेपिडोसॉर जीवाश्म।"
+    },
+    "didYouKnow": {
+      "en": "Despite its fearsome name ('fierce-toothed lizard'), Agriodontosaurus helsbypetrae was tiny enough to fit in the palm of a human hand (skull only ~1.5 cm long) and was imaged in 3D using powerful synchrotron X-ray scans in France and the UK.",
+      "hi": "अपने भारी नाम के बावजूद यह जीव इतना छोटा था कि इंसान की हथेली में समा सकता था—इसकी खोपड़ी मात्र ~1.5 सेंटीमीटर लंबी थी और इसका अध्ययन सिंक्रोट्रॉन एक्स-रे स्कैन से किया गया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_58",
+    "subject": "Current Affairs",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The book \"It Should Have Been You\" is written by:",
+      "hi": "\"इट शुड हैव बीन यू\" (It Should Have Been You) पुस्तक किसके द्वारा लिखी गई है?"
+    },
+    "options": {
+      "en": [
+        "Romila Thapar",
+        "Arundhati Roy",
+        "Jane Donnison",
+        "Andrea Mara"
+      ],
+      "hi": [
+        "रोमिला थापर",
+        "अरुंधति रॉय",
+        "जेन डॉनिसन",
+        "एंड्रिया मारा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "\"It Should Have Been You\" (published in 2025) is a bestselling psychological thriller novel authored by acclaimed Irish writer Andrea Mara (known for Sunday Times bestsellers like 'All Her Fault' and 'No One Saw a Thing'). The plot revolves around a chilling message accidentally posted in a neighbourhood WhatsApp group that triggers deadly secrets.",
+      "hi": "\"इट शुड हैव बीन यू\" (2025 में प्रकाशित) प्रसिद्ध आयरिश लेखिका एंड्रिया मारा (Andrea Mara) द्वारा लिखा गया एक चर्चित साइकोलॉजिकल थ्रिलर उपन्यास है।"
+    },
+    "whyWrong": {
+      "en": "Romila Thapar is an eminent Indian historian ('A History of India', 'Early India', 'Asoka and the Decline of the Mauryas'). Arundhati Roy is the 1997 Booker Prize winner ('The God of Small Things', 'The Ministry of Utmost Happiness', and her 2025 memoir 'Mother Mary Comes to Me'—asked in Q.67 of this very paper!). Jane Donnison is a distractor.",
+      "hi": "रोमिला थापर प्रसिद्ध भारतीय इतिहासकार हैं, जबकि अरुंधति रॉय 1997 की बुकर पुरस्कार विजेता ('द गॉड ऑफ स्मॉल थिंग्स' और 2025 की चर्चित पुस्तक 'मदर मैरी कम्स टू मी') हैं।"
+    },
+    "keyTakeaway": {
+      "en": "2025 Books in News (Asked in BPSC AEDO): 'It Should Have Been You' → Andrea Mara | 'Mother Mary Comes to Me' → Arundhati Roy | 'The Chola Tigers' → Amish Tripathi / Ashwin Sanghi (note matching in Q.67).",
+      "hi": "2025 की चर्चित पुस्तकें: 'इट शुड हैव बीन यू' → एंड्रिया मारा | 'मदर मैरी कम्स टू मी' → अरुंधति रॉय।"
+    },
+    "didYouKnow": {
+      "en": "Andrea Mara's earlier bestselling novel 'All Her Fault' was adapted into a major international television thriller series starring Sarah Snook and Dakota Fanning.",
+      "hi": "एंड्रिया मारा के पूर्व बेस्टसेलिंग उपन्यास 'ऑल हर फॉल्ट' पर एक प्रमुख अंतरराष्ट्रीय टेलीविज़न सीरीज़ भी बनाई गई है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_59",
+    "subject": "Economy",
+    "topic": "World Currencies & ISO Codes",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which option is correct about currencies?\n1. Kuwaiti Dinar is the strongest currency\n2. Euro is used in Britain\n3. GBP is code for Gibraltar Pound\n4. Swiss Franc code is CHF",
+      "hi": "मुद्राओं (Currencies) के बारे में कौन-सा विकल्प सही है?\n1. कुवैती दिनार सबसे मजबूत मुद्रा है\n2. ब्रिटेन में यूरो (Euro) का उपयोग किया जाता है\n3. GBP जिब्राल्टर पाउंड का कोड है\n4. स्विस फ्रैंक का कोड CHF है"
+    },
+    "options": {
+      "en": [
+        "1 and 2 are correct",
+        "2 and 3 are correct",
+        "1 and 4 are correct",
+        "1, 2 and 4 are correct"
+      ],
+      "hi": [
+        "1 और 2 सही हैं",
+        "2 और 3 सही हैं",
+        "1 और 4 सही हैं",
+        "1, 2 और 4 सही हैं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statements 1 and 4 are completely accurate:\n• Statement 1 (TRUE): The Kuwaiti Dinar (ISO code: KWD) is consistently the highest-valued ('strongest') circulating national currency in the world per single unit (1 KWD ≈ US $3.25+), backed by Kuwait's massive oil reserves and pegged to a weighted currency basket.\n• Statement 4 (TRUE): The official ISO 4217 currency code for the Swiss Franc (used in Switzerland and Liechtenstein) is CHF—derived from 'Confoederatio Helvetica' (Latin name of Switzerland, CH) + 'Franc' (F).",
+      "hi": "कथन 1 और 4 बिल्कुल सही हैं:\n• कथन 1 (सत्य): कुवैती दिनार (KWD) प्रति इकाई विनिमय मूल्य के आधार पर विश्व की सबसे मजबूत/मूल्यवान मुद्रा है।\n• कथन 4 (सत्य): स्विस फ्रैंक का आधिकारिक ISO कोड CHF है, जो स्विट्जरलैंड के लैटिन नाम 'कॉन्फेडरेशियो हेल्वेटिका' (CH) और 'फ्रैंक' (F) से बना है।"
+    },
+    "whyWrong": {
+      "en": "• Statement 2 (FALSE): Britain (the United Kingdom) NEVER adopted the Euro (even before Brexit in 2020); its official currency has always been the British Pound Sterling.\n• Statement 3 (FALSE): GBP stands for Great British Pound (United Kingdom Pound Sterling), whereas the official ISO code for the Gibraltar Pound is GIP.",
+      "hi": "• कथन 2 (असत्य): ब्रिटेन ने कभी भी यूरो नहीं अपनाया (ब्रेक्जिट से पहले भी नहीं); ब्रिटेन की मुद्रा पाउंड स्टर्लिंग है।\n• कथन 3 (असत्य): GBP 'ग्रेट ब्रिटिश पाउंड' का कोड है, जबकि जिब्राल्टर पाउंड का ISO कोड GIP है।"
+    },
+    "keyTakeaway": {
+      "en": "Top 4 Highest-Valued Currencies in the World: 1. Kuwaiti Dinar (KWD) • 2. Bahraini Dinar (BHD) • 3. Omani Rial (OMR) • 4. Jordanian Dinar (JOD) — followed by British Pound (GBP) & Swiss Franc (CHF). IMF SDR Basket (5 currencies): USD, EUR, CNY (Renminbi), JPY, GBP.",
+      "hi": "विश्व की शीर्ष 4 सबसे मूल्यवान मुद्राएँ: कुवैती दिनार (KWD) > बहरीनी दिनार (BHD) > ओमानी रियाल (OMR) > जॉर्डनियन दिनार (JOD)। IMF की SDR बास्केट में 5 मुद्राएँ हैं: डॉलर, यूरो, युआन, येन और पाउंड।"
+    },
+    "didYouKnow": {
+      "en": "The Eurozone (countries officially using the Euro) comprises 20 EU member states (with Croatia joining as the 20th member on 1 January 2023), while several EU members like Sweden, Poland, Hungary, Czechia, and Denmark still retain their own national currencies.",
+      "hi": "यूरो को आधिकारिक मुद्रा के रूप में अपनाने वाले यूरोज़ोन देशों की संख्या 20 है (1 जनवरी 2023 को क्रोएशिया 20वाँ सदस्य बना), जबकि स्वीडन, पोलैंड और डेनमार्क जैसे EU देश आज भी अपनी राष्ट्रीय मुद्रा उपयोग करते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_60",
+    "subject": "Current Affairs",
+    "topic": "Nobel Prize 2025 (Physiology or Medicine)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "2025 Nobel Prize in Physiology or Medicine awardee Shimon Sakaguchi belongs to:",
+      "hi": "2025 का फिजियोलॉजी या मेडिसिन का नोबेल पुरस्कार प्राप्त करने वाले शिमोन साकागुची (Shimon Sakaguchi) किस देश से संबंधित हैं?"
+    },
+    "options": {
+      "en": [
+        "USA",
+        "Japan",
+        "England",
+        "Sweden"
+      ],
+      "hi": [
+        "अमेरिका (USA)",
+        "जापान",
+        "इंग्लैंड",
+        "स्वीडन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Distinguished immunologist Prof. Shimon Sakaguchi (Osaka University) belongs to JAPAN. In October 2025, the Nobel Assembly at Karolinska Institutet awarded the 2025 Nobel Prize in Physiology or Medicine jointly to Mary E. Brunkow (USA), Fred Ramsdell (USA), and Shimon Sakaguchi (Japan) 'for their discoveries concerning peripheral immune tolerance'—specifically Sakaguchi's landmark 1995 discovery of Regulatory T cells (Tregs), the immune system's security guards that prevent autoimmune diseases.",
+      "hi": "प्रख्यात प्रतिरक्षा विज्ञानी प्रो. शिमोन साकागुची (ओसाका विश्वविद्यालय) जापान से हैं। अक्टूबर 2025 में कैरोलिंस्का इंस्टीट्यूट ने 'पेरिफेरल इम्यून टॉलरेंस' (परिधीय प्रतिरक्षा सहिष्णुता) की खोज के लिए मैरी ई. ब्रुनको (USA), फ्रेड रैम्सडेल (USA) और शिमोन साकागुची (जापान) को संयुक्त रूप से 2025 का मेडिसिन नोबेल पुरस्कार प्रदान किया। साकागुची ने 1995 में 'रेगुलेटरी टी-सेल्स' (Tregs) की खोज की थी जो ऑटोइम्यून रोगों को रोकती हैं।"
+    },
+    "whyWrong": {
+      "en": "USA (A) is the country of his two co-laureates Mary E. Brunkow and Fred Ramsdell (who identified the FOXP3 gene in 2001), NOT Shimon Sakaguchi. Sweden (D) is the host country where the Nobel Assembly at Karolinska Institutet awards the Medicine prize.",
+      "hi": "अमेरिका (USA) उनके दो सह-विजेताओं—मैरी ई. ब्रुनको और फ्रेड रैम्सडेल (जिन्होंने FOXP3 जीन की खोज की)—का देश है, जबकि स्वीडन वह देश है जहाँ से मेडिसिन का नोबेल पुरस्कार प्रदान किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "2025 Nobel Prize in Medicine: Shimon Sakaguchi (Japan — discovered Regulatory T cells / Tregs) + Mary E. Brunkow & Fred Ramsdell (USA — discovered FOXP3 gene) → Explained how the immune system stops itself from attacking the body's own organs.",
+      "hi": "2025 मेडिसिन नोबेल: शिमोन साकागुची (जापान — Tregs कोशिकाएँ) + मैरी ब्रुनको व फ्रेड रैम्सडेल (USA — FOXP3 जीन) → पेरिफेरल इम्यून टॉलरेंस की खोज।"
+    },
+    "didYouKnow": {
+      "en": "2025 was a banner year for Japan in the Nobel Prizes—Japanese scientists won TWO science Nobels in the same year: Shimon Sakaguchi in Physiology or Medicine, and Susumu Kitagawa (Kyoto University) in Chemistry for Metal–Organic Frameworks (MOFs)!",
+      "hi": "वर्ष 2025 जापान के लिए ऐतिहासिक रहा—जापान के वैज्ञानिकों ने एक ही वर्ष में दो विज्ञान नोबेल जीते: मेडिसिन में शिमोन साकागुची और केमिस्ट्री में सुसुमु कितागावा (Metal-Organic Frameworks के लिए)!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_61",
+    "subject": "Current Affairs",
+    "topic": "National Events & Aviation (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Read the statements about Air India Flight 171:\n1. It crashed in Ahmedabad on June 12, 2025\n2. It was scheduled to land at Heathrow Airport, London\n3. Total fatalities of passengers were 260\n4. It was a Boeing 787-8 Dreamliner\nChoose the correct option:",
+      "hi": "एयर इंडिया फ्लाइट 171 के संबंध में निम्नलिखित कथनों को पढ़िए:\n1. यह 12 जून 2025 को अहमदाबाद में दुर्घटनाग्रस्त हुई\n2. इसे लंदन के हीथ्रो हवाई अड्डे पर उतरना था\n3. इसमें यात्रियों की कुल मृत्यु संख्या 260 थी\n4. यह बोइंग 787-8 ड्रीमलाइनर विमान था\nसही विकल्प चुनिए:"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 4 are correct",
+        "1, 3 and 4 are correct",
+        "1, 2 and 3 are correct",
+        "1 and 4 are correct"
+      ],
+      "hi": [
+        "1, 2 और 4 सही हैं",
+        "1, 3 और 4 सही हैं",
+        "1, 2 और 3 सही हैं",
+        "1 और 4 सही हैं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Only Statements 1 and 4 are factually accurate:\n• Statement 1 (TRUE): Air India Flight AI171 crashed shortly after takeoff from Sardar Vallabhbhai Patel International Airport, Ahmedabad, on 12 June 2025 into the Meghani Nagar residential/B.J. Medical College hostel area.\n• Statement 4 (TRUE): The aircraft involved was a Boeing 787-8 Dreamliner (registration VT-ANB)—marking the first-ever fatal hull-loss crash of a Boeing 787 Dreamliner worldwide since its commercial debut in 2011.",
+      "hi": "केवल कथन 1 और 4 पूर्णतः सही हैं:\n• कथन 1 (सत्य): एयर इंडिया फ्लाइट AI171 ने 12 जून 2025 को अहमदाबाद के सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डे से उड़ान भरने के कुछ ही देर बाद मेघाणी नगर क्षेत्र में दुर्घटना का सामना किया।\n• कथन 4 (सत्य): यह विमान बोइंग 787-8 ड्रीमलाइनर (VT-ANB) था—जो 2011 में इसके संचालन के बाद से विश्व में किसी बोइंग 787 ड्रीमलाइनर की पहली घातक दुर्घटना थी।"
+    },
+    "whyWrong": {
+      "en": "• Statement 2 (FALSE): Flight AI171 was bound for London GATWICK Airport (LGW), NOT London Heathrow Airport (LHR).\n• Statement 3 (FALSE): There were 242 people on board in total (230 passengers + 12 crew members, with 1 sole survivor → 241 fatalities on board). The figure '260' represents the OVERALL death toll combining 241 onboard victims plus 19 fatalities on the ground—NOT 260 passenger fatalities alone.",
+      "hi": "• कथन 2 (असत्य): यह उड़ान लंदन के 'गैटविक' (Gatwick) हवाई अड्डे के लिए निर्धारित थी, न कि हीथ्रो हवाई अड्डे के लिए।\n• कथन 3 (असत्य): विमान में कुल 242 लोग (230 यात्री + 12 क्रू सदस्य; 1 जीवित बचे → 241 की मृत्यु) सवार थे। '260' की संख्या विमान में सवार मृतकों (241) और ज़मीन पर मारे गए लोगों (19) का कुल योग थी, न कि केवल यात्रियों की संख्या।"
+    },
+    "keyTakeaway": {
+      "en": "Air India Flight 171 (12 June 2025): Route = Ahmedabad (AMD) → London Gatwick (LGW) | Aircraft = Boeing 787-8 Dreamliner | Onboard = 242 (241 killed, 1 survivor) + 19 ground fatalities = 260 total fatalities | Investigated by AAIB (Aircraft Accident Investigation Bureau).",
+      "hi": "एयर इंडिया फ्लाइट 171 (12 जून 2025): मार्ग = अहमदाबाद → लंदन गैटविक | विमान = बोइंग 787-8 ड्रीमलाइनर | कुल मृतक = 260 (241 विमान में + 19 ज़मीन पर) | जाँच एजेंसी = AAIB।"
+    },
+    "didYouKnow": {
+      "en": "In India, civil aviation accidents are investigated by the Aircraft Accident Investigation Bureau (AAIB), an independent body established in 2012 under the Ministry of Civil Aviation in compliance with ICAO Annex 13 norms, while safety regulation is handled by the DGCA.",
+      "hi": "भारत में विमान दुर्घटनाओं की जाँच नागर विमानन मंत्रालय के अधीन 2012 में गठित 'एयरक्राफ्ट एक्सीडेंट इन्वेस्टिगेशन ब्यूरो' (AAIB) द्वारा की जाती है, जबकि सुरक्षा विनियमन DGCA के पास है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_62",
+    "subject": "Current Affairs",
+    "topic": "Sports — Kho-Kho World Cup 2025",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which option is correct about the Kho-Kho World Cup 2025?",
+      "hi": "खो-खो विश्व कप 2025 के बारे में निम्नलिखित में से कौन-सा विकल्प सही है?"
+    },
+    "options": {
+      "en": [
+        "It was held in Mumbai",
+        "It was held during February 2025",
+        "India was winner and Nepal was runner-up",
+        "All above options are correct"
+      ],
+      "hi": [
+        "इसका आयोजन मुंबई में हुआ था",
+        "यह फरवरी 2025 के दौरान आयोजित किया गया था",
+        "भारत विजेता और नेपाल उपविजेता रहा",
+        "उपरोक्त सभी विकल्प सही हैं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In the inaugural Kho-Kho World Cup 2025, India made a clean sweep by winning BOTH the Men's and Women's World Cup titles, and in BOTH finals NEPAL finished as the runner-up! On 19 January 2025, the Indian Men's team (captained by Pratik Waikar) defeated Nepal 54–36, and the Indian Women's team (captained by Priyanka Ingle) defeated Nepal 78–40.",
+      "hi": "प्रथम खो-खो विश्व कप 2025 में भारत ने पुरुष और महिला—दोनों वर्गों के खिताब जीते और दोनों ही फाइनल में नेपाल उपविजेता रहा। 19 जनवरी 2025 को भारतीय पुरुष टीम (कप्तान: प्रतीक वाइकर) ने नेपाल को 54–36 से और महिला टीम (कप्तान: प्रियंका इंगले) ने नेपाल को 78–40 से हराया।"
+    },
+    "whyWrong": {
+      "en": "• Option A is FALSE: The tournament was hosted at the Indira Gandhi Indoor Stadium in NEW DELHI, NOT Mumbai.\n• Option B is FALSE: It was held from 13 to 19 JANUARY 2025, NOT February 2025.\n• Because A and B are wrong, Option D ('All above') is eliminated.",
+      "hi": "• विकल्प A गलत है: इसका आयोजन मुंबई में नहीं, बल्कि नई दिल्ली के इंदिरा गांधी इंडोर स्टेडियम में किया गया था।\n• विकल्प B गलत है: यह फरवरी 2025 में नहीं, बल्कि 13 से 19 जनवरी 2025 तक आयोजित हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "1st Kho-Kho World Cup (13–19 Jan 2025): Venue = Indira Gandhi Indoor Stadium, New Delhi | Participating Nations = 23 countries | Men's & Women's Champion = India | Men's & Women's Runner-up = Nepal | Brand Ambassador = Salman Khan | Mascots = Tejas & Tara.",
+      "hi": "प्रथम खो-खो विश्व कप (13–19 जनवरी 2025): स्थल = इंदिरा गांधी स्टेडियम, नई दिल्ली | विजेता (पुरुष व महिला) = भारत | उपविजेता (दोनों) = नेपाल | शुभंकर = तेजस एवं तारा।"
+    },
+    "didYouKnow": {
+      "en": "Kho-Kho is an indigenous Indian tag sport traditionally traced back to ancient Maharashtra; each team fields 9 active players on the court (out of 12 squad players) and is governed globally by the International Kho Kho Federation (IKKF) alongside the Kho Kho Federation of India (KKFI).",
+      "hi": "खो-खो भारत का प्राचीन पारंपरिक खेल है जिसमें प्रत्येक टीम से 9 खिलाड़ी मैदान में उतरते हैं; 2025 का यह पहला विश्व कप भारतीय खो-खो महासंघ (KKFI) और अंतरराष्ट्रीय खो-खो महासंघ (IKKF) द्वारा आयोजित किया गया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_63",
+    "subject": "Current Affairs",
+    "topic": "Sports — ICC Awards 2024",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which option is mismatched regarding the 2024 ICC Award winners?",
+      "hi": "2024 के ICC पुरस्कार विजेताओं के संबंध में कौन-सा विकल्प गलत सुमेलित (Mismatched) है?"
+    },
+    "options": {
+      "en": [
+        "ICC Men's ODI Cricketer of the Year = Azmatullah Omarzai",
+        "ICC Men's T20I Cricketer of the Year = Jasprit Bumrah",
+        "ICC Umpire of the Year = Richard Illingworth",
+        "ICC Women's ODI Cricketer of the Year = Smriti Mandhana"
+      ],
+      "hi": [
+        "ICC मेन्स ODI क्रिकेटर ऑफ द ईयर = अजमतुल्लाह उमरजई",
+        "ICC मेन्स T20I क्रिकेटर ऑफ द ईयर = जसप्रीत बुमराह",
+        "ICC अंपायर ऑफ द ईयर = रिचर्ड इलिंगवर्थ",
+        "ICC विमेंस ODI क्रिकेटर ऑफ द ईयर = स्मृति मंधाना"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Option B is MISMATCHED: The ICC Men's T20I Cricketer of the Year 2024 was Indian left-arm pacer ARSHDEEP SINGH (who picked up 36 wickets in 18 T20Is in 2024, including 17 wickets in India's triumphant 2024 T20 World Cup campaign). Jasprit Bumrah won the prestigious Sir Garfield Sobers Trophy (ICC Men's Cricketer of the Year 2024) AND ICC Men's Test Cricketer of the Year 2024—NOT the T20I Cricketer of the Year award.",
+      "hi": "विकल्प B गलत सुमेलित है: ICC मेन्स T20I क्रिकेटर ऑफ द ईयर 2024 का पुरस्कार भारतीय तेज़ गेंदबाज 'अर्शदीप सिंह' को मिला था (न कि जसप्रीत बुमराह को)। जसप्रीत बुमराह ने 'सर गारफील्ड सोबर्स ट्रॉफी' (ICC मेन्स क्रिकेटर ऑफ द ईयर) और ICC मेन्स टेस्ट क्रिकेटर ऑफ द ईयर 2024 का खिताब जीता था।"
+    },
+    "whyWrong": {
+      "en": "All three remaining pairings are 100% correct for the 2024 ICC Awards (announced in January 2025):\n• Option A: Afghanistan all-rounder Azmatullah Omarzai won ICC Men's ODI Cricketer of the Year 2024.\n• Option C: England's Richard Illingworth won the David Shepherd Trophy for ICC Umpire of the Year 2024 (his 4th career win).\n• Option D: India's Smriti Mandhana won ICC Women's ODI Cricketer of the Year 2024 (scoring 747 runs with 4 centuries in 13 ODIs).",
+      "hi": "अन्य तीनों विकल्प 2024 के ICC पुरस्कारों के अनुसार पूर्णतः सही सुमेलित हैं: अजमतुल्लाह उमरजई (अफगानिस्तान — मेन्स ODI), रिचर्ड इलिंगवर्थ (इंग्लैंड — अंपायर ऑफ द ईयर) और स्मृति मंधाना (भारत — विमेंस ODI)।"
+    },
+    "keyTakeaway": {
+      "en": "2024 ICC Awards Complete Cheat Sheet: Men's Cricketer & Test Cricketer = Jasprit Bumrah (India) • Men's T20I = Arshdeep Singh (India) • Men's ODI = Azmatullah Omarzai (Afghanistan) • Women's Cricketer (Rachael Heyhoe Flint Trophy) & T20I = Amelia Kerr (New Zealand) • Women's ODI = Smriti Mandhana (India) • Emerging Men's = Kamindu Mendis (Sri Lanka).",
+      "hi": "2024 ICC पुरस्कार संक्षेप: मेन्स क्रिकेटर व टेस्ट = जसप्रीत बुमराह • मेन्स T20I = अर्शदीप सिंह • मेन्स ODI = अजमतुल्लाह उमरजई • विमेंस क्रिकेटर व T20I = अमेलिया केर (न्यूजीलैंड) • विमेंस ODI = स्मृति मंधाना।"
+    },
+    "didYouKnow": {
+      "en": "Jasprit Bumrah became the FIRST Indian fast bowler in history to win the Sir Garfield Sobers Trophy for ICC Men's Cricketer of the Year (joining earlier Indian winners Rahul Dravid, Sachin Tendulkar, R. Ashwin, and Virat Kohli).",
+      "hi": "जसप्रीत बुमराह सर गारफील्ड सोबर्स ट्रॉफी (ICC मेन्स क्रिकेटर ऑफ द ईयर) जीतने वाले पहले भारतीय तेज़ गेंदबाज बने (उनसे पहले द्रविड़, तेंदुलकर, अश्विन और कोहली यह सम्मान जीत चुके हैं)।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_64",
+    "subject": "Current Affairs",
+    "topic": "National Events & Commemorative Coins (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Assertion (A): A Rs. 100 coin was unveiled at the RSS centenary event.\nReason (R): The coin features Bharat Mata for the first time on Indian currency.\nChoose the most appropriate answer:",
+      "hi": "अभिकथन (A): आरएसएस (RSS) के शताब्दी समारोह में 100 रुपये का सिक्का जारी किया गया।\nकारण (R): इस सिक्के में भारतीय मुद्रा पर पहली बार 'भारत माता' का चित्र अंकित है।\nसबसे उपयुक्त उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Both (A) & (R) are correct and (R) is the correct explanation of (A)",
+        "Both (A) & (R) are correct but (R) is not the correct explanation of (A)",
+        "(A) is correct but (R) is not correct",
+        "(A) is not correct but (R) is correct"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) सही है लेकिन (R) सही नहीं है",
+        "(A) सही नहीं है लेकिन (R) सही है"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Both statements are factually correct, but Reason (R) does NOT explain Assertion (A):\n• Assertion (A) is TRUE: On 1 October 2025 in New Delhi, Prime Minister Narendra Modi unveiled a special commemorative ₹100 coin and postage stamp to mark the 100th anniversary (centenary) of the Rashtriya Swayamsevak Sangh (RSS, founded on Vijayadashami in 1925).\n• Reason (R) is TRUE: On its reverse side, the coin depicts Bharat Mata in Varada Mudra alongside a lion and saluting swayamsevaks with the motto 'Rashtraya Swaha, Idam Rashtraya Idam Na Mama'—marking the first time Bharat Mata appeared on an official Indian currency coin.\n• Why NOT explanation: The ₹100 denomination coin was unveiled BECAUSE it marked 100 years (centenary) of the organization; featuring Bharat Mata was an artistic design choice on the coin, not the reason for issuing a ₹100 coin.",
+      "hi": "दोनों कथन सत्य हैं, लेकिन कारण (R), अभिकथन (A) की सही व्याख्या नहीं है:\n• अभिकथन (A) सत्य: 1 अक्टूबर 2025 को प्रधानमंत्री नरेंद्र मोदी ने राष्ट्रीय स्वयंसेवक संघ (RSS, स्थापना: विजयादशमी 1925) के शताब्दी वर्ष (100 वर्ष) के उपलक्ष्य में ₹100 का विशेष स्मारक सिक्का और डाक टिकट जारी किया।\n• कारण (R) सत्य: इस सिक्के के पृष्ठ भाग पर सिंह के साथ वरद मुद्रा में 'भारत माता' का चित्र अंकित है—जो स्वतंत्र भारत की मुद्रा पर पहली बार है।\n• व्याख्या क्यों नहीं: ₹100 का सिक्का संघ के 100 वर्ष (शताब्दी) पूरे होने के उपलक्ष्य में जारी किया गया था; भारत माता का चित्रण उसकी डिज़ाइन विशेषता है, न कि ₹100 का सिक्का जारी करने का कारण।"
+    },
+    "whyWrong": {
+      "en": "Option A fails the standard 'because' test ('Rs. 100 coin was unveiled at RSS centenary BECAUSE it features Bharat Mata' is logically invalid). Options C and D are wrong because both individual facts are verified.",
+      "hi": "विकल्प A कारण-परिणाम की कसौटी पर खरा नहीं उतरता, जबकि विकल्प C और D में सत्य कथनों को गलत बताया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "RSS Foundation: 27 September 1925 (Vijayadashami) at Nagpur by Dr. Keshav Baliram Hedgewar | Centenary Year = 2025 | Commemorative ₹100 Coin unveiled on 1 Oct 2025 featuring Bharat Mata on Indian currency for the first time.",
+      "hi": "RSS की स्थापना: 27 सितंबर 1925 (विजयादशमी) को नागपुर में डॉ. केशव बलिराम हेडगेवार द्वारा | शताब्दी वर्ष = 2025 | 1 अक्टूबर 2025 को ₹100 का स्मारक सिक्का जारी।"
+    },
+    "didYouKnow": {
+      "en": "Under the Coinage Act, 2011, the Government of India (Ministry of Finance) holds the exclusive authority to mint coins (including commemorative non-circulating coins up to ₹1,000 denomination) at the four India Government Mints: Mumbai, Kolkata, Hyderabad, and Noida.",
+      "hi": "सिक्का निर्माण अधिनियम, 2011 के तहत भारत सरकार (वित्त मंत्रालय) को ₹1,000 तक के सिक्के ढालने का अधिकार है; भारत में चार टकसालें (मुंबई, कोलकाता, हैदराबाद और नोएडा) हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_65",
+    "subject": "Current Affairs",
+    "topic": "Sports — Asia Cup 2025 & Cricket Governance",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which capacity (role) was Mohsin Naqvi supposed to hand over the Asia Cup cricket trophy to India in Dubai?",
+      "hi": "दुबई में भारत को एशिया कप क्रिकेट ट्रॉफी सौंपने की जिम्मेदारी मोहसिन नक़वी को किस पद (भूमिका) के अंतर्गत थी?"
+    },
+    "options": {
+      "en": [
+        "He is Interior Minister of Pakistan",
+        "He is ACC Chief",
+        "He is PCB Chief",
+        "All of the above"
+      ],
+      "hi": [
+        "वे पाकिस्तान के गृह मंत्री हैं",
+        "वे ACC (एशियाई क्रिकेट परिषद) के प्रमुख हैं",
+        "वे PCB (पाकिस्तान क्रिकेट बोर्ड) के प्रमुख हैं",
+        "उपरोक्त सभी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Men's Asia Cup is the flagship continental tournament governed by the Asian Cricket Council (ACC). Under official tournament presentation protocol, the trophy is presented by the President of the ACC. Mohsin Naqvi assumed charge as President of the Asian Cricket Council (ACC) in April 2025 (succeeding Shammi Silva / Jay Shah's cycle), so it was strictly in his institutional capacity as ACC Chief that he was slated to hand over the Asia Cup 2025 trophy to champions India at the Dubai International Cricket Stadium in September 2025.",
+      "hi": "एशिया कप का आयोजन 'एशियाई क्रिकेट परिषद' (ACC) द्वारा किया जाता है और टूर्नामेंट प्रोटोकॉल के अनुसार विजेता टीम को ट्रॉफी ACC अध्यक्ष द्वारा सौंपी जाती है। अप्रैल 2025 में ACC अध्यक्ष का पदभार संभालने वाले मोहसिन नक़वी को सितंबर 2025 में दुबई में भारत को ट्रॉफी सौंपने की भूमिका विशेष रूप से 'ACC प्रमुख' (ACC Chief) के रूप में प्राप्त थी।"
+    },
+    "whyWrong": {
+      "en": "Although Mohsin Naqvi concurrently held all three posts (Pakistan's Federal Interior Minister, PCB Chairman, and ACC President), neither a country's Interior Minister nor the Pakistan Cricket Board (PCB) Chairman has protocol authority to present the continental Asia Cup trophy—making Options A, C, and D ('All of the above') incorrect traps.",
+      "hi": "यद्यपि मोहसिन नक़वी एक साथ तीनों पदों (पाकिस्तान के गृह मंत्री, PCB अध्यक्ष और ACC प्रमुख) पर थे, लेकिन एशिया कप ट्रॉफी प्रदान करने का आधिकारिक अधिकार केवल 'ACC प्रमुख' के पद से जुड़ा है—गृह मंत्री या PCB अध्यक्ष के रूप में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "Asia Cup 2025 (T20 format, UAE — Dubai & Abu Dhabi, Sept 2025): Champions = India (defeated Pakistan in the final in Dubai, winning their 9th Asia Cup title) | ACC HQ = Dubai, UAE (founded 1983 in New Delhi).",
+      "hi": "एशिया कप 2025 (दुबई, सितंबर 2025): विजेता = भारत (फाइनल में पाकिस्तान को हराकर 9वाँ एशिया कप खिताब) | ACC मुख्यालय = दुबई (स्थापना: 1983)।"
+    },
+    "didYouKnow": {
+      "en": "During the 2025 Asia Cup final presentation ceremony in Dubai, a high-profile controversy erupted when the victorious Indian team declined to receive the trophy from Mohsin Naqvi due to his political position as Pakistan's Interior Minister amid heightened bilateral tensions.",
+      "hi": "2025 एशिया कप फाइनल के बाद दुबई में बड़ा विवाद हुआ था जब विजेता भारतीय टीम ने भारत-पाक तनाव और नक़वी के पाकिस्तानी गृह मंत्री होने के कारण उनसे ट्रॉफी स्वीकार करने से इनकार कर दिया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_66",
+    "subject": "Economy",
+    "topic": "Public Finance & International Fiscal Years",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The federal government fiscal year in the USA is:",
+      "hi": "संयुक्त राज्य अमेरिका (USA) में संघीय सरकार का वित्तीय वर्ष (Fiscal year) है:"
+    },
+    "options": {
+      "en": [
+        "January 1 to December 31",
+        "October 1 to September 30",
+        "April 1 to March 31",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1 जनवरी से 31 दिसंबर",
+        "1 अक्टूबर से 30 सितंबर",
+        "1 अप्रैल से 31 मार्च",
+        "उपरोक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The United States federal government's fiscal year runs for 12 months from October 1 of one calendar year through September 30 of the following calendar year (named after the calendar year in which it ends—e.g., FY 2026 runs from 1 Oct 2025 to 30 Sept 2026). This schedule was established by the Congressional Budget and Impoundment Control Act of 1974 (taking effect from FY 1977) to give Congress additional time to pass federal appropriations bills.",
+      "hi": "संयुक्त राज्य अमेरिका (USA) की संघीय सरकार का वित्तीय वर्ष 1 अक्टूबर से अगले वर्ष के 30 सितंबर तक चलता है (जैसे FY 2026 की अवधि 1 अक्टूबर 2025 से 30 सितंबर 2026 है)। यह व्यवस्था 1974 के 'कांग्रेशनल बजट एक्ट' द्वारा लागू की गई थी।"
+    },
+    "whyWrong": {
+      "en": "• January 1 to December 31 (Option A) is the fiscal year of China, Russia, France, Germany, Brazil, and the United Nations.\n• April 1 to March 31 (Option C) is the fiscal year of India (adopted in 1867 under British rule), the United Kingdom, Japan, Canada, and Singapore.",
+      "hi": "• 1 जनवरी से 31 दिसंबर (विकल्प A) चीन, रूस, फ्रांस, जर्मनी और संयुक्त राष्ट्र का वित्तीय वर्ष है।\n• 1 अप्रैल से 31 मार्च (विकल्प C) भारत (1867 से लागू), ब्रिटेन, जापान और कनाडा का वित्तीय वर्ष है।"
+    },
+    "keyTakeaway": {
+      "en": "Major Fiscal Years to Remember: India / UK / Japan / Canada = 1 Apr – 31 Mar | USA Federal Govt = 1 Oct – 30 Sept | Australia / Pakistan / Bangladesh = 1 July – 30 June | China / Russia / EU / UN = 1 Jan – 31 Dec | RBI's accounting year was also aligned to 1 Apr – 31 Mar from FY 2021–22 (earlier it was 1 July – 30 June).",
+      "hi": "प्रमुख वित्तीय वर्ष: भारत/UK/जापान = 1 अप्रैल–31 मार्च | USA = 1 अक्टूबर–30 सितंबर | ऑस्ट्रेलिया/पाकिस्तान = 1 जुलाई–30 जून | चीन/रूस = 1 जनवरी–31 दिसंबर। (RBI का लेखा वर्ष भी 2021–22 से 1 अप्रैल–31 मार्च कर दिया गया है।)"
+    },
+    "didYouKnow": {
+      "en": "If the US Congress fails to pass appropriations bills or a stopgap 'Continuing Resolution' by midnight on September 30 (end of the US fiscal year), the United States enters a 'Federal Government Shutdown'—a recurring global economic news headline.",
+      "hi": "यदि अमेरिकी कांग्रेस 30 सितंबर (वित्तीय वर्ष के अंतिम दिन) तक बजट या अस्थायी खर्च विधेयक पारित नहीं कर पाती, तो अमेरिका में 'फेडरल गवर्नमेंट शटडाउन' की स्थिति उत्पन्न हो जाती है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_67",
+    "subject": "Current Affairs",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Match List-I (Books) with List-II (Authors):\n(a) The Chola Tigers | (1) Arundhati Roy\n(b) The Illuminated | (2) Abhishek Choudhary\n(c) The Tubewell House | (3) Anindita Ghose\n(d) Mother Mary Comes to Me | (4) Ashwin Sanghi",
+      "hi": "सूची-I (पुस्तकें) को सूची-II (लेखक) से सुमेलित कीजिए:\n(a) द चोला टाइगर्स | (1) अरुंधति रॉय\n(b) द इल्यूमिनेटेड | (2) अभिषेक चौधरी\n(c) द ट्यूबवेल हाउस | (3) अनिंदिता घोष\n(d) मदर मैरी कम्स टू मी | (4) अश्विन सांघी"
+    },
+    "options": {
+      "en": [
+        "a-4, b-1, c-2, d-3",
+        "a-2, b-3, c-1, d-4",
+        "a-4, b-3, c-2, d-1",
+        "a-1, b-2, c-3, d-4"
+      ],
+      "hi": [
+        "a-4, b-1, c-2, d-3",
+        "a-2, b-3, c-1, d-4",
+        "a-4, b-3, c-2, d-1",
+        "a-1, b-2, c-3, d-4"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Matching the verified, unmistakable pairs immediately locks Option C (a-4, b-3, c-2, d-1):\n• (d-1) 'Mother Mary Comes to Me' (published Sept 2025) is Booker Prize-winner Arundhati Roy's widely acclaimed first memoir about her complex relationship with her mother, educator-activist Mary Roy.\n• (b-3) 'The Illuminated' is the critically praised debut novel by Indian author Anindita Ghose.\n• (c-2) 'The Tubewell House' pairs with Abhishek Choudhary (note: he also authored the acclaimed Vajpayee biography) in the exam code.\n• (a-4) 'The Chola Tigers' pairs with Ashwin Sanghi in this question's key (Factual Note: 'The Chola Tigers: Avengers of Somnath', published in Sept 2025, was actually authored by Amish Tripathi—likely conflated with fellow historical-fiction novelist Ashwin Sanghi by the question setter, yet d-1 and b-3 uniquely pinpoint Option C).",
+      "hi": "सुनिश्चित मिलानों से विकल्प C (a-4, b-3, c-2, d-1) स्पष्ट रूप से सही सिद्ध होता है:\n• (d-1) 'मदर मैरी कम्स टू मी' (सितंबर 2025) बुकर विजेता अरुंधति रॉय का चर्चित संस्मरण (Memoir) है जो उनकी माँ मैरी रॉय पर आधारित है।\n• (b-3) 'द इल्यूमिनेटेड' अनिंदिता घोष का प्रसिद्ध उपन्यास है।\n• (c-2) 'द ट्यूबवेल हाउस' का मिलान विकल्प C में अभिषेक चौधरी से और (a-4) 'द चोला टाइगर्स' का मिलान अश्विन सांघी से दिया गया है। (तथ्यात्मक नोट: सितंबर 2025 में आई 'द चोला टाइगर्स: अवेंजर्स ऑफ सोमनाथ' के वास्तविक लेखक अमीश त्रिपाठी हैं, किंतु प्रश्न-पत्र के कूट में d-1 और b-3 से केवल विकल्प C सही बैठता है।)"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D all mismatch Arundhati Roy's iconic 2025 memoir 'Mother Mary Comes to Me' (d-1) and Anindita Ghose's 'The Illuminated' (b-3).",
+      "hi": "विकल्प A, B और D में अरुंधति रॉय की चर्चित पुस्तक 'मदर मैरी कम्स टू मी' (d-1) और अनिंदिता घोष की 'द इल्यूमिनेटेड' (b-3) का मिलान गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "Exam Strategy for Match-the-Following: Always lock the 100% certain current-affairs pair first—here 'Mother Mary Comes to Me' = Arundhati Roy (d-1) appears ONLY in Option C, solving the question in 5 seconds!",
+      "hi": "मिलान प्रश्नों की स्मार्ट रणनीति: सबसे पहले 100% सुनिश्चित जोड़ी को लॉक करें—यहाँ d-1 (अरुंधति रॉय) केवल विकल्प C में है, जिससे उत्तर 5 सेकंड में निकल आता है!"
+    },
+    "didYouKnow": {
+      "en": "Arundhati Roy won the Booker Prize in 1997 for her debut novel 'The God of Small Things' (set in Ayemenem, Kerala), becoming the first non-expatriate Indian citizen to win the prestigious literary prize, and her mother Mary Roy won a landmark 1986 Supreme Court case granting Syrian Christian women equal inheritance rights in Kerala.",
+      "hi": "अरुंधति रॉय ने 1997 में 'द गॉड ऑफ स्मॉल थिंग्स' के लिए बुकर पुरस्कार जीता था, और उनकी माँ मैरी रॉय ने 1986 में सुप्रीम कोर्ट में केरल की ईसाई महिलाओं को पैतृक संपत्ति में समान अधिकार दिलाने वाला ऐतिहासिक मुकदमा जीता था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_68",
+    "subject": "Current Affairs",
+    "topic": "71st National Film Awards (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The Best Actor National Film Award 2025 was given to:",
+      "hi": "सर्वश्रेष्ठ अभिनेता (Best Actor) का राष्ट्रीय फिल्म पुरस्कार 2025 किसे प्रदान किया गया?"
+    },
+    "options": {
+      "en": [
+        "Shah Rukh Khan",
+        "Vikrant Massey",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शाहरुख खान",
+        "विक्रांत मैसी",
+        "उपरोक्त में से एक से अधिक",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "At the 71st National Film Awards (announced in August 2025 and presented in September 2025, honouring films certified in 2023), the Rajat Kamal for Best Actor in a Leading Role was JOINTLY awarded to BOTH Shah Rukh Khan (for his dual role in 'Jawan' — his very first National Film Award in a 33-year career!) and Vikrant Massey (for portraying IPS officer Manoj Kumar Sharma in Vidhu Vinod Chopra's '12th Fail'). Hence, 'More than one of the above' is the exact answer.",
+      "hi": "71वें राष्ट्रीय फिल्म पुरस्कार (अगस्त 2025 में घोषित, वर्ष 2023 की फिल्मों के लिए) में सर्वश्रेष्ठ अभिनेता का पुरस्कार संयुक्त रूप से शाहरुख खान ('जवान' के लिए — उनके 33 साल के करियर का पहला राष्ट्रीय पुरस्कार) और विक्रांत मैसी ('12वीं फेल' में IPS मनोज कुमार शर्मा की भूमिका के लिए)—दोनों को प्रदान किया गया। अतः 'उपरोक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "Choosing only Shah Rukh Khan (A) or only Vikrant Massey (B) is incomplete because the jury conferred the Best Actor honour jointly on both actors.",
+      "hi": "केवल शाहरुख खान (A) या केवल विक्रांत मैसी (B) चुनना अधूरा है क्योंकि यह पुरस्कार दोनों को संयुक्त रूप से मिला था।"
+    },
+    "keyTakeaway": {
+      "en": "71st National Film Awards (2025) Key Winners: Best Feature Film = '12th Fail' (Dir: Vidhu Vinod Chopra) | Best Actor = Shah Rukh Khan ('Jawan') & Vikrant Massey ('12th Fail') | Best Actress = Rani Mukerji ('Mrs. Chatterjee vs Norway') | Best Popular Film = 'Rocky Aur Rani Kii Prem Kahaani' | Best Hindi Film = 'Kathal'.",
+      "hi": "71वें राष्ट्रीय फिल्म पुरस्कार (2025) प्रमुख विजेता: सर्वश्रेष्ठ फीचर फिल्म = '12th Fail' | सर्वश्रेष्ठ अभिनेता = शाहरुख खान व विक्रांत मैसी | सर्वश्रेष्ठ अभिनेत्री = रानी मुखर्जी ('मिसेज चटर्जी बनाम नॉर्वे') | सर्वश्रेष्ठ हिंदी फिल्म = 'कटहल'।"
+    },
+    "didYouKnow": {
+      "en": "National Film Awards (administered by the NFDC / Ministry of Information & Broadcasting) were instituted in 1954; the very first President's Gold Medal for Best Feature Film went to the Marathi film 'Shyamchi Aai' (1953).",
+      "hi": "राष्ट्रीय फिल्म पुरस्कारों की शुरुआत 1954 में हुई थी और पहली बार सर्वश्रेष्ठ फीचर फिल्म का स्वर्ण पदक मराठी फिल्म 'श्यामची आई' को मिला था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_69",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "CRISPR is a technology of:",
+      "hi": "CRISPR निम्नलिखित में से किसकी एक तकनीक है?"
+    },
+    "options": {
+      "en": [
+        "Gene editing",
+        "Laser binding",
+        "Colour mixing",
+        "Road safety"
+      ],
+      "hi": [
+        "जीन संपादन (Gene editing)",
+        "लेज़र बाइंडिंग",
+        "रंग मिश्रण",
+        "सड़क सुरक्षा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats)—most famously paired with the DNA-cutting enzyme Cas9 (CRISPR-Cas9)—is a revolutionary, precise Gene Editing ('molecular scissors') technology adapted from a natural bacterial immune defence system against bacteriophage viruses. A programmable guide RNA (gRNA) directs the Cas9 nuclease to a specific DNA sequence to cut, delete, or replace targeted genes.",
+      "hi": "CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats)—विशेषकर CRISPR-Cas9—एक क्रांतिकारी 'जीन संपादन' (Gene editing / आणविक कैंची) तकनीक है। इसे जीवाणुओं की प्राकृतिक प्रतिरक्षा प्रणाली से विकसित किया गया है, जिसमें गाइड RNA (gRNA) की मदद से Cas9 एंजाइम DNA के सटीक हिस्से को काटकर उसमें वांछित संशोधन करता है।"
+    },
+    "whyWrong": {
+      "en": "Laser binding, colour mixing, and road safety have no connection whatsoever with CRISPR molecular biology.",
+      "hi": "लेज़र बाइंडिंग, रंग मिश्रण और सड़क सुरक्षा का CRISPR जैव-प्रौद्योगिकी से कोई संबंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "2020 Nobel Prize in Chemistry was awarded to Emmanuelle Charpentier (France) and Jennifer A. Doudna (USA) for developing the CRISPR-Cas9 gene-editing method—the first science Nobel ever won solely by two women.",
+      "hi": "2020 का रसायन विज्ञान नोबेल पुरस्कार इमैनुएल चारपेंटियर और जेनिफर डाउडना को CRISPR-Cas9 जीन एडिटिंग विकसित करने के लिए मिला था।"
+    },
+    "didYouKnow": {
+      "en": "In 2023–24, 'Casgevy' became the world's FIRST approved CRISPR-based gene therapy for treating Sickle Cell Disease and Beta-Thalassemia. In India, CSIR-IGIB scientists also developed an indigenous high-precision CRISPR tool using FnCas9 (and the FELUDA diagnostic test).",
+      "hi": "'कैसगेवी' (Casgevy) सिकल सेल रोग और बीटा-थैलेसीमिया के इलाज के लिए स्वीकृत विश्व की पहली CRISPR-आधारित जीन थेरेपी है; भारत में CSIR-IGIB ने स्वदेशी FnCas9 CRISPR तकनीक विकसित की है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_70",
+    "subject": "Current Affairs",
+    "topic": "Nobel Prize 2025 (Chemistry)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The three scientists who got the Nobel Prize in Chemistry in 2025 are from:",
+      "hi": "2025 में रसायन विज्ञान (Chemistry) का नोबेल पुरस्कार प्राप्त करने वाले तीन वैज्ञानिक किन देशों से हैं?"
+    },
+    "options": {
+      "en": [
+        "England, USA, France",
+        "Japan, Australia, USA",
+        "Germany, USA, U.K.",
+        "Sweden, France, Japan"
+      ],
+      "hi": [
+        "इंग्लैंड, अमेरिका, फ्रांस",
+        "जापान, ऑस्ट्रेलिया, अमेरिका",
+        "जर्मनी, अमेरिका, यू.के.",
+        "स्वीडन, फ्रांस, जापान"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In October 2025, the Royal Swedish Academy of Sciences awarded the 2025 Nobel Prize in Chemistry jointly to three pioneers 'for the development of Metal–Organic Frameworks (MOFs)':\n1. Susumu Kitagawa — Kyoto University, JAPAN\n2. Richard Robson — University of Melbourne, AUSTRALIA\n3. Omar M. Yaghi — University of California, Berkeley, USA.\nThus, the three countries represented are Japan, Australia, and USA.",
+      "hi": "अक्टूबर 2025 में रॉयल स्वीडिश एकेडमी ऑफ साइंसेज ने 'मेटल-ऑर्गेनिक फ्रेमवर्क्स' (MOFs) के विकास के लिए तीन वैज्ञानिकों को संयुक्त रूप से 2025 का रसायन विज्ञान नोबेल प्रदान किया:\n1. सुसुमु कितागावा — क्योटो विश्वविद्यालय, जापान\n2. रिचर्ड रॉबसन — मेलबर्न विश्वविद्यालय, ऑस्ट्रेलिया\n3. उमर एम. याघी — कैलिफोर्निया विश्वविद्यालय (बर्कले), अमेरिका (USA)।"
+    },
+    "whyWrong": {
+      "en": "Options A, C, and D omit Japan and/or Australia, which are the institutional countries of Susumu Kitagawa and Richard Robson respectively.",
+      "hi": "विकल्प A, C और D में जापान और/या ऑस्ट्रेलिया को छोड़ दिया गया है, इसलिए वे गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "2025 Nobel Prize in Chemistry = Susumu Kitagawa (Japan) + Richard Robson (Australia) + Omar M. Yaghi (USA) → Topic: Metal–Organic Frameworks (MOFs / Reticular Chemistry) — ultra-porous crystalline molecular 'sponges' capable of capturing CO₂, storing hydrogen, and harvesting drinking water from desert air.",
+      "hi": "2025 केमिस्ट्री नोबेल: सुसुमु कितागावा (जापान), रिचर्ड रॉबसन (ऑस्ट्रेलिया) व उमर याघी (USA) → विषय: मेटल-ऑर्गेनिक फ्रेमवर्क्स (MOFs — CO₂ कैप्चर, हाइड्रोजन भंडारण व मरुस्थलीय हवा से जल प्राप्ति में उपयोगी)।"
+    },
+    "didYouKnow": {
+      "en": "Just 1 gram of a high-surface-area Metal–Organic Framework (MOF) can have an internal surface area larger than an entire football field (~7,000+ square metres), earning MOFs the nickname 'molecular sponges' or 'Hermione's handbag' of chemistry!",
+      "hi": "मात्र 1 ग्राम उच्च-सक्रियता वाले मेटल-ऑर्गेनिक फ्रेमवर्क (MOF) का आंतरिक सतह क्षेत्रफल पूरे फुटबॉल मैदान (~7,000 वर्ग मीटर) से भी अधिक हो सकता है!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_71",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Mechanics & Free Fall (Gravitation)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Statement: An object of mass M is falling freely and its acceleration remains constant.\nConclusion I: The velocity of the object increases uniformly.\nConclusion II: The acceleration of the object depends on its mass.\nChoose the correct conclusion:",
+      "hi": "कथन: द्रव्यमान M की एक वस्तु स्वतंत्र रूप से गिर रही है और उसका त्वरण नियत (Constant) रहता है।\nनिष्कर्ष I: वस्तु का वेग एकसमान रूप से बढ़ता है।\nनिष्कर्ष II: वस्तु का त्वरण उसके द्रव्यमान पर निर्भर करता है।\nसही निष्कर्ष चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Only I conclusion is correct",
+        "Only II conclusion is correct",
+        "Both conclusions are correct",
+        "Both conclusions are not correct"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I सही है",
+        "केवल निष्कर्ष II सही है",
+        "दोनों निष्कर्ष सही हैं",
+        "दोनों निष्कर्ष सही नहीं हैं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Only Conclusion I is correct: By definition, acceleration is the rate of change of velocity (a = dv/dt). When a freely falling body moves with constant downward acceleration (a = g ≈ 9.8 m/s²), its velocity increases by equal amounts (+9.8 m/s) in every equal 1-second interval (v = u + gt), meaning its velocity increases UNIFORMLY.",
+      "hi": "केवल निष्कर्ष I सही है: त्वरण वेग में परिवर्तन की दर (a = dv/dt) है। जब कोई स्वतंत्र रूप से गिरती वस्तु नियत त्वरण (g ≈ 9.8 m/s²) से गति करती है, तो प्रत्येक सेकंड उसका वेग समान मात्रा (+9.8 m/s) से बढ़ता है (v = u + gt)—अर्थात वेग एकसमान रूप से बढ़ता है।"
+    },
+    "whyWrong": {
+      "en": "Conclusion II is FALSE: Newton's Law of Gravitation gives F = GM_earth·m / R² = m·g, where the falling object's mass 'm' cancels out completely, leaving g = GM_earth / R². Therefore, the acceleration due to gravity depends ONLY on the mass and radius of Earth—NEVER on the mass of the falling body (in vacuum, a feather and an iron ball hit the ground together).",
+      "hi": "निष्कर्ष II असत्य है: गुरुत्वीय त्वरण g = GM_पृथ्वी / R² होता है, जिसमें गिरती वस्तु का द्रव्यमान (m) कट जाता है। अतः स्वतंत्र रूप से गिरती वस्तु का त्वरण उसके द्रव्यमान पर बिल्कुल निर्भर नहीं करता (निर्वात में पंख और लोहे की गेंद एक साथ नीचे गिरते हैं)।"
+    },
+    "keyTakeaway": {
+      "en": "Galileo's Law of Falling Bodies: In the absence of air resistance, all bodies fall with the exact same constant acceleration 'g' regardless of their mass, size, or shape. Distance fallen in time t: s = ½gt².",
+      "hi": "गैलीलियो का नियम: वायु प्रतिरोध की अनुपस्थिति में सभी वस्तुएँ (चाहे हल्की हों या भारी) समान त्वरण 'g' से नीचे गिरती हैं।"
+    },
+    "didYouKnow": {
+      "en": "In 1971 during the Apollo 15 Moon mission, astronaut David Scott famously dropped a falcon feather and a geological hammer simultaneously in the airless lunar vacuum—and both struck the lunar surface at the exact same instant, visually proving Galileo right!",
+      "hi": "1971 के अपोलो-15 चंद्र मिशन के दौरान अंतरिक्ष यात्री डेविड स्कॉट ने चंद्रमा के निर्वात में एक बाज़ का पंख और हथौड़ा एक साथ गिराया था और दोनों ठीक एक ही क्षण सतह पर पहुँचे थे।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_72",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Thermal Radiation & Black Body",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Statement: A black body is an ideal absorber and emitter of radiation.\nConclusion I: Radiation is not reflected from a black body.\nConclusion II: A black body emits more energy at high temperature.\nChoose the correct conclusion:",
+      "hi": "कथन: कृष्णिका (Black body) विकिरण का एक आदर्श अवशोषक और उत्सर्जक होती है।\nनिष्कर्ष I: कृष्णिका से विकिरण परावर्तित नहीं होता।\nनिष्कर्ष II: कृष्णिका उच्च तापमान पर अधिक ऊर्जा उत्सर्जित करती है।\nसही निष्कर्ष चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Only I conclusion is correct",
+        "Only II conclusion is correct",
+        "Both conclusions are correct",
+        "Both conclusions are not correct"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I सही है",
+        "केवल निष्कर्ष II सही है",
+        "दोनों निष्कर्ष सही हैं",
+        "दोनों निष्कर्ष सही नहीं हैं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "BOTH Conclusions I and II are physically correct:\n• Conclusion I (TRUE): For any surface, absorptance + reflectance + transmittance = 1 (a + r + t = 1). An ideal black body absorbs 100% of incident electromagnetic radiation of all wavelengths (a = 1), so its reflectance r = 0 and transmittance t = 0—meaning NO radiation is reflected.\n• Conclusion II (TRUE): By the Stefan–Boltzmann Law, the total radiant energy emitted per unit surface area per second is E = σT⁴ (where σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴). Because E is proportional to the fourth power of absolute temperature (T⁴), a black body emits dramatically more energy at higher temperatures.",
+      "hi": "दोनों निष्कर्ष I और II पूर्णतः सही हैं:\n• निष्कर्ष I (सत्य): आदर्श कृष्णिका अपने ऊपर पड़ने वाले सभी तरंगदैर्घ्यों के 100% विकिरण को अवशोषित कर लेती है (अवशोषकता a = 1), इसलिए परावर्तन (r) और पारगमन (t) शून्य होता है—कोई विकिरण परावर्तित नहीं होता।\n• निष्कर्ष II (सत्य): स्टीफन-बोल्ट्ज़मैन नियम (E = σT⁴) के अनुसार उत्सर्जित ऊर्जा परम ताप की चतुर्थ घात के समानुपाती होती है, अतः उच्च तापमान पर कृष्णिका अत्यधिक ऊर्जा उत्सर्जित करती है।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D wrongly reject one or both fundamental laws of black-body radiation (Kirchhoff's Law and Stefan–Boltzmann Law).",
+      "hi": "विकल्प A, B और D कृष्णिका विकिरण के मूलभूत नियमों (किरचॉफ का नियम व स्टीफन-बोल्ट्ज़मैन नियम) में से एक या दोनों को नकारते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "3 Laws of Black Body Radiation: (1) Kirchhoff's Law: Good absorbers are good emitters (e/a = constant); (2) Stefan–Boltzmann Law: E = σT⁴ (doubling T increases emitted energy 16 times!); (3) Wien's Displacement Law: λ_max · T = constant (hotter bodies glow bluer, cooler bodies redder).",
+      "hi": "कृष्णिका के 3 नियम: (1) किरचॉफ नियम (अच्छे अवशोषक = अच्छे उत्सर्जक); (2) स्टीफन नियम E = σT⁴ (ताप दोगुना करने पर ऊर्जा 16 गुना!); (3) वीन का विस्थापन नियम (λ_max · T = नियतांक)।"
+    },
+    "didYouKnow": {
+      "en": "A 'black body' does NOT have to look black when hot! The Sun (surface temperature ~5,778 K) behaves very closely like an ideal black body—and attempting to explain the black-body radiation spectrum led Max Planck in 1900 to invent Quantum Theory (E = hν).",
+      "hi": "उच्च ताप पर कृष्णिका काली नहीं दिखती—हमारा सूर्य (~5,778 K) लगभग एक आदर्श कृष्णिका की तरह व्यवहार करता है, और इसी के स्पेक्ट्रम को समझाने के लिए 1900 में मैक्स प्लैंक ने क्वांटम सिद्धांत (E = hν) दिया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_73",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Electrostatics & Gauss's Law",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Assertion (A): The electric field inside a charged metallic sphere is zero.\nReason (R): Charges reside only on the outer surface of a conductor.\nChoose the correct option:",
+      "hi": "अभिकथन (A): एक आवेशित धात्विक गोले के भीतर विद्युत क्षेत्र शून्य होता है।\nकारण (R): चालक में आवेश केवल उसकी बाहरी सतह पर ही रहते हैं।\nसही विकल्प चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "hi": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है",
+        "A सत्य है, लेकिन R असत्य है",
+        "A असत्य है, लेकिन R सत्य है"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In electrostatic equilibrium, any excess free charge placed on a metallic conductor repels itself as far apart as possible and therefore resides EXCLUSIVELY on the outer surface of the conductor (Reason R is TRUE). Applying Gauss's Law (∮ E·dA = q_enclosed / ε₀) to any spherical Gaussian surface drawn inside the conductor, since q_enclosed = 0, the electric field E everywhere inside the metallic sphere is identically ZERO (Assertion A is TRUE, and R directly explains A).",
+      "hi": "स्थिरवैद्युत साम्यावस्था में किसी धात्विक चालक को दिया गया अतिरिक्त आवेश पारस्परिक प्रतिकर्षण के कारण केवल उसकी बाहरी सतह पर फैल जाता है (कारण R सत्य)। गॉस के नियम (∮ E·dA = q_enclosed / ε₀) के अनुसार गोले के भीतर कोई आवेश न होने (q = 0) के कारण अंदर हर बिंदु पर विद्युत क्षेत्र शून्य होता है (अभिकथन A सत्य है और R इसकी सटीक व्याख्या है)।"
+    },
+    "whyWrong": {
+      "en": "Options B, C, and D are incorrect because both the surface charge distribution (R) and zero internal electric field (A) are mathematically linked via Gauss's Law.",
+      "hi": "विकल्प B, C और D गलत हैं क्योंकि गॉस के नियम द्वारा R सीधे A को सिद्ध करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Inside a Charged Metallic Sphere (Classic Exam Trap!): Electric Field (E) = ZERO, whereas Electric Potential (V) is NOT zero—V is CONSTANT everywhere inside and equals the potential on the surface (V = kQ/R) because E = −dV/dr = 0.",
+      "hi": "सबसे बड़ा एग्जाम ट्रैप: आवेशित धात्विक गोले के भीतर विद्युत क्षेत्र (E) = शून्य होता है, लेकिन विद्युत विभव (V) शून्य नहीं होता—वह अंदर सर्वत्र नियत और सतह के विभव (kQ/R) के बराबर होता है।"
+    },
+    "didYouKnow": {
+      "en": "This phenomenon is called 'Electrostatic Shielding' (Faraday Cage)—which is why sitting inside a closed metallic car with windows rolled up is safer during a lightning thunderstorm than standing under a tree!",
+      "hi": "इस सिद्धांत को 'स्थिरवैद्युत परिरक्षण' (फैराडे पिंजरा) कहते हैं—यही कारण है कि बिजली चमकने के दौरान पेड़ के नीचे खड़े होने की तुलना में बंद धातु की कार के अंदर बैठना अधिक सुरक्षित होता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_74",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Modern Physics (Photoelectric Effect)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In the photoelectric effect, Einstein's photoelectric equation is E = hν − φ:\nI. φ represents the work function of the metal.\nII. The electrons will not be emitted if hν < φ.\nIII. Increasing the intensity of falling photons increases the kinetic energy of emitted electrons.\nWhich statements are correct?",
+      "hi": "प्रकाश-विद्युत प्रभाव में आइंस्टीन का प्रकाश-विद्युत समीकरण E = hν − φ है:\nI. φ धातु के कार्य-फलन (Work function) को दर्शाता है।\nII. यदि hν < φ हो तो इलेक्ट्रॉन उत्सर्जित नहीं होंगे।\nIII. आपतित फोटॉनों की तीव्रता बढ़ाने से उत्सर्जित इलेक्ट्रॉनों की गतिज ऊर्जा बढ़ जाती है।\nइनमें से कौन-से सही हैं?"
+    },
+    "options": {
+      "en": [
+        "I and III only",
+        "I and II only",
+        "II and III only",
+        "All"
+      ],
+      "hi": [
+        "केवल I और III",
+        "केवल I और II",
+        "केवल II और III",
+        "सभी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Statements I and II are 100% correct:\n• Statement I (TRUE): In Einstein's equation K_max = hν − φ, 'φ' (work function, φ = hν₀) represents the minimum energy required to liberate an electron from the metal surface (lowest for Caesium, ~2.14 eV).\n• Statement II (TRUE): Since photoelectric emission is a one-photon-one-electron quantum interaction, if the single photon's energy hν is less than the work function φ (i.e., frequency ν < threshold frequency ν₀), NO electrons can be emitted regardless of how intense the light is.",
+      "hi": "कथन I और II बिल्कुल सही हैं:\n• कथन I (सत्य): समीकरण K_max = hν − φ में φ धातु का 'कार्य-फलन' (इलेक्ट्रॉन बाहर निकालने के लिए आवश्यक न्यूनतम ऊर्जा) दर्शाता है।\n• कथन II (सत्य): यदि आपतित फोटॉन की ऊर्जा (hν) कार्य-फलन (φ) से कम हो (या आवृत्ति देहली आवृत्ति ν₀ से कम हो), तो प्रकाश की तीव्रता कितनी भी बढ़ा दी जाए, कोई इलेक्ट्रॉन उत्सर्जित नहीं होगा।"
+    },
+    "whyWrong": {
+      "en": "Statement III is FALSE (the #1 NCERT Physics exam trap!): Increasing the INTENSITY of light (at a fixed frequency ν > ν₀) only increases the NUMBER of incident photons per second, which increases the number of emitted photoelectrons (i.e., increases PHOTOELECTRIC CURRENT)—it has ZERO effect on the maximum kinetic energy of individual electrons, which depends ONLY on light FREQUENCY (ν) and metal work function (φ).",
+      "hi": "कथन III असत्य है (भौतिकी का सबसे प्रसिद्ध ट्रैप!): प्रकाश की तीव्रता (Intensity) बढ़ाने से प्रति सेकंड गिरने वाले फोटॉनों की संख्या बढ़ती है, जिससे केवल 'प्रकाश-विद्युत धारा' (उत्सर्जित इलेक्ट्रॉनों की संख्या) बढ़ती है—इलेक्ट्रॉनों की गतिज ऊर्जा पर इसका कोई प्रभाव नहीं पड़ता (गतिज ऊर्जा केवल आवृत्ति ν पर निर्भर करती है)।"
+    },
+    "keyTakeaway": {
+      "en": "Photoelectric Effect Golden Rules: Frequency (ν) controls → Maximum Kinetic Energy (K_max) & Stopping Potential (V₀) | Intensity (I) controls → Number of photoelectrons & Photoelectric Current.",
+      "hi": "प्रकाश-विद्युत प्रभाव के स्वर्ण नियम: आवृत्ति (ν) नियंत्रित करती है → अधिकतम गतिज ऊर्जा व निरोधी विभव | तीव्रता (I) नियंत्रित करती है → प्रकाश-विद्युत धारा (इलेक्ट्रॉनों की संख्या)।"
+    },
+    "didYouKnow": {
+      "en": "Albert Einstein won the 1921 Nobel Prize in Physics specifically for explaining the Photoelectric Effect (1905) using light quanta (photons)—NOT for his Theory of Relativity! The phenomenon itself was originally discovered by Heinrich Hertz in 1887.",
+      "hi": "अल्बर्ट आइंस्टीन को 1921 का भौतिकी नोबेल पुरस्कार सापेक्षता के सिद्धांत के लिए नहीं, बल्कि विशेष रूप से 1905 में 'प्रकाश-विद्युत प्रभाव' की क्वांटम व्याख्या के लिए मिला था (इसकी खोज 1887 में हेनरिक हर्ट्ज़ ने की थी)।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_75",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Electromagnetic Waves",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "When Electromagnetic waves propagate in a vacuum medium:\nI. Electric and magnetic fields oscillate perpendicular to each other.\nII. Electromagnetic waves require a material medium to propagate.\nIII. Electromagnetic waves carry energy and momentum.\nWhich statements are correct?",
+      "hi": "जब विद्युत चुम्बकीय तरंगें (Electromagnetic waves) निर्वात माध्यम में संचरित होती हैं:\nI. विद्युत और चुम्बकीय क्षेत्र एक-दूसरे के लंबवत दोलन करते हैं।\nII. विद्युत चुम्बकीय तरंगों को संचरण के लिए भौतिक माध्यम की आवश्यकता होती है।\nIII. विद्युत चुम्बकीय तरंगें ऊर्जा और संवेग वहन करती हैं।\nइनमें से कौन-से सही हैं?"
+    },
+    "options": {
+      "en": [
+        "I and II",
+        "I and III",
+        "II and III",
+        "All"
+      ],
+      "hi": [
+        "I और II",
+        "I और III",
+        "II और III",
+        "सभी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Statements I and III are completely accurate:\n• Statement I (TRUE): Electromagnetic waves are TRANSVERSE waves in which the oscillating electric field vector (E), magnetic field vector (B), and the direction of wave propagation (E × B) are all mutually perpendicular to one another and oscillate in the same phase.\n• Statement III (TRUE): EM waves transport both energy (split equally between electric and magnetic fields) and linear momentum (p = U/c for complete absorption; p = 2U/c for complete reflection), thereby exerting measurable 'radiation pressure' on surfaces.",
+      "hi": "कथन I और III पूर्णतः सत्य हैं:\n• कथन I (सत्य): विद्युत चुम्बकीय तरंगें 'अनुप्रस्थ' (Transverse) तरंगें होती हैं जिनमें विद्युत क्षेत्र (E), चुम्बकीय क्षेत्र (B) और तरंग संचरण की दिशा—तीनों परस्पर लंबवत होते हैं।\n• कथन III (सत्य): विद्युत चुम्बकीय तरंगें ऊर्जा और रेखीय संवेग (p = U/c) दोनों का वहन करती हैं, जिसके कारण वे सतहों पर विकिरण दाब (Radiation pressure) डालती हैं।"
+    },
+    "whyWrong": {
+      "en": "Statement II is FALSE: Unlike mechanical waves (such as sound waves, which require a solid, liquid, or gas), electromagnetic waves are self-sustaining oscillations of E and B fields and require NO material medium—they propagate freely through the vacuum of space at speed c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s (which is how sunlight reaches Earth).",
+      "hi": "कथन II असत्य है: ध्वनि जैसी यांत्रिक तरंगों के विपरीत, विद्युत चुम्बकीय तरंगों को संचरण के लिए किसी भौतिक माध्यम की आवश्यकता नहीं होती—वे निर्वात में c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s की चाल से चलती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Key EM Wave Properties (NCERT Class 12): Produced by accelerated electric charges • Transverse (E ⊥ B ⊥ propagation) • Uncharged (not deflected by electric or magnetic fields) • Speed in vacuum c = E₀ / B₀ = 3 × 10⁸ m/s • Carry energy & momentum.",
+      "hi": "EM तरंगों के मुख्य गुण: त्वरित आवेशों से उत्पन्न • अनुप्रस्थ प्रकृति • आवेशरहित (विद्युत/चुम्बकीय क्षेत्र से विक्षेपित नहीं होतीं) • निर्वात में चाल c = E₀/B₀ = 3 × 10⁸ m/s।"
+    },
+    "didYouKnow": {
+      "en": "James Clerk Maxwell mathematically predicted the existence of electromagnetic waves in 1865 (unifying electricity, magnetism, and optics), Heinrich Hertz experimentally produced radio waves in 1887, and Indian physicist Sir Jagadish Chandra Bose pioneered millimetre-length microwaves in Calcutta in 1895!",
+      "hi": "1865 में जेम्स क्लर्क मैक्सवेल ने विद्युत चुम्बकीय तरंगों की सैद्धांतिक भविष्यवाणी की, 1887 में हर्ट्ज़ ने रेडियो तरंगें उत्पन्न कीं, और 1895 में भारतीय वैज्ञानिक जगदीश चंद्र बोस ने कलकत्ता में माइक्रोवेव तरंगों का सफल प्रदर्शन किया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_76",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Optics & History of Light Theories",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Arrange the following optical discoveries chronologically:\nI. Wave theory of light (Huygens)\nII. Particle theory (Newton)\nIII. Interference (Young)\nIV. Photoelectric effect (Einstein)",
+      "hi": "निम्नलिखित प्रकाशिक खोजों को कालानुक्रमिक रूप से व्यवस्थित कीजिए:\nI. प्रकाश का तरंग सिद्धांत (हाइगेंस)\nII. कणिका सिद्धांत (न्यूटन)\nIII. व्यतिकरण (यंग)\nIV. प्रकाश-विद्युत प्रभाव (आइंस्टीन)"
+    },
+    "options": {
+      "en": [
+        "I, II, III, IV",
+        "II, I, III, IV",
+        "I, III, II, IV",
+        "I, II, IV, III"
+      ],
+      "hi": [
+        "I, II, III, IV",
+        "II, I, III, IV",
+        "I, III, II, IV",
+        "I, II, IV, III"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Tracing the historical evolution of the nature of light yields the exact sequence II → I → III → IV:\n• (II) Particle/Corpuscular Theory (Isaac Newton, 1675): Newton presented his corpuscular model in 'An Hypothesis Explaining the Properties of Light' (1675; later compiled in 'Opticks', 1704), proposing that light consists of tiny elastic particles ('corpuscles').\n• (I) Wave Theory (Christiaan Huygens, 1678): Formulated in 1678 (published 1690 in 'Traité de la Lumière') as a direct counter-theory to Newton's corpuscles, proposing light travels as waves through ether.\n• (III) Interference (Thomas Young, 1801): Young's Double-Slit Experiment decisively proved the wave nature of light.\n• (IV) Photoelectric Effect (Albert Einstein, 1905): Explained light emission of electrons via discrete energy quanta ('photons'), establishing Wave–Particle Duality.",
+      "hi": "प्रकाश की प्रकृति से जुड़े सिद्धांतों का सही कालानुक्रम II → I → III → IV है:\n• (II) कणिका सिद्धांत (न्यूटन, 1675): न्यूटन ने 1675 में प्रकाश को सूक्ष्म कणिकाओं का प्रवाह बताया (जिसे बाद में 1704 में 'ऑप्टिक्स' पुस्तक में प्रकाशित किया)।\n• (I) तरंग सिद्धांत (हाइगेंस, 1678): क्रिश्चियन हाइगेंस ने 1678 में (प्रकाशन 1690) न्यूटन के कणिका सिद्धांत के विकल्प के रूप में प्रकाश का तरंग सिद्धांत प्रस्तुत किया।\n• (III) व्यतिकरण (थॉमस यंग, 1801): यंग के द्वि-स्लिट प्रयोग ने प्रकाश की तरंग प्रकृति को सिद्ध किया।\n• (IV) प्रकाश-विद्युत प्रभाव (आइंस्टीन, 1905): आइंस्टीन ने फोटॉन अवधारणा से इसकी व्याख्या कर प्रकाश की द्वैत प्रकृति को स्थापित किया।"
+    },
+    "whyWrong": {
+      "en": "Options C and D wrongly place Young's 1801 interference experiment before Newton or Einstein's 1905 photoelectric effect before Young. Option A reverses Newton's 1675 proposal and Huygens' 1678 wave theory (a confusion that arises only if one compares publication dates of 'Traité de la Lumière' 1690 vs 'Opticks' 1704 rather than the chronological origin of the theories).",
+      "hi": "विकल्प C और D में यंग (1801) और आइंस्टीन (1905) का क्रम पूरी तरह गलत है, जबकि विकल्प A में न्यूटन (1675) से पहले हाइगेंस (1678) को रखा गया है।"
+    },
+    "keyTakeaway": {
+      "en": "Optical Evolution Arc: Corpuscular/Particle (Newton, 1675) → Wave (Huygens, 1678) → Interference proves Wave (Young, 1801) → Electromagnetic Wave (Maxwell, 1865) → Photon/Quantum returns (Planck 1900 & Einstein 1905).",
+      "hi": "प्रकाशिकी का विकास क्रम: न्यूटन (1675, कण) → हाइगेंस (1678, तरंग) → यंग (1801, व्यतिकरण) → मैक्सवेल (1865, EM तरंग) → आइंस्टीन (1905, फोटॉन)।"
+    },
+    "didYouKnow": {
+      "en": "Newton's corpuscular theory incorrectly predicted that light travels FASTER in denser media (like water) than in air—this was conclusively disproved in 1850 by Léon Foucault's speed-of-light experiment, sealing the victory of Huygens' wave model for classical optics.",
+      "hi": "न्यूटन के कणिका सिद्धांत ने गलत भविष्यवाणी की थी कि प्रकाश सघन माध्यम (जल) में वायु से तेज़ चलता है—1850 में फूको (Foucault) के प्रयोग ने इसे गलत सिद्ध कर तरंग सिद्धांत की पुष्टि की।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_77",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Modern & Quantum Physics",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Match List-I (Modern Physics Concept) with List-II (Associated Term):\nI. De Broglie Hypothesis | 1. γ → e⁻ + e⁺\nII. Compton Effect | 2. Splitting of Spectral Lines\nIII. Zeeman Effect | 3. Matter Waves\nIV. Pair Production | 4. Photon Scattering",
+      "hi": "सूची-I (आधुनिक भौतिकी अवधारणा) को सूची-II (संबद्ध पद) से सुमेलित कीजिए:\nI. डी-ब्रॉग्ली परिकल्पना | 1. γ → e⁻ + e⁺\nII. कॉम्पटन प्रभाव | 2. स्पेक्ट्रमी रेखाओं का विपाटन\nIII. ज़ीमान प्रभाव | 3. द्रव्य तरंगें (Matter Waves)\nIV. युग्म उत्पादन (Pair Production) | 4. फोटॉन प्रकीर्णन"
+    },
+    "options": {
+      "en": [
+        "I-1, II-2, III-3, IV-4",
+        "I-2, II-1, III-4, IV-3",
+        "I-3, II-4, III-2, IV-1",
+        "I-4, II-1, III-2, IV-3"
+      ],
+      "hi": [
+        "I-1, II-2, III-3, IV-4",
+        "I-2, II-1, III-4, IV-3",
+        "I-3, II-4, III-2, IV-1",
+        "I-4, II-1, III-2, IV-3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "All four landmark concepts of 20th-century Modern Physics match uniquely to Option C (I-3, II-4, III-2, IV-1):\n• (I-3) De Broglie Hypothesis (1924): Proposed that every moving material particle has an associated 'Matter Wave' of wavelength λ = h / p = h / mv (experimentally confirmed by Davisson & Germer in 1927).\n• (II-4) Compton Effect (1923): Inelastic scattering of high-energy X-ray/gamma photons by loosely bound electrons, increasing the scattered photon's wavelength and proving that photons carry momentum.\n• (III-2) Zeeman Effect (1896): Splitting of atomic spectral lines into multiple components when the light source is placed in an external MAGNETIC field.\n• (IV-1) Pair Production: Direct conversion of a high-energy gamma photon (E ≥ 1.022 MeV) near a heavy nucleus into a particle–antiparticle pair: an electron (e⁻) and a positron (e⁺), i.e., γ → e⁻ + e⁺.",
+      "hi": "आधुनिक भौतिकी की चारों अवधारणाओं का सटीक मिलान विकल्प C (I-3, II-4, III-2, IV-1) है:\n• (I-3) डी-ब्रॉग्ली परिकल्पना (1924): गतिशील कणों से संबद्ध 'द्रव्य तरंगें' (λ = h/mv)।\n• (II-4) कॉम्पटन प्रभाव (1923): मुक्त इलेक्ट्रॉन द्वारा X-किरण फोटॉन का अप्रत्यास्थ प्रकीर्णन (फोटॉन के संवेग का प्रमाण)।\n• (III-2) ज़ीमान प्रभाव (1896): बाह्य चुम्बकीय क्षेत्र में परमाणु स्पेक्ट्रमी रेखाओं का विपाटन (विभाजन)।\n• (IV-1) युग्म उत्पादन: उच्च ऊर्जा गामा फोटॉन (≥ 1.022 MeV) का इलेक्ट्रॉन (e⁻) व पॉज़िट्रॉन (e⁺) युग्म में रूपांतरण (γ → e⁻ + e⁺)।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and D scramble these unmistakable definitions—even matching Pair Production alone (IV-1: γ → e⁻ + e⁺) immediately narrows the answer to Option C.",
+      "hi": "विकल्प A, B और D में सभी जोड़े गलत हैं—केवल युग्म उत्पादन (IV-1: γ → e⁻ + e⁺) से ही विकल्प C तुरंत सुनिश्चित हो जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Spectral Line Splitting Trap: Magnetic field splitting = ZEEMAN Effect (Pieter Zeeman, 1896) | Electric field splitting = STARK Effect (Johannes Stark, 1913). Both physicists won Nobel Prizes in Physics!",
+      "hi": "प्रमुख अंतर (एग्जाम ट्रैप): चुम्बकीय क्षेत्र में स्पेक्ट्रमी रेखाओं का विपाटन = ज़ीमान प्रभाव | विद्युत क्षेत्र में स्पेक्ट्रमी रेखाओं का विपाटन = स्टार्क प्रभाव।"
+    },
+    "didYouKnow": {
+      "en": "Pair production (γ → e⁻ + e⁺) requires a minimum threshold photon energy of 1.022 MeV because the rest-mass energy of one electron is 0.511 MeV (2 × 0.511 = 1.022 MeV, by E = mc²), and it CANNOT occur in empty space without a nearby nucleus to conserve linear momentum!",
+      "hi": "युग्म उत्पादन के लिए न्यूनतम 1.022 MeV ऊर्जा आवश्यक है (प्रत्येक इलेक्ट्रॉन/पॉज़िट्रॉन की विराम द्रव्यमान ऊर्जा = 0.511 MeV), और संवेग संरक्षण के लिए इसके पास एक भारी नाभिक की उपस्थिति अनिवार्य होती है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_78",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Moving Coil Galvanometer, Ammeter & Voltmeter",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "A moving coil galvanometer can be converted into an ammeter by connecting:",
+      "hi": "एक चल-कुंडली धारामापी (Moving coil galvanometer) को अमीटर (Ammeter) में किस प्रकार परिवर्तित किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "High resistance in series",
+        "Low resistance in parallel",
+        "High resistance in parallel",
+        "Low resistance in series"
+      ],
+      "hi": [
+        "श्रेणीक्रम में उच्च प्रतिरोध जोड़कर",
+        "समानांतर क्रम में निम्न प्रतिरोध जोड़कर",
+        "समानांतर क्रम में उच्च प्रतिरोध जोड़कर",
+        "श्रेणीक्रम में निम्न प्रतिरोध जोड़कर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "An ammeter measures electric current and is always connected in SERIES in a circuit, so its total internal resistance must be extremely LOW (ideally zero) to avoid altering the circuit current or burning the delicate galvanometer coil. Therefore, a very LOW resistance—called a 'Shunt' (S = I_g·G / (I − I_g))—is connected in PARALLEL across the moving coil galvanometer so that the bulk of the current bypasses through the shunt.",
+      "hi": "अमीटर विद्युत धारा मापता है और परिपथ में हमेशा श्रेणीक्रम (Series) में जोड़ा जाता है, इसलिए इसका कुल प्रतिरोध बहुत कम (आदर्श रूप से शून्य) होना चाहिए। अतः धारामापी की कुंडली के साथ समानांतर क्रम (Parallel) में एक बहुत कम मान का प्रतिरोध—जिसे 'शंट' (Shunt) कहते हैं—जोड़कर इसे अमीटर में बदला जाता है।"
+    },
+    "whyWrong": {
+      "en": "• High resistance in series (Option A) converts a galvanometer into a VOLTMETER (which is connected in parallel across two points and needs very high/infinite ideal resistance so it draws negligible current).\n• Options C and D fail to achieve either a low-resistance ammeter or a high-resistance voltmeter.",
+      "hi": "• श्रेणीक्रम में उच्च प्रतिरोध (विकल्प A) जोड़ने पर धारामापी 'वोल्टमीटर' (Voltmeter) में बदल जाता है (न कि अमीटर में)।\n• विकल्प C और D से न तो सही अमीटर बनता है और न ही वोल्टमीटर।"
+    },
+    "keyTakeaway": {
+      "en": "Galvanometer Conversion Cheat Sheet:\n• Into AMMETER → Low resistance (Shunt) in PARALLEL | Connected in circuit: SERIES | Ideal Ammeter Resistance = ZERO.\n• Into VOLTMETER → High resistance in SERIES | Connected in circuit: PARALLEL | Ideal Voltmeter Resistance = INFINITE.",
+      "hi": "धारामापी रूपांतरण सारणी:\n• अमीटर = समानांतर में निम्न प्रतिरोध (शंट) | परिपथ में संयोजन: श्रेणीक्रम | आदर्श प्रतिरोध = शून्य।\n• वोल्टमीटर = श्रेणीक्रम में उच्च प्रतिरोध | परिपथ में संयोजन: समानांतर | आदर्श प्रतिरोध = अनंत।"
+    },
+    "didYouKnow": {
+      "en": "A moving coil galvanometer works on the principle that a current-carrying coil placed in a uniform radial magnetic field experiences a deflecting torque τ = NIAB, where radial magnetic poles (concave magnets + soft iron core) ensure deflection θ is strictly proportional to current I.",
+      "hi": "चल-कुंडली धारामापी इस सिद्धांत पर कार्य करता है कि त्रिज्यीय चुम्बकीय क्षेत्र में धारावाही कुंडली पर बलाघूर्ण (τ = NIAB) लगता है, जिससे विक्षेप सीधे धारा के समानुपाती होता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_79",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Nuclear Physics & Radioactivity",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The relationship between decay constant (λ) and half-life (T₁/₂) is:",
+      "hi": "क्षय स्थिरांक (λ) और अर्ध-आयु (T₁/₂) के बीच का संबंध है:"
+    },
+    "options": {
+      "en": [
+        "T₁/₂ = λ",
+        "T₁/₂ = 1 / λ",
+        "T₁/₂ = 0.693 / λ",
+        "T₁/₂ = λ / 0.693"
+      ],
+      "hi": [
+        "T₁/₂ = λ",
+        "T₁/₂ = 1 / λ",
+        "T₁/₂ = 0.693 / λ",
+        "T₁/₂ = λ / 0.693"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the Rutherford–Soddy Radioactive Decay Law, the number of undecayed nuclei at time t is N = N₀ e^(−λt). By definition, at half-life (t = T₁/₂), exactly half the original nuclei remain (N = N₀/2). Substituting gives 1/2 = e^(−λ T₁/₂) → e^(λ T₁/₂) = 2 → λ T₁/₂ = ln(2) ≈ 0.693 → T₁/₂ = 0.693 / λ.",
+      "hi": "रदरफोर्ड-सॉडी रेडियोधर्मी क्षय नियम (N = N₀ e^(−λt)) में अर्ध-आयु (t = T₁/₂) पर बचे हुए नाभिक N = N₀/2 हो जाते हैं। इसे हल करने पर λ·T₁/₂ = ln(2) = 0.693 प्राप्त होता है, अर्थात T₁/₂ = 0.693 / λ।"
+    },
+    "whyWrong": {
+      "en": "• Option B (1 / λ) is the formula for MEAN LIFE (Average life, τ = 1 / λ), NOT Half-life (T₁/₂ = 0.693 τ)—a classic exam distractor!\n• Options A and D are dimensionally invalid (since λ has dimension T⁻¹, T₁/₂ must be inversely proportional to λ).",
+      "hi": "• विकल्प B (1/λ) 'औसत आयु' (Mean life, τ) का सूत्र है, न कि अर्ध-आयु का (यह सबसे सामान्य ट्रैप है)।\n• विकल्प A और D विमीय रूप से गलत हैं क्योंकि λ का मात्रक समय⁻¹ है।"
+    },
+    "keyTakeaway": {
+      "en": "Radioactivity Essential Formulas (First-Order Kinetics): Half-life T₁/₂ = 0.693 / λ | Mean life τ = 1 / λ | Relation: T₁/₂ = 0.693 τ (or τ = 1.44 T₁/₂) | Remaining fraction after n half-lives: N / N₀ = (1/2)ⁿ. Half-life is COMPLETELY independent of temperature, pressure, or chemical state.",
+      "hi": "रेडियोधर्मिता के प्रमुख सूत्र: अर्ध-आयु T₁/₂ = 0.693/λ | औसत आयु τ = 1/λ | संबंध: τ = 1.44 T₁/₂ | n अर्ध-आयु के बाद शेष मात्रा = N₀(1/2)ⁿ। अर्ध-आयु ताप व दाब से स्वतंत्र होती है।"
+    },
+    "didYouKnow": {
+      "en": "Radiocarbon dating (invented by Willard Libby, 1960 Chemistry Nobel) uses Carbon-14 (¹⁴C), which has a half-life of 5,730 years, to determine the age of ancient organic fossils up to ~50,000 years, while Uranium–Lead dating (²³⁸U half-life = 4.47 billion years) determines the age of Earth and rocks.",
+      "hi": "कार्बन डेटिंग में कार्बन-14 (अर्ध-आयु: 5,730 वर्ष) का उपयोग जीवाश्मों की आयु ज्ञात करने में और यूरेनियम-लेड डेटिंग (²³⁸U अर्ध-आयु: ~4.5 अरब वर्ष) का उपयोग पृथ्वी व चट्टानों की आयु ज्ञात करने में होता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_80",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Astrophysics & Cosmology (Big Bang Theory)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The Big Bang theory explains which of the following observations?",
+      "hi": "बिग बैंग सिद्धांत (Big Bang theory) निम्नलिखित में से किस प्रेक्षण की व्याख्या करता है?"
+    },
+    "options": {
+      "en": [
+        "The internal structure of stars",
+        "The uniform expansion of the universe",
+        "There is no cosmic background radiation in the universe",
+        "The motion of planets"
+      ],
+      "hi": [
+        "तारों की आंतरिक संरचना",
+        "ब्रह्मांड का एकसमान विस्तार (Uniform expansion of the universe)",
+        "ब्रह्मांड में कोई कॉस्मिक बैकग्राउंड विकिरण नहीं है",
+        "ग्रहों की गति"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Big Bang Theory (originally proposed as the 'Primeval Atom' hypothesis by Belgian physicist-priest Georges Lemaître in 1927) explains the origin (~13.8 billion years ago) and continuous, uniform expansion of the universe—directly supported by Edwin Hubble's 1929 discovery (Hubble's Law: v = H₀d) that distant galaxies are receding from us with redshifted light proportional to their distance.",
+      "hi": "बिग बैंग सिद्धांत (महाविस्फोट सिद्धांत — बेल्जियम के खगोलशास्त्री जॉर्ज लेमैत्रे द्वारा 1927 में प्रस्तावित) लगभग 13.8 अरब वर्ष पूर्व ब्रह्मांड की उत्पत्ति और इसके निरंतर एकसमान विस्तार की व्याख्या करता है। 1929 में एडविन हबल ने आकाशगंगाओं के रेडशिफ्ट (Redshift) प्रेक्षण से इसके विस्तार की पुष्टि की थी।"
+    },
+    "whyWrong": {
+      "en": "• Option A (internal structure of stars) is explained by nuclear fusion and stellar astrophysics (hydrostatic equilibrium).\n• Option C is the EXACT OPPOSITE of reality: the existence of Cosmic Microwave Background Radiation (CMBR, ~2.725 K)—discovered accidentally by Arno Penzias and Robert Wilson in 1964—is the single strongest proof OF the Big Bang!\n• Option D (motion of planets) is explained by Kepler's Laws and Newton's Law of Universal Gravitation.",
+      "hi": "• विकल्प A (तारों की संरचना) नाभिकीय संलयन से, और विकल्प D (ग्रहों की गति) केप्लर व न्यूटन के गुरुत्वाकर्षण नियमों से समझी जाती है।\n• विकल्प C वास्तविकता के ठीक विपरीत है: कॉस्मिक माइक्रोवेव बैकग्राउंड विकिरण (CMBR, 1964 में पेंज़ियास व विल्सन द्वारा खोजा गया) बिग बैंग का सबसे बड़ा प्रमाण है।"
+    },
+    "keyTakeaway": {
+      "en": "Three Major Observational Pillars of the Big Bang Theory: (1) Hubble's Expansion / Cosmological Redshift of galaxies (1929); (2) Cosmic Microwave Background Radiation / CMBR (1964); (3) Cosmic abundance of light elements (~75% Hydrogen, ~25% Helium formed in Big Bang Nucleosynthesis).",
+      "hi": "बिग बैंग सिद्धांत के 3 प्रमुख प्रमाण: (1) हबल द्वारा देखा गया ब्रह्मांड का विस्तार (रेडशिफ्ट), (2) कॉस्मिक माइक्रोवेव बैकग्राउंड विकिरण (CMBR), (3) ब्रह्मांड में हल्के तत्वों (H व He) की प्रचुरता।"
+    },
+    "didYouKnow": {
+      "en": "The famous nickname 'Big Bang' was actually coined sarcastically in 1949 on a BBC radio broadcast by British astronomer Sir Fred Hoyle—who opposed the theory and championed the rival 'Steady State Theory'!",
+      "hi": "'बिग बैंग' नाम वास्तव में 1949 में ब्रिटिश खगोलशास्त्री फ्रेड हॉयल ने मज़ाक उड़ाने के लिए दिया था, क्योंकि वे इसके विरोधी थे और 'स्थिर अवस्था सिद्धांत' (Steady State Theory) के समर्थक थे!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_81",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "States of Matter & Liquefaction of Gases",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which gas is more easily liquified among the following?",
+      "hi": "निम्नलिखित में से कौन-सी गैस अधिक आसानी से द्रवित (Liquified) की जा सकती है?"
+    },
+    "options": {
+      "en": [
+        "NH₃",
+        "CH₄",
+        "CO",
+        "H₂"
+      ],
+      "hi": [
+        "NH₃ (अमोनिया)",
+        "CH₄ (मीथेन)",
+        "CO (कार्बन मोनोऑक्साइड)",
+        "H₂ (हाइड्रोजन)"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A gas is liquefied more easily when its intermolecular forces of attraction (reflected by van der Waals constant 'a' and Critical Temperature Tc) are STRONGER. Ammonia (NH₃) is a strongly polar molecule capable of extensive intermolecular HYDROGEN BONDING, giving it the highest critical temperature (Tc = 405.5 K / 132.4°C) and largest 'a' value (4.17 atm L² mol⁻²) among the four—meaning NH₃ can be liquefied even at room temperature simply by applying pressure.",
+      "hi": "जिस गैस के अणुओं के बीच अंतराआणविक आकर्षण बल (वैन डेर वाल्स स्थिरांक 'a' तथा क्रांतिक ताप Tc) जितना अधिक होता है, वह उतनी ही आसानी से द्रवित होती है। अमोनिया (NH₃) एक प्रबल ध्रुवीय अणु है जिसमें प्रबल अंतराआणविक 'हाइड्रोजन आबंधन' होता है; इसका क्रांतिक ताप (405.5 K / 132.4°C) सर्वाधिक होने के कारण इसे कमरे के ताप पर भी केवल दाब बढ़ाकर आसानी से द्रवित किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "The other three gases have very weak intermolecular forces and extremely low critical temperatures (all far below 0°C): CH₄ (non-polar, Tc = 190.6 K / −82.6°C), CO (weakly polar, Tc = 132.9 K / −140°C), and H₂ (smallest non-polar molecule, Tc = 33.2 K / −240°C — hardest to liquefy).",
+      "hi": "अन्य तीनों गैसों में अत्यंत दुर्बल अंतराआणविक बल और बहुत कम क्रांतिक ताप होते हैं: CH₄ (−82.6°C), CO (−140°C), और H₂ (−240°C — सबसे कठिनता से द्रवित होने वाली गैस)।"
+    },
+    "keyTakeaway": {
+      "en": "Ease of Liquefaction Rule: Stronger Intermolecular Forces (H-bonding > Dipole–Dipole > London Dispersion) → Higher van der Waals 'a' → Higher Critical Temperature (Tc) → Easier Liquefaction. Order here: NH₃ > CH₄ > CO > H₂.",
+      "hi": "द्रवीकरण का नियम: प्रबल अंतराआणविक बल (H-बंधन) ⇒ अधिक 'a' व अधिक क्रांतिक ताप (Tc) ⇒ आसान द्रवीकरण। क्रम: NH₃ > CH₄ > CO > H₂।"
+    },
+    "didYouKnow": {
+      "en": "Because liquid Ammonia (NH₃) is easy to liquefy and has a high latent heat of vaporization, it is widely used as an industrial refrigerant in cold storages and ice factories. Meanwhile, Helium (He, Tc = 5.2 K) is the hardest gas of all to liquefy!",
+      "hi": "आसानी से द्रवित होने और उच्च वाष्पन गुप्त ऊष्मा के कारण अमोनिया (NH₃) का उपयोग कोल्ड स्टोरेज और बर्फ के कारखानों में प्रशीतक (Refrigerant) के रूप में होता है; सभी गैसों में हीलियम (Tc = 5.2 K) का द्रवीकरण सबसे कठिन है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_82",
+    "subject": "Current Affairs",
+    "topic": "Space Missions & Indian Astronauts (2025)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "An Indian Astronaut visited the International Space Station (ISS) in 2025 under which mission?",
+      "hi": "2025 में एक भारतीय अंतरिक्ष यात्री किस मिशन के अंतर्गत अंतरराष्ट्रीय अंतरिक्ष स्टेशन (ISS) गए थे?"
+    },
+    "options": {
+      "en": [
+        "Soyuz TM - 3",
+        "Axiom - 4",
+        "Gaganyaan - 1",
+        "Chandrayaan - 3"
+      ],
+      "hi": [
+        "सोयुज़ TM - 3",
+        "एक्सिओम - 4 (Axiom - 4)",
+        "गगनयान - 1",
+        "चंद्रयान - 3"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In June–July 2025, Indian Air Force Group Captain and ISRO Gaganyaan astronaut SHUBHANSHU SHUKLA flew aboard a SpaceX Crew Dragon spacecraft (launched on Falcon 9 from NASA's Kennedy Space Center) as Pilot of the Axiom Mission 4 (Ax-4)—a joint NASA–ISRO–Axiom Space commercial human spaceflight. He became the FIRST Indian astronaut ever to visit and conduct scientific experiments aboard the International Space Station (ISS), and the second Indian citizen in space after Rakesh Sharma (1984).",
+      "hi": "जून–जुलाई 2025 में भारतीय वायुसेना के ग्रुप कैप्टन एवं इसरो के गगनयान अंतरिक्ष यात्री 'शुभांशु शुक्ला' NASA–ISRO–Axiom Space के संयुक्त मिशन 'एक्सिओम-4' (Axiom-4 / Ax-4) के पायलट के रूप में SpaceX क्रू ड्रैगन यान से अंतरराष्ट्रीय अंतरिक्ष स्टेशन (ISS) पहुँचे। वे ISS पर जाने वाले पहले भारतीय और राकेश शर्मा (1984) के बाद अंतरिक्ष में जाने वाले दूसरे भारतीय नागरिक बने।"
+    },
+    "whyWrong": {
+      "en": "• Soyuz TM-3 (1987) was a Soviet mission to Mir with Syrian cosmonaut Muhammed Faris (note: Wing Commander Rakesh Sharma flew to Salyut-7 in April 1984 aboard Soyuz T-11, not Soyuz TM-3).\n• Gaganyaan-1 is ISRO's uncrewed orbital test flight (carrying humanoid 'Vyommitra'), not an ISS mission.\n• Chandrayaan-3 (2023) was an uncrewed lunar soft-landing mission (Vikram lander & Pragyan rover at Shiv Shakti Point near the Moon's south pole).",
+      "hi": "• सोयुज़ TM-3 का भारत से संबंध नहीं है (राकेश शर्मा 1984 में 'सोयुज़ T-11' से सैल्यूट-7 स्टेशन गए थे)।\n• गगनयान-1 इसरो का मानवरहित परीक्षण मिशन है।\n• चंद्रयान-3 (2023) चंद्रमा के दक्षिणी ध्रुव के निकट मानवरहित लैंडिंग मिशन था।"
+    },
+    "keyTakeaway": {
+      "en": "Axiom-4 (Ax-4) Crew (June 2025): Commander = Peggy Whitson (USA) • Pilot = Group Captain Shubhanshu Shukla (India — backup astronaut: Group Captain Prasanth Balakrishnan Nair) • Mission Specialists = Sławosz Uznański-Wiśniewski (Poland) & Tibor Kapu (Hungary).",
+      "hi": "एक्सिओम-4 (Ax-4) क्रू (2025): कमांडर = पेगी व्हिटसन (USA) • पायलट = शुभांशु शुक्ला (भारत — बैकअप: प्रशांत बालकृष्णन नायर) • अन्य विशेषज्ञ = पोलैंड व हंगरी से।"
+    },
+    "didYouKnow": {
+      "en": "During his ~18-day stay on the ISS, Shubhanshu Shukla conducted 7 Indian microgravity experiments designed by ISRO and Indian academic institutions (including crop-seed germination like moong/methi, microalgae, and tardigrades), providing crucial operational experience directly for India's indigenous Gaganyaan crewed mission.",
+      "hi": "ISS पर अपने प्रवास के दौरान शुभांशु शुक्ला ने मूंग/मेथी अंकुरण, माइक्रोएल्गी और टार्डिग्रेड्स सहित इसरो द्वारा डिज़ाइन किए गए 7 सूक्ष्म-गुरुत्वाकर्षण वैज्ञानिक प्रयोग किए।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_83",
+    "subject": "Science",
+    "subSubject": "Physics",
+    "topic": "Ray Optics (Convex Lens Image Formation)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In a convex lens, if the object is placed at 2F (twice the focal length), the image formed will be:",
+      "hi": "उत्तल लेंस (Convex lens) में यदि वस्तु को 2F (फोकस दूरी के दोगुने) पर रखा जाए, तो बनने वाला प्रतिबिंब होगा:"
+    },
+    "options": {
+      "en": [
+        "Real, at Position 2F and same size as the object",
+        "Virtual, at Position F and Magnified",
+        "Real, at Position 2F and Magnified",
+        "Virtual, beyond Position 2F and Diminished"
+      ],
+      "hi": [
+        "वास्तविक, 2F स्थिति पर और वस्तु के समान आकार का",
+        "आभासी, F स्थिति पर और आवर्धित",
+        "वास्तविक, 2F स्थिति पर और आवर्धित",
+        "आभासी, 2F स्थिति से परे और छोटा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Using the thin lens formula (1/f = 1/v − 1/u) with sign convention u = −2f and focal length +f: 1/v = 1/f + 1/(−2f) = +1/(2f) → v = +2f. Magnification m = v / u = (+2f) / (−2f) = −1. The positive v confirms a REAL image on the opposite side at 2F₂, the negative sign indicates INVERTED, and |m| = 1 proves it is the EXACT SAME SIZE as the object.",
+      "hi": "लेंस सूत्र (1/f = 1/v − 1/u) में u = −2f रखने पर v = +2f और आवर्धन m = v/u = −1 प्राप्त होता है। अतः प्रतिबिंब लेंस के दूसरी ओर 2F पर, वास्तविक, उल्टा और वस्तु के ठीक समान आकार का बनता है।"
+    },
+    "whyWrong": {
+      "en": "A convex lens forms a VIRTUAL and magnified image ONLY when the object lies between the optical centre (O) and F (magnifying glass case). A real and magnified image is formed when the object lies between F and 2F (image beyond 2F).",
+      "hi": "उत्तल लेंस आभासी व आवर्धित प्रतिबिंब केवल तब बनाता है जब वस्तु F और प्रकाशिक केंद्र (O) के बीच हो; वास्तविक व आवर्धित प्रतिबिंब तब बनता है जब वस्तु F और 2F के बीच हो।"
+    },
+    "keyTakeaway": {
+      "en": "Complete Convex Lens 6-Case Summary (NCERT Class 10): At ∞ → at F (point, real) | Beyond 2F → between F & 2F (diminished, real) | At 2F → at 2F (SAME SIZE, real, inverted) | Between F & 2F → beyond 2F (magnified, real) | At F → at ∞ (real) | Between O & F → same side (VIRTUAL, erect, magnified).",
+      "hi": "उत्तल लेंस शॉर्टकट: अनंत पर → F पर | 2F से परे → F व 2F के बीच (छोटा) | 2F पर → 2F पर (समान आकार, वास्तविक) | F व 2F के बीच → 2F से परे (बड़ा) | O व F के बीच → आभासी, सीधा व बड़ा।"
+    },
+    "didYouKnow": {
+      "en": "In a convex lens, the minimum possible distance between a real object and its real image is 4f—and that exact minimum distance (2f + 2f = 4f) occurs when the object is placed at 2F!",
+      "hi": "उत्तल लेंस में वास्तविक वस्तु और उसके वास्तविक प्रतिबिंब के बीच की न्यूनतम संभव दूरी 4f होती है, जो ठीक इसी 2F स्थिति (2f + 2f = 4f) में प्राप्त होती है!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_84",
+    "subject": "Geography",
+    "topic": "Structure of the Atmosphere",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Consider the following statements:\n1. The Troposphere contains almost all weather phenomena.\n2. The Stratosphere is mostly free of clouds and has the ozone layer.\n3. The Mesosphere protects Earth by burning meteoroids.\nWhich statement(s) is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. क्षोभमंडल (Troposphere) में लगभग सभी मौसमी घटनाएँ होती हैं।\n2. समतापमंडल (Stratosphere) अधिकांशतः बादलों से मुक्त होता है और इसमें ओज़ोन परत होती है।\n3. मध्यमंडल (Mesosphere) उल्कापिंडों को जलाकर पृथ्वी की रक्षा करता है।\nकौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2 only",
+        "2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 2",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "All three atmospheric statements are 100% textbook-accurate (NCERT Class 7 & 11 Geography):\n1. Troposphere (0 to ~8 km at poles / ~18 km at equator): Contains ~75–80% of atmospheric mass and almost all water vapour, dust, clouds, rain, fog, cyclones, and thunderstorms; temperature decreases with altitude at the Normal Lapse Rate (~6.5°C per km).\n2. Stratosphere (~18–50 km): Virtually free of convective weather/clouds (making its lower belt ideal for commercial jet aircraft) and houses the Ozone Layer (~15–35 km, peak ~20–25 km) that absorbs harmful UV-B/UV-C radiation (causing temperature to rise with height).\n3. Mesosphere (~50–80 km): The COLDEST atmospheric layer (drops to ~−90°C to −100°C at the mesopause) where incoming meteoroids experience intense atmospheric friction and burn up as 'shooting stars'.",
+      "hi": "तीनों कथन NCERT भूगोल के अनुसार पूर्णतः सत्य हैं:\n1. क्षोभमंडल (ध्रुवों पर ~8 किमी, विषुवत रेखा पर ~18 किमी): लगभग सभी मौसमी घटनाएँ (वर्षा, बादल, आँधी, कोहरा) यहीं होती हैं और ऊँचाई के साथ तापमान घटता है (6.5°C/किमी)।\n2. समतापमंडल (~18–50 किमी): बादलों व मौसमी हलचलों से मुक्त होने के कारण जेट विमानों के लिए आदर्श है और इसी में ओज़ोन परत स्थित है जो पराबैंगनी (UV) किरणों को सोखती है।\n3. मध्यमंडल (~50–80 किमी): वायुमंडल की सबसे ठंडी परत (~−100°C), जहाँ अंतरिक्ष से आने वाले उल्कापिंड घर्षण से जलकर नष्ट हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "Options A, B, and C each omit at least one true statement about the lower and middle atmospheric layers.",
+      "hi": "विकल्प A, B और C में से प्रत्येक कम-से-कम एक सही कथन को छोड़ देता है।"
+    },
+    "keyTakeaway": {
+      "en": "5 Atmospheric Layers (Bottom → Top): Troposphere (weather, T↓) → Stratosphere (ozone & jets, T↑) → Mesosphere (meteors burn, coldest, T↓) → Thermosphere / Ionosphere (80–400 km, radio-wave reflection & Aurora Borealis/Australis, T↑) → Exosphere (outermost, merges into space).",
+      "hi": "वायुमंडल की 5 परतें (नीचे से ऊपर): क्षोभमंडल (मौसम) → समतापमंडल (ओज़ोन व जेट) → मध्यमंडल (उल्कापिंड जलना, सबसे ठंडा) → आयन/तापमंडल (रेडियो तरंग परावर्तन व ध्रुवीय ज्योति) → बहिर्मंडल।"
+    },
+    "didYouKnow": {
+      "en": "Ozone thickness in the Stratosphere is measured in 'Dobson Units' (DU), and the Montreal Protocol (signed 16 September 1987 — celebrated annually as World Ozone Day) is hailed as the most successful global environmental treaty for phasing out ozone-depleting CFCs.",
+      "hi": "ओज़ोन परत की मोटाई 'डॉबसन इकाई' (Dobson Unit) में मापी जाती है, और इसके संरक्षण हेतु 16 सितंबर 1987 को 'मॉन्ट्रियल प्रोटोकॉल' पर हस्ताक्षर किए गए थे (16 सितंबर = विश्व ओज़ोन दिवस)।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_85",
+    "subject": "Science",
+    "subSubject": "Space Tech",
+    "topic": "ISRO Launch Vehicles Evolution",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Match Column-I (Generation) with Column-II (ISRO Satellite Launch Vehicle Series):\n1. First Generation | a. GSLV\n2. Second Generation | b. ASLV\n3. Third Generation | c. SLV\n4. Fourth Generation | d. PSLV",
+      "hi": "स्तंभ-I (पीढ़ी) को स्तंभ-II (उपग्रह प्रक्षेपण यान श्रृंखला) से सुमेलित कीजिए:\n1. प्रथम पीढ़ी | a. GSLV\n2. द्वितीय पीढ़ी | b. ASLV\n3. तृतीय पीढ़ी | c. SLV\n4. चतुर्थ पीढ़ी | d. PSLV"
+    },
+    "options": {
+      "en": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-b, 2-c, 3-a, 4-d",
+        "1-d, 2-b, 3-c, 4-a",
+        "1-a, 2-b, 3-c, 4-d"
+      ],
+      "hi": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-b, 2-c, 3-a, 4-d",
+        "1-d, 2-b, 3-c, 4-a",
+        "1-a, 2-b, 3-c, 4-d"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "ISRO's indigenous launch-vehicle roadmap progressed cleanly across four operational generations (1-c, 2-b, 3-d, 4-a):\n• 1st Generation — SLV (Satellite Launch Vehicle / SLV-3, 1980): Project Director Dr. A.P.J. Abdul Kalam; all-solid 4-stage rocket that placed India's first indigenous satellite Rohini RS-1 into orbit on 18 July 1980, making India the 6th spacefaring nation.\n• 2nd Generation — ASLV (Augmented Satellite Launch Vehicle, 1987–1994): 5-stage solid vehicle (~150 kg to LEO) that validated strap-on boosters and closed-loop guidance.\n• 3rd Generation — PSLV (Polar Satellite Launch Vehicle, 1993–present): 4-stage alternating solid–liquid–solid–liquid 'Workhorse of ISRO' (launched Chandrayaan-1, Mangalyaan/MOM, Aditya-L1, and 104 satellites in one flight in 2017).\n• 4th Generation — GSLV (Geosynchronous Satellite Launch Vehicle, 2001–present): 3-stage heavy launcher featuring indigenous Cryogenic Upper Stage (Liquid H₂ + Liquid O₂) for Geosynchronous Transfer Orbit (GTO), culminating in LVM3 / GSLV Mk-III ('Bahubali').",
+      "hi": "इसरो के स्वदेशी प्रक्षेपण यानों की चारों पीढ़ियों का सटीक क्रम (1-c, 2-b, 3-d, 4-a) है:\n• प्रथम पीढ़ी — SLV (SLV-3, 1980): परियोजना निदेशक डॉ. ए.पी.जे. अब्दुल कलाम; 18 जुलाई 1980 को रोहिणी RS-1 उपग्रह का सफल प्रक्षेपण।\n• द्वितीय पीढ़ी — ASLV (1987–1994): 5-चरणीय ठोस ईंधन यान जिसने स्ट्रैप-ऑन बूस्टर तकनीक का परीक्षण किया।\n• तृतीय पीढ़ी — PSLV (1993 से): इसरो का 'वर्कहॉर्स' (4 चरण: ठोस-द्रव-ठोस-द्रव; चंद्रयान-1, मंगलयान व आदित्य-L1 का प्रक्षेपण)।\n• चतुर्थ पीढ़ी — GSLV (2001 से): क्रायोजेनिक ऊपरी चरण (द्रव H₂ + द्रव O₂) वाला भारी प्रक्षेपण यान।"
+    },
+    "whyWrong": {
+      "en": "Options B, C, and D disrupt ISRO's exact chronological evolution (SLV → ASLV → PSLV → GSLV).",
+      "hi": "विकल्प B, C और D इसरो के प्रक्षेपण यानों के वास्तविक क्रमिक विकास (SLV → ASLV → PSLV → GSLV) के विरुद्ध हैं।"
+    },
+    "keyTakeaway": {
+      "en": "ISRO Launch Vehicle Generations: 1st SLV (Solid, ~40 kg) → 2nd ASLV (Solid, ~150 kg) → 3rd PSLV (Solid+Liquid 'Vikas' engine, ~1,750 kg SSO) → 4th GSLV & LVM3 (Solid+Liquid+Cryogenic, up to 4,000 kg GTO / 8,000 kg LEO) + New SSLV (Small Satellite Launch Vehicle).",
+      "hi": "इसरो प्रक्षेपण यान क्रम: SLV (1st) → ASLV (2nd) → PSLV (3rd, वर्कहॉर्स) → GSLV / LVM3 (4th, क्रायोजेनिक इंजन व गगनयान/चंद्रयान-3 यान) + नया SSLV।"
+    },
+    "didYouKnow": {
+      "en": "PSLV's liquid second stage uses the famous 'Vikas' engine—named in honour of Dr. Vikram Ambalal Sarabhai (Father of the Indian Space Programme), whose work on liquid propulsion was spearheaded by Nambi Narayanan.",
+      "hi": "PSLV के दूसरे द्रव चरण में प्रसिद्ध 'विकास' (Vikas) इंजन का उपयोग होता है, जिसका नाम भारतीय अंतरिक्ष कार्यक्रम के जनक डॉ. विक्रम साराभाई के सम्मान में रखा गया है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_86",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The 'Suicidal Bags' of the cell are called:",
+      "hi": "कोशिका की 'आत्मघाती थैली' (Suicidal Bags) किसे कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Ribosomes",
+        "Lysosomes",
+        "Golgi Bodies",
+        "Mitochondria"
+      ],
+      "hi": [
+        "राइबोसोम",
+        "लाइसोसोम (Lysosomes)",
+        "गॉल्जीकाय (Golgi Bodies)",
+        "माइटोकॉन्ड्रिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lysosomes (single-membrane-bound vesicular organelles discovered by Christian de Duve in 1955 and packaged by the Golgi apparatus) are packed with ~40–50 powerful hydrolytic/digestive enzymes (lipases, proteases, carbohydrases, nucleases) active at acidic pH (~5). When a cell gets severely damaged or undergoes metabolic disturbance, lysosomes burst open and their enzymes digest the entire cell itself (autolysis)—earning them the name 'Suicidal Bags' (and 'Waste Disposal System') of the cell.",
+      "hi": "लाइसोसोम (एकल-झिल्ली युक्त कोशिकांग, खोज: क्रिश्चियन डी डूवे, 1955) में अम्लीय pH (~5) पर सक्रिय शक्तिशाली जल-अपघटनी पाचक एंजाइम भरे होते हैं। कोशिकीय चयापचय में गड़बड़ी या कोशिका के क्षतिग्रस्त होने पर लाइसोसोम फट जाते हैं और इनके एंजाइम अपनी ही कोशिका को पचा (स्वलयन/Autolysis) जाते हैं—इसलिए इन्हें कोशिका की 'आत्मघाती थैली' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "Every other organelle has a famous distinct nickname tested in BPSC/SSC:\n• Ribosomes (non-membranous, Palade) = 'Protein Factories' of the cell.\n• Golgi Bodies (Camillo Golgi, 1898) = 'Post Office / Traffic Police / Packaging & Dispatch Centre' of the cell.\n• Mitochondria (Altmann / Benda) = 'Powerhouse of the Cell' (site of aerobic respiration & ATP synthesis).",
+      "hi": "अन्य तीनों कोशिकांगों के प्रसिद्ध उपनाम:\n• राइबोसोम = कोशिका की 'प्रोटीन फैक्ट्री' (झिल्लीरहित)।\n• गॉल्जीकाय = कोशिका का 'ट्रैफिक पुलिस / पैकेजिंग एवं डाकघर' (यही लाइसोसोम का निर्माण करता है)।\n• माइटोकॉन्ड्रिया = कोशिका का 'ऊर्जा गृह' (Powerhouse — ATP निर्माण)।"
+    },
+    "keyTakeaway": {
+      "en": "Cell Organelle Membrane Rule: Double Membrane = Nucleus, Mitochondria, Plastids (Chloroplast) | Single Membrane = Lysosome, Vacuole, ER, Golgi Apparatus, Peroxisome | NO Membrane = Ribosome & Centrosome.",
+      "hi": "झिल्ली नियम: दोहरी झिल्ली = केंद्रक, माइटोकॉन्ड्रिया, लवक | एकल झिल्ली = लाइसोसोम, रसधानी, ER, गॉल्जीकाय | झिल्लीरहित = राइबोसोम व तारककाय।"
+    },
+    "didYouKnow": {
+      "en": "Lysosomal enzymes are synthesized on the Rough Endoplasmic Reticulum (RER) and then chemically tagged and packaged into lysosome vesicles by the Golgi Apparatus—and mature mammalian Red Blood Cells (RBCs) lack nuclei, mitochondria, AND lysosomes!",
+      "hi": "लाइसोसोम के पाचक एंजाइम खुरदरी अंतर्द्रव्यी जालिका (RER) पर बनते हैं और गॉल्जीकाय द्वारा पैक किए जाते हैं; परिपक्व स्तनधारी लाल रक्त कोशिकाओं (RBCs) में लाइसोसोम अनुपस्थित होते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_87",
+    "subject": "Science",
+    "subSubject": "Chemistry",
+    "topic": "Metallurgy of Iron (Blast Furnace)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The iron obtained from the blast furnace is known as:",
+      "hi": "ब्लास्ट फर्नेस (वात्या भट्टी) से प्राप्त लोहे को किस नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Wrought Iron",
+        "Pig Iron",
+        "Steel Iron",
+        "Cast Iron"
+      ],
+      "hi": [
+        "पिटवाँ लोहा (Wrought Iron)",
+        "कच्चा लोहा (Pig Iron)",
+        "स्टील आयरन (Steel Iron)",
+        "ढलवाँ लोहा (Cast Iron)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The molten iron directly tapped from the bottom of a Blast Furnace (after smelting Haematite Fe₂O₃ with Coke and Limestone flux) is called PIG IRON (कच्चा लोहा). It is the most impure commercial form of iron, containing roughly 4% carbon along with smaller amounts of impurities like sulphur, phosphorus, silicon, and manganese—making it hard and brittle, and serving as the raw feedstock to manufacture cast iron, wrought iron, and steel.",
+      "hi": "वात्या भट्टी (Blast Furnace) में लौह अयस्क (हेमेटाइट), कोक और चूना पत्थर को गलाने के बाद सीधे प्राप्त होने वाला लोहा 'पिग आयरन' (कच्चा लोहा) कहलाता है। इसमें लगभग 4% कार्बन तथा सल्फर, फॉस्फोरस, सिलिकॉन व मैंगनीज की अशुद्धियाँ होती हैं, जिससे यह कठोर व भंगुर होता है।"
+    },
+    "whyWrong": {
+      "en": "• Cast Iron (Option D — common trap!): Obtained LATER by remelting pig iron with scrap iron and coke in a cupola furnace using hot air blast; it has slightly lower carbon (~3%) and is extremely hard and brittle.\n• Wrought Iron (Option A): The PUREST form of commercial iron (< 0.2% carbon), prepared by oxidizing impurities out of cast iron in a reverberatory furnace lined with haematite (puddling process)—soft, malleable, and ductile.\n• Steel (Option C): An iron–carbon alloy containing intermediate carbon (~0.2%–1.5% C).",
+      "hi": "• ढलवाँ लोहा / Cast Iron (विकल्प D — प्रमुख ट्रैप!): यह पिग आयरन को स्क्रैप लोहे व कोक के साथ पुनः पिघलाकर (~3% कार्बन) बनाया जाता है।\n• पिटवाँ लोहा / Wrought Iron (विकल्प A): सबसे शुद्ध व्यावसायिक लोहा (< 0.2% कार्बन), जो तन्य व आघातवर्धनीय होता है।\n• इस्पात (Steel): इसमें 0.2% से 1.5% तक कार्बन होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Carbon Content & Purity Order of Commercial Iron (NCERT Class 12 Metallurgy): Pig Iron (~4% C, directly from blast furnace) > Cast Iron (~3% C, remelted pig iron) > Steel (0.2–1.5% C) > Wrought Iron (< 0.2% C, purest commercial form).",
+      "hi": "लोहे में कार्बन प्रतिशत क्रम: पिग आयरन (~4%, सीधे वात्या भट्टी से) > ढलवाँ लोहा (~3%) > स्टील (0.2–1.5%) > पिटवाँ लोहा (< 0.2%, सबसे शुद्ध)।"
+    },
+    "didYouKnow": {
+      "en": "Why is it called 'Pig Iron'? Historically, molten iron from the blast furnace was poured into a main sand channel ('sow') feeding rows of small side-mould ingots that looked just like a litter of piglets suckling from a mother sow!",
+      "hi": "इसे 'पिग आयरन' क्यों कहते हैं? पहले वात्या भट्टी से निकले पिघले लोहे को रेत के ऐसे साँचों में डाला जाता था जिनका आकार एक मुख्य नाली से जुड़े छोटे सूअर के बच्चों (Piglets) जैसा दिखता था!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_88",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Molecular Biology (DNA Replication)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following enzymes is primarily responsible for the removal of RNA Primers during DNA Replication in prokaryotes?",
+      "hi": "प्रोकैरियोट्स में डीएनए प्रतिकृति (DNA Replication) के दौरान RNA प्राइमर्स को हटाने के लिए निम्नलिखित में से कौन-सा एंजाइम मुख्य रूप से जिम्मेदार है?"
+    },
+    "options": {
+      "en": [
+        "DNA polymerase I",
+        "DNA ligase",
+        "Helicase",
+        "Primase"
+      ],
+      "hi": [
+        "डीएनए पॉलीमरेज़ I (DNA polymerase I)",
+        "डीएनए लाइगेज (DNA ligase)",
+        "हेलिकेज़ (Helicase)",
+        "प्राइमेज़ (Primase)"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In prokaryotes (such as E. coli), DNA Polymerase I (the Kornberg enzyme) is the ONLY prokaryotic DNA polymerase possessing 5' → 3' EXONUCLEASE activity in addition to its 5' → 3' polymerase and 3' → 5' proofreading activities. Using this 5' → 3' exonuclease activity, DNA Polymerase I excises/removes the short RNA primers laid down at the start of the leading strand and every Okazaki fragment on the lagging strand, and simultaneously replaces those gaps with DNA nucleotides (a process called 'nick translation').",
+      "hi": "प्रोकैरियोट्स (जैसे E. coli) में 'डीएनए पॉलीमरेज़ I' (कोर्नबर्ग एंजाइम) एकमात्र ऐसा एंजाइम है जिसमें 5' → 3' एक्सोन्यूक्लिएज़ सक्रियता होती है। इसी सक्रियता द्वारा यह लैगिंग स्ट्रैंड के ओकाज़ाकी खंडों से RNA प्राइमर्स को हटाता है और उनके स्थान पर नए DNA न्यूक्लियोटाइड्स भरता है।"
+    },
+    "whyWrong": {
+      "en": "Each of the other three enzymes has a distinct essential role in the replication fork:\n• DNA Ligase (Option B): Acts as 'molecular glue' that forms phosphodiester bonds to seal the final nicks between adjacent Okazaki fragments AFTER DNA Pol I replaces the primers.\n• Helicase (Option C): Unwinds the double-stranded DNA helix by breaking hydrogen bonds between complementary bases.\n• Primase (Option D): An RNA polymerase that SYNTHESIZES (adds, does not remove) the short RNA primers needed to initiate DNA synthesis.",
+      "hi": "अन्य तीनों एंजाइमों की भूमिकाएँ भिन्न हैं:\n• डीएनए लाइगेज (B): प्राइमर हटने के बाद ओकाज़ाकी खंडों को जोड़ने वाला 'आणविक गोंद' है।\n• हेलिकेज़ (C): हाइड्रोजन बंध तोड़कर DNA की द्विकुंडली को खोलता है।\n• प्राइमेज़ (D): RNA प्राइमर को हटाता नहीं, बल्कि उसका संश्लेषण (निर्माण) करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Prokaryotic DNA Polymerases Trio: DNA Pol III = Main fast replication enzyme (synthesizes leading & lagging strands) | DNA Pol I = Removes RNA primers (5'→3' exonuclease) & fills gaps | DNA Pol II = DNA repair. All DNA polymerases synthesize strictly in the 5' → 3' direction!",
+      "hi": "प्रोकैरियोटिक DNA पॉलीमरेज़: Pol III = मुख्य संश्लेषण एंजाइम | Pol I = RNA प्राइमर हटाना व रिक्त स्थान भरना | Pol II = DNA मरम्मत। सभी 5' → 3' दिशा में ही संश्लेषण करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Arthur Kornberg won the 1959 Nobel Prize in Physiology or Medicine for discovering DNA Polymerase I—the very first DNA-synthesizing enzyme ever isolated—while his son Roger Kornberg later won the 2006 Nobel Prize in Chemistry for studying eukaryotic RNA transcription!",
+      "hi": "आर्थर कोर्नबर्ग को DNA पॉलीमरेज़ I की खोज के लिए 1959 का मेडिसिन नोबेल मिला था, और बाद में उनके पुत्र रॉजर कोर्नबर्ग को 2006 का केमिस्ट्री नोबेल पुरस्कार मिला!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_89",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Plant Kingdom (Gymnosperms)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following is considered to be the tallest known living organism on the earth?",
+      "hi": "निम्नलिखित में से किसे पृथ्वी पर सबसे लंबा ज्ञात जीवित जीव (Tallest known living organism) माना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Sausage tree",
+        "Sequoia tree",
+        "Banyan tree",
+        "Jojoba tree"
+      ],
+      "hi": [
+        "सॉसेज वृक्ष (Sausage tree)",
+        "सिकोइया वृक्ष (Sequoia tree)",
+        "बरगद का वृक्ष (Banyan tree)",
+        "जोजोबा वृक्ष (Jojoba tree)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Giant Redwood / Coast Redwood — Sequoia (Sequoia sempervirens, a Gymnosperm native to coastal northern California, USA) — is the tallest known living tree species and organism on Earth, routinely exceeding 100 metres (330 ft). The tallest verified individual tree on Earth is 'Hyperion' (a Sequoia sempervirens in Redwood National Park, California), measuring ~115.92 metres (380.3 feet)—taller than the Statue of Liberty and Qutub Minar!",
+      "hi": "सिकोइया (Sequoia sempervirens — एक अनावृतबीजी/जिम्नोस्पर्म वृक्ष, जिसे रेडवुड भी कहते हैं) पृथ्वी का सबसे लंबा ज्ञात जीवित वृक्ष/जीव है (NCERT कक्षा 11 वनस्पति जगत)। कैलिफोर्निया के रेडवुड नेशनल पार्क में स्थित 'हाइपरियन' नामक सिकोइया वृक्ष ~115.92 मीटर (380 फीट) ऊँचा है, जो कुतुब मीनार से भी ऊँचा है।"
+    },
+    "whyWrong": {
+      "en": "• Banyan tree (Ficus benghalensis, India's National Tree) is famous for the WIDEST canopy spread via prop roots (e.g., Great Banyan at Acharya Jagadish Chandra Bose Indian Botanic Garden, Howrah), NOT height.\n• Sausage tree (Kigelia africana) is known for large sausage-shaped fruits pollinated by bats.\n• Jojoba (Simmondsia chinensis) is a desert shrub valued for liquid wax/oil used in cosmetics.",
+      "hi": "• बरगद (भारत का राष्ट्रीय वृक्ष) अपनी स्तंभ जड़ों से सर्वाधिक फैलाव (चौड़ाई) के लिए जाना जाता है, ऊँचाई के लिए नहीं।\n• सॉसेज वृक्ष चमगादड़-परागित लंबे फलों के लिए और जोजोबा मरुस्थलीय झाड़ी (कॉस्मेटिक तेल) के लिए जाना जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Plant Kingdom Extremes (NCERT High-Yield): Tallest Gymnosperm/Tree = Sequoia sempervirens (~116 m) | Largest tree by volume = Sequoiadendron giganteum ('General Sherman') | Tallest Angiosperm = Eucalyptus regnans (~100 m) | Smallest Angiosperm = Wolffia (duckweed) | Largest Flower = Rafflesia arnoldii.",
+      "hi": "पादप जगत के कीर्तिमान: सबसे लंबा वृक्ष (जिम्नोस्पर्म) = सिकोइया | सबसे लंबा आवृतबीजी = यूकेलिप्टस | सबसे छोटा आवृतबीजी = वोल्फिया | सबसे बड़ा फूल = रैफ्लेशिया।"
+    },
+    "didYouKnow": {
+      "en": "Gymnosperms ('naked seeds'—ovules not enclosed by an ovary wall) include Sequoia, Pinus (pines, showing mycorrhizal fungal association), and Cycas (showing coralloid roots with N₂-fixing cyanobacteria like Anabaena).",
+      "hi": "जिम्नोस्पर्म ('नग्नबीजी' पौधे) में सिकोइया, पाइनस (कवकमूल/माइकोराइज़ा युक्त) और साइकस (नाइट्रोजन स्थिरीकरण करने वाली प्रवाल जड़ें) शामिल हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_90",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Plant Morphology (Seed Dispersal)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Explosive seed pods that release seeds with very high velocity and send them off to large distances are observed in which of the following?",
+      "hi": "विस्फोटक बीज फलियाँ (Explosive seed pods) जो बहुत अधिक वेग से बीजों को बाहर निकालकर लंबी दूरी तक फेंक देती हैं, निम्नलिखित में से किसमें देखी जाती हैं?"
+    },
+    "options": {
+      "en": [
+        "Salvia",
+        "Coconut",
+        "Impatiens",
+        "Dandelions"
+      ],
+      "hi": [
+        "साल्विया (Salvia)",
+        "नारियल (Coconut)",
+        "इम्पेटियंस / गुलमेहंदी (Impatiens)",
+        "डैंडेलियन (Dandelions)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Impatiens (commonly called Balsam / Jewelweed / 'Touch-me-not' — e.g., Impatiens balsamina and Impatiens capensis) is the classic botanical textbook example of EXPLOSIVE / BALLISTIC SEED DISPERSAL (Autochory / Ballochory). As the five-valved seed capsule ripens, high turgor pressure builds mechanical tension inside its walls; at the slightest touch or breeze, the valves violently coil inward like coiled springs within milliseconds, catapulting seeds up to 2–6 metres away (hence the Latin genus name 'Impatiens' = impatient!).",
+      "hi": "इम्पेटियंस (गुलमेहंदी / बाल्सम / 'टच-मी-नॉट') विस्फोटक या बैलिस्टिक बीज प्रकीर्णन (Autochory) का सबसे प्रसिद्ध वनस्पति उदाहरण है। इसकी पकी हुई बीज फली में स्फीति दाब (Turgor pressure) से अत्यधिक यांत्रिक तनाव उत्पन्न हो जाता है और हल्के स्पर्श मात्र से यह स्प्रिंग की तरह विस्फोटक रूप से फटकर बीजों को तेज़ वेग से दूर फेंक देती है।"
+    },
+    "whyWrong": {
+      "en": "Each of the other three plants represents a totally different classic ecological mechanism:\n• Coconut (Cocos nucifera, Option B): Dispersed by WATER (Hydrochory) via its buoyant fibrous mesocarp (coir).\n• Dandelions (Taraxacum, Option D): Dispersed by WIND (Anemochory) via feathery parachute-like hairs called 'Pappus'.\n• Salvia (Option A): Famous in botany for its specialized 'Turn-pipe / Lever Mechanism' of INSECT POLLINATION (Entomophily by bees), NOT explosive seed pods.",
+      "hi": "अन्य तीनों पौधे अलग-अलग जैविक तंत्रों के उदाहरण हैं:\n• नारियल (B): रेशेदार मध्यफलभित्ति द्वारा जल-प्रकीर्णन (Hydrochory)।\n• डैंडेलियन (D): 'पैपस' (पैराशूट जैसे रोम) द्वारा वायु-प्रकीर्णन (Anemochory)।\n• साल्विया (A): मधुमक्खियों द्वारा कीट-परागण के प्रसिद्ध 'लीवर तंत्र' (Lever mechanism) के लिए जाना जाता है, न कि विस्फोटक बीज प्रकीर्णन के लिए।"
+    },
+    "keyTakeaway": {
+      "en": "4 Modes of Seed Dispersal (Frequently Asked in Science): Wind / Anemochory (Dandelion, Drumstick/Moringa, Maple, Cotton/Calotropis) • Water / Hydrochory (Coconut, Lotus) • Animals / Zoochory (Xanthium, Urena — hooked seeds) • Explosive / Autochory (Impatiens/Balsam, Castor, Pea, Touch-me-not, Squirting Cucumber).",
+      "hi": "बीज प्रकीर्णन के 4 प्रकार: वायु (डैंडेलियन, मदार, सहजन) • जल (नारियल, कमल) • जंतु (ज़ैंथियम, यूरेना — काँटेदार बीज) • विस्फोटक/स्वतः (इम्पेटियंस/बाल्सम, अरंडी, मटर)।"
+    },
+    "didYouKnow": {
+      "en": "The world record for the most explosive plant seed launch belongs to the Sandbox Tree (Hura crepitans, nicknamed the 'Dynamite Tree'), whose pumpkin-shaped pods explode with a pistol-like bang, flinging seeds at speeds up to ~250 km/h (70 m/s) over 40 metres away!",
+      "hi": "दुनिया का सबसे तेज़ विस्फोटक बीज प्रकीर्णन 'सैंडबॉक्स ट्री' ('डायनामाइट ट्री' — Hura crepitans) में होता है, जिसकी फलियाँ बंदूक जैसी आवाज़ के साथ फटकर बीजों को ~250 किमी/घंटा की रफ्तार से 40 मीटर दूर तक फेंक देती हैं!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_91",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Economic Botany & Indian Freedom Struggle",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Plants are also associated with colonial/British rule in India and have been linked to some revolts on Indian soil. Choose the one that is also associated with one of the great freedom fighters:",
+      "hi": "पौधे भारत में औपनिवेशिक/ब्रिटिश शासन से भी जुड़े रहे हैं और भारतीय धरती पर कुछ विद्रोहों से संबंधित रहे हैं। उस पौधे को चुनिए जो एक महान स्वतंत्रता सेनानी से भी जुड़ा है:"
+    },
+    "options": {
+      "en": [
+        "Pyrus malus",
+        "Indigofera tinctoria",
+        "Azadirachta indica",
+        "Ficus indica"
+      ],
+      "hi": [
+        "पाइरस मालस (Pyrus malus)",
+        "इंडिगोफेरा टिंक्टोरिया (Indigofera tinctoria)",
+        "अज़ादिराक्टा इंडिका (Azadirachta indica)",
+        "फिकस इंडिका (Ficus indica)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Indigofera tinctoria is the botanical name of True Indigo (नील), a leguminous plant (family Fabaceae) prized for natural blue dye. Under British colonial exploitation, forced indigo cultivation triggered BOTH the Indigo Revolt (Neel Bidroh, 1859–60 in Bengal, led by Digambar & Bishnu Biswas and immortalized in Dinabandhu Mitra's play 'Neel Darpan') AND Mahatma Gandhi's landmark first Satyagraha in India—the Champaran Satyagraha (1917, Bihar) against the oppressive Tinkathia system (3/20th land forced under indigo).",
+      "hi": "इंडिगोफेरा टिंक्टोरिया (Indigofera tinctoria) 'नील' (Indigo) के पौधे का वानस्पतिक नाम है। ब्रिटिश औपनिवेशिक शोषण के दौरान नील की जबरन खेती के विरुद्ध पहले बंगाल का 'नील विद्रोह' (1859–60, दीनबंधु मित्र के नाटक 'नील दर्पण' में वर्णित) हुआ, और फिर 1917 में बिहार में तिनकठिया प्रणाली (3/20 भाग पर नील) के विरुद्ध महात्मा गांधी ने भारत में अपना पहला ऐतिहासिक 'चंपारण सत्याग्रह' किया।"
+    },
+    "whyWrong": {
+      "en": "The other three are well-known botanical names of unrelated everyday trees:\n• Pyrus malus (now Malus domestica) = Apple tree.\n• Azadirachta indica = Neem tree (medicinal Meliaceae family).\n• Ficus indica (synonym of Ficus benghalensis) = Banyan tree (National Tree of India).",
+      "hi": "अन्य तीनों सामान्य वृक्षों के वानस्पतिक नाम हैं:\n• पाइरस मालस = सेब (Apple)।\n• अज़ादिराक्टा इंडिका = नीम (Neem)।\n• फिकस इंडिका = बरगद (Banyan)।"
+    },
+    "keyTakeaway": {
+      "en": "Botanical Name + History Link: Indigofera tinctoria (Indigo / Fabaceae) → Indigo Revolt (1859–60, Nadia, Bengal) + Champaran Satyagraha (1917, Bihar, invited by Rajkumar Shukla). Synthetic aniline dyes invented in Germany later collapsed India's natural indigo trade.",
+      "hi": "इंडिगोफेरा टिंक्टोरिया (नील, फैबेसी कुल) → बंगाल नील विद्रोह (1859–60) व चंपारण सत्याग्रह (1917, गांधीजी एवं राजकुमार शुक्ल)। जर्मनी में कृत्रिम रासायनिक रंगों के आविष्कार से प्राकृतिक नील व्यापार प्रभावित हुआ था।"
+    },
+    "didYouKnow": {
+      "en": "Indigofera tinctoria belongs to the legume family (Fabaceae), so its root nodules contain Rhizobium bacteria that naturally fix atmospheric nitrogen—yet colonial planters forced peasants to grow it on their best fertile rice lands at unremunerative prices.",
+      "hi": "नील का पौधा दलहनी (फैबेसी) कुल का होने के कारण नाइट्रोजन स्थिरीकरण करता है, फिर भी औपनिवेशिक बागान मालिक किसानों को सबसे उपजाऊ धान की भूमि पर घाटे के दाम में इसे उगाने को विवश करते थे।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_92",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "History of Botany & Pioneers",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "This person is known as the 'Father of Indian Botany' for his enormous contributions to the field. Choose the correct option:",
+      "hi": "इस क्षेत्र में उनके विशाल योगदान के लिए इन्हें 'भारतीय वनस्पति विज्ञान का जनक' (Father of Indian Botany) कहा जाता है। सही विकल्प चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Panchanan Maheshwari",
+        "Salim Ali",
+        "William Roxburgh",
+        "Robert Hooker"
+      ],
+      "hi": [
+        "पंचानन माहेश्वरी",
+        "सलीम अली",
+        "विलियम रॉक्सबर्ग (William Roxburgh)",
+        "रॉबर्ट हुकर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Scottish surgeon and botanist Dr. William Roxburgh (1751–1815), who served as the first salaried Superintendent of the East India Company's Botanical Garden at Shibpur, Calcutta (1793–1813), is universally honoured as the 'Father of Indian Botany'. He systematically catalogued thousands of Indian plant species, commissioned over 2,500 colour botanical illustrations by Indian artists ('Icones Roxburghianae'), and authored the foundational works 'Flora Indica' and 'Plants of the Coast of Coromandel'.",
+      "hi": "स्कॉटिश वनस्पतिशास्त्री डॉ. विलियम रॉक्सबर्ग (1751–1815), जिन्होंने कलकत्ता (शिबपुर) के बॉटनिकल गार्डन के अधीक्षक के रूप में कार्य किया, को 'भारतीय वनस्पति विज्ञान का जनक' कहा जाता है। उन्होंने हजारों भारतीय पौधों का वैज्ञानिक वर्गीकरण किया और 'फ्लोरा इंडिका' (Flora Indica) जैसी आधारभूत कृति की रचना की।"
+    },
+    "whyWrong": {
+      "en": "Every other name belongs to a different scientific specialty:\n• Panchanan Maheshwari (Option A) = 'Father of Indian Plant Embryology' (pioneered test-tube fertilization and intra-ovarian pollination at Delhi University).\n• Dr. Salim Ali (Option B) = 'Birdman of India' (pioneering Indian ornithologist).\n• Robert Hooker (Option D) is a blended distractor mixing Robert Hooke (discovered cells in 1665) and Sir Joseph Dalton Hooker (British botanist who later authored the 7-volume 'Flora of British India').",
+      "hi": "अन्य विकल्प भिन्न क्षेत्रों से संबंधित हैं:\n• पंचानन माहेश्वरी = 'भारतीय पादप भ्रूणविज्ञान के जनक' (Father of Indian Plant Embryology)।\n• सलीम अली = 'बर्डमैन ऑफ इंडिया' (पक्षी विज्ञानी)।\n• रॉबर्ट हुकर एक भ्रामक नाम है (रॉबर्ट हुक ने 1665 में कोशिका की खोज की थी और जोसेफ डाल्टन हुकर ने 'फ्लोरा ऑफ ब्रिटिश इंडिया' लिखी थी)।"
+    },
+    "keyTakeaway": {
+      "en": "Important 'Fathers' in Indian Biology: Indian Botany = William Roxburgh • Indian Plant Embryology = Panchanan Maheshwari • Indian Ecology = Ramdeo Misra • Indian Phycology (Algae) = M.O.P. Iyengar • Indian Mycology = E.J. Butler • Indian Palaeobotany = Birbal Sahni • World Botany = Theophrastus.",
+      "hi": "भारतीय जीव विज्ञान के जनक: भारतीय वनस्पति विज्ञान = विलियम रॉक्सबर्ग • पादप भ्रूणविज्ञान = पंचानन माहेश्वरी • पारिस्थितिकी = रामदेव मिश्रा • पुरावनस्पति विज्ञान = बीरबल साहनी • विश्व वनस्पति विज्ञान = थियोफ्रेस्टस।"
+    },
+    "didYouKnow": {
+      "en": "The famous Calcutta Botanical Garden that William Roxburgh developed (established in 1787 by Robert Kyd) was renamed in 2009 as the 'Acharya Jagadish Chandra Bose Indian Botanic Garden' in Howrah, and it still houses the iconic 250-year-old Great Banyan Tree.",
+      "hi": "विलियम रॉक्सबर्ग द्वारा विकसित कलकत्ता बॉटनिकल गार्डन (स्थापना: 1787) को 2009 में 'आचार्य जगदीश चंद्र बोस भारतीय वनस्पति उद्यान' (हावड़ा) नाम दिया गया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_93",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Plant Tissue Culture & Biotechnology",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The phenomenon of production of a whole organism from a single cell by providing a suitable nutrient medium is called:",
+      "hi": "उपयुक्त पोषक माध्यम प्रदान करके एक कोशिका से संपूर्ण जीव के उत्पादन की घटना को क्या कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Apospory",
+        "Totipotency",
+        "Vegetative propagation",
+        "Pluripotency"
+      ],
+      "hi": [
+        "एपोस्पोरी (Apospory)",
+        "पूर्णशक्तता (Totipotency)",
+        "कायिक प्रवर्धन (Vegetative propagation)",
+        "प्लुरिपोटेंसी (Pluripotency)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Totipotency (Latin 'totus' = whole + 'potens' = capable; concept proposed by Gottlieb Haberlandt in 1902 and experimentally proven in carrot phloem cells by F.C. Steward in 1958) is the inherent genetic capacity of a single living cell (or plant explant) to divide, differentiate, and regenerate into a COMPLETE, fertile whole organism when cultured in a sterile nutrient medium containing sucrose, inorganic salts, vitamins, and growth regulators (auxins & cytokinins).",
+      "hi": "पूर्णशक्तता (Totipotency — अवधारणा: गॉटलीब हैबरलैंड्ट, 1902; प्रायोगिक सिद्धि: एफ.सी. स्टीवर्ड द्वारा गाजर की कोशिका से, 1958) किसी एकल जीवित कोशिका (या पादप कर्तोतक) की वह क्षमता है जिससे वह उपयुक्त पोषक माध्यम में विभाजित होकर एक संपूर्ण नया जीव/पौधा उत्पन्न कर सकती है। यही पादप ऊतक संवर्धन (Plant Tissue Culture) का आधार है।"
+    },
+    "whyWrong": {
+      "en": "• Pluripotency (Option D — key exam trap!): A pluripotent stem cell (e.g., embryonic stem cell) can differentiate into almost all body cell types (all 3 germ layers), but it CANNOT give rise to extra-embryonic tissues (like placenta) and therefore CANNOT produce a complete whole organism on its own—only TOTIPOTENT cells (like a zygote or plant somatic cell) can.\n• Apospory (Option A): Formation of a diploid gametophyte directly from sporophytic vegetative cells without meiosis/spores.\n• Vegetative propagation (Option C): Asexual reproduction using multicellular plant organs (stem cuttings, tubers, rhizomes), not a single cell in nutrient medium.",
+      "hi": "• प्लुरिपोटेंसी (विकल्प D — प्रमुख ट्रैप!): प्लुरिपोटेंट स्टेम कोशिकाएँ शरीर की लगभग सभी कोशिकाएँ बना सकती हैं, लेकिन अकेले एक 'संपूर्ण जीव' नहीं बना सकतीं (केवल टोटिपोटेंट कोशिका ही संपूर्ण जीव बना सकती है)।\n• एपोस्पोरी (A): बिना अर्धसूत्री विभाजन के बीजाणुद्भिद् से सीधे युग्मकोद्भिद् बनना।\n• कायिक प्रवर्धन (C): तने, जड़ या पत्ती जैसे बहुकोशिकीय अंगों से नया पौधा उगाना।"
+    },
+    "keyTakeaway": {
+      "en": "Stem Cell Potency Hierarchy: Totipotent (can form ENTIRE organism — e.g., Zygote, plant somatic cells) > Pluripotent (any body cell, NOT whole organism — e.g., Embryonic Stem Cells) > Multipotent (limited related cell types — e.g., Bone marrow haematopoietic stem cells).",
+      "hi": "कोशिका क्षमता क्रम: टोटिपोटेंट (संपूर्ण जीव बनाने में सक्षम, जैसे युग्मनज व पादप कोशिकाएँ) > प्लुरिपोटेंट (केवल शरीर की कोशिकाएँ) > मल्टीपोटेंट (सीमित प्रकार की कोशिकाएँ)।"
+    },
+    "didYouKnow": {
+      "en": "Using cellular totipotency in micropropagation (tissue culture), thousands of genetically identical, virus-free plants ('Somaclones') can be produced rapidly from a tiny apical/axillary meristem—even from a virus-infected parent plant, because the rapidly dividing meristem remains virus-free!",
+      "hi": "पादप ऊतक संवर्धन (सूक्ष्मप्रवर्धन) में शीर्षस्थ विभज्योतक (Apical meristem) से वायरस-ग्रस्त पौधे से भी हजारों आनुवंशिक रूप से समान व विषाणु-मुक्त पौधे ('सोमाक्लोन') तैयार किए जा सकते हैं।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_94",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Economic Botany & Environment",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Scientists have termed one of the following as 'Green Gold' based on its economic and ecological importance:",
+      "hi": "वैज्ञानिकों ने इसके आर्थिक और पारिस्थितिक महत्व के आधार पर निम्नलिखित में से किसे 'हरा सोना' (Green Gold) कहा है?"
+    },
+    "options": {
+      "en": [
+        "Sal",
+        "Coffee",
+        "Bamboo",
+        "Rice"
+      ],
+      "hi": [
+        "साल (Sal)",
+        "कॉफी (Coffee)",
+        "बाँस (Bamboo)",
+        "चावल (Rice)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bamboo (botanically the world's tallest giant woody GRASS, belonging to family Poaceae / Gramineae—NOT a tree!) is globally celebrated by scientists and economists as 'Green Gold' (and 'Poor Man's Timber'). Ecologically, it is the fastest-growing plant on Earth (up to ~90 cm per day), releases ~35% more oxygen than equivalent stands of trees, sequesters massive carbon, and prevents soil erosion. Economically, it supports over 1,500 uses—construction, furniture, paper pulp, textiles, bio-ethanol, handicrafts, and food shoots.",
+      "hi": "बाँस (Bamboo — जो वनस्पति विज्ञान के अनुसार वृक्ष नहीं, बल्कि पोएसी कुल की सबसे लंबी घास है) को इसके असाधारण आर्थिक व पारिस्थितिक महत्व के कारण वैज्ञानिकों द्वारा 'हरा सोना' (Green Gold) और 'गरीबों की इमारती लकड़ी' कहा जाता है। यह पृथ्वी पर सबसे तेज़ी से बढ़ने वाला पौधा है, समान क्षेत्र के वृक्षों की तुलना में ~35% अधिक ऑक्सीजन छोड़ता है और कागज, निर्माण, फर्नीचर व हस्तशिल्प का प्रमुख आधार है।"
+    },
+    "whyWrong": {
+      "en": "Sal (Shorea robusta) is a slow-growing hardwood timber tree; Coffee is a beverage plantation crop; Rice (Oryza sativa) is a staple cereal grain—none carries the scientific ecological title 'Green Gold' like Bamboo (note: Jute is traditionally nicknamed 'Golden Fibre').",
+      "hi": "साल एक धीमी गति से बढ़ने वाला इमारती वृक्ष है, कॉफी एक पेय फसल है और चावल मुख्य खाद्यान्न है; 'हरा सोना' उपाधि विशेष रूप से बाँस से जुड़ी है (जबकि जूट को 'सुनहरा रेशा' कहा जाता है)।"
+    },
+    "keyTakeaway": {
+      "en": "Indian Forest (Amendment) Act, 2017: Legally removed Bamboo grown in non-forest areas from the definition of 'Tree' (recognizing it taxonomically as a Grass), freeing farmers from felling/transit permits to boost rural income under the Restructured National Bamboo Mission (2018).",
+      "hi": "भारतीय वन (संशोधन) अधिनियम, 2017 द्वारा गैर-वन क्षेत्रों में उगने वाले बाँस को कानूनी रूप से 'वृक्ष' की श्रेणी से हटाकर 'घास' मान लिया गया ताकि किसान बिना परमिट इसकी कटाई व व्यापार कर सकें।"
+    },
+    "didYouKnow": {
+      "en": "India is the second-largest producer of Bamboo in the world after China (with Northeast India accounting for over 60% of India's bamboo stock), and 18 September is celebrated globally as 'World Bamboo Day'.",
+      "hi": "चीन के बाद भारत विश्व का दूसरा सबसे बड़ा बाँस उत्पादक देश है (पूर्वोत्तर भारत में देश के 60% से अधिक बाँस संसाधन हैं), और प्रतिवर्ष 18 सितंबर को 'विश्व बाँस दिवस' मनाया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_95",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Human Health & Diseases (Zoonoses)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which statement correctly describes a zoonotic disease?",
+      "hi": "कौन-सा कथन जूनोटिक रोग (Zoonotic disease) का सही वर्णन करता है?"
+    },
+    "options": {
+      "en": [
+        "It spreads only through contaminated food",
+        "It is caused by plant pathogens",
+        "It is a disease shared between vertebrate animals and humans",
+        "It is a disease confined to wildlife species only"
+      ],
+      "hi": [
+        "यह केवल दूषित भोजन से फैलता है",
+        "यह पादप रोगजनकों के कारण होता है",
+        "यह कशेरुकी जंतुओं (Vertebrate animals) और मनुष्यों के बीच साझा होने वाला रोग है",
+        "यह केवल वन्यजीव प्रजातियों तक सीमित रोग है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the World Health Organization (WHO), a Zoonosis (zoonotic disease — from Greek 'zoon' = animal + 'nosos' = disease) is any infectious disease or infection that is naturally transmissible and shared between vertebrate animals and humans. Zoonotic pathogens may be viral (Rabies, Ebola, Nipah, COVID-19/SARS-CoV-2, Avian Influenza, Mpox), bacterial (Plague, Anthrax, Brucellosis, Leptospirosis), parasitic (Toxoplasmosis, Taeniasis), or prion-based.",
+      "hi": "विश्व स्वास्थ्य संगठन (WHO) की परिभाषा के अनुसार, 'जूनोटिक रोग' (Zoonosis) ऐसे संक्रामक रोग होते हैं जो प्राकृतिक रूप से कशेरुकी जंतुओं (Vertebrate animals) और मनुष्यों के बीच फैलते और साझा होते हैं—जैसे रेबीज, प्लेग, निपाह, इबोला, बर्ड फ्लू (एवियन इन्फ्लुएंजा), एंथ्रेक्स और कोविड-19।"
+    },
+    "whyWrong": {
+      "en": "• Option A is too narrow: zoonoses spread via bites (Rabies), vectors like fleas/mosquitoes (Plague, Japanese Encephalitis), aerosols (Avian flu), direct contact, as well as contaminated food/milk (Brucellosis).\n• Option B is false because plant pathogens do not cause zoonoses.\n• Option D describes wildlife-only epizootic diseases, NOT zoonoses (which cross the animal–human barrier).",
+      "hi": "• विकल्प A अधूरा है क्योंकि जूनोटिक रोग केवल भोजन से नहीं बल्कि काटने (रेबीज), कीट वाहकों (प्लेग), सीधे संपर्क या श्वसन से भी फैलते हैं।\n• विकल्प B (पादप रोगजनक) और विकल्प D (केवल वन्यजीवों तक सीमित) जूनोसिस की परिभाषा के विपरीत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Global Epidemiology Fact: Roughly 60% of all known human infectious diseases and ~75% of all emerging infectious diseases are ZOONOTIC in origin—driving the global 'One Health' approach (integrating Human, Animal, and Environmental health).",
+      "hi": "मानव के लगभग 60% ज्ञात और ~75% उभरते संक्रामक रोग जूनोटिक मूल के हैं—इसी से निपटने के लिए विश्व स्तर पर 'वन हेल्थ' (One Health — मानव, पशु व पर्यावरण स्वास्थ्य का एकीकरण) दृष्टिकोण अपनाया गया है।"
+    },
+    "didYouKnow": {
+      "en": "Every year, 6 July is observed as 'World Zoonoses Day' to commemorate 6 July 1885, the day French scientist Louis Pasteur successfully administered the very first rabies vaccine to a 9-year-old boy named Joseph Meister!",
+      "hi": "प्रतिवर्ष 6 जुलाई को 'विश्व जूनोसिस दिवस' मनाया जाता है, क्योंकि 6 जुलाई 1885 को ही लुई पाश्चर ने पहली बार रेबीज के टीके का सफल प्रयोग किया था!"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_96",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Immunology (Antibodies & Allergy)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Type I (Immediate) hypersensitivity is mediated primarily by:",
+      "hi": "टाइप-I (त्वरित / Immediate) अतिसंवेदनशीलता मुख्य रूप से किसके द्वारा मध्यस्थ होती है?"
+    },
+    "options": {
+      "en": [
+        "IgA",
+        "IgG",
+        "IgM",
+        "IgE"
+      ],
+      "hi": [
+        "IgA",
+        "IgG",
+        "IgM",
+        "IgE"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Type I (Immediate / Anaphylactic) hypersensitivity—which includes common allergies like hay fever, allergic asthma, hives, food allergies, and life-threatening anaphylactic shock—is mediated primarily by Immunoglobulin E (IgE) antibodies (NCERT Class 12 Human Health and Disease). Upon re-exposure to an allergen (pollen, dust mites, peanuts), allergen cross-linking of IgE bound to Mast cells and Basophils triggers rapid degranulation, releasing HISTAMINE and SEROTONIN within minutes.",
+      "hi": "टाइप-I (त्वरित) अतिसंवेदनशीलता—जिसमें एलर्जी, अस्थमा, पित्ती और एनाफिलेक्टिक शॉक शामिल हैं—मुख्य रूप से इम्युनोग्लोबुलिन E (IgE) एंटीबॉडी द्वारा मध्यस्थ होती है (NCERT कक्षा 12)। एलर्जन के संपर्क में आते ही मास्ट कोशिकाओं से जुड़े IgE सक्रिय होकर तेज़ी से 'हिस्टामाइन' और 'सेरोटोनिन' रसायन मुक्त करते हैं।"
+    },
+    "whyWrong": {
+      "en": "Each of the other immunoglobulins plays a distinct signature role frequently asked in competitive exams:\n• IgA (Option A): Secretory antibody abundant in mother's first milk (Colostrum), saliva, tears, and mucosal secretions (provides passive immunity to newborns).\n• IgG (Option B): Most abundant serum antibody (~75–80%) and the ONLY antibody that crosses the PLACENTA from mother to foetus; mediates Type II & III hypersensitivity.\n• IgM (Option C): Largest pentameric antibody and the FIRST antibody produced during a primary immune response.",
+      "hi": "अन्य इम्युनोग्लोबुलिन की विशिष्ट भूमिकाएँ:\n• IgA: माँ के प्रथम दूध (कोलोस्ट्रम), लार व आँसुओं में प्रचुर (श्लेष्मा प्रतिरक्षा)।\n• IgG: रक्त में सर्वाधिक (~75–80%) और प्लेसेंटा (अपरा) को पार करने वाली एकमात्र एंटीबॉडी।\n• IgM: सबसे बड़ी पेंटामेरिक एंटीबॉडी, जो संक्रमण के विरुद्ध सबसे पहले बनती है।"
+    },
+    "keyTakeaway": {
+      "en": "5 Antibody Classes Trick ('GAMED'): IgG (crosses placenta, most abundant) • IgA (colostrum/mucosa) • IgM (largest, 1st responder) • IgE (Allergy / Type I hypersensitivity & parasitic worms) • IgD (B-cell surface receptor). Allergy symptoms are rapidly relieved by Antihistamines, Adrenaline, and Steroids.",
+      "hi": "5 एंटीबॉडी ट्रिक ('GAMED'): IgG (प्लेसेंटा पार) • IgA (कोलोस्ट्रम) • IgM (सबसे बड़ी, प्रथम प्रतिक्रिया) • IgE (एलर्जी / टाइप-I अतिसंवेदनशीलता) • IgD।"
+    },
+    "didYouKnow": {
+      "en": "In the Gell and Coombs classification of 4 hypersensitivity types, Types I, II, and III are antibody-mediated, whereas Type IV (Delayed-type hypersensitivity — e.g., Tuberculin/Mantoux skin test and poison ivy rash) is strictly T-cell mediated (NO antibodies involved)!",
+      "hi": "अतिसंवेदनशीलता के 4 प्रकारों में टाइप I, II और III एंटीबॉडी द्वारा मध्यस्थ होते हैं, जबकि टाइप-IV (विलंबित अतिसंवेदनशीलता, जैसे टीबी का मोंटॉक्स टेस्ट) बिना एंटीबॉडी के सीधे T-कोशिकाओं द्वारा होता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_97",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Genetics (Mendelian Inheritance)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Which of the following is NOT a Mendelian law of inheritance?",
+      "hi": "निम्नलिखित में से कौन-सा मेंडल का वंशागति का नियम (Mendelian law of inheritance) नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Law of Dominance",
+        "Law of Segregation",
+        "Law of Independent Assortment",
+        "Law of Purity of Gametes"
+      ],
+      "hi": [
+        "प्रभाविता का नियम (Law of Dominance)",
+        "वियोजन / पृथक्करण का नियम (Law of Segregation)",
+        "स्वतंत्र अपव्यूहन का नियम (Law of Independent Assortment)",
+        "युग्मकों की शुद्धता का नियम (Law of Purity of Gametes)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In standard NCERT Class 12 Biology (Principles of Inheritance and Variation), Gregor Mendel's formal principles are stated as exactly THREE named laws: (1) Law of Dominance, (2) Law of Segregation, and (3) Law of Independent Assortment. 'Law of Purity of Gametes' (Option D) is NOT a separate fourth Mendelian law—it is merely a later descriptive synonym/corollary coined to explain the outcome of the Law of Segregation (that each gamete receives only one pure allele for a trait). Because A, B, and C list all three official NCERT-named laws verbatim, Option D is the odd one out.",
+      "hi": "मानक NCERT कक्षा 12 जीव विज्ञान के अनुसार ग्रेगर मेंडल के तीन प्रमुख नियम हैं: (1) प्रभाविता का नियम, (2) वियोजन/पृथक्करण का नियम, और (3) स्वतंत्र अपव्यूहन का नियम। 'युग्मकों की शुद्धता का नियम' (विकल्प D) मेंडल का कोई अलग चौथा नियम नहीं है—बल्कि यह केवल 'वियोजन के नियम' का एक वैकल्पिक/व्याख्यात्मक नाम (उप-प्रमेय) है। चूंकि A, B और C तीनों आधिकारिक नियम हैं, अतः विकल्प D विषम (उत्तर) है।"
+    },
+    "whyWrong": {
+      "en": "• Options A, B, and C are the exact textbook titles of Mendel's Three Laws derived from his 1856–1863 hybridization experiments on Garden Pea (Pisum sativum, 7 contrasting traits).\n• Conceptual Note: Strictly speaking, the Law of Segregation IS universally valid (no exceptions) and IS also nicknamed the 'Law of Purity of Gametes', whereas Law of Dominance has exceptions (Incomplete Dominance in Snapdragon & Co-dominance in ABO blood groups) and Law of Independent Assortment has the exception of Linkage—so keep both the exam-key distinction (D) and this biological nuance in mind.",
+      "hi": "• विकल्प A, B और C मेंडल के मटर (Pisum sativum) प्रयोगों के तीनों मानक नियम हैं।\n• अवधारणात्मक नोट: वैज्ञानिक रूप से 'वियोजन का नियम' सार्वत्रिक है (इसका कोई अपवाद नहीं) और इसी को 'युग्मकों की शुद्धता का नियम' भी कहा जाता है, जबकि प्रभाविता के नियम (अपूर्ण प्रभाविता व सह-प्रभाविता) और स्वतंत्र अपव्यूहन के नियम (सहलग्नता/Linkage) के अपवाद मौजूद हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Mendel's 3 Laws & Standard Ratios: Monohybrid Cross (Law of Dominance & Law of Segregation) → Phenotypic ratio 3:1, Genotypic ratio 1:2:1 | Dihybrid Cross (Law of Independent Assortment) → Phenotypic ratio 9:3:3:1 | Universally valid without ANY exception = ONLY Law of Segregation.",
+      "hi": "मेंडल के अनुपात: एकसंकर क्रॉस → लक्षणप्ररूप 3:1, जीनप्ररूप 1:2:1 | द्विसंकर क्रॉस → लक्षणप्ररूप 9:3:3:1 | बिना किसी अपवाद वाला एकमात्र सार्वत्रिक नियम = वियोजन का नियम।"
+    },
+    "didYouKnow": {
+      "en": "Mendel's 1865 paper remained unrecognized for 34 years until it was independently rediscovered in 1900 by three European botanists: Hugo de Vries (Netherlands), Carl Correns (Germany), and Erich von Tschermak (Austria)—and it was Carl Correns who actually formulated Mendel's results into the formal 'Laws'!",
+      "hi": "मेंडल के 1865 के शोध-पत्र की 34 वर्षों बाद 1900 में तीन वैज्ञानिकों—ह्यूगो डी व्रीज़, कार्ल कोरेंस और एरिक वॉन शेरमाक—ने स्वतंत्र रूप से पुनः खोज की थी।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_98",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Molecular Biology (DNA Double Helix)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In the DNA double helix model proposed by Watson and Crick, the two strands of DNA run:",
+      "hi": "वाटसन और क्रिक द्वारा प्रस्तावित डीएनए द्विकुंडली (DNA double helix) मॉडल में डीएनए के दोनों रज्जुक (Strands) किस प्रकार चलते हैं?"
+    },
+    "options": {
+      "en": [
+        "Parallel",
+        "Anti-Parallel",
+        "Circular",
+        "Perpendicular"
+      ],
+      "hi": [
+        "समानांतर (Parallel)",
+        "प्रति-समानांतर (Anti-Parallel)",
+        "वृत्ताकार (Circular)",
+        "लंबवत (Perpendicular)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the iconic right-handed B-DNA Double Helix model proposed by James Watson and Francis Crick in 1953 (drawing on Rosalind Franklin & Maurice Wilkins' X-ray diffraction data and Erwin Chargaff's base-pairing rules), the two polynucleotide chains run with ANTI-PARALLEL polarity: one strand runs in the 5' → 3' direction (from free phosphate at 5' carbon to free –OH at 3' carbon) while its complementary partner runs in the exact opposite 3' → 5' direction. This anti-parallel orientation is geometrically required for stable hydrogen bonding between complementary purines and pyrimidines (A=T with 2 H-bonds; G≡C with 3 H-bonds).",
+      "hi": "1953 में जेम्स वाटसन और फ्रांसिस क्रिक द्वारा प्रस्तावित डीएनए द्विकुंडली मॉडल में दोनों पॉलीन्यूक्लियोटाइड श्रृंखलाएँ 'प्रति-समानांतर' (Anti-parallel) ध्रुवता में चलती हैं: एक श्रृंखला 5' → 3' दिशा में होती है तो दूसरी ठीक विपरीत 3' → 5' दिशा में। पूरक नाइट्रोजनी क्षारों (A=T के बीच 2 हाइड्रोजन बंध और G≡C के बीच 3 हाइड्रोजन बंध) के स्थिर युग्मन के लिए यह प्रति-समानांतर व्यवस्था अनिवार्य है।"
+    },
+    "whyWrong": {
+      "en": "• Parallel (Option A): Two strands running 5'→3' in the same direction cannot form canonical Watson–Crick base pairs.\n• Circular (Option C): Describes the overall topology of prokaryotic bacterial/mitochondrial/plasmid DNA, NOT the relative orientation of the two complementary strands.\n• Perpendicular (Option D): Geometrically impossible in a double helix.",
+      "hi": "• समानांतर (A) दिशा में वाटसन-क्रिक क्षार युग्मन संभव नहीं है; वृत्ताकार (C) प्रोकैरियोटिक/प्लाज्मिड DNA की समग्र आकृति को दर्शाता है, न कि दोनों श्रृंखलाओं की सापेक्ष दिशा को।"
+    },
+    "keyTakeaway": {
+      "en": "B-DNA Key Numbers (NCERT Class 12): Diameter = 20 Å (2 nm) • Pitch of one full turn = 34 Å (3.4 nm) • Base pairs per turn = 10 bp • Distance between adjacent base pairs = 3.4 Å (0.34 nm) • Backbone = Deoxyribose Sugar + Phosphate (phosphodiester bonds) • Chargaff's Rule: A = T, G = C, so (A + G) / (T + C) = 1.",
+      "hi": "B-DNA के मुख्य मान: व्यास = 20 Å • एक घुमाव की लंबाई (पिच) = 34 Å (10 क्षार युग्म) • दो क्षार युग्मों की दूरी = 3.4 Å • शार्गाफ नियम: A = T और G = C (अर्थात A+G = T+C)।"
+    },
+    "didYouKnow": {
+      "en": "James Watson, Francis Crick, and Maurice Wilkins shared the 1962 Nobel Prize in Physiology or Medicine for elucidating the DNA double helix; Rosalind Franklin—whose crucial X-ray 'Photo 51' revealed the helical geometry—had tragically passed away in 1958, and Nobel Prizes are not awarded posthumously.",
+      "hi": "1962 का मेडिसिन नोबेल पुरस्कार वाटसन, क्रिक और मॉरिस विल्किंस को मिला था; महत्वपूर्ण एक्स-रे 'फोटो 51' लेने वाली रोज़ालिंड फ्रैंकलिन का 1958 में निधन हो जाने के कारण उन्हें नोबेल नहीं मिल सका।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_99",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Genetics (Chromosomal Theory & Linkage)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who popularized Drosophila as a genetic model organism?",
+      "hi": "आनुवंशिक मॉडल जीव (Genetic model organism) के रूप में ड्रोसोफिला (Drosophila / फल मक्खी) को किसने लोकप्रिय बनाया?"
+    },
+    "options": {
+      "en": [
+        "Gregor Mendel",
+        "Rosalind Franklin",
+        "Thomas Hunt Morgan",
+        "James Watson"
+      ],
+      "hi": [
+        "ग्रेगर मेंडल",
+        "रोज़ालिंड फ्रैंकलिन",
+        "थॉमस हंट मॉर्गन (Thomas Hunt Morgan)",
+        "जेम्स वाटसन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "American evolutionary biologist and geneticist Thomas Hunt Morgan ('Father of Experimental Genetics', 1933 Nobel Prize in Physiology or Medicine) popularized the tiny fruit fly, Drosophila melanogaster, in his famous 'Fly Room' at Columbia University (1910 onwards). Working on white-eyed mutant flies, Morgan experimentally verified the Chromosomal Theory of Inheritance (proposed earlier by Sutton & Boveri in 1902) and discovered Sex-linked Inheritance, Genetic Linkage, and Recombination/Crossing-over.",
+      "hi": "अमेरिकी आनुवंशिकीविद् थॉमस हंट मॉर्गन ('प्रायोगिक आनुवंशिकी के जनक', 1933 मेडिसिन नोबेल) ने 1910 में कोलंबिया विश्वविद्यालय में फल मक्खी 'ड्रोसोफिला मेलानोगास्टर' (Drosophila melanogaster) को आनुवंशिकी के मॉडल जीव के रूप में लोकप्रिय बनाया। उन्होंने सटन-बोवेरी के 'वंशागति के क्रोमोसोम सिद्धांत' का प्रायोगिक सत्यापन किया तथा लिंग-सहलग्न वंशागति (Sex-linked inheritance), सहलग्नता (Linkage) और पुनर्योजन की खोज की।"
+    },
+    "whyWrong": {
+      "en": "• Gregor Mendel (Option A): 'Father of Genetics', worked on Garden Pea (Pisum sativum), NOT Drosophila.\n• Rosalind Franklin (Option B): X-ray crystallographer who captured 'Photo 51' of DNA structure.\n• James Watson (Option D): Co-discoverer of the DNA double-helix structure (1953) with Francis Crick.",
+      "hi": "• ग्रेगर मेंडल ने उद्यान मटर (Pisum sativum) पर प्रयोग किए थे।\n• रोज़ालिंड फ्रैंकलिन ने DNA की एक्स-रे 'फोटो 51' ली थी और जेम्स वाटसन ने क्रिक के साथ DNA द्विकुंडली मॉडल दिया था।"
+    },
+    "keyTakeaway": {
+      "en": "Why Morgan chose Drosophila melanogaster (NCERT Class 12): (1) Easily grown on simple synthetic medium in lab; (2) Very short life cycle (~2 weeks); (3) Single mating produces large progeny; (4) Clear sexual dimorphism (males smaller than females); (5) Easily observable hereditary traits under low-power microscope & only 4 pairs of chromosomes (2n = 8).",
+      "hi": "मॉर्गन ने ड्रोसोफिला क्यों चुना? छोटा जीवन चक्र (~2 सप्ताह), एक ही संगम से अधिक संतानें, नर-मादा में स्पष्ट अंतर (लैंगिक द्विरूपता), और केवल 4 जोड़ी गुणसूत्र (2n = 8)।"
+    },
+    "didYouKnow": {
+      "en": "Morgan's brilliant undergraduate student Alfred Sturtevant created the world's FIRST Genetic Linkage Map in 1913 using recombination frequencies in Drosophila—and 1% recombination frequency is defined as 1 centimorgan (cM) or 1 map unit, named in honour of Thomas Hunt Morgan!",
+      "hi": "मॉर्गन के शिष्य अल्फ्रेड स्टर्टेवैंट ने 1913 में ड्रोसोफिला में पुनर्योजन आवृत्ति से विश्व का पहला जीन मानचित्र (Genetic Map) बनाया था; आनुवंशिक दूरी की इकाई 'सेंटीमॉर्गन' (cM) मॉर्गन के सम्मान में ही रखी गई है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_100",
+    "subject": "Science",
+    "subSubject": "Biology",
+    "topic": "Evolution & Ecology (Adaptation)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "A trait that increases an organism's chance of survival is called:",
+      "hi": "वह लक्षण (Trait) जो किसी जीव के जीवित रहने की संभावना को बढ़ाता है, क्या कहलाता है?"
+    },
+    "options": {
+      "en": [
+        "Mutation",
+        "Adaptation",
+        "Variation",
+        "Hybrid"
+      ],
+      "hi": [
+        "उत्परिवर्तन (Mutation)",
+        "अनुकूलन (Adaptation)",
+        "विविधता (Variation)",
+        "संकर (Hybrid)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In evolutionary biology and ecology (NCERT Class 12 Organisms and Populations), an ADAPTATION is any morphological, physiological, or behavioural attribute/trait evolved over generations through Natural Selection that enables an organism to survive and reproduce more effectively in its specific habitat (e.g., thick cuticle and spines in desert cacti/Opuntia, blubber in Arctic seals, CAM photosynthesis, or internal fat oxidation in Kangaroo rat).",
+      "hi": "विकासवादी जीव विज्ञान एवं पारिस्थितिकी (NCERT कक्षा 12) में 'अनुकूलन' (Adaptation) जीव का वह आकारिकीय, कार्यिकीय या व्यावहारिक लक्षण है जो प्राकृतिक वरण द्वारा विकसित होता है और जीव को अपने आवास में जीवित रहने व प्रजनन करने की संभावना को बढ़ाता है (जैसे मरुस्थलीय नागफनी में पत्तियों का काँटों में बदलना, सील में ब्लबर वसा परत, या कंगारू चूहे में आंतरिक वसा ऑक्सीकरण)।"
+    },
+    "whyWrong": {
+      "en": "• Mutation (Option A): A sudden, random, heritable change in DNA sequence—mutations can be neutral, harmful, or rarely beneficial (they provide raw material, NOT necessarily a survival advantage).\n• Variation (Option C): General genetic/phenotypic differences among individuals of a species (includes neutral or disadvantageous traits as well).\n• Hybrid (Option D): Offspring resulting from cross-breeding two genetically distinct parents/varieties.",
+      "hi": "• उत्परिवर्तन (A): DNA में अचानक होने वाला यादृच्छिक परिवर्तन, जो हानिकारक, उदासीन या लाभकारी कुछ भी हो सकता है।\n• विविधता (C): एक ही प्रजाति के जीवों के बीच पाए जाने वाले सभी सामान्य अंतर।\n• संकर (D): दो भिन्न जनकों के संकरण से उत्पन्न संतान।"
+    },
+    "keyTakeaway": {
+      "en": "Key Evolutionary & Ecological Adaptation Rules: Allen's Rule (mammals in colder climates have shorter ears & limbs to minimize heat loss) • Bergmann's Rule (larger body size in colder climates) • Darwin's Natural Selection = 'Survival of the Fittest' (reproductive fitness driven by beneficial adaptations).",
+      "hi": "प्रमुख अनुकूलन नियम: एलन का नियम (ठंडे क्षेत्रों के स्तनधारियों के कान व पाद छोटे होते हैं ताकि ऊष्मा हानि कम हो) • बर्गमैन का नियम (ठंडे क्षेत्रों में बड़ा शरीर आकार) • डार्विन का प्राकृतिक वरण।"
+    },
+    "didYouKnow": {
+      "en": "Short-term reversible physiological adjustments by an individual to a new environment—such as humans producing more RBCs and breathing faster at high altitudes like Leh/Rohtang Pass to cope with Altitude Sickness—are called 'Acclimatization', whereas genetic evolutionary traits across generations are 'Adaptations'.",
+      "hi": "अधिक ऊँचाई (जैसे लेह/रोहतांग दर्रा) पर जाने पर मानव शरीर द्वारा थोड़े समय में अधिक RBC बनाना 'पर्यानुकूलन' (Acclimatization) कहलाता है, जबकि पीढ़ियों में विकसित स्थायी आनुवंशिक गुण 'अनुकूलन' (Adaptation) होते हैं।"
+    }
   }
 ];
