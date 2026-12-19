@@ -1,10 +1,10 @@
 window.APP_CONFIG = {
-  version: "v5.3 • Topic & Custom Studio",
+  version: "v5.5 • Strict Exam & Subject Filter",
   whatsappNumber: "",
   announcements: [
-    { tag: "NEW", text: "Multi-dimensional Exam Explorer (Board → Exam → Tier → Subject) is live!" },
-    { tag: "PRO", text: "Switch between EN & हिंदी anytime during tests or solutions." },
-    { tag: "NEW", text: "BPSC TRE 3.0 English & Hindi Language questions added!" }
+    { tag: "NEW", text: "Strict Commission & Subject-wise filtering is now live — zero cross-exam mixing!" },
+    { tag: "NEW", text: "BPSC AEDO Phase-III & BPSC TRE 3.0 (GS + Chemistry + Language) questions updated!" },
+    { tag: "PRO", text: "Switch between EN & हिंदी anytime during tests or solutions." }
   ],
   subjects: [
     { id: "History", name: "History", icon: "🏛️", bg: "rgba(245,158,11,0.15)", color: "#f59e0b" },
@@ -20,13 +20,27 @@ window.APP_CONFIG = {
     {
       id: "SSC",
       name: "SSC EXAMS",
-      sub: "CGL, CHSL, MTS (+2 / -0.50 Pattern)",
+      sub: "CGL, CHSL (+2 / -0.50 Pattern)",
       icon: "🏛️",
       badge: "NEW",
       badgeType: "new",
       exams: [
-        { id: "SSC CGL", name: "SSC CGL", sub: "Combined Graduate Level", icon: "🎓", stages: ["Tier-1", "Tier-2"] },
-        { id: "SSC CHSL", name: "SSC CHSL", sub: "10+2 LDC & DEO", icon: "📝", stages: ["Tier-1", "Tier-2"] }
+        {
+          id: "SSC CGL",
+          name: "SSC CGL",
+          sub: "Combined Graduate Level",
+          icon: "🎓",
+          stages: ["Tier-1", "Tier-2"],
+          matchExams: ["SSC CGL"]
+        },
+        {
+          id: "SSC CHSL",
+          name: "SSC CHSL",
+          sub: "10+2 LDC & DEO",
+          icon: "📝",
+          stages: ["Tier-1", "Tier-2"],
+          matchExams: ["SSC CHSL"]
+        }
       ]
     },
     {
@@ -37,21 +51,57 @@ window.APP_CONFIG = {
       badge: "NEW",
       badgeType: "new",
       exams: [
-        { id: "RRB NTPC", name: "RRB NTPC", sub: "Graduate & Undergraduate", icon: "🚄", stages: ["CBT-1", "CBT-2"] },
-        { id: "RRB Group D", name: "RRB Group D", sub: "Level-1 Posts", icon: "⚙️", stages: ["CBT-1"] }
+        {
+          id: "RRB NTPC",
+          name: "RRB NTPC",
+          sub: "Graduate & Undergraduate",
+          icon: "🚄",
+          stages: ["CBT-1", "CBT-2"],
+          matchExams: ["RRB NTPC"]
+        },
+        {
+          id: "RRB Group D",
+          name: "RRB Group D",
+          sub: "Level-1 Posts",
+          icon: "⚙️",
+          stages: ["CBT-1"],
+          matchExams: ["RRB Group D"]
+        }
       ]
     },
     {
       id: "BPSC",
       name: "BIHAR STATE EXAMS",
-      sub: "BPSC Prelims, BSSC Inter-Level, BPSC TRE",
+      sub: "BPSC, BSSC & BPSC TRE (Teacher)",
       icon: "📜",
       badge: "NEW",
       badgeType: "new",
       exams: [
-        { id: "BPSC", name: "BPSC Combined", sub: "Civil Services Prelims", icon: "🏛️", stages: ["Prelims"] },
-        { id: "BSSC", name: "BSSC Inter-Level", sub: "2nd Inter-Level Exam", icon: "📚", stages: ["Prelims", "Mains"] },
-        { id: "BPSC TRE 3.0", name: "BPSC TRE 3.0", sub: "Teacher Recruitment (Class 11-12)", icon: "👨‍🏫", stages: ["Written Exam"] }
+        {
+          id: "BPSC",
+          name: "BPSC",
+          sub: "Combined, ASO, AEDO & Commission Exams",
+          icon: "🏛️",
+          stages: [],
+          matchExams: ["BPSC", "BPSC ASO", "BPSC AEDO"],
+          excludeExams: ["TRE"]
+        },
+        {
+          id: "BSSC",
+          name: "BSSC",
+          sub: "Bihar Staff Selection Commission",
+          icon: "📚",
+          stages: [],
+          matchExams: ["BSSC"]
+        },
+        {
+          id: "BPSC TRE 3.0",
+          name: "BPSC TRE 3.0",
+          sub: "Teacher Recruitment (Language, GS & Subject)",
+          icon: "👨‍🏫",
+          stages: [],
+          matchExams: ["BPSC TRE"]
+        }
       ]
     },
     {
