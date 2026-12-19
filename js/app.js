@@ -7,7 +7,7 @@ let savedIds = JSON.parse(localStorage.getItem('sh5_saved') || '[]');
 let stats = JSON.parse(localStorage.getItem('sh5_stats') || '{"attempted":0,"correct":0}');
 let subStats = JSON.parse(localStorage.getItem('sh5_sub_stats') || '{}');
 let testHistory = JSON.parse(localStorage.getItem('sh5_history') || '[]');
-let activeTarget = JSON.parse(localStorage.getItem('sh5_target') || '{"exam":"SSC CGL","sub":"Tier-1 & Tier-2 • Subject-wise","icon":"🏛️"}');
+let activeTarget = JSON.parse(localStorage.getItem('sh5_target') || '{"exam":"BPSC","sub":"Combined, ASO, AEDO & Commission Exams","icon":"🏛️"}');
 
 let taxLevel = 1, selBoard = null, selExam = null, selStage = null;
 let selectedTopicSubject = null;
@@ -18,6 +18,10 @@ let calcPos = 2, calcNeg = 0.5;
 let activeQs = [], curIdx = 0, answers = [], visited = [], markedReview = [];
 let totalTimeSec = 0, timerSec = 0, timerId = null, lastResultData = [], currentSolFilter = 'all';
 let selectedReportIssue = 'Wrong Answer Key';
+
+const OPT_TAGS = ['A', 'B', 'C', 'D', 'E'];
+const getOptTag = (i) => OPT_TAGS[i] || String.fromCharCode(65 + i);
+const escJs = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
 
 const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en || v.hi || ''));
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
@@ -64,7 +68,10 @@ function getPrimarySource(q) {
   }
   let primaryExam = q.subject || 'PYQ';
   if (Array.isArray(q.exams) && q.exams.length) {
-    const specific = q.exams.find(e => e.toLowerCase().includes('aedo') || e.toLowerCase().includes('tre') || e.toLowerCase().includes('aso'));
+    const specific = q.exams.find(e => {
+      const low = e.toLowerCase();
+      return low.includes('aedo') || low.includes('tre') || low.includes('aso') || low.includes('bssc');
+    });
     primaryExam = specific || q.exams[0];
   }
   return {
@@ -75,10 +82,51 @@ function getPrimarySource(q) {
   };
 }
 
+// --- STRICT EXAM CONFIG MATCHING (NO CROSS-EXAM LEAKAGE) ---
+function findExamConfig(examKey) {
+  const key = String(examKey || '').toLowerCase().trim();
+  if (!key) return null;
+  for (const b of (CFG.boards || [])) {
+    for (const e of (b.exams || [])) {
+      if (e.id.toLowerCase() === key || e.name.toLowerCase() === key) return e;
+    }
+  }
+  // Legacy saved target name compatibility
+  for (const b of (CFG.boards || [])) {
+    for (const e of (b.exams || [])) {
+      if (key.includes('tre') && e.id.toLowerCase().includes('tre')) return e;
+      if (key.includes('bssc') && e.id.toLowerCase() === 'bssc') return e;
+      if (key.includes('bpsc') && !key.includes('tre') && e.id.toLowerCase() === 'bpsc') return e;
+    }
+  }
+  return null;
+}
+
+function matchesExamConfig(q, examKey) {
+  const key = String(examKey || '').toLowerCase().trim();
+  if (!key) return false;
+
+  const primaryExam = String(getPrimarySource(q).exam || '').toLowerCase().trim();
+  const examObj = findExamConfig(examKey);
+
+  if (examObj) {
+    if (Array.isArray(examObj.excludeExams) && examObj.excludeExams.some(ex => primaryExam.includes(ex.toLowerCase()))) {
+      return false;
+    }
+    if (Array.isArray(examObj.matchExams) && examObj.matchExams.length) {
+      return examObj.matchExams.some(m => primaryExam.includes(m.toLowerCase()));
+    }
+    return primaryExam.includes(examObj.id.toLowerCase());
+  }
+
+  if (key === 'bpsc' && primaryExam.includes('tre')) return false;
+  return primaryExam.includes(key);
+}
+
 function getSourceBadgeHtml(q) {
   const s = getPrimarySource(q);
   const shortLabel = [s.exam, q.year || s.date].filter(Boolean).join(' ');
-  const safeId = String(q.id || '').replace(/'/g, "\\'");
+  const safeId = escJs(q.id || '');
   return `<button type="button" class="src-pill" onclick="openSourceModal('${safeId}')"><span>${shortLabel || 'PYQ'}</span><span class="src-pill-ico">ⓘ</span></button>`;
 }
 
@@ -103,7 +151,7 @@ function openSourceModal(qId) {
       ${s.stage ? `<div class="src-row"><span>Stage / Phase</span><strong>${s.stage}</strong></div>` : ''}
       ${s.date ? `<div class="src-row"><span>Exam Date / Year</span><strong>${s.date}</strong></div>` : ''}
       ${s.shift ? `<div class="src-row"><span>Shift / Set</span><strong>${s.shift}</strong></div>` : ''}
-      <div class="src-row"><span>Subject</span><strong>${q.subject || 'General'}</strong></div>
+      <div class="src-row"><span>Subject</span><strong>${q.subject || 'General'}${q.subSubject ? ` (${q.subSubject})` : ''}</strong></div>
       ${q.topic ? `<div class="src-row"><span>Topic</span><strong>${q.topic}</strong></div>` : ''}
       ${q.difficulty ? `<div class="src-row"><span>Difficulty</span><strong>${q.difficulty}</strong></div>` : ''}
       <div class="src-row"><span>Question ID</span><strong style="font-size:11px; color:var(--muted);">${q.id}</strong></div>
@@ -119,9 +167,9 @@ function closeSourceModal() {
 }
 
 function initApp() {
-  document.getElementById('app-version').textContent = CFG.version || 'v5.4 • Clean Source & Smart Merger';
+  document.getElementById('app-version').textContent = CFG.version || 'v5.5 • Strict Exam & Subject Filter';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
-  document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Multi-Dimensional Tagging`;
+  document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Strict Exam Isolation`;
   document.getElementById('merger-cur-cnt').textContent = `${QUESTIONS.length} Questions`;
   document.getElementById('ticker-content').innerHTML = (CFG.announcements || []).map(a =>
     `<span class="ticker-item"><span class="ticker-new">[${a.tag}]</span>${a.text}</span>`
@@ -164,7 +212,7 @@ function renderHomeDashboard() {
   grid.innerHTML = (CFG.subjects || []).map(s => {
     const cnt = QUESTIONS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
     return `
-      <div class="sub-card" onclick="openConfigModal({ modeType: 'subject', subject: '${s.id}', title: '${s.name} — All Exams' })">
+      <div class="sub-card" style="${cnt === 0 ? 'opacity:0.55;' : ''}" onclick="${cnt === 0 ? `alert('No questions uploaded in ${escJs(s.name)} yet (0 Questions).')` : `openConfigModal({ modeType: 'subject', subject: '${escJs(s.id)}', title: '${escJs(s.name)} — All Exams' })`}">
         <div class="sub-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
         <div>
           <h4>${s.name}</h4>
@@ -211,7 +259,7 @@ function renderTopicHub() {
       const sQs = QUESTIONS.filter(item => (item.subject || '').toLowerCase() === s.id.toLowerCase());
       const topicCount = new Set(sQs.map(item => (item.topic || 'General').trim()).filter(Boolean)).size;
       return `
-        <div class="board-card" onclick="selectTopicSubject('${s.id}', '${s.name}')">
+        <div class="board-card" style="${sQs.length === 0 ? 'opacity:0.55;' : ''}" onclick="selectTopicSubject('${escJs(s.id)}', '${escJs(s.name)}')">
           <div class="board-left">
             <div class="board-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
             <div>
@@ -248,10 +296,10 @@ function renderTopicHub() {
   }
 
   box.innerHTML = topics.map(([tName, cnt]) => {
-    const safeTitle = `${selectedTopicSubject.name}: ${tName}`.replace(/'/g, "\\'");
-    const safeTopic = tName.replace(/'/g, "\\'");
+    const safeTitle = escJs(`${selectedTopicSubject.name}: ${tName}`);
+    const safeTopic = escJs(tName);
     return `
-      <div class="board-card" onclick="openConfigModal({ modeType: 'topic', subject: '${selectedTopicSubject.id}', topic: '${safeTopic}', title: '${safeTitle}' })">
+      <div class="board-card" onclick="openConfigModal({ modeType: 'topic', subject: '${escJs(selectedTopicSubject.id)}', topic: '${safeTopic}', title: '${safeTitle}' })">
         <div class="board-left">
           <div class="board-ico">📌</div>
           <div>
@@ -278,7 +326,7 @@ function openCustomizeHub() {
   box.innerHTML = (CFG.subjects || []).map(s => {
     const cnt = QUESTIONS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
     return `
-      <div class="board-card" onclick="openConfigModal({ modeType: 'subject', subject: '${s.id}', title: 'Custom ${s.name} Quiz' })">
+      <div class="board-card" style="${cnt === 0 ? 'opacity:0.55;' : ''}" onclick="${cnt === 0 ? `alert('No questions uploaded in ${escJs(s.name)} yet (0 Questions).')` : `openConfigModal({ modeType: 'subject', subject: '${escJs(s.id)}', title: 'Custom ${escJs(s.name)} Quiz' })`}">
         <div class="board-left">
           <div class="board-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
           <div>
@@ -286,34 +334,33 @@ function openCustomizeHub() {
             <div class="board-sub">${cnt} Questions available • Filter by level, year & shift</div>
           </div>
         </div>
-        <span style="color:var(--primary); font-weight:700; font-size:13px;">Customize ›</span>
+        <span style="color:${cnt ? 'var(--primary)' : 'var(--muted)'}; font-weight:700; font-size:13px;">${cnt ? 'Customize ›' : '0 Qs'}</span>
       </div>
     `;
   }).join('');
   switchTab('customize');
 }
 
+// --- STRICT QUESTION RESOLVER (ZERO FALLBACKS) ---
 function resolveQuestions(filter, applyModalFilters = true) {
   let pool = [...QUESTIONS];
 
   if (filter && filter.modeType === 'subject') {
-    pool = pool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
+    pool = pool.filter(q => (q.subject || '').toLowerCase() === (filter.subject || '').toLowerCase());
   } else if (filter && filter.modeType === 'topic') {
     pool = pool.filter(q =>
       (q.subject || '').toLowerCase() === (filter.subject || '').toLowerCase() &&
       ((q.topic || 'General').trim().toLowerCase() === (filter.topic || '').trim().toLowerCase())
     );
   } else if (filter && filter.modeType === 'exam') {
-    let examPool = pool.filter(q => (q.exams || []).some(e => e.toLowerCase().includes(filter.exam.toLowerCase())));
-    if (filter.stage) {
-      const stagePool = examPool.filter(q => (q.stage || '').toLowerCase() === filter.stage.toLowerCase());
-      if (stagePool.length) examPool = stagePool;
+    let examPool = pool.filter(q => matchesExamConfig(q, filter.exam));
+    if (filter.stage && filter.stage !== 'ALL') {
+      examPool = examPool.filter(q => (q.stage || '').toLowerCase() === filter.stage.toLowerCase());
     }
     if (filter.subject && filter.subject !== 'ALL') {
-      const subPool = examPool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
-      if (subPool.length) examPool = subPool;
+      examPool = examPool.filter(q => (q.subject || '').toLowerCase() === filter.subject.toLowerCase());
     }
-    pool = examPool.length ? examPool : [...QUESTIONS];
+    pool = examPool;
   }
 
   if (applyModalFilters) {
@@ -335,7 +382,7 @@ function resolveQuestions(filter, applyModalFilters = true) {
   return pool;
 }
 
-// 4-Level Dynamic Taxonomy
+// Dynamic Multi-Level Taxonomy (Skips Stage step cleanly when stages is empty)
 function openExamExplorer() {
   taxLevel = 1; selBoard = null; selExam = null; selStage = null;
   document.getElementById('exam-search').value = '';
@@ -345,9 +392,24 @@ function openExamExplorer() {
 
 function taxGoBack() {
   document.getElementById('exam-search').value = '';
-  if (taxLevel === 4) { taxLevel = 3; selStage = null; }
-  else if (taxLevel === 3) { taxLevel = 2; selExam = null; }
-  else if (taxLevel === 2) { taxLevel = 1; selBoard = null; }
+  if (taxLevel === 4) {
+    const hasStages = selExam && Array.isArray(selExam.stages) && selExam.stages.length > 0;
+    if (hasStages) {
+      taxLevel = 3;
+      selStage = null;
+    } else {
+      taxLevel = 2;
+      selExam = null;
+      selStage = null;
+    }
+  } else if (taxLevel === 3) {
+    taxLevel = 2;
+    selExam = null;
+    selStage = null;
+  } else if (taxLevel === 2) {
+    taxLevel = 1;
+    selBoard = null;
+  }
   renderTaxonomy();
 }
 
@@ -361,85 +423,139 @@ function renderTaxonomy() {
   if (taxLevel === 1) {
     crumbs.style.display = 'none';
     h.textContent = 'Choose Exam Board';
-    sub.textContent = 'Step 1 of 4 • Select board';
-    box.innerHTML = (CFG.boards || []).filter(b => b.name.toLowerCase().includes(q) || b.sub.toLowerCase().includes(q)).map(b => `
-      <div class="board-card ${b.comingSoon ? 'disabled' : ''}" onclick="${b.comingSoon ? "alert('Coming Soon!')" : `pickBoard('${b.id}')`}">
-        <div class="board-left">
-          <div class="board-ico">${b.icon}</div>
-          <div>
-            <div class="board-name">${b.name} ${b.badge ? `<span class="badge badge-${b.badgeType}">${b.badge}</span>` : ''}</div>
-            <div class="board-sub">${b.sub}</div>
+    sub.textContent = 'Select commission / exam board';
+    box.innerHTML = (CFG.boards || []).filter(b => b.name.toLowerCase().includes(q) || b.sub.toLowerCase().includes(q)).map(b => {
+      const boardTotal = (b.exams || []).reduce((acc, e) => acc + resolveQuestions({ modeType: 'exam', exam: e.id }, false).length, 0);
+      const countTxt = b.comingSoon ? '' : ` • ${boardTotal} Qs`;
+      return `
+        <div class="board-card ${b.comingSoon ? 'disabled' : ''}" onclick="${b.comingSoon ? "alert('Coming Soon!')" : `pickBoard('${escJs(b.id)}')`}">
+          <div class="board-left">
+            <div class="board-ico">${b.icon}</div>
+            <div>
+              <div class="board-name">${b.name} ${b.badge ? `<span class="badge badge-${b.badgeType}">${b.badge}</span>` : ''}</div>
+              <div class="board-sub">${b.sub}${countTxt}</div>
+            </div>
           </div>
+          <span style="color:var(--muted); font-size:18px;">›</span>
         </div>
-        <span style="color:var(--muted); font-size:18px;">›</span>
-      </div>
-    `).join('');
+      `;
+    }).join('');
   } else if (taxLevel === 2 && selBoard) {
     crumbs.style.display = 'flex';
     document.getElementById('crumb-label').textContent = `Boards › ${selBoard.name}`;
     h.textContent = selBoard.name;
-    sub.textContent = 'Step 2 of 4 • Select target exam';
-    box.innerHTML = selBoard.exams.filter(e => e.name.toLowerCase().includes(q)).map(e => `
-      <div class="board-card" onclick="pickExam('${e.id}')">
-        <div class="board-left">
-          <div class="board-ico">${e.icon}</div>
-          <div>
-            <div class="board-name">${e.name}</div>
-            <div class="board-sub">${e.sub} • ${(e.stages || []).join(', ')}</div>
+    sub.textContent = 'Select target exam / commission';
+    box.innerHTML = selBoard.exams.filter(e => e.name.toLowerCase().includes(q) || e.sub.toLowerCase().includes(q)).map(e => {
+      const exCnt = resolveQuestions({ modeType: 'exam', exam: e.id }, false).length;
+      const stageInfo = (e.stages && e.stages.length) ? ` • ${e.stages.join(', ')}` : '';
+      return `
+        <div class="board-card" style="${exCnt === 0 ? 'opacity:0.65;' : ''}" onclick="pickExam('${escJs(e.id)}')">
+          <div class="board-left">
+            <div class="board-ico">${e.icon}</div>
+            <div>
+              <div class="board-name">${e.name}</div>
+              <div class="board-sub">${e.sub}${stageInfo} • <strong>${exCnt} Questions</strong></div>
+            </div>
           </div>
+          <span style="color:var(--muted); font-size:18px;">›</span>
         </div>
-        <span style="color:var(--muted); font-size:18px;">›</span>
-      </div>
-    `).join('');
+      `;
+    }).join('');
   } else if (taxLevel === 3 && selExam) {
     crumbs.style.display = 'flex';
-    document.getElementById('crumb-label').textContent = `${selBoard.id} › ${selExam.name}`;
+    document.getElementById('crumb-label').textContent = `${selBoard.name} › ${selExam.name}`;
     h.textContent = `${selExam.name} — Select Stage`;
-    sub.textContent = 'Step 3 of 4 • Choose Tier / Stage';
-    box.innerHTML = (selExam.stages || ['Tier-1']).map(st => `
-      <div class="board-card" onclick="pickStage('${st}')">
-        <div class="board-left">
-          <div class="board-ico">🎯</div>
-          <div>
-            <div class="board-name">${selExam.name} — ${st}</div>
-            <div class="board-sub">Subject-wise & Full Mixed Practice</div>
+    sub.textContent = 'Choose Tier / Stage';
+    const stages = (selExam.stages && selExam.stages.length) ? selExam.stages : [];
+    box.innerHTML = stages.map(st => {
+      const stCnt = resolveQuestions({ modeType: 'exam', exam: selExam.id, stage: st }, false).length;
+      return `
+        <div class="board-card" style="${stCnt === 0 ? 'opacity:0.6;' : ''}" onclick="pickStage('${escJs(st)}')">
+          <div class="board-left">
+            <div class="board-ico">🎯</div>
+            <div>
+              <div class="board-name">${selExam.name} — ${st}</div>
+              <div class="board-sub">${stCnt} Questions available</div>
+            </div>
           </div>
+          <span style="color:var(--muted); font-size:18px;">›</span>
         </div>
-        <span style="color:var(--muted); font-size:18px;">›</span>
-      </div>
-    `).join('');
-  } else if (taxLevel === 4 && selExam && selStage) {
+      `;
+    }).join('');
+  } else if (taxLevel === 4 && selExam) {
     crumbs.style.display = 'flex';
-    document.getElementById('crumb-label').textContent = `${selExam.name} › ${selStage}`;
-    h.textContent = `${selExam.name} (${selStage})`;
-    sub.textContent = 'Step 4 of 4 • Choose Subject or Full Mix';
+    document.getElementById('crumb-label').textContent = selStage ? `${selExam.name} › ${selStage}` : `${selBoard.name} › ${selExam.name}`;
+    h.textContent = selStage ? `${selExam.name} (${selStage})` : selExam.name;
+    sub.textContent = 'Choose Subject or Full Mix';
+
+    const examTotal = resolveQuestions({ modeType: 'exam', exam: selExam.id, stage: selStage || '' }, false).length;
+    const emptyNotice = examTotal === 0
+      ? `<div style="padding:12px 14px; margin-bottom:12px; border-radius:10px; background:rgba(245,158,11,0.12); border:1px solid rgba(245,158,11,0.3); font-size:13px; color:var(--text);">
+           📭 <strong>${selExam.name}</strong> में अभी कोई प्रश्न अपलोड नहीं है (<strong>0 Questions</strong>)। जब आप इस सेक्शन के प्रश्न अपलोड करेंगे, तो वे अपने-आप यहाँ दिखने लगेंगे।
+         </div>`
+      : '';
+
     const items = [{ id: 'ALL', name: 'All Subjects Combined', icon: '⚡' }, ...(CFG.subjects || [])];
-    box.innerHTML = items.filter(s => s.name.toLowerCase().includes(q)).map(s => `
-      <div class="board-card" onclick="openConfigModal({ modeType: 'exam', exam: '${selExam.id}', stage: '${selStage}', subject: '${s.id}', title: '${selExam.name} ${selStage} — ${s.name}' })">
-        <div class="board-left">
-          <div class="board-ico">${s.icon}</div>
-          <div>
-            <div class="board-name">${s.name}</div>
-            <div class="board-sub">Filtered for ${selExam.name} (${selStage})</div>
+    const cardsHtml = items.filter(s => s.name.toLowerCase().includes(q)).map(s => {
+      const cnt = resolveQuestions({ modeType: 'exam', exam: selExam.id, stage: selStage || '', subject: s.id }, false).length;
+      const titleTxt = selStage ? `${selExam.name} ${selStage} — ${s.name}` : `${selExam.name} — ${s.name}`;
+      const clickAction = cnt === 0
+        ? `alert('इस सेक्शन में अभी कोई प्रश्न अपलोड नहीं है (0 Questions)।')`
+        : `openConfigModal({ modeType: 'exam', exam: '${escJs(selExam.id)}', stage: '${escJs(selStage || '')}', subject: '${escJs(s.id)}', title: '${escJs(titleTxt)}' })`;
+      return `
+        <div class="board-card" style="${cnt === 0 ? 'opacity:0.5;' : ''}" onclick="${clickAction}">
+          <div class="board-left">
+            <div class="board-ico">${s.icon}</div>
+            <div>
+              <div class="board-name">${s.name}</div>
+              <div class="board-sub">${cnt} Questions • ${selStage ? `${selExam.name} (${selStage})` : selExam.name}</div>
+            </div>
           </div>
+          <span style="color:${cnt ? 'var(--primary)' : 'var(--muted)'}; font-weight:700; font-size:13px;">${cnt ? 'Start ›' : '0 Qs'}</span>
         </div>
-        <span style="color:var(--primary); font-weight:700; font-size:13px;">Start ›</span>
-      </div>
-    `).join('');
+      `;
+    }).join('');
+
+    box.innerHTML = emptyNotice + cardsHtml;
   }
 }
 
-function pickBoard(id) { selBoard = (CFG.boards || []).find(b => b.id === id); taxLevel = 2; renderTaxonomy(); }
-function pickExam(id) {
-  selExam = selBoard.exams.find(e => e.id === id);
-  activeTarget = { exam: selExam.name, sub: `${selExam.sub} • ${(selExam.stages || []).join(' & ')}`, icon: selExam.icon };
-  localStorage.setItem('sh5_target', JSON.stringify(activeTarget));
-  taxLevel = 3;
+function pickBoard(id) {
+  selBoard = (CFG.boards || []).find(b => b.id === id);
+  taxLevel = 2;
   renderTaxonomy();
 }
-function pickStage(st) { selStage = st; taxLevel = 4; renderTaxonomy(); }
+
+function pickExam(id) {
+  selExam = selBoard.exams.find(e => e.id === id);
+  const hasStages = Array.isArray(selExam.stages) && selExam.stages.length > 0;
+  activeTarget = {
+    exam: selExam.id,
+    sub: hasStages ? `${selExam.sub} • ${selExam.stages.join(' & ')}` : selExam.sub,
+    icon: selExam.icon
+  };
+  localStorage.setItem('sh5_target', JSON.stringify(activeTarget));
+  if (hasStages) {
+    selStage = null;
+    taxLevel = 3;
+  } else {
+    selStage = null;
+    taxLevel = 4;
+  }
+  renderTaxonomy();
+}
+
+function pickStage(st) {
+  selStage = st;
+  taxLevel = 4;
+  renderTaxonomy();
+}
 
 function quickStartTarget() {
+  const targetPool = resolveQuestions({ modeType: 'exam', exam: activeTarget.exam }, false);
+  if (!targetPool.length) {
+    return alert(`${activeTarget.exam} में अभी कोई प्रश्न अपलोड नहीं है (0 Questions)। कृपया Exams में जाकर कोई दूसरा सेक्शन चुनें।`);
+  }
   cfgCount = 10;
   currentFilter = { modeType: 'exam', exam: activeTarget.exam, title: `${activeTarget.exam} Quick 10` };
   document.getElementById('flt-diff').value = 'ALL';
@@ -497,7 +613,9 @@ function updateManualScheme() {
 
 function startQuiz(mode) {
   const pool = resolveQuestions(currentFilter, true).sort(() => Math.random() - 0.5);
-  if (!pool.length) return alert('No questions match your selected Difficulty/Year/Shift filter. Try setting filters back to "All".');
+  if (!pool.length) {
+    return alert('इस सेक्शन या फ़िल्टर के लिए कोई प्रश्न उपलब्ध नहीं है (0 Questions)।');
+  }
 
   if (document.getElementById('manual-scheme-box').classList.contains('show')) updateManualScheme();
   closeModal();
@@ -559,7 +677,6 @@ function renderQ() {
     return `<button class="${cls}" onclick="curIdx=${i};renderQ()">${i + 1}</button>`;
   }).join('');
 
-  const tags = ['A', 'B', 'C', 'D'];
   const picked = answers[curIdx];
   const baseOpts = getOpts(q.options);
   document.getElementById('q-options').innerHTML = baseOpts.map((_, i) => {
@@ -570,7 +687,7 @@ function renderQ() {
         else if (i === picked) cls += ' bad';
       } else if (i === picked) cls += ' sel';
     }
-    return `<button class="${cls}" onclick="pickOpt(${i})"><span class="opt-badge">${tags[i]}</span>${getDualOptHtml(q.options, i)}</button>`;
+    return `<button class="${cls}" onclick="pickOpt(${i})"><span class="opt-badge">${getOptTag(i)}</span>${getDualOptHtml(q.options, i)}</button>`;
   }).join('');
 
   const expBox = document.getElementById('q-exp');
@@ -648,23 +765,22 @@ function finishQuiz() {
 }
 
 function buildRichSolutionBlocks(q, picked, showYourAns = true) {
-  const tags = ['A', 'B', 'C', 'D'];
   const enOpts = Array.isArray(q.options) ? q.options : (q.options?.en || []);
   const hiOpts = Array.isArray(q.options) ? [] : (q.options?.hi || []);
-  const rightEn = enOpts[q.correct] ? `${tags[q.correct]}) ${enOpts[q.correct]}` : '';
-  const rightHi = hiOpts[q.correct] ? `${tags[q.correct]}) ${hiOpts[q.correct]}` : '';
+  const rightEn = enOpts[q.correct] ? `${getOptTag(q.correct)}) ${enOpts[q.correct]}` : '';
+  const rightHi = hiOpts[q.correct] ? `${getOptTag(q.correct)}) ${hiOpts[q.correct]}` : '';
 
   let ansHtml = `<div class="sol-ans-box">`;
   if (showYourAns) {
     const curOpts = getOpts(q.options);
-    const yourTxt = picked !== null ? `${tags[picked]}) ${curOpts[picked]}` : 'Skipped';
+    const yourTxt = picked !== null ? `${getOptTag(picked)}) ${curOpts[picked]}` : 'Skipped';
     ansHtml += `<div style="margin-bottom:4px; color:var(--muted);">Your Answer: <strong style="color:var(--text);">${yourTxt}</strong></div>`;
   }
   if (appLang === 'both' && rightEn && rightHi) {
     ansHtml += `<div><strong style="color:var(--primary);">Correct Answer:</strong> ${rightEn}</div><div style="margin-top:2px; color:var(--green);"><strong>सही उत्तर:</strong> ${rightHi}</div>`;
   } else {
     const curOpts = getOpts(q.options);
-    ansHtml += `<div><strong style="color:var(--green);">Correct Answer:</strong> ${tags[q.correct]}) ${curOpts[q.correct] || ''}</div>`;
+    ansHtml += `<div><strong style="color:var(--green);">Correct Answer:</strong> ${getOptTag(q.correct)}) ${curOpts[q.correct] || ''}</div>`;
   }
   ansHtml += `</div>`;
 
@@ -753,12 +869,11 @@ function processAndDownloadMerge() {
     return;
   }
 
-  // --- AUTO-CLEAN MODE: Removes ONLY old shallow AEDO duplicates, keeps ALL Deep Explanation questions safe ---
+  // --- AUTO-CLEAN MODE ---
   if (raw.toUpperCase() === 'CLEAN') {
     const beforeCount = QUESTIONS.length;
     const isDeep = (q) => Boolean(q && (q.whyCorrect || q.whyWrong || q.keyTakeaway));
 
-    // Step 1: Drop ONLY old shallow Phase-I AEDO entries (ID starts with bpsc_aedo_2026_ AND no deep explanation)
     let cleaned = QUESTIONS.filter(q => {
       const idStr = String(q.id || '');
       if (idStr.startsWith('bpsc_aedo_2026_') && !isDeep(q)) {
@@ -767,7 +882,6 @@ function processAndDownloadMerge() {
       return true;
     });
 
-    // Step 2: Safety dedupe by exact question text (always preserves Deep Explanation version)
     const seenMap = new Map();
     const finalMerged = [];
     cleaned.forEach(q => {
