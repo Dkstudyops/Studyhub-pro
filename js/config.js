@@ -1,9 +1,9 @@
 window.APP_CONFIG = {
-  version: "v5.5 • Strict Exam & Subject Filter",
+  version: "v5.6 • Question Bank & TRE Ready",
   whatsappNumber: "",
   announcements: [
-    { tag: "NEW", text: "Strict Commission & Subject-wise filtering is now live — zero cross-exam mixing!" },
-    { tag: "NEW", text: "BPSC AEDO Phase-III & BPSC TRE 3.0 (GS + Chemistry + Language) questions updated!" },
+    { tag: "NEW", text: "Strict Commission & Subject-wise filtering is live — zero cross-exam mixing!" },
+    { tag: "NEW", text: "BPSC PYQ Question Bank & BPSC TRE (1.0, 2.0, 3.0) auto-tagging enabled!" },
     { tag: "PRO", text: "Switch between EN & हिंदी anytime during tests or solutions." }
   ],
   subjects: [
@@ -80,11 +80,11 @@ window.APP_CONFIG = {
         {
           id: "BPSC",
           name: "BPSC",
-          sub: "Combined, ASO, AEDO & Commission Exams",
+          sub: "Combined, CDPO, BAO, ASO, AEDO & Commission Exams",
           icon: "🏛️",
           stages: [],
-          matchExams: ["BPSC", "BPSC ASO", "BPSC AEDO"],
-          excludeExams: ["TRE"]
+          matchExams: ["BPSC", "BPSC ASO", "BPSC AEDO", "CDPO", "BAO"],
+          excludeExams: ["TRE", "Teacher", "Headmaster"]
         },
         {
           id: "BSSC",
@@ -95,12 +95,12 @@ window.APP_CONFIG = {
           matchExams: ["BSSC"]
         },
         {
-          id: "BPSC TRE 3.0",
-          name: "BPSC TRE 3.0",
-          sub: "Teacher Recruitment (Language, GS & Subject)",
+          id: "BPSC TRE",
+          name: "BPSC TRE",
+          sub: "Teacher Recruitment (TRE 1.0, 2.0, 3.0 & 4.0)",
           icon: "👨‍🏫",
           stages: [],
-          matchExams: ["BPSC TRE"]
+          matchExams: ["BPSC TRE", "Teacher", "Headmaster"]
         }
       ]
     },
