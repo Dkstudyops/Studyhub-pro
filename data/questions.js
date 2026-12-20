@@ -28492,5 +28492,1333 @@ window.MASTER_QUESTIONS = [
       "en": "Short-term reversible physiological adjustments by an individual to a new environment—such as humans producing more RBCs and breathing faster at high altitudes like Leh/Rohtang Pass to cope with Altitude Sickness—are called 'Acclimatization', whereas genetic evolutionary traits across generations are 'Adaptations'.",
       "hi": "अधिक ऊँचाई (जैसे लेह/रोहतांग दर्रा) पर जाने पर मानव शरीर द्वारा थोड़े समय में अधिक RBC बनाना 'पर्यानुकूलन' (Acclimatization) कहलाता है, जबकि पीढ़ियों में विकसित स्थायी आनुवंशिक गुण 'अनुकूलन' (Adaptation) होते हैं।"
     }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_1_1",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Prelims",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Angstrom is the unit of-",
+      "hi": "एंग्स्ट्रॉम इकाई है-"
+    },
+    "options": {
+      "en": [
+        "Wavelength",
+        "Energy",
+        "Frequency",
+        "Velocity",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "तरंगदैर्ध्य की",
+        "ऊर्जा की",
+        "आवृत्ति की",
+        "वेग की",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Angstrom (symbol: Å) is a unit of length primarily used to measure very small distances such as the wavelength of light, interatomic distances, and molecular sizes. 1 Å = 10⁻¹⁰ meter = 0.1 nanometer.",
+      "hi": "एंग्स्ट्रॉम (प्रतीक: Å) लंबाई की एक इकाई है जिसका उपयोग मुख्य रूप से प्रकाश की तरंगदैर्ध्य, परमाण्विक दूरियों और आणविक आकारों को मापने के लिए किया जाता है। 1 एंग्स्ट्रॉम = 10⁻¹⁰ मीटर = 0.1 नैनोमीटर होता है।"
+    },
+    "whyWrong": {
+      "en": "Energy is measured in Joules or calories. Frequency is measured in Hertz (Hz). Velocity is measured in meters per second (m/s).",
+      "hi": "ऊर्जा का मात्रक जूल या कैलोरी होता है। आवृत्ति का मात्रक हर्ट्ज़ (Hz) होता है। वेग का मात्रक मीटर प्रति सेकंड (m/s) होता है।"
+    },
+    "keyTakeaway": {
+      "en": "1 Å = 10⁻¹⁰ m = 10⁻⁸ cm. Visible light has wavelengths ranging from approximately 4000 Å to 7000 Å (400 to 700 nm).",
+      "hi": "1 Å = 10⁻¹⁰ मीटर = 10⁻⁸ सेमी। दृश्य प्रकाश की तरंगदैर्ध्य लगभग 4000 Å से 7000 Å (400 से 700 nm) तक होती है।"
+    },
+    "didYouKnow": {
+      "en": "The unit is named after the Swedish physicist and astronomer Anders Jonas Ångström, who was one of the founders of the science of spectroscopy.",
+      "hi": "इस इकाई का नाम स्वीडिश भौतिक विज्ञानी और खगोलशास्त्री एंडर्स जोनास एंग्स्ट्रॉम के नाम पर रखा गया है, जो स्पेक्ट्रोस्कोपी के संस्थापकों में से एक थे।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_2_2",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "'Light year' is a unit of-",
+      "hi": "'प्रकाश वर्ष' किसकी इकाई है?"
+    },
+    "options": {
+      "en": [
+        "Time",
+        "Speed",
+        "Distance",
+        "Intensity of light",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "समय",
+        "गति",
+        "दूरी",
+        "प्रकाश की तीव्रता",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "A light year is a unit of astronomical distance. It is defined as the distance that light travels in a vacuum in one Julian year (365.25 days). 1 light year = 9.46 × 10¹⁵ meters (or 9.46 × 10¹² km).",
+      "hi": "प्रकाश वर्ष खगोलीय दूरी का मात्रक है। यह वह दूरी है जो प्रकाश एक वर्ष (365.25 दिनों) में निर्वात में तय करता है। 1 प्रकाश वर्ष = 9.46 × 10¹⁵ मीटर (या 9.46 × 10¹² किमी) होता है।"
+    },
+    "whyWrong": {
+      "en": "Time is measured in seconds, minutes, or hours. Speed is measured in m/s or km/h. Intensity of light is measured in candela or lux.",
+      "hi": "समय सेकंड, मिनट या घंटे में मापा जाता है। गति/चाल मीटर/सेकंड या किमी/घंटा में मापी जाती है। प्रकाश की तीव्रता कैंडेला या लक्स में मापी जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "Despite having 'year' in its name, light year measures distance, not time. The largest unit of astronomical distance is the Parsec (1 Parsec ≈ 3.26 light years).",
+      "hi": "नाम में 'वर्ष' होने के बावजूद, प्रकाश वर्ष समय का नहीं बल्कि दूरी का मात्रक है। खगोलीय दूरी की सबसे बड़ी इकाई पारसेक है (1 पारसेक ≈ 3.26 प्रकाश वर्ष)।"
+    },
+    "didYouKnow": {
+      "en": "Light travels at an immense speed of approximately 3 × 10⁸ m/s, which means it takes about 8 minutes and 20 seconds for sunlight to reach Earth.",
+      "hi": "प्रकाश लगभग 3 × 10⁸ मीटर/सेकंड की अत्यधिक तीव्र गति से चलता है, जिसके कारण सूर्य के प्रकाश को पृथ्वी तक पहुँचने में लगभग 8 मिनट 20 सेकंड का समय लगता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_3_3",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Re-Exam Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Re-Exam Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Light year is the unit of-",
+      "hi": "प्रकाश वर्ष इकाई है-"
+    },
+    "options": {
+      "en": [
+        "Distance",
+        "Time",
+        "Age",
+        "Intensity of light",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "दूरी की",
+        "समय की",
+        "आयु की",
+        "प्रकाश की तीव्रता की",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A light year is a unit of astronomical distance. It represents the distance traversed by light in one Julian year through a vacuum, equaling approximately 9.46 × 10¹⁵ meters.",
+      "hi": "प्रकाश वर्ष खगोलीय दूरी की इकाई है। यह निर्वात में प्रकाश द्वारा एक वर्ष में तय की गई दूरी को दर्शाता है, जो लगभग 9.46 × 10¹⁵ मीटर के बराबर होती है।"
+    },
+    "whyWrong": {
+      "en": "Options 'Time' and 'Age' are measured using units like seconds, days, or years. 'Intensity of light' (luminous intensity) is measured in candela (cd).",
+      "hi": "'समय' और 'आयु' को सेकंड, दिन या वर्ष जैसी इकाइयों में मापा जाता है। 'प्रकाश की तीव्रता' (ज्योति तीव्रता) का मात्रक कैंडेला (cd) है।"
+    },
+    "keyTakeaway": {
+      "en": "Common astronomical units of distance: 1 AU (Astronomical Unit) ≈ 1.496 × 10¹¹ m, 1 Light Year ≈ 9.46 × 10¹⁵ m, 1 Parsec ≈ 3.08 × 10¹⁶ m.",
+      "hi": "दूरी की प्रमुख खगोलीय इकाइयाँ: 1 AU (खगोलीय मात्रक) ≈ 1.496 × 10¹¹ मीटर, 1 प्रकाश वर्ष ≈ 9.46 × 10¹⁵ मीटर, 1 पारसेक ≈ 3.08 × 10¹⁶ मीटर।"
+    },
+    "didYouKnow": {
+      "en": "Proxima Centauri, the closest star to our Solar System, is located approximately 4.24 light years away from Earth.",
+      "hi": "हमारे सौरमंडल का सबसे नजदीकी तारा, प्रॉक्सिमा सेंटॉरी, पृथ्वी से लगभग 4.24 प्रकाश वर्ष की दूरी पर स्थित है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_4_4",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Light year is related to-",
+      "hi": "प्रकाश वर्ष का संबंध है-"
+    },
+    "options": {
+      "en": [
+        "Energy",
+        "Speed",
+        "Distance",
+        "Intensity",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऊर्जा से",
+        "चाल से",
+        "दूरी से",
+        "तीव्रता से",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Light year relates to distance. It is used in astronomy to express distances between celestial bodies such as stars and galaxies. 1 light year = 9.46 × 10¹⁵ m.",
+      "hi": "प्रकाश वर्ष का संबंध दूरी से है। खगोल विज्ञान में तारों, ग्रहों और आकाशगंगाओं के बीच की विशाल दूरियों को मापने के लिए इसका उपयोग किया जाता है। 1 प्रकाश वर्ष = 9.46 × 10¹⁵ मीटर होता है।"
+    },
+    "whyWrong": {
+      "en": "Energy relates to work capability (SI unit: Joule). Speed is distance divided by time (m/s). Intensity refers to power per unit area (W/m²).",
+      "hi": "ऊर्जा कार्य करने की क्षमता है जिसका SI मात्रक जूल है। चाल तय की गई दूरी प्रति इकाई समय (मीटर/सेकंड) है। तीव्रता का संबंध प्रति इकाई क्षेत्रफल ऊर्जा प्रवाह (वाट/वर्ग मीटर) से है।"
+    },
+    "keyTakeaway": {
+      "en": "Light year = Speed of light × 1 year = (3 × 10⁸ m/s) × (365.25 × 24 × 60 × 60 s) ≈ 9.46 × 10¹⁵ m.",
+      "hi": "प्रकाश वर्ष = प्रकाश की चाल × 1 वर्ष = (3 × 10⁸ मी/से) × (365.25 × 24 × 60 × 60 से) ≈ 9.46 × 10¹⁵ मीटर।"
+    },
+    "didYouKnow": {
+      "en": "The term 'light-year' was first used in 1851 by German astronomer Otto Ule in a popular astronomy article.",
+      "hi": "'प्रकाश-वर्ष' शब्द का पहली बार प्रयोग 1851 में जर्मन खगोलशास्त्री ओटो उले ने एक लोकप्रिय खगोल विज्ञान लेख में किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_5_5",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Re-Exam Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Re-Exam Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a base/fundamental physical quantity?",
+      "hi": "निम्नलिखित में से कौन-सी मूल भौतिक राशि है?"
+    },
+    "options": {
+      "en": [
+        "Force",
+        "Velocity",
+        "Electric current",
+        "Work",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बल",
+        "वेग",
+        "विद्युत धारा",
+        "कार्य",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "There are 7 fundamental physical quantities in the SI system: Length, Mass, Time, Thermodynamic Temperature, Electric Current, Luminous Intensity, and Amount of Substance. Therefore, Electric current is a fundamental quantity (SI unit: Ampere).",
+      "hi": "अंतर्राष्ट्रीय मानक प्रणाली (SI) में 7 मूल भौतिक राशियां हैं: लंबाई, द्रव्यमान, समय, ऊष्मागतिक ताप, विद्युत धारा, ज्योति तीव्रता और पदार्थ की मात्रा। अतः विद्युत धारा एक मूल राशि है (SI मात्रक: एम्पीयर)।"
+    },
+    "whyWrong": {
+      "en": "Force (Newton = kg·m/s²), Velocity (m/s), and Work (Joule = kg·m²/s²) are derived quantities because they are derived from fundamental quantities.",
+      "hi": "बल (न्यूटन = किग्रा·मी/से²), वेग (मी/से), और कार्य (जूल = किग्रा·मी²/से²) व्युत्पन्न राशियां हैं क्योंकि ये मूल भौतिक राशियों से व्युत्पन्न होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "The 7 SI base units are: Meter (m), Kilogram (kg), Second (s), Kelvin (K), Ampere (A), Candela (cd), and Mole (mol). Two supplementary units are Radian (plane angle) and Steradian (solid angle).",
+      "hi": "7 मूल SI मात्रक हैं: मीटर (m), किलोग्राम (kg), सेकंड (s), केल्विन (K), एम्पीयर (A), कैंडेला (cd), और मोल (mol)। दो पूरक मात्रक हैं: रेडियन (समतल कोण) और स्टेरेडियन (ठोस कोण)।"
+    },
+    "didYouKnow": {
+      "en": "In 2019, the definition of the Ampere was revised to be based on the fixed numerical value of the elementary electric charge (e = 1.602176634 × 10⁻¹⁹ Coulomb).",
+      "hi": "वर्ष 2019 में, एम्पीयर की परिभाषा को मूल विद्युत आवेश के निश्चित संख्यात्मक मान (e = 1.602176634 × 10⁻¹⁹ कूलॉम) के आधार पर पुनर्परिभाषित किया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_6_6",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Prelims",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the unit of pressure?",
+      "hi": "दाब की इकाई क्या है?"
+    },
+    "options": {
+      "en": [
+        "Newton/sq. meter",
+        "Newton-meter",
+        "Newton",
+        "Newton/meter",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "न्यूटन/वर्ग मीटर",
+        "न्यूटन-मीटर",
+        "न्यूटन",
+        "न्यूटन/मीटर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Pressure is defined as force per unit area perpendicular to the surface (Pressure = Force / Area). Thus, its SI unit is Newton per square meter (N/m²), which is called Pascal (Pa).",
+      "hi": "दाब को किसी पृष्ठ के प्रति इकाई क्षेत्रफल पर लंबवत लगने वाले बल के रूप में परिभाषित किया जाता है (दाब = बल / क्षेत्रफल)। अतः इसका SI मात्रक न्यूटन प्रति वर्ग मीटर (N/m²) होता है, जिसे पास्कल (Pa) भी कहते हैं।"
+    },
+    "whyWrong": {
+      "en": "Newton-meter (N·m) is the unit of torque or energy/work. Newton (N) is the unit of force. Newton/meter (N/m) is the unit of surface tension or spring constant.",
+      "hi": "न्यूटन-मीटर (N·m) आघूर्ण (टॉर्क) या ऊर्जा/कार्य का मात्रक है। न्यूटन (N) बल का मात्रक है। न्यूटन/मीटर (N/m) पृष्ठ तनाव या स्प्रिंग स्थिरांक का मात्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "Pressure (P) = F / A. 1 Pascal = 1 N/m². Other common units of pressure are Bar (10⁵ Pa), Atmosphere (1 atm = 101,325 Pa), and Torr (1 Torr ≈ 133.322 Pa).",
+      "hi": "दाब (P) = बल / क्षेत्रफल। 1 पास्कल = 1 N/m²। दाब के अन्य सामान्य मात्रक बार (1 बार = 10⁵ Pa), वायुमंडल (1 atm = 101,325 Pa), और टॉर (1 Torr ≈ 133.322 Pa) हैं।"
+    },
+    "didYouKnow": {
+      "en": "Atmospheric pressure at sea level is approximately 1.013 × 10⁵ N/m², equivalent to the weight of about 10 metric tons pressing on every square meter.",
+      "hi": "समुद्र तल पर वायुमंडलीय दाब लगभग 1.013 × 10⁵ N/m² होता है, जो प्रत्येक वर्ग मीटर पर लगभग 10 मीट्रिक टन के भार के समान बल लगाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_7_7",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Prelims",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The unit of pressure is-",
+      "hi": "दाब का मात्रक है-"
+    },
+    "options": {
+      "en": [
+        "kg/sq. cm",
+        "kg/cm",
+        "kg/mm",
+        "kg/cubic cm",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "किग्रा./वर्ग सेमी.",
+        "किग्रा./सेमी.",
+        "किग्रा./मिमी.",
+        "किग्रा./घन सेमी.",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Pressure is defined as Force/Area. In SI units, it is N/m² (or kg·m⁻¹·s⁻²). In gravitational metric units, it is written as kg-force/cm² (kgf/cm²), where 1 kgf = 9.8 N. Since none of the given options state force (kgf or N) and only mention mass units (kg/cm², etc.), none of the printed options are technically correct. Thus, option (e) 'None of the above' is the official and correct answer.",
+      "hi": "दाब की परिभाषा बल/क्षेत्रफल है। SI प्रणाली में इसका मात्रक N/m² (या kg·m⁻¹·s⁻²) होता है। गुरुत्वीय मात्रक प्रणाली में इसे किग्रा-भार/वर्ग सेमी (kgf/cm²) लिखा जाता है, जहाँ 1 किग्रा-भार = 9.8 न्यूटन। विकल्पों में बल (kgf या N) न होकर केवल द्रव्यमान (किग्रा) दिया गया है, इसलिए कोई भी विकल्प तकनीकी रूप से पूर्णतः सही नहीं है। अतः आयोग द्वारा (e) 'उपर्युक्त में से कोई नहीं' सही माना गया।"
+    },
+    "whyWrong": {
+      "en": "Options (a), (b), (c), and (d) all use 'kg' (mass) rather than force (Newton or kgf). Furthermore, kg/cm³ is a unit of density, kg/cm is mass per unit length, and kg/cm² lacks the gravitational factor 'g' to represent pressure.",
+      "hi": "विकल्प (a), (b), (c) और (d) सभी में 'किग्रा' (द्रव्यमान) का प्रयोग है न कि बल (न्यूटन या किग्रा-बल) का। इसके अलावा, किग्रा/घन सेमी घनत्व का मात्रक है, तथा किग्रा/वर्ग सेमी बिना गुरुत्वीय त्वरण 'g' के दाब को सही रूप में नहीं दर्शाता।"
+    },
+    "keyTakeaway": {
+      "en": "Dimensional formula of Pressure: [M L⁻¹ T⁻²]. SI unit: N/m² (Pascal). Practical engineering unit: kgf/cm² (1 kgf/cm² ≈ 98,066.5 Pa ≈ 0.98 bar).",
+      "hi": "दाब का विमीय सूत्र: [M L⁻¹ T⁻²]। SI मात्रक: N/m² (पास्कल)। व्यावहारिक इंजीनियरिंग मात्रक: किग्रा-भार/वर्ग सेमी (1 kgf/cm² ≈ 98,066.5 Pa ≈ 0.98 बार)।"
+    },
+    "didYouKnow": {
+      "en": "Blaise Pascal, after whom the SI unit is named, conducted pioneering experiments with mercury barometers on top of the Puy de Dôme mountain in France to prove that atmospheric pressure decreases with altitude.",
+      "hi": "ब्लेज पास्कल, जिनके नाम पर SI मात्रक का नाम रखा गया है, ने फ्रांस में पुई डी डोम पर्वत पर पारे के बैरोमीटर के साथ प्रयोग कर साबित किया था कि ऊंचाई के साथ वायुमंडलीय दाब घटता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p1_8_8",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Prelims",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The SI unit of work is-",
+      "hi": "कार्य की SI इकाई है-"
+    },
+    "options": {
+      "en": [
+        "Watt",
+        "Newton",
+        "Joule",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वाट",
+        "न्यूटन",
+        "जूल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The SI unit of work (and energy) is the Joule (J). Work is defined as the dot product of force and displacement (W = F · s = F · s · cos θ). 1 Joule is equal to 1 Newton-meter (1 N·m = 1 kg·m²/s²).",
+      "hi": "कार्य (तथा ऊर्जा) का SI मात्रक जूल (J) है। कार्य को बल और विस्थापन के अदिश गुणनफल (W = F · s = F · s · cos θ) के रूप में परिभाषित किया जाता है। 1 जूल = 1 न्यूटन-मीटर (1 N·m = 1 kg·m²/s²) होता है।"
+    },
+    "whyWrong": {
+      "en": "Watt (W) is the SI unit of power (1 Watt = 1 Joule/second). Newton (N) is the SI unit of force (1 N = 1 kg·m/s²).",
+      "hi": "वाट (W) शक्ति का SI मात्रक है (1 वाट = 1 जूल/सेकंड)। न्यूटन (N) बल का SI मात्रक है (1 न्यूटन = 1 किग्रा·मी/से²)।"
+    },
+    "keyTakeaway": {
+      "en": "Work is a scalar quantity. In the CGS system, the unit of work is the erg (1 Joule = 10⁷ ergs).",
+      "hi": "कार्य एक अदिश राशि है। CGS प्रणाली में कार्य का मात्रक अर्ग (erg) होता है (1 जूल = 10⁷ अर्ग)।"
+    },
+    "didYouKnow": {
+      "en": "The unit Joule is named in honor of English physicist James Prescott Joule, who established the mechanical equivalence of heat and confirmed the first law of thermodynamics.",
+      "hi": "जूल इकाई का नाम ब्रिटिश भौतिक विज्ञानी जेम्स प्रेस्कॉट जूल के सम्मान में रखा गया है, जिन्होंने ऊष्मा के यांत्रिक तुल्यांक की खोज की और ऊष्मागतिकी के प्रथम नियम को प्रतिपादित किया।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p2_1_9",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the unit of measurement of magnetic field (printed in Hindi as magnetic force)?",
+      "hi": "चुंबकीय बल (अंग्रेजी संस्करण में चुंबकीय क्षेत्र / Magnetic Field) के मापन की इकाई क्या है?"
+    },
+    "options": {
+      "en": [
+        "Cobalt",
+        "Ampere",
+        "Ohm",
+        "Tesla"
+      ],
+      "hi": [
+        "कोबाल्ट",
+        "एंपियर",
+        "ओम",
+        "टेस्ला"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The SI unit of magnetic field (magnetic flux density) is the tesla (T). In the bilingual question paper, the English version specified 'magnetic field' while the Hindi version translated it as 'चुंबकीय बल'. As per official evaluation norms, the English version takes precedence, making Tesla the correct answer.",
+      "hi": "चुंबकीय क्षेत्र (Magnetic Field / चुंबकीय प्रवाह घनत्व) की SI इकाई टेस्ला (T) है। प्रश्न के अंग्रेजी संस्करण में 'Magnetic field' था जबकि हिंदी में 'चुंबकीय बल' छपा था; आयोग के नियमानुसार अंग्रेजी संस्करण मान्य होने के कारण उत्तर 'टेस्ला' है।"
+    },
+    "whyWrong": {
+      "en": "Cobalt is a ferromagnetic chemical element (Co), not a physical unit. Ampere is the SI unit of electric current. Ohm is the SI unit of electrical resistance.",
+      "hi": "कोबाल्ट एक लौहचुंबकीय तत्व है, कोई भौतिक मात्रक नहीं। एंपियर विद्युत धारा का SI मात्रक है। ओम विद्युत प्रतिरोध का SI मात्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "1 Tesla (T) = 1 Weber per square meter (Wb/m²) = 1 N / (A·m) = 10⁴ Gauss.",
+      "hi": "1 टेस्ला (T) = 1 वेबर/मीटर² (Wb/m²) = 1 न्यूटन/(एंपियर·मीटर) = 10⁴ गॉस।"
+    },
+    "didYouKnow": {
+      "en": "The CGS unit of magnetic field is the Gauss (G), named after Carl Friedrich Gauss, where 1 Tesla = 10,000 Gauss.",
+      "hi": "चुंबकीय क्षेत्र की CGS इकाई गॉस (Gauss) है, और 1 टेस्ला 10,000 गॉस के बराबर होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p2_2_10",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Prelims",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What is measured in Hertz?",
+      "hi": "हर्ट्ज़ में क्या मापा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Frequency",
+        "Energy",
+        "Heat",
+        "Quality",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "आवृत्ति",
+        "ऊर्जा",
+        "ऊष्मा",
+        "गुणवत्ता",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Frequency is defined as the number of cycles or oscillations per second, and its SI unit is Hertz (Hz), named after Heinrich Rudolf Hertz. 1 Hz = 1 cycle per second (s⁻¹).",
+      "hi": "प्रति सेकंड होने वाले दोलनों या कंपनों की संख्या को आवृत्ति कहते हैं। आवृत्ति का SI मात्रक हर्ट्ज़ (Hz) होता है। 1 Hz = 1 कंपन/सेकंड (s⁻¹)।"
+    },
+    "whyWrong": {
+      "en": "Energy and heat are forms of energy measured in Joules (J) or Calories. Quality of sound is a subjective property related to timbre and waveform harmonics, not measured in Hertz.",
+      "hi": "ऊर्जा और ऊष्मा के SI मात्रक जूल (J) हैं। ध्वनि की गुणवत्ता (Timbre) एक गुणात्मक विशेषता है, जिसे हर्ट्ज़ में नहीं मापा जाता।"
+    },
+    "keyTakeaway": {
+      "en": "Frequency (f) = 1 / Time Period (T). The audible sound frequency range for humans is approximately 20 Hz to 20,000 Hz.",
+      "hi": "आवृत्ति (f) = 1 / आवर्तकाल (T)। सामान्य मनुष्य के कानों के लिए श्रव्य आवृत्ति सीमा 20 Hz से 20,000 Hz तक होती है।"
+    },
+    "didYouKnow": {
+      "en": "Frequencies below 20 Hz are termed infrasonic (used by elephants and whales), whereas frequencies above 20 kHz are termed ultrasonic (used by bats and in medical sonography).",
+      "hi": "20 Hz से कम आवृत्ति को अपश्रव्य (Infrasonic) और 20,000 Hz से अधिक आवृत्ति को पराश्रव्य (Ultrasonic) तरंगे कहा जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p2_3_11",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Prelims",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Frequency is measured in-",
+      "hi": "आवृत्ति को मापा जाता है-"
+    },
+    "options": {
+      "en": [
+        "Hertz",
+        "Meter/second",
+        "Radian",
+        "Watt",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हर्ट्ज़ में",
+        "मीटर/सेकंड में",
+        "रेडियन में",
+        "वॉट में",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Frequency is measured in Hertz (Hz), which corresponds to one complete cycle or vibration per second (s⁻¹).",
+      "hi": "आवृत्ति को हर्ट्ज़ (Hz) में मापा जाता है, जिसका अर्थ प्रति सेकंड एक पूर्ण चक्र या दोलन (s⁻¹) होता है।"
+    },
+    "whyWrong": {
+      "en": "Meter/second (m/s) is the SI unit of speed and velocity. Radian is the SI unit of plane angle. Watt is the SI unit of power.",
+      "hi": "मीटर/सेकंड (m/s) चाल और वेग का मात्रक है। रेडियन समतल कोण का मात्रक है। वॉट शक्ति (Power) का SI मात्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "Wave speed (v) = Frequency (f) × Wavelength (λ).",
+      "hi": "तरंग चाल (v) = आवृत्ति (f) × तरंगदैर्घ्य (λ)।"
+    },
+    "didYouKnow": {
+      "en": "When a wave enters from one medium to another (refraction), its speed and wavelength change, but its frequency remains strictly unchanged.",
+      "hi": "जब कोई प्रकाश या ध्वनि तरंग एक माध्यम से दूसरे माध्यम में जाती है, तो उसका वेग और तरंगदैर्घ्य बदल जाते हैं, लेकिन उसकी आवृत्ति अपरिवर्तित रहती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p2_4_12",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The unit of electric current is-",
+      "hi": "विद्युत धारा की इकाई है-"
+    },
+    "options": {
+      "en": [
+        "Coulomb",
+        "Volt",
+        "Watt",
+        "Ampere",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कूलॉम",
+        "वोल्ट",
+        "वॉट",
+        "एंपियर",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Electric current is the rate of flow of electric charge per unit time (I = q / t). Its SI base unit is the Ampere (A), where 1 Ampere = 1 Coulomb/second.",
+      "hi": "विद्युत आवेश के प्रवाह की दर को विद्युत धारा कहते हैं (I = q / t)। इसकी SI मूल इकाई एंपियर (A) है, जहाँ 1 एंपियर = 1 कूलॉम/सेकंड होता है।"
+    },
+    "whyWrong": {
+      "en": "Coulomb is the SI unit of electric charge. Volt is the SI unit of electric potential difference. Watt is the SI unit of power.",
+      "hi": "कूलॉम विद्युत आवेश का मात्रक है। वोल्ट विद्युत विभव / विभवांतर का मात्रक है। वॉट शक्ति का मात्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "Electric current has both magnitude and direction, yet it is classified as a scalar quantity because it obeys the laws of ordinary scalar addition, not vector addition.",
+      "hi": "विद्युत धारा में परिमाण और दिशा दोनों होते हैं, फिर भी यह एक अदिश राशि है क्योंकि यह सदिश योग के नियमों का नहीं बल्कि बीजगणितीय योग के नियमों का पालन करती है।"
+    },
+    "didYouKnow": {
+      "en": "Ampere is one of the seven fundamental SI base units and is named after the French physicist and mathematician André-Marie Ampère.",
+      "hi": "एंपियर SI प्रणाली के सात मूल मात्रकों में से एक है, जिसका नामकरण फ्रांसीसी भौतिक विज्ञानी आंद्रे-मारी एंपियर के नाम पर किया गया है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p2_6_14",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Prelims",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The unit of electric power is-",
+      "hi": "विद्युत शक्ति की इकाई है-"
+    },
+    "options": {
+      "en": [
+        "Ampere",
+        "Volt",
+        "Coulomb",
+        "Watt",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एंपियर",
+        "वोल्ट",
+        "कूलॉम",
+        "वॉट",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The SI unit of electric power is the Watt (W). It represents the rate of electrical energy consumption of one joule per second (1 W = 1 J/s = 1 V·A).",
+      "hi": "विद्युत शक्ति का SI मात्रक वॉट (W) है। यह प्रति सेकंड एक जूल विद्युत ऊर्जा की खपत की दर को व्यक्त करता है (1 वॉट = 1 जूल/सेकंड = 1 वोल्ट·एंपियर)।"
+    },
+    "whyWrong": {
+      "en": "Ampere is the unit of electric current. Volt measures electromotive force or potential difference. Coulomb is the measure of electric charge.",
+      "hi": "एंपियर विद्युत धारा का मात्रक है। वोल्ट विद्युत विभव या विभवांतर का मात्रक है। कूलॉम विद्युत आवेश का मात्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "1 Horsepower (HP) is an imperial unit of power commonly used for motors, equal to 746 Watts.",
+      "hi": "1 अश्वशक्ति (Horsepower - HP) शक्ति की एक पारंपरिक इकाई है, जो 746 वॉट के बराबर होती है।"
+    },
+    "didYouKnow": {
+      "en": "Electricity consumption in households is billed in units of kilowatt-hours (kWh), representing energy consumed over time, whereas wattage indicates instantaneous power draw.",
+      "hi": "घरों में बिजली का बिल किलोवाट-घंटा (kWh) में मापी गई ऊर्जा खपत पर आता है, जबकि वॉट उस उपकरण द्वारा ली जाने वाली तात्कालिक शक्ति को दर्शाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p2_7_15",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is equivalent to Tesla?",
+      "hi": "निम्नलिखित में से कौन टेस्ला के समतुल्य है?"
+    },
+    "options": {
+      "en": [
+        "Ampere/Newton",
+        "Newton/Coulomb",
+        "Newton/(Ampere-second)",
+        "Newton/(Ampere-meter)"
+      ],
+      "hi": [
+        "एंपियर/न्यूटन",
+        "न्यूटन/कूलम्ब",
+        "न्यूटन/(एंपियर-सेकंड)",
+        "न्यूटन/(एंपियर-मीटर)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Magnetic force on a current-carrying conductor is given by F = I·L·B·sinθ. Solving for magnetic field B gives B = F / (I·L). Thus, the unit of Tesla = Newton / (Ampere·meter) [N/(A·m)].",
+      "hi": "किसी धारावाही चालक पर चुंबकीय बल का सूत्र F = I·L·B·sinθ होता है। इससे चुंबकीय क्षेत्र B = F / (I·L) प्राप्त होता है। अतः टेस्ला की समतुल्य इकाई न्यूटन/(एंपियर·मीटर) [N/(A·m)] है।"
+    },
+    "whyWrong": {
+      "en": "Ampere/Newton is the inverse of magnetic field times length. Newton/Coulomb (N/C) is the unit of electric field intensity (E = F/q). Newton/(Ampere-second) is equal to Newton/Coulomb, which is also electric field.",
+      "hi": "एंपियर/न्यूटन कोई मानक भौतिक इकाई नहीं है। न्यूटन/कूलॉम (N/C) विद्युत क्षेत्र की तीव्रता (Electric Field) का मात्रक है। न्यूटन/(एंपियर-सेकंड) भी N/C के समतुल्य है, जो विद्युत क्षेत्र का ही मात्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "1 Tesla (T) = 1 N / (A·m) = 1 Wb/m² = 1 (V·s) / m².",
+      "hi": "1 टेस्ला (T) = 1 न्यूटन / (एंपियर·मीटर) = 1 वेबर/मीटर² = 1 (वोल्ट·सेकंड)/मीटर²।"
+    },
+    "didYouKnow": {
+      "en": "Nikola Tesla, after whom the unit is named, held over 300 patents and pioneered alternating current (AC) electricity transmission.",
+      "hi": "टेस्ला इकाई का नाम निकोला टेस्ला के सम्मान में रखा गया है, जिन्होंने प्रत्यावर्ती धारा (AC) विद्युत पारेषण प्रणाली का आविष्कार किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p2_8_16",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "'Ohm-meter' is the unit of-",
+      "hi": "'ओम-मीटर' मात्रक है-"
+    },
+    "options": {
+      "en": [
+        "Resistance",
+        "Conductance",
+        "Resistivity",
+        "Charge",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "प्रतिरोध का",
+        "चालकत्व का",
+        "प्रतिरोधकता का",
+        "आवेश का",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Resistance R = ρ·(L / A), where ρ is the electrical resistivity of the material. Therefore, ρ = R·A / L = (Ω · m²) / m = Ω·m (Ohm-meter). Thus, Ohm-meter is the SI unit of resistivity.",
+      "hi": "विद्युत प्रतिरोध R = ρ·(L / A) होता है, जहाँ ρ पदार्थ की विद्युत प्रतिरोधकता है। अतः ρ = R·A / L = (ओम · मीटर²) / मीटर = ओम-मीटर (Ω·m)। इसलिए ओम-मीटर प्रतिरोधकता का SI मात्रक है।"
+    },
+    "whyWrong": {
+      "en": "Resistance is measured in Ohm (Ω). Conductance is measured in Siemens (S) or mho (Ω⁻¹). Electric charge is measured in Coulomb (C).",
+      "hi": "प्रतिरोध का मात्रक ओम (Ω) होता है। चालकत्व का मात्रक सीमेंस (S) या म्हो (Ω⁻¹) होता है। आवेश का मात्रक कूलॉम (C) होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Resistivity depends only on the nature of the material and temperature, independent of the dimensions (length and area) of the conductor.",
+      "hi": "प्रतिरोधकता केवल पदार्थ की प्रकृति और तापमान पर निर्भर करती है, यह चालक की लंबाई या अनुप्रस्थ काट के क्षेत्रफल पर निर्भर नहीं करती।"
+    },
+    "didYouKnow": {
+      "en": "Silver has the lowest electrical resistivity (about 1.6 × 10⁻⁸ Ω·m) among all known metals at room temperature, making it the best conductor of electricity.",
+      "hi": "चांदी (Silver) की विद्युत प्रतिरोधकता कमरे के तापमान पर सभी धातुओं में सबसे कम (लगभग 1.6 × 10⁻⁸ Ω·m) होती है, जिसके कारण यह विद्युत का सर्वोत्तम चालक है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_1_17",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Prelims",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which physical quantity is obtained from the ratio of momentum and velocity of a substance?",
+      "hi": "पदार्थ के संवेग और वेग के अनुपात से कौन-सी भौतिक राशि प्राप्त की जाती है?"
+    },
+    "options": {
+      "en": [
+        "Velocity",
+        "Acceleration",
+        "Mass",
+        "Force"
+      ],
+      "hi": [
+        "वेग",
+        "त्वरण",
+        "द्रव्यमान",
+        "बल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Linear momentum (p) of an object is defined as the product of its mass (m) and velocity (v), i.e., p = m × v. Therefore, the ratio of momentum to velocity is p / v = (m × v) / v = m (Mass).",
+      "hi": "किसी वस्तु का रेखीय संवेग (p) उसके द्रव्यमान (m) तथा वेग (v) का गुणनफल होता है, अर्थात p = m × v। अतः संवेग और वेग का अनुपात p / v = (m × v) / v = m (द्रव्यमान) प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "Velocity is the rate of change of displacement. Acceleration is the rate of change of velocity (Δv/Δt). Force is the rate of change of momentum (dp/dt = m × a). None of these correspond to the simple ratio of momentum to velocity.",
+      "hi": "वेग विस्थापन की परिवर्तन दर है। त्वरण वेग परिवर्तन की दर (Δv/Δt) है। बल संवेग परिवर्तन की दर (dp/dt = m × a) है। इनमें से कोई भी संवेग और वेग के अनुपात के बराबर नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "Linear momentum p = m × v; hence Mass m = p / v.",
+      "hi": "रेखीय संवेग p = m × v; अतः द्रव्यमान m = p / v होता है।"
+    },
+    "didYouKnow": {
+      "en": "Mass is an intrinsic scalar property that measures an object's inertia, whereas momentum is a vector quantity having the direction of velocity.",
+      "hi": "द्रव्यमान एक अदिश मूल राशि है जो किसी वस्तु के जड़त्व की माप है, जबकि संवेग एक सदिश राशि है जिसकी दिशा वेग की दिशा में होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_2_18",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Prelims",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following quantities does not have a unit?",
+      "hi": "निम्नलिखित में से किस राशि का मात्रक नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Stress",
+        "Force",
+        "Strain",
+        "Pressure",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "प्रतिबल",
+        "बल",
+        "विकृति",
+        "दाब",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Strain is defined as the ratio of change in dimension (length, volume, or shape) to the original dimension of an object (e.g., ΔL / L). Since it is a ratio of two identical physical quantities, it is dimensionless and unitless.",
+      "hi": "विकृति किसी वस्तु के आकार या रूप में हुए परिवर्तन और उसके प्रारंभिक आकार के अनुपात (जैसे ΔL / L) को कहते हैं। दो समान भौतिक राशियों का अनुपात होने के कारण यह एक विमाहीन एवं मात्रकहीन राशि है।"
+    },
+    "whyWrong": {
+      "en": "Stress has the unit N/m² (or Pascal). Force has the SI unit Newton (N). Pressure has the SI unit Pascal (N/m²). All three have well-defined units.",
+      "hi": "प्रतिबल का मात्रक N/m² (पास्कल) होता है। बल का SI मात्रक न्यूटन (N) है। दाब का SI मात्रक पास्कल (N/m²) है। इन तीनों के निश्चित मात्रक होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Strain, relative density, refractive index, and Poisson's ratio are classic examples of dimensionless and unitless physical quantities.",
+      "hi": "विकृति, आपेक्षिक घनत्व, अपवर्तनांक तथा पॉइसन अनुपात विमाहीन और मात्रकहीन भौतिक राशियों के प्रमुख उदाहरण हैं।"
+    },
+    "didYouKnow": {
+      "en": "Plane angle (radian) and solid angle (steradian) are supplementary quantities that have units but are dimensionless.",
+      "hi": "समतल कोण (रेडियन) और ठोस कोण (स्टेरेडियन) ऐसी पूरक राशियाँ हैं जिनके मात्रक तो होते हैं परंतु वे विमाहीन होती हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_3_19",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Prelims",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the correct formula for finding acceleration?",
+      "hi": "त्वरण ज्ञात करने का सही सूत्र कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "a = (v - u) / t",
+        "a = u + vt",
+        "a = (v + u) / t",
+        "a = (v + u) / 2"
+      ],
+      "hi": [
+        "a = (v - u) / t",
+        "a = u + vt",
+        "a = (v + u) / t",
+        "a = (v + u) / 2"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Acceleration (a) is defined as the rate of change of velocity with respect to time. From the first equation of motion, v = u + at, rearranging gives a = (v - u) / t, where v is final velocity, u is initial velocity, and t is time.",
+      "hi": "त्वरण (a) समय के साथ वेग में परिवर्तन की दर है। गति के प्रथम समीकरण v = u + at से, पक्षांतरण करने पर a = (v - u) / t प्राप्त होता है, जहाँ v अंतिम वेग, u प्रारंभिक वेग तथा t समय है।"
+    },
+    "whyWrong": {
+      "en": "a = u + vt is dimensionally incorrect. a = (v + u) / t represents the sum of velocities over time, not acceleration. (v + u) / 2 represents average velocity under uniform acceleration, not acceleration.",
+      "hi": "a = u + vt विमीय दृष्टि से गलत है। a = (v + u) / t वेगों के योग को समय से विभाजित करता है, जो त्वरण नहीं है। (v + u) / 2 एकसमान त्वरण में औसत वेग को दर्शाता है।"
+    },
+    "keyTakeaway": {
+      "en": "Acceleration = (Final Velocity - Initial Velocity) / Time taken. Its SI unit is m/s².",
+      "hi": "त्वरण = (अंतिम वेग - प्रारंभिक वेग) / लिया गया समय। इसका SI मात्रक m/s² होता है।"
+    },
+    "didYouKnow": {
+      "en": "Negative acceleration is termed retardation or deceleration, indicating that velocity decreases with time.",
+      "hi": "ऋणात्मक त्वरण को मंदन (Retardation/Deceleration) कहा जाता है, जो यह दर्शाता है कि समय के साथ वेग घट रहा है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_4_20",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Prelims",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Force is the product of:",
+      "hi": "बल गुणनफल है-"
+    },
+    "options": {
+      "en": [
+        "Mass and velocity",
+        "Mass and acceleration",
+        "Weight and velocity",
+        "Weight and acceleration"
+      ],
+      "hi": [
+        "द्रव्यमान और वेग का",
+        "द्रव्यमान और त्वरण का",
+        "भार और वेग का",
+        "भार और त्वरण का"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Newton's Second Law of Motion, the applied force is directly proportional to the rate of change of momentum. For constant mass m, F = dp/dt = m(dv/dt) = m × a, which means Force is the product of mass and acceleration.",
+      "hi": "न्यूटन के गति के द्वितीय नियम के अनुसार, किसी वस्तु पर लगाया गया बल संवेग परिवर्तन की दर के समानुपाती होता है। नियत द्रव्यमान m के लिए F = m × a, अर्थात बल द्रव्यमान और त्वरण का गुणनफल होता है।"
+    },
+    "whyWrong": {
+      "en": "Mass and velocity gives linear momentum (p = m × v). Weight is itself a force (W = m × g), so weight multiplied by velocity or acceleration does not represent Newton's fundamental definition of force.",
+      "hi": "द्रव्यमान और वेग का गुणनफल संवेग (p = m × v) होता है। भार (Weight) स्वयं एक प्रकार का बल (W = m × g) है, अतः भार और वेग या भार और त्वरण का गुणनफल बल का मानक सूत्र नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "F = m × a; 1 Newton = 1 kg·m/s².",
+      "hi": "F = m × a; 1 न्यूटन = 1 किग्रा·मी/से²।"
+    },
+    "didYouKnow": {
+      "en": "In the CGS system, the unit of force is dyne, and 1 Newton equals 10⁵ dynes.",
+      "hi": "CGS पद्धति में बल का मात्रक डाइन (dyne) होता है, तथा 1 न्यूटन = 10⁵ डाइन होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_5_21",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Prelims",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a scalar quantity?",
+      "hi": "निम्नलिखित में से कौन-सी अदिश राशि है?"
+    },
+    "options": {
+      "en": [
+        "Force",
+        "Pressure",
+        "Velocity",
+        "Acceleration",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बल",
+        "दाब",
+        "वेग",
+        "त्वरण",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Pressure is defined as thrust (normal force) acting per unit area (P = F_normal / A). Because hydrostatic pressure acts equally in all directions at a point within a fluid and lacks an intrinsic directional vector, it is classified as a scalar quantity.",
+      "hi": "दाब किसी सतह के प्रति एकांक क्षेत्रफल पर लगने वाले अभिलंबवत बल को कहते हैं (P = F_लंबवत / A)। किसी बिंदु पर तरल का दाब सभी दिशाओं में समान रूप से कार्यरत होता है तथा इसकी कोई विशिष्ट दिशा नहीं होती, इसलिए यह एक अदिश राशि है।"
+    },
+    "whyWrong": {
+      "en": "Force, velocity, and acceleration each possess both magnitude and a defined spatial direction, obeying vector addition rules, and are therefore vector quantities.",
+      "hi": "बल, वेग तथा त्वरण तीनों में परिमाण और निश्चित दिशा दोनों होते हैं तथा ये सदिश योग के नियमों का पालन करते हैं, अतः ये सदिश राशियाँ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Scalar quantities require only magnitude (e.g., mass, distance, speed, pressure, work, energy), whereas vector quantities require both magnitude and direction (e.g., displacement, velocity, acceleration, force).",
+      "hi": "अदिश राशियों को व्यक्त करने के लिए केवल परिमाण की आवश्यकता होती है (उदा. द्रव्यमान, दूरी, चाल, दाब, कार्य, ऊर्जा), जबकि सदिश राशियों के लिए परिमाण और दिशा दोनों आवश्यक होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Although force is a vector, pressure is a scalar because it is the ratio of normal force magnitude to surface area, exerting force perpendicularly to whatever surface it contacts.",
+      "hi": "यद्यपि बल एक सदिश राशि है, परंतु दाब एक अदिश राशि है क्योंकि यह अभिलंबवत बल के परिमाण और क्षेत्रफल का अनुपात है, जो संपर्क में आने वाली प्रत्येक सतह के लंबवत कार्य करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_6_22",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Prelims",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following quantities is not a vector?",
+      "hi": "निम्नलिखित में कौन-सी राशि सदिश नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Displacement",
+        "Velocity",
+        "Force",
+        "Volume"
+      ],
+      "hi": [
+        "विस्थापन",
+        "वेग",
+        "बल",
+        "आयतन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Volume is the measure of the three-dimensional space occupied by matter. It is completely described by its magnitude and unit without any spatial orientation, making it a scalar quantity (not a vector).",
+      "hi": "आयतन किसी पदार्थ द्वारा घेरे गए त्रिविमीय स्थान का माप है। इसे व्यक्त करने के लिए केवल परिमाण और मात्रक की आवश्यकता होती है, किसी दिशा की नहीं, अतः आयतन एक अदिश राशि (सदिश नहीं) है।"
+    },
+    "whyWrong": {
+      "en": "Displacement represents directional position change. Velocity is directional speed. Force imparts acceleration along a specific vector. All three are vector quantities.",
+      "hi": "विस्थापन स्थिति में दिशात्मक परिवर्तन को दर्शाता है। वेग विस्थापन की दर है। बल त्वरण उत्पन्न करने वाला सदिश है। ये तीनों सदिश राशियाँ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "Volume, density, mass, and temperature are fundamental scalar properties of matter.",
+      "hi": "आयतन, घनत्व, द्रव्यमान और तापमान पदार्थ के प्रमुख अदिश गुण हैं।"
+    },
+    "didYouKnow": {
+      "en": "While volume is strictly a scalar in all dimensions, a surface area element can be treated as a vector (Area Vector) oriented normal to the surface in flux calculations.",
+      "hi": "जहाँ आयतन पूर्णतः अदिश राशि है, वहीं फ्लक्स गणनाओं में सूक्ष्म पृष्ठ क्षेत्रफल को पृष्ठ के लंबवत एक सदिश (क्षेत्रफल सदिश) के रूप में लिया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_7_23",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Prelims",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Current density is:",
+      "hi": "धारा घनत्व होता है-"
+    },
+    "options": {
+      "en": [
+        "Dimensionless",
+        "A scalar quantity",
+        "A vector quantity",
+        "None of the above"
+      ],
+      "hi": [
+        "विमाविहीन",
+        "एक अदिश राशि",
+        "एक सदिश राशि",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Current density (J) is defined as the electric current flowing per unit cross-sectional area perpendicular to the direction of charge motion: J = I / A. Unlike electric current (which is a scalar), current density has both magnitude and a defined direction parallel to the drift velocity of positive charge carriers, making it a vector quantity with SI units of A/m².",
+      "hi": "धारा घनत्व (J) प्रति एकांक अनुप्रस्थ काट क्षेत्रफल से प्रवाहित होने वाली विद्युत धारा है (J = I / A)। विद्युत धारा (जो अदिश है) के विपरीत, धारा घनत्व में परिमाण के साथ-साथ एक निश्चित दिशा (धनावेशों के प्रवाह की दिशा) होती है, इसलिए यह एक सदिश राशि है। इसका SI मात्रक A/m² है।"
+    },
+    "whyWrong": {
+      "en": "Current density is not dimensionless; its dimensional formula is [M⁰ L⁻² T⁰ I¹]. It is not a scalar because it describes directional local charge flux at a specific spatial coordinate.",
+      "hi": "धारा घनत्व विमाविहीन नहीं है; इसका विमीय सूत्र [M⁰ L⁻² T⁰ I¹] है। यह अदिश नहीं है क्योंकि यह किसी बिंदु पर धारा प्रवाह की दिशा को भी व्यक्त करता है।"
+    },
+    "keyTakeaway": {
+      "en": "Electric Current (I) is a scalar quantity, but Current Density (J) is a vector quantity (I = ∫ J · dA).",
+      "hi": "विद्युत धारा (I) एक अदिश राशि है, जबकि धारा घनत्व (J) एक सदिश राशि है (I = ∫ J · dA)।"
+    },
+    "didYouKnow": {
+      "en": "At the microscopic scale, Ohm's law is expressed in vector form using current density as J = σE, where σ is electrical conductivity and E is the electric field vector.",
+      "hi": "सूक्ष्म स्तर पर ओम के नियम को सदिश रूप में धारा घनत्व के माध्यम से J = σE द्वारा व्यक्त किया जाता है, जहाँ σ विद्युत चालकता और E विद्युत क्षेत्र है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_8_24",
+    "subject": "Science",
+    "topic": "Units & Measurements",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a 'vector quantity'?",
+      "hi": "निम्न में से कौन-सी ‘सदिश राशि’ नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Speed",
+        "Velocity",
+        "Torque",
+        "Displacement",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "गति",
+        "वेग",
+        "बल आघूर्ण (टॉर्क)",
+        "विस्थापन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Speed (गति / चाल) is the rate of distance covered per unit time irrespective of direction. Because it has only magnitude, it is a scalar quantity, not a vector quantity.",
+      "hi": "गति (चाल) किसी वस्तु द्वारा एकांक समय में तय की गई दूरी को दर्शाती है, जिसकी कोई निश्चित दिशा नहीं होती। केवल परिमाण होने के कारण यह एक अदिश राशि है, सदिश नहीं।"
+    },
+    "whyWrong": {
+      "en": "Velocity is the vector rate of change of displacement. Torque (τ = r × F) is a rotational vector quantity. Displacement is a vector connecting initial and final positions.",
+      "hi": "वेग विस्थापन की दर है और सदिश है। बल आघूर्ण या टॉर्क (τ = r × F) घूर्णन बल का सदिश रूप है। विस्थापन प्रारंभिक और अंतिम बिंदु के बीच का सदिश है।"
+    },
+    "keyTakeaway": {
+      "en": "Speed is a scalar (distance / time); velocity is a vector (displacement / time).",
+      "hi": "चाल/गति अदिश है (दूरी / समय); वेग सदिश है (विस्थापन / समय)।"
+    },
+    "didYouKnow": {
+      "en": "An object undergoing uniform circular motion maintains a constant speed, yet its velocity continuously changes because the direction of motion alters at every instant.",
+      "hi": "एकसमान वृत्तीय गति में किसी वस्तु की चाल नियत रहती है, परंतु उसका वेग निरंतर बदलता रहता है क्योंकि गति की दिशा हर क्षण परिवर्तित होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p3_9_1",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which meter is used to measure the distance travelled by a vehicle?",
+      "hi": "वाहनों द्वारा तय की गई दूरी को मापने के लिए किस यंत्र का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Ammeter",
+        "Speedometer",
+        "Chronometer",
+        "Odometer"
+      ],
+      "hi": [
+        "एमीटर",
+        "स्पीडोमीटर",
+        "क्रोनोमीटर",
+        "ओडोमीटर"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "An odometer (or odograph) is an instrument installed in automobiles to record and display the total distance traveled by the vehicle (usually in kilometers or miles).",
+      "hi": "ओडोमीटर (Odometer) वाहनों में प्रयुक्त वह उपकरण है जो वाहन द्वारा तय की गई कुल दूरी (किलोमीटर या मील में) को मापता है।"
+    },
+    "whyWrong": {
+      "en": "An ammeter measures electric current in an electrical circuit. A speedometer measures the instantaneous speed of a vehicle. A chronometer is a highly accurate timekeeping device, traditionally used in marine navigation.",
+      "hi": "एमीटर विद्युत परिपथ में विद्युत धारा मापता है। स्पीडोमीटर वाहन की तात्कालिक गति (चाल) को मापता है। क्रोनोमीटर अत्यंत सटीक समय मापने वाला उपकरण है, जिसका उपयोग समुद्री नेविगेशन में होता है।"
+    },
+    "keyTakeaway": {
+      "en": "Speedometer measures speed (km/h); Odometer measures distance travelled (km).",
+      "hi": "स्पीडोमीटर चाल (km/h) मापता है; ओडोमीटर तय की गई दूरी (km) मापता है।"
+    },
+    "didYouKnow": {
+      "en": "The earliest version of the odometer was conceptualized by Archimedes and built by the Roman engineer Vitruvius around 27 BC using a chariot wheel gear mechanism.",
+      "hi": "ओडोमीटर का सबसे पहला प्रोटोटाइप ईसा पूर्व पहली शताब्दी में रोमन वास्तुकार विट्रुवियस द्वारा रथ के पहिए में गियर प्रणाली लगाकर बनाया गया था।"
+    },
+    "subSubject": "Physics"
   }
 ];
