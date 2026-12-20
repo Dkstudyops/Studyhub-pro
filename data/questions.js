@@ -29820,5 +29820,393 @@ window.MASTER_QUESTIONS = [
       "hi": "ओडोमीटर का सबसे पहला प्रोटोटाइप ईसा पूर्व पहली शताब्दी में रोमन वास्तुकार विट्रुवियस द्वारा रथ के पहिए में गियर प्रणाली लगाकर बनाया गया था।"
     },
     "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p4_1_2",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Prelims",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Humidity is measured by which instrument?",
+      "hi": "आर्द्रता किस उपकरण से नापी जाती है?"
+    },
+    "options": {
+      "en": [
+        "Hydrometer",
+        "Hygrometer",
+        "Pyrometer",
+        "Lactometer",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हाइड्रोमीटर",
+        "हाइग्रोमीटर",
+        "पायरोमीटर",
+        "लैक्टोमीटर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "A hygrometer is an instrument used to measure the moisture content or relative humidity of the atmosphere or other gases.",
+      "hi": "हाइग्रोमीटर (Hygrometer) वायुमंडल की सापेक्षिक आर्द्रता (moisture content/humidity) को मापने वाला वैज्ञानिक यंत्र है।"
+    },
+    "whyWrong": {
+      "en": "A hydrometer measures the relative density or specific gravity of liquids. A pyrometer measures very high temperatures remotely. A lactometer determines the purity and specific gravity of milk.",
+      "hi": "हाइड्रोमीटर द्रवों के आपेक्षिक घनत्व को मापता है। पायरोमीटर अत्यधिक उच्च तापमान मापने हेतु प्रयुक्त होता है। लैक्टोमीटर दूध की शुद्धता और आपेक्षिक घनत्व को मापता है।"
+    },
+    "keyTakeaway": {
+      "en": "Hygrometer measures humidity (water vapor in air), while Hydrometer measures specific gravity (liquid density). Do not confuse the two.",
+      "hi": "हाइग्रोमीटर वायुमंडलीय आर्द्रता मापता है, जबकि हाइड्रोमीटर द्रवों का विशिष्ट घनत्व मापता है; इन दोनों के नाम में भ्रमित न हों।"
+    },
+    "didYouKnow": {
+      "en": "The hair hygrometer, invented by Horace Bénédict de Saussure in 1783, utilized the principle that human hair expands and contracts depending on humidity.",
+      "hi": "होरेस बेनेडिक्ट डी सॉसर द्वारा 1783 में निर्मित हेयर हाइग्रोमीटर में मानव बाल का उपयोग किया गया था, जो आर्द्रता बढ़ने पर फैलता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p4_2_3",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In SONAR technology, ____ is used.",
+      "hi": "सोनार (SONAR) तकनीक में ____ उपयोग होता है।"
+    },
+    "options": {
+      "en": [
+        "X-rays",
+        "Infrared waves",
+        "Microwaves",
+        "None of the above"
+      ],
+      "hi": [
+        "एक्स-रे का",
+        "इंफ्रारेड तरंगों का",
+        "माइक्रोवेव का",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "SONAR (Sound Navigation and Ranging) uses ultrasonic sound waves (frequencies > 20 kHz) to detect, locate, and map submerged objects and the sea floor. Since ultrasonic waves are not among the options (a), (b), or (c), option (d) 'None of the above' is correct.",
+      "hi": "सोनार (Sound Navigation and Ranging) तकनीक में पराश्रव्य (अल्ट्रासोनिक) ध्वनि तरंगों (आवृत्ति > 20 kHz) का उपयोग किया जाता है। चूँकि यह विकल्प (a), (b) या (c) में मौजूद नहीं है, इसलिए सही उत्तर (d) 'उपर्युक्त में से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "X-rays are high-energy electromagnetic waves used in medical radiography. Infrared waves are heat radiations used in thermal imaging and night vision. Microwaves are used in RADAR, satellite communication, and cooking.",
+      "hi": "एक्स-रे उच्च ऊर्जा वाली विद्युत चुंबकीय तरंगें हैं जिनका उपयोग चिकित्सा इमेजिंग में होता है। इन्फ्रारेड तरंगें तापीय विकिरण होती हैं। माइक्रोवेव का प्रयोग रडार (RADAR) और संचार में होता है।"
+    },
+    "keyTakeaway": {
+      "en": "SONAR relies on ultrasonic sound waves underwater, whereas RADAR relies on electromagnetic radio waves or microwaves in air/space.",
+      "hi": "सोनार (SONAR) जल के भीतर पराश्रव्य (अल्ट्रासोनिक) ध्वनि तरंगों का प्रयोग करता है, जबकि रडार (RADAR) वायु/अंतरिक्ष में विद्युत चुंबकीय रेडियो तरंगों या माइक्रोवेव का प्रयोग करता है।"
+    },
+    "didYouKnow": {
+      "en": "Marine animals like dolphins, bats, and toothed whales naturally use biological sonar, known as echolocation, to navigate and hunt prey.",
+      "hi": "डॉल्फ़िन और चमगादड़ प्राकृतिक रूप से जैविक सोनार (इकोलोकेशन) का उपयोग करके दिशा-ज्ञान और शिकार करते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p4_3_4",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not correctly matched?",
+      "hi": "निम्नलिखित में से कौन-सा सही सुमेलित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Voltmeter - Potential difference",
+        "Ammeter - Electric current",
+        "Potentiometer - Electromotive force",
+        "Galvanometer - Electrical resistance",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वोल्टमीटर - विभवांतर",
+        "एमीटर - विद्युत धारा",
+        "पोटेंशियोमीटर - विद्युत-वाहक बल",
+        "गैल्वेनोमीटर - विद्युत प्रतिरोध",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Galvanometer is used to detect and indicate the presence and direction of small electric currents in a circuit, not electrical resistance. Electrical resistance is measured using an ohmmeter.",
+      "hi": "गैल्वेनोमीटर का उपयोग परिपथ में अल्प विद्युत धारा की उपस्थिति और उसकी दिशा का पता लगाने (डिटेक्ट करने) के लिए किया जाता है, विद्युत प्रतिरोध मापने के लिए नहीं। विद्युत प्रतिरोध का मापन ओम-मीटर द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "A voltmeter correctly measures electric potential difference across two points. An ammeter correctly measures electric current. A potentiometer accurately determines electromotive force (EMF) by comparison against a standard cell.",
+      "hi": "वोल्टमीटर दो बिंदुओं के बीच विभवांतर मापता है। एमीटर विद्युत धारा मापता है। पोटेंशियोमीटर मानक सेल से तुलना कर विद्युत वाहक बल (EMF) का यथार्थ मापन करता है; ये सभी सही सुमेलित हैं।"
+    },
+    "keyTakeaway": {
+      "en": "To convert a galvanometer into an ammeter, connect a low resistance (shunt) in parallel. To convert it into a voltmeter, connect a high resistance in series.",
+      "hi": "गैल्वेनोमीटर को एमीटर में बदलने के लिए समांतर क्रम में निम्न प्रतिरोध (शंट) जोड़ा जाता है, तथा वोल्टमीटर में बदलने के लिए श्रेणीक्रम में उच्च प्रतिरोध जोड़ा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "A potentiometer draws no net current from the source when balanced at the null point, making it an ideal voltmeter with effectively infinite internal resistance.",
+      "hi": "शून्य-विक्षेप (नल पॉइंट) स्थिति में पोटेंशियोमीटर परिपथ से कोई धारा नहीं लेता, इसलिए यह अनंत आंतरिक प्रतिरोध वाले एक आदर्श वोल्टमीटर की तरह कार्य करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p4_4_5",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Prelims",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Electric current is measured by which of the following instruments?",
+      "hi": "विद्युत धारा निम्न में से किस उपकरण से नापी जाती है?"
+    },
+    "options": {
+      "en": [
+        "Voltmeter",
+        "Ammeter",
+        "Voltameter",
+        "Potentiometer",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वोल्टमीटर",
+        "एमीटर",
+        "वोल्टामीटर",
+        "पोटेंशियोमीटर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "An ammeter (short for ampere meter) is an instrument used to measure the magnitude of electric current flowing through a circuit. It is always connected in series.",
+      "hi": "एमीटर (Ammeter) विद्युत धारा (Electric Current) के परिमाण को मापने वाला उपकरण है। इसे परिपथ में सदैव श्रेणीक्रम (series) में जोड़ा जाता है।"
+    },
+    "whyWrong": {
+      "en": "A voltmeter measures electric potential difference and is connected in parallel. A voltameter (coulometer) is an electrolytic cell used to measure quantity of electricity (charge) via electrolysis. A potentiometer measures electromotive force (EMF).",
+      "hi": "वोल्टमीटर विभवांतर मापता है और इसे समांतर क्रम में लगाया जाता है। वोल्टामीटर विद्युत-अपघटन के माध्यम से विद्युत आवेश/मात्रा मापता है। पोटेंशियोमीटर विद्युत वाहक बल का सटीक मापन करता है।"
+    },
+    "keyTakeaway": {
+      "en": "An ideal ammeter has zero internal resistance, while an ideal voltmeter has infinite internal resistance.",
+      "hi": "एक आदर्श एमीटर का आंतरिक प्रतिरोध शून्य होता है, जबकि एक आदर्श वोल्टमीटर का आंतरिक प्रतिरोध अनंत होता है।"
+    },
+    "didYouKnow": {
+      "en": "Electric current is one of the seven base SI physical quantities, and its unit, the Ampere, is named after French physicist André-Marie Ampère.",
+      "hi": "विद्युत धारा 7 मूल एसआई राशियों में से एक है, और इसका मात्रक एम्पीयर फ्रांसीसी भौतिक विज्ञानी आंद्रे-मारी एम्पीयर के सम्मान में रखा गया है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p4_5_6",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The optical instrument used to view extremely minute objects is:",
+      "hi": "अति सूक्ष्म वस्तुओं को देखने के लिए प्रयोग किया जाने वाला प्रकाशिक उपकरण है-"
+    },
+    "options": {
+      "en": [
+        "Microscope",
+        "Electroscope",
+        "Spectroscope",
+        "Stethoscope",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "माइक्रोस्कोप",
+        "इलेक्ट्रोस्कोप",
+        "स्पेक्ट्रोस्कोप",
+        "स्टेथोस्कोप",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A microscope is an optical instrument that uses a combination of convex lenses to produce magnified images of minute microscopic objects, allowing them to be viewed clearly.",
+      "hi": "माइक्रोस्कोप (सूक्ष्मदर्शी) एक प्रकाशिक यंत्र है जिसमें उत्तल लेंसों के संयोजन का उपयोग करके अति सूक्ष्म वस्तुओं के आवर्धित (magnified) प्रतिबिम्ब देखे जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "An electroscope detects the presence and magnitude of electric charge. A spectroscope analyzes the spectrum of light. A stethoscope is an acoustic medical instrument used to listen to internal sounds of the heart and lungs.",
+      "hi": "इलेक्ट्रोस्कोप विद्युत आवेश की उपस्थिति का पता लगाता है। स्पेक्ट्रोस्कोप प्रकाश के स्पेक्ट्रम का विश्लेषण करता है। स्टेथोस्कोप हृदय और फेफड़ों की आंतरिक ध्वनियों को सुनने का एक ध्वनिक चिकित्सीय उपकरण है।"
+    },
+    "keyTakeaway": {
+      "en": "A compound microscope uses an objective lens with a short focal length and an eyepiece with a relatively larger focal length to achieve high magnification.",
+      "hi": "संयुक्त सूक्ष्मदर्शी में उच्च आवर्धन प्राप्त करने हेतु कम फोकस दूरी वाला अभिदृश्यक लेंस (Objective lens) तथा अपेक्षाकृत अधिक फोकस दूरी वाली अभिनेत्रिका (Eyepiece) प्रयुक्त होती है।"
+    },
+    "didYouKnow": {
+      "en": "Antonie van Leeuwenhoek is known as the 'Father of Microbiology' for improving the single-lens microscope and first observing living bacteria and protozoa in the 17th century.",
+      "hi": "एंटोनी वॉन ल्यूवेनहॉक को 17वीं शताब्दी में सूक्ष्मदर्शी का विकास करने और सर्वप्रथम जीवित जीवाणुओं तथा प्रोटोजोआ का अवलोकन करने के कारण 'सूक्ष्मजीव विज्ञान का पिता' कहा जाता है। "
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p4_6_7",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Hard",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What does an audiometer measure?",
+      "hi": "ऑडियोमीटर क्या नापता है?"
+    },
+    "options": {
+      "en": [
+        "Height",
+        "Atmospheric pressure",
+        "Heart rate",
+        "Sound intensity",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ऊंचाई",
+        "वायुमंडलीय दाब",
+        "हृदयगति",
+        "ध्वनि की तीव्रता",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "BPSC officially accepted option (e). Scientifically, an audiometer is a diagnostic instrument used to evaluate human hearing acuity and hearing thresholds across various sound frequencies, rather than simply measuring the physical intensity of environmental sound.",
+      "hi": "BPSC द्वारा आधिकारिक उत्तर कुंजी में विकल्प (e) सही माना गया। वैज्ञानिक रूप से ऑडियोमीटर एक चिकित्सीय उपकरण है जिसका उपयोग केवल ध्वनि की भौतिक तीव्रता मापने के लिए नहीं, बल्कि विभिन्न आवृत्तियों पर मानव की श्रवण संवेदनशीलता व श्रवण सीमा (hearing threshold) की जांच के लिए किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Height is measured by an altimeter. Atmospheric pressure is measured by a barometer. Heart rate is measured using an electrocardiograph (ECG) or pulse monitor. The physical sound level/intensity of an environment is measured by a sound level meter (decibel meter).",
+      "hi": "ऊंचाई अल्टीमीटर से मापी जाती है। वायुमंडलीय दाब बैरोमीटर से मापा जाता है। हृदयगति ईसीजी या पल्स मॉनिटर से मापी जाती है। सामान्य पर्यावरणीय ध्वनि तीव्रता साउंड लेवल मीटर (डेसिबल मीटर) द्वारा मापी जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "While sound level meters quantify physical Sound Pressure Level (dB SPL), audiometers evaluate human hearing threshold in decibels Hearing Level (dB HL).",
+      "hi": "साउंड लेवल मीटर भौतिक ध्वनि दाब स्तर (dB SPL) को मापता है, जबकि ऑडियोमीटर व्यक्ति के सुनने की संवेदनशीलता (dB HL) की जांच करता है।"
+    },
+    "didYouKnow": {
+      "en": "The human ear can normally detect acoustic frequencies between 20 Hz and 20,000 Hz, with peak sensitivity located between 2,000 Hz and 5,000 Hz.",
+      "hi": "मानव कान सामान्यतः 20 Hz से 20,000 Hz के बीच की आवृत्तियों को सुन सकता है, तथा इसकी अधिकतम संवेदनशीलता 2,000 Hz से 5,000 Hz के मध्य होती है। "
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p4_7_8",
+    "subject": "Science",
+    "topic": "Measuring Instruments & Scales",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In a watch/clock, time is measured by:",
+      "hi": "घड़ी में समय नापा जाता है-"
+    },
+    "options": {
+      "en": [
+        "Quartz crystal",
+        "Diamond crystal",
+        "Lead",
+        "Steel"
+      ],
+      "hi": [
+        "क्वाट्र्ज क्रिस्टल द्वारा",
+        "हीरा क्रिस्टल द्वारा",
+        "सीसा द्वारा",
+        "इस्पात द्वारा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Quartz clocks and watches utilize a quartz crystal resonator. Applying an alternating voltage causes the crystal to vibrate at an exceptionally precise, constant frequency (typically 32,768 Hz) due to the piezoelectric effect, driving precise timekeeping.",
+      "hi": "क्वार्ट्ज़ घड़ियों में क्वार्ट्ज़ क्रिस्टल का उपयोग किया जाता है। दाब-विद्युत (piezoelectric) प्रभाव के कारण वोल्टेज दिए जाने पर यह क्रिस्टल 32,768 Hz की अत्यंत स्थिर व सटीक आवृत्ति पर कंपन करता है, जिससे समय की सटीक माप होती है।"
+    },
+    "whyWrong": {
+      "en": "Diamond, lead, and steel do not possess the necessary piezoelectric and resonant mechanical properties required for stable electronic oscillators in timekeeping.",
+      "hi": "हीरा, सीसा और इस्पात में घड़ियों के इलेक्ट्रॉनिक दोलक (oscillator) के रूप में कार्य करने हेतु आवश्यक दाब-विद्युत व अनुनादी गुण नहीं पाए जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "The piezoelectric effect, discovered in 1880 by Jacques and Pierre Curie, is the reversible generation of electric charge in specific crystals under mechanical stress.",
+      "hi": "दाब-विद्युत प्रभाव की खोज 1880 में जैक्स और पियरे क्यूरी ने की थी; यह विशेष क्रिस्टलों पर यांत्रिक तनाव पड़ने पर विद्युत आवेश उत्पन्न होने का सिद्धांत है।"
+    },
+    "didYouKnow": {
+      "en": "The standard oscillation frequency of 32,768 Hz in quartz watches equals 2¹⁵ Hz, allowing a simple 15-stage binary frequency divider circuit to produce an exact 1-second pulse.",
+      "hi": "क्वार्ट्ज़ घड़ी की मानक आवृत्ति 32,768 Hz वास्तव में 2¹⁵ Hz होती है, जिससे 15 बाइनरी काउंटरों की श्रृंखला द्वारा सरलता से प्रति सेकंड 1 पल्स प्राप्त की जा सकती है।"
+    },
+    "subSubject": "Physics"
   }
 ];
