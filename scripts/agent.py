@@ -31,33 +31,72 @@ ALLOWED_SUBJECTS = [
     "Hindi Language",
 ]
 
-# ================= GEMINI CLIENT (AUTO-DETECT AQ. & AIza) =================
+# ================= GEMINI CLIENT (AUTO-DISCOVER LIVE MODELS) =================
 def create_gemini_client(api_key: str):
     key = api_key.strip()
     if not key:
         raise ValueError("GEMINI_API_KEY secret is empty!")
 
-    modes = (
-        [("Vertex AI Express", True), ("Google AI Studio", False)]
-        if key.startswith("AQ.")
-        else [("Google AI Studio", False), ("Vertex AI Express", True)]
-    )
-    models_to_try = ["gemini-2.5-flash", "gemini-2.0-flash"]
+    client = genai.Client(api_key=key)
+
+    discovered = []
+    try:
+        for m in client.models.list():
+            name = (getattr(m, "name", "") or "").replace("models/", "").strip()
+            actions = [str(a).lower() for a in (getattr(m, "supported_actions", None) or [])]
+            if actions and not any("generatecontent" in a for a in actions):
+                continue
+            low = name.lower()
+            if not low.startswith("gemini-"):
+                continue
+            if any(bad in low for bad in ("embedding", "tts", "audio", "image", "veo", "robotics", "computer-use", "live", "native")):
+                continue
+            discovered.append(name)
+        print(f"🔎 Live models available on your key: {discovered}")
+    except Exception as e:
+        print(f"⚠️ Could not list models dynamically: {str(e)[:180]}")
+
+    def model_rank(m_name: str):
+        low = m_name.lower()
+        ver_match = re.search(r"gemini-(\d+(?:\.\d+)?)", low)
+        ver = float(ver_match.group(1)) if ver_match else 0.0
+        is_preview = 1 if ("preview" in low or "exp" in low) else 0
+        if "flash" in low and "lite" not in low:
+            tier = 0
+        elif "flash-lite" in low:
+            tier = 1
+        elif "pro" in low:
+            tier = 2
+        else:
+            tier = 3
+        return (tier, is_preview, -ver)
+
+    discovered.sort(key=model_rank)
+
+    fallback_models = [
+        "gemini-3.8-flash",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.0-flash",
+        "gemini-2.5-flash-lite",
+    ]
+    models_to_try = []
+    for m in discovered + fallback_models:
+        if m not in models_to_try:
+            models_to_try.append(m)
 
     last_error = None
-    for label, use_vertex in modes:
-        for model_name in models_to_try:
-            try:
-                client = genai.Client(vertexai=use_vertex, api_key=key)
-                client.models.generate_content(
-                    model=model_name,
-                    contents="Reply with single word: OK",
-                )
-                print(f"✅ Connected via {label} using model: {model_name}")
-                return client, model_name
-            except Exception as e:
-                print(f"⚠️ {label} ({model_name}) failed: {str(e)[:180]}")
-                last_error = e
+    for model_name in models_to_try[:10]:
+        try:
+            client.models.generate_content(
+                model=model_name,
+                contents="Reply with single word: OK",
+            )
+            print(f"✅ Connected to Google AI Studio using model: {model_name}")
+            return client, model_name
+        except Exception as e:
+            print(f"⚠️ Model ({model_name}) failed: {str(e)[:200]}")
+            last_error = e
 
     raise RuntimeError(f"❌ Could not connect to Gemini API. Last error: {last_error}")
 
@@ -145,7 +184,7 @@ def save_progress(prog: dict):
     PROGRESS_FILE.write_text(json.dumps(prog, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def sanitize_and_merge(master: list, new_items: list, exam_name: str, year: str, slug: str) -> tuple:
+def sanitize_and_merge(master: list, new_items: list, exam_name: str, year: str, slug: str, page_tag: int) -> tuple:
     id_to_idx = {q.get("id"): i for i, q in enumerate(master) if q.get("id")}
     text_to_idx = {}
     for i, q in enumerate(master):
@@ -163,7 +202,6 @@ def sanitize_and_merge(master: list, new_items: list, exam_name: str, year: str,
         if not q_obj or not opts:
             continue
 
-        # Normalize options check
         en_opts = opts.get("en", []) if isinstance(opts, dict) else (opts if isinstance(opts, list) else [])
         hi_opts = opts.get("hi", []) if isinstance(opts, dict) else en_opts
         if len(en_opts) < 4:
@@ -196,7 +234,7 @@ def sanitize_and_merge(master: list, new_items: list, exam_name: str, year: str,
                 subj = "Science"
 
         q_num = re.sub(r"[^0-9a-zA-Z]+", "", str(item.get("qNum", seq))) or str(seq)
-        q_id = f"{slug}_{q_num}"
+        q_id = f"{slug}_p{page_tag}_{q_num}"
 
         clean_q = {
             "id": q_id,
@@ -403,13 +441,12 @@ def main():
                 if draft:
                     print(f"  🛡️ Agent 2 reviewing & verifying {len(draft)} questions...")
                     verified = run_agent_2_review(client, model_name, draft)
-                    added, updated = sanitize_and_merge(master, verified, exam_name, year, slug)
+                    added, updated = sanitize_and_merge(master, verified, exam_name, year, slug, page + 1)
                     total_added += added
                     total_updated += updated
                     print(f"     ↳ Merged! (+{added} new, {updated} updated | Master Total: {len(master)})")
                     time.sleep(SLEEP_BETWEEN_CALLS)
 
-                # Checkpoint save after EVERY chunk (Auto-Resume safety)
                 page = end_page
                 progress[fname] = page
                 save_master_questions(master)
