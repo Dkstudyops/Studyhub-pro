@@ -30208,5 +30208,389 @@ window.MASTER_QUESTIONS = [
       "hi": "क्वार्ट्ज़ घड़ी की मानक आवृत्ति 32,768 Hz वास्तव में 2¹⁵ Hz होती है, जिससे 15 बाइनरी काउंटरों की श्रृंखला द्वारा सरलता से प्रति सेकंड 1 पल्स प्राप्त की जा सकती है।"
     },
     "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p5_1_9",
+    "subject": "Science",
+    "topic": "Units and Measurements",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "1 zepto is equal to:",
+      "hi": "1 जिप्टो बराबर है-"
+    },
+    "options": {
+      "en": [
+        "10⁻²⁵",
+        "10²⁵",
+        "10⁻²¹",
+        "10⁻²²",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "10⁻²⁵",
+        "10²⁵",
+        "10⁻²¹",
+        "10⁻²²",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Zepto (z):</b> A standard SI prefix representing a multiplier of <b>10⁻²¹</b>.<br>• It is commonly used in subatomic particle physics and molecular chemistry measurements.",
+      "hi": "• <b>जिप्टो (z):</b> एक मानक SI उपसर्ग है जो <b>10⁻²¹</b> के मान को प्रदर्शित करता है।<br>• इसका उपयोग उपपरमाण्विक कण भौतिकी और आणविक रसायन विज्ञान मापन में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (10⁻²⁵):</b> Not a standard named SI prefix (10⁻²⁴ is yocto).<br>• <b>Option B (10²⁵):</b> Positive power of 10.<br>• <b>Option D (10⁻²²):</b> Not a named SI prefix standard.",
+      "hi": "• <b>विकल्प (a) (10⁻²⁵):</b> कोई मानक नामांकित SI उपसर्ग नहीं है (10⁻²⁴ योक्टो होता है)।<br>• <b>विकल्प (b) (10²⁵):</b> 10 की धनात्मक घात है।<br>• <b>विकल्प (d) (10⁻²²):</b> कोई नामयुक्त SI उपसर्ग मानक नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>SI Prefixes (Small Units):</b> Milli (10⁻³), Micro (10⁻⁶), Nano (10⁻⁹), Pico (10⁻¹²), Femto (10⁻¹⁵), Atto (10⁻¹⁸), Zepto (10⁻²¹), Yocto (10⁻²⁴).",
+      "hi": "• <b>SI उपसर्ग (छोटी इकाइयां):</b> मिली (10⁻³), माइक्रो (10⁻⁶), नैनो (10⁻⁹), पीको (10⁻¹²), फेम्टो (10⁻¹⁵), ऐटो (10⁻¹⁸), जिप्टो (10⁻²¹), योक्टो (10⁻²⁴)।"
+    },
+    "didYouKnow": {
+      "en": "The prefix 'zepto' comes from the Latin word 'septem' (meaning seven), because it corresponds to 1000⁻⁷!",
+      "hi": "शब्द 'जिप्टो' लैटिन शब्द 'सेप्टेम' (अर्थात सात) से आया है, क्योंकि यह 1000⁻⁷ को दर्शाता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p5_2_10",
+    "subject": "Science",
+    "topic": "Units and Measurements",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Prelims",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "One micron is equal to:",
+      "hi": "एक माइक्रॉन बराबर है-"
+    },
+    "options": {
+      "en": [
+        "1/10 mm",
+        "1/100 mm",
+        "1/1000 mm",
+        "1/10000 mm"
+      ],
+      "hi": [
+        "1/10 मिमी.",
+        "1/100 मिमी.",
+        "1/1000 मिमी.",
+        "1/10000 मिमी."
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• 1 micron (μm) = <b>10⁻⁶ meter</b>.<br>• Converting meters to millimeters: 10⁻⁶ m = 10⁻⁶ × 10³ mm = 10⁻³ mm = <b>1/1000 mm</b>.",
+      "hi": "• 1 माइक्रॉन (μm) = <b>10⁻⁶ मीटर</b> होता है।<br>• मीटर को मिलीमीटर में बदलने पर: 10⁻⁶ m = 10⁻⁶ × 10³ mm = 10⁻³ mm = <b>1/1000 मिमी.</b>।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1/10 mm):</b> Equals 100 micrometers.<br>• <b>Option B (1/100 mm):</b> Equals 10 micrometers.<br>• <b>Option D (1/10000 mm):</b> Equals 0.1 micrometer (100 nanometers).",
+      "hi": "• <b>विकल्प (a) (1/10 मिमी.):</b> 100 माइक्रोमीटर के बराबर होता है।<br>• <b>विकल्प (b) (1/100 मिमी.):</b> 10 माइक्रोमीटर के बराबर होता है।<br>• <b>विकल्प (d) (1/10000 मिमी.):</b> 0.1 माइक्रोमीटर (100 नैनोमीटर) के बराबर होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>Conversion Formula:</b> 1 micron (μm) = 10⁻⁶ m = 10⁻⁴ cm = 10⁻³ mm = 1/1000 mm.<br>• <b>⚠️ Exam Trap:</b> Always double-check whether the options are asked in meters, centimeters, or millimeters.",
+      "hi": "• <b>रूपांतरण सूत्र:</b> 1 माइक्रॉन (μm) = 10⁻⁶ मीटर = 10⁻⁴ सेमी = 10⁻³ मिमी = 1/1000 मिमी।<br>• <b>⚠️ परीक्षा ट्रैप:</b> हमेशा ध्यान से देखें कि विकल्प मीटर, सेंटीमीटर या मिलीमीटर में पूछे गए हैं।"
+    },
+    "didYouKnow": {
+      "en": "Human red blood cells are about 6 to 8 microns in diameter, which makes the micron a key unit in biological cell measurements.",
+      "hi": "मानव लाल रक्त कोशिकाओं का व्यास लगभग 6 से 8 माइक्रॉन होता है, जो माइक्रॉन को जैविक कोशिकीय मापन में एक महत्वपूर्ण इकाई बनाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p5_3_11",
+    "subject": "Science",
+    "topic": "Units and Measurements",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Prelims",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "1 km distance means:",
+      "hi": "1 किमी. दूरी का तात्पर्य है-"
+    },
+    "options": {
+      "en": [
+        "100 m",
+        "1000 cm",
+        "1000 m",
+        "100 cm"
+      ],
+      "hi": [
+        "100 मीटर",
+        "1000 सेमी.",
+        "1000 मीटर",
+        "100 सेमी."
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• The prefix 'kilo' denotes <b>10³ (1000)</b> base units.<br>• Therefore, 1 kilometer (km) is exactly equal to <b>1000 meters (m)</b>.",
+      "hi": "• उपसर्ग 'किलो' का अर्थ <b>10³ (1000)</b> मूल इकाइयां होता है।<br>• इसलिए, 1 किलोमीटर (km) ठीक <b>1000 मीटर (m)</b> के बराबर होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (100 m):</b> Equal to 1 hectometer (hm).<br>• <b>Option B (1000 cm):</b> Equal to 10 meters (1 decameter).<br>• <b>Option D (100 cm):</b> Equal to 1 meter (m).",
+      "hi": "• <b>विकल्प (a) (100 मीटर):</b> 1 हेक्टोमीटर (hm) के बराबर है।<br>• <b>विकल्प (b) (1000 सेमी.):</b> 10 मीटर (1 डेकामीटर) के बराबर है।<br>• <b>विकल्प (d) (100 सेमी.):</b> 1 मीटर (m) के बराबर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>Metric Distance Scales:</b> 1 kilometer (km) = 10 hectometers = 100 decameters = 1,000 meters = 100,000 centimeters.",
+      "hi": "• <b>मेट्रिक दूरी पैमाना:</b> 1 किलोमीटर (km) = 10 हेक्टोमीटर = 100 डेकामीटर = 1,000 मीटर = 100,000 सेंटीमीटर।"
+    },
+    "didYouKnow": {
+      "en": "The meter was originally defined in 1791 as one ten-millionth (1/10,000,000) of the distance from the Earth's equator to the North Pole along the Paris meridian.",
+      "hi": "मीटर को मूल रूप से 1791 में पेरिस मध्याह्न रेखा के साथ पृथ्वी की भूमध्य रेखा से उत्तरी ध्रुव की दूरी के 1/10,000,000वें भाग के रूप में परिभाषित किया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p5_4_12",
+    "subject": "Science",
+    "topic": "Units and Measurements",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Prelims",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "One picogram is equal to:",
+      "hi": "एक पीकोग्राम बराबर होता है-"
+    },
+    "options": {
+      "en": [
+        "10⁻⁶ g",
+        "10⁻⁹ g",
+        "10⁻¹² g",
+        "10⁻¹⁵ g"
+      ],
+      "hi": [
+        "10⁻⁶ ग्राम के",
+        "10⁻⁹ ग्राम के",
+        "10⁻¹² ग्राम के",
+        "10⁻¹⁵ ग्राम के"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• The SI prefix 'pico' (p) represents a factor of <b>10⁻¹²</b>.<br>• Hence, 1 picogram (pg) = <b>10⁻¹² grams (g)</b>.",
+      "hi": "• SI उपसर्ग 'पीको' (p) <b>10⁻¹²</b> का प्रतिनिधित्व करता है।<br>• अत:, 1 पीकोग्राम (pg) = <b>10⁻¹² ग्राम (g)</b> होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (10⁻⁶ g):</b> Equals 1 microgram (μg).<br>• <b>Option B (10⁻⁹ g):</b> Equals 1 nanogram (ng).<br>• <b>Option D (10⁻¹⁵ g):</b> Equals 1 femtogram (fg).",
+      "hi": "• <b>विकल्प (a) (10⁻⁶ ग्राम):</b> 1 माइक्रोग्राम (μg) के बराबर होता है।<br>• <b>विकल्प (b) (10⁻⁹ ग्राम):</b> 1 नैनोग्राम (ng) के बराबर होता है।<br>• <b>विकल्प (d) (10⁻¹⁵ ग्राम):</b> 1 फेम्टोग्राम (fg) के बराबर होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>Mass Relations:</b> 1 g = 10³ mg = 10⁶ μg = 10⁹ ng = 10¹² pg = 10¹⁵ fg.",
+      "hi": "• <b>द्रव्यमान संबंध:</b> 1 ग्राम = 10³ मिलीग्राम = 10⁶ माइक्रोग्राम = 10⁹ नैनोग्राम = 10¹² पीकोग्राम = 10¹⁵ फेम्टोग्राम।"
+    },
+    "didYouKnow": {
+      "en": "A single human cell contains roughly 6 picograms of DNA inside its nucleus!",
+      "hi": "मानव कोशिका के केंद्रक में लगभग 6 पीकोग्राम डीएनए मौजूद होता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p5_5_13",
+    "subject": "Science",
+    "topic": "Units and Measurements",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The time period (period of oscillation) of a pendulum clock is:",
+      "hi": "पेंडुलम घड़ी की समयावधि (दोलन काल) होती है-"
+    },
+    "options": {
+      "en": [
+        "1 second",
+        "2 seconds",
+        "1.5 seconds",
+        "1 hour",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1 सेकंड",
+        "2 सेकंड",
+        "1.5 सेकंड",
+        "1 घंटा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• Pendulum clocks traditionally use a <b>seconds pendulum</b> whose full oscillation period is <b>2 seconds</b> (1 second for forward swing, 1 second for return swing).<br>• The formula for time period is <b>T = 2π√(L/g)</b>, which requires a length of ~0.994 m.",
+      "hi": "• पेंडुलम घड़ियों में पारंपरिक रूप से <b>सेकंड पेंडुलम</b> का उपयोग होता है जिसका पूर्ण दोलन काल <b>2 सेकंड</b> होता है (1 सेकंड आगे जाने के लिए, 1 सेकंड वापस आने के लिए)।<br>• दोलन काल का सूत्र <b>T = 2π√(L/g)</b> होता है, जिसके लिए लंबाई लगभग 0.994 मीटर होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1 second):</b> Represents the time taken for a half-oscillation (one swing direction).<br>• <b>Option C & D:</b> Incorrect time period values for standard pendulum clocks.",
+      "hi": "• <b>विकल्प (a) (1 सेकंड):</b> आधे दोलन (केवल एक दिशा में जाने) में लगा समय है।<br>• <b>विकल्प (c) एवं (d):</b> मानक पेंडुलम घड़ियों के लिए गलत दोलन काल मान हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>Seconds Pendulum:</b> T = 2 s, length L ≈ 1 meter.<br>• <b>⚠️ Exam Trap:</b> Pendulum time period depends only on length (L) and acceleration due to gravity (g), independent of bob mass or amplitude (for small angles).",
+      "hi": "• <b>सेकंड पेंडुलम:</b> दोलन काल T = 2 सेकंड, लंबाई L ≈ 1 मीटर।<br>• <b>⚠️ परीक्षा ट्रैप:</b> पेंडुलम का दोलन काल केवल लंबाई (L) और गुरुत्वीय त्वरण (g) पर निर्भर करता है, गोले (bob) के द्रव्यमान पर नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Christiaan Huygens invented the pendulum clock in 1656, improving timekeeping accuracy from 15 minutes loss per day down to just 15 seconds per day!",
+      "hi": "क्रिस्टियान हाइजेंस ने 1656 में पेंडुलम घड़ी का आविष्कार किया था, जिससे समय की सटीकता प्रतिदिन 15 मिनट की त्रुटि से सुधरकर केवल 15 सेकंड रह गई थी!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p5_6_1",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The potential energy of a freely falling body continuously decreases. It:",
+      "hi": "मुक्त रूप से गिरते हुए पिण्ड की स्थितिज ऊर्जा लगातार कम होती जाती है।"
+    },
+    "options": {
+      "en": [
+        "violates the law of conservation of energy.",
+        "does not violate the law of conservation of energy.",
+        "violates gravitational force law.",
+        "does not violate gravitational force law."
+      ],
+      "hi": [
+        "ऊर्जा संरक्षण सिद्धान्त का उल्लंघन है।",
+        "ऊर्जा संरक्षण सिद्धान्त का उल्लंघन नहीं है।",
+        "गुरुत्वाकर्षण बल का उल्लंघन है।",
+        "गुरुत्वाकर्षण बल का उल्लंघन नहीं है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• As a body falls freely, its height decreases, causing potential energy (PE = mgh) to decrease while kinetic energy (KE = ½mv²) increases by an equal amount.<br>• The total mechanical energy (PE + KE) remains constant, adhering fully to the <b>Law of Conservation of Energy</b>.<br>• Gravitational force is a conservative force; falling along its direction reduces PE naturally without violating gravitational laws.<br>• <i>Note:</i> While both options (b) and (d) are scientifically sound, BPSC officially designated option <b>(b)</b> as the correct answer.",
+      "hi": "• जब कोई पिंड मुक्त रूप से गिरता है, तो ऊंचाई घटने से स्थितिज ऊर्जा (PE = mgh) घटती है तथा गतिज ऊर्जा (KE = ½mv²) समान मात्रा में बढ़ती है।<br>• कुल यांत्रिक ऊर्जा (PE + KE) नियत रहती है, जो <b>ऊर्जा संरक्षण के सिद्धांत</b> का पूर्णतः पालन करती है।<br>• गुरुत्वाकर्षण बल एक संरक्षी बल है, अतः इसकी दिशा में गिरना स्थितिज ऊर्जा को कम करता है और गुरुत्वाकर्षण नियमों का उल्लंघन नहीं करता।<br>• <i>नोट:</i> यद्यपि कथन (b) और (d) दोनों सही हैं, बिहार लोक सेवा आयोग ने उत्तर कुंजी में विकल्प <b>(b)</b> को सही माना है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A:</b> Incorrect, because energy is converted into kinetic energy, not destroyed.<br>• <b>Option C:</b> Incorrect, because gravitational force naturally pulls objects downwards, causing PE reduction in complete agreement with physics laws.",
+      "hi": "• <b>विकल्प (a):</b> गलत, क्योंकि ऊर्जा नष्ट नहीं होती बल्कि गतिज ऊर्जा में रूपांतरित होती है।<br>• <b>विकल्प (c):</b> गलत, क्योंकि गुरुत्वाकर्षण बल स्वाभाविक रूप से वस्तुओं को नीचे की ओर खींचता है, जिससे PE का कम होना भौतिकी नियमों के अनुकूल है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>Law of Conservation of Energy:</b> Energy can neither be created nor destroyed; it only changes from one form to another. Total Energy = PE + KE = Constant.",
+      "hi": "• <b>ऊर्जा संरक्षण का नियम:</b> ऊर्जा न तो उत्पन्न की जा सकती है और न ही नष्ट की जा सकती है; यह केवल एक रूप से दूसरे रूप में परिवर्तित होती है। कुल ऊर्जा = PE + KE = नियतांक।"
+    },
+    "didYouKnow": {
+      "en": "Galileo proved that all falling objects undergo the exact same acceleration due to gravity regardless of their mass, neglecting air resistance!",
+      "hi": "गैलीलियो ने सिद्ध किया था कि वायु प्रतिरोध को नगण्य मानने पर सभी गिरती हुई वस्तुएं अपने द्रव्यमान की परवाह किए बिना गुरुत्वाकर्षण के कारण समान त्वरण प्राप्त करती हैं!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p01_05_p5_7_2",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Class 11-12",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Class 11-12",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following uses Newton's third law of motion?",
+      "hi": "निम्नलिखित में से कौन-सा न्यूटन के गति के तीसरे नियम का उपयोग करता है?"
+    },
+    "options": {
+      "en": [
+        "Archery",
+        "Space Rocket",
+        "Venturimeter",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "तीरंदाजी",
+        "अंतरिक्ष रॉकेट",
+        "वेंचुरीमीटर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Newton's Third Law:</b> 'For every action, there is an equal and opposite reaction.'<br>• <b>Archery:</b> Pulling the bowstring backward (action) propels the arrow forward (reaction).<br>• <b>Space Rocket:</b> Expelling hot exhaust gases downward (action) pushes the rocket upward (reaction).<br>• Since both archery and space rockets operate on Newton's third law, option (d) is the correct answer.",
+      "hi": "• <b>न्यूटन का गति का तीसरा नियम:</b> 'प्रत्येक क्रिया के लिए एक समान और विपरीत प्रतिक्रिया होती है।'<br>• <b>तीरंदाजी:</b> धनुष की डोरी को पीछे खींचना (क्रिया) तीर को आगे की ओर फेंकता है (प्रतिक्रिया)।<br>• <b>अंतरिक्ष रॉकेट:</b> गर्म निकास गैसों को नीचे की ओर निष्कासित करना (क्रिया) रॉकेट को ऊपर की ओर धकेलता है (प्रतिक्रिया)।<br>• चूंकि तीरंदाजी और अंतरिक्ष रॉकेट दोनों न्यूटन के तीसरे नियम पर काम करते हैं, इसलिए विकल्प (d) सही है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Options A & B:</b> Both are valid single applications, making 'More than one of the above' (Option D) mandatory.<br>• <b>Option C (Venturimeter):</b> Operates on <b>Bernoulli's Principle</b> to measure the rate of flow of liquid through a pipe, not Newton's third law.",
+      "hi": "• <b>विकल्प (a) एवं (b):</b> दोनों सही एकल अनुप्रयोग हैं, जिससे 'उपर्युक्त में से एक से अधिक' (विकल्प d) अनिवार्य उत्तर बन जाता है।<br>• <b>विकल्प (c) (वेंचुरीमीटर):</b> यह पाइप में द्रव के प्रवाह की दर मापने के लिए <b>बर्नौली के सिद्धांत</b> पर काम करता है, न कि न्यूटन के तीसरे नियम पर।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>Applications of Newton's Laws:</b><br>• 1st Law (Inertia): Dusting a carpet, seatbelts in cars.<br>• 2nd Law (F = ma): Catching a cricket ball.<br>• 3rd Law (Action-Reaction): Recoil of a gun, swimming, rocket propulsion, archery.",
+      "hi": "• <b>न्यूटन के नियमों के अनुप्रयोग:</b><br>• पहला नियम (जड़त्व): कालीन को झाड़ना, कारों में सीटबेल्ट।<br>• दूसरा नियम (F = ma): क्रिकेट की गेंद पकड़ना।<br>• तीसरा नियम (क्रिया-प्रतिक्रिया): बंदूक का पीछे हटना, तैराकी, रॉकेट प्रणोदन, तीरंदाजी।"
+    },
+    "didYouKnow": {
+      "en": "Rockets function even better in the vacuum of outer space than in Earth's atmosphere because there is no atmospheric drag to oppose their motion!",
+      "hi": "रॉकेट पृथ्वी के वायुमंडल की तुलना में अंतरिक्ष के निर्वात में और भी बेहतर काम करते हैं क्योंकि वहां उनकी गति का विरोध करने के लिए कोई वायुमंडलीय घर्षण नहीं होता है!"
+    },
+    "subSubject": "Physics"
   }
 ];
