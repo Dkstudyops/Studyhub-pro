@@ -1,3 +1,4 @@
+   main()
 import io
 import json
 import os
@@ -17,10 +18,10 @@ DONE_DIR = ROOT / "done_pdfs"
 QUESTIONS_FILE = ROOT / "data" / "questions.js"
 PROGRESS_FILE = ROOT / "scripts" / "progress.json"
 
-PAGES_PER_CHUNK = 1       # 1 page per chunk (ideal for dense 2-column Question Banks)
-REVIEW_BATCH_SIZE = 4     # Agent 2 reviews 4 questions at a time to prevent truncation
-MAX_CHUNKS_PER_RUN = 15   # Safe per-run cap (~90-120 Qs/run); auto-resumes on next run
-SLEEP_BETWEEN_CALLS = 6   # Friendly pause for free-tier rate limits
+PAGES_PER_CHUNK = 1       # 1 page per chunk (best accuracy for 2-column Question Banks)
+MAX_CHUNKS_PER_RUN = 18   # Up to ~18 pages (~140 Qs) per run; auto-resumes smoothly
+MAX_RUN_SECONDS = 1380    # 23-min safety guard so GitHub's 30-min timeout never kills a commit
+SLEEP_BETWEEN_CALLS = 4   # Short polite gap between calls
 
 ALLOWED_SUBJECTS = [
     "History",
@@ -67,88 +68,161 @@ class QuestionItem(BaseModel):
     didYouKnow: BilingualText
 
 
-# ================= GEMINI CLIENT (AUTO-DISCOVER LIVE MODELS) =================
-def create_gemini_client(api_key: str):
-    key = api_key.strip()
-    if not key:
-        raise ValueError("GEMINI_API_KEY secret is empty!")
+# ================= AUTO-MODEL QUOTA SWITCHER =================
+class ModelSwitcher:
+    def __init__(self, api_key: str):
+        key = api_key.strip()
+        if not key:
+            raise ValueError("GEMINI_API_KEY secret is empty!")
 
-    client = genai.Client(api_key=key)
+        self.client = genai.Client(api_key=key)
+        self.models = self._discover_models()
+        self.dead_models = set()        # 404 / 403 / unsupported for this run
+        self.exhausted_models = set()   # Repeated 429 daily quota hit
+        self.cooldown_until = {}        # Temporary 429 RPM or 503 overload pause
+        self.quota_hits = {}
+        self.active_model = self.models[0]
+        print(f"🚀 Model Switcher Pool ({len(self.models)} models): {self.models}")
 
-    discovered = []
-    try:
-        for m in client.models.list():
-            name = (getattr(m, "name", "") or "").replace("models/", "").strip()
-            actions = [str(a).lower() for a in (getattr(m, "supported_actions", None) or [])]
-            if actions and not any("generatecontent" in a for a in actions):
-                continue
-            low = name.lower()
-            if not low.startswith("gemini-"):
-                continue
-            if any(
-                bad in low
-                for bad in (
-                    "embedding",
-                    "tts",
-                    "audio",
-                    "image",
-                    "veo",
-                    "robotics",
-                    "computer-use",
-                    "live",
-                    "native",
-                    "banana",
-                    "omni",
-                )
-            ):
-                continue
-            discovered.append(name)
-        print(f"🔎 Live models available on your key: {discovered}")
-    except Exception as e:
-        print(f"⚠️ Could not list models dynamically: {str(e)[:180]}")
-
-    def model_rank(m_name: str):
-        low = m_name.lower()
-        ver_match = re.search(r"gemini-(\d+(?:\.\d+)?)", low)
-        ver = float(ver_match.group(1)) if ver_match else 0.0
-        is_preview = 1 if ("preview" in low or "exp" in low) else 0
-        if "flash" in low and "lite" not in low:
-            tier = 0
-        elif "flash-lite" in low:
-            tier = 1
-        elif "pro" in low:
-            tier = 2
-        else:
-            tier = 3
-        return (tier, is_preview, -ver)
-
-    discovered.sort(key=model_rank)
-
-    fallback_models = [
-        "gemini-3.8-flash",
-        "gemini-3.7-flash",
-        "gemini-3.5-flash",
-        "gemini-2.5-flash",
-    ]
-    models_to_try = []
-    for m in discovered + fallback_models:
-        if m not in models_to_try:
-            models_to_try.append(m)
-
-    last_error = None
-    for model_name in models_to_try[:10]:
+    def _discover_models(self) -> list[str]:
+        discovered = []
+        skip_keywords = (
+            "embedding", "tts", "audio", "image", "veo", "robotics",
+            "computer-use", "live", "native", "banana", "omni",
+            "argon", "carbon", "hydrogen", "neon", "helium", "gemma", "learnlm",
+        )
         try:
-            client.models.generate_content(
-                model=model_name,
-                contents="Reply with single word: OK",
-            )
-            print(f"✅ Connected to Google AI Studio using model: {model_name}")
-            return client, model_name
+            for m in self.client.models.list():
+                name = (getattr(m, "name", "") or "").replace("models/", "").strip()
+                actions = [str(a).lower() for a in (getattr(m, "supported_actions", None) or [])]
+                if actions and not any("generatecontent" in a for a in actions):
+                    continue
+                low = name.lower()
+                if not low.startswith("gemini-"):
+                    continue
+                if any(bad in low for bad in skip_keywords):
+                    continue
+                discovered.append(name)
         except Exception as e:
-            print(f"⚠️ Model ({model_name}) failed: {str(e)[:200]}")
-            last_error = e
+            print(f"⚠️ Could not list models dynamically: {str(e)[:160]}")
 
-    raise RuntimeError(f"❌ Could not connect to Gemini API. Last error: {last_error}")
+        def model_rank(m_name: str):
+            low = m_name.lower()
+            ver_match = re.search(r"gemini-(\d+(?:\.\d+)?)", low)
+            ver = float(ver_match.group(1)) if ver_match else 0.0
+            is_preview = 1 if ("preview" in low or "exp" in low) else 0
+            if "flash" in low and "lite" not in low:
+                tier = 0
+            elif "flash-lite" in low:
+                tier = 1
+            elif "pro" in low:
+                tier = 2
+            else:
+                tier = 3
+            return (tier, is_preview, -ver)
+
+        discovered.sort(key=model_rank)
+
+        fallback_models = [
+            "gemini-3.8-flash",
+            "gemini-3.7-flash",
+            "gemini-3.6-flash",
+            "gemini-3.5-flash",
+            "gemini-3.5-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-2.5-pro",
+        ]
+        pool = []
+        for m in discovered + fallback_models:
+            if m not in pool:
+                pool.append(m)
+        return pool
+
+    def _pick_next_model(self):
+        now = time.time()
+        candidates = [
+            m for m in self.models
+            if m not in self.dead_models and m not in self.exhausted_models
+        ]
+        if not candidates:
+            return None, 0
+
+        # Prefer active model if ready, otherwise highest-ranked ready model
+        if self.active_model in candidates and self.cooldown_until.get(self.active_model, 0) <= now:
+            return self.active_model, 0
+
+        for m in candidates:
+            if self.cooldown_until.get(m, 0) <= now:
+                return m, 0
+
+        # All remaining models are in brief cooldown — pick earliest available
+        soonest = min(candidates, key=lambda m: self.cooldown_until.get(m, 0))
+        wait_sec = max(1, int(self.cooldown_until.get(soonest, now) - now) + 1)
+        return soonest, wait_sec
+
+    def generate_structured(self, contents, temperature: float) -> list:
+        attempts = 0
+        max_attempts = max(12, len(self.models) * 2)
+
+        while attempts < max_attempts:
+            model_name, wait_sec = self._pick_next_model()
+            if not model_name:
+                raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
+
+            if wait_sec > 0:
+                if wait_sec > 75:
+                    raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
+                print(f"⏳ All active models cooling down. Waiting {wait_sec}s for {model_name}...")
+                time.sleep(wait_sec)
+
+            if model_name != self.active_model:
+                print(f"🔄 Switching model: {self.active_model} → {model_name}")
+                self.active_model = model_name
+
+            attempts += 1
+            try:
+                resp = self.client.models.generate_content(
+                    model=model_name,
+                    contents=contents,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        response_schema=list[QuestionItem],
+                        temperature=temperature,
+                        max_output_tokens=65536,
+                    ),
+                )
+                # Success resets quota warning counter for this model
+                self.quota_hits[model_name] = 0
+                if resp.parsed:
+                    return [item.model_dump() for item in resp.parsed]
+                return parse_json_array(resp.text or "")
+
+            except Exception as e:
+                msg = str(e).lower()
+                short_err = str(e).replace("\n", " ")[:180]
+
+                if any(k in msg for k in ("404", "not_found", "no longer available", "403", "permission_denied", "not supported")):
+                    print(f"🚫 Dropping unavailable model {model_name}: {short_err}")
+                    self.dead_models.add(model_name)
+                elif any(k in msg for k in ("429", "quota", "resource_exhausted", "rate limit")):
+                    hits = self.quota_hits.get(model_name, 0) + 1
+                    self.quota_hits[model_name] = hits
+                    if hits >= 2 or "per day" in msg or "daily" in msg:
+                        print(f"🛑 Quota exhausted on {model_name}; switching to next bucket.")
+                        self.exhausted_models.add(model_name)
+                    else:
+                        print(f"⏳ Rate limit (429) on {model_name}; cooling 65s & switching...")
+                        self.cooldown_until[model_name] = time.time() + 65
+                elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline")):
+                    print(f"⚠️ Server busy ({model_name}): {short_err} — switching model...")
+                    self.cooldown_until[model_name] = time.time() + 45
+                else:
+                    print(f"⚠️ Unexpected error on {model_name}: {short_err}")
+                    self.cooldown_until[model_name] = time.time() + 30
+                    if attempts >= 4:
+                        raise
+
+        raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
 
 
 # ================= HELPERS =================
@@ -187,7 +261,6 @@ def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", r
     if not txt:
         txt = fallback_exam
 
-    # Remove dots from abbreviations so app.js strict filters always match
     txt = re.sub(r"\bB\.?\s*P\.?\s*S\.?\s*C\.?\b", "BPSC", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\bB\.?\s*S\.?\s*S\.?\s*C\.?\b", "BSSC", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\bB\.?\s*A\.?\s*O\.?\b", "BAO", txt, flags=re.IGNORECASE)
@@ -199,7 +272,6 @@ def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", r
     low = txt.lower()
     date_ctx = f"{low} {(raw_date or '').lower()} {(raw_year or '').lower()}"
 
-    # Standardize all BPSC Teacher exams into clean TRE versions
     if any(k in low for k in ("tre", "teacher", "headmaster")):
         if any(k in low for k in ("tre-4", "tre 4", "4.0")):
             return "BPSC TRE 4.0"
@@ -211,7 +283,6 @@ def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", r
             return "BPSC TRE 1.0"
         return "BPSC TRE"
 
-    # Strip trailing stage/year duplicates from examName (stage & year have dedicated fields)
     txt = re.sub(r"\(\s*Pre\s*\)", "", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\bPre\b", "", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\b(19\d{2}|20\d{2})(-\d{2})?\b", "", txt)
@@ -226,6 +297,30 @@ def extract_clean_year(raw_year: str, raw_date: str, raw_exam: str, fallback_yea
         if m:
             return m.group(1)
     return ""
+
+
+def format_rich_html(text: str) -> str:
+    if not text:
+        return ""
+    s = str(text).strip()
+    # Convert accidental Markdown bold **text** into clean HTML <b>text</b>
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    # Normalize newlines into clean HTML <br>
+    s = s.replace("\r\n", "\n").replace("\r", "\n")
+    s = re.sub(r"\n{2,}", "<br>", s)
+    s = s.replace("\n", "<br>")
+    s = re.sub(r"(<br>\s*){3,}", "<br><br>", s)
+    return s.strip()
+
+
+def format_bilingual_rich(obj) -> dict:
+    if isinstance(obj, dict):
+        return {
+            "en": format_rich_html(obj.get("en") or obj.get("hi") or ""),
+            "hi": format_rich_html(obj.get("hi") or obj.get("en") or ""),
+        }
+    cleaned = format_rich_html(str(obj or ""))
+    return {"en": cleaned, "hi": cleaned}
 
 
 def extract_pdf_chunk_bytes(pdf_path: Path, start_page: int, end_page: int) -> bytes:
@@ -324,7 +419,7 @@ def clean_trial_entries(master: list, progress: dict) -> bool:
     if removed > 0:
         master[:] = cleaned
         save_master_questions(master)
-        print(f"🧹 Cleaned {removed} trial questions ({', '.join(TRIAL_PREFIXES_TO_CLEAN)}). Master Bank: {len(master)} Questions")
+        print(f"🧹 Cleaned {removed} trial questions. Master Bank: {len(master)} Questions")
         changed = True
 
     stale_keys = [k for k in list(progress.keys()) if "trial" in k.lower()]
@@ -427,10 +522,10 @@ def sanitize_and_merge(
             },
             "options": {"en": [str(x).strip() for x in en_opts], "hi": [str(x).strip() for x in hi_opts]},
             "correct": correct,
-            "whyCorrect": item.get("whyCorrect") or {"en": "", "hi": ""},
-            "whyWrong": item.get("whyWrong") or {"en": "", "hi": ""},
-            "keyTakeaway": item.get("keyTakeaway") or {"en": "", "hi": ""},
-            "didYouKnow": item.get("didYouKnow") or {"en": "", "hi": ""},
+            "whyCorrect": format_bilingual_rich(item.get("whyCorrect")),
+            "whyWrong": format_bilingual_rich(item.get("whyWrong")),
+            "keyTakeaway": format_bilingual_rich(item.get("keyTakeaway")),
+            "didYouKnow": format_bilingual_rich(item.get("didYouKnow")),
         }
         if subj == "Science" and item.get("subSubject"):
             clean_q["subSubject"] = str(item["subSubject"]).strip()
@@ -451,49 +546,9 @@ def sanitize_and_merge(
     return added, updated
 
 
-def call_with_retry(fn, max_retries=3):
-    for attempt in range(1, max_retries + 1):
-        try:
-            return fn()
-        except Exception as e:
-            msg = str(e).lower()
-            if "quota" in msg or "resource_exhausted" in msg or "429" in msg:
-                if attempt < max_retries:
-                    wait = 25 * attempt
-                    print(f"⏳ Rate limit hit. Waiting {wait}s before retry {attempt}/{max_retries}...")
-                    time.sleep(wait)
-                else:
-                    raise TimeoutError("DAILY_QUOTA_REACHED") from e
-            else:
-                if attempt < max_retries:
-                    time.sleep(8)
-                else:
-                    raise
-
-
-def generate_structured_questions(client, model_name: str, contents, temperature: float) -> list:
-    def _req():
-        resp = client.models.generate_content(
-            model=model_name,
-            contents=contents,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema=list[QuestionItem],
-                temperature=temperature,
-                max_output_tokens=65536,
-            ),
-        )
-        if resp.parsed:
-            return [item.model_dump() for item in resp.parsed]
-        return parse_json_array(resp.text or "")
-
-    return call_with_retry(_req)
-
-
-# ================= AGENT 1: READER + DEEP WRITER =================
+# ================= AGENT 1: READER + AESTHETIC DEEP WRITER =================
 def run_agent_1_extract(
-    client,
-    model_name: str,
+    switcher: ModelSwitcher,
     pdf_bytes: bytes,
     fallback_exam: str,
     fallback_year: str,
@@ -505,106 +560,97 @@ def run_agent_1_extract(
         carry_note = (
             f"\nCONTINUATION CONTEXT FROM PREVIOUS PAGE: "
             f"Active subSubject = '{last_sub_subject}', Active topic = '{last_topic}'. "
-            f"Continue using these if no new subject/chapter heading appears at the top of this page; "
-            f"switch immediately whenever a new chapter/subject heading is printed.\n"
+            f"Keep using these until a new chapter/subject heading appears on this page.\n"
         )
 
-    prompt = f"""You are Agent 1 (Expert Exam Extractor & Deep Content Writer) for Indian competitive exam Question Banks (Default commission: {fallback_exam}).
-Read ALL complete multiple-choice questions visible on this PDF page (note: pages may have a 2-column layout — read left column top-to-bottom, then right column top-to-bottom).
+    prompt = f"""You are Agent 1 (Senior Competitive Exam Mentor & Content Architect) for Indian exams (Default commission: {fallback_exam}).
+Read ALL complete MCQs on this PDF page (2-column layout: read left column top-to-bottom, then right column top-to-bottom).
 {carry_note}
-STRICT RULES:
-1. ZERO-SKIP RULE: Extract EVERY complete MCQ printed on this page. Ignore ONLY orphan leftover explanation paragraphs at the very top of a column that belong to a question from the previous page (having no question stem/options on this page).
-2. STARRED (*) OR DISPUTED QUESTIONS — NEVER SKIP:
-   - If a question is marked `उत्तर-(*)` because ALL 4 printed options are factually wrong/incomplete (e.g., Aqua Regia missing from options), keep the 4 printed options AND append a 5th option:
+STRICT EXTRACTION & QUALITY RULES:
+1. ZERO-SKIP RULE: Extract EVERY complete MCQ on this page. Ignore ONLY orphan explanation text at the top of a column left over from the previous page.
+2. STARRED (*) & DISPUTED QUESTIONS — NEVER SKIP:
+   - If marked `उत्तर-(*)` because all 4 printed options are wrong/incomplete, keep the 4 options and append a 5th option:
      en: "None of the above [BPSC Starred (*) — Flawed Options]"
      hi: "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
-     Set `correct` to index 4, and clearly explain in `whyCorrect` what the true factual answer is AND why the commission's printed options were flawed/starred.
-   - If marked `उत्तर-(*)` because MORE than one printed option is correct (and no "More than one" option is printed), append a 5th option:
+     Set `correct = 4`, and explain the true fact AND why the printed options were flawed.
+   - If marked `उत्तर-(*)` because multiple printed options are right (and no "More than one" exists), append a 5th option:
      en: "More than one of the above [BPSC Starred (*)]"
      hi: "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
-     Set `correct` to index 4, and explain which options are right and why it was starred.
-   - If marked with dual answers like `उत्तर-(b) & (d)` where the official commission key accepted one (e.g. `b`), set `correct` to the commission's official accepted option and clearly explain both valid points in `whyCorrect`.
-3. EXACT EXAM & YEAR TAGGING (FROM THE PRINTED TAG BELOW EACH QUESTION):
-   - Never use dots in exam names: write `BPSC` (not `B.P.S.C.`), `BPSC CDPO`, `BPSC BAO`, `64th BPSC`, `71st BPSC`, `70th BPSC Re-Exam`, etc.
-   - For Teacher exams, normalize precisely by exam/date:
-     * `TRE-3` / July 2024 -> examName: "BPSC TRE 3.0", year: "2024"
-     * `TRE-4` -> examName: "BPSC TRE 4.0"
-     * `Teacher` / `School Teacher` / `Headmaster` held in Aug 2023 (e.g. 24-26.08.2023) -> examName: "BPSC TRE 1.0", year: "2023"
-     * `Teacher` / `School Teacher` / `Headmaster` held in Dec 2023 (e.g. 07-15.12.2023) -> examName: "BPSC TRE 2.0", year: "2023"
-   - Put exact stage/class in `stage` (e.g. "Prelims", "Re-Exam Prelims", "Class 9-10", "Class 11-12", "Headmaster"). Put exact date if printed (e.g. "26.08.2023" or "July 2024"), else the 4-digit year. Put 4-digit year in `year` (fallback: "{fallback_year}").
-4. BILINGUAL ACCURACY: Every question, option, and explanation box MUST have both natural, accurate English (`en`) and clean Devanagari Hindi (`hi`). If the source book is Hindi-only, translate into crisp exam-standard English accurately (preserving exact scientific/technical terms).
-5. STANDALONE DEEP EXPLANATIONS — NEVER COPY "उपर्युक्त प्रश्न की व्याख्या देखें":
-   Write rich, independent, revision-grade explanations (2-4 thorough sentences each) for EVERY question:
-   - `whyCorrect`: full scientific/conceptual explanation, formula/reaction, and note on any official key/star dispute (en & hi).
-   - `whyWrong`: specifically explain why the other options are incorrect so the student learns extra PYQ facts (en & hi).
-   - `keyTakeaway`: crisp high-yield revision capsule / formula / exam trap (en & hi).
-   - `didYouKnow`: interesting linked exam fact likely to appear in future PYQs (en & hi).
-6. NO LATEX — CLEAN UNICODE ONLY:
-   NEVER output `$`, `$$`, `\\frac`, `\\times`, `\\rightarrow`, or raw LaTeX. Always use clean Unicode symbols (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `°F`, `α`, `β`, `γ`, `μ`, `ρ`, `Δ`, superscripts `⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻`, subscripts `₀₁₂₃₄₅₆₇₈₉`), e.g. `H₂SO₄`, `CuSO₄·5H₂O`, `10⁻¹⁰ m`, `F = G·m₁·m₂ / r²`.
-7. SUBJECT & TOPIC:
-   - `subject` MUST be strictly ONE of: {json.dumps(ALLOWED_SUBJECTS)}.
-   - If `subject` is "Science", set `subSubject` to "Physics", "Chemistry", "Biology", or "Space & Tech"; otherwise "".
-   - Set `topic` to the clean English chapter/topic name (e.g. "Units & Measurements", "Optics", "Atomic Structure", "Metals & Ores").
-   - Set `difficulty` to "Easy", "Moderate", or "Hard", and `shift` to "" if not printed.
-8. Preserve 4 or 5 options exactly as printed (unless appending the Starred explanation option in Rule 2). `correct` is 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Include printed `qNum`."""
+     Set `correct = 4`.
+   - If marked with dual answers like `(b) & (d)` where the official key accepted one, set `correct` to the commission's official answer and explain both valid options clearly.
+3. EXACT EXAM & YEAR TAGGING (NO DOTS):
+   - Always write `BPSC` (never `B.P.S.C.`), `64th BPSC`, `71st BPSC`, `BPSC CDPO`, `BPSC BAO`, etc.
+   - Normalize Teacher exams cleanly:
+     * `TRE-3` / July 2024 -> `BPSC TRE 3.0`, year `2024`
+     * `TRE-4` -> `BPSC TRE 4.0`
+     * `Teacher`/`Headmaster` in Aug 2023 -> `BPSC TRE 1.0`, year `2023`
+     * `Teacher`/`Headmaster` in Dec 2023 -> `BPSC TRE 2.0`, year `2023`
+   - Put exact stage/class in `stage`, exact date (if printed) in `date`, and 4-digit year in `year` (fallback: "{fallback_year}").
+4. AESTHETIC, CRISP, EXAM-ORIENTED EXPLANATIONS (ZERO FLUFF, NO "उपर्युक्त प्रश्न की व्याख्या देखें"):
+   Use clean HTML formatting ONLY with `<b>...</b>` for key terms/values/formulas and `<br>` for line breaks (NEVER use markdown `**`). Every box must be bilingual (`en` & `hi`) and completely standalone:
+   - `whyCorrect`: 2-3 crisp bullet points (`• ...<br>• ...`) covering the exact principle, formula/value, and exam-relevant factual data (bold key terms, units, laws, years). Zero filler sentences.
+   - `whyWrong`: Bullet-by-bullet elimination of EACH wrong option so 1 question teaches 3-4 extra PYQ facts (e.g., `• <b>Option A (Watt):</b> SI unit of Power.<br>• <b>Option B (Newton):</b> SI unit of Force.`).
+   - `keyTakeaway`:
+     Line 1: Ultra-crisp high-yield revision capsule / formula / comparison table in 1 line (`• <b>Revision:</b> ...`).
+     Line 2 (ONLY when a genuine PYQ examiner trap exists — NEVER invent fake/imaginary traps!): `<br>• <b>⚠️ Exam Trap:</b> ...` highlighting a real mistake students make in BPSC/SSC/RRB PYQs (e.g., confusing Hygrometer vs Hydrometer, Light Year = distance not time, Mass vs Weight).
+   - `didYouKnow`: Make it genuinely engaging and memorable (NOT dry textbook prose!) while staying 100% exam-useful: include a real historical/scientific anecdote, discovery/origin story, or surprising real-world application tied to a likely next PYQ fact.
+5. CLEAN UNICODE MATH/CHEMISTRY ONLY:
+   NEVER output LaTeX (`$`, `$$`, `\\frac`, `\\times`, `\\rightarrow`). Always use clean Unicode (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `°F`, `α`, `β`, `γ`, `μ`, `ρ`, `Δ`, `⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻`, `₀₁₂₃₄₅₆₇₈₉`), e.g., `H₂SO₄`, `10⁻¹⁰ m`, `F = G·m₁·m₂ / r²`.
+6. SUBJECT & METADATA:
+   - `subject`: strictly one of {json.dumps(ALLOWED_SUBJECTS)}.
+   - If `subject == "Science"`, set `subSubject` to `"Physics"`, `"Chemistry"`, `"Biology"`, or `"Space & Tech"`; else `""`.
+   - `topic`: clean English topic name. `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`. `shift`: `""` if not printed.
+   - `correct`: 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Preserve original `qNum`."""
 
-    return generate_structured_questions(
-        client,
-        model_name,
+    return switcher.generate_structured(
         [types.Part.from_bytes(data=pdf_bytes, mime_type="application/pdf"), prompt],
-        temperature=0.2,
+        temperature=0.25,
     )
 
 
-# ================= AGENT 2: MINI-BATCH REVIEWER & FACT-CHECKER =================
-def run_agent_2_review(client, model_name: str, draft_questions: list) -> list:
+# ================= AGENT 2: SINGLE-CALL AUDITOR & FACT-CHECKER =================
+def run_agent_2_review(switcher: ModelSwitcher, draft_questions: list) -> list:
     if not draft_questions:
         return []
 
-    final_verified = []
-    for i in range(0, len(draft_questions), REVIEW_BATCH_SIZE):
-        sub_batch = draft_questions[i : i + REVIEW_BATCH_SIZE]
-        prompt = f"""You are Agent 2 (Strict Quality Auditor & Fact-Checker) for StudyHub Pro.
-Review the following {len(sub_batch)} questions produced by Agent 1.
+    prompt = f"""You are Agent 2 (Strict PYQ Auditor & Quality Editor) for StudyHub Pro.
+Audit all {len(draft_questions)} questions below in ONE pass and return the exact same number of verified questions.
 
-YOUR CHECKLIST:
-1. FACT & ANSWER KEY AUDIT: Verify `correct` index (0=A, 1=B, 2=C, 3=D, 4=E) is 100% factually consistent with `whyCorrect`. If a question was marked starred/disputed, ensure the explanation clearly explains why the commission starred it and what the true scientific fact is.
-2. EXAM & YEAR TAG AUDIT: Ensure `examName` has NO dots (`BPSC`, not `B.P.S.C.`), Teacher exams are cleanly labeled `BPSC TRE 1.0` / `2.0` / `3.0` / `4.0`, and `year` is a clean 4-digit year.
-3. NO LAZY REFERENCES: Ensure NO explanation says "see previous question" or "उपर्युक्त प्रश्न की व्याख्या देखें". Every question must have full standalone bilingual `whyCorrect`, `whyWrong`, `keyTakeaway`, and `didYouKnow`.
-4. CLEAN UNICODE MATH/CHEMISTRY: Replace any accidental LaTeX (`$`, `\\frac`, `\\times`, `\\rightarrow`) with clean Unicode (`×`, `→`, `²`, `₂`, `°C`, `Ω`, `Å`, `π`).
-5. SCHEMA & OPTION ALIGNMENT: Ensure `subject` is strictly one of {json.dumps(ALLOWED_SUBJECTS)}, and `options.en` and `options.hi` have identical length and matching order. Keep all `qNum` values intact.
+AUDIT CHECKLIST:
+1. FACT & ANSWER KEY LOCK: Verify `correct` index (0=A..4=E) strictly matches `whyCorrect` and factual/official PYQ accuracy. Fix any index mismatch immediately.
+2. TAG ACCURACY: Ensure `examName` has NO dots (`BPSC`, not `B.P.S.C.`), Teacher exams use `BPSC TRE 1.0`/`2.0`/`3.0`/`4.0`, and `year` is a clean 4-digit year.
+3. GENUINE TRAP & ENGAGING STYLE AUDIT:
+   - Remove any lazy cross-reference ("see previous question" / "उपर्युक्त प्रश्न की व्याख्या देखें").
+   - Ensure `whyCorrect` and `whyWrong` use crisp `•` bullets, `<br>`, and `<b>` highlights with zero fluff.
+   - Ensure any `⚠️ Exam Trap:` in `keyTakeaway` is a genuine PYQ confusion (remove fake/forced traps).
+   - Ensure `didYouKnow` is crisp, engaging (real anecdote/origin/application + exam fact) and non-repetitive.
+4. UNICODE & SCHEMA CHECK: Replace any accidental LaTeX (`$`, `\\frac`, `\\times`) with Unicode and any markdown `**` with `<b>...</b>`. Ensure `subject` is strictly one of {json.dumps(ALLOWED_SUBJECTS)} and `options.en` & `options.hi` match in length and order. Keep all `qNum` values intact.
 
 DRAFT JSON:
-{json.dumps(sub_batch, ensure_ascii=False)}"""
+{json.dumps(draft_questions, ensure_ascii=False)}"""
 
-        try:
-            reviewed_part = generate_structured_questions(client, model_name, prompt, temperature=0.1)
-            if reviewed_part and len(reviewed_part) == len(sub_batch):
-                final_verified.extend(reviewed_part)
-            else:
-                print(f"     ⚠️ Agent 2 count mismatch on mini-batch {i // REVIEW_BATCH_SIZE + 1}; keeping Agent 1 draft.")
-                final_verified.extend(sub_batch)
-        except TimeoutError:
-            raise
-        except Exception as e:
-            print(f"     ⚠️ Agent 2 mini-batch warning ({str(e)[:120]}); safely keeping Agent 1 draft.")
-            final_verified.extend(sub_batch)
-
-        if i + REVIEW_BATCH_SIZE < len(draft_questions):
-            time.sleep(SLEEP_BETWEEN_CALLS)
-
-    return final_verified
+    try:
+        reviewed = switcher.generate_structured(prompt, temperature=0.1)
+        if reviewed and len(reviewed) == len(draft_questions):
+            return reviewed
+        print(f"     ⚠️ Agent 2 count mismatch ({len(reviewed) if reviewed else 0} vs {len(draft_questions)}); safely keeping Agent 1 draft.")
+        return draft_questions
+    except TimeoutError:
+        raise
+    except Exception as e:
+        print(f"     ⚠️ Agent 2 warning ({str(e)[:120]}); safely keeping Agent 1 draft.")
+        return draft_questions
 
 
 # ================= MAIN PIPELINE =================
 def main():
+    run_start = time.time()
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     DONE_DIR.mkdir(parents=True, exist_ok=True)
 
     master = load_master_questions()
     progress = load_progress()
 
-    # Step 0: Auto-clean any old trial questions even if raw_pdfs/ is empty
     clean_trial_entries(master, progress)
 
     pdfs = sorted(RAW_DIR.glob("*.pdf"))
@@ -613,12 +659,16 @@ def main():
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
-    client, model_name = create_gemini_client(api_key)
+    switcher = ModelSwitcher(api_key)
 
     chunks_done_this_run = 0
     total_added, total_updated = 0, 0
+    stop_all = False
 
     for pdf_path in pdfs:
+        if stop_all:
+            break
+
         fname = pdf_path.name
         fallback_exam, fallback_year, slug = detect_exam_meta(fname)
         total_pages = len(PdfReader(str(pdf_path)).pages)
@@ -632,19 +682,21 @@ def main():
         completed_pdf = True
 
         while page < total_pages:
-            if chunks_done_this_run >= MAX_CHUNKS_PER_RUN:
-                print(f"⏸️ Reached per-run page limit ({MAX_CHUNKS_PER_RUN}). Progress saved — will auto-resume next run!")
+            elapsed = time.time() - run_start
+            if chunks_done_this_run >= MAX_CHUNKS_PER_RUN or elapsed >= MAX_RUN_SECONDS:
+                reason = f"time guard ({int(elapsed)}s)" if elapsed >= MAX_RUN_SECONDS else f"page limit ({MAX_CHUNKS_PER_RUN})"
+                print(f"⏸️ Reached {reason}. Progress safely saved — click Run workflow to auto-resume!")
                 completed_pdf = False
+                stop_all = True
                 break
 
             end_page = min(page + PAGES_PER_CHUNK, total_pages)
-            print(f"  🤖 Agent 1 reading page {page + 1}/{total_pages}...")
+            print(f"  🤖 Agent 1 reading page {page + 1}/{total_pages} [{switcher.active_model}]...")
             chunk_bytes = extract_pdf_chunk_bytes(pdf_path, page, end_page)
 
             try:
                 draft = run_agent_1_extract(
-                    client,
-                    model_name,
+                    switcher,
                     chunk_bytes,
                     fallback_exam,
                     fallback_year,
@@ -655,8 +707,8 @@ def main():
                 time.sleep(SLEEP_BETWEEN_CALLS)
 
                 if draft:
-                    print(f"  🛡️ Agent 2 reviewing & verifying {len(draft)} questions (in batches of {REVIEW_BATCH_SIZE})...")
-                    verified = run_agent_2_review(client, model_name, draft)
+                    print(f"  🛡️ Agent 2 auditing {len(draft)} questions in 1 fast pass [{switcher.active_model}]...")
+                    verified = run_agent_2_review(switcher, draft)
                     added, updated = sanitize_and_merge(
                         master,
                         verified,
@@ -669,7 +721,6 @@ def main():
                     total_updated += updated
                     print(f"     ↳ Merged! (+{added} new, {updated} updated | Master Total: {len(master)})")
 
-                    # Update carry-over chapter context for the next page
                     last_item = verified[-1]
                     if isinstance(last_item, dict):
                         if last_item.get("subSubject"):
@@ -690,12 +741,14 @@ def main():
                 chunks_done_this_run += 1
 
             except TimeoutError:
-                print("🛑 API rate/daily quota limit hit. All completed pages are safely saved for Auto-Resume!")
+                print("🛑 All model buckets hit quota limit. Completed pages are safely saved for Auto-Resume!")
                 completed_pdf = False
+                stop_all = True
                 break
             except Exception as e:
                 print(f"❌ Error on page {page + 1}: {e}")
                 completed_pdf = False
+                stop_all = True
                 break
 
         if completed_pdf and page >= total_pages:
@@ -705,10 +758,7 @@ def main():
             save_progress(progress)
             print(f"🎉 Finished {fname} completely! Moved to done_pdfs/{fname}")
 
-        if chunks_done_this_run >= MAX_CHUNKS_PER_RUN:
-            break
-
-    print(f"\n✅ Run Summary: +{total_added} New | {total_updated} Updated | Master Bank: {len(master)} Questions")
+    print(f"\n✅ Run Summary: +{total_added} New | {total_updated} Updated | Master Bank: {len(master)} Questions | Elapsed: {int(time.time() - run_start)}s")
 
 
 if __name__ == "__main__":
