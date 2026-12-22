@@ -30592,5 +30592,3169 @@ window.MASTER_QUESTIONS = [
       "hi": "रॉकेट पृथ्वी के वायुमंडल की तुलना में अंतरिक्ष के निर्वात में और भी बेहतर काम करते हैं क्योंकि वहां उनकी गति का विरोध करने के लिए कोई वायुमंडलीय घर्षण नहीं होता है!"
     },
     "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p1_1_3",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who first defined motion?",
+      "hi": "गति को सर्वप्रथम किसने परिभाषित किया?"
+    },
+    "options": {
+      "en": [
+        "Galileo",
+        "Newton",
+        "Kepler",
+        "Ptolemy",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "गैलीलियो",
+        "न्यूटन",
+        "केप्लर",
+        "टॉलमी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Galileo Galilei was the first scientist to systematically study and define uniform linear motion and acceleration via inclined plane experiments.<br>• He mathematically defined speed as distance traversed per unit time (Speed = Distance / Time) and introduced the concept of inertia, which laid the conceptual groundwork for Newton's laws.",
+      "hi": "• <b>अवधारणा:</b> गैलीलियो गैलीली ने नत समतल (inclined plane) प्रयोगों के माध्यम से एकसमान रेखीय गति और त्वरण को सर्वप्रथम व्यवस्थित रूप से परिभाषित किया था।<br>• उन्होंने चाल को प्रति इकाई समय में तय की गई दूरी (चाल = दूरी / समय) के रूप में गणितीय रूप से परिभाषित किया तथा जड़त्व (inertia) की बुनियादी अवधारणा प्रस्तुत की।"
+    },
+    "whyWrong": {
+      "en": "• <b>Newton:</b> Formulated the Three Laws of Motion and Universal Gravitation in 'Philosophiae Naturalis Principia Mathematica' (1687), building upon Galileo's foundational definitions.<br>• <b>Kepler:</b> Formulated the three empirical laws of planetary motion based on Tycho Brahe's astronomical observations.<br>• <b>Ptolemy:</b> Proposed the classical geocentric model of the universe in 'Almagest'.<br>• <b>Option (e):</b> Incorrect as Option (a) is historically and conceptually precise.",
+      "hi": "• <b>न्यूटन:</b> इन्होंने 1687 में 'प्रिंसिपिया' में गति के तीन नियम और गुरुत्वाकर्षण का सार्वत्रिक नियम प्रतिपादित किए, किंतु इनकी नींव गैलीलियो के कार्य पर आधारित थी।<br>• <b>केप्लर:</b> इन्होंने ग्रहों की गति के तीन नियम (कक्षाओं, क्षेत्रफलों और आवर्तकालों के नियम) प्रतिपादित किए।<br>• <b>टॉलमी:</b> इन्होंने ब्रह्मांड का भू-केन्द्री (Geocentric) मॉडल प्रस्तुत किया था।<br>• <b>विकल्प (e):</b> गलत है क्योंकि विकल्प (a) सटीक उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Galileo defined kinematic motion & inertia experimentally, whereas Newton formalized dynamic laws (Force = Mass × Acceleration).<br>• <b>🎯 Next Exam Twist:</b> Who discovered that falling objects accelerate at the exact same rate regardless of mass in a vacuum? Answer: Galileo Galilei.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> गैलीलियो ने गति और जड़त्व को प्रयोगात्मक रूप से परिभाषित किया, जबकि न्यूटन ने गति के गतिशील नियम (बल = द्रव्यमान × त्वरण) सूत्रबद्ध किए।<br>• <b>🎯 अगला संभावित सवाल:</b> निर्वात में सभी वस्तुएं द्रव्यमान पर निर्भर किए बिना समान त्वरण से गिरती हैं, यह सर्वप्रथम किसने सिद्ध किया? उत्तर: गैलीलियो गैलीली।"
+    },
+    "didYouKnow": {
+      "en": "Galileo used his own pulse as a timing device to study the isochronism of pendulums before mechanical stopwatches were invented.",
+      "hi": "यांत्रिक स्टॉपवॉच के आविष्कार से पहले गैलीलियो ने लोलक (पेंडुलम) की गति का अध्ययन करने के लिए अपनी नाड़ी (pulse) की धड़कन का उपयोग किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p1_2_4",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "July 2024",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "July 2024",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to Newton's second law of motion, the acceleration of an object is directly proportional to:",
+      "hi": "न्यूटन के गति के दूसरे नियम के अनुसार, किसी वस्तु का त्वरण सीधे आनुपातिक होता है-"
+    },
+    "options": {
+      "en": [
+        "Inversely proportional to the mass of the object",
+        "The force applied to the object",
+        "The mass of the object",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वस्तु के द्रव्यमान का व्युत्क्रम",
+        "वस्तु पर लगने वाला बल",
+        "वस्तु का द्रव्यमान",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Newton's second law of motion states that the rate of change of momentum of a body is directly proportional to the applied unbalanced force: F = dp/dt = m·a.<br>• Rearranging gives acceleration: a = F / m. Thus, acceleration (a) is directly proportional to the applied net force (F) and inversely proportional to the mass (m).",
+      "hi": "• <b>अवधारणा:</b> न्यूटन के गति के द्वितीय नियम के अनुसार संवेग परिवर्तन की दर आरोपित बल के समानुपाती होती है: F = dp/dt = m·a।<br>• सूत्र a = F / m के अनुसार, त्वरण (a) सीधे तौर पर आरोपित बल (F) के समानुपाती (directly proportional) और द्रव्यमान (m) के व्युत्क्रमानुपाती होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Acceleration is inversely proportional to mass (a ∝ 1/m), but the question asks what it is directly proportional to.<br>• <b>Option (c):</b> Acceleration is inversely proportional to mass, not directly proportional.<br>• <b>Options (d) & (e):</b> Incorrect because Option (b) uniquely matches the direct proportionality relation.",
+      "hi": "• <b>विकल्प (a):</b> त्वरण द्रव्यमान के व्युत्क्रमानुपाती (a ∝ 1/m) होता है, लेकिन प्रश्न में पूछा गया है कि यह किसके सीधे आनुपातिक है।<br>• <b>विकल्प (c):</b> त्वरण द्रव्यमान के सीधे आनुपातिक नहीं बल्कि व्युत्क्रमानुपाती होता है।<br>• <b>विकल्प (d) और (e):</b> अमान्य हैं क्योंकि केवल विकल्प (b) सही है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Newton's 1st Law defines force qualitatively (inertia), while Newton's 2nd Law defines force quantitatively (F = m·a).<br>• <b>⚠️ Exam Trap:</b> Always check if the question asks for 'directly proportional' (Force) or 'inversely proportional' (Mass).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> न्यूटन का प्रथम नियम बल की गुणात्मक परिभाषा देता है (जड़त्व), जबकि द्वितीय नियम बल का परिमाणात्मक मान (F = m·a) देता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> ध्यान दें कि प्रश्न में 'सीधे आनुपातिक' (बल) पूछा है या 'व्युत्क्रमानुपाती' (द्रव्यमान)।"
+    },
+    "didYouKnow": {
+      "en": "The SI unit of force, the Newton (N), is defined as 1 kg·m/s² — the force required to accelerate a 1 kg mass by 1 m/s².",
+      "hi": "बल का SI मात्रक 'न्यूटन' (N) होता है, जो 1 kg·m/s² के बराबर है — यह 1 किग्रा द्रव्यमान की वस्तु में 1 मी/से² का त्वरण उत्पन्न करने के लिए आवश्यक बल है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p1_3_5",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the working principle of a washing machine?",
+      "hi": "वाशिंग मशीन का कार्यकारी सिद्धांत क्या है?"
+    },
+    "options": {
+      "en": [
+        "Reverse osmosis",
+        "Diffusion",
+        "Centrifugation",
+        "Dialysis",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "विपरीत परासरण",
+        "प्रसार",
+        "अपकेंद्रण",
+        "अपोहन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Centrifugation is a mechanical separation process that utilizes centrifugal force (an apparent inertial force directed radially outward in a rotating frame) to separate particles of different densities.<br>• In a washing machine's spin cycle, the rapid rotation pushes water outward through drum perforations due to centrifugal effects, separating water from clothes.",
+      "hi": "• <b>अवधारणा:</b> अपकेंद्रण (Centrifugation) वह प्रक्रिया है जो घूर्णन गति में केंद्र से बाहर की ओर लगने वाले अपकेंद्रीय बल (Centrifugal force) का उपयोग करके घटकों को अलग करती है।<br>• वाशिंग मशीन के चक्रण (spin) में तीव्र घूर्णन से पानी कपड़ों से बाहर छिटक जाता है और ड्रम के छिद्रों से बाहर निकल जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Reverse osmosis:</b> Water purification technique where solvent passes through a semipermeable membrane against the concentration gradient under external pressure.<br>• <b>Diffusion:</b> Passive movement of solute molecules from a region of higher concentration to lower concentration.<br>• <b>Dialysis:</b> Separation of colloidal particles from dissolved ions/molecules across a semipermeable membrane, commonly used in artificial kidneys.<br>• <b>Option (e):</b> Incorrect since Option (c) is precisely correct.",
+      "hi": "• <b>विपरीत परासरण (RO):</b> यह जल शोधन तकनीक है जिसमें बाह्य दाब द्वारा विलायक सांद्रता प्रवणता के विपरीत अर्धपारगम्य झिल्ली से गुजरता है।<br>• <b>प्रसार (Diffusion):</b> उच्च सांद्रता वाले क्षेत्र से निम्न सांद्रता वाले क्षेत्र की ओर अणुओं का स्वतः संचलन।<br>• <b>अपोहन (Dialysis):</b> रक्त शोधन (कृत्रिम वृक्क) में प्रयुक्त तकनीक जो कोलाइडल कणों और विलेय पदार्थों को अलग करती है।<br>• <b>विकल्प (e):</b> अमान्य है क्योंकि विकल्प (c) सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Centripetal force acts inwards toward the center of curvature (real force); Centrifugal force acts radially outward in a non-inertial rotating frame (pseudo force).<br>• <b>🎯 Next Exam Twist:</b> Cream separator / butter churner also operates on the exact same principle of Centrifugation.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अभिकेंद्रीय बल केंद्र की ओर लगता है (वास्तविक बल); जबकि अपकेंद्रीय बल घूर्णी फ्रेम में बाहर की ओर लगने वाला आभासी/जड़त्वीय बल है।<br>• <b>🎯 अगला संभावित सवाल:</b> दूध से मक्खन अलग करने वाली क्रीम सेपरेटर मशीन भी 'अपकेंद्रण' के सिद्धांत पर ही कार्य करती है।"
+    },
+    "didYouKnow": {
+      "en": "Centrifuges in medical laboratories can spin at over 30,000 RPM (generating over 65,000 times Earth's gravity) to separate blood plasma from red blood cells within minutes.",
+      "hi": "चिकित्सा प्रयोगशालाओं में सेंट्रीफ्यूज मशीनें 30,000 आरपीएम से अधिक की गति से घूमती हैं, जिससे रक्त से प्लाज्मा और लाल रक्त कोशिकाओं को कुछ ही मिनटों में अलग कर लिया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p1_4_6",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "July 2024",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "July 2024",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The force required to keep an object at a constant velocity is:",
+      "hi": "किसी वस्तु को स्थिर वेग पर बनाए रखने के लिए आवश्यक बल है-"
+    },
+    "options": {
+      "en": [
+        "Net force",
+        "Frictional force",
+        "Gravitational force",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शुद्ध बल",
+        "घर्षण बल",
+        "गुरुत्वाकर्षण बल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to Newton's First Law of Motion, an object in motion will continue to move at a constant velocity unless acted upon by an external net unbalanced force.<br>• If velocity is constant, acceleration a = 0. Therefore, F_net = m·a = 0. The required 'net force' (शुद्ध बल / परिणामी बल) to maintain constant velocity is zero (balanced forces). BPSC officially designated Option (a) 'शुद्ध बल' (Net force).",
+      "hi": "• <b>अवधारणा:</b> न्यूटन के गति के प्रथम नियम के अनुसार, कोई वस्तु तब तक स्थिर वेग से चलती रहती है जब तक कि उस पर कोई बाह्य असंतुलित शुद्ध बल कार्य न करे।<br>• स्थिर वेग का अर्थ है त्वरण a = 0, अतः आवश्यक परिणामी/शुद्ध बल (Net force) शून्य होना चाहिए। परीक्षा आयोग की उत्तर कुंजी में यहाँ 'शुद्ध बल' (Net force = 0) को सही उत्तर माना गया है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Frictional force:</b> Friction opposes relative motion and tends to decelerate the object unless balanced.<br>• <b>Gravitational force:</b> Acts downward toward Earth's center and causes vertical acceleration, not required for uniform horizontal velocity.<br>• <b>Options (d) & (e):</b> Incorrect as Option (a) was the designated correct option in BPSC TRE answer key.",
+      "hi": "• <b>घर्षण बल:</b> यह गति का विरोध करता है और वस्तु को धीमा करता है, स्थिर वेग बनाए रखने के लिए यह आवश्यक नहीं बल्कि बाधक है।<br>• <b>गुरुत्वाकर्षण बल:</b> यह वस्तु को नीचे की ओर खींचता है और ऊर्ध्वाधर त्वरण उत्पन्न करता है।<br>• <b>विकल्प (d) और (e):</b> अमान्य हैं क्योंकि आयोग द्वारा विकल्प (a) को सही माना गया है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Constant velocity requires Net Force = 0, meaning all individual forces (applied force, friction, etc.) must perfectly balance each other.<br>• <b>⚠️ Exam Trap:</b> Aristotle's fallacy stated that a force is needed to keep an object moving; Galileo and Newton disproved this by proving force is needed only to CHANGE velocity.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्थिर वेग (Constant velocity) के लिए शुद्ध/परिणामी बल = 0 होना आवश्यक है, अर्थात् सभी कार्यरत बल संतुलित होने चाहिए।<br>• <b>⚠️ परीक्षा ट्रैप:</b> अरस्तू का भ्रम था कि गति बनाए रखने के लिए लगातार बल चाहिए, जबकि न्यूटन ने सिद्ध किया कि बल केवल वेग बदलने (त्वरण) के लिए चाहिए।"
+    },
+    "didYouKnow": {
+      "en": "In deep interstellar space, a spacecraft coasting with its engines turned off maintains a constant velocity indefinitely because the net external force is zero.",
+      "hi": "गहरे अंतरिक्ष में इंजन बंद होने के बाद भी अंतरिक्ष यान अनिश्चित काल तक एकसमान वेग से चलता रहता है क्योंकि उस पर कार्यरत परिणामी शुद्ध बल शून्य होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p1_5_7",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Prelims",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Ball bearings are used to convert static friction into which of the following?",
+      "hi": "बॉल बेयरिंग का उपयोग स्थैतिक घर्षण को निम्नलिखित में से किसमें परिवर्तित करने के लिए किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Rolling friction",
+        "Drag",
+        "Sliding friction",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "रोलिंग घर्षण",
+        "कर्षण (ड्रैग)",
+        "सर्पी घर्षण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ball bearings consist of spherical balls rolling between inner and outer races, replacing surface-to-surface sliding/static contact with rolling contact.<br>• Because rolling friction is significantly smaller than static and sliding friction (μ_rolling << μ_sliding < μ_static), ball bearings drastically reduce energy loss and mechanical wear.",
+      "hi": "• <b>अवधारणा:</b> बॉल बेयरिंग में दो धात्विक सतहों के बीच गोल छर्रे (balls) लगे होते हैं, जो संपर्क सतह को फिसलने के बजाय लुढ़कने में बदल देते हैं।<br>• चूंकि लोटनिक (रोलिंग) घर्षण का मान स्थैतिक और सर्पी घर्षण से काफी कम होता है (μ_rolling << μ_sliding < μ_static), अतः बॉल बेयरिंग ऊर्जा हानि और घिसाव को बहुत कम कर देती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Drag (कर्षण):</b> Fluid friction experienced by an object moving through a fluid (liquid or gas), not related to solid-solid ball bearings.<br>• <b>Sliding friction (सर्पी घर्षण):</b> Occurs when two solid surfaces slide over each other; ball bearings are specifically designed to ELIMINATE sliding friction by replacing it with rolling friction.<br>• <b>Options (d) & (e):</b> Incorrect as Option (a) is the direct and correct function.",
+      "hi": "• <b>कर्षण (ड्रैग):</b> किसी तरल (गैस या द्रव) में गति करने पर लगने वाला घर्षण बल है।<br>• <b>सर्पी घर्षण:</b> जब दो सतहें एक-दूसरे पर फिसलती हैं तब यह बल लगता है; बॉल बेयरिंग का उद्देश्य इसी सर्पी/स्थैतिक घर्षण को रोलिंग घर्षण में बदलना होता है।<br>• <b>विकल्प (d) और (e):</b> अमान्य हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Friction Hierarchy: Static Friction > Sliding Friction > Rolling Friction.<br>• <b>🎯 Next Exam Twist:</b> Why is rolling friction smaller than sliding friction? Answer: Because the effective area of contact at any instant is microscopic, minimizing molecular interlocking.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> घर्षण का घटता क्रम: स्थैतिक घर्षण > सर्पी घर्षण > लोटनिक (रोलिंग) घर्षण।<br>• <b>🎯 अगला संभावित सवाल:</b> रोलिंग घर्षण सर्पी घर्षण से कम क्यों होता है? उत्तर: क्योंकि किसी भी क्षण संपर्क का वास्तविक क्षेत्रफल अत्यंत सूक्ष्म होता है।"
+    },
+    "didYouKnow": {
+      "en": "Leonardo da Vinci drew the first known design for a ball bearing around 1500 to reduce friction in his helicopter and pulley designs.",
+      "hi": "लियोनार्डो दा विंची ने वर्ष 1500 के आसपास अपनी उड़ने वाली मशीन और घिरनियों में घर्षण कम करने के लिए बॉल बेयरिंग का पहला ज्ञात रेखाचित्र बनाया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p1_6_8",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Prelims",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In a football match, a goalkeeper pulls his hands backwards after catching the ball. This enables the goalkeeper to:",
+      "hi": "फुटबॉल के खेल में एक गोलकीपर फुटबॉल को गोल में पकड़ने के बाद अपने हाथों को पीछे की ओर खींचता है। यह गोलकीपर को किस प्रकार सक्षम बनाता है?"
+    },
+    "options": {
+      "en": [
+        "Reduce the rate of change of momentum",
+        "Exert larger force on the football",
+        "Increase the force exerted by the football on hands",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "संवेग परिवर्तन की दर को कम करने में",
+        "फुटबॉल पर अधिक बल लगाने में",
+        "फुटबॉल द्वारा हाथों पर लगाए गए बल को बढ़ाने में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to Newton's Second Law of Motion, Force = Rate of change of momentum = Δp / Δt.<br>• By pulling hands backward, the goalkeeper increases the impact time (Δt) over which the ball's momentum drops to zero. Since F ∝ 1 / Δt, increasing time decreases the rate of change of momentum, significantly reducing the impact force on his hands and preventing injury.",
+      "hi": "• <b>अवधारणा:</b> न्यूटन के गति के द्वितीय नियम के अनुसार, आरोपित बल = संवेग परिवर्तन की दर = Δp / Δt।<br>• हाथ पीछे खींचकर गोलकीपर गेंद को रोकने का समय (Δt) बढ़ा देता है। समय बढ़ने से संवेग परिवर्तन की दर (बल) कम हो जाती है, जिससे हाथों पर लगने वाला झटका अत्यंत कम हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Exert larger force:</b> Pulling hands backward reduces the force exerted, not increases it.<br>• <b>Increase the force exerted by the football:</b> This would cause severe injury to the goalkeeper; the backward motion is deliberately done to DECREASE the force.<br>• <b>Options (d) & (e):</b> Incorrect as Option (a) accurately describes the physics principle.",
+      "hi": "• <b>फुटबॉल पर अधिक बल लगाने में:</b> हाथ पीछे खींचने से बल कम होता है, बढ़ता नहीं।<br>• <b>फुटबॉल द्वारा हाथों पर लगाए गए बल को बढ़ाने में:</b> इससे गोलकीपर के हाथों में चोट लग जाएगी; हाथ पीछे खींचने का उद्देश्य बल को घटाना होता है।<br>• <b>विकल्प (d) और (e):</b> अमान्य हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Impulse = Force × Time = Change in momentum (Δp). The total change in momentum is constant; extending time reduces the peak impact force.<br>• <b>🎯 Next Exam Twist:</b> Same physics applies to: (1) A cricket fielder pulling hands while catching a ball, (2) Airbags in cars, (3) Athletes landing on cushioned mats.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवेग (Impulse) = बल × समय = संवेग परिवर्तन। कुल संवेग परिवर्तन नियत रहता है; समय बढ़ाने से हाथों पर लगने वाला अधिकतम बल घट जाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> यही सिद्धांत क्रिकेट में कैच लेते समय हाथ पीछे खींचने, कारों में एयरबैग और एथलेटिक्स में गद्देदार मैट के उपयोग पर लागू होता है।"
+    },
+    "didYouKnow": {
+      "en": "Modern automobile crumple zones are designed on this exact principle: they deform progressively during a crash to increase collision time (Δt), reducing the deceleration force on passengers.",
+      "hi": "आधुनिक कारों के 'क्रम्पल ज़ोन' (Crumple Zones) इसी सिद्धांत पर बनाए जाते हैं: दुर्घटना के समय वे पिचक कर टक्कर का समय बढ़ा देते हैं, जिससे यात्रियों पर लगने वाला घातक बल काफी कम हो जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p1_7_9",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Prelims",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Centripetal force is responsible for:",
+      "hi": "केंद्राभिमुखी बल किसके लिए जिम्मेदार है?"
+    },
+    "options": {
+      "en": [
+        "Free motion of an object in space",
+        "Keeping an object moving along a circular path",
+        "Flying an object along a straight line",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अंतरिक्ष में वस्तु की स्वतंत्र गति",
+        "वस्तु को वृत्ताकार पथ पर गतिमान रखना",
+        "वस्तु को सीधी रेखा के साथ उड़ाना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Centripetal force (केंद्राभिमुखी / अभिकेंद्रीय बल) is the net force required to keep an object moving in a curved or circular path, directed radially inward toward the center of curvature.<br>• Formula: F_c = m·v² / r = m·ω²·r. It continually changes the direction of the velocity vector without changing the speed in uniform circular motion.",
+      "hi": "• <b>अवधारणा:</b> केंद्राभिमुखी (अभिकेंद्रीय) बल वह आवश्यक बल है जो किसी वस्तु को वृत्ताकार पथ पर गतिमान रखता है और जिसकी दिशा सदैव वृत्त के केंद्र की ओर होती है।<br>• सूत्र: F_c = m·v² / r। एकसमान वृत्तीय गति में यह बल चाल को बदले बिना वेग की दिशा को लगातार बदलता रहता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Free motion of an object in space:</b> In free motion under zero net force, an object travels in a straight line with constant velocity due to inertia.<br>• <b>Flying along a straight line:</b> Requires zero net transverse force; linear motion does not involve centripetal force.<br>• <b>Options (d) & (e):</b> Incorrect because Option (b) is the textbook definition and purpose of centripetal force.",
+      "hi": "• <b>अंतरिक्ष में वस्तु की स्वतंत्र गति:</b> शून्य परिणामी बल के तहत वस्तु जड़त्व के कारण एक सीधी रेखा में गति करती है।<br>• <b>सीधी रेखा के साथ उड़ाना:</b> इसके लिए किसी अभिकेंद्रीय बल की आवश्यकता नहीं होती।<br>• <b>विकल्प (d) और (e):</b> अमान्य हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Centripetal force is NOT a new fundamental force; it is provided by existing forces (e.g., Gravity for planetary orbits, Tension for a whirling stone, Friction for a car turning on a road).<br>• <b>🎯 Next Exam Twist:</b> Work done by centripetal force in a uniform circular orbit is ALWAYS ZERO because force is perpendicular to displacement (cos 90° = 0).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अभिकेंद्रीय बल कोई नया मौलिक बल नहीं है; यह अन्य बलों द्वारा प्रदान किया जाता है (जैसे ग्रहों के लिए गुरुत्वाकर्षण, डोरी में तनाव, सड़क पर मुड़ती कार के लिए घर्षण)।<br>• <b>🎯 अगला संभावित सवाल:</b> एकसमान वृत्तीय गति में अभिकेंद्रीय बल द्वारा किया गया कार्य हमेशा शून्य होता है क्योंकि बल और विस्थापन लंबवत होते हैं (W = F·d·cos 90° = 0)।"
+    },
+    "didYouKnow": {
+      "en": "Earth's gravitational pull provides the necessary centripetal force that keeps the Moon and artificial satellites orbiting continuously instead of flying off tangentially into space.",
+      "hi": "पृथ्वी का गुरुत्वाकर्षण खिंचाव ही वह अभिकेंद्रीय बल प्रदान करता है जिसके कारण चंद्रमा और कृत्रिम उपग्रह अंतरिक्ष में सीधे स्पर्शरेखीय दिशा में जाने के बजाय लगातार वृत्ताकार कक्षा में चक्कर लगाते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p2_1_10",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which of the following energy transformations is frictional force involved?",
+      "hi": "निम्नलिखित में से किस ऊर्जा परिवर्तन में घर्षण बल शामिल होता है?"
+    },
+    "options": {
+      "en": [
+        "Kinetic energy to heat energy",
+        "Potential energy to sound energy",
+        "Chemical energy to heat energy",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गतिज ऊर्जा से ऊष्मा ऊर्जा",
+        "स्थितिज ऊर्जा से ध्वनि ऊर्जा",
+        "रासायनिक ऊर्जा से ऊष्मा ऊर्जा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Friction is a non-conservative, dissipative contact force that resists relative lateral motion between two solid surfaces.<br>• Mechanical work done against friction is dissipated into thermal energy; hence, <b>Kinetic Energy → Heat Energy</b>.",
+      "hi": "• <b>अवधारणा:</b> घर्षण एक गैर-संरक्षी (dissipative) संपर्क बल है जो परस्पर संपर्क वाली दो सतहों के मध्य आपेक्षिक गति का विरोध करता है।<br>• घर्षण के विरुद्ध किया गया यांत्रिक कार्य तापीय ऊर्जा में परिवर्तित हो जाता है; अतः <b>गतिज ऊर्जा → ऊष्मा ऊर्जा</b> में रूपांतरित होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Potential energy to sound energy:</b> Observed when a dropped object strikes the ground or when a stretched acoustic string vibrates, which is not driven by surface contact friction.<br>• <b>Chemical energy to heat energy:</b> Occurs during exothermic combustion reactions (e.g., burning hydrocarbons or coal) through chemical bond rearrangement.",
+      "hi": "• <b>स्थितिज ऊर्जा से ध्वनि ऊर्जा:</b> किसी वस्तु को ऊँचाई से गिराने या खिंची हुई कंपन करती डोरी से उत्पन्न होती है, इसका प्राथमिक कारण घर्षण नहीं है।<br>• <b>रासायनिक ऊर्जा से ऊष्मा ऊर्जा:</b> ईंधन के दहन (जैसे कोयले या प्राकृतिक गैस का जलना) या ऊष्माक्षेपी रासायनिक अभिक्रियाओं में रासायनिक बंधों के टूटने व बनने से होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Static friction does zero work on a rigid body (displacement = 0). Only <b>kinetic (dynamic) friction</b> dissipates kinetic energy into heat energy.<br>• <b>⚠️ Exam Trap:</b> Friction is a non-conservative force; the work done by friction along any closed path is strictly non-zero and negative.<br>• <b>🎯 Next Exam Twist:</b> When an automobile brakes to a halt, the entire initial kinetic energy (½ m·v²) is converted into thermal energy at the brake pads and tyre-road interface.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> दृढ़ पिंड पर स्थैतिक घर्षण द्वारा किया गया कार्य शून्य होता है (विस्थापन = 0)। केवल <b>गतिज घर्षण</b> ही गतिज ऊर्जा को ऊष्मा ऊर्जा में बदलता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> घर्षण एक असंरक्षी बल है; किसी भी बंद परिपथ (closed path) में घर्षण द्वारा किया गया कुल कार्य शून्य नहीं (ऋणात्मक) होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> जब कोई वाहन ब्रेक लगाकर रुकता है, तो उसकी पूरी गतिज ऊर्जा (½ m·v²) ब्रेक पैड और टायर-सड़क संपर्क पर ऊष्मा ऊर्जा में परिवर्तित हो जाती है।"
+    },
+    "didYouKnow": {
+      "en": "Rubbing hands together rapidly in cold weather warms them directly because kinetic friction between epidermal ridges converts muscular kinetic energy into thermal energy at microscopic contact asperities.",
+      "hi": "ठंड के मौसम में हथेलियों को आपस में रगड़ने पर जो गर्माहट महसूस होती है, वह गतिज घर्षण द्वारा हथेलियों की गतिज ऊर्जा के सीधे ऊष्मा ऊर्जा में रूपांतरण का ही प्रत्यक्ष दैनिक उदाहरण है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p2_2_11",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "A bus is moving along a straight road and suddenly takes a sharp turn to the right. The passengers sitting in the bus will-",
+      "hi": "एक बस सीधे रास्ते पर चल रही है और अचानक दाईं ओर एक तेज मोड़ लेती है‚ बस में बैठे यात्री-"
+    },
+    "options": {
+      "en": [
+        "Lean towards the right",
+        "Fall forward",
+        "Lean towards the left",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दाईं ओर झुकेंगे",
+        "आगे की ओर गिरेंगे",
+        "बाईं ओर झुकेंगे",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to Newton's First Law of Motion, matter possesses <b>inertia of direction</b>, resisting changes to its rectilinear trajectory.<br>• When the bus veers right, the passengers' upper bodies tend to continue moving straight ahead, causing them to tilt towards the <b>left</b> relative to the turning chassis.",
+      "hi": "• <b>अवधारणा:</b> न्यूटन के गति के प्रथम नियम के अनुसार, वस्तु में <b>दिशा का जड़त्व (Inertia of Direction)</b> होता है, जिसके कारण वह अपनी सरल रेखीय गति की दिशा बनाए रखने का प्रयास करती है।<br>• जब बस तेजी से दाईं ओर मुड़ती है, तो यात्रियों का ऊपरी शरीर सीधी रेखा में गतिमान रहना चाहता है, जिससे वे बस के सापेक्ष <b>बाईं ओर</b> झुक जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Lean towards the right:</b> Incorrect because inertia opposes the rightward centripetal acceleration imposed on the bus floor.<br>• <b>Fall forward:</b> Caused by inertia of motion when brakes are abruptly applied to a moving vehicle, not during directional lateral turns.",
+      "hi": "• <b>दाईं ओर झुकेंगे:</b> गलत है, क्योंकि जड़त्व बस के दाईं ओर मुड़ने के त्वरण का विरोध करता है।<br>• <b>आगे की ओर गिरेंगे:</b> यह गति के जड़त्व (Inertia of Motion) के कारण तब होता है जब चलती बस में अचानक ब्रेक लगाए जाते हैं, न कि मोड़ लेने पर।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sudden forward acceleration → tilt backward (Inertia of Rest); Sudden braking → tilt forward (Inertia of Motion); Sharp turn → tilt in the <b>opposite direction</b> of the turn (Inertia of Direction).<br>• <b>⚠️ Exam Trap:</b> In an accelerated non-inertial frame of reference, this outward tilting is mathematically interpreted as the effect of a fictitious <b>centrifugal force</b>.<br>• <b>🎯 Next Exam Twist:</b> Mass is the fundamental quantitative measure of a body's inertia; greater mass directly corresponds to greater inertia.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अचानक चलने पर → पीछे झुकना (विराम का जड़त्व); अचानक ब्रेक लगाने पर → आगे झुकना (गति का जड़त्व); तीखा मोड़ लेने पर → मोड़ की <b>विपरीत दिशा</b> में झुकना (दिशा का जड़त्व)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> त्वरित अजड़त्वीय निर्देश तंत्र (non-inertial frame) में बाहर की ओर झुकने की यह परिघटना एक छद्म बल—<b>अपकेंद्रीय बल (centrifugal force)</b>—के रूप में समझी जाती है।<br>• <b>🎯 अगला संभावित सवाल:</b> किसी वस्तु का द्रव्यमान उसके जड़त्व की मूलभूत माप है; अधिक द्रव्यमान का अर्थ अधिक जड़त्व होता है।"
+    },
+    "didYouKnow": {
+      "en": "Newton's First Law of Motion is an extension of Galileo Galilei's Law of Inertia, originally deduced through experiments rolling spheres down inclined planes in the early 17th century.",
+      "hi": "न्यूटन के प्रथम गति नियम को 'गैलीलियो का जड़त्व नियम' भी कहा जाता है, जिसे गैलीलियो ने 17वीं सदी की शुरुआत में आनत तलों (inclined planes) पर गोलों को लुढ़काकर प्रयोगात्मक रूप से सिद्ध किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p2_3_12",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "For a body revolving in a horizontal circle with a constant speed, which of the following will remain constant?",
+      "hi": "एक क्षैतिज वृत्त में स्थिर चाल से घूम रहे पिण्ड के लिए‚ निम्नलिखित में से कौन-सा स्थिर रहेगा?"
+    },
+    "options": {
+      "en": [
+        "Velocity",
+        "Acceleration",
+        "Centripetal force",
+        "Kinetic energy",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वेग",
+        "त्वरण",
+        "अभिकेंद्रीय बल",
+        "गतिज ऊर्जा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Kinetic energy is a pure scalar quantity defined by K = ½ m·v².<br>• Because both mass (m) and orbital speed (v) are constant in Uniform Circular Motion (UCM), <b>Kinetic Energy remains strictly constant</b>.<br>• Velocity, acceleration, and centripetal force are vector quantities whose spatial directions change continuously along the circular path.",
+      "hi": "• <b>अवधारणा:</b> गतिज ऊर्जा एक अदिश राशि है, जिसका सूत्र K = ½ m·v² होता है।<br>• एकसमान वृत्तीय गति में द्रव्यमान (m) और चाल (v) दोनों स्थिर रहते हैं, अतः <b>गतिज ऊर्जा पूरी तरह स्थिर रहती है</b>।<br>• वेग, त्वरण और अभिकेंद्रीय बल सदिश राशियां हैं, जिनकी दिशा वृत्त के प्रत्येक बिंदु पर लगातार बदलती रहती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Velocity:</b> Vector quantity; its direction is along the tangent and alters continuously at every infinitesimal point.<br>• <b>Acceleration:</b> Centripetal acceleration (a = v²/r) points radially inwards toward the center, so its direction vector continuously rotates.<br>• <b>Centripetal force:</b> Vector quantity (F = m·v²/r); while its scalar magnitude is invariant, its directional vector continuously rotates toward the center.",
+      "hi": "• <b>वेग:</b> यह एक सदिश राशि है; स्पर्शरेखा के अनुदिश इसकी दिशा लगातार बदलती रहती है।<br>• <b>त्वरण:</b> अभिकेंद्रीय त्वरण (a = v²/r) वृत्त के केंद्र की ओर निर्देशित होता है, अतः दिशा बदलने के कारण सदिश त्वरण स्थिर नहीं रहता।<br>• <b>अभिकेंद्रीय बल:</b> सदिश राशि (F = m·v²/r) है; इसका परिमाण स्थिर रहता है किंतु दिशा लगातार केंद्र की ओर घूमती रहती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> In Uniform Circular Motion (UCM): <b>Speed, Kinetic Energy, & Angular Speed are CONSTANT</b> (scalars); <b>Linear Velocity, Linear Momentum, Centripetal Acceleration, & Centripetal Force are VARIABLE</b> (vectors).<br>• <b>⚠️ Exam Trap:</b> Constant speed in a circle does NOT mean zero acceleration; UCM is inherently an accelerated motion.<br>• <b>🎯 Next Exam Twist:</b> Work done by the centripetal force in UCM over any displacement is always <b>zero</b> because centripetal force is perpendicular to displacement (cos 90° = 0).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एकसमान वृत्तीय गति में: <b>चाल, गतिज ऊर्जा और कोणीय चाल स्थिर रहते हैं</b> (अदिश); <b>रेखीय वेग, रेखीय संवेग, अभिकेंद्रीय त्वरण और अभिकेंद्रीय बल परिवर्तनशील होते हैं</b> (सदिश)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> स्थिर चाल का अर्थ शून्य त्वरण नहीं होता; एकसमान वृत्तीय गति स्वभावतः एक त्वरित गति (accelerated motion) है।<br>• <b>🎯 अगला संभावित सवाल:</b> एकसमान वृत्तीय गति में अभिकेंद्रीय बल द्वारा किया गया कार्य हमेशा <b>शून्य</b> होता है क्योंकि बल और विस्थापन सदैव परस्पर लंबवत (90°) होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Satellites orbiting Earth in circular trajectories experience constant gravitational pull acting purely as centripetal force, ensuring zero work is done on the satellite by gravity across their complete orbits.",
+      "hi": "पृथ्वी की परिक्रमा करने वाले उपग्रहों पर पृथ्वी का गुरुत्वाकर्षण बल शुद्ध अभिकेंद्रीय बल के रूप में कार्य करता है, जिससे पूरी कक्षा में गुरुत्वाकर्षण बल द्वारा उपग्रह पर किया गया कुल कार्य शून्य होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p2_4_13",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following scientists proposed the 'Theory of Relativity'?",
+      "hi": "‘आपेक्षिकता का सिद्धांत’ इनमें से किस वैज्ञानिक ने प्रस्तुत किया?"
+    },
+    "options": {
+      "en": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Stephen Hawking",
+        "Marie Curie",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अल्बर्ट आइंस्टीन",
+        "आइज़ैक न्यूटन",
+        "स्टीफेन हॉकिंग",
+        "मैरी क्यूरी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Theory of Relativity was developed by <b>Albert Einstein</b>, comprising Special Relativity (1905) and General Relativity (1915).<br>• It introduced the principle of mass-energy equivalence described by the iconic equation: <b>E = m·c²</b>, where c is the speed of light in vacuum (≈ 3 × 10⁸ m/s).",
+      "hi": "• <b>अवधारणा:</b> आपेक्षिकता का सिद्धांत (Theory of Relativity) <b>अल्बर्ट आइंस्टीन</b> द्वारा प्रस्तुत किया गया था, जिसमें विशिष्ट आपेक्षिकता (1905) और सामान्य आपेक्षिकता (1915) शामिल हैं।<br>• इसी सिद्धांत से प्रसिद्ध द्रव्यमान-ऊर्जा तुल्यता समीकरण <b>E = m·c²</b> प्राप्त हुआ (जहाँ c निर्वात में प्रकाश की चाल ≈ 3 × 10⁸ m/s है)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Isaac Newton:</b> Established Classical Mechanics, the Universal Law of Gravitation (F = G·m₁·m₂ / r²), and the foundational Three Laws of Motion.<br>• <b>Stephen Hawking:</b> Renowned for singularity theorems in general relativity and theoretical prediction of black hole radiation (Hawking Radiation).<br>• <b>Marie Curie:</b> Pioneered research on radioactivity; isolated Radium and Polonium; the only individual to receive Nobel Prizes in two distinct scientific disciplines (Physics 1903, Chemistry 1911).",
+      "hi": "• <b>आइज़ैक न्यूटन:</b> इन्होंने चिरसम्मत यांत्रिकी (Classical Mechanics), सार्वत्रिक गुरुत्वाकर्षण का नियम और गति के तीन मूलभूत नियम प्रतिपादित किए।<br>• <b>स्टीफेन हॉकिंग:</b> ये सैद्धांतिक ब्रह्मांड विज्ञान और ब्लैक होल से उत्सर्जित होने वाले 'हॉकिंग विकिरण' के सिद्धांत के लिए प्रसिद्ध हैं।<br>• <b>मैरी क्यूरी:</b> इन्होंने रेडियोधर्मिता पर युगांतरकारी शोध किया तथा रेडियम व पोलोनियम की खोज की; इन्हें दो भिन्न विज्ञानों में नोबेल पुरस्कार (भौतिकी 1903, रसायन 1911) मिले।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Albert Einstein did NOT receive his 1921 Nobel Prize in Physics for the Theory of Relativity; he was awarded it specifically for his mathematical explanation of the <b>Photoelectric Effect</b>.<br>• <b>⚠️ Exam Trap:</b> Special Relativity deals with inertial (non-accelerating) frames; General Relativity incorporates accelerating frames and describes gravitation as spacetime curvature.<br>• <b>🎯 Next Exam Twist:</b> The first experimental verification of General Relativity occurred during the total solar eclipse of May 29, 1919, led by Sir Arthur Eddington.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आइंस्टीन को भौतिकी का 1921 का नोबेल पुरस्कार आपेक्षिकता के सिद्धांत के लिए नहीं, बल्कि <b>प्रकाश-विद्युत प्रभाव (Photoelectric Effect)</b> के नियम की खोज के लिए दिया गया था।<br>• <b>⚠️ परीक्षा ट्रैप:</b> विशिष्ट आपेक्षिकता जड़त्वीय (अत्वरित) तंत्रों पर लागू होती है; जबकि सामान्य आपेक्षिकता त्वरित तंत्रों तथा दिक-काल की वक्रता के रूप में गुरुत्वाकर्षण की व्याख्या करती है।<br>• <b>🎯 अगला संभावित सवाल:</b> सामान्य आपेक्षिकता सिद्धांत का पहला प्रायोगिक सत्यापन 29 मई 1919 के पूर्ण सूर्यग्रहण के दौरान आर्थर एडिंगटन के नेतृत्व में तारों के प्रकाश के विचलन द्वारा किया गया था।"
+    },
+    "didYouKnow": {
+      "en": "1905 is known as Einstein's 'Annus Mirabilis' (Miracle Year) because he published four revolutionary papers in 'Annalen der Physik': the Photoelectric Effect, Brownian Motion, Special Relativity, and Mass-Energy Equivalence.",
+      "hi": "वर्ष 1905 को अल्बर्ट आइंस्टीन का 'अद्भुत वर्ष' (Annus Mirabilis) कहा जाता है, जिसमें उन्होंने चार युगांतरकारी शोध-पत्र प्रकाशित किए: प्रकाश-विद्युत प्रभाव, ब्राउनियन गति, विशिष्ट आपेक्षिकता और द्रव्यमान-ऊर्जा समतुल्यता।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p2_5_14",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "If force is expressed in Newtons and distance in meters, then the work done will be expressed in-",
+      "hi": "यदि बल को न्यूटन में और दूरी को मीटर में प्रदर्शित किया जाए‚ तो किए हुए कार्य को प्रदर्शित किया जाएगा-"
+    },
+    "options": {
+      "en": [
+        "Joules",
+        "kg-wt",
+        "kg-wt·m",
+        "Watts",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जूल में",
+        "किग्रा. वेट (kgwt) में",
+        "किग्रा. वेट मी. (kgwtm) में",
+        "वॉट में",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Work is a scalar quantity defined as the dot product of force and displacement vectors: W = F · d · cos θ.<br>• In standard SI units: Work = Force (Newton) × Displacement (Meter) = <b>Newton-meter (N·m) = Joule (J)</b>.",
+      "hi": "• <b>अवधारणा:</b> कार्य एक अदिश राशि है, जो बल और विस्थापन के अदिश गुणनफल के बराबर होती है: W = F · d · cos θ।<br>• SI पद्धति में: कार्य = बल (न्यूटन) × विस्थापन (मीटर) = <b>न्यूटन-मीटर (N·m) = जूल (J)</b>।"
+    },
+    "whyWrong": {
+      "en": "• <b>kg-wt:</b> Gravitational metric unit of force (1 kg-wt = 9.8 Newtons), not a unit of work.<br>• <b>kg-wt·m:</b> Gravitational metric unit of work (1 kg-wt·m = 9.8 Joules), not the standard SI unit derived directly from Newton and meter.<br>• <b>Watts:</b> SI unit of <b>Power</b> representing the rate of energy expenditure (1 Watt = 1 Joule/second).",
+      "hi": "• <b>किग्रा. वेट (kgwt):</b> यह बल का गुरुत्वीय मात्रक है (1 kgwt = 9.8 न्यूटन), कार्य का नहीं।<br>• <b>किग्रा. वेट मी. (kgwtm):</b> यह कार्य का गुरुत्वीय मात्रक है (1 kgwt·m = 9.8 जूल), शुद्ध SI व्युत्पन्न मात्रक नहीं।<br>• <b>वॉट:</b> यह <b>शक्ति (Power)</b> का SI मात्रक है जो कार्य करने की दर दर्शाता है (1 Watt = 1 Joule/second)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 1 Joule = 1 N·m = 10⁷ Ergs (CGS unit of work). Dimensional formula of work: [M¹ L² T⁻²].<br>• <b>⚠️ Exam Trap:</b> 1 Kilowatt-hour (kWh) is a commercial unit of <b>Energy</b> (1 kWh = 3.6 × 10⁶ Joules), NOT power.<br>• <b>🎯 Next Exam Twist:</b> Torque also shares the unit Newton-meter (N·m), but unlike work, torque is a vector quantity (cross product τ = r × F).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 1 जूल = 1 N·m = 10⁷ अर्ग (CGS पद्धति में कार्य का मात्रक)। कार्य का विमीय सूत्र [M¹ L² T⁻²] होता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 1 किलोवाट-घंटा (kWh) <b>ऊर्जा</b> का व्यापारिक मात्रक है (1 kWh = 3.6 × 10⁶ जूल), शक्ति का नहीं।<br>• <b>🎯 अगला संभावित सवाल:</b> बल आघूर्ण (Torque) का मात्रक भी न्यूटन-मीटर (N·m) होता है, परंतु कार्य (अदिश) के विपरीत यह एक सदिश राशि (τ = r × F) है।"
+    },
+    "didYouKnow": {
+      "en": "The SI unit 'Joule' honors English physicist James Prescott Joule, whose paddle-wheel experiment firmly established the mechanical equivalent of heat (1 calorie ≈ 4.184 Joules).",
+      "hi": "कार्य और ऊर्जा का SI मात्रक 'जूल' ब्रिटिश भौतिक विज्ञानी जेम्स प्रेस्कॉट जूल के सम्मान में रखा गया है, जिनके पैडल-व्हील प्रयोग ने ऊष्मा के यांत्रिक तुल्यांक (1 कैलोरी ≈ 4.184 जूल) की खोज की थी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p2_6_15",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "We push a wooden box across a floor with a constant velocity by applying a force of 200 Newtons. The limiting friction force will be:",
+      "hi": "हम एक लकड़ी के बक्से को 200 न्यूटन बल लगाकर उसे नियत वेग से फर्श पर ढकेलते हैं। सीमान्त घर्षण बल होगा:"
+    },
+    "options": {
+      "en": [
+        "100 N",
+        "200 N",
+        "300 N",
+        "400 N"
+      ],
+      "hi": [
+        "100 न्यूटन",
+        "200 न्यूटन",
+        "300 न्यूटन",
+        "400 न्यूटन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Constant velocity implies zero acceleration (a = 0). By Newton's Second Law (F_net = m·a), the net external horizontal force acting on the box must be <b>zero</b>.<br>• Therefore: Net Horizontal Force = Applied Force - Frictional Force = 0.<br>• Opposing Friction Force = Applied Force = <b>200 N</b>.",
+      "hi": "• <b>अवधारणा:</b> नियत वेग (constant velocity) का अर्थ है कि त्वरण शून्य (a = 0) है। न्यूटन के द्वितीय गति नियम (F_net = m·a) के अनुसार, बक्से पर कार्य करने वाला कुल परिणामी बल <b>शून्य</b> होना चाहिए।<br>• अतः परिणामी क्षैतिज बल = लगाया गया बल - घर्षण बल = 0।<br>• विरोधी घर्षण बल = लगाया गया बल = <b>200 न्यूटन</b>।"
+    },
+    "whyWrong": {
+      "en": "• <b>100 N:</b> If friction were only 100 N, a net forward force of 200 - 100 = 100 N would cause the box to accelerate continuously rather than travel at constant velocity.<br>• <b>300 N & 400 N:</b> If friction exceeded 200 N, the box would experience deceleration and immediately come to rest.",
+      "hi": "• <b>100 न्यूटन:</b> यदि घर्षण केवल 100 N होता, तो 200 - 100 = 100 N का परिणामी बल बक्से में निरंतर त्वरण उत्पन्न करता, जिससे वेग नियत नहीं रह पाता।<br>• <b>300 न्यूटन और 400 न्यूटन:</b> यदि घर्षण 200 N से अधिक होता, तो गति में मंदन (retardation) होता और बक्सा तुरंत रुक जाता।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Constant Velocity = Zero Acceleration = Balanced Forces (F_net = 0). Whenever a body slides steadily under an applied pushing force, kinetic friction precisely counterbalances the push.<br>• <b>⚠️ Exam Trap:</b> Do not look for box mass or normal reaction; horizontal force equilibrium directly determines the frictional resistance.<br>• <b>🎯 Next Exam Twist:</b> If the pushing force is increased to 250 N while kinetic friction remains 200 N, the box accelerates with a = (250 - 200) / m = 50 / m m/s².",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नियत वेग = शून्य त्वरण = संतुलित बल (F_net = 0)। जब भी कोई वस्तु नियत चाल से फिसलती है, तो गतिज घर्षण लगाए गए बल को पूर्णतः संतुलित कर देता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> द्रव्यमान या अभिलंब प्रतिक्रिया बल की गणना में उलझे बिना सीधे क्षैतिज बल संतुलन (F_applied = f_friction) का प्रयोग करें।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि धक्का देने वाला बल बढ़ाकर 250 N कर दिया जाए और घर्षण 200 N ही रहे, तो बक्सा a = (250 - 200) / m = 50 / m m/s² से त्वरित होगा।"
+    },
+    "didYouKnow": {
+      "en": "Limiting friction is the maximum static friction threshold reached just before sliding starts. Once motion initiates, kinetic friction drops to a value slightly less than limiting friction due to reduced interlocking of surface asperities.",
+      "hi": "सीमांत घर्षण (Limiting friction) स्थैतिक घर्षण का वह चरम मान है जिसके पार जाने पर ही वस्तु गति प्रारंभ करती है। गति शुरू होने के बाद सूक्ष्म खांचों के इंटरलॉकिंग में कमी आने से गतिज घर्षण का मान सीमांत घर्षण से थोड़ा कम हो जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p3_1_16",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "A pair of bullocks exerts a force of 140 N on a plough while ploughing a field. The field being ploughed is 15 m long. How much work is done in ploughing the length of the field?",
+      "hi": "बैलों की एक जोड़ी खेत जोतते समय हल पर 140 न्यूटन का बल लगाती है। जोता गया खेत 15 मीटर लम्बा है। खेत की लम्बाई को जोतने में किया गया कार्य:"
+    },
+    "options": {
+      "en": [
+        "1900 Joules",
+        "2000 Joules",
+        "2100 Joules",
+        "2200 Joules"
+      ],
+      "hi": [
+        "1900 जूल",
+        "2000 जूल",
+        "2100 जूल",
+        "2200 जूल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Work done is defined as the scalar product of force and displacement along the direction of the force: W = F × s × cos(θ).<br>• Here, the applied force by the bullocks is parallel to the direction of motion (θ = 0°, cos 0° = 1), so W = F × s.<br>• Given F = 140 N and s = 15 m, therefore W = 140 × 15 = 2100 Joules (J).",
+      "hi": "• <b>अवधारणा:</b> किसी वस्तु पर बल लगाकर उसे बल की दिशा में विस्थापित करने पर किया गया कार्य W = F × s × cos(θ) होता है।<br>• यहाँ, हल पर लगाया गया बल और विस्थापन दोनों एक ही दिशा में हैं (θ = 0°, cos 0° = 1), अतः W = F × s।<br>• दिया गया है: F = 140 N तथा विस्थापन s = 15 m, इसलिए W = 140 × 15 = 2100 जूल (J)।"
+    },
+    "whyWrong": {
+      "en": "• <b>1900 Joules:</b> Incorrect calculation; occurs if force is mistakenly assumed as ~126.7 N.<br>• <b>2000 Joules:</b> Incorrect product (140 × 15 ≠ 2000).<br>• <b>2200 Joules:</b> Arithmetical error; exceeds the true product of 140 N and 15 m by 100 J.",
+      "hi": "• <b>1900 जूल:</b> गलत गणना; यह मान 140 N और 15 m के सही गुणनफल से कम है।<br>• <b>2000 जूल:</b> अमान्य गणना; 140 × 15 का मान 2000 नहीं होता।<br>• <b>2200 जूल:</b> अंकगणितीय त्रुटि; यह सही मान से 100 जूल अधिक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Work is a <i>scalar quantity</i> even though it is calculated from two vector quantities (Force and Displacement). Its SI unit is Joule (1 J = 1 N·m = 10⁷ ergs).<br>• <b>⚠️ Exam Trap:</b> If displacement is zero (e.g., pushing a stationary wall) or perpendicular to force, work done is zero regardless of how much force is applied.<br>• <b>🎯 Next Exam Twist:</b> If the angle between force and displacement is 90° (such as a porter carrying luggage on a horizontal platform or centripetal force in circular motion), Work done is strictly <b>0 Joules</b>.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कार्य एक <i>अदिश राशि (Scalar)</i> है, यद्यपि यह दो सदिश राशियों (बल और विस्थापन) का अदिश गुणनफल है। इसका SI मात्रक जूल है (1 J = 1 N·m = 10⁷ अर्ग)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> यदि विस्थापन शून्य हो (जैसे किसी स्थिर दीवार को धक्का देना) अथवा बल के लंबवत हो, तो चाहे कितना भी बल लगाया जाए, किया गया कार्य शून्य ही रहता है।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि बल और विस्थापन के बीच का कोण 90° हो (जैसे क्षैतिज प्लेटफॉर्म पर सिर पर बोझा ले जाता कुली या वृत्तीय गति में अभिकेंद्रीय बल), तो किया गया कार्य <b>शून्य (0 जूल)</b> होता है।"
+    },
+    "didYouKnow": {
+      "en": "James Prescott Joule established the mechanical equivalence of heat, proving that mechanical work and heat energy are interchangeable (1 calorie ≈ 4.184 Joules), which became the foundation for the First Law of Thermodynamics.",
+      "hi": "जेम्स प्रेस्कॉट जूल ने ऊष्मा और यांत्रिक कार्य की तुल्यता (Mechanical Equivalence of Heat) सिद्ध की थी (1 कैलोरी ≈ 4.184 जूल), जो ऊष्मागतिकी के प्रथम नियम (First Law of Thermodynamics) का आधार बनी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p3_2_17",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher Recruitment Exam",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher Recruitment Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "If the mass of a car is 1500 kg, what work must be done to increase its velocity from 30 km h⁻¹ to 60 km h⁻¹?",
+      "hi": "यदि कार का द्रव्यमान 1500 किलोग्राम है‚ तो कार का वेग 30 किमी घंटा⁻¹ से 60 किमी घंटा⁻¹ तक बढ़ाने के लिए क्या कार्य करना होगा ?"
+    },
+    "options": {
+      "en": [
+        "156650 J",
+        "156250 J",
+        "800 J",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "156650 J",
+        "156250 J",
+        "800 J",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to the <i>Work-Energy Theorem</i>, the net work done on an object equals the change in its kinetic energy: W = ΔK = ½·m·(v² - u²).<br>• First, convert velocities from km/h to m/s by multiplying with 5/18:<br>u = 30 × (5/18) = 25/3 m/s<br>v = 60 × (5/18) = 50/3 m/s.<br>• Compute work: W = ½ × 1500 × [(50/3)² - (25/3)²] = 750 × [(2500 - 625)/9] = 750 × (1875/9) = 250 × 625 = 156250 J.",
+      "hi": "• <b>अवधारणा:</b> कार्य-ऊर्जा प्रमेय (Work-Energy Theorem) के अनुसार, किसी वस्तु पर किया गया कुल कार्य उसकी गतिज ऊर्जा में परिवर्तन के बराबर होता है: W = ΔK = ½·m·(v² - u²)।<br>• वेग को किमी/घंटा से मी/सेकंड में बदलने के लिए 5/18 से गुणा करते हैं:<br>u = 30 × (5/18) = 25/3 मी/से<br>v = 60 × (5/18) = 50/3 मी/से।<br>• कार्य की गणना: W = ½ × 1500 × [(50/3)² - (25/3)²] = 750 × [1875/9] = 250 × 625 = 156250 जूल।"
+    },
+    "whyWrong": {
+      "en": "• <b>156650 J:</b> Common calculation or rounding error during fractional simplification.<br>• <b>800 J:</b> Arbitrary small value resulting from neglecting unit conversion or mass.<br>• <b>More than one of the above / None of the above:</b> Incorrect because 156250 J is the unique and exact mathematical solution.",
+      "hi": "• <b>156650 J:</b> भिन्न के सरलीकरण में गणना या सन्निकटन की अशुद्धि से आने वाला मान।<br>• <b>800 J:</b> मात्रक परिवर्तन न करने या द्रव्यमान को नजरअंदाज करने पर आने वाला मान।<br>• <b>उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं:</b> गलत क्योंकि 156250 J एकमात्र और सटीक उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Never directly substitute velocities in km/h into W = ½·m·(v² - u²)! Kinetic energy formulas require SI base units (kg and m/s). Always multiply by 5/18 first.<br>• <b>⚡ Confusion Killer:</b> Doubling the velocity (30 to 60 km/h) does not double the kinetic energy; it quadruples it (K ∝ v²), hence work required is 3 times the initial kinetic energy.<br>• <b>🎯 Next Exam Twist:</b> If a moving body of mass 'm' and velocity 'v' is stopped by applying a constant braking force 'F', the stopping distance 's' is proportional to the square of velocity (s = v² / 2a), meaning doubling speed quadruples the stopping distance.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> सूत्र में कभी भी वेग को सीधे किमी/घंटा में न रखें! गतिज ऊर्जा के लिए SI मात्रक (किग्रा और मी/सेकंड) आवश्यक है, अतः पहले 5/18 से गुणा करना अनिवार्य है।<br>• <b>⚡ कन्फ़्यूज़न किलर:</b> वेग दोगुना करने (30 से 60 किमी/घंटा) पर गतिज ऊर्जा दोगुनी नहीं बल्कि 4 गुना हो जाती है (K ∝ v²), इसलिए आवश्यक कार्य प्रारंभिक गतिज ऊर्जा का 3 गुना होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि 'm' द्रव्यमान और 'v' वेग से गतिशील किसी वाहन पर नियत मंदन बल लगाया जाए, तो रुकने की दूरी (Stopping distance) वेग के वर्ग के समानुपाती (s ∝ v²) होती है, यानी गति दोगुनी होने पर रुकने की दूरी 4 गुना हो जाएगी।"
+    },
+    "didYouKnow": {
+      "en": "The Work-Energy Theorem directly derives from Newton's Second Law of Motion (F = m·a) combined with the third kinematic equation (v² - u² = 2as), showing that energy conservation is an inherent property of Newtonian mechanics.",
+      "hi": "कार्य-ऊर्जा प्रमेय न्यूटन के गति के दूसरे नियम (F = m·a) और गति के तीसरे समीकरण (v² - u² = 2as) के समन्वय से सीधे प्राप्त होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p3_3_1",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "A truck starts from rest and rolls down a hill with a constant acceleration. It travels a distance of 400 m in 20 seconds. If its mass is 7 tonnes, find the force acting on it:",
+      "hi": "एक ट्रक विराम अवस्था से किसी पहाड़ी से नीचे की ओर नियत त्वरण से लुढ़कना शुरू करता है। यह 20 सेकेण्ड में 400 मीटर की दूरी तय करता है। यदि ट्रक का द्रव्यमान 7 टन है तो इस पर लगने वाला बल होगा :"
+    },
+    "options": {
+      "en": [
+        "11000 N",
+        "12000 N",
+        "13000 N",
+        "14000 N"
+      ],
+      "hi": [
+        "11000 न्यूटन",
+        "12000 न्यूटन",
+        "13000 न्यूटन",
+        "14000 न्यूटन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Using the second equation of motion for constant acceleration: s = ut + ½·a·t².<br>• Since it starts from rest, u = 0. Given distance s = 400 m and time t = 20 s:<br>400 = 0 + ½ · a · (20)² = 200·a ⇒ a = 400 / 200 = 2 m/s².<br>• Now, by Newton's Second Law of Motion: F = m · a.<br>• Mass m = 7 tonnes = 7 × 1000 kg = 7000 kg.<br>• F = 7000 kg × 2 m/s² = 14000 N.",
+      "hi": "• <b>अवधारणा:</b> नियत त्वरण के लिए गति का दूसरा समीकरण है: s = ut + ½·a·t²।<br>• चूँकि ट्रक विरामावस्था से चलता है, u = 0। दिया है: दूरी s = 400 मी तथा समय t = 20 से:<br>400 = 0 + ½ · a · (20)² = 200·a ⇒ a = 400 / 200 = 2 मी/से²।<br>• न्यूटन के द्वितीय गति नियम से: बल F = m · a।<br>• द्रव्यमान m = 7 टन = 7000 किग्रा।<br>• F = 7000 × 2 = 14000 न्यूटन।"
+    },
+    "whyWrong": {
+      "en": "• <b>11000 N:</b> Incorrect calculation.<br>• <b>12000 N:</b> Would correspond to a mass of 6 tonnes at 2 m/s² acceleration.<br>• <b>13000 N:</b> Numerical error; does not match the product of 7000 kg and 2 m/s².",
+      "hi": "• <b>11000 न्यूटन:</b> गलत गणना।<br>• <b>12000 न्यूटन:</b> यह 6 टन के द्रव्यमान पर 2 मी/से² त्वरण से प्राप्त होने वाला बल है।<br>• <b>13000 न्यूटन:</b> अंकगणितीय अशुद्धि; 7000 किग्रा और 2 मी/से² का गुणनफल 14000 न्यूटन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 1 metric tonne = 1000 kg (SI unit). Always convert tonnes into kg before computing force in Newtons (1 N = 1 kg·m/s²).<br>• <b>⚠️ Exam Trap:</b> Do not confuse 'tonne' with quintal (1 quintal = 100 kg, whereas 1 metric tonne = 1000 kg). A factor-of-10 error leads to incorrect options.<br>• <b>🎯 Next Exam Twist:</b> If asked for the truck's final velocity after 20 seconds: v = u + at = 0 + (2 × 20) = 40 m/s.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 1 मीट्रिक टन = 1000 किग्रा (SI मात्रक)। न्यूटन (N = kg·m/s²) में बल प्राप्त करने के लिए द्रव्यमान को सदैव किलोग्राम में बदलें।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 'टन' को 'क्विंटल' समझने की भूल न करें (1 क्विंटल = 100 किग्रा, जबकि 1 टन = 1000 किग्रा)। 10 के गुणक की त्रुटि से उत्तर गलत हो जाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि 20 सेकंड बाद ट्रक का अंतिम वेग पूछा जाए: v = u + at = 0 + (2 × 20) = 40 मी/सेकंड।"
+    },
+    "didYouKnow": {
+      "en": "Isaac Newton's 'Philosophiae Naturalis Principia Mathematica' (1687) formulated the fundamental laws of motion. The dyne is the CGS unit of force, where 1 Newton = 10⁵ dynes.",
+      "hi": "सर आइजैक न्यूटन ने 1687 में अपनी पुस्तक 'प्रिंसिपिया' में गति के नियमों को प्रतिपादित किया था। CGS पद्धति में बल का मात्रक डाइन (dyne) होता है तथा 1 न्यूटन = 10⁵ डाइन।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p3_4_2",
+    "subject": "Science",
+    "topic": "Mechanics & Laws of Motion",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "If the spinning speed (rotation) of the Earth increases, then the weight of a body at the equator will:",
+      "hi": "यदि धरती की घूमने की गति (घूर्णन) बढ़ा दी जाए‚ तो भूमध्य रेखा पर पिंड का वजन-"
+    },
+    "options": {
+      "en": [
+        "Increase",
+        "Decrease",
+        "Remain unchanged",
+        "Become double",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बढ़ जाएगा",
+        "घट जाएगा",
+        "कोई परिवर्तन नहीं होगा",
+        "दो गुना हो जाएगा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The effective acceleration due to gravity at any latitude λ on a rotating Earth is given by: g' = g - ω²·R·cos²λ, where ω is the angular velocity of rotation and R is Earth's radius.<br>• At the equator, latitude λ = 0°, so cos 0° = 1, giving g' = g - ω²·R.<br>• A rotating body experiences an outward centrifugal acceleration (ω²·R) opposite to gravity. If rotation speed ω increases, the subtracting term ω²·R increases, causing effective gravity g' and therefore weight (W = m·g') to <b>decrease</b>.",
+      "hi": "• <b>अवधारणा:</b> घूर्णन करती पृथ्वी के अक्षांश λ पर प्रभावी गुरुत्वीय त्वरण सूत्र g' = g - ω²·R·cos²λ द्वारा दिया जाता है, जहाँ ω घूर्णन का कोणीय वेग है और R पृथ्वी की त्रिज्या है।<br>• भूमध्य रेखा (Equator) पर अक्षांश λ = 0° होता है (cos 0° = 1), जिससे g' = g - ω²·R प्राप्त होता है।<br>• घूर्णन के कारण बाहर की ओर लगने वाला अपकेंद्रीय बल (Centrifugal force) गुरुत्वाकर्षण बल के विरुद्ध कार्य करता है। अतः ω बढ़ने से g' का मान कम होगा, जिससे पिंड का भार (W = m·g') <b>घट जाएगा</b>।"
+    },
+    "whyWrong": {
+      "en": "• <b>Increase:</b> Weight increases only if the Earth's rotational speed slows down or stops completely.<br>• <b>Remain unchanged:</b> This would only be true at the <b>Poles</b> (λ = 90°, cos 90° = 0), where rotation has zero effect on weight.<br>• <b>Become double:</b> Scientifically impossible; increased centrifugal acceleration opposes gravity, reducing net downward force.",
+      "hi": "• <b>बढ़ जाएगा:</b> भार केवल तब बढ़ेगा जब पृथ्वी की घूर्णन गति धीमी हो जाए या पूरी तरह रुक जाए।<br>• <b>कोई परिवर्तन नहीं होगा:</b> यह केवल <b>ध्रुवों (Poles)</b> पर सत्य होता है (λ = 90°, cos 90° = 0), जहाँ घूर्णन का भार पर कोई प्रभाव नहीं पड़ता।<br>• <b>दो गुना हो जाएगा:</b> पूर्णतः गलत; अपकेंद्रीय बल गुरुत्व के विपरीत कार्य करता है, अतः भार घटता है न कि बढ़ता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> At the <b>Equator</b>, the effect of rotation is maximum (g' = g - ω²·R), so if ω increases, weight decreases. At the <b>Poles</b>, the effect of rotation is zero (g' = g), so rotation has no effect on weight.<br>• <b>⚠️ Exam Trap:</b> Mass vs. Weight distinction: Earth's rotation alters <i>weight</i> (effective gravity), but the <i>mass</i> (quantity of matter) of the body remains strictly unchanged everywhere.<br>• <b>🎯 Next Exam Twist:</b> If the Earth spins <b>17 times faster</b> than its present speed, the effective gravity at the equator will become ZERO, and bodies at the equator will experience weightlessness!",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> <b>भूमध्य रेखा (Equator) पर:</b> घूर्णन का प्रभाव अधिकतम होता है (g' = g - ω²·R), अतः ω बढ़ने पर भार घटता है। <b>ध्रुवों (Poles) पर:</b> घूर्णन का प्रभाव शून्य होता है (g' = g), अतः घूर्णन गति बदलने पर ध्रुवों पर भार अपरिवर्तित रहता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> द्रव्यमान और भार में अंतर: पृथ्वी के घूर्णन से केवल <i>भार</i> (प्रभावी गुरुत्वीय बल) बदलता है, वस्तु का <i>द्रव्यमान</i> (पदार्थ की मात्रा) सर्वत्र अपरिवर्तित रहता है।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि पृथ्वी अपनी वर्तमान चाल से <b>17 गुना तेजी</b> से घूमने लगे, तो भूमध्य रेखा पर g' का मान शून्य हो जाएगा और वहाँ भारहीनता की स्थिति उत्पन्न होगी।"
+    },
+    "didYouKnow": {
+      "en": "Even with Earth's current rotation, a person weighs about 0.5% less at the equator than at the poles due to two combined factors: Earth's equatorial bulge (greater distance from center) and centrifugal force from rotation.",
+      "hi": "वर्तमान घूर्णन के कारण भी, भूमध्य रेखा पर किसी व्यक्ति का भार ध्रुवों की तुलना में लगभग 0.5% कम होता है। इसके दो मुख्य कारण हैं: भूमध्यरेखीय उभार (पृथ्वी के केंद्र से अधिक दूरी) तथा घूर्णन जनित अपकेंद्रीय बल।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p4_1_3",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The weight of an object on the surface of the Earth is measured to be 100 N. What will be its weight when measured on the surface of the Moon?",
+      "hi": "एक वस्तु का भार पृथ्वी की सतह पर मापने पर 100 N आता है। इसका भार चंद्रमा की सतह पर मापने पर कितना होगा?"
+    },
+    "options": {
+      "en": [
+        "1.67 N",
+        "100 N",
+        "10 N",
+        "16.7 N",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1.67 N",
+        "100 N",
+        "10 N",
+        "16.7 N",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Weight is the gravitational force acting on an object: W = m · g.<br>• The acceleration due to gravity on the Moon (g_moon) is approximately 1/6th of that on Earth (g_earth).<br>• Therefore, Weight on Moon = (1/6) × Weight on Earth = (1/6) × 100 N ≈ 16.67 N ≈ 16.7 N.",
+      "hi": "• <b>अवधारणा:</b> भार किसी वस्तु पर लगने वाला गुरुत्वाकर्षण बल है: W = m · g।<br>• चंद्रमा पर गुरुत्वीय त्वरण (g_moon) पृथ्वी के गुरुत्वीय त्वरण (g_earth) का लगभग 1/6 गुना होता है।<br>• अतः चंद्रमा पर भार = (1/6) × पृथ्वी पर भार = (1/6) × 100 N ≈ 16.67 N ≈ 16.7 N।"
+    },
+    "whyWrong": {
+      "en": "• <b>1.67 N:</b> This represents roughly 1/60th of the weight, an incorrect calculation error.<br>• <b>100 N:</b> Weight changes with local gravity; only mass (m) remains invariant at 100/9.8 kg, not weight.<br>• <b>10 N:</b> Incorrectly assumes lunar gravity is 1/10th of Earth's gravity instead of 1/6th.<br>• <b>Option (e):</b> Incorrect because 16.7 N is explicitly provided in option (d).",
+      "hi": "• <b>1.67 N:</b> यह भार का लगभग 1/60वां भाग दर्शाता है, जो एक गलत गणना है।<br>• <b>100 N:</b> स्थानीय गुरुत्वाकर्षण के साथ भार बदल जाता है; केवल द्रव्यमान (m) स्थिर रहता है, भार नहीं।<br>• <b>10 N:</b> यह गलत तरीके से मानता है कि चंद्रमा का गुरुत्वाकर्षण पृथ्वी का 1/10 है, जबकि यह 1/6 होता है।<br>• <b>विकल्प (e):</b> गलत क्योंकि 16.7 N विकल्प (d) में स्पष्ट रूप से दिया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mass (m) is constant everywhere across the universe (scalar quantity, in kg), whereas Weight (W = mg) varies directly with local gravitational field strength 'g' (vector quantity, in N).<br>• <b>⚠️ Exam Trap:</b> Look carefully at units: if the question specifies 'kg' (mass), it stays identical on the Moon; if 'N' or 'kg-wt' (weight), divide by 6.<br>• <b>🎯 Next Exam Twist:</b> g_moon = 1.625 m/s², which is approximately 16.6% or 1/6 of g_earth (9.8 m/s²).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> द्रव्यमान (m) ब्रह्मांड में हर जगह स्थिर रहता है (अदिश राशि, kg में), जबकि भार (W = mg) स्थानीय गुरुत्वीय त्वरण 'g' के अनुसार बदलता है (सदिश राशि, N में)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> इकाइयों पर ध्यान दें: यदि प्रश्न में 'kg' (द्रव्यमान) दिया है तो वह चंद्रमा पर समान रहेगा; यदि 'N' या 'kg-wt' (भार) दिया है तो 6 से भाग दें।<br>• <b>🎯 अगला संभावित सवाल:</b> चंद्रमा पर g = 1.625 m/s² होता है, जो पृथ्वी के g (9.8 m/s²) का लगभग 16.6% या 1/6 भाग है।"
+    },
+    "didYouKnow": {
+      "en": "Apollo astronauts appeared to bound and glide across the lunar surface because a 90 kg spacesuit and astronaut rig that weighed ~882 N on Earth weighed only ~147 N on the Moon.",
+      "hi": "अपोलो अंतरिक्ष यात्री चंद्रमा की सतह पर उछलते हुए प्रतीत होते थे क्योंकि 90 किलोग्राम का स्पेससूट और अंतरिक्ष यात्री जिसका वजन पृथ्वी पर ~882 N था, चंद्रमा पर केवल ~147 N ही रह गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p4_2_4",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Prelims",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What will happen to two objects of different masses falling freely near the surface of the Moon?",
+      "hi": "अलग-अलग द्रव्यमान की दो वस्तुएं चंद्रमा की सतह के पास स्वतंत्र रूप से गिरने से क्या होगा?"
+    },
+    "options": {
+      "en": [
+        "Will experience forces of equal magnitude",
+        "Will undergo different accelerations",
+        "Will undergo a change in their inertia",
+        "Will have the same velocity at any instant"
+      ],
+      "hi": [
+        "समान परिमाण के बल का अनुभव होगा",
+        "अलग-अलग त्वरण होगा",
+        "उनके जड़त्व में परिवर्तन होगा",
+        "किसी भी क्षण एक ही वेग होगा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Under free fall, acceleration due to gravity (g = GM/R²) is completely independent of the mass of the falling object.<br>• On the Moon, there is no atmospheric air resistance. Both objects start from rest (u = 0) and experience the exact same acceleration (g_moon).<br>• By kinematics equation v = u + gt = gt, at any identical instant t, both objects possess the exact same velocity regardless of their masses.",
+      "hi": "• <b>अवधारणा:</b> मुक्त पतन के दौरान गुरुत्वीय त्वरण (g = GM/R²) गिरने वाली वस्तु के द्रव्यमान पर निर्भर नहीं करता है।<br>• चंद्रमा पर कोई वायुमंडलीय प्रतिरोध नहीं होता है। दोनों वस्तुएं विराम (u = 0) से चलना शुरू करती हैं और समान त्वरण (g_moon) का अनुभव करती हैं।<br>• गति के समीकरण v = u + gt = gt के अनुसार, किसी भी समान समय t पर, दोनों वस्तुओं का वेग समान होगा चाहे उनका द्रव्यमान कुछ भी हो।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Gravitational force is F = mg; because masses are different, the heavier body experiences a larger gravitational force.<br>• <b>Option (b):</b> Gravitational acceleration g = GM/R² is identical for both bodies; it does not differ.<br>• <b>Option (c):</b> Inertia depends strictly on intrinsic mass; free fall does not change an object's inertia.",
+      "hi": "• <b>विकल्प (a):</b> गुरुत्वाकर्षण बल F = mg होता है; चूंकि द्रव्यमान अलग-अलग हैं, इसलिए भारी वस्तु अधिक बल का अनुभव करेगी।<br>• <b>विकल्प (b):</b> गुरुत्वीय त्वरण g = GM/R² दोनों पिंडों के लिए समान होता है; यह अलग नहीं होता।<br>• <b>विकल्प (c):</b> जड़त्व सीधे द्रव्यमान पर निर्भर करता है; मुक्त पतन से किसी वस्तु का जड़त्व नहीं बदलता।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Gravitational Force depends on mass (F ∝ m), but Gravitational Acceleration is independent of mass (a = F/m = g). Hence velocity (v = gt) at any instant is identical for all masses.<br>• <b>⚠️ Exam Trap:</b> Do not confuse gravitational force with gravitational acceleration; force is unequal (F₁ ≠ F₂), but acceleration and instantaneous velocity are identical (a₁ = a₂, v₁ = v₂).<br>• <b>🎯 Next Exam Twist:</b> In Apollo 15 (1971), astronaut David Scott simultaneously dropped a 1.32 kg hammer and a 0.03 kg falcon feather on the Moon, and both struck the surface at the exact same instant.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> गुरुत्वाकर्षण बल द्रव्यमान पर निर्भर करता है (F ∝ m), लेकिन गुरुत्वीय त्वरण द्रव्यमान से स्वतंत्र होता है (a = F/m = g)। इसलिए किसी भी क्षण वेग (v = gt) सभी पिंडों के लिए समान होता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> गुरुत्वाकर्षण बल और गुरुत्वीय त्वरण में भ्रमित न हों; बल असमान होता है (F₁ ≠ F₂), लेकिन त्वरण और तात्कालिक वेग समान होते हैं (a₁ = a₂, v₁ = v₂)।<br>• <b>🎯 अगला संभावित सवाल:</b> अपोलो 15 (1971) में, अंतरिक्ष यात्री डेविड स्कॉट ने चंद्रमा पर एक 1.32 किग्रा के हथौड़े और 0.03 किग्रा के बाज के पंख को एक साथ गिराया और दोनों एक ही पल में सतह से टकराए।"
+    },
+    "didYouKnow": {
+      "en": "Galileo Galilei first proposed that all bodies accelerate at the same rate in a vacuum, contradicting Aristotle's 2000-year-old belief that heavier objects fall faster proportionally to their weight.",
+      "hi": "गैलीलियो गैलीली ने पहली बार यह प्रस्तावित किया था कि निर्वात में सभी पिंड समान दर से त्वरित होते हैं, जिससे अरस्तू की 2000 साल पुरानी यह मान्यता खंडित हो गई कि भारी वस्तुएं अपने भार के अनुपात में तेजी से गिरती हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p4_3_5",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Prelims",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "You are standing in an elevator. The force exerted by your weight on the floor of the elevator will be zero-",
+      "hi": "आप एक लिफ्ट में खड़े हैं। लिफ्ट के फर्श पर आपके भार द्वारा लग रहा बल-"
+    },
+    "options": {
+      "en": [
+        "When the elevator moves upward with an acceleration of 9.8 m/s²",
+        "When the elevator moves downward with an acceleration of 9.8 m/s²",
+        "When the elevator moves in any direction with an acceleration of 9.8 m/s²",
+        "Will not be affected by changes in the elevator's acceleration"
+      ],
+      "hi": [
+        "लिफ्ट के 9.8 m/s² के त्वरण से ऊपर जाते समय शून्य होगा।",
+        "लिफ्ट के 9.8 m/s² के त्वरण से नीचे आते समय शून्य होगा।",
+        "लिफ्ट के 9.8 m/s² के त्वरण से किसी भी दिशा में जाते समय शून्य होगा।",
+        "लिफ्ट के त्वरण की दर बदलने से प्रभावित नहीं होगा।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Apparent weight in an elevator is the normal contact reaction force R exerted by the floor: R = m(g - a) when accelerating downward.<br>• When the elevator accelerates downward with a = g = 9.8 m/s² (free fall), R = m(g - g) = 0.<br>• Hence, the normal force and the force exerted by the person on the floor becomes zero (condition of weightlessness).",
+      "hi": "• <b>अवधारणा:</b> लिफ्ट में आभासी भार फर्श द्वारा लगाया गया सामान्य प्रतिक्रिया बल R होता है: नीचे की ओर त्वरित होने पर R = m(g - a)।<br>• जब लिफ्ट त्वरण a = g = 9.8 m/s² (मुक्त पतन) से नीचे आती है, तो R = m(g - g) = 0 हो जाता है।<br>• इसलिए, फर्श पर व्यक्ति द्वारा लगाया गया बल शून्य हो जाता है (भारहीनता की स्थिति)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Accelerating upward increases apparent weight: R = m(g + a) = m(9.8 + 9.8) = 2mg (double normal weight).<br>• <b>Option (c):</b> It is only zero when accelerating downwards with 'g', not in 'any direction'.<br>• <b>Option (d):</b> Apparent weight depends directly on the acceleration 'a' of the frame of reference.",
+      "hi": "• <b>विकल्प (a):</b> ऊपर की ओर त्वरित होने पर आभासी भार बढ़ जाता है: R = m(g + a) = m(9.8 + 9.8) = 2mg (वास्तविक भार का दोगुना)।<br>• <b>विकल्प (c):</b> यह केवल तभी शून्य होता है जब नीचे की ओर 'g' त्वरण हो, 'किसी भी दिशा में' नहीं।<br>• <b>विकल्प (d):</b> आभासी भार सीधे तौर पर फ्रेम के त्वरण 'a' पर निर्भर करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Elevator moving at constant velocity (a = 0) → R = mg (normal weight). Elevator accelerating upward (+a) → R = m(g + a) (feels heavier). Elevator accelerating downward (-a) → R = m(g - a) (feels lighter). Free fall (a = g) → R = 0 (weightlessness).<br>• <b>⚠️ Exam Trap:</b> An elevator moving downward at uniform speed (a = 0) exerts full normal force mg; weightlessness occurs only during acceleration downward at a = g, never during uniform velocity motion.<br>• <b>🎯 Next Exam Twist:</b> If downward acceleration exceeds g (a > g), R becomes negative and the person rises to hit the ceiling of the lift.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एकसमान वेग (a = 0) से चलने पर → R = mg (सामान्य भार)। ऊपर की ओर त्वरित (+a) → R = m(g + a) (भार अधिक महसूस होगा)। नीचे की ओर त्वरित (-a) → R = m(g - a) (भार कम महसूस होगा)। मुक्त पतन (a = g) → R = 0 (भारहीनता)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> एकसमान चाल (a = 0) से नीचे जा रही लिफ्ट में फर्श पर पूरा भार mg लगता है; भारहीनता केवल तभी होती है जब नीचे की ओर त्वरण a = g हो, एकसमान वेग पर नहीं।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि नीचे की ओर त्वरण गुरुत्वीय त्वरण से अधिक हो जाए (a > g), तो R ऋणात्मक हो जाएगा और व्यक्ति फर्श से उठकर लिफ्ट की छत से जा टकराएगा।"
+    },
+    "didYouKnow": {
+      "en": "Albert Einstein called the realization that a person in free fall does not feel their own weight 'the happiest thought of my life', which formed the foundational Principle of Equivalence for General Relativity.",
+      "hi": "अल्बर्ट आइंस्टीन ने इस अहसास को 'मेरे जीवन का सबसे सुखद विचार' कहा था कि स्वतंत्र रूप से गिरते हुए व्यक्ति को अपने वजन का अनुभव नहीं होता, जिसने सामान्य सापेक्षता (General Relativity) के समतुल्यता सिद्धांत की नींव रखी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p4_4_6",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Prelims",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The acceleration due to gravity on the surface of the Earth is approximately-",
+      "hi": "पृथ्वी की सतह पर गुरुत्वाकर्षण के कारण त्वरण लगभग है-"
+    },
+    "options": {
+      "en": [
+        "6.4 m/s²",
+        "10 m/s²",
+        "9.8 m/s²",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "6.4 m/s²",
+        "10 m/s²",
+        "9.8 m/s²",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Acceleration due to gravity (g) is given by the formula g = GM/R², where G = 6.674 × 10⁻¹¹ N·m²/kg², M is the Earth's mass (5.97 × 10²⁴ kg), and R is Earth's mean radius (6.371 × 10⁶ m).<br>• Calculating these values yields the standard gravitational acceleration at Earth's surface as approximately 9.8 m/s² (precisely 9.80665 m/s²).",
+      "hi": "• <b>अवधारणा:</b> गुरुत्वीय त्वरण (g) का सूत्र g = GM/R² होता है, जहाँ G = 6.674 × 10⁻¹¹ N·m²/kg², M पृथ्वी का द्रव्यमान (5.97 × 10²⁴ kg) और R पृथ्वी की औसत त्रिज्या (6.371 × 10⁶ m) है।<br>• इन मानों की गणना करने पर पृथ्वी की सतह पर मानक गुरुत्वीय त्वरण लगभग 9.8 m/s² (सटीक रूप से 9.80665 m/s²) प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>6.4 m/s²:</b> 6.4 × 10⁶ m is roughly the radius of the Earth (R_e ≈ 6400 km), not the value of g.<br>• <b>10 m/s²:</b> While frequently used as a round approximation in numerical problem solving, 9.8 m/s² is the standard precise physical constant.<br>• <b>Options (d) & (e):</b> Incorrect since option (c) is uniquely correct.",
+      "hi": "• <b>6.4 m/s²:</b> 6.4 × 10⁶ m पृथ्वी की अनुमानित त्रिज्या (R_e ≈ 6400 किमी) है, g का मान नहीं।<br>• <b>10 m/s²:</b> हालांकि संख्यात्मक प्रश्नों में इसे एक सन्निकट मान के रूप में उपयोग किया जाता है, लेकिन मानक भौतिक स्थिरांक 9.8 m/s² है।<br>• <b>विकल्प (d) और (e):</b> गलत क्योंकि विकल्प (c) स्पष्ट रूप से सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> g is maximum at the Poles (~9.83 m/s²) and minimum at the Equator (~9.78 m/s²) due to Earth's oblate spheroid shape (R_pole < R_equator) and centrifugal force from Earth's rotation.<br>• <b>⚠️ Exam Trap:</b> 'G' (Universal Gravitational Constant) is a scalar constant everywhere (6.67 × 10⁻¹¹ N·m²/kg²), while 'g' (acceleration due to gravity) is a vector that varies with altitude, depth, and latitude.<br>• <b>🎯 Next Exam Twist:</b> At the center of the Earth, g = 0.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पृथ्वी के चपटे अंडाकार आकार (R_pole < R_equator) और घूर्णन के अपकेंद्रीय बल के कारण 'g' का मान ध्रुवों पर अधिकतम (~9.83 m/s²) और भूमध्य रेखा पर न्यूनतम (~9.78 m/s²) होता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 'G' (सार्वत्रिक गुरुत्वाकर्षण नियतांक) हर जगह स्थिर रहता है (6.67 × 10⁻¹¹ N·m²/kg²), जबकि 'g' (गुरुत्वीय त्वरण) ऊंचाई, गहराई और अक्षांश के साथ बदलता रहता है।<br>• <b>🎯 अगला संभावित सवाल:</b> पृथ्वी के केंद्र पर g का मान शून्य (0) होता है।"
+    },
+    "didYouKnow": {
+      "en": "The value of g was first accurately measured by Henry Cavendish in 1798 using a torsion balance experiment, which famously 'weighed the Earth' by determining G.",
+      "hi": "g का सटीक मान पहली बार 1798 में हेनरी कैवेंडिश द्वारा एक मरोड़ तुला (torsion balance) प्रयोग का उपयोग करके मापा गया था, जिससे सार्वत्रिक नियतांक G का निर्धारण करके 'पृथ्वी का भार' मापा गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p4_5_7",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "If a feather, a rubber ball, and a wooden ball are falling freely simultaneously from the same height in a vacuum, then-",
+      "hi": "यदि एक पंख, एक रबर की गेंद और एक लकड़ी की गेंद निर्वात में एक-समान ऊंचाई से स्वतंत्रतापूर्वक एक-साथ गिर रहे हैं, तो-"
+    },
+    "options": {
+      "en": [
+        "The feather will reach the ground first",
+        "The rubber ball will reach the ground first",
+        "The wooden ball will reach the ground first",
+        "All three will reach the ground together",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पंख सबसे पहले जमीन पर पहुंच जाएगा",
+        "रबर की गेंद सबसे पहले जमीन पर पहुंच जाएगी",
+        "लकड़ी की गेंद सबसे पहले जमीन पर पहुंच जाएगी",
+        "तीनों एक-साथ जमीन पर पहुंचेंगे",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In a vacuum, there is zero air resistance (drag force = 0).<br>• Acceleration due to gravity (g) is identical for all objects regardless of mass, density, shape, or size.<br>• From kinematic equations: h = (1/2)gt² → t = √(2h/g). Since h and g are identical for all three objects, the time of fall t is exactly the same, so all three hit the ground simultaneously.",
+      "hi": "• <b>अवधारणा:</b> निर्वात में वायु प्रतिरोध शून्य होता है (कर्षण बल = 0)।<br>• गुरुत्वीय त्वरण (g) वस्तु के द्रव्यमान, घनत्व, आकार या बनावट पर निर्भर नहीं करता है और सभी के लिए एक समान होता है।<br>• गति के समीकरण से: h = (1/2)gt² → t = √(2h/g)। चूंकि तीनों वस्तुओं के लिए h और g समान हैं, इसलिए गिरने का समय t बिल्कुल समान होगा, अतः तीनों एक साथ जमीन पर पहुंचेंगे।"
+    },
+    "whyWrong": {
+      "en": "• <b>Options (a), (b), & (c):</b> In presence of air, buoyant force and drag retard lighter/broader objects (feather falls slowest). But in a vacuum, buoyant force and drag are zero, so no single object lands before the others.<br>• <b>Option (e):</b> Incorrect because option (d) is definitely true.",
+      "hi": "• <b>विकल्प (a), (b) और (c):</b> वायु की उपस्थिति में उत्प्लावन और कर्षण बल हल्की व चौड़ी वस्तुओं को धीमा कर देते हैं (पंख सबसे धीरे गिरता है)। लेकिन निर्वात में ये दोनों बल शून्य होते हैं, इसलिए कोई भी वस्तु पहले या बाद में नहीं गिरती।<br>• <b>विकल्प (e):</b> गलत क्योंकि विकल्प (d) पूरी तरह से सही है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> In air: Heaviest/densest object with least aerodynamic drag falls fastest. In a vacuum: All objects fall at the EXACT same rate regardless of mass or shape.<br>• <b>⚠️ Exam Trap:</b> Always check if the question mentions 'in a vacuum' (निर्वात) or 'in air' (हवा में). If in air, the heavier/denser ball reaches first due to air drag.<br>• <b>🎯 Next Exam Twist:</b> If falling in a viscous fluid or air, terminal velocity v_t ∝ r²(ρ - σ)/η, where density and radius directly govern the falling velocity.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वायु में: सबसे कम वायु प्रतिरोध और अधिक घनत्व वाली वस्तु सबसे पहले गिरेगी। निर्वात में: द्रव्यमान या आकार की परवाह किए बिना सभी वस्तुएं बिल्कुल समान दर से गिरेंगी।<br>• <b>⚠️ परीक्षा ट्रैप:</b> हमेशा प्रश्न में ध्यान से देखें कि 'निर्वात' (vacuum) लिखा है या 'हवा' (air)। यदि हवा में गिराया जाए, तो कम वायु-प्रतिरोध के कारण भारी गेंद पहले पहुंचेगी।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि किसी श्यान द्रव या वायु में गिराया जाए, तो सीमांत वेग v_t ∝ r²(ρ - σ)/η होता है, जहाँ घनत्व और त्रिज्या गिरने के वेग को तय करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "NASA demonstrated this principle inside the world's largest vacuum chamber at the Space Power Facility in Ohio by dropping a bowling ball and feathers from a height of 10 meters; they landed simultaneously to within a fraction of a millisecond.",
+      "hi": "नासा ने ओहियो स्थित दुनिया के सबसे बड़े वैक्यूम चैंबर में 10 मीटर की ऊंचाई से एक बॉलिंग बॉल और पंखों को गिराकर यह प्रदर्शित किया था; दोनों मिलीसेकंड के अंश के भीतर एक साथ जमीन पर गिरे।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p4_6_8",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "There is no atmosphere on the surface of the Moon because-",
+      "hi": "चंद्रमा की सतह पर कोई वातावरण नहीं है, क्योंकि -"
+    },
+    "options": {
+      "en": [
+        "It is closer to the Earth.",
+        "The escape velocity of gas molecules is less than their root-mean-square velocity.",
+        "It revolves around the Earth.",
+        "It receives light from the Sun."
+      ],
+      "hi": [
+        "वह पृथ्वी के नजदीक है।",
+        "गैस अणुओं का पलायन वेग उनके वर्ग-माध्य-मूल वेग से कम होता है।",
+        "वह पृथ्वी के चारों ओर भ्रमण करता है।",
+        "वह सूर्य से प्रकाश प्राप्त करता है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A celestial body retains an atmosphere only if its escape velocity (v_esc = √(2GM/R)) exceeds the root-mean-square (RMS) thermal velocity (v_rms = √(3kT/m)) of gas molecules.<br>• Because of the Moon's low mass and small gravitational field, its escape velocity is only ~2.38 km/s.<br>• The RMS thermal velocities of common atmospheric gases (H₂, N₂, O₂) exceed this escape velocity at lunar temperatures, causing them to permanently escape into outer space.",
+      "hi": "• <b>अवधारणा:</b> कोई खगोलीय पिंड वायुमंडल तभी बनाए रख सकता है जब उसका पलायन वेग (v_esc = √(2GM/R)) गैस अणुओं के वर्ग-माध्य-मूल (RMS) तापीय वेग (v_rms = √(3kT/m)) से अधिक हो।<br>• चंद्रमा के कम द्रव्यमान और कम गुरुत्वाकर्षण के कारण, इसका पलायन वेग केवल ~2.38 किमी/सेकंड है।<br>• सामान्य वायुमंडलीय गैसों (H₂, N₂, O₂) का RMS वेग चंद्रमा के दिन के तापमान पर इस पलायन वेग से अधिक हो जाता है, जिससे वे हमेशा के लिए अंतरिक्ष में पलायन कर जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Being close to Earth does not strip an atmosphere (e.g., Titan retains a dense atmosphere near massive Saturn).<br>• <b>Option (c):</b> Revolving around Earth is purely an orbital mechanic feature that has no direct bearing on retaining atmospheric gas molecules.<br>• <b>Option (d):</b> Receiving sunlight causes thermal heating, but the fundamental physical criterion for atmospheric loss is v_esc < v_rms.",
+      "hi": "• <b>विकल्प (a):</b> पृथ्वी के करीब होना वायुमंडल छिनने का कारण नहीं है (जैसे, टाइटन विशाल शनि ग्रह के पास रहकर भी घना वायुमंडल रखता है)।<br>• <b>विकल्प (c):</b> पृथ्वी की परिक्रमा करना केवल एक कक्षीय गति है, इसका वायुमंडल को बांधकर रखने से कोई संबंध नहीं है।<br>• <b>विकल्प (d):</b> सूर्य का प्रकाश तापीय ऊर्जा देता है, लेकिन वायुमंडल खोने का मूल भौतिक कारण v_esc < v_rms होना है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Earth retains an atmosphere because Earth's escape velocity (~11.2 km/s) >> gas RMS velocity (~0.5 - 2 km/s). Moon loses atmosphere because Moon's escape velocity (~2.4 km/s) < gas RMS velocity.<br>• <b>⚠️ Exam Trap:</b> Gravity DOES exist on the Moon (g = 1.62 m/s²); do not choose answers claiming zero gravity. The exact scientific reason is v_esc < v_rms.<br>• <b>🎯 Next Exam Twist:</b> Escape velocity ratio between Earth and Moon: v_e(Earth) / v_e(Moon) ≈ 11.2 / 2.38 ≈ 4.7.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पृथ्वी वायुमंडल को रोके रखती है क्योंकि पृथ्वी का पलायन वेग (~11.2 किमी/से) >> गैसों का RMS वेग (~0.5 - 2 किमी/से)। चंद्रमा पर वायुमंडल नहीं है क्योंकि चंद्रमा का पलायन वेग (~2.4 किमी/से) < गैसों का RMS वेग।<br>• <b>⚠️ परीक्षा ट्रैप:</b> चंद्रमा पर गुरुत्वाकर्षण मौजूद है (g = 1.62 m/s²); शून्य गुरुत्वाकर्षण वाले विकल्पों को न चुनें। सटीक वैज्ञानिक कारण v_esc < v_rms होना है।<br>• <b>🎯 अगला संभावित सवाल:</b> पृथ्वी और चंद्रमा के पलायन वेग का अनुपात: v_e(पृथ्वी) / v_e(चंद्रमा) ≈ 11.2 / 2.38 ≈ 4.7 होता है।"
+    },
+    "didYouKnow": {
+      "en": "Due to the lack of an atmosphere to scatter sunlight, the lunar sky appears completely pitch black even during broad daylight, and footprints left by Apollo astronauts will remain undisturbed for millions of years.",
+      "hi": "सूर्य के प्रकाश को प्रकीर्णित करने के लिए वायुमंडल न होने के कारण, चंद्रमा का आकाश दिन के उजाले में भी पूरी तरह से काला दिखाई देता है, और अपोलो अंतरिक्ष यात्रियों के पैरों के निशान लाखों वर्षों तक बने रहेंगे।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p4_7_9",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Prelims",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "When a stone is brought from the surface of the Moon to the Earth, then-",
+      "hi": "जब एक पत्थर को चांद की सतह से पृथ्वी पर लाया जाता है, तो-"
+    },
+    "options": {
+      "en": [
+        "Its mass will change",
+        "Its weight will change, but mass will remain unchanged",
+        "Both weight and mass will change",
+        "Neither mass nor weight will change"
+      ],
+      "hi": [
+        "इसका द्रव्यमान बदल जाएगा",
+        "इसका भार बदल जाएगा, परंतु द्रव्यमान नहीं",
+        "भार और द्रव्यमान दोनों बदल जाएंगे",
+        "न द्रव्यमान और न ही भार बदलेगा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mass (m) is the amount of matter in a body, which is an intrinsic, invariant scalar property that never changes from place to place.<br>• Weight (W = mg) is a force that depends directly on the local acceleration due to gravity (g).<br>• Since g on Earth is 6 times greater than on the Moon (g_earth ≈ 6 × g_moon), the weight of the stone increases by a factor of 6 on Earth, while its mass remains strictly constant.",
+      "hi": "• <b>अवधारणा:</b> द्रव्यमान (m) किसी पिंड में उपस्थित पदार्थ की मात्रा है, जो एक अंतर्निहित, स्थिर अदिश राशि है जो स्थान बदलने पर कभी नहीं बदलती।<br>• भार (W = mg) एक बल है जो सीधे स्थानीय गुरुत्वीय त्वरण (g) पर निर्भर करता है।<br>• चूंकि पृथ्वी पर g चंद्रमा की तुलना में 6 गुना अधिक है (g_earth ≈ 6 × g_moon), इसलिए पृथ्वी पर पत्थर का भार 6 गुना बढ़ जाएगा, जबकि इसका द्रव्यमान बिल्कुल अपरिवर्तित रहेगा।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Mass cannot change because the total number of atoms/matter remains identical.<br>• <b>Option (c):</b> Only weight changes; mass does not change.<br>• <b>Option (d):</b> Weight definitely changes because g_earth is ~9.8 m/s² whereas g_moon is ~1.62 m/s².",
+      "hi": "• <b>विकल्प (a):</b> द्रव्यमान नहीं बदल सकता क्योंकि पदार्थ/परमाणुओं की कुल मात्रा वही रहती है।<br>• <b>विकल्प (c):</b> केवल भार बदलता है; द्रव्यमान नहीं बदलता।<br>• <b>विकल्प (d):</b> भार निश्चित रूप से बदलेगा क्योंकि g_earth ~9.8 m/s² है जबकि g_moon ~1.62 m/s² है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mass = Measured with a beam/pan balance (independent of gravity, unit: kg). Weight = Measured with a spring balance (dependent on gravity, unit: Newton or kgf).<br>• <b>⚠️ Exam Trap:</b> If asked what happens to the reading on a 'beam balance' brought to the Moon: it gives the SAME reading because gravity acts equally on both pans!<br>• <b>🎯 Next Exam Twist:</b> On a spring balance calibrated on Earth, an object weighing 60 N on Earth reads only 10 N on the Moon.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> द्रव्यमान = भौतिक तुला (beam balance) द्वारा मापा जाता है (गुरुत्वाकर्षण से स्वतंत्र, मात्रक: kg)। भार = कमानीदार तुला (spring balance) द्वारा मापा जाता है (गुरुत्वाकर्षण पर निर्भर, मात्रक: न्यूटन)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> यदि पूछा जाए कि चंद्रमा पर ले जाने पर 'भौतिक तुला' (beam balance) का पाठ्यांक क्या होगा: तो पाठ्यांक वही रहेगा क्योंकि गुरुत्वाकर्षण दोनों पलड़ों पर समान रूप से कार्य करता है!<br>• <b>🎯 अगला संभावित सवाल:</b> पृथ्वी पर कैलिब्रेट की गई कमानीदार तुला पर, पृथ्वी पर 60 N भार वाली वस्तु का पाठ्यांक चंद्रमा पर केवल 10 N होगा।"
+    },
+    "didYouKnow": {
+      "en": "The Apollo missions brought back a total of 382 kilograms (842 pounds) of lunar rocks and core samples to Earth, all of which weighed 6 times heavier once safely on Earth.",
+      "hi": "अपोलो अभियानों के दौरान चंद्रमा से कुल 382 किलोग्राम (842 पाउंड) चंद्र चट्टानें और मिट्टी के नमूने पृथ्वी पर लाए गए थे, जिनका भार पृथ्वी पर पहुंचते ही 6 गुना बढ़ गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p5_1_10",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Class 9th-10th",
+      "date": "21.07.2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Class 9th-10th",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "If the distance between two objects is doubled, what will happen to the gravitational force between them?",
+      "hi": "यदि दो वस्तुओं के बीच की दूरी दोगुनी कर दी जाए‚ तो उनके बीच गुरुत्वाकर्षण बल का क्या होगा ?"
+    },
+    "options": {
+      "en": [
+        "It becomes half",
+        "It becomes one-fourth",
+        "It becomes four times",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "यह आधा हो जाता है",
+        "यह एक-चौथाई हो जाता है",
+        "यह चौगुना हो जाता है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to Newton's Universal Law of Gravitation, the gravitational force between two point masses is inversely proportional to the square of the distance separating them (F ∝ 1/r²).<br>• <b>Derivation:</b> When the distance is doubled (r' = 2r), the new force becomes F' = G·m₁·m₂ / (2r)² = (1/4)·(G·m₁·m₂ / r²) = F/4. Thus, it becomes one-fourth of its original value.",
+      "hi": "• <b>अवधारणा:</b> न्यूटन के सार्वत्रिक गुरुत्वाकर्षण नियम के अनुसार, दो द्रव्यमानों के बीच लगने वाला गुरुत्वाकर्षण बल उनके बीच की दूरी के वर्ग के व्युत्क्रमानुपाती होता है (F ∝ 1/r²)।<br>• <b>गणना:</b> जब दूरी दोगुनी कर दी जाती है (r' = 2r), तो नया बल F' = G·m₁·m₂ / (2r)² = F/4 हो जाता है। अतः यह बल घटकर एक-चौथाई रह जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) is incorrect: Gravitational force follows an inverse-square law, not a simple inverse law (F ∝ 1/r); hence it does not become half.<br>• Option (c) is incorrect: The force would become four times only if the distance were halved (r' = r/2), not doubled.<br>• Options (d) and (e) are incorrect: Option (b) is the uniquely correct mathematical result.",
+      "hi": "• विकल्प (a) गलत है: गुरुत्वाकर्षण बल व्युत्क्रम वर्ग नियम का पालन करता है, रैखिक व्युत्क्रम का नहीं; इसलिए यह आधा नहीं होगा।<br>• विकल्प (c) गलत है: बल चार गुना तब होता है जब दूरी घटाकर आधी कर दी जाए (r' = r/2), न कि दोगुनी करने पर।<br>• विकल्प (d) और (e) गलत हैं: विकल्प (b) पूर्णतः सही और सटीक उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Distance doubled (2r) → Force becomes 1/4th (F/4). Distance halved (r/2) → Force becomes 4 times (4F).<br>• <b>⚠️ Exam Trap:</b> Do not confuse gravitational force (F ∝ 1/r²) with linear relationship (F ∝ 1/r). Squaring the change in distance is essential.<br>• <b>🎯 Next Exam Twist:</b> If masses of both objects are doubled and distance is also doubled, force remains unchanged: (2×2)/(2²) = 1.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> दूरी दोगुनी (2r) → बल एक-चौथाई (F/4)। दूरी आधी (r/2) → बल चार गुना (4F)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> गुरुत्वाकर्षण बल व्युत्क्रम (1/r) नहीं बल्कि व्युत्क्रम वर्ग (1/r²) के नियम पर निर्भर करता है, अतः वर्ग करना कभी न भूलें।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि दोनों द्रव्यमानों को दोगुना कर दिया जाए और दूरी भी दोगुनी कर दी जाए, तो गुरुत्वाकर्षण बल अपरिवर्तित रहेगा: (2×2)/(2²) = 1।"
+    },
+    "didYouKnow": {
+      "en": "The value of Universal Gravitational Constant (G = 6.674 × 10⁻¹¹ N·m²/kg²) was experimentally determined by Henry Cavendish in 1798 using a torsion balance, over a century after Newton formulated the law.",
+      "hi": "सार्वत्रिक गुरुत्वाकर्षण नियतांक (G = 6.674 × 10⁻¹¹ N·m²/kg²) का मान न्यूटन के नियम प्रतिपादित करने के 100 से अधिक वर्षों बाद 1798 में हेनरी कैवेंडिश द्वारा मरोड़ तुला (torsion balance) की मदद से मापा गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p5_2_1",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Prelims",
+      "date": "30.09.2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "When a soap film on water is seen in daylight, it shows beautiful colours. This phenomenon is due to:",
+      "hi": "जब दिन में पानी पर साबुन की फिल्म दिखाई देती है‚ तो यह सुंदर रंग दिखाती है। इस घटना का कारण है-"
+    },
+    "options": {
+      "en": [
+        "Diffraction of light",
+        "Refraction of light",
+        "Polarisation of light",
+        "Interference of light",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रकाश का विवर्तन",
+        "प्रकाश का अपवर्तन",
+        "प्रकाश का ध्रुवीकरण",
+        "प्रकाश का व्यतिकरण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Interference of light is the redistribution of light energy due to the superposition of two or more coherent light waves.<br>• <b>Mechanism:</b> Light waves reflected from the top surface and bottom surface of the thin soap film superpose. Depending on the film's thickness and angle of incidence, constructive interference occurs for specific wavelengths, producing vibrant colours.",
+      "hi": "• <b>अवधारणा:</b> जब समान आवृत्ति और नियत कलांतर वाली दो प्रकाश तरंगें एक साथ अध्यारोपित होती हैं, तो ऊर्जा के पुनर्वितरण को प्रकाश का व्यतिकरण (Interference) कहते हैं।<br>• <b>कारण:</b> साबुन की पतली झिल्ली (thin film) की ऊपरी और निचली सतहों से परावर्तित प्रकाश तरंगों के बीच व्यतिकरण होता है। विभिन्न मोटाई पर अलग-अलग रंगों के लिए संपोषी व्यतिकरण होने के कारण यह बहुरंगी दिखाई देती है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) is incorrect: Diffraction is the bending of light waves around sharp corners or through narrow slits (e.g., iridescent colors on a Compact Disc).<br>• Option (b) is incorrect: Refraction is the change in direction and speed of light passing from one medium to another (e.g., apparent bending of a pencil in water).<br>• Option (c) is incorrect: Polarisation refers to confining the vibrations of light waves to a single plane (used in Polaroid sunglasses and 3D glasses).",
+      "hi": "• विकल्प (a) गलत है: विवर्तन किसी अवरोधक के किनारों से प्रकाश के मुड़ने की घटना है (जैसे सीडी पर दिखने वाले रंग)।<br>• विकल्प (b) गलत है: अपवर्तन एक माध्यम से दूसरे माध्यम में जाने पर प्रकाश की दिशा और चाल में बदलाव है (जैसे पानी में पेंसिल का मुड़ा दिखना)।<br>• विकल्प (c) गलत है: ध्रुवीकरण प्रकाश तरंगों के कंपन को केवल एक तल में सीमित करने की प्रक्रिया है (जैसे धूप के चश्मों में प्रयोग)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Soap film / oil slick on water = <b>Interference</b>. Compact Disc (CD) tracks = <b>Diffraction</b>. Rainbow in the sky = <b>Dispersion + Refraction + Total Internal Reflection</b>.<br>• <b>⚠️ Exam Trap:</b> Examiners frequently mix thin film colors (Interference) with prism colors (Dispersion). Always check if reflection from two close boundaries of a thin layer is involved.<br>• <b>🎯 Next Exam Twist:</b> Why does a very thin soap bubble appear black just before bursting? Destructive interference occurs for all visible wavelengths due to the 180° (π) phase shift at the outer boundary.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> साबुन का बुलबुला / पानी पर तेल की परत = <b>व्यतिकरण</b>। सीडी (CD) पर रंग = <b>विवर्तन</b>। इंद्रधनुष = <b>वर्ण-विक्षेपण + अपवर्तन + पूर्ण आंतरिक परावर्तन</b>।<br>• <b>⚠️ परीक्षा ट्रैप:</b> पतली झिल्ली के रंगों (व्यतिकरण) और प्रिज्म से बने रंगों (वर्ण-विक्षेपण) के बीच भ्रमित न हों।<br>• <b>🎯 अगला संभावित सवाल:</b> फूटने से ठीक पहले साबुन का बुलबुला काला क्यों दिखता है? क्योंकि अत्यधिक पतली फिल्म होने पर 180° कलान्तर के कारण सभी दृश्य रंगों का विनाशी व्यतिकरण (destructive interference) हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Thomas Young first demonstrated the wave nature of light using his famous Double-Slit Experiment in 1801, which laid the foundation for understanding interference.",
+      "hi": "थॉमस यंग ने 1801 में अपने प्रसिद्ध 'डबल-स्लिट प्रयोग' के माध्यम से प्रकाश की तरंग प्रकृति और व्यतिकरण की घटना को सिद्ध किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p5_3_2",
+    "subject": "Science",
+    "topic": "Chemistry in Everyday Life",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Prelims",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The direct conversion of a solid into gas is called:",
+      "hi": "एक ठोस के सीधे गैस में परिवर्तन को कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Sublimation",
+        "Condensation",
+        "Vaporisation",
+        "Boiling",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऊर्ध्वपातन",
+        "संघनन",
+        "वाष्पन",
+        "उबलना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sublimation is the phase transition in which a solid substance changes directly into vapor/gas without passing through the intermediate liquid state.<br>• <b>Common Examples:</b> Camphor, dry ice (solid CO₂), naphthalene balls, ammonium chloride (NH₄Cl), and iodine crystals exhibit sublimation at normal atmospheric pressure.",
+      "hi": "• <b>अवधारणा:</b> ऊर्ध्वपातन (Sublimation) वह भौतिक प्रक्रम है जिसमें कोई ठोस पदार्थ द्रव अवस्था में आए बिना सीधे गैसीय अवस्था में परिवर्तित हो जाता है।<br>• <b>प्रमुख उदाहरण:</b> कपूर, शुष्क बर्फ (ठोस CO₂), नेफ़थलीन, अमोनियम क्लोराइड (नौसादर) तथा आयोडीन इसके प्रमुख उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "• Option (b) is incorrect: Condensation is the transition of a substance from gas/vapor to liquid (e.g., dew formation, cloud formation).<br>• Option (c) is incorrect: Vaporisation is the phase change from liquid to gas/vapor (occurs at any temperature below boiling point).<br>• Option (d) is incorrect: Boiling is rapid vaporisation of a liquid that occurs at a specific boiling point throughout the bulk of the liquid.",
+      "hi": "• विकल्प (b) गलत है: संघनन गैस/वाष्प के द्रव में बदलने की प्रक्रिया है (जैसे ओस या बादलों का बनना)।<br>• विकल्प (c) गलत है: वाष्पन द्रव का वाष्प/गैस में बदलना है जो क्वथनांक से नीचे किसी भी तापमान पर होता है।<br>• विकल्प (d) गलत है: उबलना (क्वथन) एक निश्चित तापमान पर संपूर्ण द्रव में होने वाली तीव्र वाष्पीकरण प्रक्रिया है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Solid → Gas = <b>Sublimation</b>. Gas → Solid directly = <b>Deposition</b> (or Desublimation, e.g., frost formation).<br>• <b>⚠️ Exam Trap:</b> Do not confuse evaporation/boiling with sublimation; evaporation always starts from a liquid state, whereas sublimation starts directly from a solid.<br>• <b>🎯 Next Exam Twist:</b> Solid CO₂ is called 'Dry Ice' because it sublimes directly into gaseous CO₂ without melting or wetting the surface.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ठोस → सीधे गैस = <b>ऊर्ध्वपातन (Sublimation)</b>। गैस → सीधे ठोस = <b>निक्षेपण (Deposition)</b>।<br>• <b>⚠️ परीक्षा ट्रैप:</b> वाष्पीकरण और ऊर्ध्वपातन में अंतर याद रखें; वाष्पीकरण द्रव से होता है जबकि ऊर्ध्वपातन सीधे ठोस से होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> ठोस कार्बन डाइऑक्साइड को 'शुष्क बर्फ' इसलिए कहा जाता है क्योंकि यह बिना द्रव बने सीधे गैस में बदल जाती है और सतह को गीला नहीं करती।"
+    },
+    "didYouKnow": {
+      "en": "Freeze-drying (lyophilisation), widely used to preserve instant coffee, vaccines, and space food, relies on sublimation by freezing the product and reducing ambient pressure to remove water directly as vapor.",
+      "hi": "अंतरिक्ष यात्रियों के भोजन, टीकों और इंस्टेंट कॉफी को लंबे समय तक सुरक्षित रखने वाली 'फ्रीज-ड्राइंग' (लायोफिलाइजेशन) तकनीक ऊर्ध्वपातन के सिद्धांत पर ही कार्य करती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p5_4_3",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Class 11th-12th",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Class 11th-12th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Spray bottles used as window or household cleaners or perfume sprayers work on which of the following?",
+      "hi": "विंडो या घरेलू क्‍लीनर या परर्फ्यूम स्प्रेयर के रूप में इस्तेमाल की जाने वाली स्प्रे बोतलें निम्नलिखित में से किस पर काम करती हैं?"
+    },
+    "options": {
+      "en": [
+        "Capillary action",
+        "Bernoulli's principle",
+        "Pascal's law",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केशिका क्रिया",
+        "बरनौली का सिद्धांत",
+        "पास्कल का नियम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Bernoulli's principle states that for an incompressible, non-viscous fluid in streamline flow, an increase in the speed of the fluid occurs simultaneously with a decrease in pressure (P + ½ρv² + ρgh = constant).<br>• <b>Application in Sprayers:</b> Squeezing the trigger/bulb pushes high-velocity air across the open top of the narrow tube. This high air velocity creates a localized low-pressure zone, causing liquid from the reservoir to rise up the tube and atomize into a fine spray.",
+      "hi": "• <b>अवधारणा:</b> बरनौली का सिद्धांत कहता है कि किसी आदर्श द्रव के धारारेखीय प्रवाह में वेग बढ़ने पर उसका दाब घट जाता है (P + ½ρv² + ρgh = नियतांक)।<br>• <b>स्प्रेयर में अनुप्रयोग:</b> जब स्प्रेयर का पंप दबाया जाता है, तो नली के ऊपरी सिरे पर वायु का वेग अत्यधिक बढ़ जाता है, जिससे वहां निम्न दाब का क्षेत्र बन जाता है। इस दाबांतर के कारण द्रव नली में ऊपर चढ़कर महीन फुहारों (spray) के रूप में बिखर जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) is incorrect: Capillary action is the spontaneous rise or fall of liquids in narrow tubes due to surface tension and adhesive forces (e.g., blotting paper, kerosene rising in a lantern wick).<br>• Option (c) is incorrect: Pascal's law states that pressure applied to an enclosed fluid is transmitted undiminished in all directions (underpins hydraulic brakes, hydraulic lifts, and hydraulic presses).<br>• Options (d) and (e) are incorrect: Bernoulli's principle uniquely describes atomizer/spray mechanism.",
+      "hi": "• विकल्प (a) गलत है: केशिकत्व (Capillary action) पृष्ठ तनाव और आसंजक बलों के कारण संकीर्ण नली में द्रव के स्वतः ऊपर चढ़ने की घटना है (जैसे लालटेन की बत्ती में तेल चढ़ना)।<br>• विकल्प (c) गलत है: पास्कल का नियम बंद द्रव में दाब के समान रूप से संचरण का सिद्धांत है, जो हाइड्रोलिक ब्रेक, हाइड्रोलिक लिफ्ट में प्रयुक्त होता है।<br>• विकल्प (d) और (e) गलत हैं: स्प्रेयर केवल बरनौली के सिद्धांत पर ही कार्य करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hydraulic lift/brakes = <b>Pascal's Law</b>. Atomizer/perfume spray/airplane lift/spinning ball swing = <b>Bernoulli's Principle</b>. Kerosene rising in wick = <b>Capillarity</b>.<br>• <b>⚠️ Exam Trap:</b> High fluid speed means <i>low</i> pressure, not high pressure. Examiners frequently test this counterintuitive inverse relationship.<br>• <b>🎯 Next Exam Twist:</b> Bunsen burner air intake, carburetor in petrol engines, and Magnus effect (spinning cricket ball curve) also operate on Bernoulli's principle.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हाइड्रोलिक ब्रेक/लिफ्ट = <b>पास्कल का नियम</b>। स्प्रेयर/परफ्यूम बॉटल/हवाई जहाज के पंखों का उत्थापक बल = <b>बरनौली का सिद्धांत</b>। लालटेन की बत्ती = <b>केशिकत्व</b>।<br>• <b>⚠️ परीक्षा ट्रैप:</b> द्रव या वायु की गति बढ़ने पर दाब 'घटता' है, बढ़ता नहीं। इसी दाबांतर से फुहार बनती है।<br>• <b>🎯 अगला संभावित सवाल:</b> बन्सन बर्नर, पेट्रोल इंजन का कार्बोरेटर और क्रिकेट में मैग्नस प्रभाव (गेंद का हवा में स्विंग होना) भी बरनौली सिद्धांत पर ही आधारित हैं।"
+    },
+    "didYouKnow": {
+      "en": "Swiss mathematician and physicist Daniel Bernoulli published this foundational principle of hydrodynamics in his masterpiece book 'Hydrodynamica' in 1738.",
+      "hi": "स्विस गणितज्ञ और भौतिक विज्ञानी डेनियल बरनौली ने 1738 में अपनी प्रसिद्ध पुस्तक 'हाइड्रोडायनामिका' में इस सिद्धांत को प्रतिपादित किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p5_5_4",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Prelims",
+      "date": "30.09.2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "A piece of ice is floating in a beaker completely filled with water. When the whole ice melts, then:",
+      "hi": "बर्फ का एक टुकड़ा पानी से लबालब भरे बीकर में तैर रहा है। जब पूरी बर्फ पिघल जाए‚ तब-"
+    },
+    "options": {
+      "en": [
+        "Water will spill on the floor",
+        "The water level in the beaker will go down",
+        "The water level will first fall and then spill out of the beaker",
+        "The water level will not change",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पानी फर्श पर फैल जाएगा",
+        "बीकर में पानी का स्तर नीचे आ जाएगा",
+        "पानी का स्तर पहले गिरेगा और फिर यह बीकर से बाहर निकलेगा",
+        "जल-स्तर नहीं बदलेगा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to Archimedes' principle and the law of flotation, a floating ice cube displaces a volume of water whose weight is exactly equal to the total weight of the ice cube.<br>• <b>Mechanism:</b> Mass of ice = Mass of meltwater. Since the volume occupied by the submerged portion of ice equals the volume of the water formed when the ice completely melts, the water level remains strictly unchanged.",
+      "hi": "• <b>अवधारणा:</b> आर्किमिडीज के सिद्धांत और प्लवन के नियम के अनुसार, तैरता हुआ बर्फ का टुकड़ा अपने कुल भार के बराबर जल को विस्थापित करता है।<br>• <b>कारण:</b> बर्फ के पिघलने पर बना पानी ठीक उसी आयतन को घेरता है जितना आयतन बर्फ के डूबे हुए भाग ने विस्थापित किया था। अतः बर्फ के पूरी तरह पिघल जाने पर भी जल-स्तर में कोई बदलाव नहीं होगा।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) is incorrect: Water does not overflow because ice contracts upon melting (water's density at 4°C is higher than that of ice at 0°C).<br>• Option (b) is incorrect: Water level does not go down because the melted water fills the exact submerged cavity created by the floating ice.<br>• Option (c) is incorrect: No oscillation or two-step level shift occurs; melting is gradual and strictly level-conserving.",
+      "hi": "• विकल्प (a) गलत है: पानी बाहर नहीं गिरेगा क्योंकि बर्फ पिघलने पर उसका आयतन घटता है (4°C पर पानी का घनत्व बर्फ से अधिक होता है)।<br>• विकल्प (b) गलत है: जल स्तर नीचे नहीं गिरता क्योंकि पिघला हुआ पानी ठीक उसी विस्थापित जगह को भर देता है।<br>• विकल्प (c) गलत है: जल स्तर में ऐसा कोई उतार-चढ़ाव नहीं होता।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ice floating in pure water melts → <b>Water level unchanged</b>. Ice containing a heavy stone/lead piece melts → <b>Water level falls</b> (stone sinks and displaces only its volume, not weight).<br>• <b>⚠️ Exam Trap:</b> What if ice floats in denser liquid (e.g., salt water or glycerin)? Upon melting, the liquid level <b>rises</b> because meltwater has lower density than the liquid.<br>• <b>🎯 Next Exam Twist:</b> Water has its maximum density at 4°C (anomalous expansion of water), which is why ice floats on top and allows aquatic life to survive underneath.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शुद्ध पानी में तैरती बर्फ पिघलेगी → <b>जल स्तर अपरिवर्तित रहेगा</b>। यदि बर्फ में कंकड़/पत्थर जमा हो और वह पिघले → <b>जल स्तर नीचे गिर जाएगा</b>।<br>• <b>⚠️ परीक्षा ट्रैप:</b> यदि बर्फ अधिक घनत्व वाले द्रव (जैसे नमक का घोल या ग्लिसरीन) में तैर रही हो और पिघले, तो द्रव का स्तर <b>बढ़ जाता है</b>।<br>• <b>🎯 अगला संभावित सवाल:</b> जल का घनत्व 4°C पर अधिकतम और आयतन न्यूनतम होता है (जल का असामान्य प्रसार)।"
+    },
+    "didYouKnow": {
+      "en": "Due to hydrogen bonding, ice forms an open hexagonal crystal lattice structure, making ice about 9% less dense than liquid water at 0°C. That is why approximately 90% of an iceberg remains submerged while only 10% stays visible.",
+      "hi": "हाइड्रोजन बंधों के कारण बर्फ की संरचना खुली षट्कोणीय (cage-like) जालक वाली होती है, जिससे बर्फ का घनत्व पानी से लगभग 9% कम होता है। इसी कारण हिमखंड (iceberg) का लगभग 90% हिस्सा पानी के नीचे छिपा रहता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p5_6_5",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Prelims",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The spherical shape of a rain drop is due to:",
+      "hi": "वर्षा की बूंद की गोलाकार आकृति का कारण है-"
+    },
+    "options": {
+      "en": [
+        "Density of liquid",
+        "Surface tension",
+        "Atmospheric pressure",
+        "Gravity"
+      ],
+      "hi": [
+        "द्रव का घनत्व",
+        "पृष्ठ-तनाव",
+        "वायुमंडलीय दाब",
+        "गुरुत्व"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Surface tension is the cohesive force per unit length operating at the surface of a liquid, causing the surface to behave like a stretched elastic membrane and minimize its surface area.<br>• <b>Geometric Principle:</b> For a given volume, a sphere has the minimum surface area. To minimize surface energy, surface tension forces the liquid droplet into a spherical shape.",
+      "hi": "• <b>अवधारणा:</b> पृष्ठ तनाव (Surface Tension) द्रव की सतह पर लगने वाला वह ससंजक बल है जिसके कारण द्रव का स्वतंत्र पृष्ठ तनी हुई झिल्ली की तरह व्यवहार करता है और न्यूनतम पृष्ठीय क्षेत्रफल घेरने का प्रयास करता है।<br>• <b>ज्यामितीय कारण:</b> किसी दिए गए आयतन के लिए गोले (sphere) का पृष्ठीय क्षेत्रफल न्यूनतम होता है। अतः न्यूनतम पृष्ठीय ऊर्जा प्राप्त करने के लिए वर्षा की बूंदें गोलाकार रूप ले लेती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) is incorrect: Density is mass per unit volume; it affects mass and weight, not the geometrical shape-minimizing mechanism.<br>• Option (c) is incorrect: Atmospheric pressure acts uniformly on the external surfaces, but does not drive surface-area minimization.<br>• Option (d) is incorrect: Gravity acts downward and actually slightly flattens larger raindrops into a hamburger-bun shape; it opposes sphericity.",
+      "hi": "• विकल्प (a) गलत है: घनत्व इकाई आयतन के द्रव्यमान को कहते हैं, इसका बूंद के गोलाकार होने से प्रत्यक्ष संबंध नहीं है।<br>• विकल्प (c) गलत है: वायुमंडलीय दाब सभी दिशाओं से समान कार्य करता है, किंतु यह सतह के संकुचन का कारण नहीं है।<br>• विकल्प (d) गलत है: गुरुत्वाकर्षण बूंदों को नीचे खींचता है और बड़ी बूंदों को चपटा करने की प्रवृत्ति रखता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Spherical drops / floating needle / lubricating oil spread = <b>Surface Tension</b>. Rise of liquid in plants/wick = <b>Capillarity</b>.<br>• <b>⚠️ Exam Trap:</b> Surface tension decreases with an increase in temperature (becomes zero at the critical temperature). Adding detergents/soaps also reduces surface tension.<br>• <b>🎯 Next Exam Twist:</b> Unit of Surface Tension = N/m (SI) or J/m², and its dimensional formula is [M¹L⁰T⁻²].",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वर्षा की बूंद का गोल होना / पानी पर सुई का तैरना = <b>पृष्ठ तनाव</b>। बत्ती में तेल चढ़ना / पौधों में रस संचरण = <b>केशिकत्व</b>।<br>• <b>⚠️ परीक्षा ट्रैप:</b> तापमान बढ़ाने पर पृष्ठ तनाव 'घटता' है (क्रांतिक ताप पर शून्य हो जाता है)। साबुन/डिटर्जेंट मिलाने से भी पानी का पृष्ठ तनाव घटता है।<br>• <b>🎯 अगला संभावित सवाल:</b> पृष्ठ तनाव का SI मात्रक न्यूटन/मीटर (N/m) अथवा जूल/मीटर² (J/m²) है तथा इसका विमीय सूत्र [M¹L⁰T⁻²] होता है।"
+    },
+    "didYouKnow": {
+      "en": "Certain aquatic insects called water striders can walk across pond surfaces without sinking because their light weight is entirely supported by the surface tension of water.",
+      "hi": "वॉटर स्ट्राइडर (Water Striders) नामक कीट जल की सतह पर बिना डूबे आसानी से चल सकते हैं, क्योंकि उनका बहुत कम वजन पानी के पृष्ठ तनाव द्वारा पूरी तरह संतुलित हो जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p6_1_2",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Solar radiation is seen in which of the following ranges?",
+      "hi": "सौर विकिरण निम्न में से किस परास में दिखता है?"
+    },
+    "options": {
+      "en": [
+        "100 - 400 nm",
+        "400 - 700 nm",
+        "740 - 10000 nm",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "100 - 400 nm",
+        "400 - 700 nm",
+        "740 - 10000 nm",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Solar radiation spectrum encompasses wavelengths visible to the human eye, known as visible light or the optical window.<br>• The visible spectrum ranges approximately from 400 nm (violet) to 700 nm (red), which is the principal region where solar energy flux peaks at Earth's surface.",
+      "hi": "• <b>अवधारणा:</b> सौर विकिरण स्पेक्ट्रम में मानव आँख को दिखने वाली तरंगदैर्ध्य शामिल होती हैं, जिन्हें दृश्य प्रकाश या ऑप्टिकल विंडो कहा जाता है।<br>• दृश्य स्पेक्ट्रम लगभग 400 nm (बैंगनी) से 700 nm (लाल) तक होता है, जो पृथ्वी की सतह पर सौर ऊर्जा प्रवाह का प्रमुख क्षेत्र है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) 100 - 400 nm represents the Ultraviolet (UV) region, which is largely absorbed by the ozone layer.<br>• Option (c) 740 - 10000 nm corresponds to the Infrared (IR) region, felt as heat rather than visible light.<br>• Options (d) and (e) are incorrect because option (b) perfectly captures the visible spectrum range.",
+      "hi": "• विकल्प (a) 100 - 400 nm पराबैंगनी (UV) क्षेत्र को दर्शाता है, जो काफी हद तक ओजोन परत द्वारा अवशोषित कर लिया जाता है।<br>• विकल्प (c) 740 - 10000 nm अवरक्त (IR) क्षेत्र से संबंधित है, जिसे दृश्य प्रकाश के बजाय गर्मी के रूप में महसूस किया जाता है।<br>• विकल्प (d) और (e) गलत हैं क्योंकि विकल्प (b) दृश्य स्पेक्ट्रम सीमा को पूरी तरह से दर्शाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ultraviolet (<400 nm) is invisible high-energy radiation, Visible Light is 400-700 nm, and Infrared (>700 nm) is thermal radiation.<br>• <b>⚠️ Exam Trap:</b> NASA and NCERT textbooks sometimes cite slightly varied optical limits (e.g., 380-700 nm), but 400-700 nm is the standard accepted multiple-choice range.<br>• <b>🎯 Next Exam Twist:</b> Questions may be asked about the fraction of solar energy reaching Earth as UV, Visible, and IR proportions.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पराबैंगनी (<400 nm) अदृश्य उच्च-ऊर्जा विकिरण है, दृश्य प्रकाश 400-700 nm है, और अवरक्त (>700 nm) तापीय विकिरण है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> नासा और एनसीईआरटी की पाठ्यपुस्तकें कभी-कभी थोड़ी अलग ऑप्टिकल सीमाएं (जैसे, 380-700 nm) बताती हैं, लेकिन 400-700 nm मानक स्वीकृत बहुविकल्पीय सीमा है।<br>• <b>🎯 अगला संभावित सवाल:</b> पृथ्वी तक पहुँचने वाली सौर ऊर्जा के UV, दृश्य और IR अनुपातों के बारे में पूछा जा सकता है।"
+    },
+    "didYouKnow": {
+      "en": "• More than 43% of total incoming solar radiation falls within the visible light spectrum (400-700 nm), which drove the evolution of photosynthetic life on Earth.",
+      "hi": "• कुल आने वाले सौर विकिरण का 43% से अधिक हिस्सा दृश्य प्रकाश स्पेक्ट्रम (400-700 nm) के अंतर्गत आता है, जिसने पृथ्वी पर प्रकाश संश्लेषक जीवन के विकास को प्रेरित किया।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p6_2_3",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The luminous flux produced by an isotropic point source of 2 candela is -",
+      "hi": "2 कैंडेला का एक समदिक् स्रोत जितना प्रकाश फ्लक्स पैदा करता है, वह है -"
+    },
+    "options": {
+      "en": [
+        "2π lumens",
+        "4π lumens",
+        "8π lumens",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "2π ल्यूमेन",
+        "4π ल्यूमेन",
+        "8π ल्यूमेन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Luminous flux (F) is the measure of the perceived power of light, measured in lumens.<br>• Formula: F = 4π × I, where I is luminous intensity in candelas. Given I = 2 candela, F = 4π × 2 = 8π lumens.",
+      "hi": "• <b>अवधारणा:</b> ल्यूमिनस फ्लक्स (F) प्रकाश की दृश्यमान शक्ति का माप है, जिसे ल्यूमेन में मापा जाता है।<br>• सूत्र: F = 4π × I, जहाँ I कैंडेल में ज्योति तीव्रता है। दिया गया है I = 2 कैंडेला, F = 4π × 2 = 8π ल्यूमेन।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) 2π lumens corresponds to an intensity of 0.5 candela.<br>• Option (b) 4π lumens corresponds to an intensity of 1 candela (since F = 4π × 1 = 4π).<br>• Options (d) and (e) are incorrect because 8π lumens is definitively derived.",
+      "hi": "• विकल्प (a) 2π ल्यूमेन 0.5 कैंडेला की तीव्रता के अनुरूप है।<br>• विकल्प (b) 4π ल्यूमेन 1 कैंडेला की तीव्रता से मेल खाता है (चूँकि F = 4π × 1 = 4π)।<br>• विकल्प (d) और (e) गलत हैं क्योंकि 8π ल्यूमेन निश्चित रूप से प्राप्त होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Luminous Intensity is measured in Candela (base SI unit), whereas Luminous Flux is measured in Lumens (derived unit: cd·sr).<br>• <b>⚠️ Exam Trap:</b> Do not confuse luminous flux with illuminance (lux = lumens/m²).<br>• <b>🎯 Next Exam Twist:</b> Expect numerical questions converting total luminous flux emitted by a point source into illuminance at a given spherical radius.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ज्योति तीव्रता को कैंडेला (मूल SI इकाई) में मापा जाता है, जबकि ल्यूमिनस फ्लक्स को ल्यूमेन (व्युत्पन्न इकाई: cd·sr) में मापा जाता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> ल्यूमिनस फ्लक्स को इलुमिनेंस (लक्स = ल्यूमेन/m²) के साथ भ्रमित न करें।<br>• <b>🎯 अगला संभावित सवाल:</b> किसी बिंदु स्रोत द्वारा उत्सर्जित कुल ल्यूमिनस फ्लक्स को दिए गए गोलाकार त्रिज्या पर इलुमिनेंस में बदलने वाले संख्यात्मक प्रश्न पूछे जा सकते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• A full sphere subtends a solid angle of 4π steradians, which is why total luminous flux from an isotropic source of 1 candela is exactly 4π lumens.",
+      "hi": "• एक पूरा गोला 4π स्टेरेडियन का ठोस कोण बनाता है, यही कारण है कि 1 कैंडेला के आइसोट्रोपिक स्रोत से कुल ल्यूमिनस फ्लक्स ठीक 4π ल्यूमेन होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p6_3_4",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Choose the correct statement.",
+      "hi": "सही कथन चुनिए।"
+    },
+    "options": {
+      "en": [
+        "Wavelength of red light is less than violet light.",
+        "Wavelength of red light is more than violet light.",
+        "Wavelength of violet light is more than green light.",
+        "Wavelength of violet light is more than yellow light.",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लाल प्रकाश का तरंगदैर्ध्य, बैंगनी प्रकाश से कम है।",
+        "लाल प्रकाश का तरंगदैर्ध्य, बैंगनी प्रकाश से ज्यादा है।",
+        "बैंगनी प्रकाश का तरंगदैर्ध्य, हरे प्रकाश से ज्यादा है।",
+        "बैंगनी प्रकाश का तरंगदैर्ध्य, पीले प्रकाश से ज्यादा है।",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electromagnetic wave spectrum order for visible light follows VIBGYOR (Violet to Red) where wavelength increases monotonically.<br>• Violet light has the shortest wavelength (~400 nm) and highest frequency, while red light has the longest wavelength (~700 nm) and lowest frequency.",
+      "hi": "• <b>अवधारणा:</b> दृश्य प्रकाश के लिए विद्युत चुम्बकीय तरंग स्पेक्ट्रम क्रम VIBGYOR (बैंगनी से लाल) का पालन करता है जहाँ तरंगदैर्ध्य लगातार बढ़ती है।<br>• बैंगनी प्रकाश का तरंगदैर्ध्य सबसे कम (~400 nm) और आवृत्ति सबसे अधिक होती है, जबकि लाल प्रकाश का तरंगदैर्ध्य सबसे अधिक (~700 nm) और आवृत्ति न्यूनतम होती है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) is wrong because red light has a much greater wavelength than violet light.<br>• Option (c) is wrong because green wavelength (~500-550 nm) exceeds violet wavelength (~400-450 nm).<br>• Option (d) is wrong because yellow wavelength (~570-590 nm) exceeds violet wavelength.",
+      "hi": "• विकल्प (a) गलत है क्योंकि लाल प्रकाश का तरंगदैर्ध्य बैंगनी प्रकाश से बहुत अधिक होता है।<br>• विकल्प (c) गलत है क्योंकि हरे रंग का तरंगदैर्ध्य (~500-550 nm) बैंगनी तरंगदैर्ध्य (~400-450 nm) से अधिक है।<br>• विकल्प (d) गलत है क्योंकि पीले रंग का तरंगदैर्ध्य (~570-590 nm) बैंगनी तरंगदैर्ध्य से अधिक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Wavelength and frequency are inversely proportional (c = f·λ). Red: Max λ, Min f. Violet: Min λ, Max f.<br>• <b>⚠️ Exam Trap:</b> Watch out for options swapping wavelength and frequency trends in tricky ways.<br>• <b>🎯 Next Exam Twist:</b> Questions on Rayleigh scattering (scattering intensity is inversely proportional to λ⁴) frequently test this wavelength order.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तरंगदैर्ध्य और आवृत्ति व्युत्क्रमानुपाती होते हैं (c = f·λ)। लाल: अधिकतम λ, न्यूनतम f। बैंगनी: न्यूनतम λ, अधिकतम f।<br>• <b>⚠️ परीक्षा ट्रैप:</b> ऐसे विकल्पों से सावधान रहें जो तरंगदैर्ध्य और आवृत्ति के रुझानों को आपस में बदलते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> रेले प्रकीर्णन (प्रकीर्णन तीव्रता λ⁴ के व्युत्क्रमानुपाती होती है) पर प्रश्न अक्सर इस तरंगदैर्ध्य क्रम का परीक्षण करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Because red light has the longest wavelength in the visible spectrum, it suffers the least scattering in the atmosphere, making it ideal for danger signals.",
+      "hi": "• चूंकि दृश्य स्पेक्ट्रम में लाल प्रकाश का तरंगदैर्ध्य सबसे लंबा होता है, इसलिए यह वायुमंडल में सबसे कम प्रकीर्णित होता है, जो इसे खतरे के संकेतों के लिए आदर्श बनाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p6_4_5",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The speed of light will be minimum in which of the following mediums?",
+      "hi": "प्रकाश की गति निम्न में से किस माध्यम में न्यूनतम होगी?"
+    },
+    "options": {
+      "en": [
+        "Glass (Shisha)",
+        "Vacuum (Shunya)",
+        "Water",
+        "Air",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "कांच (शीशा)",
+        "निर्वात (शून्‍य)",
+        "जल",
+        "वायु",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Refractive index (n) determines the speed of light in a medium via the formula v = c / n, where c is speed in vacuum.<br>• Glass has the highest refractive index (~1.5) among the given options, causing light to travel at its minimum speed (~2×10⁸ m/s) compared to water (~1.33) and air (~1.0003).",
+      "hi": "• <b>अवधारणा:</b> अपवर्तनांक (n) सूत्र v = c / n के माध्यम से माध्यम में प्रकाश की गति निर्धारित करता है, जहाँ c निर्वात में गति है।<br>• दिए गए विकल्पों में कांच का अपवर्तनांक सबसे अधिक (~1.5) होता है, जिससे जल (~1.33) और वायु (~1.0003) की तुलना में कांच में प्रकाश न्यूनतम गति (~2×10⁸ m/s) से चलता है।"
+    },
+    "whyWrong": {
+      "en": "• Option (b) Vacuum has the maximum possible speed of light (c = 3×10⁸ m/s, n = 1).<br>• Option (c) Water has n ≈ 1.33, resulting in higher speed than glass.<br>• Option (d) Air has n ≈ 1.0003, close to vacuum, hence speed is very high.",
+      "hi": "• विकल्प (b) निर्वात में प्रकाश की अधिकतम संभव गति होती है (c = 3×10⁸ m/s, n = 1)।<br>• विकल्प (c) जल का n ≈ 1.33 होता है, जिसके परिणामस्वरूप कांच से अधिक गति होती है।<br>• विकल्प (d) वायु का n ≈ 1.0003 होता है, जो निर्वात के करीब है, इसलिए गति बहुत अधिक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Higher optical density (higher refractive index) means lower light speed, regardless of mass density.<br>• <b>⚠️ Exam Trap:</b> Do not confuse mass density with optical refractive index (e.g., diamond has very high optical density and refractive index 2.42).<br>• <b>🎯 Next Exam Twist:</b> Expect numerical questions calculating absolute refractive index when speed of light in a specific medium is given.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उच्च प्रकाशीय घनत्व (उच्च अपवर्तनांक) का अर्थ है कम प्रकाश गति, द्रव्यमान घनत्व की परवाह किए बिना।<br>• <b>⚠️ परीक्षा ट्रैप:</b> द्रव्यमान घनत्व को प्रकाशीय अपवर्तनांक के साथ भ्रमित न करें (जैसे, हीरे का प्रकाशीय घनत्व और अपवर्तनांक 2.42 बहुत अधिक होता है)।<br>• <b>🎯 अगला संभावित सवाल:</b> जब किसी विशिष्ट माध्यम में प्रकाश की गति दी गई हो, तो पूर्ण अपवर्तनांक की गणना करने वाले संख्यात्मक प्रश्न पूछे जा सकते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Light takes about 8 minutes and 20 seconds to travel from the Sun to Earth through the vacuum of space, covering a distance of nearly 150 million kilometers.",
+      "hi": "• अंतरिक्ष के निर्वात से सूर्य से पृथ्वी तक यात्रा करने में प्रकाश को लगभग 8 मिनट 20 सेकंड का समय लगता है, जो लगभग 150 मिलियन किलोमीटर की दूरी तय करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p6_5_6",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Viscosity is maximum for -",
+      "hi": "सबसे ज्यादा श्यानता होती है -"
+    },
+    "options": {
+      "en": [
+        "Water",
+        "Air",
+        "Blood",
+        "Honey",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "जल की",
+        "वायु की",
+        "खून की",
+        "शहद की",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Viscosity is a fluid's internal resistance to flow caused by molecular friction and intermolecular forces.<br>• Thicker fluids possess higher viscosity. The descending order of viscosity among the choices is: Honey > Blood > Water > Air.",
+      "hi": "• <b>अवधारणा:</b> श्यानता आणविक घर्षण और अंतर-आणविक बलों के कारण प्रवाह के लिए द्रव का आंतरिक प्रतिरोध है।<br>• गाढ़े द्रवों में श्यानता अधिक होती है। विकल्पों में श्यानता का घटता क्रम है: शहद > खून > जल > वायु।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) Water has low viscosity compared to syrups and oils.<br>• Option (b) Air is a gas with extremely low dynamic viscosity.<br>• Option (c) Blood has higher viscosity than water due to suspended cells and proteins, but significantly less than honey.",
+      "hi": "• विकल्प (a) सिरप और तेलों की तुलना में पानी की श्यानता कम होती है।<br>• विकल्प (b) वायु अत्यंत कम गतिशील श्यानता वाली गैस है।<br>• विकल्प (c) निलंबित कोशिकाओं और प्रोटीन के कारण रक्त की श्यानता पानी से अधिक होती है, लेकिन शहद से काफी कम होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> In liquids, viscosity decreases with an increase in temperature; in gases, viscosity increases with temperature.<br>• <b>⚠️ Exam Trap:</b> Do not confuse density with viscosity—mercury is very dense but has lower viscosity than heavy oils or honey.<br>• <b>🎯 Next Exam Twist:</b> Questions testing Stokes' Law or terminal velocity dependence on fluid viscosity are common in engineering and civil service exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> द्रवों में तापमान बढ़ने पर श्यानता घटती है; गैसों में तापमान के साथ श्यानता बढ़ती है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> घनत्व को श्यानता के साथ भ्रमित न करें - पारा बहुत सघन होता है लेकिन भारी तेलों या शहद की तुलना में इसकी श्यानता कम होती है।<br>• <b>🎯 अगला संभावित सवाल:</b> द्रव श्यानता पर स्टोक्स के नियम या सीमांत वेग की निर्भरता का परीक्षण करने वाले प्रश्न इंजीनियरिंग और सिविल सेवा परीक्षाओं में आम हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Honey's high viscosity is due to its high concentration of concentrated sugars (fructose and glucose) forming extensive intermolecular hydrogen bonds.",
+      "hi": "• शहद की उच्च श्यानता उसमें केंद्रित शर्करा (फ्रुक्टोज और ग्लूकोज) की उच्च सांद्रता के कारण होती है जो व्यापक अंतर-आणविक हाइड्रोजन बांड बनाती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p6_6_7",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Food is cooked quickly in a pressure cooker because -",
+      "hi": "प्रेशर कुकर में खाना जल्दी पक जाता है, क्योंकि -"
+    },
+    "options": {
+      "en": [
+        "Water starts boiling at a lower temperature due to high pressure.",
+        "Water starts boiling at a higher temperature due to high pressure.",
+        "Water starts boiling at a lower temperature due to low pressure.",
+        "Water starts boiling at a higher temperature due to low pressure.",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "उच्‍च दाब के कारण पानी निम्न तापमान पर उबलने लगता है।",
+        "उच्‍च दाब के कारण पानी उच्‍च तापमान पर उबलने लगता है।",
+        "कम दाब के कारण पानी कम तापमान पर उबलने लगता है।",
+        "निम्न दाब के कारण पानी उच्‍च तापमान पर उबलने लगता है।",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Boiling point of a liquid is the temperature at which its vapor pressure equals the external atmospheric pressure.<br>• In a sealed pressure cooker, trapped steam elevates the internal pressure above 1 atm, raising the boiling point of water from 100°C to approximately 120°C, thus cooking food faster at higher heat.",
+      "hi": "• <b>अवधारणा:</b> किसी द्रव का क्वथनांक वह तापमान है जिस पर उसका वाष्प दाब बाहरी वायुमंडलीय दाब के बराबर हो जाता है।<br>• एक बंद प्रेशर कुकर में, फंसी हुई भाप आंतरिक दाब को 1 atm से ऊपर उठा देती है, जिससे पानी का क्वथनांक 100°C से बढ़कर लगभग 120°C हो जाता है, जिससे उच्च ताप पर भोजन जल्दी पक जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) incorrectly claims boiling happens at lower temperature under high pressure.<br>• Options (c) and (d) incorrectly attribute the mechanism to low pressure, which actually occurs at high altitudes causing food to take longer to cook.",
+      "hi": "• विकल्प (a) गलत तरीके से दावा करता है कि उच्च दाब के तहत कम तापमान पर उबाल आता है।<br>• विकल्प (c) और (d) गलत तरीके से कम दाब को तंत्र मानते हैं, जो वास्तव में अधिक ऊंचाई पर होता है जिससे भोजन पकने में अधिक समय लगता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> High pressure = High boiling point (faster cooking in pressure cooker). Low pressure = Low boiling point (difficult cooking in mountains).<br>• <b>⚠️ Exam Trap:</b> Watch out for options confusing mountain cooking (low pressure, low boiling temp) with pressure cooker mechanics.<br>• <b>🎯 Next Exam Twist:</b> Questions on why bleeding from nose occurs at high mountain altitudes due to atmospheric pressure differentials.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उच्च दाब = उच्च क्वथनांक (प्रेशर कुकर में तेजी से पकना)। कम दाब = कम क्वथनांक (पहाड़ों में खाना पकाने में कठिनाई)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> उन विकल्पों से सावधान रहें जो पहाड़ी खाना पकाने (कम दाब, कम क्वथनांक) को प्रेशर कुकर के तंत्र के साथ भ्रमित करते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> वायुमंडलीय दाब अंतर के कारण अधिक पहाड़ी ऊंचाई पर नाक से खून बहने के कारणों पर प्रश्न।"
+    },
+    "didYouKnow": {
+      "en": "• At high altitudes like Mount Everest, atmospheric pressure drops significantly, causing water to boil at around 70°C, which is insufficient to properly cook tough foods like meat or rice.",
+      "hi": "• माउंट एवरेस्ट जैसी अधिक ऊंचाई पर, वायुमंडलीय दाब काफी गिर जाता है, जिससे पानी लगभग 70°C पर उबलने लगता है, जो मांस या चावल जैसे कठिन खाद्य पदार्थों को ठीक से पकाने के लिए अपर्याप्त है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p6_7_1",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The wavelength range of the visible spectrum is -",
+      "hi": "दृश्य स्पेक्ट्रम के तरंगदैर्ध्य की सीमा है -"
+    },
+    "options": {
+      "en": [
+        "1300 Å - 3900 Å",
+        "3900 Å - 7600 Å",
+        "7800 Å - 8200 Å",
+        "8500 Å - 9800 Å",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "1300 Å – 3900 Å",
+        "3900 Å – 7600 Å",
+        "7800 Å – 8200 Å",
+        "8500 Å – 9800 Å",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Angstrom (Å) is a unit of length equal to 10⁻¹⁰ meters, commonly used for atomic and light wavelengths.<br>• The standard accepted visual spectrum range in Angstroms is approximately 3900 Å to 7600 Å (or 390 nm to 760 nm), perfectly matching option (b).",
+      "hi": "• <b>अवधारणा:</b> एंगस्ट्रॉम (Å) 10⁻¹⁰ मीटर के बराबर लंबाई की एक इकाई है, जिसका उपयोग आमतौर पर परमाणु और प्रकाश तरंगदैर्ध्य के लिए किया जाता है।<br>• एंगस्ट्रॉम में मानक स्वीकृत दृश्य स्पेक्ट्रम सीमा लगभग 3900 Å से 7600 Å (या 390 nm से 760 nm) है, जो विकल्प (b) से पूरी तरह मेल खाती है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) 1300 Å - 3900 Å lies in the ultraviolet (UV) region.<br>• Options (c) and (d) 7800 Å to 9800 Å lie in the infrared (IR) region beyond the red edge of visible light.",
+      "hi": "• विकल्प (a) 1300 Å - 3900 Å पराबैंगनी (UV) क्षेत्र में स्थित है।<br>• विकल्प (c) और (d) 7800 Å से 9800 Å दृश्य प्रकाश के लाल छोर से परे अवरक्त (IR) क्षेत्र में स्थित हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Conversion factor: 1 nm = 10 Å. Thus 400-700 nm equals 4000-7000 Å (closely aligned with 3900-7600 Å standard examination bracket).<br>• <b>⚠️ Exam Trap:</b> Exam boards accept slight variations in lower/upper limits of visible spectrum due to individual human eye variations.<br>• <b>🎯 Next Exam Twist:</b> Questions requiring conversion between nanometers, micrometers, and Angstroms in optical physics.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रूपांतरण कारक: 1 nm = 10 Å। इस प्रकार 400-700 nm, 4000-7000 Å के बराबर है (मानक परीक्षा ब्रैकेट 3900-7600 Å के साथ निकटता से संरेखित है)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> परीक्षा बोर्ड व्यक्तिगत मानव आँख विविधताओं के कारण दृश्य स्पेक्ट्रम की निचली/ऊपरी सीमाओं में मामूली बदलाव स्वीकार करते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> प्रकाशिकी भौतिकी में नैनोमीटर, माइक्रोमीटर और एंगस्ट्रॉम के बीच रूपांतरण की आवश्यकता वाले प्रश्न।"
+    },
+    "didYouKnow": {
+      "en": "• Anders Jonas Ångström, a Swedish physicist, introduced the unit bearing his name in 1868 for mapping the solar spectrum, which became a universal standard in spectroscopy.",
+      "hi": "• एक स्वीडिश भौतिक विज्ञानी आंदर्स जोनास एंगस्ट्रॉम ने 1868 में सौर स्पेक्ट्रम को मैप करने के लिए अपने नाम पर इकाई की शुरुआत की, जो स्पेक्टroscpy में एक सार्वभौमिक मानक बन गया।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p7_1_6",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Dispersion of light is possible by-",
+      "hi": "प्रकाश का वर्ण विक्षेपण संभव है-"
+    },
+    "options": {
+      "en": [
+        "By prism",
+        "By convex lens",
+        "By concave lens",
+        "By ordinary mirror",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रिज्म द्वारा",
+        "उत्तल लेंस द्वारा",
+        "अवतल लेंस द्वारा",
+        "साधारण दर्पण द्वारा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dispersion is the phenomenon where white light splits into its constituent colors (VIBGYOR) due to refraction at different angles. A prism acts as a refractive medium where the refractive index varies for different wavelengths, causing angular separation.",
+      "hi": "• <b>अवधारणा:</b> वर्ण विक्षेपण वह घटना है जिसमें श्वेत प्रकाश विभिन्न कोणों पर अपवर्तन के कारण अपने घटक रंगों (VIBGYOR) में विभाजित हो जाता है। प्रिज्म एक अपवर्तक माध्यम के रूप में कार्य करता है जहाँ विभिन्न तरंगदैर्ध्य के लिए अपवर्तनांक भिन्न होता है, जिससे कोणीय पृथक्करण होता है।"
+    },
+    "whyWrong": {
+      "en": "• Convex and concave lenses primarily focus or diverge light, not disperse it into a spectrum. Ordinary mirrors reflect light without changing its spectral composition.",
+      "hi": "• उत्तल और अवतल लेंस मुख्य रूप से प्रकाश को केंद्रित या अपसरित करते हैं, न कि उसे स्पेक्ट्रम में विक्षेपित करते हैं। साधारण दर्पण प्रकाश को उसके वर्णक्रमीय संरचना को बदले बिना परावर्तित करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dispersion (splitting of colors) vs. Refraction (bending of light) vs. Reflection (bouncing of light). • <b>🎯 Next Exam Twist:</b> Which color deviates the most in a prism? Answer: Violet (due to shortest wavelength).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वर्ण विक्षेपण (रंगों का विभाजन) बनाम अपवर्तन (प्रकाश का मुड़ना) बनाम परावर्तन (प्रकाश का टकराकर लौटना)। • <b>🎯 अगला संभावित सवाल:</b> प्रिज्म में कौन सा रंग सबसे अधिक विचलित होता है? उत्तर: बैंगनी (सबसे कम तरंगदैर्ध्य के कारण)।"
+    },
+    "didYouKnow": {
+      "en": "Isaac Newton was the first to demonstrate that white light is a mixture of all visible colors using a glass prism in 1666.",
+      "hi": "आइजैक न्यूटन पहले व्यक्ति थे जिन्होंने 1666 में कांच के प्रिज्म का उपयोग करके यह प्रदर्शित किया कि श्वेत प्रकाश सभी दृश्य रंगों का मिश्रण है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p7_2_7",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 2.0",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 2.0",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Although water is transparent in visible light, distant objects cannot be seen in fog made of fine water droplets. This is because -",
+      "hi": "हालांकि दृश्य प्रकाश में जल पारदर्शक होता है, दूरस्थ वस्तुओं को जल की महीन बूंदों से निर्मित कोहरे में नहीं देखा जा सकता। यह इसलिए होता है, क्योंकि -"
+    },
+    "options": {
+      "en": [
+        "Fine water droplets in visible light are opaque",
+        "Most of the light scatters to create virtual blurriness",
+        "Total internal reflection of light rays prevents them from reaching the observer's eyes",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दृश्य प्रकाश में जल की महीन बूंदें अपारदर्शी होती हैं",
+        "अधिकतर प्रकाश बिखरकर आभासी अस्पष्टता निर्मित करता है",
+        "प्रकाश किरणों का पूर्ण आंतरिक परावर्तन होने से वे प्रेक्षक की आंखों तक नहीं पहुंच पाती हैं",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Scattering of light (Tyndall effect). When light encounters particles of size comparable to its wavelength, it scatters in various directions. In fog, water droplets scatter light, reducing the contrast of distant objects, causing blurriness.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश का प्रकीर्णन (टिंडल प्रभाव)। जब प्रकाश अपनी तरंगदैर्ध्य के तुलनीय आकार के कणों से टकराता है, तो वह विभिन्न दिशाओं में बिखर जाता है। कोहरे में, जल की बूंदें प्रकाश को बिखेर देती हैं, जिससे दूर की वस्तुओं का कंट्रास्ट कम हो जाता है और धुंधलापन पैदा होता है।"
+    },
+    "whyWrong": {
+      "en": "• Water droplets are not opaque; they are transparent but cause scattering. Total internal reflection requires light to travel from a denser to a rarer medium at an angle greater than the critical angle, which is not the primary cause of fog-related blurriness.",
+      "hi": "• जल की बूंदें अपारदर्शी नहीं होतीं; वे पारदर्शी होती हैं लेकिन प्रकीर्णन का कारण बनती हैं। पूर्ण आंतरिक परावर्तन के लिए प्रकाश को क्रांतिक कोण से अधिक कोण पर सघन से विरल माध्यम में जाना आवश्यक है, जो कोहरे से संबंधित धुंधलेपन का प्राथमिक कारण नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Scattering (fog/Tyndall effect) vs. Refraction (rainbow/prism). • <b>⚠️ Exam Trap:</b> Don't confuse 'scattering' with 'absorption'. Fog doesn't absorb light; it scatters it.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रकीर्णन (कोहरा/टिंडल प्रभाव) बनाम अपवर्तन (इंद्रधनुष/प्रिज्म)। • <b>⚠️ परीक्षा ट्रैप:</b> 'प्रकीर्णन' को 'अवशोषण' के साथ भ्रमित न करें। कोहरा प्रकाश को अवशोषित नहीं करता; यह उसे बिखेर देता है।"
+    },
+    "didYouKnow": {
+      "en": "Rayleigh scattering explains why the sky is blue; the intensity of scattered light is inversely proportional to the fourth power of the wavelength (I ∝ 1/λ⁴).",
+      "hi": "रेले प्रकीर्णन बताता है कि आकाश नीला क्यों है; प्रकीर्णित प्रकाश की तीव्रता तरंगदैर्ध्य की चौथी घात के व्युत्क्रमानुपाती होती है (I ∝ 1/λ⁴)।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p7_3_8",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 2.0",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 2.0",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Monochromatic light enters from one medium to another. Which of the following properties does not change?",
+      "hi": "एकवर्णी प्रकाश एक माध्यम से दूसरे माध्यम में प्रवेश करता है। निम्नलिखित में से कौन-सा गुण नहीं बदलता है?"
+    },
+    "options": {
+      "en": [
+        "Frequency",
+        "Amplitude",
+        "Velocity",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आवृत्ति",
+        "आयाम",
+        "वेग",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Frequency is a property of the source of light and remains constant regardless of the medium. Velocity (v) and wavelength (λ) change as light travels between media with different refractive indices (v = fλ).",
+      "hi": "• <b>अवधारणा:</b> आवृत्ति प्रकाश के स्रोत का एक गुण है और माध्यम के बावजूद स्थिर रहती है। वेग (v) और तरंगदैर्ध्य (λ) बदलते हैं क्योंकि प्रकाश विभिन्न अपवर्तनांक वाले माध्यमों के बीच यात्रा करता है (v = fλ)।"
+    },
+    "whyWrong": {
+      "en": "• Velocity changes because the refractive index of the medium changes. Amplitude changes due to partial reflection and absorption at the interface of the two media.",
+      "hi": "• वेग बदलता है क्योंकि माध्यम का अपवर्तनांक बदल जाता है। दो माध्यमों के इंटरफेस पर आंशिक परावर्तन और अवशोषण के कारण आयाम बदल जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Frequency (constant) vs. Wavelength/Velocity (variable). • <b>🎯 Next Exam Twist:</b> Does the color of light change when it enters water? No, because color is determined by frequency.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवृत्ति (स्थिर) बनाम तरंगदैर्ध्य/वेग (परिवर्तनशील)। • <b>🎯 अगला संभावित सवाल:</b> क्या पानी में प्रवेश करने पर प्रकाश का रंग बदल जाता है? नहीं, क्योंकि रंग आवृत्ति द्वारा निर्धारित होता है।"
+    },
+    "didYouKnow": {
+      "en": "The speed of light in a vacuum is approximately 3 × 10⁸ m/s, which is the universal speed limit.",
+      "hi": "निर्वात में प्रकाश की गति लगभग 3 × 10⁸ मीटर/सेकंड होती है, जो ब्रह्मांड की गति सीमा है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p7_4_9",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "There are seven colors in light. What is the method to separate the colors?",
+      "hi": "प्रकाश में सात रंग होते हैं। रंगों को अलग करने का क्या तरीका है?"
+    },
+    "options": {
+      "en": [
+        "Colors can be separated by a prism",
+        "Colors can be separated by a filter",
+        "Colors can be separated by plants",
+        "Colors cannot be separated",
+        "None of the above"
+      ],
+      "hi": [
+        "एक प्रिज्म से रंगों को अलग-अलग किया जा सकता है।",
+        "फिल्टर से रंगों को अलग-अलग किया जा सकता है।",
+        "पौधों से रंगों को अलग-अलग किया जा सकता है।",
+        "रंगों को अलग-अलग नहीं किया जा सकता है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dispersion. A prism refracts different wavelengths of light at different angles, effectively separating the white light into its constituent spectrum.",
+      "hi": "• <b>अवधारणा:</b> वर्ण विक्षेपण। एक प्रिज्म प्रकाश की विभिन्न तरंगदैर्ध्य को अलग-अलग कोणों पर अपवर्तित करता है, जिससे श्वेत प्रकाश प्रभावी रूप से अपने घटक स्पेक्ट्रम में अलग हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Filters can only block certain colors; they don't 'separate' the full spectrum like a prism does. Plants do not separate light into a spectrum.",
+      "hi": "• फिल्टर केवल कुछ रंगों को रोक सकते हैं; वे प्रिज्म की तरह पूरे स्पेक्ट्रम को 'अलग' नहीं करते हैं। पौधे प्रकाश को स्पेक्ट्रम में अलग नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Prism (dispersion/separation) vs. Filter (selective absorption). • <b>🎯 Next Exam Twist:</b> What is the order of colors in the spectrum? VIBGYOR (Violet, Indigo, Blue, Green, Yellow, Orange, Red).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रिज्म (विक्षेपण/पृथक्करण) बनाम फिल्टर (चयनात्मक अवशोषण)। • <b>🎯 अगला संभावित सवाल:</b> स्पेक्ट्रम में रंगों का क्रम क्या है? VIBGYOR (बैंगनी, जामुनी, नीला, हरा, पीला, नारंगी, लाल)।"
+    },
+    "didYouKnow": {
+      "en": "The rainbow is a natural example of dispersion where water droplets act as tiny prisms.",
+      "hi": "इंद्रधनुष वर्ण विक्षेपण का एक प्राकृतिक उदाहरण है जहाँ पानी की बूंदें छोटे प्रिज्म के रूप में कार्य करती हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p7_5_10",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "How is white light produced in a tube?",
+      "hi": "श्वेत प्रकाश को नली में कैसे उत्पन्न करते हैं?"
+    },
+    "options": {
+      "en": [
+        "By heating a copper wire",
+        "By heating a filament",
+        "By exciting an atom",
+        "By oscillating molecules",
+        "None of the above"
+      ],
+      "hi": [
+        "तांबे के तार को गर्म करके",
+        "तंतु को गर्म करके",
+        "परमाणु को उत्तेजित करके",
+        "अणुओं को दोलित करके",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fluorescent lamp mechanism. Heating the filament (cathode) releases electrons, which ionize mercury vapor. This produces UV light, which hits the phosphor coating to emit visible white light.",
+      "hi": "• <b>अवधारणा:</b> फ्लोरोसेंट लैंप तंत्र। फिलामेंट (कैथोड) को गर्म करने से इलेक्ट्रॉन निकलते हैं, जो पारे की वाष्प को आयनित करते हैं। यह यूवी प्रकाश उत्पन्न करता है, जो फॉस्फर कोटिंग से टकराकर दृश्य श्वेत प्रकाश उत्सर्जित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Heating copper wire is not the mechanism for light production in a tube. Exciting an atom is a general quantum process, but the specific mechanism here is thermionic emission followed by gas discharge.",
+      "hi": "• तांबे के तार को गर्म करना ट्यूब में प्रकाश उत्पादन का तंत्र नहीं है। परमाणु को उत्तेजित करना एक सामान्य क्वांटम प्रक्रिया है, लेकिन यहाँ विशिष्ट तंत्र तापायनिक उत्सर्जन और उसके बाद गैस डिस्चार्ज है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Incandescent bulb (heating filament directly) vs. Fluorescent tube (gas discharge + phosphor). • <b>🎯 Next Exam Twist:</b> What is the purpose of the phosphor coating? To convert invisible UV light into visible light.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तापदीप्त बल्ब (फिलामेंट को सीधे गर्म करना) बनाम फ्लोरोसेंट ट्यूब (गैस डिस्चार्ज + फॉस्फर)। • <b>🎯 अगला संभावित सवाल:</b> फॉस्फर कोटिंग का उद्देश्य क्या है? अदृश्य यूवी प्रकाश को दृश्य प्रकाश में बदलना।"
+    },
+    "didYouKnow": {
+      "en": "Mercury vapor is used in fluorescent tubes because it is highly efficient at producing ultraviolet radiation when excited.",
+      "hi": "फ्लोरोसेंट ट्यूबों में पारे की वाष्प का उपयोग किया जाता है क्योंकि यह उत्तेजित होने पर पराबैंगनी विकिरण उत्पन्न करने में अत्यधिक कुशल होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p7_6_11",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC CDPO (Pre)",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC CDPO (Pre)",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What does light in a tubelight depend on?",
+      "hi": "ट्यूबलाइट में प्रकाश किस पर निर्भर रहता है?"
+    },
+    "options": {
+      "en": [
+        "Gas in the tube",
+        "Solid metal in the tube (fluorescent)",
+        "Liquid in the tube",
+        "Glass of the tube",
+        "None of the above"
+      ],
+      "hi": [
+        "ट्यूब में गैस",
+        "ट्यूब में ठोस धातु (प्रतिदीप्त)",
+        "ट्यूब में द्रव",
+        "ट्यूब का शीशा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fluorescence. The phosphor coating (solid material) on the inner surface of the tube is responsible for converting the invisible UV radiation (from mercury vapor discharge) into visible light.",
+      "hi": "• <b>अवधारणा:</b> प्रतिदीप्ति। ट्यूब की आंतरिक सतह पर फॉस्फर कोटिंग (ठोस पदार्थ) अदृश्य यूवी विकिरण (पारे की वाष्प डिस्चार्ज से) को दृश्य प्रकाश में बदलने के लिए जिम्मेदार है।"
+    },
+    "whyWrong": {
+      "en": "• While gas (mercury vapor) is essential for the discharge, the actual visible light emission is a property of the phosphor coating. Liquid and glass are not the primary sources of light emission.",
+      "hi": "• हालांकि गैस (पारे की वाष्प) डिस्चार्ज के लिए आवश्यक है, लेकिन वास्तविक दृश्य प्रकाश उत्सर्जन फॉस्फर कोटिंग का एक गुण है। द्रव और कांच प्रकाश उत्सर्जन के प्राथमिक स्रोत नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Gas (medium for discharge) vs. Phosphor (converter of UV to visible). • <b>🎯 Next Exam Twist:</b> Why is mercury vapor used? It provides the energy source for the phosphor to glow.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> गैस (डिस्चार्ज के लिए माध्यम) बनाम फॉस्फर (यूवी को दृश्य में बदलने वाला)। • <b>🎯 अगला संभावित सवाल:</b> पारे की वाष्प का उपयोग क्यों किया जाता है? यह फॉस्फर को चमकने के लिए ऊर्जा स्रोत प्रदान करती है।"
+    },
+    "didYouKnow": {
+      "en": "Fluorescent lights are much more energy-efficient than incandescent bulbs because they produce less heat.",
+      "hi": "फ्लोरोसेंट लाइटें तापदीप्त बल्बों की तुलना में अधिक ऊर्जा-कुशल होती हैं क्योंकि वे कम गर्मी पैदा करती हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_1_12",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "When light travels from one medium to another, which of the following does not change?",
+      "hi": "जब प्रकाश एक माध्यम से दूसरे में जाता है, तो निम्न में से कौन-सी/सा नहीं बदलती/बदलता है?"
+    },
+    "options": {
+      "en": [
+        "Velocity/Speed",
+        "Wavelength",
+        "Frequency",
+        "Refractive Index",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वेग/गति",
+        "तरंगदैर्ध्य",
+        "आवृत्ति",
+        "अपवर्तनांक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Frequency is a property of the source of light and remains constant regardless of the medium. When light enters a denser medium, its speed (v) and wavelength (λ) decrease, but frequency (f) remains unchanged (v = f × λ).",
+      "hi": "• <b>अवधारणा:</b> आवृत्ति प्रकाश के स्रोत का गुण है और माध्यम बदलने पर भी स्थिर रहती है। जब प्रकाश सघन माध्यम में प्रवेश करता है, तो उसका वेग (v) और तरंगदैर्ध्य (λ) कम हो जाते हैं, लेकिन आवृत्ति (f) अपरिवर्तित रहती है (v = f × λ)।"
+    },
+    "whyWrong": {
+      "en": "• Velocity and Wavelength change as light enters a new medium due to change in optical density. Refractive Index is a property of the medium itself, which determines how much light bends.",
+      "hi": "• वेग और तरंगदैर्ध्य बदलते हैं क्योंकि प्रकाश नए माध्यम में प्रवेश करते समय ऑप्टिकल घनत्व के कारण परिवर्तित होता है। अपवर्तनांक माध्यम का अपना गुण है, जो यह निर्धारित करता है कि प्रकाश कितना मुड़ेगा।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Frequency (Source dependent) vs Speed/Wavelength (Medium dependent). • <b>🎯 Next Exam Twist:</b> In refraction, the ratio of speed of light in vacuum to speed in medium is the Refractive Index (μ = c/v).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवृत्ति (स्रोत पर निर्भर) बनाम गति/तरंगदैर्ध्य (माध्यम पर निर्भर)। • <b>🎯 अगला संभावित सवाल:</b> अपवर्तन में, निर्वात में प्रकाश की गति और माध्यम में गति का अनुपात अपवर्तनांक (μ = c/v) कहलाता है।"
+    },
+    "didYouKnow": {
+      "en": "The speed of light is maximum in a vacuum (approx 3 × 10⁸ m/s) and decreases as the optical density of the medium increases.",
+      "hi": "प्रकाश की गति निर्वात में अधिकतम (लगभग 3 × 10⁸ मीटर/सेकंड) होती है और माध्यम का ऑप्टिकल घनत्व बढ़ने पर यह कम हो जाती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_2_13",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "42nd BPSC (Pre)",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "42nd BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The nature of light radiation is:",
+      "hi": "प्रकाश विकिरणों की प्रकृति होती है-"
+    },
+    "options": {
+      "en": [
+        "Like a wave",
+        "Like a particle",
+        "Like both wave and particle",
+        "Like neither wave nor particle"
+      ],
+      "hi": [
+        "तरंग के समान",
+        "कण के समान",
+        "तरंग एवं कण दोनों के समान",
+        "तरंग एवं कण, किसी के समान नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Wave-Particle Duality. Light exhibits wave properties (interference, diffraction) and particle properties (photoelectric effect, Compton effect).",
+      "hi": "• <b>अवधारणा:</b> तरंग-कण द्वैतता। प्रकाश तरंग गुण (व्यतिकरण, विवर्तन) और कण गुण (प्रकाश-विद्युत प्रभाव, कॉम्पटन प्रभाव) दोनों प्रदर्शित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Options (a) and (b) are incomplete as they only describe one aspect of light's dual nature. (d) is incorrect because light is scientifically proven to have both natures.",
+      "hi": "• विकल्प (a) और (b) अधूरे हैं क्योंकि वे प्रकाश की द्वैत प्रकृति के केवल एक पहलू का वर्णन करते हैं। (d) गलत है क्योंकि वैज्ञानिक रूप से सिद्ध है कि प्रकाश में दोनों प्रकृति होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Wave nature explains Interference/Diffraction; Particle nature explains Photoelectric effect. • <b>⚠️ Exam Trap:</b> De Broglie hypothesis states that all matter also exhibits wave-particle duality (λ = h/p).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तरंग प्रकृति व्यतिकरण/विवर्तन की व्याख्या करती है; कण प्रकृति प्रकाश-विद्युत प्रभाव की व्याख्या करती है। • <b>⚠️ परीक्षा ट्रैप:</b> डी ब्रोग्ली परिकल्पना के अनुसार सभी पदार्थ भी तरंग-कण द्वैतता प्रदर्शित करते हैं (λ = h/p)।"
+    },
+    "didYouKnow": {
+      "en": "Albert Einstein won the Nobel Prize in Physics (1921) for his explanation of the Photoelectric effect, which confirmed the particle nature of light (photons).",
+      "hi": "अल्बर्ट आइंस्टीन ने प्रकाश-विद्युत प्रभाव की व्याख्या के लिए भौतिकी में नोबेल पुरस्कार (1921) जीता, जिसने प्रकाश की कण प्रकृति (फोटॉन) की पुष्टि की।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_3_14",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC BAO",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC BAO",
+    "difficulty": "Hard",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "A blue light beam was used to obtain a diffraction pattern using a diffraction grating. If yellow light is used instead of blue light, then-",
+      "hi": "विवर्तन झंझरी (diffraction grating) का उपयोग करके विवर्तन पैटर्न प्राप्त करने के लिए नीली रोशनी की किरण का उपयोग किया गया था। यदि नीली रोशनी के स्थान पर पीली रोशनी का प्रयोग किया जाए, तो-"
+    },
+    "options": {
+      "en": [
+        "The diffraction pattern becomes narrower and denser",
+        "The diffraction pattern does not change",
+        "The diffraction pattern becomes wider and more spread out",
+        "None of the above"
+      ],
+      "hi": [
+        "विवर्तन पैटर्न एक-साथ संकीर्ण और सघन हो जाता है",
+        "विवर्तन पैटर्न नहीं बदलता है",
+        "विवर्तन पैटर्न व्यापक और दूर-दूर हो जाता है",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Diffraction angle (θ) is directly proportional to wavelength (λ) in the formula d sin θ = nλ. Yellow light has a longer wavelength than blue light, leading to a wider diffraction pattern.",
+      "hi": "• <b>अवधारणा:</b> विवर्तन कोण (θ) सूत्र d sin θ = nλ में तरंगदैर्ध्य (λ) के सीधे आनुपातिक होता है। पीली रोशनी की तरंगदैर्ध्य नीली रोशनी से अधिक होती है, जिससे विवर्तन पैटर्न व्यापक हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect because shorter wavelengths (like blue) produce narrower patterns. (b) Incorrect because diffraction is wavelength-dependent.",
+      "hi": "• (a) गलत है क्योंकि छोटी तरंगदैर्ध्य (जैसे नीला) संकीर्ण पैटर्न बनाती हैं। (b) गलत है क्योंकि विवर्तन तरंगदैर्ध्य पर निर्भर करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Longer wavelength (Red/Yellow) = More diffraction/wider pattern; Shorter wavelength (Blue/Violet) = Less diffraction/narrower pattern. • <b>🎯 Next Exam Twist:</b> Why are traffic danger signals red? Because red light has the longest wavelength and scatters the least.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लंबी तरंगदैर्ध्य (लाल/पीला) = अधिक विवर्तन/व्यापक पैटर्न; छोटी तरंगदैर्ध्य (नीला/बैंगनी) = कम विवर्तन/संकीर्ण पैटर्न। • <b>🎯 अगला संभावित सवाल:</b> ट्रैफिक डेंजर सिग्नल लाल क्यों होते हैं? क्योंकि लाल प्रकाश की तरंगदैर्ध्य सबसे लंबी होती है और यह सबसे कम प्रकीर्णित होता है।"
+    },
+    "didYouKnow": {
+      "en": "Diffraction gratings are used in spectrometers to separate light into its constituent wavelengths (colors).",
+      "hi": "विवर्तन झंझरी (Diffraction gratings) का उपयोग स्पेक्ट्रोमीटर में प्रकाश को उसके घटक तरंगदैर्ध्य (रंगों) में अलग करने के लिए किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_4_15",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "39th BPSC (Pre)",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "39th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The sky appears blue because-",
+      "hi": "आकाश नीला लगता है, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "Blue light is more abundant in sunlight than other colors",
+        "Short wavelengths are scattered more by the atmosphere than long wavelengths",
+        "Blue light is more sensitive to the eye",
+        "The atmosphere absorbs long wavelengths more than short wavelengths"
+      ],
+      "hi": [
+        "सूर्य के प्रकाश में नीला रंग और रंगों से अधिक है",
+        "लघु तरंग दीर्घ तरंगों की अपेक्षा वायुमंडल द्वारा अधिक प्रकीर्ण होती है",
+        "नीला रंग नेत्र को अधिक सुग्राही है",
+        "वायुमंडल दीर्घ तरंगदैर्ध्य को लघु तरंगदैर्ध्य की अपेक्षा अधिक अवशोषित करता है"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Rayleigh Scattering. Scattering intensity is inversely proportional to the fourth power of wavelength (I ∝ 1/λ⁴). Blue light has a shorter wavelength, so it scatters more than red light.",
+      "hi": "• <b>अवधारणा:</b> रेले प्रकीर्णन। प्रकीर्णन की तीव्रता तरंगदैर्ध्य की चौथी घात के व्युत्क्रमानुपाती होती है (I ∝ 1/λ⁴)। नीले प्रकाश की तरंगदैर्ध्य कम होती है, इसलिए यह लाल प्रकाश की तुलना में अधिक प्रकीर्णित होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Sunlight contains all colors; blue is not 'more abundant'. (c) Sensitivity of the eye is not the cause of scattering. (d) Absorption is not the primary mechanism for the blue color of the sky.",
+      "hi": "• (a) सूर्य के प्रकाश में सभी रंग होते हैं; नीला रंग 'अधिक' नहीं होता। (c) आंख की संवेदनशीलता प्रकीर्णन का कारण नहीं है। (d) अवशोषण आकाश के नीले रंग का प्राथमिक तंत्र नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Scattering (Sky blue) vs Refraction (Twinkling stars) vs Dispersion (Rainbow). • <b>🎯 Next Exam Twist:</b> Why does the sun appear red at sunset? Because blue light is scattered away, leaving only longer wavelengths (red) to reach our eyes.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रकीर्णन (आकाश नीला) बनाम अपवर्तन (तारों का टिमटिमाना) बनाम वर्ण विक्षेपण (इंद्रधनुष)। • <b>🎯 अगला संभावित सवाल:</b> सूर्यास्त के समय सूर्य लाल क्यों दिखाई देता है? क्योंकि नीला प्रकाश प्रकीर्णित होकर दूर चला जाता है, और केवल लंबी तरंगदैर्ध्य (लाल) हमारी आंखों तक पहुंचती है।"
+    },
+    "didYouKnow": {
+      "en": "Lord Rayleigh explained this phenomenon in 1871, which is why it is called Rayleigh Scattering.",
+      "hi": "लॉर्ड रेले ने 1871 में इस घटना की व्याख्या की थी, इसीलिए इसे रेले प्रकीर्णन कहा जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_5_16",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 3.0",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 3.0",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The phenomenon due to which the sky appears blue is-",
+      "hi": "वह घटना जिसके कारण आकाश नीला दिखाई देता है-"
+    },
+    "options": {
+      "en": [
+        "Reflection of light",
+        "Dispersion of light",
+        "Scattering of light",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रकाश का परावर्तन",
+        "प्रकाश का फैलाव",
+        "प्रकाश का प्रकीर्णन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Rayleigh Scattering is the specific type of scattering responsible for the blue color of the sky.",
+      "hi": "• <b>अवधारणा:</b> रेले प्रकीर्णन वह विशिष्ट प्रकार का प्रकीर्णन है जो आकाश के नीले रंग के लिए जिम्मेदार है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Reflection involves light bouncing off a surface. (b) Dispersion is the splitting of white light into its constituent colors (e.g., prism).",
+      "hi": "• (a) परावर्तन में प्रकाश किसी सतह से टकराकर वापस आता है। (b) वर्ण विक्षेपण श्वेत प्रकाश का उसके घटक रंगों में विभाजन है (जैसे प्रिज्म)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Scattering (Sky) vs Dispersion (Rainbow). • <b>🎯 Next Exam Twist:</b> Tyndall effect is also a form of scattering seen in colloidal solutions.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रकीर्णन (आकाश) बनाम वर्ण विक्षेपण (इंद्रधनुष)। • <b>🎯 अगला संभावित सवाल:</b> टिंडल प्रभाव भी प्रकीर्णन का एक रूप है जो कोलाइडल घोल में देखा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "If the Earth had no atmosphere, the sky would appear black even during the day, as there would be no particles to scatter sunlight.",
+      "hi": "यदि पृथ्वी पर वायुमंडल नहीं होता, तो दिन में भी आकाश काला दिखाई देता, क्योंकि सूर्य के प्रकाश को प्रकीर्णित करने के लिए कोई कण नहीं होते।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_6_17",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The twinkling of stars in the night sky can be explained by:",
+      "hi": "रात के समय में खुले आकाश में तारों के टिमटिमाने को किससे समझाया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Refraction of light",
+        "Reflection of light",
+        "Polarization of light",
+        "Interference of light",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रकाश का अपवर्तन",
+        "प्रकाश का परावर्तन",
+        "प्रकाश का ध्रुवीकरण",
+        "प्रकाश का व्यतिकरण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Atmospheric Refraction. As starlight enters the Earth's atmosphere, it passes through layers of varying density and temperature, causing it to bend (refract) continuously.",
+      "hi": "• <b>अवधारणा:</b> वायुमंडलीय अपवर्तन। जैसे ही तारों का प्रकाश पृथ्वी के वायुमंडल में प्रवेश करता है, यह अलग-अलग घनत्व और तापमान की परतों से गुजरता है, जिससे यह लगातार मुड़ता (अपवर्तित) रहता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Reflection is light bouncing off a surface. (c) Polarization restricts light waves to a single plane. (d) Interference is the superposition of two or more waves.",
+      "hi": "• (b) परावर्तन प्रकाश का सतह से टकराकर लौटना है। (c) ध्रुवीकरण प्रकाश तरंगों को एक ही तल तक सीमित करता है। (d) व्यतिकरण दो या दो से अधिक तरंगों का अध्यारोपण है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Twinkling = Refraction; Planets don't twinkle because they are closer and appear as extended sources. • <b>🎯 Next Exam Twist:</b> Atmospheric refraction also causes the sun to appear slightly before sunrise and after sunset.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टिमटिमाना = अपवर्तन; ग्रह नहीं टिमटिमाते क्योंकि वे करीब हैं और विस्तारित स्रोत के रूप में दिखाई देते हैं। • <b>🎯 अगला संभावित सवाल:</b> वायुमंडलीय अपवर्तन के कारण ही सूर्योदय से थोड़ा पहले और सूर्यास्त के बाद भी सूर्य दिखाई देता है।"
+    },
+    "didYouKnow": {
+      "en": "Stars are point sources of light, which is why their light is easily affected by atmospheric turbulence, leading to the twinkling effect.",
+      "hi": "तारे प्रकाश के बिंदु स्रोत हैं, इसीलिए उनका प्रकाश वायुमंडलीय अशांति से आसानी से प्रभावित होता है, जिससे टिमटिमाने का प्रभाव पैदा होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_7_18",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is responsible for the formation of a shadow?",
+      "hi": "निम्न में से कौन छाया की उत्पत्ति के लिए जिम्मेदार है?"
+    },
+    "options": {
+      "en": [
+        "Polarization",
+        "Rectilinear propagation of light",
+        "Diffraction",
+        "Interference"
+      ],
+      "hi": [
+        "ध्रुवीकरण",
+        "प्रकाश का ऋजुरेखीय प्रसार",
+        "विवर्तन",
+        "व्यतिकरण"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Rectilinear propagation means light travels in a straight line. When an opaque object blocks this path, a shadow is formed.",
+      "hi": "• <b>अवधारणा:</b> ऋजुरेखीय प्रसार का अर्थ है कि प्रकाश सीधी रेखा में चलता है। जब कोई अपारदर्शी वस्तु इस पथ को अवरुद्ध करती है, तो छाया बनती है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (c), and (d) are wave phenomena that occur when light interacts with obstacles or other waves, but they do not define the basic formation of a shadow.",
+      "hi": "• (a), (c), और (d) तरंग घटनाएं हैं जो तब होती हैं जब प्रकाश बाधाओं या अन्य तरंगों के साथ संपर्क करता है, लेकिन वे छाया के मूल निर्माण को परिभाषित नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Shadow formation is the simplest proof of light's rectilinear propagation. • <b>🎯 Next Exam Twist:</b> Umbra (darkest part) and Penumbra (lighter part) are regions of a shadow.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> छाया का निर्माण प्रकाश के ऋजुरेखीय प्रसार का सबसे सरल प्रमाण है। • <b>🎯 अगला संभावित सवाल:</b> प्रच्छाया (सबसे गहरा भाग) और उपच्छाया (हल्का भाग) छाया के क्षेत्र हैं।"
+    },
+    "didYouKnow": {
+      "en": "The size of a shadow depends on the distance between the light source, the object, and the screen.",
+      "hi": "छाया का आकार प्रकाश स्रोत, वस्तु और स्क्रीन के बीच की दूरी पर निर्भर करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p8_8_19",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "68th BPSC (Pre)",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "68th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "A large number of thin black stripes are made on the surface of a convex lens with a focal length of 20 cm to form an image of a white horse. What will that image be like?",
+      "hi": "20 सेमी. फोकस दूरी के एक उत्तल लेंस की सतह पर सफेद घोड़े का प्रतिबिंब बनाने के लिए बड़ी संख्या में काले रंग की पतली पट्टियां बनाई जाती हैं। वह प्रतिबिंब कैसा होगा?"
+    },
+    "options": {
+      "en": [
+        "A horse with low brightness",
+        "A zebra with black stripes",
+        "A horse with black stripes",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कम चमक वाला एक घोड़ा",
+        "काली पट्टियों का एक ज़ेबरा",
+        "काली पट्टियों का एक घोड़ा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A lens forms a complete image of an object even if parts of the lens are blocked. The black stripes reduce the total amount of light passing through, resulting in a dimmer image.",
+      "hi": "• <b>अवधारणा:</b> लेंस वस्तु का पूरा प्रतिबिंब बनाता है, भले ही लेंस के कुछ हिस्से अवरुद्ध हों। काली पट्टियां गुजरने वाले प्रकाश की कुल मात्रा को कम कर देती हैं, जिससे प्रतिबिंब की चमक कम हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "• (b) and (c) are incorrect because the lens does not project the stripes onto the image; it simply reduces the intensity of the entire image.",
+      "hi": "• (b) और (c) गलत हैं क्योंकि लेंस पट्टियों को प्रतिबिंब पर प्रोजेक्ट नहीं करता है; यह केवल पूरे प्रतिबिंब की तीव्रता को कम करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Blocking part of a lens reduces intensity (brightness), not the completeness of the image. • <b>🎯 Next Exam Twist:</b> If you cover half of a lens, the image remains full but becomes half as bright.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लेंस के एक हिस्से को ढकने से तीव्रता (चमक) कम होती है, प्रतिबिंब की पूर्णता नहीं। • <b>🎯 अगला संभावित सवाल:</b> यदि आप लेंस का आधा हिस्सा ढक दें, तो प्रतिबिंब पूरा रहता है लेकिन आधा चमकीला हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "This principle is used in photography where aperture size controls light intensity without changing the image frame.",
+      "hi": "इस सिद्धांत का उपयोग फोटोग्राफी में किया जाता है जहां एपर्चर का आकार इमेज फ्रेम को बदले बिना प्रकाश की तीव्रता को नियंत्रित करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p9_1_20",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "9th-10th",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "9th-10th",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "A convex lens has a focal length fL = 10 cm. What will happen if it is immersed in water?",
+      "hi": "एक उत्तल लेंस की फोकस दूरी fL = 10 सेमी. है। पानी में इसे डुबोने पर यह कार्य करेगा-"
+    },
+    "options": {
+      "en": [
+        "Like a convex lens of fL = 10 cm",
+        "Like a concave lens of fL = 10 cm",
+        "Like a convex lens of fL > 10 cm",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "fL = 10 सेमी. के एक उत्तल लेंस की तरह",
+        "fL = 10 सेमी. के एक अवतल लेंस की तरह",
+        "fL > 10 सेमी. के एक उत्तल लेंस की तरह",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to the Lens Maker's Formula, 1/f = (μ - 1)(1/R₁ - 1/R₂). When a lens is immersed in a medium (water) with refractive index μ_m, the effective refractive index becomes (μ_lens/μ_medium - 1). Since the refractive index of water (1.33) is greater than air (1.0), the term (μ - 1) decreases, causing the focal length 'f' to increase.",
+      "hi": "• <b>अवधारणा:</b> लेंस मेकर सूत्र 1/f = (μ - 1)(1/R₁ - 1/R₂) के अनुसार, जब लेंस को पानी (μ_m = 1.33) में डुबोया जाता है, तो प्रभावी अपवर्तनांक (μ_lens/μ_medium - 1) कम हो जाता है। चूंकि (μ - 1) का मान कम हो जाता है, इसलिए फोकस दूरी 'f' का मान बढ़ जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: Focal length changes because the refractive index of the surrounding medium changes. • (b) Incorrect: The lens remains convex as long as the refractive index of the lens material is greater than the medium. • (d) & (e) Incorrect: Option (c) is the correct physical outcome.",
+      "hi": "• (a) गलत: माध्यम का अपवर्तनांक बदलने से फोकस दूरी बदल जाती है। • (b) गलत: लेंस उत्तल ही रहता है क्योंकि लेंस का अपवर्तनांक पानी से अधिक है। • (d) और (e) गलत: विकल्प (c) सही भौतिक परिणाम है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lens in water: Focal length increases, Power decreases. Lens in a medium with refractive index equal to the lens: Focal length becomes infinite (acts as a plane glass plate). • <b>🎯 Next Exam Twist:</b> What happens to the power of a lens when immersed in water? (Answer: Power decreases because P = 1/f).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पानी में लेंस: फोकस दूरी बढ़ती है, शक्ति (Power) घटती है। यदि लेंस को उसी अपवर्तनांक वाले द्रव में डुबोया जाए, तो वह समतल कांच की प्लेट की तरह व्यवहार करेगा। • <b>🎯 अगला संभावित सवाल:</b> पानी में डुबोने पर लेंस की शक्ति पर क्या प्रभाव पड़ेगा? (उत्तर: शक्ति घट जाएगी क्योंकि P = 1/f)।"
+    },
+    "didYouKnow": {
+      "en": "The Lens Maker's formula is crucial for designing optical instruments like microscopes and telescopes. A common BPSC/SSC PYQ fact is that the focal length of a lens is independent of the color of light in a vacuum, but in a medium, it varies due to dispersion.",
+      "hi": "लेंस मेकर सूत्र सूक्ष्मदर्शी और दूरबीन जैसे ऑप्टिकल उपकरणों के डिजाइन के लिए महत्वपूर्ण है। BPSC/SSC का एक सामान्य PYQ तथ्य यह है कि निर्वात में लेंस की फोकस दूरी प्रकाश के रंग पर निर्भर नहीं करती, लेकिन माध्यम में वर्ण-विक्षेपण (dispersion) के कारण यह बदल जाती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p9_2_21",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The vision defect 'Near-sightedness' is known as:",
+      "hi": "दृष्टि की खराबी ‘निकट दृष्टि’ को _____ के नाम से जाना जाता है।"
+    },
+    "options": {
+      "en": [
+        "Hypermetropia",
+        "Presbyopia",
+        "Glaucoma",
+        "Cataract",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "हाइपरमेट्रोपिया",
+        "प्रेस्बायोपिया",
+        "ग्लूकोमा",
+        "मोतियाबिंद",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Near-sightedness is medically termed 'Myopia'. Since 'Myopia' is not listed in options (a) through (d), the correct choice is (e).",
+      "hi": "• <b>अवधारणा:</b> निकट दृष्टि दोष को चिकित्सकीय रूप से 'मायोपिया' (Myopia) कहा जाता है। चूंकि 'मायोपिया' विकल्पों (a) से (d) में नहीं है, इसलिए सही उत्तर (e) है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Hypermetropia: Long-sightedness. • (b) Presbyopia: Old-age vision defect. • (c) Glaucoma: Increased intraocular pressure. • (d) Cataract: Clouding of the lens.",
+      "hi": "• (a) हाइपरमेट्रोपिया: दूर दृष्टि दोष। • (b) प्रेस्बायोपिया: वृद्धावस्था में होने वाला दृष्टि दोष। • (c) ग्लूकोमा: आंखों का उच्च दबाव। • (d) मोतियाबिंद: लेंस का धुंधला होना।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Myopia (Near) vs Hypermetropia (Far). Myopia is corrected by Concave lens; Hypermetropia by Convex lens. • <b>⚠️ Exam Trap:</b> Never confuse 'Myopia' with 'Presbyopia' (often seen in elderly).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मायोपिया (निकट) vs हाइपरमेट्रोपिया (दूर)। मायोपिया को अवतल लेंस से ठीक किया जाता है; हाइपरमेट्रोपिया को उत्तल लेंस से। • <b>⚠️ परीक्षा ट्रैप:</b> 'मायोपिया' को 'प्रेस्बायोपिया' (जो अक्सर बुजुर्गों में होता है) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Myopia occurs when the eyeball becomes too long or the cornea is too curved, causing light to focus in front of the retina instead of on it.",
+      "hi": "मायोपिया तब होता है जब नेत्रगोलक (eyeball) बहुत लंबा हो जाता है या कॉर्निया बहुत अधिक मुड़ा हुआ होता है, जिससे प्रकाश रेटिना पर फोकस होने के बजाय उसके सामने फोकस हो जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p9_3_22",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "11th-12th",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "11th-12th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Myopia is a disease in which a person cannot see:",
+      "hi": "मायोपिया वह बीमारी है, जिसमें व्यक्ति देख नहीं पाता है-"
+    },
+    "options": {
+      "en": [
+        "Distant objects clearly",
+        "Near objects clearly",
+        "Both near and distant objects clearly",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दूर की वस्तुएं स्पष्ट रूप से",
+        "पास की वस्तुएं स्पष्ट रूप से",
+        "पास की तथा दूर की वस्तुएं स्पष्ट रूप से",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Myopia (Near-sightedness) allows a person to see nearby objects clearly, but distant objects appear blurred because the image forms before the retina.",
+      "hi": "• <b>अवधारणा:</b> मायोपिया (निकट दृष्टि दोष) में व्यक्ति पास की वस्तुओं को स्पष्ट देख सकता है, लेकिन दूर की वस्तुएं धुंधली दिखाई देती हैं क्योंकि प्रतिबिंब रेटिना के सामने बनता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) This describes Hypermetropia (Long-sightedness). • (c) This describes normal vision. • (d) & (e) Incorrect as (a) is the standard definition.",
+      "hi": "• (b) यह हाइपरमेट्रोपिया (दूर दृष्टि दोष) को दर्शाता है। • (c) यह सामान्य दृष्टि को दर्शाता है। • (d) और (e) गलत हैं क्योंकि (a) मानक परिभाषा है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Remember the name: 'Near-sightedness' means you can see 'Near' things well. The defect is the inability to see 'Far' things.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाम याद रखें: 'निकट दृष्टि दोष' का मतलब है कि आप 'निकट' की चीजें अच्छी तरह देख सकते हैं। दोष 'दूर' की चीजें न देख पाने का है।"
+    },
+    "didYouKnow": {
+      "en": "Myopia is increasingly common globally due to excessive screen time, a phenomenon often called 'Digital Eye Strain'.",
+      "hi": "स्क्रीन के अत्यधिक उपयोग के कारण मायोपिया विश्व स्तर पर तेजी से बढ़ रहा है, जिसे अक्सर 'डिजिटल आई स्ट्रेन' कहा जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p9_4_23",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Near-sightedness can be treated by using:",
+      "hi": "निकट दृष्टि दोष किसके प्रयोग से उपचारित किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Convex lens",
+        "Concave lens",
+        "Convexo-concave lens",
+        "Concavo-convex lens",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "उत्तल लेंस",
+        "अवतल लेंस",
+        "उत्तलावतल लेंस",
+        "अवतलोत्तल लेंस",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In Myopia, the image forms before the retina. A concave lens (diverging lens) is used to diverge the incoming light rays so that the image is pushed back onto the retina.",
+      "hi": "• <b>अवधारणा:</b> मायोपिया में प्रतिबिंब रेटिना के सामने बनता है। अवतल लेंस (अपसारी लेंस) का उपयोग प्रकाश किरणों को फैलाने के लिए किया जाता है ताकि प्रतिबिंब वापस रेटिना पर बन सके।"
+    },
+    "whyWrong": {
+      "en": "• (a) Convex lens: Used for Hypermetropia (Long-sightedness). • (c) & (d) These are complex lens types not used for standard myopia correction.",
+      "hi": "• (a) उत्तल लेंस: हाइपरमेट्रोपिया (दूर दृष्टि दोष) के लिए उपयोग किया जाता है। • (c) और (d) ये जटिल लेंस प्रकार हैं जो सामान्य मायोपिया सुधार के लिए उपयोग नहीं किए जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Which lens is used for Astigmatism? (Answer: Cylindrical lens).",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> अबिंदुकता (Astigmatism) के लिए किस लेंस का उपयोग किया जाता है? (उत्तर: बेलनाकार लेंस)।"
+    },
+    "didYouKnow": {
+      "en": "The power of a concave lens is negative, which is why myopic prescriptions always have a minus (-) sign.",
+      "hi": "अवतल लेंस की शक्ति ऋणात्मक होती है, इसीलिए मायोपिया के चश्मे के नंबर हमेशा माइनस (-) चिह्न के साथ होते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p9_5_24",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The vision defect in which a person cannot see distant objects clearly but can see near objects clearly is called:",
+      "hi": "दृष्टि दोष जिसमें व्यक्ति दूर की वस्तुओं को तो स्पष्ट नहीं देख पाता, लेकिन पास की वस्तुओं को स्पष्ट देख पाता है, वह दृष्टि दोष क्या कहलाता है?"
+    },
+    "options": {
+      "en": [
+        "Near-sightedness (Myopia)",
+        "Long-sightedness (Hypermetropia)",
+        "Presbyopia",
+        "None of the above"
+      ],
+      "hi": [
+        "निकटदृष्टि दोष",
+        "दीर्घदृष्टि",
+        "जरादूरदृष्टि",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Myopia is defined by the inability to focus on distant objects while maintaining clear vision for near objects.",
+      "hi": "• <b>अवधारणा:</b> मायोपिया को दूर की वस्तुओं पर ध्यान केंद्रित करने में असमर्थता के रूप में परिभाषित किया गया है, जबकि पास की वस्तुओं के लिए दृष्टि स्पष्ट रहती है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Hypermetropia: Can see distant objects, but not near ones. • (c) Presbyopia: Loss of accommodation due to aging, affecting both near and far vision.",
+      "hi": "• (b) हाइपरमेट्रोपिया: दूर की वस्तुएं देख सकता है, लेकिन पास की नहीं। • (c) प्रेस्बायोपिया: उम्र बढ़ने के कारण समायोजन क्षमता का नुकसान, जो पास और दूर दोनों की दृष्टि को प्रभावित करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always map the defect name to the object distance it CANNOT see. Near-sighted = Cannot see Far. Long-sighted = Cannot see Near.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हमेशा दोष के नाम को उस वस्तु की दूरी से जोड़ें जिसे वह 'नहीं' देख सकता। निकट दृष्टि = दूर की नहीं देख सकता। दूर दृष्टि = पास की नहीं देख सकता।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Presbyopia' comes from Greek words meaning 'old man' and 'eye', reflecting its age-related nature.",
+      "hi": "'प्रेस्बायोपिया' शब्द ग्रीक शब्दों से आया है जिसका अर्थ है 'बूढ़ा आदमी' और 'आंख', जो इसकी उम्र से संबंधित प्रकृति को दर्शाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p9_6_25",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The image formed by a concave mirror is real, inverted, and equal to the size of the object. What should be the position of the object?",
+      "hi": "अवतल दर्पण द्वारा बनाया गया प्रतिबिंब वास्तविक, उल्टा और वस्तु के आकार के बराबर होता है। वस्तु की स्थिति कैसी होनी चाहिए?"
+    },
+    "options": {
+      "en": [
+        "Beyond the center of curvature",
+        "At the focus",
+        "At the center of curvature",
+        "Between focus and center of curvature"
+      ],
+      "hi": [
+        "वक्रता केंद्र से परे",
+        "फोकस पर",
+        "वक्रता के केंद्र पर",
+        "फोकस और वक्रता केंद्र के बीच"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> For a concave mirror, when an object is placed at the center of curvature (C), the image is formed at C, and it is real, inverted, and of the same size as the object.",
+      "hi": "• <b>अवधारणा:</b> अवतल दर्पण के लिए, जब वस्तु को वक्रता केंद्र (C) पर रखा जाता है, तो प्रतिबिंब C पर ही बनता है, और यह वास्तविक, उल्टा तथा वस्तु के आकार के बराबर होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Beyond C: Image is between C and F, diminished. • (b) At F: Image is at infinity. • (d) Between F and C: Image is beyond C, magnified.",
+      "hi": "• (a) C से परे: प्रतिबिंब C और F के बीच बनता है, छोटा होता है। • (b) F पर: प्रतिबिंब अनंत पर बनता है। • (d) F और C के बीच: प्रतिबिंब C से परे बनता है, बड़ा होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Concave Mirror Table: Object at C -> Image at C (Same size). Object at F -> Image at Infinity. Object between P and F -> Virtual and Magnified (Only case for virtual image).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अवतल दर्पण तालिका: वस्तु C पर -> प्रतिबिंब C पर (समान आकार)। वस्तु F पर -> प्रतिबिंब अनंत पर। वस्तु P और F के बीच -> आभासी और बड़ा (आभासी प्रतिबिंब का एकमात्र मामला)।"
+    },
+    "didYouKnow": {
+      "en": "Concave mirrors are used in solar furnaces and headlights because they can concentrate parallel light rays at a single point (focus).",
+      "hi": "अवतल दर्पणों का उपयोग सौर भट्टियों और हेडलाइट्स में किया जाता है क्योंकि वे समानांतर प्रकाश किरणों को एक बिंदु (फोकस) पर केंद्रित कर सकते हैं।"
+    },
+    "subSubject": "Physics"
   }
 ];
