@@ -22879,61 +22879,60 @@ window.MASTER_QUESTIONS = [
     }
   },
   {
-    "id": "bpsc_tre3_11_12_chem_2024_146",
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_2_7",
     "subject": "Science",
-    "subSubject": "Chemistry",
-    "topic": "Amines (Physical Properties)",
+    "topic": "Atomic Structure",
     "source": {
-      "exam": "BPSC TRE 3.0 (11-12 Chemistry)",
-      "stage": "Class 11-12 (PGT) • Part-III Chemistry",
-      "date": "2024",
-      "shift": "Series E"
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
     },
     "exams": [
-      "BPSC TRE 3.0",
-      "BPSC TRE 3.0 (11-12 Chemistry)"
+      "BPSC"
     ],
-    "stage": "Class 11-12 (PGT)",
-    "difficulty": "Easy",
-    "year": "2024",
-    "shift": "Series E",
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
     "q": {
-      "en": "Which of the following statements is INCORRECT?",
-      "hi": "निम्नलिखित में से कौन-सा कथन गलत है?"
+      "en": "Which of the following statements is incorrect?",
+      "hi": "निम्नलिखित में से कौन-सा विकल्प गलत है?"
     },
     "options": {
       "en": [
-        "Lower aliphatic amines are soluble in water",
-        "Higher amines are essentially insoluble in water",
-        "Amines are more polar than alcohols",
-        "More than one of the above",
-        "None of the above"
+        "The atom is electrically neutral due to the presence of protons and electrons inside the nucleus.",
+        "Electrons are negatively charged and have negligible mass.",
+        "Atomic number is the number of protons in an atom of an element.",
+        "Isotopes are useful in nuclear fuel, medicine, carbon dating, etc.",
+        "None of the above/More than one of the above"
       ],
       "hi": [
-        "निम्न एलिफैटिक ऐमीन पानी में घुलनशील होते हैं",
-        "उच्च ऐमीन अनिवार्य रूप से पानी में अघुलनशील होते हैं",
-        "ऐमीन अल्कोहल की तुलना में अधिक ध्रुवीय होते हैं",
-        "उपर्युक्त में से एक से अधिक",
-        "उपर्युक्त में से कोई नहीं"
+        "नाभिक के अंदर प्रोटॉनों और इलेक्ट्रॉनों की उपस्थिति के कारण परमाणु विद्युत रूप से उदासीन होता है।",
+        "इलेक्ट्रॉन ऋण आवेशित होते हैं तथा इनका द्रव्यमान नगण्य होता है।",
+        "परमाणु संख्या एक तत्व के परमाणु में प्रोटॉनों की संख्या है।",
+        "समस्थानिक परमाणु ईंधन के रूप में, चिकित्सा क्षेत्र में, कार्बन डेटिंग आदि में उपयोगी होते हैं।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
       ]
     },
-    "correct": 2,
+    "correct": 0,
     "whyCorrect": {
-      "en": "Statement C is INCORRECT: Oxygen (EN = 3.5) is more electronegative than Nitrogen (EN = 3.0). Therefore, the O–H bond in alcohols is MORE polar than the N–H bond in amines—meaning alcohols are more polar and form stronger hydrogen bonds than amines.",
-      "hi": "कथन C गलत है: ऑक्सीजन की विद्युतऋणात्मकता (3.5) नाइट्रोजन (3.0) से अधिक होने के कारण अल्कोहल (O–H), ऐमीन (N–H) की तुलना में अधिक ध्रुवीय होते हैं, न कि ऐमीन।"
+      "en": "• <b>Concept:</b> Statement (a) is incorrect because electrons are located in orbits <b>outside</b> the nucleus, not inside it. • An atom is electrically neutral because the number of protons (positive) equals the number of electrons (negative).",
+      "hi": "• <b>अवधारणा:</b> कथन (a) गलत है क्योंकि इलेक्ट्रॉन नाभिक के <b>बाहर</b> कक्षाओं में स्थित होते हैं, न कि उसके अंदर। • परमाणु विद्युत रूप से उदासीन होता है क्योंकि प्रोटॉन (धनात्मक) की संख्या इलेक्ट्रॉनों (ऋणात्मक) की संख्या के बराबर होती है।"
     },
     "whyWrong": {
-      "en": "Statements A and B are true: lower amines dissolve in water via H-bonding, while higher amines become insoluble as the hydrophobic alkyl chain grows.",
-      "hi": "कथन A और B दोनों सत्य हैं (निम्न ऐमीन जल में घुलनशील और उच्च ऐमीन अघुलनशील होते हैं)।"
+      "en": "• (b) is correct: Electrons have negligible mass. (c) is correct: Atomic number (Z) = number of protons. (d) is correct: Isotopes like U-235 (fuel), Co-60 (medicine), and C-14 (dating) are widely used.",
+      "hi": "• (b) सही है: इलेक्ट्रॉनों का द्रव्यमान नगण्य होता है। (c) सही है: परमाणु संख्या (Z) = प्रोटॉनों की संख्या। (d) सही है: यूरेनियम-235 (ईंधन), कोबाल्ट-60 (चिकित्सा), और कार्बन-14 (डेटिंग) जैसे समस्थानिक व्यापक रूप से उपयोग किए जाते हैं।"
     },
     "keyTakeaway": {
-      "en": "Polarity & H-bond Strength: Alcohols (R–OH) > Amines (R–NH₂) > Alkanes (R–H). Hence, alcohols have higher boiling points and higher water solubility than comparable amines.",
-      "hi": "ध्रुवीयता व हाइड्रोजन बंध शक्ति: अल्कोहल > ऐमीन > एल्केन।"
+      "en": "• <b>⚠️ Exam Trap:</b> Examiners often swap 'inside' and 'outside' for electron location to test conceptual clarity. • <b>🎯 Next Exam Twist:</b> What is the difference between atomic mass and mass number? (Mass number is an integer, atomic mass is the weighted average).",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> परीक्षक अक्सर वैचारिक स्पष्टता का परीक्षण करने के लिए इलेक्ट्रॉन की स्थिति के लिए 'अंदर' और 'बाहर' को आपस में बदल देते हैं। • <b>🎯 अगला संभावित सवाल:</b> परमाणु द्रव्यमान और द्रव्यमान संख्या में क्या अंतर है? (द्रव्यमान संख्या एक पूर्णांक है, परमाणु द्रव्यमान भारित औसत है)।"
     },
     "didYouKnow": {
-      "en": "Among isomeric amines, boiling point order is: Primary (1°) > Secondary (2°) > Tertiary (3°), because 3° amines have no N–H hydrogen for intermolecular H-bonding.",
-      "hi": "समावयवी ऐमीनों के क्वथनांक का क्रम 1° > 2° > 3° होता है क्योंकि 3° ऐमीन में अंतराआणविक हाइड्रोजन बंध नहीं बनता।"
-    }
+      "en": "Carbon-14 dating is based on the decay of the radioactive isotope C-14, which has a half-life of approximately 5,730 years.",
+      "hi": "कार्बन-14 डेटिंग रेडियोधर्मी समस्थानिक C-14 के क्षय पर आधारित है, जिसकी अर्ध-आयु लगभग 5,730 वर्ष है।"
+    },
+    "subSubject": "Chemistry"
   },
   {
     "id": "bpsc_tre3_11_12_chem_2024_147",
@@ -40508,5 +40507,2222 @@ window.MASTER_QUESTIONS = [
       "hi": "संधारित्र 'DC ब्लॉक' के रूप में कार्य करते हैं क्योंकि शून्य आवृत्ति पर उनका प्रतिघात अनंत होता है, जो प्रत्यक्ष धारा (DC) को गुजरने से रोकता है।"
     },
     "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_1_15",
+    "subject": "Science",
+    "topic": "Space Technology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Research and development in space science is credited to-",
+      "hi": "अंतरिक्ष विज्ञान पर अनुसंधान और विकास का श्रेय जाता है-"
+    },
+    "options": {
+      "en": [
+        "S. S. Bhatnagar",
+        "V. Sarabhai",
+        "S. Z. Qasim",
+        "C. V. Raman"
+      ],
+      "hi": [
+        "एस. एस. भटनागर को",
+        "वी. साराभाई को",
+        "एस. जेड. कासिम को",
+        "सी. वी. रमन को"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dr. Vikram Sarabhai is widely regarded as the Father of the Indian Space Programme.<br>• He was the founding chairman of INCOSPAR (Indian National Committee for Space Research) established in 1962, which later paved the way for the creation of ISRO in 1969.",
+      "hi": "• <b>अवधारणा:</b> डॉ. विक्रम साराभाई को भारतीय अंतरिक्ष कार्यक्रम का जनक माना जाता है।<br>• वे 1962 में स्थापित INCOSPAR (भारतीय राष्ट्रीय अंतरिक्ष अनुसंधान समिति) के संस्थापक अध्यक्ष थे, जिसने आगे चलकर 1969 में ISRO के गठन का मार्ग प्रशस्त किया।"
+    },
+    "whyWrong": {
+      "en": "• (a) S. S. Bhatnagar was a renowned chemist and the first Director-General of CSIR.<br>• (c) S. Z. Qasim was an eminent marine biologist associated with India's Antarctic expeditions.<br>• (d) C. V. Raman was a Nobel laureate physicist famous for the Raman Effect.",
+      "hi": "• (a) एस. एस. भटनागर एक प्रसिद्ध रसायनज्ञ और CSIR के पहले महानिदेशक थे।<br>• (c) एस. जेड. कासिम एक प्रख्यात समुद्री जीवविज्ञानी थे जो भारत के अंटार्कटिक अभियानों से जुड़े थे।<br>• (d) सी. वी. रमन रमन प्रभाव के लिए प्रसिद्ध नोबेल पुरस्कार विजेता भौतिकবিদ थे।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vikram Sarabhai led Space Research, whereas Homi J. Bhabha led the Nuclear Energy Program.<br><br>• <b>⚠️ Exam Trap:</b> Do not confuse INCOSPAR (1962) with ISRO (1969); INCOSPAR was the precursor committee.<br><br>• <b>🎯 Next Exam Twist:</b> Questions frequently ask for the founding year of ISRO (August 15, 1969) or its current headquarters (Bengaluru).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विक्रम साराभाई ने अंतरिक्ष अनुसंधान का नेतृत्व किया, जबकि होमी जे. भाभा ने परमाणु ऊर्जा कार्यक्रम का नेतृत्व किया।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> INCOSPAR (1962) को ISRO (1969) न समझें; INCOSPAR पूर्ववर्ती समिति थी।<br><br>• <b>🎯 अगला संभावित सवाल:</b> परीक्षाओं में अक्सर ISRO के स्थापना वर्ष (15 अगस्त 1969) या उसके मुख्यालय (बेंगलुरु) के बारे में पूछा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Dr. Vikram Sarabhai successfully convinced the Indian government to invest in space technology immediately after independence, realizing its immense potential for national development and communication.",
+      "hi": "डॉ. विक्रम साराभाई ने स्वतंत्रता के तुरंत बाद भारतीय सरकार को अंतरिक्ष प्रौद्योगिकी में निवेश करने के लिए राजी किया, क्योंकि वे राष्ट्रीय विकास और संचार के लिए इसकी अपार संभावनाओं को समझ चुके थे।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_2_16",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The father of the Indian program in atomic energy is-",
+      "hi": "परमाणु ऊर्जा में भारतीय कार्यक्रम के जनक हैं-"
+    },
+    "options": {
+      "en": [
+        "S. A. Bose",
+        "H. J. Bhabha",
+        "S. Chandrasekhar",
+        "S. S. Bhatnagar"
+      ],
+      "hi": [
+        "एस. ए. बोस",
+        "एच. जे. भाभा",
+        "एस. चंद्रशेखर",
+        "एस. एस. भटनागर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dr. Homi Jehangir Bhabha is universally recognized as the father of India's nuclear energy program.<br>• He was the founding Chairman of the Atomic Energy Commission (AEC), established on August 10, 1948.",
+      "hi": "• <b>अवधारणा:</b> डॉ. होमी जहांगीर भाभा को सर्वसम्मति से भारत के परमाणु ऊर्जा कार्यक्रम का जनक माना जाता है।<br>• वे 10 अगस्त 1948 को स्थापित परमाणु ऊर्जा आयोग (AEC) के संस्थापक अध्यक्ष थे।"
+    },
+    "whyWrong": {
+      "en": "• (a) S. N. Bose (Satyendra Nath Bose) is renowned for Bose-Einstein statistics.<br>• (c) S. Chandrasekhar won the Nobel Prize in Physics for his work on stellar evolution (Chandrasekhar limit).<br>• (d) S. S. Bhatnagar was a pioneer in industrial research and CSIR.",
+      "hi": "• (a) एस. एन. बोस (सत्येंद्र नाथ बोस) बोस-आइंस्टीन सांख्यिकी के लिए प्रसिद्ध हैं।<br>• (c) एस. चंद्रशेखर ने तारों के विकास (चंद्रशेखर सीमा) पर अपने काम के लिए भौतिकी में नोबेल पुरस्कार जीता।<br>• (d) एस. एस. भटनागर औद्योगिक अनुसंधान और CSIR के अग्रदूत थे।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Bhabha = Nuclear Program, Sarabhai = Space Program.<br><br>• <b>⚠️ Exam Trap:</b> Bhabha Atomic Research Centre (BARC) was originally established as the Atomic Energy Establishment, Trombay (AEET) in 1954 and renamed later in honor of Dr. Bhabha.<br><br>• <b>🎯 Next Exam Twist:</b> Expect questions on the establishment date of the Atomic Energy Commission (10 August 1948).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> भाभा = परमाणु कार्यक्रम, साराभाई = अंतरिक्ष कार्यक्रम।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> भाभा परमाणु अनुसंधान केंद्र (BARC) मूल रूप से 1954 में ट्रॉम्बे में परमाणु ऊर्जा स्थापना (AEET) के रूप में स्थापित किया गया था।<br><br>• <b>🎯 अगला संभावित सवाल:</b> परमाणु ऊर्जा आयोग की स्थापना की तिथि (10 अगस्त 1948) पर प्रश्न पूछे जा सकते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Dr. Homi J. Bhabha envisioned India's three-stage nuclear power program to utilize the country's vast thorium reserves instead of relying solely on scarce uranium.",
+      "hi": "डॉ. होमी जे. भाभा ने दुर्लभ यूरेनियम पर निर्भर रहने के बजाय देश के विशाल थोरियम भंडार का उपयोग करने के लिए भारत के तीन-चरण वाले परमाणु ऊर्जा कार्यक्रम की परिकल्पना की थी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_3_17",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In using atomic power for peaceful purposes, India is far ahead of which country?",
+      "hi": "शांति उद्देश्यों हेतु परमाणु शक्ति का उपयोग करने में भारत किस देश से बहुत ही ज्यादा आगे है?"
+    },
+    "options": {
+      "en": [
+        "China",
+        "Pakistan",
+        "France",
+        "England"
+      ],
+      "hi": [
+        "चीन",
+        "पाकिस्तान",
+        "फ्रांस",
+        "इंग्लैंड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> India enacted the Atomic Energy Act in 1948, explicitly declaring its policy to harness atomic energy for peaceful progress and electricity generation.<br>• Compared to Pakistan, India's nuclear infrastructure encompasses vast applications in medicine, agriculture, and power generation.",
+      "hi": "• <b>अवधारणा:</b> भारत ने 1948 में परमाणु ऊर्जा अधिनियम पारित किया, जिसमें शांतिपूर्ण प्रगति और बिजली उत्पादन के लिए परमाणु ऊर्जा का उपयोग करने की अपनी नीति की स्पष्ट घोषणा की गई।<br>• पाकिस्तान की तुलना में, भारत के परमाणु बुनियादी ढांचे में चिकित्सा, कृषि और बिजली उत्पादन में व्यापक अनुप्रयोग शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a) China developed significant nuclear energy and weapons programs concurrently, ranking ahead or comparable in several domains.<br>• (c, d) Developed Western nations like France and England have massive civilian nuclear power shares (e.g., France generates over 70% of electricity from nuclear).",
+      "hi": "• (a) चीन ने एक साथ महत्वपूर्ण परमाणु ऊर्जा और हथियार कार्यक्रम विकसित किए।<br>• (c, d) फ्रांस और इंग्लैंड जैसे विकसित पश्चिमी देशों में भारी नागरिक परमाणु ऊर्जा हिस्सेदारी है (जैसे फ्रांस अपनी 70% से अधिक बिजली परमाणु से उत्पन्न करता है)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> India's nuclear policy has historically prioritized peaceful applications (power generation, radioisotopes for cancer treatment) alongside strategic deterrence.<br><br>• <b>⚠️ Exam Trap:</b> The question specifically contrasts India with Pakistan based on historical BPSC socio-technical evaluation.<br><br>• <b>🎯 Next Exam Twist:</b> Questions on India's 'No First Use' nuclear doctrine are frequent in civil services exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> भारत की परमाणु नीति ने ऐतिहासिक रूप से रणनीतिक प्रतिरोध के साथ-साथ शांतिपूर्ण अनुप्रयोगों (बिजली उत्पादन, कैंसर के इलाज के लिए रेडियो आइसोटोप) को प्राथमिकता दी है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> यह प्रश्न ऐतिहासिक BPSC सामाजिक-तकनीकी मूल्यांकन के आधार पर विशेष रूप से भारत की तुलना पाकिस्तान से करता है।<br><br>• <b>🎯 अगला संभावित सवाल:</b> भारत के 'नो फर्स्ट यूज़' (पहले उपयोग नहीं) परमाणु सिद्धांत पर प्रश्न अक्सर पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "India is one of the few nations mastering the complete nuclear fuel cycle, including fast breeder reactors and thorium utilization technologies.",
+      "hi": "भारत उन कुछ देशों में शामिल है जो तेज प्रजनक रिएक्टरों और थोरियम उपयोग प्रौद्योगिकियों सहित पूर्ण परमाणु ईंधन चक्र में महारत हासिल कर चुके हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_4_18",
+    "subject": "Current Affairs",
+    "topic": "Defence & International",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The tank manufactured in India is named as-",
+      "hi": "भारत में निर्मित टैंक का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Indra",
+        "Arjun",
+        "Mahabali",
+        "Kailash"
+      ],
+      "hi": [
+        "इंद्र",
+        "अर्जुन",
+        "महाबलि",
+        "कैलाश"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Arjun is an indigenous Main Battle Tank (MBT) developed for the Indian Army by the Combat Vehicles Research and Development Establishment (CVRDE) under the Defence Research and Development Organisation (DRDO).<br>• It is a third-generation main battle tank equipped with advanced fire-control systems.",
+      "hi": "• <b>अवधारणा:</b> अर्जुन भारतीय सेना के लिए रक्षा अनुसंधान एवं विकास संगठन (DRDO) के लड़ाकू वाहन अनुसंधान एवं विकास प्रतिष्ठान (CVRDE) द्वारा विकसित एक स्वदेशी मुख्य युद्धक टैंक (MBT) है।<br>• यह उन्नत अग्नि-नियंत्रण प्रणालियों से लैस तीसरी पीढ़ी का मुख्य युद्धक टैंक है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Indra is a series of indigenous 2D/3D mobile radar systems developed by DRDO, not a tank.<br>• (c, d) Mahabali and Kailash are not designations of Indian main battle tanks.",
+      "hi": "• (a) इंद्र DRDO द्वारा विकसित स्वदेशी 2D/3D मोबाइल रडार प्रणालियों की एक श्रृंखला है, टैंक नहीं।<br>• (c, d) महाबलि और कैलाश भारतीय मुख्य युद्धक टैंकों के नाम नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Arjun is the MBT tank, while Pinaka is a multi-barrel rocket launcher system.<br><br>• <b>⚠️ Exam Trap:</b> Questions often test the developing agency (DRDO/CVRDE) for indigenous defence equipment.<br><br>• <b>🎯 Next Exam Twist:</b> Be prepared for questions on newer indigenous defence hardware like Tejas (aircraft) or INS Vikrant (aircraft carrier).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अर्जुन एमबीएटी टैंक है, जबकि पिनाक एक मल्टी-बैरल रॉकेट लॉन्चर सिस्टम है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> प्रश्न अक्सर स्वदेशी रक्षा उपकरणों के विकास संगठन (DRDO/CVRDE) का परीक्षण करते हैं।<br><br>• <b>🎯 अगला संभावित सवाल:</b> तेजस (विमान) या INS विक्रांत (विमान वाहक) जैसे नए स्वदेशी रक्षा उपकरणों पर प्रश्न आ सकते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The Arjun tank features 'Kanchan' armour, a locally developed composite armour that provides enhanced protection against anti-tank ammunition.",
+      "hi": "अर्जुन टैंक में 'कंचन' कवच है, जो स्थानीय रूप से विकसित एक समग्र कवच है जो एंटी-टैंक गोला-बारूद के खिलाफ बेहतर सुरक्षा प्रदान करता है।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_5_19",
+    "subject": "Science",
+    "topic": "Space Technology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "When was the first Indian satellite 'Aryabhata' launched?",
+      "hi": "प्रथम भारतीय उपग्रह ‘आर्यभट्ट’ कब छोड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "10 July 1992",
+        "19 April 1975",
+        "1 November 1966",
+        "2 December 1985"
+      ],
+      "hi": [
+        "10 जुलाई, 1992",
+        "19 अप्रैल, 1975",
+        "1 नवंबर, 1966",
+        "2 दिसंबर, 1985"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Aryabhata was India's first uncrewed satellite, named after the classical Indian astronomer and mathematician.<br>• It was launched on April 19, 1975, from Kapustin Yar using a Soviet Kosmos-3M launch vehicle.",
+      "hi": "• <b>अवधारणा:</b> आर्यभट्ट भारत का पहला मानवरहित उपग्रह था, जिसका नाम प्राचीन भारतीय खगोलविद और गणितज्ञ के नाम पर रखा गया था।<br>• इसे 19 अप्रैल 1975 को सोवियत कोस्मोस-3एम प्रक्षेपण वाहन का उपयोग करके कापुस्तिन यार से लॉन्च किया गया था।"
+    },
+    "whyWrong": {
+      "en": "• (a) July 10, 1992, corresponds to the launch of INSAT-2A, India's first indigenously-built communication satellite.<br>• (c, d) These dates do not correspond to landmark first satellite milestones in the Indian space timeline.",
+      "hi": "• (a) 10 जुलाई 1992 भारत के पहले स्वदेशी रूप से निर्मित संचार उपग्रह INSAT-2A के प्रक्षेपण से मेल खाता है।<br>• (c, d) ये तिथियां भारतीय अंतरिक्ष समयरेखा में किसी प्रथम उपग्रह मील के पत्थर से मेल नहीं खाती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Aryabhata (1975) was launched by the Soviet Union, whereas Rohini (RS-1 in 1980) was the first satellite successfully launched by an Indian-made rocket (SLV-3).<br><br>• <b>⚠️ Exam Trap:</b> Remember that Aryabhata was a scientific satellite primarily built to conduct experiments in X-ray astronomy, aeronomics, and solar physics.<br><br>• <b>🎯 Next Exam Twist:</b> Questions frequently contrast Aryabhata (Soviet launch) with SLV-3 and Rohini (Indian launch).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आर्यभट्ट (1975) को सोवियत संघ द्वारा लॉन्च किया गया था, जबकि रोहिणी (1980 में RS-1) भारतीय निर्मित रॉकेट (SLV-3) द्वारा सफलतापૂર્વक लॉन्च किया जाने वाला पहला उपग्रह था।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> याद रखें कि आर्यभट्ट एक वैज्ञानिक उपग्रह था जिसे मुख्य रूप से एक्स-रे खगोल विज्ञान, एयरोनिक्स और सौर भौतिकी में प्रयोग करने के लिए बनाया गया था।<br><br>• <b>🎯 अगला संभावित सवाल:</b> परीक्षाओं में आर्यभट्ट (सोवियत लॉन्च) और SLV-3 व रोहिणी (भारतीय लॉन्च) के बीच अक्सर अंतर पूछा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The image of the Aryabhata satellite was featured on the reverse of the Indian two-rupee currency note between 1976 and 1997.",
+      "hi": "1976 और 1997 के बीच भारतीय दो रुपये के करेंसी नोट के पीछे आर्यभट्ट उपग्रह की छवि अंकित थी।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p28_6_20",
+    "subject": "Science",
+    "topic": "Space Technology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "ISRO stands for-",
+      "hi": "ISRO संक्षिप्‍त रूप है-"
+    },
+    "options": {
+      "en": [
+        "Indian Satellite Research Organization",
+        "Indian Scientific Research Organization",
+        "Indian Space Research Organization",
+        "International Scientific Research Organization",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "इंडियन सैटेलाइट रिसर्च ऑर्गेनाइजेशन का",
+        "इंडियन साइंटिफिक रिसर्च ऑर्गेनाइजेशन का",
+        "इंडियन स्पेस रिसर्च ऑर्गेनाइजेशन का",
+        "इंटरनेशनल साइंटिफिक रिसर्च ऑर्गेनाइजेशन का",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> ISRO stands for Indian Space Research Organisation (भारतीय अंतरिक्ष अनुसंधान संगठन).<br>• It is the national space agency of India, headquartered in Bengaluru, Karnataka, established on August 15, 1969.",
+      "hi": "• <b>अवधारणा:</b> ISRO का पूर्ण रूप 'इंडियन स्पेस रिसर्च ऑर्गेनाइजेशन' (भारतीय अंतरिक्ष अनुसंधान संगठन) है।<br>• यह भारत की राष्ट्रीय अंतरिक्ष एजेंसी है, जिसका मुख्यालय बेंगलुरु, कर्नाटक में है और इसकी स्थापना 15 अगस्त 1969 को हुई थी।"
+    },
+    "whyWrong": {
+      "en": "• (a, b, d) These options use incorrect terms like 'Satellite', 'Scientific', or 'International' instead of 'Space'.<br>• (e) Since option (c) is completely accurate, option (e) is incorrect.",
+      "hi": "• (a, b, d) ये विकल्प 'Space' के स्थान पर 'Satellite', 'Scientific' या 'International' जैसे गलत शब्दों का उपयोग करते हैं।<br>• (e) चूँकि विकल्प (c) पूरी तरह सही है, इसलिए विकल्प (e) गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always double-check exact expansions of acronyms like ISRO, DRDO, or ICAR in exams.<br><br>• <b>⚠️ Exam Trap:</b> BPSC often includes subtle traps in English terms (e.g., 'Satellite' vs 'Space') in re-exams.<br><br>• <b>🎯 Next Exam Twist:</b> Expect questions regarding ISRO's commercial arm (NewSpace India Limited - NSIL) or its current Chairman.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> परीक्षाओं में ISRO, DRDO या ICAR जैसे संक्षिप्त रूपों के सटीक विस्तार की हमेशा दो बार जाँच करें।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> BPSC अक्सर पुनर्परीक्षाओं में अंग्रेजी शब्दों ('Satellite' बनाम 'Space') में सूक्ष्म जाल शामिल करता है।<br><br>• <b>🎯 अगला संभावित सवाल:</b> ISRO की व्यावसायिक शाखा (न्यूस्पेस इंडिया लिमिटेड - NSIL) या इसके वर्तमान अध्यक्ष से संबंधित प्रश्न आ सकते हैं।"
+    },
+    "didYouKnow": {
+      "en": "ISRO operates under the Department of Space (DoS), which is directly overseen by the Prime Minister of India.",
+      "hi": "ISRO अंतरिक्ष विभाग (DoS) के अंतर्गत कार्य करता है, जो सीधे भारत के प्रधानमंत्री की देखरेख में है।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p29_1_1",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who is known as the father of modern chemistry?",
+      "hi": "आधुनिक रसायन-शास्त्र का जनक किसे कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Rutherford",
+        "Einstein",
+        "Lavoisier",
+        "C.V. Raman",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रदरफोर्ड",
+        "आइंस्टीन",
+        "लेवोजियर",
+        "सी.वी. रमन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Antoine Lavoisier is credited with the 'Chemical Revolution' for his discovery of the role of oxygen in combustion and his work on the law of conservation of mass. He established the metric system and wrote the first extensive list of elements.",
+      "hi": "• <b>अवधारणा:</b> एंटोनी लेवोजियर को दहन में ऑक्सीजन की भूमिका की खोज और द्रव्यमान संरक्षण के नियम पर उनके काम के लिए 'रासायनिक क्रांति' का श्रेय दिया जाता है। उन्होंने मीट्रिक प्रणाली की स्थापना की और तत्वों की पहली व्यापक सूची लिखी।"
+    },
+    "whyWrong": {
+      "en": "• Rutherford: Known for the discovery of the atomic nucleus (Gold foil experiment). • Einstein: Famous for the theory of relativity (E=mc²). • C.V. Raman: Known for the Raman Effect (scattering of light).",
+      "hi": "• रदरफोर्ड: परमाणु नाभिक की खोज (गोल्ड फॉयल प्रयोग) के लिए जाने जाते हैं। • आइंस्टीन: सापेक्षता के सिद्धांत (E=mc²) के लिए प्रसिद्ध हैं। • सी.वी. रमन: रमन प्रभाव (प्रकाश का प्रकीर्णन) के लिए जाने जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lavoisier (Modern Chemistry) vs. Dalton (Atomic Theory) vs. Mendeleev (Periodic Table). • <b>🎯 Next Exam Twist:</b> Identify the 'Father of Indian Chemistry' (Prafulla Chandra Ray).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लेवोजियर (आधुनिक रसायन) बनाम डाल्टन (परमाणु सिद्धांत) बनाम मेंडेलीव (आवर्त सारणी)। • <b>🎯 अगला संभावित सवाल:</b> 'भारतीय रसायन विज्ञान के जनक' (प्रफुल्ल चंद्र राय) की पहचान करें।"
+    },
+    "didYouKnow": {
+      "en": "Lavoisier was guillotined during the French Revolution, a tragic end for the man who transformed chemistry from a qualitative to a quantitative science.",
+      "hi": "लेवोजियर को फ्रांसीसी क्रांति के दौरान गिलोटिन पर चढ़ा दिया गया था, यह उस व्यक्ति के लिए एक दुखद अंत था जिसने रसायन विज्ञान को गुणात्मक से मात्रात्मक विज्ञान में बदल दिया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p29_2_2",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who was the first person to propose a model for the structure of the atom?",
+      "hi": "परमाणु की संरचना के लिए एक मॉडल प्रस्तावित करने वाले पहले व्यक्ति कौन थे?"
+    },
+    "options": {
+      "en": [
+        "E. Goldstein",
+        "Rutherford",
+        "Niels Bohr",
+        "J.J. Thomson"
+      ],
+      "hi": [
+        "ई. गोल्डस्टिन",
+        "रदरफोर्ड",
+        "नील्स बोहर",
+        "जे.जे. थॉमसन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> J.J. Thomson proposed the 'Plum Pudding' model in 1898, suggesting that the atom is a positively charged sphere with electrons embedded like seeds in a watermelon.",
+      "hi": "• <b>अवधारणा:</b> जे.जे. थॉमसन ने 1898 में 'प्लम पुडिंग' मॉडल प्रस्तावित किया, जिसमें सुझाव दिया गया कि परमाणु एक धनावेशित गोला है जिसमें इलेक्ट्रॉन तरबूज के बीज की तरह धंसे हुए हैं।"
+    },
+    "whyWrong": {
+      "en": "• E. Goldstein: Discovered the proton (canal rays). • Rutherford: Proposed the nuclear model (1911) after the alpha-particle scattering experiment. • Niels Bohr: Proposed the shell model (1913) where electrons orbit in discrete energy levels.",
+      "hi": "• ई. गोल्डस्टिन: प्रोटॉन (कैनाल किरणों) की खोज की। • रदरफोर्ड: अल्फा-कण प्रकीर्णन प्रयोग के बाद परमाणु का नाभिकीय मॉडल (1911) प्रस्तावित किया। • नील्स बोहर: कोश मॉडल (1913) प्रस्तावित किया जिसमें इलेक्ट्रॉन निश्चित ऊर्जा स्तरों में घूमते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Thomson (Plum Pudding) vs. Rutherford (Nuclear Model) vs. Bohr (Energy Levels). • <b>⚠️ Exam Trap:</b> Thomson's model failed because it could not explain the results of the alpha-particle scattering experiment.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> थॉमसन (प्लम पुडिंग) बनाम रदरफोर्ड (नाभिकीय मॉडल) बनाम बोहर (ऊर्जा स्तर)। • <b>⚠️ परीक्षा ट्रैप:</b> थॉमसन का मॉडल विफल रहा क्योंकि यह अल्फा-कण प्रकीर्णन प्रयोग के परिणामों की व्याख्या नहीं कर सका।"
+    },
+    "didYouKnow": {
+      "en": "Thomson's model is also called the 'Watermelon model' in textbooks because the red part represents positive charge and seeds represent electrons.",
+      "hi": "थॉमसन के मॉडल को पाठ्यपुस्तकों में 'तरबूज मॉडल' भी कहा जाता है क्योंकि लाल भाग धनावेश का प्रतिनिधित्व करता है और बीज इलेक्ट्रॉनों का।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p29_3_3",
+    "subject": "Science",
+    "topic": "Atomic Theory",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Dalton's atomic theory successfully explained: (i) Law of conservation of mass (ii) Law of constant composition (iii) Law of radioactivity (iv) Law of multiple proportions",
+      "hi": "डाल्टन के परमाणु सिद्धांत की सफलतापूर्वक व्याख्या: (i) द्रव्यमान संरक्षण का नियम (ii) स्थिर संघटन का नियम (iii) रेडियोधर्मिता का नियम (iv) बहु अनुपात का नियम"
+    },
+    "options": {
+      "en": [
+        "(ii), (iii) and (iv)",
+        "(i), (ii) and (iii)",
+        "(i), (ii) and (iv)",
+        "(i), (iii) and (iv)"
+      ],
+      "hi": [
+        "(ii), (iii) और (iv)",
+        "(i), (ii) और (iii)",
+        "(i), (ii) और (iv)",
+        "(i), (iii) और (iv)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dalton's theory (1803) provided a theoretical basis for chemical laws. It explained (i) Conservation of mass, (ii) Constant proportions (Proust's law), and (iv) Multiple proportions (Dalton's own law). Radioactivity (iii) was discovered much later (Becquerel, 1896).",
+      "hi": "• <b>अवधारणा:</b> डाल्टन के सिद्धांत (1803) ने रासायनिक नियमों के लिए एक सैद्धांतिक आधार प्रदान किया। इसने (i) द्रव्यमान संरक्षण, (ii) स्थिर अनुपात (प्राउस्ट का नियम), और (iv) बहु अनुपात (डाल्टन का अपना नियम) की व्याख्या की। रेडियोधर्मिता (iii) की खोज बहुत बाद में (बेकरेल, 1896) हुई थी।"
+    },
+    "whyWrong": {
+      "en": "• Radioactivity involves changes in the nucleus, which Dalton's theory (treating atoms as indivisible) could not account for.",
+      "hi": "• रेडियोधर्मिता में नाभिक में परिवर्तन शामिल है, जिसे डाल्टन का सिद्धांत (परमाणुओं को अविभाज्य मानकर) स्पष्ट नहीं कर सका।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dalton's theory treats atoms as indivisible, whereas radioactivity proves atoms can decay. • <b>🎯 Next Exam Twist:</b> Who proposed the Law of Constant Proportions? (Joseph Proust).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डाल्टन का सिद्धांत परमाणुओं को अविभाज्य मानता है, जबकि रेडियोधर्मिता साबित करती है कि परमाणु क्षय हो सकते हैं। • <b>🎯 अगला संभावित सवाल:</b> स्थिर अनुपात का नियम किसने प्रस्तावित किया? (जोसेफ प्राउस्ट)।"
+    },
+    "didYouKnow": {
+      "en": "Dalton's atomic theory was the first scientific attempt to describe all matter in terms of atoms and their properties.",
+      "hi": "डाल्टन का परमाणु सिद्धांत सभी पदार्थों को परमाणुओं और उनके गुणों के संदर्भ में वर्णित करने का पहला वैज्ञानिक प्रयास था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p29_4_4",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The particles that can be added to the nucleus of an atom while keeping its chemical properties unchanged are:",
+      "hi": "रासायनिक गुणों को अपरिवर्तित रखते हुए एक परमाणु के नाभिक में जोड़े जाने वाले कण हैं -"
+    },
+    "options": {
+      "en": [
+        "Neutron",
+        "Electron",
+        "Proton",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "न्यूट्रॉन",
+        "इलेक्ट्रॉन",
+        "प्रोटॉन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Chemical properties are determined by the number of electrons (atomic number). Adding a neutron changes the isotope but not the atomic number, thus keeping chemical properties unchanged.",
+      "hi": "• <b>अवधारणा:</b> रासायनिक गुण इलेक्ट्रॉनों की संख्या (परमाणु क्रमांक) द्वारा निर्धारित होते हैं। न्यूट्रॉन जोड़ने से समस्थानिक (isotope) बदल जाता है लेकिन परमाणु क्रमांक नहीं, जिससे रासायनिक गुण अपरिवर्तित रहते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Electron: Changing the number of electrons changes the ion charge/chemical reactivity. • Proton: Changing the number of protons changes the atomic number, creating a different element.",
+      "hi": "• इलेक्ट्रॉन: इलेक्ट्रॉनों की संख्या बदलने से आयन आवेश/रासायनिक प्रतिक्रियाशीलता बदल जाती है। • प्रोटॉन: प्रोटॉन की संख्या बदलने से परमाणु क्रमांक बदल जाता है, जिससे एक अलग तत्व बन जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Isotopes (same Z, different A) have identical chemical properties but different physical properties. • <b>🎯 Next Exam Twist:</b> Which particle determines the identity of an element? (Proton).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> समस्थानिकों (समान Z, भिन्न A) के रासायनिक गुण समान होते हैं लेकिन भौतिक गुण भिन्न होते हैं। • <b>🎯 अगला संभावित सवाल:</b> कौन सा कण किसी तत्व की पहचान निर्धारित करता है? (प्रोटॉन)।"
+    },
+    "didYouKnow": {
+      "en": "Nucleons is the collective term for protons and neutrons found in the nucleus.",
+      "hi": "न्यूक्लियॉन नाभिक में पाए जाने वाले प्रोटॉन और न्यूट्रॉन के लिए सामूहिक शब्द है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p29_5_5",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The positively charged part of the center of an atom is called:",
+      "hi": "एक परमाणु के केंद्र का धनावेशित हिस्सा कहलाता है -"
+    },
+    "options": {
+      "en": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Nucleus",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रोटॉन",
+        "न्यूट्रॉन",
+        "इलेक्ट्रॉन",
+        "न्यूक्लियस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The nucleus is the dense, positively charged center of an atom containing protons and neutrons. It was discovered by Rutherford.",
+      "hi": "• <b>अवधारणा:</b> नाभिक (न्यूक्लियस) परमाणु का सघन, धनावेशित केंद्र है जिसमें प्रोटॉन और न्यूट्रॉन होते हैं। इसकी खोज रदरफोर्ड ने की थी।"
+    },
+    "whyWrong": {
+      "en": "• Proton: A subatomic particle inside the nucleus, not the whole center. • Neutron: Neutral particle inside the nucleus. • Electron: Negatively charged particle orbiting the nucleus.",
+      "hi": "• प्रोटॉन: नाभिक के अंदर एक उप-परमाणु कण, पूरा केंद्र नहीं। • न्यूट्रॉन: नाभिक के अंदर उदासीन कण। • इलेक्ट्रॉन: नाभिक के चारों ओर घूमने वाला ऋणावेशित कण।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nucleus (the whole center) vs. Nucleon (individual particles: proton/neutron). • <b>🎯 Next Exam Twist:</b> What is the approximate mass of a proton/neutron? (1.67 × 10⁻²⁷ kg).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाभिक (पूरा केंद्र) बनाम न्यूक्लियॉन (व्यक्तिगत कण: प्रोटॉन/न्यूट्रॉन)। • <b>🎯 अगला संभावित सवाल:</b> प्रोटॉन/न्यूट्रॉन का अनुमानित द्रव्यमान क्या है? (1.67 × 10⁻²⁷ kg)।"
+    },
+    "didYouKnow": {
+      "en": "James Chadwick discovered the neutron in 1932, completing our understanding of the basic components of the nucleus.",
+      "hi": "जेम्स चैडविक ने 1932 में न्यूट्रॉन की खोज की, जिससे नाभिक के मूल घटकों की हमारी समझ पूरी हो गई।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_1_6",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which subatomic particle has negligible mass?",
+      "hi": "किस उपपरमाण्विक कण का द्रव्यमान नगण्य है?"
+    },
+    "options": {
+      "en": [
+        "Neutron",
+        "Proton",
+        "Electron",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "न्यूट्रॉन",
+        "प्रोटॉन",
+        "इलेक्ट्रॉन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The mass of an electron is approximately 9.11 × 10⁻³¹ kg, which is about 1/1836th the mass of a proton or neutron. • Because this value is extremely small, it is considered negligible in the calculation of the total atomic mass.",
+      "hi": "• <b>अवधारणा:</b> इलेक्ट्रॉन का द्रव्यमान लगभग 9.11 × 10⁻³¹ किग्रा होता है, जो प्रोटॉन या न्यूट्रॉन के द्रव्यमान का लगभग 1/1836वां भाग है। • चूंकि यह मान अत्यंत कम है, इसलिए कुल परमाणु द्रव्यमान की गणना में इसे नगण्य माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Protons and Neutrons have significant mass (approx. 1.67 × 10⁻²⁷ kg each) and are collectively called nucleons, forming the bulk of the atomic mass.",
+      "hi": "• प्रोटॉन और न्यूट्रॉन का द्रव्यमान महत्वपूर्ण (लगभग 1.67 × 10⁻²⁷ किग्रा प्रत्येक) होता है और इन्हें सामूहिक रूप से न्यूक्लियॉन कहा जाता है, जो परमाणु द्रव्यमान का मुख्य हिस्सा बनाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Electron mass is negligible (1/1836 of proton), but its charge is equal in magnitude to a proton (1.602 × 10⁻¹⁹ C). • <b>🎯 Next Exam Twist:</b> Which particle determines the chemical properties of an element? (Answer: Electron).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इलेक्ट्रॉन का द्रव्यमान नगण्य (प्रोटॉन का 1/1836) है, लेकिन इसका आवेश प्रोटॉन के बराबर (1.602 × 10⁻¹⁹ C) होता है। • <b>🎯 अगला संभावित सवाल:</b> किसी तत्व के रासायनिक गुण कौन सा कण निर्धारित करता है? (उत्तर: इलेक्ट्रॉन)।"
+    },
+    "didYouKnow": {
+      "en": "The electron was discovered by J.J. Thomson in 1897 using cathode ray tubes, leading to the 'Plum Pudding' model of the atom.",
+      "hi": "इलेक्ट्रॉन की खोज जे.जे. थॉमसन ने 1897 में कैथोड किरण ट्यूबों का उपयोग करके की थी, जिससे परमाणु का 'प्लम पुडिंग' मॉडल सामने आया।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_3_8",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which fundamental particles are present in the nucleus of an atom?",
+      "hi": "परमाणु के नाभिक में कौन-से मूलकण होते हैं?"
+    },
+    "options": {
+      "en": [
+        "Electron and Neutron",
+        "Electron and Proton",
+        "Proton and Neutron",
+        "Only Electron",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "इलेक्ट्रॉन एवं न्यूट्रॉन",
+        "इलेक्ट्रॉन एवं प्रोटॉन",
+        "प्रोटॉन एवं न्यूट्रॉन",
+        "केवल इलेक्ट्रॉन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The nucleus contains protons (positively charged) and neutrons (neutral). • These are collectively known as nucleons.",
+      "hi": "• <b>अवधारणा:</b> नाभिक में प्रोटॉन (धनावेशित) और न्यूट्रॉन (उदासीन) होते हैं। • इन्हें सामूहिक रूप से न्यूक्लियॉन कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Electrons revolve around the nucleus in shells. They are not part of the nucleus.",
+      "hi": "• इलेक्ट्रॉन नाभिक के चारों ओर कक्षाओं में घूमते हैं। वे नाभिक का हिस्सा नहीं होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nucleus = Protons + Neutrons. Atom = Nucleus + Electrons in shells. • <b>🎯 Next Exam Twist:</b> Which force holds protons and neutrons together in the nucleus? (Answer: Strong Nuclear Force).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाभिक = प्रोटॉन + न्यूट्रॉन। परमाणु = नाभिक + कक्षाओं में इलेक्ट्रॉन। • <b>🎯 अगला संभावित सवाल:</b> कौन सा बल प्रोटॉन और न्यूट्रॉन को नाभिक में एक साथ रखता है? (उत्तर: प्रबल नाभिकीय बल)।"
+    },
+    "didYouKnow": {
+      "en": "The strong nuclear force is the most powerful force in nature, about 100 times stronger than electromagnetism, but it only acts over extremely short distances (10⁻¹⁵ m).",
+      "hi": "प्रबल नाभिकीय बल प्रकृति में सबसे शक्तिशाली बल है, जो विद्युत चुंबकत्व से लगभग 100 गुना अधिक मजबूत है, लेकिन यह केवल अत्यंत कम दूरी (10⁻¹⁵ मीटर) पर कार्य करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_4_9",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The components of an atomic nucleus are-",
+      "hi": "परमाणु नाभिक के अवयव हैं-"
+    },
+    "options": {
+      "en": [
+        "Electron and Proton",
+        "Electron and Neutron",
+        "Proton and Neutron",
+        "Proton, Neutron and Electron",
+        "None of the above"
+      ],
+      "hi": [
+        "इलेक्ट्रॉन और प्रोटॉन",
+        "इलेक्ट्रॉन और न्यूट्रॉन",
+        "प्रोटॉन और न्यूट्रॉन",
+        "प्रोटॉन, न्यूट्रॉन और इलेक्ट्रॉन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The atomic nucleus is composed of protons and neutrons (nucleons).",
+      "hi": "• <b>अवधारणा:</b> परमाणु नाभिक प्रोटॉन और न्यूट्रॉन (न्यूक्लियॉन) से बना होता है।"
+    },
+    "whyWrong": {
+      "en": "• Electrons are not part of the nucleus; they orbit it. Including electrons in the nucleus is a common misconception.",
+      "hi": "• इलेक्ट्रॉन नाभिक का हिस्सा नहीं हैं; वे इसके चारों ओर घूमते हैं। नाभिक में इलेक्ट्रॉनों को शामिल करना एक सामान्य गलतफहमी है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nucleus is the dense center; electrons are the light particles surrounding it. • <b>🎯 Next Exam Twist:</b> What is the charge of a nucleus? (Always positive due to protons).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाभिक सघन केंद्र है; इलेक्ट्रॉन इसके चारों ओर घूमने वाले हल्के कण हैं। • <b>🎯 अगला संभावित सवाल:</b> नाभिक का आवेश क्या होता है? (प्रोटॉन के कारण हमेशा धनात्मक)।"
+    },
+    "didYouKnow": {
+      "en": "The nucleus was discovered by Ernest Rutherford in 1911 through the famous Gold Foil Experiment.",
+      "hi": "नाभिक की खोज अर्नेस्ट रदरफोर्ड ने 1911 में प्रसिद्ध गोल्ड फॉयल प्रयोग के माध्यम से की थी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_5_10",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following elements does not contain neutrons?",
+      "hi": "निम्न तत्वों में से किसमें न्यूट्रॉन नहीं होता है?"
+    },
+    "options": {
+      "en": [
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen",
+        "Copper",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऑक्सीजन",
+        "नाइट्रोजन",
+        "हाइड्रोजन",
+        "तांबा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ordinary Hydrogen (Protium, ¹H) consists of only 1 proton and 1 electron; it has zero neutrons.",
+      "hi": "• <b>अवधारणा:</b> साधारण हाइड्रोजन (प्रोटियम, ¹H) में केवल 1 प्रोटॉन और 1 इलेक्ट्रॉन होता है; इसमें शून्य न्यूट्रॉन होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen (¹⁶O) has 8 neutrons. Nitrogen (¹⁴N) has 7 neutrons. Copper (⁶³Cu) has 34 neutrons.",
+      "hi": "• ऑक्सीजन (¹⁶O) में 8 न्यूट्रॉन होते हैं। नाइट्रोजन (¹⁴N) में 7 न्यूट्रॉन होते हैं। तांबा (⁶³Cu) में 34 न्यूट्रॉन होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hydrogen is the only element without neutrons in its most common isotope (Protium). • <b>🎯 Next Exam Twist:</b> Name the isotope of Hydrogen that has 1 neutron. (Answer: Deuterium).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हाइड्रोजन एकमात्र ऐसा तत्व है जिसके सबसे सामान्य समस्थानिक (प्रोटियम) में न्यूट्रॉन नहीं होते हैं। • <b>🎯 अगला संभावित सवाल:</b> हाइड्रोजन के उस समस्थानिक का नाम बताइए जिसमें 1 न्यूट्रॉन होता है। (उत्तर: ड्यूटेरियम)।"
+    },
+    "didYouKnow": {
+      "en": "Hydrogen is the most abundant element in the universe, making up about 75% of its elemental mass.",
+      "hi": "हाइड्रोजन ब्रह्मांड में सबसे प्रचुर मात्रा में पाया जाने वाला तत्व है, जो इसके मौलिक द्रव्यमान का लगभग 75% बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_6_11",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "An element has 18 electrons and 20 neutrons. What is the mass number of this element?",
+      "hi": "एक तत्व में इलेक्ट्रॉनों और न्यूट्रॉनों की संख्या क्रमश: 18 तथा 20 है। इस तत्व की द्रव्यमान संख्या है-"
+    },
+    "options": {
+      "en": [
+        "22",
+        "2",
+        "38",
+        "20",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "22",
+        "2",
+        "38",
+        "20",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mass Number (A) = Number of Protons (Z) + Number of Neutrons (N). • In a neutral atom, Protons = Electrons = 18. • Mass Number = 18 + 20 = 38.",
+      "hi": "• <b>अवधारणा:</b> द्रव्यमान संख्या (A) = प्रोटॉनों की संख्या (Z) + न्यूट्रॉनों की संख्या (N)। • एक उदासीन परमाणु में, प्रोटॉन = इलेक्ट्रॉन = 18। • द्रव्यमान संख्या = 18 + 20 = 38।"
+    },
+    "whyWrong": {
+      "en": "• 22 is the difference (20-18). 2 is the difference. 20 is just the neutron count. None of these represent the mass number.",
+      "hi": "• 22 अंतर (20-18) है। 2 अंतर है। 20 केवल न्यूट्रॉन की संख्या है। इनमें से कोई भी द्रव्यमान संख्या का प्रतिनिधित्व नहीं करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always remember: Mass Number = Protons + Neutrons. Electrons do not contribute to mass number. • <b>🎯 Next Exam Twist:</b> If an ion has 18 electrons and a +2 charge, how many protons does it have? (Answer: 20).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हमेशा याद रखें: द्रव्यमान संख्या = प्रोटॉन + न्यूट्रॉन। इलेक्ट्रॉन द्रव्यमान संख्या में योगदान नहीं करते हैं। • <b>🎯 अगला संभावित सवाल:</b> यदि किसी आयन में 18 इलेक्ट्रॉन हैं और +2 आवेश है, तो उसमें कितने प्रोटॉन हैं? (उत्तर: 20)।"
+    },
+    "didYouKnow": {
+      "en": "The element described here is Argon (Ar), which has an atomic number of 18 and a mass number of 38 in this specific isotope.",
+      "hi": "यहाँ वर्णित तत्व आर्गन (Ar) है, जिसका परमाणु क्रमांक 18 है और इस विशिष्ट समस्थानिक में द्रव्यमान संख्या 38 है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_7_12",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The mass number of a nucleus is-",
+      "hi": "एक नाभिक की द्रव्यमान संख्या -"
+    },
+    "options": {
+      "en": [
+        "The sum of the number of neutrons and protons.",
+        "The total mass of neutrons and protons.",
+        "Always more than the atomic weight.",
+        "Always less than its atomic number.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "न्यूट्रॉनों और प्रोटॉनों की संख्याओं का योग होती है।",
+        "न्यूट्रॉनों और प्रोटॉनों का कुल द्रव्यमान होती है।",
+        "हमेशा परमाणु भार से अधिक होती है।",
+        "हमेशा अपनी परमाणु संख्या से कम होती है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mass number (A) is defined as the total count of protons and neutrons in the nucleus.",
+      "hi": "• <b>अवधारणा:</b> द्रव्यमान संख्या (A) को नाभिक में प्रोटॉन और न्यूट्रॉन की कुल संख्या के रूप में परिभाषित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "• (b) is wrong: Mass number is a count, not the mass in kg/amu. (c) & (d) are wrong: Mass number is always greater than or equal to the atomic number (Z), as A = Z + N.",
+      "hi": "• (b) गलत है: द्रव्यमान संख्या एक गणना है, किग्रा/amu में द्रव्यमान नहीं। (c) और (d) गलत हैं: द्रव्यमान संख्या हमेशा परमाणु संख्या (Z) से अधिक या उसके बराबर होती है, क्योंकि A = Z + N।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mass Number is a 'count' (integer), while Atomic Mass is a 'weighted average' (often a decimal). • <b>🎯 Next Exam Twist:</b> Can the mass number be equal to the atomic number? (Yes, for Protium, where N=0).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> द्रव्यमान संख्या एक 'गणना' (पूर्णांक) है, जबकि परमाणु द्रव्यमान एक 'भारित औसत' (अक्सर दशमलव) है। • <b>🎯 अगला संभावित सवाल:</b> क्या द्रव्यमान संख्या परमाणु संख्या के बराबर हो सकती है? (हाँ, प्रोटियम के लिए, जहाँ N=0)।"
+    },
+    "didYouKnow": {
+      "en": "Mass number is denoted by the symbol 'A' and is placed as a superscript to the left of the element symbol (e.g., ¹²C).",
+      "hi": "द्रव्यमान संख्या को 'A' प्रतीक द्वारा दर्शाया जाता है और इसे तत्व प्रतीक के बाईं ओर सुपरस्क्रिप्ट के रूप में रखा जाता है (जैसे, ¹²C)।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p30_8_13",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following particles is charge-less?",
+      "hi": "निम्नलिखित में से कौन-सा कण आवेश-रहित है?"
+    },
+    "options": {
+      "en": [
+        "Alpha-particle",
+        "Electron",
+        "Neutron",
+        "Proton",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अल्फा-कण",
+        "इलेक्ट्रॉन",
+        "न्यूट्रॉन",
+        "प्रोटॉन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A neutron is a subatomic particle with no electric charge (neutral).",
+      "hi": "• <b>अवधारणा:</b> न्यूट्रॉन बिना किसी विद्युत आवेश (उदासीन) वाला एक उपपरमाण्विक कण है।"
+    },
+    "whyWrong": {
+      "en": "• Alpha-particles have a +2 charge. Electrons have a -1 charge. Protons have a +1 charge.",
+      "hi": "• अल्फा-कणों पर +2 आवेश होता है। इलेक्ट्रॉनों पर -1 आवेश होता है। प्रोटॉन पर +1 आवेश होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Neutron (Neutral) vs Proton (Positive) vs Electron (Negative). • <b>🎯 Next Exam Twist:</b> Which particle was discovered by James Chadwick? (Answer: Neutron).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> न्यूट्रॉन (उदासीन) बनाम प्रोटॉन (धनात्मक) बनाम इलेक्ट्रॉन (ऋणात्मक)। • <b>🎯 अगला संभावित सवाल:</b> जेम्स चैडविक द्वारा किस कण की खोज की गई थी? (उत्तर: न्यूट्रॉन)।"
+    },
+    "didYouKnow": {
+      "en": "Neutrons are unstable outside the nucleus and decay into a proton, an electron, and an antineutrino with a half-life of about 10 minutes.",
+      "hi": "न्यूट्रॉन नाभिक के बाहर अस्थिर होते हैं और लगभग 10 मिनट की अर्ध-आयु के साथ एक प्रोटॉन, एक इलेक्ट्रॉन और एक एंटीन्यूट्रिनो में क्षय हो जाते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_1_14",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The number of neutrons in the nucleus of Plutonium nuclide 242-Pu-94 is-",
+      "hi": "प्ल्यूटोनियम न्यूक्लाइड 242-Pu-94 के नाभिक में न्यूट्रॉनों की संख्या होती है-"
+    },
+    "options": {
+      "en": [
+        "94",
+        "148",
+        "242",
+        "336",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "94",
+        "148",
+        "242",
+        "336",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Number of neutrons = Mass Number (A) - Atomic Number (Z).<br>• <b>Calculation:</b> 242 - 94 = 148.",
+      "hi": "• <b>अवधारणा:</b> न्यूट्रॉनों की संख्या = द्रव्यमान संख्या (A) - परमाणु क्रमांक (Z)।<br>• <b>गणना:</b> 242 - 94 = 148।"
+    },
+    "whyWrong": {
+      "en": "• 94 is the atomic number (protons).<br>• 242 is the mass number (protons + neutrons).<br>• 336 is the sum of mass number and atomic number (242 + 94).",
+      "hi": "• 94 परमाणु क्रमांक (प्रोटॉन) है।<br>• 242 द्रव्यमान संख्या (प्रोटॉन + न्यूट्रॉन) है।<br>• 336 द्रव्यमान संख्या और परमाणु क्रमांक का योग (242 + 94) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Atomic Number (Z) = Protons; Mass Number (A) = Protons + Neutrons.<br>• <b>🎯 Next Exam Twist:</b> Calculate number of electrons in a neutral atom (equal to Z) vs. an ion.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> परमाणु क्रमांक (Z) = प्रोटॉन; द्रव्यमान संख्या (A) = प्रोटॉन + न्यूट्रॉन।<br>• <b>🎯 अगला संभावित सवाल:</b> उदासीन परमाणु (Z के बराबर) बनाम आयन में इलेक्ट्रॉनों की संख्या की गणना करें।"
+    },
+    "didYouKnow": {
+      "en": "Plutonium-239 is the most important isotope for nuclear weapons and reactors, while Pu-242 is often produced as a byproduct in nuclear fuel cycles.",
+      "hi": "प्ल्यूटोनियम-239 परमाणु हथियारों और रिएक्टरों के लिए सबसे महत्वपूर्ण समस्थानिक है, जबकि Pu-242 अक्सर परमाणु ईंधन चक्र में उप-उत्पाद के रूप में उत्पन्न होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_2_15",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Isotopes of an element differ in-",
+      "hi": "एक तत्व के समस्थानिक अलग-अलग होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Number of protons",
+        "Mass number",
+        "Number of electrons",
+        "Atomic number",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रोटॉनों की संख्या में",
+        "द्रव्यमान संख्या में",
+        "इलेक्ट्रॉनों की संख्या में",
+        "परमाणु संख्या में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Isotopes are atoms of the same element with the same atomic number but different mass numbers due to varying neutron counts.",
+      "hi": "• <b>अवधारणा:</b> समस्थानिक एक ही तत्व के परमाणु होते हैं जिनका परमाणु क्रमांक समान होता है लेकिन न्यूट्रॉन की संख्या अलग होने के कारण द्रव्यमान संख्या भिन्न होती है।"
+    },
+    "whyWrong": {
+      "en": "• Protons and Atomic Number are identical for isotopes of the same element.<br>• Electrons are identical in neutral isotopes.",
+      "hi": "• एक ही तत्व के समस्थानिकों के लिए प्रोटॉन और परमाणु क्रमांक समान होते हैं।<br>• उदासीन समस्थानिकों में इलेक्ट्रॉन समान होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Isotopes (Same Z, Diff A) vs. Isobars (Same A, Diff Z).<br>• <b>⚠️ Exam Trap:</b> Don't confuse isotopes with allotropes (different physical forms of the same element).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> समस्थानिक (समान Z, भिन्न A) बनाम समभारिक (समान A, भिन्न Z)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> समस्थानिकों को अपरूपों (एक ही तत्व के विभिन्न भौतिक रूप) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Hydrogen has three natural isotopes: Protium, Deuterium, and Tritium. Tritium is radioactive.",
+      "hi": "हाइड्रोजन के तीन प्राकृतिक समस्थानिक हैं: प्रोटियम, ड्यूटेरियम और ट्रिटियम। ट्रिटियम रेडियोधर्मी होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_3_16",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "41st BPSC (Pre)",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "41st BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "An isotope of an atomic nucleus is one in which-",
+      "hi": "किसी परमाणु-नाभिक का आइसोटोप वह नाभिक है, जिसमें-"
+    },
+    "options": {
+      "en": [
+        "The number of neutrons is the same, but the number of protons is different.",
+        "The number of protons is the same, but the number of neutrons is different.",
+        "The number of both protons and neutrons is the same, but the number of electrons is different.",
+        "The number of both protons and neutrons is different.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "न्यूट्रॉनों की संख्या वही होती है, परंतु प्रोटॉनों की संख्या भिन्न होती है।",
+        "प्रोटॉनों की संख्या वही होती है, परंतु न्यूट्रॉनों की संख्या भिन्न होती है।",
+        "प्रोटॉनों और न्यूट्रॉनों दोनों की संख्या वही होती है, परंतु इलेक्ट्रॉनों की संख्या भिन्न होती है।",
+        "प्रोटॉनों और न्यूट्रॉनों दोनों की संख्या भिन्न होती है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Isotopes are defined by having the same number of protons (same element) but different neutron counts, leading to different mass numbers.",
+      "hi": "• <b>अवधारणा:</b> समस्थानिकों को समान प्रोटॉन संख्या (समान तत्व) लेकिन भिन्न न्यूट्रॉन संख्या के रूप में परिभाषित किया जाता है, जिससे द्रव्यमान संख्या भिन्न हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "• Option A describes Isotones (same neutrons).<br>• Option C describes Ions (same nucleus, different electrons).<br>• Option D describes different elements.",
+      "hi": "• विकल्प A समन्यूट्रॉनिक (समान न्यूट्रॉन) का वर्णन करता है।<br>• विकल्प C आयनों (समान नाभिक, भिन्न इलेक्ट्रॉन) का वर्णन करता है।<br>• विकल्प D विभिन्न तत्वों का वर्णन करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Isotopes (Same Z) vs. Isotones (Same N) vs. Isobars (Same A).<br>• <b>🎯 Next Exam Twist:</b> Which isotope is used in carbon dating? (C-14).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> समस्थानिक (समान Z) बनाम समन्यूट्रॉनिक (समान N) बनाम समभारिक (समान A)।<br>• <b>🎯 अगला संभावित सवाल:</b> कार्बन डेटिंग में किस समस्थानिक का उपयोग किया जाता है? (C-14)।"
+    },
+    "didYouKnow": {
+      "en": "Isotopes have identical chemical properties because chemical behavior is determined by the number of electrons (which depends on protons).",
+      "hi": "समस्थानिकों के रासायनिक गुण समान होते हैं क्योंकि रासायनिक व्यवहार इलेक्ट्रॉनों की संख्या (जो प्रोटॉन पर निर्भर करती है) द्वारा निर्धारित होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_4_17",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "53rd to 55th BPSC (Pre)",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "53rd to 55th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Atoms of the same type are found in which of the following?",
+      "hi": "एक ही प्रकार का परमाणु निम्न में से किसमें मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Mineral compound",
+        "Mineral mixture",
+        "Natural element",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "खनिज यौगिक",
+        "खनिज मिश्रण",
+        "प्राकृत तत्व",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An element consists of atoms having the same atomic number. Natural elements are pure substances containing only one type of atom.",
+      "hi": "• <b>अवधारणा:</b> एक तत्व में समान परमाणु क्रमांक वाले परमाणु होते हैं। प्राकृतिक तत्व शुद्ध पदार्थ होते हैं जिनमें केवल एक ही प्रकार के परमाणु होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Mineral compounds and mixtures contain multiple types of atoms chemically combined or physically mixed.",
+      "hi": "• खनिज यौगिकों और मिश्रणों में रासायनिक रूप से संयुक्त या भौतिक रूप से मिश्रित कई प्रकार के परमाणु होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Element (one type of atom) vs. Compound (two or more types of atoms chemically bonded).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तत्व (एक प्रकार का परमाणु) बनाम यौगिक (दो या अधिक प्रकार के परमाणु रासायनिक रूप से बंधे हुए)।"
+    },
+    "didYouKnow": {
+      "en": "There are 118 known elements in the periodic table, of which 94 occur naturally on Earth.",
+      "hi": "आवर्त सारणी में 118 ज्ञात तत्व हैं, जिनमें से 94 पृथ्वी पर प्राकृतिक रूप से पाए जाते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_5_18",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "45th BPSC (Pre)",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "45th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following electronic configurations is for metallic elements?",
+      "hi": "निम्नलिखित में से कौन-सा इलेक्ट्रॉनिक संरूपण धातु तत्वों के लिए होता है?"
+    },
+    "options": {
+      "en": [
+        "2,8",
+        "2,8,7",
+        "2,8,8",
+        "2,8,8,2",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2,8",
+        "2,8,7",
+        "2,8,8",
+        "2,8,8,2",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Metals typically have 1, 2, or 3 electrons in their outermost shell. 2,8,8,2 corresponds to Calcium (Ca, Z=20), an alkaline earth metal.",
+      "hi": "• <b>अवधारणा:</b> धातुओं के सबसे बाहरी कोश में आमतौर पर 1, 2 या 3 इलेक्ट्रॉन होते हैं। 2,8,8,2 कैल्शियम (Ca, Z=20) के अनुरूप है, जो एक क्षारीय मृदा धातु है।"
+    },
+    "whyWrong": {
+      "en": "• 2,8 is Neon (Noble gas).<br>• 2,8,7 is Chlorine (Halogen/Non-metal).<br>• 2,8,8 is Argon (Noble gas).",
+      "hi": "• 2,8 नियॉन (अक्रिय गैस) है।<br>• 2,8,7 क्लोरीन (हैलोजन/अधातु) है।<br>• 2,8,8 आर्गन (अक्रिय गैस) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Metals lose electrons (form cations); Non-metals gain electrons (form anions).<br>• <b>🎯 Next Exam Twist:</b> Which group of the periodic table has 2 valence electrons? (Group 2).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> धातुएं इलेक्ट्रॉन खोती हैं (धनायन बनाती हैं); अधातुएं इलेक्ट्रॉन प्राप्त करती हैं (ऋणायन बनाती हैं)।<br>• <b>🎯 अगला संभावित सवाल:</b> आवर्त सारणी के किस समूह में 2 संयोजी इलेक्ट्रॉन होते हैं? (समूह 2)।"
+    },
+    "didYouKnow": {
+      "en": "Calcium is essential for bone health and is the fifth most abundant element in the Earth's crust.",
+      "hi": "कैल्शियम हड्डियों के स्वास्थ्य के लिए आवश्यक है और पृथ्वी की पपड़ी में पांचवां सबसे प्रचुर तत्व है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_6_19",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 3.0",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following represents the correct electronic configuration of Nitrogen?",
+      "hi": "निम्नलिखित में से कौन-सा नाइट्रोजन के सही इलेक्ट्रॉनिक विन्यास को दर्शाता है?"
+    },
+    "options": {
+      "en": [
+        "2,8,5",
+        "2,8,7",
+        "2,5",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "2,8,5",
+        "2,8,7",
+        "2,5",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nitrogen has an atomic number of 7. Its electronic configuration is 2 (in K shell) and 5 (in L shell).",
+      "hi": "• <b>अवधारणा:</b> नाइट्रोजन का परमाणु क्रमांक 7 है। इसका इलेक्ट्रॉनिक विन्यास 2 (K कोश में) और 5 (L कोश में) है।"
+    },
+    "whyWrong": {
+      "en": "• 2,8,5 is Phosphorus (Z=15).<br>• 2,8,7 is Chlorine (Z=17).",
+      "hi": "• 2,8,5 फास्फोरस (Z=15) है।<br>• 2,8,7 क्लोरीन (Z=17) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nitrogen (Z=7) vs. Phosphorus (Z=15). Both are in Group 15.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाइट्रोजन (Z=7) बनाम फास्फोरस (Z=15)। दोनों समूह 15 में हैं।"
+    },
+    "didYouKnow": {
+      "en": "Nitrogen gas (N2) makes up about 78% of Earth's atmosphere by volume.",
+      "hi": "नाइट्रोजन गैस (N2) आयतन के अनुसार पृथ्वी के वायुमंडल का लगभग 78% हिस्सा बनाती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_7_20",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "45th BPSC (Pre)",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "45th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "If an element has 2 protons, 2 neutrons, and 2 electrons in its atom, what is the mass number of that element?",
+      "hi": "जिस तत्व के परमाणु में दो प्रोटॉन, दो न्यूट्रॉन और दो इलेक्ट्रॉन हों, उस तत्व की द्रव्यमान संख्या कितनी होती है?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mass Number (A) = Protons + Neutrons. A = 2 + 2 = 4.",
+      "hi": "• <b>अवधारणा:</b> द्रव्यमान संख्या (A) = प्रोटॉन + न्यूट्रॉन। A = 2 + 2 = 4।"
+    },
+    "whyWrong": {
+      "en": "• 2 is the atomic number (protons).<br>• 6 and 8 are incorrect sums.",
+      "hi": "• 2 परमाणु क्रमांक (प्रोटॉन) है।<br>• 6 और 8 गलत योग हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Electrons do not contribute significantly to the mass number.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इलेक्ट्रॉन द्रव्यमान संख्या में महत्वपूर्ण योगदान नहीं देते हैं।"
+    },
+    "didYouKnow": {
+      "en": "This element is Helium (He). Helium-4 is the most common isotope of helium.",
+      "hi": "यह तत्व हीलियम (He) है। हीलियम-4 हीलियम का सबसे सामान्य समस्थानिक है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p31_8_21",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC CDPO (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC CDPO (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the size range of colloid particles?",
+      "hi": "कोलॉइड कण के आकार की सीमा होती है-"
+    },
+    "options": {
+      "en": [
+        "10⁻⁷ m to 10⁻¹⁰ m",
+        "10⁺⁷ m to 10⁺¹⁰ m",
+        "10⁻¹⁰ m to 10⁻¹² m",
+        "10⁻⁵ m to 10⁻⁷ m",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "10⁻⁷ मी. से 10⁻¹⁰ मी.",
+        "10⁺⁷ मी. से 10⁺¹⁰ मी.",
+        "10⁻¹⁰ मी. से 10⁻¹² मी.",
+        "10⁻⁵ मी. से 10⁻⁷ मी.",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Colloidal particles typically range from 1 nm to 1000 nm (10⁻⁹ m to 10⁻⁶ m). Since this range is not listed in the options, 'None of the above' is correct.",
+      "hi": "• <b>अवधारणा:</b> कोलॉइड कणों का आकार आमतौर पर 1 nm से 1000 nm (10⁻⁹ मी. से 10⁻⁶ मी.) के बीच होता है। चूंकि यह सीमा विकल्पों में नहीं दी गई है, इसलिए 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "• Options A, B, C, and D provide incorrect ranges for colloidal particles.",
+      "hi": "• विकल्प A, B, C और D कोलॉइड कणों के लिए गलत सीमा प्रदान करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> True Solution (< 1 nm) vs. Colloid (1-1000 nm) vs. Suspension (> 1000 nm).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वास्तविक विलयन (< 1 nm) बनाम कोलॉइड (1-1000 nm) बनाम निलंबन (> 1000 nm)।"
+    },
+    "didYouKnow": {
+      "en": "Colloids exhibit the Tyndall effect, where light is scattered by particles, making the path of the beam visible.",
+      "hi": "कोलॉइड टिंडल प्रभाव प्रदर्शित करते हैं, जहाँ प्रकाश कणों द्वारा प्रकीर्णित होता है, जिससे बीम का मार्ग दिखाई देता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p32_1_22",
+    "subject": "Science",
+    "topic": "Atomic Theory",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "15.05.2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Modern atomic symbols are based on the method proposed by ______.",
+      "hi": "आधुनिक परमाणु प्रतीक ______ द्वारा प्रस्तावित विधि पर आधारित है।"
+    },
+    "options": {
+      "en": [
+        "Bohr",
+        "Berzelius",
+        "Dalton",
+        "Thomson",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बोर",
+        "बर्जेलियस",
+        "डाल्टन",
+        "थॉमसन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Jöns Jacob Berzelius proposed the modern system of chemical notation in 1814, suggesting that elements be represented by the first letter (or first two letters) of their Latin or English name.<br>• This replaced John Dalton's earlier pictorial circle notation, making chemical formulas much easier to write and print.",
+      "hi": "• <b>अवधारणा:</b> जॉन्स जैकब बर्जेलियस ने 1814 में रासायनिक संकेतन की आधुनिक प्रणाली प्रस्तावित की, जिसमें सुझाव दिया गया कि तत्वों को उनके लैटिन या अंग्रेजी नाम के पहले अक्षर (या पहले दो अक्षरों) द्वारा दर्शाया जाए।<br>• इसने जॉन डाल्टन के पुराने चित्रात्मक वृत्ताकार प्रतीकों की जगह ली, जिससे रासायनिक सूत्र लिखना और छापना बहुत आसान हो गया।"
+    },
+    "whyWrong": {
+      "en": "• Bohr: Proposed the quantum planetary model of the atom with stationary quantized electron orbits in 1913.<br>• Dalton: Formulated modern atomic theory (1808) and used cumbersome geometric symbols (circles containing lines or letters).<br>• Thomson: Discovered the electron (1897) and proposed the 'Plum Pudding' atomic model.",
+      "hi": "• बोर: 1913 में स्थिर क्वांटीकृत इलेक्ट्रॉन कक्षाओं के साथ परमाणु का क्वांटम मॉडल प्रस्तावित किया।<br>• डाल्टन: आधुनिक परमाणु सिद्धांत (1808) तैयार किया और बोझिल ज्यामितीय प्रतीकों (रेखाओं या अक्षरों वाले वृत्त) का उपयोग किया।<br>• थॉमसन: 1897 में इलेक्ट्रॉन की खोज की और 'प्लम पुडिंग' परमाणु मॉडल प्रस्तावित किया।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dalton's symbols were pictorial figures, while Berzelius introduced alphabetical letter-based symbols.<br>• <b>🎯 Next Exam Twist:</b> Which element symbols derive from Latin names? Sodium (Natrium = Na), Potassium (Kalium = K), Lead (Plumbum = Pb), and Gold (Aurum = Au).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डाल्टन के प्रतीक चित्रात्मक आकृतियाँ थे, जबकि बर्जेलियस ने वर्णमाला के अक्षरों पर आधारित प्रतीक पेश किए।<br>• <b>🎯 अगला संभावित सवाल:</b> किन तत्वों के प्रतीक लैटिन नामों से लिए गए हैं? सोडियम (नैट्रियम = Na), पोटैशियम (कालियम = K), सीसा (प्लम्बम = Pb), और सोना (ऑरम = Au)।"
+    },
+    "didYouKnow": {
+      "en": "Berzelius is often called one of the founders of modern chemistry; he also discovered Cerium, Selenium, and Thorium, and coined the terms 'catalysis', 'isomerism', and 'allotropy'.",
+      "hi": "बर्जेलियस को आधुनिक रसायन विज्ञान के संस्थापकों में से एक माना जाता है; उन्होंने सीरियम, सेलेनियम और थोरियम की भी खोज की, तथा 'उत्प्रेरण' (catalysis), 'समावयवता' (isomerism) और 'अपररूपता' (allotropy) जैसे शब्द गढ़े।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p32_2_23",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following elements has the largest atomic radius?",
+      "hi": "निम्नलिखित में से किस तत्व की परमाणु त्रिज्या सबसे बड़ी है?"
+    },
+    "options": {
+      "en": [
+        "Lithium",
+        "Beryllium",
+        "Boron",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "लिथियम",
+        "बेरिलियम",
+        "बोरॉन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Across a period from left to right in the periodic table, atomic radius decreases because electrons enter the same valence shell while the nuclear charge (number of protons) increases, pulling the electron cloud closer to the nucleus.<br>• Lithium (Li, Z=3), Beryllium (Be, Z=4), and Boron (B, Z=5) all belong to Period 2. Therefore, Li (152 pm) > Be (111 pm) > B (88 pm).",
+      "hi": "• <b>अवधारणा:</b> आवर्त सारणी में किसी आवर्त में बाएं से दाएं जाने पर परमाणु त्रिज्या घटती है क्योंकि इलेक्ट्रॉन उसी संयोजी कोश में प्रवेश करते हैं जबकि नाभिकीय आवेश (प्रोटॉन की संख्या) बढ़ता है, जिससे इलेक्ट्रॉन नाभिक की ओर खिंचते हैं।<br>• लिथियम (Li, Z=3), बेरिलियम (Be, Z=4) और बोरॉन (B, Z=5) तीनों आवर्त 2 में आते हैं। अतः त्रिज्या क्रम: Li (152 pm) > Be (111 pm) > B (88 pm)।"
+    },
+    "whyWrong": {
+      "en": "• Beryllium: Lies to the right of Lithium in Period 2; with nuclear charge Z=4, its valence electrons feel a stronger pull, making its radius (111 pm) smaller than Lithium.<br>• Boron: Has Z=5 and higher effective nuclear charge (Z_eff), compressing its radius further to 88 pm.",
+      "hi": "• बेरिलियम: आवर्त 2 में लिथियम के दाईं ओर स्थित है; Z=4 के साथ इसका नाभिकीय खिंचाव अधिक होता है, जिससे इसकी त्रिज्या (111 pm) लिथियम से छोटी होती है।<br>• बोरॉन: इसका परमाणु क्रमांक Z=5 है और उच्च प्रभावी नाभिकीय आवेश के कारण इसकी त्रिज्या घटकर 88 pm हो जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Across a period (left to right), atomic radius decreases; down a group (top to bottom), atomic radius increases due to the addition of new electron shells.<br>• <b>⚠️ Exam Trap:</b> Alkali metals (Group 1) have the largest atomic radius in their respective periods, whereas halogens have the smallest (excluding noble gases).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवर्त में बाएं से दाएं जाने पर परमाणु त्रिज्या घटती है; समूह में ऊपर से नीचे जाने पर नए कोश जुड़ने से परमाणु त्रिज्या बढ़ती है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> अपने संबंधित आवर्त में क्षार धातुओं (Group 1) की परमाणु त्रिज्या सबसे बड़ी होती है, जबकि हैलोजेन की सबसे छोटी होती है।"
+    },
+    "didYouKnow": {
+      "en": "Cesium (Cs) and Francium (Fr) have the largest atomic radii among all elements, while Helium (He) and Hydrogen (H) have the smallest.",
+      "hi": "सभी तत्वों में सीज़ियम (Cs) और फ्रांसियम (Fr) की परमाणु त्रिज्या सबसे बड़ी होती है, जबकि हीलियम (He) और हाइड्रोजन (H) की सबसे छोटी होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p32_3_24",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The radius of the nth stable orbit of a hydrogen atom is proportional to:",
+      "hi": "हाइड्रोजन परमाणु के nवें स्थिर कक्ष का अर्द्धव्यास किसके समानुपाती होता है?"
+    },
+    "options": {
+      "en": [
+        "1/n",
+        "1/n²",
+        "n²",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1/n",
+        "1/n²",
+        "n²",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In Bohr's atomic model, quantization of angular momentum (mvr = nh/2π) combined with centripetal-electrostatic force balance gives the orbital radius: r_n = (ε₀ n² h²) / (π m Z e²).<br>• For a hydrogen atom (Z = 1), all other terms are physical constants, yielding r_n ∝ n² (specifically r_n = 0.529 × n² Å).",
+      "hi": "• <b>अवधारणा:</b> बोहर के परमाणु मॉडल में कोणीय संवेग क्वांटीकरण (mvr = nh/2π) और स्थिरवैद्युत-अभिकेंद्री बल संतुलन से कक्षा की त्रिज्या निकलती है: r_n = (ε₀ n² h²) / (π m Z e²)।<br>• हाइड्रोजन परमाणु (Z = 1) के लिए अन्य सभी पद भौतिक स्थिरांक हैं, अतः r_n ∝ n² (विशेषतः r_n = 0.529 × n² Å)।"
+    },
+    "whyWrong": {
+      "en": "• 1/n: The orbital velocity of an electron in Bohr's model is inversely proportional to principal quantum number (v_n ∝ 1/n).<br>• 1/n²: The total energy of an electron in Bohr's orbit is inversely proportional to n² (E_n = -13.6/n² eV).",
+      "hi": "• 1/n: बोहर मॉडल में इलेक्ट्रॉन का कक्षीय वेग मुख्य क्वांटम संख्या के व्युत्क्रमानुपाती होता है (v_n ∝ 1/n)।<br>• 1/n²: बोहर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा n² के व्युत्क्रमानुपाती होती है (E_n = -13.6/n² eV)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Radius scales with n² (r ∝ n²), Velocity scales with 1/n (v ∝ 1/n), and Energy scales with -1/n² (E ∝ -1/n²).<br>• <b>🎯 Next Exam Twist:</b> For hydrogen-like ions (e.g., He⁺, Li²⁺), radius scales as r ∝ n²/Z.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> त्रिज्या n² के समानुपाती होती है (r ∝ n²), वेग 1/n के समानुपाती होता है (v ∝ 1/n), और ऊर्जा -1/n² के समानुपाती होती है (E ∝ -1/n²)।<br>• <b>🎯 अगला संभावित सवाल:</b> हाइड्रोजन-सदृश आयनों (जैसे He⁺, Li²⁺) के लिए त्रिज्या r ∝ n²/Z के रूप में बदलती है।"
+    },
+    "didYouKnow": {
+      "en": "The first Bohr orbit radius of hydrogen (n=1) is 0.529 Å (52.9 pm), universally known as the 'Bohr radius' (a₀).",
+      "hi": "हाइड्रोजन की पहली बोहर कक्षा की त्रिज्या (n=1) 0.529 Å (52.9 pm) होती है, जिसे सार्वभौमिक रूप से 'बोहर त्रिज्या' (a₀) कहा जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p32_4_1",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an example of a physical change?",
+      "hi": "भौतिक परिवर्तन का एक उदाहरण है?"
+    },
+    "options": {
+      "en": [
+        "Blackening of silver utensils in air",
+        "Burning of a candle",
+        "Curdling of milk",
+        "Dissolving sugar in water",
+        "None of the above"
+      ],
+      "hi": [
+        "हवा में चांदी के बर्तनों का काला होना",
+        "मोमबत्ती का जलना",
+        "दूध से दही का बनना",
+        "पानी में चीनी का घुलना",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A physical change alters physical properties (state, shape, size) without changing chemical composition or forming new substances; it is typically reversible.<br>• Dissolving sugar in water is a physical change because sugar molecules disperse homogeneously among water molecules without breaking chemical bonds, and pure sugar can be recovered completely by evaporating the water.",
+      "hi": "• <b>अवधारणा:</b> भौतिक परिवर्तन रासायनिक संरचना को बदले बिना या नए पदार्थ बनाए बिना भौतिक गुणों (अवस्था, आकार) को बदलता है; यह आमतौर पर प्रतिवर्ती होता है।<br>• पानी में चीनी का घुलना एक भौतिक परिवर्तन है क्योंकि चीनी के अणु बिना रासायनिक बंध तोड़े पानी के अणुओं में घुलते हैं, और पानी को वाष्पीकृत करके शुद्ध चीनी को पुनः प्राप्त किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "• Blackening of silver utensils: Chemical change where silver reacts with hydrogen sulfide (H₂S) in air to form black silver sulfide (Ag₂S).<br>• Burning of a candle: Primarily a chemical change (combustion of hydrocarbon wax into CO₂ and H₂O with heat and light).<br>• Curdling of milk: Chemical change where Lactobacillus bacteria convert lactose into lactic acid, coagulating milk proteins (casein).",
+      "hi": "• चांदी के बर्तनों का काला होना: रासायनिक परिवर्तन जिसमें चांदी हवा में मौजूद हाइड्रोजन सल्फाइड (H₂S) से प्रतिक्रिया कर काला सिल्वर सल्फाइड (Ag₂S) बनाती है।<br>• मोमबत्ती का जलना: मुख्य रूप से एक रासायनिक परिवर्तन है (हाइड्रोकार्बन मोम का CO₂ और जलवाष्प में दहन)।<br>• दूध से दही का बनना: रासायनिक परिवर्तन जिसमें लैक्टोबैसिलस बैक्टीरिया लैक्टोज को लैक्टिक एसिड में बदल देते हैं, जिससे दूध का प्रोटीन जम जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Melting of candle wax is a physical change, but the burning of candle wax is a chemical change.<br>• <b>⚠️ Exam Trap:</b> Dissolving a substance where no chemical reaction occurs is physical, but dissolving zinc in hydrochloric acid is chemical.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मोमबत्ती के मोम का पिघलना एक भौतिक परिवर्तन है, परंतु मोमबत्ती का जलना एक रासायनिक परिवर्तन है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> ऐसा घुलना जिसमें कोई रासायनिक अभिक्रिया न हो भौतिक है, लेकिन हाइड्रोक्लोरिक एसिड में जस्ता घोलना रासायनिक है।"
+    },
+    "didYouKnow": {
+      "en": "Sublimation of camphor, dry ice, and iodine directly from solid to vapor phase is also a 100% physical change.",
+      "hi": "कपूर, शुष्क बर्फ (ड्राई आइस) और आयोडीन का ठोस से सीधे वाष्प अवस्था में ऊर्ध्वपातन भी पूरी तरह से एक भौतिक परिवर्तन है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p32_5_2",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "20.07.2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a physical change?",
+      "hi": "निम्नलिखित में से कौन-सा भौतिक परिवर्तन नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Dissolving salt in water",
+        "Burning of coal",
+        "Melting of ice",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पानी में नमक घोलना",
+        "कोयला जलाना",
+        "बर्फ का पिघलना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A chemical change involves rearrangement of atoms, formation of new substances with distinct chemical properties, and irreversible energy release/absorption.<br>• Burning of coal is an exothermic combustion reaction (C + O₂ → CO₂) forming new chemical products (carbon dioxide, ash) that cannot be reversed by physical means.",
+      "hi": "• <b>अवधारणा:</b> रासायनिक परिवर्तन में परमाणुओं का पुनर्गठन, विशिष्ट रासायनिक गुणों वाले नए पदार्थों का निर्माण और अपरिवर्तनीय ऊर्जा उत्सर्जन/अवशोषण शामिल होता है।<br>• कोयला जलाना एक ऊष्माक्षेपी दहन अभिक्रिया (C + O₂ → CO₂) है जिससे नए उत्पाद (कार्बन डाइऑक्साइड, राख) बनते हैं जिन्हें भौतिक साधनों से वापस नहीं बदला जा सकता।"
+    },
+    "whyWrong": {
+      "en": "• Dissolving salt in water: Physical change; NaCl dissociates into Na⁺ and Cl⁻ ions without altering molecular identity and salt can be recovered completely by distillation/evaporation.<br>• Melting of ice: Physical change; only a change in state of matter from solid to liquid (H₂O_solid → H₂O_liquid) without altering chemical bonds.",
+      "hi": "• पानी में नमक घोलना: भौतिक परिवर्तन है; NaCl आणविक पहचान बदले बिना Na⁺ और Cl⁻ आयनों में वियोजित होता है और वाष्पीकरण द्वारा नमक पुनः प्राप्त किया जा सकता है।<br>• बर्फ का पिघलना: भौतिक परिवर्तन है; रासायनिक बंध बदले बिना केवल ठोस से द्रव में अवस्था परिवर्तन (H₂O_solid → H₂O_liquid) होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Any process involving combustion, oxidation, digestion, or fermentation is always a chemical change.<br>• <b>🎯 Next Exam Twist:</b> Is the glowing of an electric bulb physical or chemical? It is purely physical because the tungsten filament heats up without changing chemical identity.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> दहन, ऑक्सीकरण, पाचन या किण्वन से जुड़ी कोई भी प्रक्रिया हमेशा रासायनिक परिवर्तन होती है।<br>• <b>🎯 अगला संभावित सवाल:</b> विद्युत बल्ब का जलना भौतिक परिवर्तन है या रासायनिक? यह विशुद्ध रूप से भौतिक है क्योंकि टंगस्टन फिलामेंट रासायनिक पहचान बदले बिना चमकता है।"
+    },
+    "didYouKnow": {
+      "en": "Rusting of iron causes an increase in the weight of the iron object because atmospheric oxygen and water chemically combine with the iron to form hydrated ferric oxide.",
+      "hi": "लोहे में जंग लगने से लोहे की वस्तु का भार बढ़ जाता है क्योंकि वायुमंडलीय ऑक्सीजन और जल लोहे के साथ मिलकर जलयोजित फेरिक ऑक्साइड बनाते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p32_6_3",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "According to chemistry, which of the following is an example of a physical change?",
+      "hi": "रसायन विज्ञान के अनुसार, निम्न में से कौन-सा भौतिक परिवर्तन का एक उदाहरण है?"
+    },
+    "options": {
+      "en": [
+        "Rusting of iron",
+        "Boiling of water",
+        "Burning of wood",
+        "Formation of green layer on copper utensils",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लोहे में जंग लगना",
+        "पानी का उबलना",
+        "लकड़ी का जलना",
+        "तांबे के बरतनों पर हरे रंग का स्तर बनना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Boiling of water represents a reversible physical change of phase (liquid to vapor).<br>• The chemical composition of water remains H₂O before and after boiling; cooling the steam condenses it back into liquid water without any new substance being formed.",
+      "hi": "• <b>अवधारणा:</b> पानी का उबलना एक प्रतिवर्ती भौतिक अवस्था परिवर्तन (तरल से वाष्प) का प्रतिनिधित्व करता है।<br>• उबलने से पहले और बाद में पानी की रासायनिक संरचना H₂O ही रहती है; भाप को ठंडा करने पर यह बिना किसी नए पदार्थ के निर्माण के पुनः तरल पानी में संघनित हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "• Rusting of iron: Chemical reaction between iron, oxygen, and moisture forming hydrated iron(III) oxide (Fe₂O₃·xH₂O).<br>• Burning of wood: Chemical combustion producing ash, smoke, and greenhouse gases (CO₂ and CO).<br>• Formation of green layer on copper: Chemical corrosion where copper reacts with atmospheric CO₂ and moisture to form basic copper carbonate [CuCO₃·Cu(OH)₂].",
+      "hi": "• लोहे में जंग लगना: लोहे, ऑक्सीजन और नमी के बीच रासायनिक अभिक्रिया जिससे जलयोजित आयरन(III) ऑक्साइड (Fe₂O₃·xH₂O) बनता है।<br>• लकड़ी का जलना: रासायनिक दहन जिससे राख, धुआँ और गैसें (CO₂ और CO) उत्पन्न होती हैं।<br>• तांबे पर हरी परत का बनना: रासायनिक संक्षारण जिसमें तांबा वायुमंडलीय CO₂ और नमी के साथ प्रतिक्रिया करके बेसिक कॉपर कार्बोनेट [CuCO₃·Cu(OH)₂] बनाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Phase transformations (melting, boiling, evaporation, sublimation, condensation) are always physical changes.<br>• <b>🎯 Next Exam Twist:</b> What is the green patina on the Statue of Liberty composed of? It is a mixture of copper carbonate, copper hydroxide, and copper sulfate formed by atmospheric corrosion.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अवस्था परिवर्तन (पिघलना, उबलना, वाष्पीकरण, ऊर्ध्वपातन, संघनन) हमेशा भौतिक परिवर्तन होते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> स्टैच्यू ऑफ लिबर्टी पर बनी हरी परत (पैटिना) किसकी बनी होती है? यह वायुमंडलीय संक्षारण से बने कॉपर कार्बोनेट, कॉपर हाइड्रॉक्साइड और कॉपर सल्फेट का मिश्रण है।"
+    },
+    "didYouKnow": {
+      "en": "Water expands upon freezing due to its unique open hexagonal crystal lattice structure, which is an anomalous physical property of water.",
+      "hi": "पानी जमने पर अपनी अनूठी खुली षट्कोणीय क्रिस्टल जालक संरचना के कारण फैलता है, जो पानी का एक असामान्य भौतिक गुण है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p32_7_4",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "30.09.2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "According to which law, equal volumes of all gases at the same temperature and pressure contain the same number of molecules?",
+      "hi": "किस नियम के अनुसार, समान ताप और दाब पर सभी गैसों के निश्चित आयतन में अणुओं की संख्या समान होती है?"
+    },
+    "options": {
+      "en": [
+        "Coriolis effect",
+        "Graham's law",
+        "Pascal's law",
+        "Avogadro's law",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कोरिऑलिस प्रभाव",
+        "ग्राहम का नियम",
+        "पास्कल का नियम",
+        "आवोगाद्रो का नियम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Avogadro's Law (hypothesized by Amedeo Avogadro in 1811) states that equal volumes of all gases at the same temperature and pressure contain an equal number of molecules, expressed mathematically as V ∝ n (at constant T and P).<br>• At standard temperature and pressure (STP: 0 °C and 1 atm), one mole of any ideal gas occupies approximately 22.4 liters.",
+      "hi": "• <b>अवधारणा:</b> आवोगाद्रो का नियम (1811 में अमेदेओ आवोगाद्रो द्वारा प्रस्तावित) बताता है कि समान ताप और दाब पर सभी गैसों के समान आयतन में अणुओं की संख्या समान होती है, जिसे गणितीय रूप से V ∝ n (स्थिर T और P पर) व्यक्त किया जाता है।<br>• मानक ताप और दाब (STP: 0 °C और 1 atm) पर किसी भी आदर्श गैस का एक मोल लगभग 22.4 लीटर आयतन घेरता है।"
+    },
+    "whyWrong": {
+      "en": "• Coriolis effect: An apparent force caused by Earth's rotation that deflects moving objects (winds, currents) to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.<br>• Graham's law: States that the rate of effusion or diffusion of a gas is inversely proportional to the square root of its molar mass (r ∝ 1/√M).<br>• Pascal's law: States that pressure applied to an enclosed static fluid is transmitted equally and undiminished in all directions.",
+      "hi": "• कोरिऑलिस प्रभाव: पृथ्वी के घूर्णन के कारण लगने वाला एक आभासी बल जो गतिमान वस्तुओं (हवाओं, धाराओं) को उत्तरी गोलार्ध में दाईं ओर और दक्षिणी गोलार्ध में बाईं ओर विक्षेपित करता है।<br>• ग्राहम का नियम: बताता है कि किसी गैस के विसरण या निःसरण की दर उसके मोलर द्रव्यमान के वर्गमूल के व्युत्क्रमानुपाती होती है (r ∝ 1/√M)।<br>• पास्कल का नियम: बताता है कि किसी बंद स्थिर द्रव पर लगाया गया दाब सभी दिशाओं में समान रूप से संचरित होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Avogadro's Law: V ∝ n (P, T constant); Boyle's Law: P ∝ 1/V (T, n constant); Charles's Law: V ∝ T (P, n constant); Gay-Lussac's Law: P ∝ T (V, n constant).<br>• <b>🎯 Next Exam Twist:</b> What is the value of Avogadro's constant? It is 6.02214076 × 10²³ mol⁻¹, redefined as an exact SI defining constant in 2019.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवोगाद्रो नियम: V ∝ n (P, T स्थिर); बॉयल नियम: P ∝ 1/V (T, n स्थिर); चार्ल्स नियम: V ∝ T (P, n स्थिर); गे-लुसाक नियम: P ∝ T (V, n स्थिर)।<br>• <b>🎯 अगला संभावित सवाल:</b> आवोगाद्रो स्थिरांक का मान क्या है? यह 6.02214076 × 10²³ mol⁻¹ है, जिसे 2019 में एक सटीक SI मानक के रूप में पुनर्परिभाषित किया गया था।"
+    },
+    "didYouKnow": {
+      "en": "Amedeo Avogadro's hypothesis was largely ignored for nearly half a century until fellow Italian chemist Stanislao Cannizzaro presented it at the historic Karlsruhe Congress in 1860, revolutionizing chemical formulas.",
+      "hi": "अमेदेओ आवोगाद्रो की परिकल्पना को लगभग आधी सदी तक अनदेखा किया गया था, जब तक कि इतालवी रसायनज्ञ स्टैनिस्लाओ कैनिज़ारो ने 1860 के ऐतिहासिक कार्लस्रुहे कांग्रेस में इसे प्रस्तुत कर रासायनिक सूत्रों में क्रांति नहीं ला दी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p33_1_5",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is condensation?",
+      "hi": "संघनन क्या है?"
+    },
+    "options": {
+      "en": [
+        "Change of gas into solid",
+        "Change of solid into liquid",
+        "Change of vapour into liquid",
+        "Change of thermal energy into cold energy",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "गैस का ठोस में परिवर्तन",
+        "ठोस का द्रव में परिवर्तन",
+        "वाष्प का द्रव में परिवर्तन",
+        "ऊष्मीय ऊर्जा का ठंडी ऊर्जा में परिवर्तन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Condensation is a phase transition process in which a substance changes from its gaseous or vapour state into a liquid state upon cooling.<br>• When temperature decreases, the kinetic energy of gas molecules decreases, enabling intermolecular attractive forces to bring them together to form liquid droplets (e.g., formation of clouds, dew, and rain).",
+      "hi": "• <b>अवधारणा:</b> संघनन (Condensation) वह भौतिक प्रावस्था परिवर्तन प्रक्रिया है जिसमें कोई पदार्थ ठंडा होने पर अपनी गैसीय अथवा वाष्प अवस्था से द्रव अवस्था में परिवर्तित होता है।<br>• तापमान कम होने पर गैस के अणुओं की गतिज ऊर्जा घट जाती है और अंतर-आणविक आकर्षण बलों के कारण वे परस्पर पास आकर द्रव की बूंदों में बदल जाते हैं (उदा. बादलों, ओस और वर्षा का निर्माण)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Change of gas into solid:</b> This direct transition from gas to solid without passing through a liquid phase is known as <b>Deposition</b> (or desublimation).<br>• <b>Change of solid into liquid:</b> This phase transition is called <b>Melting</b> or fusion.<br>• <b>Change of thermal energy into cold energy:</b> This is scientifically inaccurate; cold is simply the absence of thermal energy, not an independent form of energy.",
+      "hi": "• <b>गैस का ठोस में परिवर्तन:</b> बिना द्रव अवस्था में आए गैस का सीधे ठोस में बदलना <b>निक्षेपण (Deposition)</b> कहलाता है।<br>• <b>ठोस का द्रव में परिवर्तन:</b> ठोस का द्रव में बदलना <b>गलनांक/पिघलना (Melting/Fusion)</b> कहलाता है।<br>• <b>ऊष्मीय ऊर्जा का ठंडी ऊर्जा में परिवर्तन:</b> यह वैज्ञानिक रूप से गलत संकल्पना है; 'ठंडक' कोई पृथक ऊर्जा नहीं बल्कि ऊष्मा का अभाव मात्र है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Evaporation/Boiling = Liquid → Gas (endothermic); Condensation = Gas → Liquid (exothermic, releases latent heat of condensation).<br>• <b>🎯 Next Exam Twist:</b> Direct Solid → Gas is <b>Sublimation</b> (e.g., Camphor, Dry Ice), whereas direct Gas → Solid is <b>Deposition</b> (e.g., Frost formation).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वाष्पीकरण = द्रव → गैस (ऊष्माशोषी); संघनन = गैस → द्रव (ऊष्माक्षेपी, संघनन की गुप्त ऊष्मा उत्सर्जित होती है)।<br>• <b>🎯 अगला संभावित सवाल:</b> ठोस का सीधे गैस में रूपांतरण <b>ऊर्ध्वपातन (Sublimation)</b> कहलाता है (उदा. कपूर, शुष्क बर्फ), जबकि गैस का सीधे ठोस में रूपांतरण <b>निक्षेपण (Deposition)</b> कहलाता है।"
+    },
+    "didYouKnow": {
+      "en": "During atmospheric cloud formation, condensation releases huge amounts of latent heat into the surrounding atmosphere, which acts as the primary thermodynamic engine powering severe storms and tropical cyclones.",
+      "hi": "वायुमंडल में बादलों के निर्माण के दौरान संघनन प्रक्रिया द्वारा भारी मात्रा में गुप्त ऊष्मा उत्सर्जित होती है, जो चक्रवातों और तूफानों को ऊर्जा प्रदान करने वाला मुख्य ऊष्मागतिक इंजन है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p33_2_6",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The amount of solute present per unit volume or per unit mass of the solution/solvent is known in chemistry as:",
+      "hi": "विलयन/विलायक के प्रति इकाई आयतन या प्रति इकाई द्रव्यमान में उपस्थित विलेय की मात्रा को रसायन में किस रूप में जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Concentration of the solution",
+        "Composition of solute",
+        "Concentration of solvent",
+        "Concentration of solute"
+      ],
+      "hi": [
+        "विलयन की सांद्रता",
+        "विलेय का संघटन",
+        "विलायक की सांद्रता",
+        "विलेय की सांद्रता"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The concentration of a solution is defined as the measure of the amount of solute that has been dissolved in a given amount of solvent or solution.<br>• Common quantitative units to express it include Molarity (moles of solute per litre of solution), Molality (moles of solute per kg of solvent), and Mass Percentage (% w/w).",
+      "hi": "• <b>अवधारणा:</b> किसी विलयन की सांद्रता (Concentration of the solution) को दिए गए विलयन अथवा विलायक के निश्चित आयतन या द्रव्यमान में घुले हुए विलेय की मात्रा के रूप में परिभाषित किया जाता है।<br>• इसे मापने की प्रमुख इकाइयाँ मोलरता (प्रति लीटर विलयन में विलेय के मोल), मोललता (प्रति किग्रा विलायक में विलेय के मोल) तथा द्रव्यमान प्रतिशतता हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Composition of solute:</b> Refers to the internal chemical elements or atomic ratio making up the solute molecule itself, not its dissolved proportion.<br>• <b>Concentration of solvent / Concentration of solute:</b> In standard chemical nomenclature, concentration is a collective property of the <i>solution</i> as a whole, not formulated as 'concentration of solvent'.",
+      "hi": "• <b>विलेय का संघटन:</b> यह विलेय के आंतरिक रासायनिक तत्वों या आणविक संरचना को दर्शाता है, घुली हुई मात्रा को नहीं।<br>• <b>विलायक की सांद्रता / विलेय की सांद्रता:</b> मानक रासायनिक शब्दावली में सांद्रता समग्र रूप से 'विलयन की सांद्रता' के रूप में व्यक्त की जाती है, विलायक या विलेय की व्यक्तिगत सांद्रता के रूप में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Molarity (M) depends on temperature because it involves volume (changes with T); Molality (m) is temperature-independent because mass does not change with temperature.<br>• <b>⚠️ Exam Trap:</b> Always remember: Solute + Solvent = Solution. Solvent is the component present in larger quantity.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मोलरता (M) ताप पर निर्भर करती है क्योंकि इसमें आयतन प्रयुक्त होता है (ताप के साथ बदलता है); मोललता (m) ताप पर निर्भर नहीं करती क्योंकि द्रव्यमान ताप से अप्रभावित रहता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> विलेय (कम मात्रा) + विलायक (अधिक मात्रा) = विलयन।"
+    },
+    "didYouKnow": {
+      "en": "A solution where no more solute can dissolve at a specific temperature is called a 'saturated solution'. If cooled very slowly without disturbance, it can become a 'supersaturated solution', which crystallizes instantly if seeded.",
+      "hi": "जिस विलयन में किसी निश्चित तापमान पर और अधिक विलेय न घुल सके, उसे 'संतृप्त विलयन' (Saturated Solution) कहते हैं। अत्यधिक धीमी गति से ठंडा करने पर बना 'अतिसंतृप्त विलयन' एक छोटा सा कण डालते ही तेजी से क्रिस्टलीकृत हो जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p33_3_7",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The electrolysis of water is a/an ______________.",
+      "hi": "पानी का इलेक्ट्रोलिसिस .................है।"
+    },
+    "options": {
+      "en": [
+        "Displacement reaction",
+        "Decomposition reaction",
+        "Combination reaction",
+        "More than one of the above"
+      ],
+      "hi": [
+        "विस्थापन प्रतिक्रिया",
+        "विघटन प्रतिक्रिया",
+        "संयोजन प्रतिक्रिया",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electrolysis of water is a classic <b>Electrolytic Decomposition Reaction</b> in which electrical energy breaks chemical bonds within a single compound (water) to produce simpler substances.<br>• Reaction: 2H₂O(l) → 2H₂(g) + O₂(g). Water decomposes into hydrogen gas at the cathode and oxygen gas at the anode in a 2:1 volume ratio.<br>• <i>Note:</i> Although the official BPSC answer key initially marked option (d), scientifically it is exclusively a decomposition reaction (it is neither combination nor displacement).",
+      "hi": "• <b>अवधारणा:</b> जल का वैद्युत-अपघटन (Electrolysis of water) एक प्रमुख <b>अपघटन/विघटन अभिक्रिया (Decomposition reaction)</b> है, जिसमें विद्युत धारा प्रवाहित करने पर एकल यौगिक (जल) टूटकर सरल पदार्थों में विघटित हो जाता है।<br>• रासायनिक समीकरण: 2H₂O(l) → 2H₂(g) + O₂(g)। इसमें कैथोड पर हाइड्रोजन तथा एनोड पर ऑक्सीजन गैस 2:1 के आयतन अनुपात में मुक्त होती है।<br>• <i>नोट:</i> आयोग की उत्तर कुंजी में (d) माना गया था, परंतु विशुद्ध वैज्ञानिक रूप से यह केवल अपघटन अभिक्रिया है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Displacement reaction:</b> A reaction where a more reactive element displaces a less reactive element from its salt solution (e.g., Fe + CuSO₄ → FeSO₄ + Cu).<br>• <b>Combination reaction:</b> A reaction where two or more reactants combine to form a single product (e.g., 2H₂ + O₂ → 2H₂O), which is the exact reverse of water electrolysis.<br>• <b>More than one of the above:</b> Flawed commission key option; water electrolysis does not fulfill the criteria of combination or displacement.",
+      "hi": "• <b>विस्थापन प्रतिक्रिया:</b> इसमें एक अधिक क्रियाशील तत्व कम क्रियाशील तत्व को उसके यौगिक से विस्थापित करता है (उदा. Fe + CuSO₄ → FeSO₄ + Cu)।<br>• <b>संयोजन प्रतिक्रिया:</b> इसमें दो या अधिक अभिकारक मिलकर एक एकल उत्पाद बनाते हैं (उदा. 2H₂ + O₂ → 2H₂O), जो कि अपघटन का ठीक विपरीत है।<br>• <b>उपर्युक्त में से एक से अधिक:</b> जल का इलेक्ट्रोलिसिस न तो संयोजन है और न ही विस्थापन, अतः यह त्रुटिपूर्ण है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cathode = Reduction occurs (H⁺ gains electrons → H₂ gas); Anode = Oxidation occurs (OH⁻/O²⁻ loses electrons → O₂ gas). Ratio of H₂ to O₂ collected by volume is strictly <b>2:1</b>.<br>• <b>⚠️ Exam Trap:</b> Pure water is an extremely poor conductor of electricity; a few drops of dilute H₂SO₄ or an electrolyte must be added to facilitate electrolysis.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कैथोड पर अपचयन होता है (H₂ गैस निकलती है) तथा एनोड पर ऑक्सीकरण होता है (O₂ गैस निकलती है)। एकत्रित H₂ और O₂ का आयतनात्मक अनुपात ठीक <b>2:1</b> होता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> शुद्ध आसुत जल विद्युत का कुचालक होता है; इलेक्ट्रोलिसिस सुगम बनाने के लिए उसमें तनु H₂SO₄ या अम्ल/क्षार की कुछ बूँदें मिलाई जाती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Electrolysis of water was first demonstrated on May 2, 1800, by English chemists William Nicholson and Anthony Carlisle, just weeks after Alessandro Volta invented the electric battery (Voltaic pile).",
+      "hi": "जल के वैद्युत-अपघटन का सर्वप्रथम सफल प्रयोग 2 मई 1800 को अंग्रेज रसायनविद् विलियम निकोलसन और एंथनी कार्लिस्ले ने किया था, जो वोल्टा द्वारा बैटरी के आविष्कार के कुछ ही सप्ताह बाद हुआ था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p33_4_8",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Faraday constant:",
+      "hi": "फैराडे स्थिरांक-"
+    },
+    "options": {
+      "en": [
+        "Depends on the amount of electrolyte.",
+        "Depends on the electric current passed through the electrolyte.",
+        "Depends on the volume of solvent in which the electrolyte is dissolved.",
+        "Is a universal constant.",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "इलेक्ट्रोलाइट की मात्रा पर निर्भर करता है।",
+        "इलेक्ट्रोलाइट में पारित विद्युत धारा पर निर्भर करता है।",
+        "विलायक के आयतन पर निर्भर करता है‚ जिसमें इलेक्ट्रोलाइट घोला गया है।",
+        "सार्वभौमिक स्थिरांक है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Faraday constant (F) is a universal physical constant representing the total electric charge carried by one mole of electrons.<br>• Formula: F = N_A × e = (6.022 × 10²³ mol⁻¹) × (1.602 × 10⁻¹⁹ C) ≈ <b>96,485 C·mol⁻¹</b> (frequently rounded to 96,500 C/mol in competitive exam calculations).<br>• As a product of two fundamental constants (Avogadro's number and elementary charge), it is entirely independent of temperature, current, electrolyte mass, or solution volume.",
+      "hi": "• <b>अवधारणा:</b> फैराडे स्थिरांक (F) एक सार्वभौमिक भौतिक स्थिरांक (Universal Constant) है, जो एक मोल इलेक्ट्रॉनों पर उपस्थित कुल विद्युत आवेश को दर्शाता है।<br>• सूत्र: F = N_A × e = (6.022 × 10²³ mol⁻¹) × (1.602 × 10⁻¹⁹ C) ≈ <b>96,485 C/mol</b> (गणनाओं हेतु लगभग 96,500 C/mol)।<br>• यह दो मौलिक स्थिरांकों (आवोगाद्रो संख्या और इलेक्ट्रॉन का मूल आवेश) का गुणनफल होने के कारण किसी बाह्य कारक (मात्रा, धारा, आयतन) पर निर्भर नहीं करता।"
+    },
+    "whyWrong": {
+      "en": "• <b>Depends on the amount / current / solvent volume:</b> All these options are incorrect because physical constants do not alter with system parameters or laboratory conditions.",
+      "hi": "• <b>इलेक्ट्रोलाइट की मात्रा / धारा / आयतन पर निर्भर करता है:</b> ये सभी विकल्प असत्य हैं क्योंकि सार्वभौमिक स्थिरांक बाह्य रासायनिक या प्रायोगिक परिस्थितियों पर निर्भर नहीं करते।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 1 Faraday = Charge on 1 mole of electrons ≈ 96,500 Coulombs. It requires 1 Faraday to deposit 1 gram-equivalent of any substance during electrolysis.<br>• <b>🎯 Next Exam Twist:</b> How many Faradays are required to reduce 1 mole of Al³⁺ to Al? Answer: 3 Faradays (Al³⁺ + 3e⁻ → Al, so 3 moles of electrons = 3 F).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 1 फैराडे = 1 मोल इलेक्ट्रॉन पर कुल आवेश ≈ 96,500 कूलम्ब। किसी भी पदार्थ के 1 ग्राम-तुल्यांक को निक्षेपित करने हेतु 1 फैराडे आवेश की आवश्यकता होती है।<br>• <b>🎯 अगला संभावित सवाल:</b> 1 मोल Al³⁺ को Al में अपचयित करने हेतु कितने फैराडे चाहिए? उत्तर: 3 फैराडे (क्योंकि 3 मोल इलेक्ट्रॉनों की आवश्यकता होती है)।"
+    },
+    "didYouKnow": {
+      "en": "Michael Faraday, who formulated the quantitative laws of electrolysis in 1834, had almost no formal mathematical training and left school at age 13 to work as an apprentice bookbinder, reading the science books he bound.",
+      "hi": "माइकल फैराडे ने 1834 में वैद्युत-अपघटन के नियम प्रतिपादित किए थे। उनके पास कोई औपचारिक गणितीय शिक्षा नहीं थी; 13 वर्ष की आयु में वे जिल्दसाज (bookbinder) का काम करते थे और जिन पुस्तकों को सिलते थे, उन्हीं को पढ़कर वैज्ञानिक बने।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p33_5_9",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "To obtain an ideal liquid solution by mixing two liquids A and B:",
+      "hi": "दो तरलों A तथा B को मिलाने पर आदर्श तरल प्राप्त करने के लिए -"
+    },
+    "options": {
+      "en": [
+        "Entropy of mixing should be zero.",
+        "Free energy of mixing should be zero.",
+        "Enthalpy (thermal capacity) of mixing should be zero.",
+        "None of the above"
+      ],
+      "hi": [
+        "मिश्रण की एंट्रॉपी शून्य होनी चाहिए।",
+        "मिश्रण की मुक्त ऊर्जा शून्य होनी चाहिए।",
+        "मिश्रण की तापीय धारिता शून्य होनी चाहिए।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An ideal solution is one which obeys Raoult's Law over the entire range of concentration and temperature.<br>• For an ideal solution, the intermolecular attractive forces between A-B are identical to those between A-A and B-B. Consequently, there is no heat absorbed or evolved during mixing: <b>ΔH_mix = 0</b> (enthalpy / heat change of mixing is zero).<br>• Also, volume change of mixing is zero: <b>ΔV_mix = 0</b>.",
+      "hi": "• <b>अवधारणा:</b> एक आदर्श विलयन (Ideal Solution) वह होता है जो सभी सांद्रताओं और तापों पर राउल्ट के नियम का पालन करता है।<br>• आदर्श विलयन में A और B के मध्य आकर्षण बल, A-A और B-B के आकर्षण बलों के पूर्णतः समतुल्य होते हैं। परिणामस्वरूप मिश्रण बनाने पर न तो ऊष्मा अवशोषित होती है और न ही उत्सर्जित: <b>ΔH_mix = 0</b> (मिश्रण की एंथैल्पी/ऊष्मा परिवर्तन शून्य होता है)।<br>• इसके अतिरिक्त आयतन परिवर्तन भी शून्य होता है: <b>ΔV_mix = 0</b>।"
+    },
+    "whyWrong": {
+      "en": "• <b>Entropy of mixing should be zero:</b> For any spontaneous mixing process, disorder increases, so entropy of mixing is always positive (<b>ΔS_mix > 0</b>), never zero.<br>• <b>Free energy of mixing should be zero:</b> For spontaneous mixing of liquids to occur, the Gibbs free energy change must be negative (<b>ΔG_mix < 0</b>), not zero.",
+      "hi": "• <b>मिश्रण की एंट्रॉपी शून्य होनी चाहिए:</b> दो द्रवों के स्वतः मिश्रण से अव्यवस्था बढ़ती है, अतः मिश्रण की एंट्रॉपी सदैव धनात्मक (<b>ΔS_mix > 0</b>) होती है, शून्य नहीं।<br>• <b>मिश्रण की मुक्त ऊर्जा शून्य होनी चाहिए:</b> मिश्रण की स्वतःप्रवर्तित प्रक्रिया हेतु गिब्स मुक्त ऊर्जा में परिवर्तन सदैव ऋणात्मक (<b>ΔG_mix < 0</b>) होना चाहिए।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> For an Ideal Solution:<br>1. ΔH_mix = 0<br>2. ΔV_mix = 0<br>3. ΔS_mix > 0 (always positive)<br>4. ΔG_mix < 0 (always negative).<br>• <b>🎯 Next Exam Twist:</b> Classic textbook examples of ideal solutions: Benzene + Toluene, n-Hexane + n-Heptane, and Bromoethane + Chloroethane.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आदर्श विलयन की 4 अनिवार्य शर्तें:<br>1. ΔH_mix = 0<br>2. ΔV_mix = 0<br>3. ΔS_mix > 0 (सदैव धनात्मक)<br>4. ΔG_mix < 0 (सदैव ऋणात्मक)।<br>• <b>🎯 अगला संभावित सवाल:</b> आदर्श विलयन के प्रमुख उदाहरण: बेंजीन + टॉलुईन, n-हेक्सेन + n-हेप्टेन, तथा क्लोरोएथेन + ब्रोमोएथेन।"
+    },
+    "didYouKnow": {
+      "en": "Francois-Marie Raoult, a French chemist, established Raoult's Law in 1887. Solutions deviating from this law exhibit positive deviation (e.g., Ethanol + Acetone) or negative deviation (e.g., Chloroform + Acetone) and form azeotropes.",
+      "hi": "फ्रांसीसी रसायनशास्त्री फ्रेंकोइस-मैरी राउल्ट ने 1887 में राउल्ट का नियम प्रतिपादित किया था। जो विलयन इस नियम से विचलित होते हैं, वे अनादर्श विलयन कहलाते हैं और स्थिरक्वाथी (Azeotrope) मिश्रण बनाते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p33_6_10",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The process of separating different dissolved components of a mixture by adsorption on a suitable material is called:",
+      "hi": "मिश्रण के विभिन्न द्रवीभूत घटकों को उपयुक्त पदार्थ पर अधिशोषण द्वारा अलग करने की प्रक्रिया कहलाती है-"
+    },
+    "options": {
+      "en": [
+        "Diffusion",
+        "Distillation",
+        "Chromatography",
+        "Centrifugation",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "विसरण",
+        "आसवन",
+        "क्रोमैटोग्राफी",
+        "सेंट्रीफ्यूगेशन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> <b>Chromatography</b> (वर्णलेखन) is an analytical technique used for the separation and identification of solutes from a mixture based on their differential adsorption affinities between a stationary phase and a mobile phase.<br>• Components with lower adsorption affinity move faster with the solvent front, while strongly adsorbed components travel slower, causing clear spatial separation.",
+      "hi": "• <b>अवधारणा:</b> <b>क्रोमैटोग्राफी (वर्णलेखन)</b> एक विश्लेषणात्मक पृथक्करण विधि है जो एक स्थिर प्रावस्था (Stationary phase) पर विभिन्न घटकों की अलग-अलग अधिशोषण क्षमता (Adsorption affinity) के सिद्धांत पर आधारित है।<br>• जिस घटक की अधिशोषण क्षमता कम होती है, वह विलायक के साथ तेजी से आगे बढ़ता है और जिसकी अधिशोषण क्षमता अधिक होती है, वह पीछे रह जाता है, जिससे घटक पृथक हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Diffusion:</b> The spontaneous movement of particles from a region of higher concentration to lower concentration along a concentration gradient.<br>• <b>Distillation:</b> A thermal separation technique based on differences in the <b>boiling points</b> of volatile liquids.<br>• <b>Centrifugation:</b> A mechanical technique separating particles based on size, shape, and <b>density</b> under centrifugal acceleration (e.g., separating cream from milk).",
+      "hi": "• <b>विसरण (Diffusion):</b> उच्च सांद्रता वाले क्षेत्र से निम्न सांद्रता वाले क्षेत्र की ओर कणों का स्वतः प्रसार।<br>• <b>आसवन (Distillation):</b> द्रवों के <b>क्वथनांकों (Boiling Points)</b> में अंतर के आधार पर वाष्पीकरण और संघनन द्वारा पृथक्करण।<br>• <b>सेंट्रीफ्यूगेशन (Centrifugation):</b> अपकेंद्रीय बल और <b>घनत्व</b> के अंतर के आधार पर कणों का पृथक्करण (उदा. दूध से मक्खन निकालना)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Adsorption (Surface phenomenon - basis of chromatography) vs Absorption (Bulk phenomenon where substance penetrates uniformly).<br>• <b>🎯 Next Exam Twist:</b> Chromatography was invented by Russian-Italian botanist <b>Mikhail Tsvet</b> in 1900 to separate plant pigments like chlorophyll and carotenoids.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अधिशोषण (Adsorption - केवल सतह पर संकेंद्रण, क्रोमैटोग्राफी का आधार) बनाम अवशोषण (Absorption - पूरे आयतन में समान रूप से समा जाना)।<br>• <b>🎯 अगला संभावित सवाल:</b> क्रोमैटोग्राफी तकनीक का आविष्कार 1900 में रूसी वनस्पतिशास्त्री <b>मिखाइल स्वेट (Mikhail Tsvet)</b> ने पादप वर्णकों (क्लोरोफिल और कैरोटीनॉयड) को अलग करने के लिए किया था।"
+    },
+    "didYouKnow": {
+      "en": "The name 'Chromatography' is derived from Greek words 'chroma' (meaning color) and 'graphein' (meaning to write), because it was originally discovered to separate coloured plant pigments.",
+      "hi": "'क्रोमैटोग्राफी' शब्द ग्रीक भाषा के 'क्रोमा' (रंग) तथा 'ग्राफिन' (लिखना) से मिलकर बना है, क्योंकि इसका प्रारंभिक उपयोग पेड़-पौधों के रंगीन रंजक घटकों को अलग करने हेतु किया गया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p33_7_11",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The process of converting solid camphor into camphor vapour is called:",
+      "hi": "ठोस कपूर से कपूर वाष्प बनाने की प्रक्रिया को कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Vaporization",
+        "Freezing",
+        "Melting",
+        "Sublimation"
+      ],
+      "hi": [
+        "वाष्पीकरण",
+        "हिमीकरण",
+        "पिघलना",
+        "ऊर्ध्वपातन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> <b>Sublimation</b> (ऊर्ध्वपातन) is the thermodynamic transition of a substance directly from the solid to the gas phase without passing through an intermediate liquid phase.<br>• Substances such as camphor (C₁₀H₁₆O), naphthalene, ammonium chloride (NH₄Cl), iodine (I₂), and dry ice (solid CO₂) sublime readily at atmospheric pressure because their triple point pressure is higher than atmospheric pressure.",
+      "hi": "• <b>अवधारणा:</b> <b>ऊर्ध्वपातन (Sublimation)</b> वह भौतिक प्रक्रिया है जिसमें कोई ठोस पदार्थ गर्म करने पर बिना द्रव अवस्था में बदले सीधे वाष्प/गैस अवस्था में परिवर्तित हो जाता है।<br>• कपूर (C₁₀H₁₆O), नेफ़थलीन, अमोनियम क्लोराइड (नौसादर - NH₄Cl), आयोडीन (I₂) तथा शुष्क बर्फ (ठोस CO₂) ऊर्ध्वपातन प्रदर्शित करने वाले प्रमुख पदार्थ हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Vaporization:</b> Transition of a substance from liquid phase to vapour/gas phase.<br>• <b>Freezing:</b> Transition of a liquid into a solid state upon lowering the temperature below its freezing point.<br>• <b>Melting:</b> Transition of a solid into a liquid upon heating to its melting point.",
+      "hi": "• <b>वाष्पीकरण:</b> द्रव अवस्था का वाष्प/गैस अवस्था में रूपांतरण।<br>• <b>हिमीकरण:</b> ताप कम करके द्रव अवस्था का ठोस अवस्था में रूपांतरण।<br>• <b>पिघलना:</b> ठोस अवस्था का द्रव अवस्था में रूपांतरण।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sublimation = Solid directly to Gas; Deposition = Gas directly to Solid (reverse sublimation).<br>• <b>🎯 Next Exam Twist:</b> In competitive exams, the mixture of common salt (NaCl) and Ammonium Chloride (NH₄Cl) is separated by <b>Sublimation</b>, because NH₄Cl sublimes upon heating while NaCl remains behind.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऊर्ध्वपातन = ठोस से सीधे गैस; निक्षेपण (Deposition) = गैस से सीधे ठोस।<br>• <b>🎯 अगला संभावित सवाल:</b> साधारण नमक (NaCl) और नौसादर (NH₄Cl) के मिश्रण को अलग करने की सबसे उपयुक्त विधि <b>ऊर्ध्वपातन</b> है, क्योंकि नौसादर गर्म करने पर वाष्प बनकर उड़ जाता है और नमक शेष रह जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Dry ice (solid carbon dioxide) sublimes directly at -78.5 °C (-109.3 °F) under 1 atm pressure. Because it leaves zero liquid residue upon warming, it is widely utilized in theatre fog machines and commercial cold-chain transport.",
+      "hi": "शुष्क बर्फ (ठोस कार्बन डाइऑक्साइड) सामान्य वायुमंडलीय दाब पर -78.5 °C पर सीधे गैस में परिवर्तित हो जाती है। चूंकि यह पिघलकर गीला नहीं करती, इसलिए इसका उपयोग कोल्ड-स्टोरेज परिवहन और मंचों पर कृत्रिम धुंध उत्पन्न करने में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
   }
 ];
