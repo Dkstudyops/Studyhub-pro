@@ -33756,5 +33756,6757 @@ window.MASTER_QUESTIONS = [
       "hi": "अवतल दर्पणों का उपयोग सौर भट्टियों और हेडलाइट्स में किया जाता है क्योंकि वे समानांतर प्रकाश किरणों को एक बिंदु (फोकस) पर केंद्रित कर सकते हैं।"
     },
     "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p10_1_26",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "When the diameter of the objective lens of a telescope increases, then the resolving power of the telescope—",
+      "hi": "जब एक टेलीस्कोप के अभिदृश्यक लेंस का व्यास बढ़ता है तब टेलीस्कोप की विभेदन क्षमता-"
+    },
+    "options": {
+      "en": [
+        "remains unchanged",
+        "depends on the focal length of the lens",
+        "increases",
+        "decreases"
+      ],
+      "hi": [
+        "अपरिवर्तित रहती है",
+        "लेंस की फोकस दूरी पर निर्भर करती है।",
+        "बढ़ती है।",
+        "घटती है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Resolving power is the ability of an optical instrument to form distinctly separate images of two close objects.<br>• <b>Formula:</b> Resolving Limit (θ) = 1.22 λ / D. Since Resolving Power (RP) = 1 / θ = D / (1.22 λ), it is directly proportional to the aperture diameter (D) of the objective lens. Thus, increasing D increases the resolving power.",
+      "hi": "• <b>अवधारणा:</b> विभेदन क्षमता (Resolving Power) किसी प्रकाशिक यंत्र द्वारा दो समीपवर्ती वस्तुओं के पृथक प्रतिबिंब बनाने की क्षमता है।<br>• <b>सूत्र:</b> विभेदन सीमा (θ) = 1.22 λ / D। विभेदन क्षमता (RP) = 1 / θ = D / (1.22 λ) होती है, अर्थात यह अभिदृश्यक लेंस के व्यास (D) के अनुक्रमानुपाती होती है। अतः व्यास बढ़ने पर विभेदन क्षमता बढ़ती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>'remains unchanged':</b> Incorrect because aperture directly controls the diffraction pattern and Rayleigh criterion.<br>• <b>'depends on the focal length of the lens':</b> Magnification depends on focal length (M = fₒ / fₑ), but resolving power depends strictly on aperture diameter (D) and wavelength (λ).<br>• <b>'decreases':</b> The limit of resolution decreases, which means resolving power increases, not decreases.",
+      "hi": "• <b>'अपरिवर्तित रहती है':</b> गलत, क्योंकि द्वारक (aperture) विवर्तन प्रतिरूप तथा रैले कसौटी को सीधे नियंत्रित करता है।<br>• <b>'लेंस की फोकस दूरी पर निर्भर करती है':</b> आवर्धन क्षमता फोकस दूरी पर निर्भर करती है (M = fₒ / fₑ), किंतु विभेदन क्षमता केवल द्वारक के व्यास (D) और तरंगदैर्ध्य (λ) पर निर्भर करती है।<br>• <b>'घटती है':</b> विभेदन सीमा घटती है, जिसका अर्थ है कि विभेदन क्षमता बढ़ती है, घटती नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Magnification Power = fₒ / fₑ (governed by focal length) VS Resolving Power = D / 1.22λ (governed by objective diameter D).<br>• <b>⚠️ Exam Trap:</b> 'Limit of Resolution' decreases with larger diameter, but 'Resolving Power' increases.<br>• <b>🎯 Next Exam Twist:</b> Using light of shorter wavelength (blue/UV instead of red) increases the resolving power of a microscope.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवर्धन क्षमता = fₒ / fₑ (फोकस दूरी पर निर्भर) बनाम विभेदन क्षमता = D / 1.22λ (अभिदृश्यक के व्यास D पर निर्भर)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> बड़ा व्यास होने पर 'विभेदन सीमा' घटती है, किंतु 'विभेदन क्षमता' बढ़ती है।<br>• <b>🎯 अगला संभावित सवाल:</b> सूक्ष्मदर्शी में छोटी तरंगदैर्ध्य (लाल के स्थान पर नीला/पराबैंगनी प्रकाश) प्रयुक्त करने पर विभेदन क्षमता बढ़ जाती है।"
+    },
+    "didYouKnow": {
+      "en": "The world's largest optical telescope, the Gran Telescopio Canarias (Spain), has a primary mirror diameter of 10.4 meters to maximize both light gathering and resolving power.",
+      "hi": "विश्व की सबसे बड़ी प्रकाशिक दूरबीनों में से एक ग्रैन टेलीस्कोपियो कैनारियास (स्पेन) का व्यास 10.4 मीटर है ताकि अधिक प्रकाश एकत्रण और उच्चतम विभेदन क्षमता प्राप्त की जा सके।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p10_2_27",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Prelims",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "If the power of the lenses of spectacles is +2 dioptre, then its focal length will be—",
+      "hi": "यदि किसी ऐनक के लेंसों की शक्ति +2 डायोप्टर हो‚ तो इसकी फोकस दूरी होगी-"
+    },
+    "options": {
+      "en": [
+        "2000 cm",
+        "100 cm",
+        "50 cm",
+        "2 cm"
+      ],
+      "hi": [
+        "2000 सेमी.",
+        "100 सेमी.",
+        "50 सेमी.",
+        "2 सेमी."
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Formula:</b> Optical Power (P) = 1 / f (in metres), where P is in Dioptres (D).<br>• <b>Calculation:</b> f = 1 / P = 1 / (+2) m = +0.5 m = +50 cm.<br>• <b>Nature:</b> The positive sign indicates that it is a convex (converging) lens used to correct hypermetropia.",
+      "hi": "• <b>सूत्र:</b> लेंस की क्षमता (P) = 1 / f (मीटर में), जहाँ क्षमता का SI मात्रक डायोप्टर (D) है।<br>• <b>गणना:</b> f = 1 / P = 1 / (+2) मीटर = +0.5 मीटर = +50 सेमी.<br>• <b>प्रकृति:</b> धनात्मक (+) चिह्न दर्शाता है कि यह उत्तल लेंस (अभिसारी लेंस) है, जो दूर-दृष्टि दोष निवारण हेतु उपयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>'2000 cm':</b> Mathematical calculation error (multiplying instead of dividing by power).<br>• <b>'100 cm':</b> Corresponds to a lens power of P = 1 / 1.0 m = +1 D.<br>• <b>'2 cm':</b> Corresponds to an extreme lens power of P = 1 / 0.02 m = +50 D.",
+      "hi": "• <b>'2000 सेमी.':</b> गलत गणना (क्षमता से भाग देने के बजाय गुणा करने की त्रुटि)।<br>• <b>'100 सेमी.':</b> यह +1 डायोप्टर क्षमता वाले लेंस की फोकस दूरी है (f = 1/1 = 1 मीटर)।<br>• <b>'2 सेमी.':</b> यह +50 डायोप्टर क्षमता वाले अत्यधिक शक्तिशाली लेंस की फोकस दूरी है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Convex lens has +ve focal length & +ve power (for Hypermetropia / Presbyopia) VS Concave lens has -ve focal length & -ve power (for Myopia).<br>• <b>⚠️ Exam Trap:</b> Always convert focal length into metres before applying P = 1/f; in centimetres, use P = 100 / f (cm).<br>• <b>🎯 Next Exam Twist:</b> Combination of two thin lenses in contact: P = P₁ + P₂ and 1/f = 1/f₁ + 1/f₂.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उत्तल लेंस की फोकस दूरी व क्षमता धनात्मक (+) होती है (दूर-दृष्टि दोष हेतु) बनाम अवतल लेंस की ऋणात्मक (-) होती है (निकट-दृष्टि दोष हेतु)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> P = 1/f का प्रयोग करते समय फोकस दूरी को हमेशा मीटर में बदलें; या सीधे P = 100 / f (सेमी.) का प्रयोग करें।<br>• <b>🎯 अगला संभावित सवाल:</b> संपर्क में रखे दो पतले लेंसों की कुल क्षमता: P = P₁ + P₂ तथा 1/f = 1/f₁ + 1/f₂ होती है।"
+    },
+    "didYouKnow": {
+      "en": "The unit 'dioptre' was proposed by the French ophthalmologist Ferdinand Monoyer in 1872 to simplify spectacle lens prescriptions.",
+      "hi": "चश्मे के लेंसों के मापन को सरल बनाने के लिए 'डायोप्टर' शब्द 1872 में फ्रांसीसी नेत्र रोग विशेषज्ञ फर्डिनेंड मोनोयर द्वारा प्रस्तावित किया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p10_3_28",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is used in a solar furnace?",
+      "hi": "सौर भट्ठी में प्रयुक्त होता है-"
+    },
+    "options": {
+      "en": [
+        "Plane mirror",
+        "Concave mirror",
+        "Convex mirror",
+        "Concave lens",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "समतल दर्पण",
+        "अवतल दर्पण",
+        "उत्तल दर्पण",
+        "अवतल लेंस",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A concave mirror is a converging mirror that focuses parallel incident rays of sunlight to a single point (its principal focus).<br>• <b>Application:</b> Large concave mirrors are placed in solar furnaces to converge solar radiation at the focus, generating extremely high temperatures up to 3,500 °C.",
+      "hi": "• <b>अवधारणा:</b> अवतल दर्पण एक अभिसारी (converging) दर्पण है जो मुख्य अक्ष के समानांतर आने वाली सूर्य की किरणों को एक बिंदु (मुख्य फोकस) पर केंद्रित करता है।<br>• <b>अनुप्रयोग:</b> सौर भट्ठी में विशाल अवतल दर्पणों का उपयोग सूर्य की ऊष्मा किरणों को फोकस पर केंद्रित करने के लिए किया जाता है, जिससे लगभग 3,500 °C तक का उच्च तापमान प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>'Plane mirror':</b> Forms an image identical in size without converging rays to generate intense heat; used in simple box-type solar cookers to reflect light.<br>• <b>'Convex mirror':</b> It is a diverging mirror that disperses light rays; used as a rear-view mirror.<br>• <b>'Concave lens':</b> A diverging lens that spreads light rays outwards, reducing radiant intensity.",
+      "hi": "• <b>'समतल दर्पण':</b> किरणों को एक बिंदु पर अभिसरित नहीं करता; इसका उपयोग साधारण बॉक्स-प्रकार के सोलर कुकर में केवल परावर्तन के लिए होता है।<br>• <b>'उत्तल दर्पण':</b> यह एक अपसारी दर्पण है जो प्रकाश किरणों को फैलाता है; इसका उपयोग वाहनों में साइड मिरर के रूप में होता है।<br>• <b>'अवतल लेंस':</b> यह अपसारी लेंस है जो प्रकाश किरणों को फैला देता है, जिससे तीव्रता घट जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Concave Mirror converges light (used in solar furnaces, torches, searchlights, dentist mirrors) VS Convex Mirror diverges light (used in vehicle rear-view mirrors).<br>• <b>⚠️ Exam Trap:</b> In simple solar cookers, plane mirrors are commonly used as reflectors, but in 'solar furnaces' for high heat, concave mirrors are mandatory.<br>• <b>🎯 Next Exam Twist:</b> Shaving mirrors and ophthalmoscopes used by ENT doctors also utilize concave mirrors for magnified images.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अवतल दर्पण प्रकाश को केंद्रित करता है (सौर भट्ठी, टॉर्च, हेडलाइट, डेंटिस्ट दर्पण) बनाम उत्तल दर्पण प्रकाश को फैलाता है (वाहनों के रियर-व्यू मिरर)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> साधारण सोलर कुकर में ढक्कन पर समतल दर्पण होता है, परंतु 'सौर भट्ठी' (Solar Furnace) में उच्च ताप के लिए केवल अवतल दर्पण का प्रयोग होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> हजामत बनाने वाले दर्पण (Shaving mirror) तथा कान-नाक-गले (ENT) के डॉक्टरों द्वारा भी अवतल दर्पण का प्रयोग किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The Odeillo solar furnace in the Pyrenees mountains of France, built in 1969, uses an array of 63 heliostats and a 54-meter-wide parabolic concave mirror to achieve temperatures exceeding 3,000 °C without emitting any carbon.",
+      "hi": "फ्रांस के पिरेनीज पर्वत में स्थित ओडेलो सौर भट्ठी (1969) में 54 मीटर चौड़े विशाल अवतल दर्पण का प्रयोग कर बिना किसी कार्बन उत्सर्जन के 3,000 °C से अधिक तापमान प्राप्त किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p10_4_29",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The focal length of a plane mirror is:",
+      "hi": "समतल दर्पण की फोकस दूरी होती है:"
+    },
+    "options": {
+      "en": [
+        "+1 cm",
+        "-1 cm",
+        "2 cm",
+        "Infinity"
+      ],
+      "hi": [
+        "+1 सेमी.",
+        "– 1 सेमी.",
+        "2 सेमी.",
+        "अनन्त"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A plane mirror is considered a spherical mirror of infinite radius of curvature (R = ∞).<br>• <b>Formula:</b> Focal length f = R / 2 = ∞ / 2 = ∞ (Infinity).<br>• <b>Optical Power:</b> Because power P = 1 / f = 1 / ∞, the optical power of a plane mirror is zero (0 D).",
+      "hi": "• <b>अवधारणा:</b> समतल दर्पण को अनंत वक्रता-त्रिज्या (R = ∞) वाले गोलीय दर्पण का एक विशेष रूप माना जाता है।<br>• <b>सूत्र:</b> फोकस दूरी f = R / 2 = ∞ / 2 = ∞ (अनंत)।<br>• <b>प्रकाशीय शक्ति:</b> शक्ति P = 1 / f = 1 / ∞ होने के कारण समतल दर्पण की प्रकाशीय क्षमता शून्य (0 D) होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>'+1 cm' & '-1 cm':</b> Finite focal lengths belong to spherical mirrors with small curvature radii (R = 2 cm).<br>• <b>'2 cm':</b> Belongs to a curved mirror with radius of curvature R = 4 cm.<br>• None of the finite numbers can represent a perfectly flat surface.",
+      "hi": "• <b>'+1 सेमी.' व '– 1 सेमी.':</b> सीमित फोकस दूरियाँ केवल उन गोलीय दर्पणों की होती हैं जिनकी वक्रता त्रिज्या R = 2 सेमी. हो।<br>• <b>'2 सेमी.':</b> यह R = 4 सेमी. वाले घुमावदार दर्पण की फोकस दूरी होगी।<br>• किसी भी समतल सतह की वक्रता त्रिज्या कभी सीमित संख्या नहीं हो सकती।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Plane mirror: Focal length = ∞, Power = 0, Magnification m = +1 (erect, virtual, same size).<br>• <b>⚠️ Exam Trap:</b> Don't confuse focal length (Infinity) with power (Zero) — examiners frequently swap these two terms.<br>• <b>🎯 Next Exam Twist:</b> Minimum height of a plane mirror required to view the full image of a person is half the person's height (H / 2).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> समतल दर्पण: फोकस दूरी = अनंत, क्षमता = 0, आवर्धन m = +1 (आभासी, सीधा और समान आकार)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> फोकस दूरी (अनंत) और प्रकाशीय क्षमता (शून्य) में भ्रमित न हों — आयोग अक्सर इन्हें आपस में बदल देता है।<br>• <b>🎯 अगला संभावित सवाल:</b> किसी व्यक्ति को अपना पूरा प्रतिबिंब देखने के लिए समतल दर्पण की न्यूनतम ऊंचाई व्यक्ति की ऊंचाई की आधी (H / 2) होनी चाहिए।"
+    },
+    "didYouKnow": {
+      "en": "If a person moves towards a plane mirror at speed 'v', their image appears to approach them at relative speed '2v', but if the mirror itself is rotated by an angle θ, the reflected ray rotates by 2θ.",
+      "hi": "यदि कोई व्यक्ति समतल दर्पण की ओर 'v' चाल से चलता है, तो उसका प्रतिबिंब उसकी ओर '2v' की सापेक्ष चाल से आता प्रतीत होता है; और यदि दर्पण को θ कोण पर घुमाया जाए, तो परावर्तित किरण 2θ कोण घूम जाती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p10_5_30",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In a barber's shop, two plane mirrors are placed—",
+      "hi": "नाई की दुकान में दो समतल दर्पण रखे जाते हैं-"
+    },
+    "options": {
+      "en": [
+        "Parallel to each other",
+        "Perpendicular to each other",
+        "At an angle of 45 degrees",
+        "At an angle of 60 degrees",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एक-दूसरे के समानांतर",
+        "एक-दूसरे के लंबवत",
+        "45 डिग्री के कोण पर",
+        "60 डिग्री के कोण पर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Principle:</b> The number of images formed by two plane mirrors inclined at an angle θ is n = (360° / θ) - 1.<br>• <b>When mirrors are parallel:</b> θ = 0°, so n = (360° / 0°) = ∞ (infinite images).<br>• <b>Barber Shop Use:</b> Parallel mirrors on front and back walls allow multiple reflections so a person can clearly see the back of their head.",
+      "hi": "• <b>सिद्धांत:</b> θ कोण पर झुके दो समतल दर्पणों द्वारा बनने वाले प्रतिबिंबों की संख्या n = (360° / θ) - 1 होती है।<br>• <b>जब दर्पण समानांतर हों:</b> θ = 0°, अतः n = (360° / 0°) = ∞ (अनंत प्रतिबिंब बनते हैं)।<br>• <b>नाई की दुकान में उपयोग:</b> आगे और पीछे की दीवार पर समानांतर दर्पण लगाने से बार-बार परावर्तन होता है, जिससे ग्राहक अपने सिर के पिछले हिस्से को आसानी से देख सकता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>'Perpendicular to each other' (θ = 90°):</b> Forms n = (360/90) - 1 = 3 images.<br>• <b>'At an angle of 45 degrees' (θ = 45°):</b> Forms n = (360/45) - 1 = 7 images (used in periscopes or kaleidoscopes).<br>• <b>'At an angle of 60 degrees' (θ = 60°):</b> Forms n = (360/60) - 1 = 5 images (typical kaleidoscope angle).",
+      "hi": "• <b>'एक-दूसरे के लंबवत' (θ = 90°):</b> कुल n = (360/90) - 1 = 3 प्रतिबिंब बनते हैं।<br>• <b>'45 डिग्री के कोण पर' (θ = 45°):</b> कुल n = (360/45) - 1 = 7 प्रतिबिंब बनते हैं।<br>• <b>'60 डिग्री के कोण पर' (θ = 60°):</b> कुल n = (360/60) - 1 = 5 प्रतिबिंब बनते हैं (केलीडोस्कोप में प्रयुक्त)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> If 360/θ is an even integer, n = (360/θ) - 1 (for all positions); if parallel (θ = 0°), n = ∞.<br>• <b>⚠️ Exam Trap:</b> If two mirrors are parallel, infinite images are formed, but their brightness progressively decreases due to absorption of light at each reflection.<br>• <b>🎯 Next Exam Twist:</b> A periscope uses two plane mirrors oriented parallel to each other, but each mirror is set at a 45° angle to the path of the light beam.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> यदि 360/θ सम संख्या है, तो n = (360/θ) - 1 प्रतिबिंब बनेंगे; यदि दर्पण समानांतर (θ = 0°) हैं तो n = ∞ (अनंत)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> समानांतर दर्पणों में अनंत प्रतिबिंब बनते हैं, परंतु प्रत्येक परावर्तन पर प्रकाश के अवशोषण के कारण दूर के प्रतिबिंब धुंधले होते जाते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> पेरिस्कोप में दो समतल दर्पण एक-दूसरे के समानांतर होते हैं, लेकिन प्रकाश पुंज के साथ प्रत्येक दर्पण 45° का कोण बनाता है।"
+    },
+    "didYouKnow": {
+      "en": "The phenomenon of placing two parallel mirrors to create an endless tunnel of receding reflections is known as an 'infinity mirror', widely used in modern optical art and architectural design.",
+      "hi": "दो समानांतर दर्पणों को आमने-सामने रखकर अनंत प्रतिबिंबों की सुरंग बनाने की परिघटना को 'इन्फिनिटी मिरर' कहा जाता है, जिसका उपयोग आधुनिक प्रकाशिकी कला में किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p10_6_31",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The vigilance mirror used in large showrooms and departmental stores is a—",
+      "hi": "बड़े शोरूम और डिपार्टमेंटल स्टोर में इस्तेमाल किया जाने वाला विजिलेंस दर्पण होता है-"
+    },
+    "options": {
+      "en": [
+        "Plane mirror",
+        "Convex mirror",
+        "Concave mirror",
+        "Combination of concave and convex mirror",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "समतल दर्पण",
+        "उत्तल दर्पण",
+        "अवतल दर्पण",
+        "अवतल और उत्तल दर्पण का संयोजन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Principle:</b> A convex mirror always produces a virtual, erect, and diminished image of objects regardless of distance.<br>• <b>Field of View:</b> Because it curves outwards, it provides a much wider field of view than a flat or concave mirror.<br>• <b>Application:</b> Used as security/vigilance mirrors in departmental stores, blind corners, and ATM kiosks to observe activity across large areas.",
+      "hi": "• <b>सिद्धांत:</b> उत्तल दर्पण वस्तु की किसी भी दूरी के लिए सदैव आभासी, सीधा तथा छोटा प्रतिबिंब बनाता है।<br>• <b>दृष्टि क्षेत्र (Field of View):</b> बाहर की ओर वक्रित होने के कारण इसका दृष्टि क्षेत्र बहुत व्यापक होता है।<br>• <b>अनुप्रयोग:</b> बड़े स्टोर, शोरूम और अंधे मोड़ों पर सुरक्षा/निगरानी (विजिलेंस) दर्पण के रूप में इसका उपयोग बड़े क्षेत्र पर नजर रखने हेतु किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>'Plane mirror':</b> Field of view is narrow and image size equals object size, making it unsuitable for monitoring a broad showroom floor.<br>• <b>'Concave mirror':</b> Inverts images beyond the focus and magnifies close-up objects, creating an extremely limited field of view.<br>• <b>'Combination of concave and convex mirror':</b> Produces distorted composite images (funhouse mirrors) unsuitable for surveillance.",
+      "hi": "• <b>'समतल दर्पण':</b> इसका दृष्टि क्षेत्र सीमित होता है और प्रतिबिंब वस्तु के बराबर बनता है, जिससे बड़े स्टोर पर निगरानी संभव नहीं होती।<br>• <b>'अवतल दर्पण':</b> फोकस से दूर की वस्तुओं का उल्टा प्रतिबिंब बनाता है और दृष्टि क्षेत्र बहुत संकीर्ण होता है।<br>• <b>'अवतल और उत्तल दर्पण का संयोजन':</b> यह विकृत (अजीबोगरीब) प्रतिबिंब बनाता है, जो निगरानी हेतु अनुपयुक्त है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Convex mirror = Always Virtual, Erect & Diminished (wider field of view) VS Concave mirror = Real/Inverted (except when between P and F, where it is Virtual, Erect & Magnified).<br>• <b>⚠️ Exam Trap:</b> Vigilance mirrors in stores and rear-view mirrors in vehicles both use convex mirrors for the EXACT same reason: wider field of view.<br>• <b>🎯 Next Exam Twist:</b> The magnification (m) of a convex mirror is always positive and strictly less than 1 (0 < m < 1).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उत्तल दर्पण = सदैव आभासी, सीधा व छोटा प्रतिबिंब (विस्तृत दृष्टि क्षेत्र) बनाम अवतल दर्पण = वास्तविक/उल्टा (फोकस के भीतर आभासी, सीधा व बड़ा)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> स्टोर के विजिलेंस दर्पण और गाड़ियों के साइड रियर-व्यू मिरर दोनों में एक ही कारण से उत्तल दर्पण लगता है: बड़ा दृष्टि क्षेत्र।<br>• <b>🎯 अगला संभावित सवाल:</b> उत्तल दर्पण का रेखीय आवर्धन (m) सदैव धनात्मक और 1 से कम (0 < m < 1) होता है।"
+    },
+    "didYouKnow": {
+      "en": "The warning inscribed on vehicle convex passenger mirrors—'Objects in mirror are closer than they appear'—is necessary because diminished images make objects appear farther away to human perception.",
+      "hi": "वाहनों के उत्तल दर्पण पर लिखी चेतावनी 'दर्पण में दिख रही वस्तुएं दिखने की तुलना में अधिक पास हैं' इसलिए आवश्यक होती है क्योंकि छोटे प्रतिबिंब के कारण मानव मस्तिष्क को वस्तु दूर प्रतीत होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p10_7_32",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Prelims",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Reading glasses are made of which type of lenses?",
+      "hi": "पढ़ने में काम आने वाले ग्लास लेंस किस प्रकार के लेंस से बनते हैं?"
+    },
+    "options": {
+      "en": [
+        "Concave",
+        "Convex",
+        "Simple",
+        "(a) and (b)"
+      ],
+      "hi": [
+        "अवतल",
+        "उत्तल",
+        "साधारण",
+        "(a) और (b)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Defect:</b> Difficulty in reading nearby text is caused by Hypermetropia (far-sightedness) or Presbyopia (aging ciliary muscles).<br>• <b>Cause:</b> In hypermetropia, light rays converge behind the retina because the eyeball is too short or lens power is insufficient.<br>• <b>Correction:</b> A convex (converging) lens converges light rays before they enter the eye, focusing the image precisely on the retina.",
+      "hi": "• <b>दोष:</b> पास की वस्तुएं या पुस्तक पढ़ने में कठिनाई दूर-दृष्टि दोष (Hypermetropia) अथवा जरा-दूरदृष्टिता (Presbyopia) के कारण होती है।<br>• <b>कारण:</b> इसमें निकट की वस्तु से आने वाली किरणें रेटिना के पीछे फोकसित होती हैं।<br>• <b>निवारण:</b> उत्तल (अभिसारी) लेंस किरणों को पहले ही मोड़कर (अभिसरित कर) प्रतिबिंब को ठीक रेटिना पर केंद्रित कर देता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>'Concave':</b> Concave lenses diverge light rays and are used to correct Myopia (short-sightedness), where a person cannot see distant objects clearly.<br>• <b>'Simple':</b> Plain flat glass plates have zero optical power and cannot correct refractive errors.<br>• <b>'(a) and (b)':</b> Bifocal lenses contain both, but simple reading glasses exclusively use convex lenses.",
+      "hi": "• <b>'अवतल':</b> अवतल लेंस किरणों को फैलाता है और निकट-दृष्टि दोष (Myopia) के निवारण हेतु प्रयुक्त होता है, जहाँ दूर की वस्तुएं स्पष्ट नहीं दिखतीं।<br>• <b>'साधारण':</b> समतल कांच की प्रकाशीय क्षमता शून्य होती है, यह दृष्टि दोष दूर नहीं कर सकता।<br>• <b>'(a) और (b)':</b> द्विफोकसी (बायफोकल) लेंस में दोनों होते हैं, परंतु केवल पढ़ने के लिए सामान्य रूप से उत्तल लेंस का ही प्रयोग होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Reading / Hypermetropia / Presbyopia = Convex lens (+ve power) VS Distant viewing / Myopia = Concave lens (-ve power).<br>• <b>⚠️ Exam Trap:</b> Astigmatism (unequal cornea curvature) is corrected using cylindrical lenses, not spherical convex/concave lenses.<br>• <b>🎯 Next Exam Twist:</b> Presbyopia in elderly persons is corrected by Bifocal lenses, where the lower part is convex (for reading) and the upper part is concave (for distant vision).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पढ़ने / दूर-दृष्टि दोष = उत्तल लेंस (+ve क्षमता) बनाम दूर देखने / निकट-दृष्टि दोष = अवतल लेंस (-ve क्षमता)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> अबिंदुकता (Astigmatism) के निवारण हेतु बेलनाकार (Cylindrical) लेंस का प्रयोग किया जाता है, गोलीय लेंस का नहीं।<br>• <b>🎯 अगला संभावित सवाल:</b> जरा-दूरदृष्टिता (Presbyopia) में द्विफोकसी लेंस का निचला भाग उत्तल (पढ़ने हेतु) तथा ऊपरी भाग अवतल (दूर देखने हेतु) होता है।"
+    },
+    "didYouKnow": {
+      "en": "Benjamin Franklin is credited with inventing bifocal spectacles in the 1780s because he was tired of constantly switching between his reading glasses and distance glasses.",
+      "hi": "1780 के दशक में बेंजामिन फ्रैंकलिन ने द्विफोकसी (बायफोकल) चश्मे का आविष्कार किया था, क्योंकि वे दूर देखने और पढ़ने के चश्मों को बार-बार बदलने से परेशान हो गए थे।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p11_1_33",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "A person standing in front of a mirror finds his image larger than himself. This implies that the mirror is a:",
+      "hi": "दर्पण के सामने खड़े एक व्यक्ति को अपना प्रतिबिंब अपने से बड़ा लगता है। इसका तात्पर्य है कि दर्पण का प्रकार है-"
+    },
+    "options": {
+      "en": [
+        "Concave mirror",
+        "Plane mirror",
+        "Convex mirror",
+        "Cylindrical with outward bulge",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अवतल",
+        "समतल",
+        "उत्तल",
+        "बेलनाकार के साथ बाहर की तरफ उभरे हुए",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A concave mirror is a converging mirror capable of forming magnified (enlarged) images depending on object distance.<br>• When a person stands close to a concave mirror (between the pole and focus), a virtual, erect, and magnified image of the person is formed.",
+      "hi": "• <b>अवधारणा:</b> अवतल दर्पण (Concave Mirror) एक अभिसारी दर्पण है जो वस्तु की दूरी के आधार पर आवर्धित (बड़ा) प्रतिबिंब बनाने में सक्षम है।<br>• जब कोई व्यक्ति अवतल दर्पण के पास (ध्रुव और फोकस के बीच) खड़ा होता है, तो उसका आभासी, सीधा और बड़ा प्रतिबिंब बनता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Plane mirror:</b> Always forms a virtual, erect, and <b>same-sized</b> image (magnification m = +1).<br>• <b>Convex mirror:</b> Always forms a virtual, erect, and <b>diminished</b> image regardless of object position.<br>• <b>Cylindrical mirror:</b> Distorts images along one axis only, used primarily to correct astigmatism.",
+      "hi": "• <b>समतल दर्पण:</b> सदैव आभासी, सीधा और <b>समान आकार</b> का प्रतिबिंब बनाता है (आवर्धन m = +1)।<br>• <b>उत्तल दर्पण:</b> सदैव वस्तु से <b>छोटा</b>, सीधा और आभासी प्रतिबिंब बनाता है।<br>• <b>बेलनाकार दर्पण:</b> केवल एक अक्ष के अनुदिश विकृत छवि बनाता है, इसका उपयोग मुख्य रूप से अबिंदुकता दोष में होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Concave Mirror = Magnified virtual image (when close) | Convex Mirror = ALWAYS diminished virtual image.<br>• <b>🎯 Next Exam Twist:</b> Shaving mirrors and dentist mirrors are always <b>Concave Mirrors</b> because they produce an enlarged erect image when held close.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अवतल दर्पण = बड़ा आभासी प्रतिबिंब (पास रखने पर) | उत्तल दर्पण = सदैव छोटा आभासी प्रतिबिंब।<br>• <b>🎯 अगला संभावित सवाल:</b> शेविंग मिरर और दंत चिकित्सक के दर्पण सदैव <b>अवतल दर्पण</b> होते हैं क्योंकि वे चेहरे/दांत के पास रखने पर बड़ा सीधा प्रतिबिंब बनाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Solar cookers use large concave mirrors to focus sunlight at a single focal point, generating temperatures exceeding 200°C!",
+      "hi": "सौर कुकर (Solar Cookers) में सूर्य की किरणों को एक ही बिंदु पर केंद्रित करने के लिए बड़े अवतल दर्पणों का उपयोग किया जाता है, जिससे 200°C से अधिक का तापमान उत्पन्न होता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p11_2_34",
+    "subject": "Science",
+    "topic": "Optics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which type of lens is used in a magnifying glass?",
+      "hi": "आवर्धक कांच में किस प्रकार का लेंस प्रयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Concave lens",
+        "Plano-concave lens",
+        "Convex lens",
+        "Convex mirror",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "नतोदर (अवतल)",
+        "समतल-अवतल",
+        "उत्तल लेंस",
+        "उत्तल दर्पण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A magnifying glass consists of a convex lens (converging lens) of short focal length.<br>• When an object is placed within its focal length (between optical centre and principal focus), the convex lens forms a virtual, erect, and magnified image.",
+      "hi": "• <b>अवधारणा:</b> आवर्धक कांच (Magnifying Glass) में छोटी फोकस दूरी वाले उत्तल लेंस (अभिसारी लेंस) का प्रयोग किया जाता है।<br>• जब वस्तु को प्रकाशिक केंद्र और फोकस के बीच रखा जाता है, तो उत्तल लेंस वस्तु का आभासी, सीधा और आवर्धित (बड़ा) प्रतिबिंब बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Concave lens / Plano-concave lens:</b> Diverging lenses that always form virtual, erect, but <b>diminished</b> images.<br>• <b>Convex mirror:</b> Reflected light device, not a transparent light-refracting lens used in hand magnifiers.",
+      "hi": "• <b>नतोदर (अवतल) / समतल-अवतल:</b> यह अपसारी लेंस है जो सदैव आभासी, सीधा लेकिन <b>छोटा</b> प्रतिबिंब बनाता है।<br>• <b>उत्तल दर्पण:</b> यह परावर्तक पृष्ठ है, पारदर्शी लेंस नहीं जिसका उपयोग हाथ के आवर्धक कांच में किया जा सके।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Convex Lens = Converging (Hypermetropia & Magnifying glass) | Concave Lens = Diverging (Myopia).<br>• <b>🎯 Next Exam Twist:</b> Magnifying power of a simple magnifier is given by M = 1 + D/f (where D = least distance of distinct vision = 25 cm, f = focal length).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उत्तल लेंस = अभिसारी (दूर-दृष्टि दोष एवं आवर्धक कांच में) | अवतल लेंस = अपसारी (निकट-दृष्टि दोष में)।<br>• <b>🎯 अगला संभावित सवाल:</b> सरल आवर्धक कांच की आवर्धन क्षमता का सूत्र M = 1 + D/f होता है (जहाँ D = 25 सेमी, f = फोकस दूरी)।"
+    },
+    "didYouKnow": {
+      "en": "An air bubble trapped inside water behaves like a concave lens (diverging lens) despite its convex spherical outer surface, because water has a higher refractive index than air!",
+      "hi": "जल के भीतर बंद हवा का बुलबुला अपनी उत्तल गोलाकार सतह के बावजूद अपसारी (अवतल) लेंस की भांति व्यवहार करता है, क्योंकि पानी का अपवर्तनांक हवा से अधिक होता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p11_3_1",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "If the energy consumption of a house in a month is 250 units, the total energy in joules will be:",
+      "hi": "किसी घर में एक महीने में ऊर्जा की खपत 250 यूनिट होती है तो कुल ऊर्जा जूल में होगी :"
+    },
+    "options": {
+      "en": [
+        "9 × 10⁵",
+        "8 × 10⁶",
+        "9 × 10⁸",
+        "10⁵"
+      ],
+      "hi": [
+        "9 × 10⁵",
+        "8 × 10⁶",
+        "9 × 10⁸",
+        "10⁵"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> 1 commercial unit of electrical energy = 1 kilowatt-hour (1 kWh).<br>• 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ Joules.<br>• For 250 units: Total Energy = 250 × 3.6 × 10⁶ J = 900 × 10⁶ J = 9 × 10⁸ Joules.",
+      "hi": "• <b>अवधारणा:</b> विद्युत ऊर्जा की 1 व्यावसायिक यूनिट = 1 किलोवाट-घंटा (1 kWh)।<br>• 1 kWh = 1000 वाट × 3600 सेकंड = 3.6 × 10⁶ जूल।<br>• 250 यूनिट की खपत: कुल ऊर्जा = 250 × 3.6 × 10⁶ जूल = 900 × 10⁶ जूल = 9 × 10⁸ जूल।"
+    },
+    "whyWrong": {
+      "en": "• <b>9 × 10⁵:</b> Incorrect math result if forgetting the 10³ factor of kW.<br>• <b>8 × 10⁶ & 10⁵:</b> Incorrect numerical magnitudes.",
+      "hi": "• <b>9 × 10⁵:</b> यदि 1 किलोवाट के 10³ गुणक को छोड़ दिया जाए तो यह गलत उत्तर प्राप्त होता है।<br>• <b>8 × 10⁶ एवं 10⁵:</b> त्रुटिपूर्ण परिमाण के मान।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Power unit = Watt (1 J/s) | Energy unit = Kilowatt-hour (kWh) = 3.6 × 10⁶ J.<br>• <b>🎯 Next Exam Twist:</b> Electrical Power (in kW) = Total Energy consumed (in kWh) / Time (in hours).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शक्ति का मात्रक = वाट (1 जूल/सेकंड) | ऊर्जा का मात्रक = किलोवाट-घंटा (kWh) = 3.6 × 10⁶ जूल।<br>• <b>🎯 अगला संभावित सवाल:</b> विद्युत शक्ति (kW में) = प्रयुक्त कुल ऊर्जा (kWh में) / समय (घंटे में)।"
+    },
+    "didYouKnow": {
+      "en": "James Prescott Joule, after whom the SI unit of energy is named, discovered the mechanical equivalent of heat while trying to optimize electric motors in his family brewery!",
+      "hi": "ऊर्जा के SI मात्रक के नामकरण वाले जेम्स प्रेस्कॉट जूल ने अपने पारिवारिक शराब कारखाने में बिजली की मोटरों को सुधारते समय ऊष्मा के यांत्रिक तुल्यांक (Mechanical Equivalent of Heat) की खोज की थी!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p11_4_2",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The temperature point at which solid, liquid, and gaseous states can coexist together is called:",
+      "hi": "वह ताप बिंदु जिस पर ठोस, द्रव और गैसीय अवस्थाएं एक-साथ रह सकती हैं, कहलाता है-"
+    },
+    "options": {
+      "en": [
+        "Boiling point",
+        "Melting point",
+        "Freezing point",
+        "Triple point",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "क्वाथनांक",
+        "गलनांक",
+        "हिमांक",
+        "त्रिक बिंदु",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The <b>Triple Point</b> of a substance is the specific temperature and pressure at which its solid, liquid, and gas phases coexist in thermodynamic equilibrium.<br>• For pure water, the triple point occurs at <b>0.01°C (273.16 K)</b> and <b>611.65 Pa (0.006 atm)</b> pressure.",
+      "hi": "• <b>अवधारणा:</b> किसी पदार्थ का <b>त्रिक बिंदु (Triple Point)</b> वह विशिष्ट ताप और दाब है जिस पर उसकी ठोस, द्रव और गैस तीनों अवस्थाएं ऊष्मागतिक संतुलन में एक साथ अस्तित्व में रहती हैं।<br>• शुद्ध जल के लिए त्रिक बिंदु <b>0.01°C (273.16 K)</b> और <b>611.65 Pa (0.006 atm)</b> दाब पर होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Boiling point:</b> Temperature at which liquid vapor pressure equals atmospheric pressure.<br>• <b>Melting point:</b> Temperature at which solid transitions into liquid phase.<br>• <b>Freezing point:</b> Temperature at which liquid transitions into solid phase.",
+      "hi": "• <b>क्वथनांक:</b> वह ताप जिस पर द्रव का वाष्प दाब बाहरी वायुमंडलीय दाब के बराबर होता है।<br>• <b>गलनांक:</b> वह ताप जिस पर ठोस अवस्था द्रव अवस्था में परिवर्तित होती है।<br>• <b>हिमांक:</b> वह ताप जिस पर द्रव अवस्था ठोस अवस्था में जम जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Critical Point = Liquid and gas phases become indistinguishable | Triple Point = All 3 phases coexist in equilibrium.<br>• <b>🎯 Next Exam Twist:</b> The Kelvin temperature scale was historically defined using the <b>Triple Point of Water</b> (set as 273.16 K).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्रंतिक बिंदु (Critical Point) = द्रव और गैस अवस्थाओं में अंतर समाप्त हो जाता है | त्रिक बिंदु (Triple Point) = तीनों अवस्थाएं साम्यावस्था में होती हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> केल्विन तापमान पैमाना ऐतिहासिक रूप से <b>जल के त्रिक बिंदु</b> (273.16 K) पर आधारित था।"
+    },
+    "didYouKnow": {
+      "en": "At water's triple point, if pressure is lowered even slightly, ice sublimes directly into water vapor without turning into liquid water!",
+      "hi": "जल के त्रिक बिंदु पर यदि दाब को थोड़ा सा कम कर दिया जाए, तो बर्फ सीधे जलवाष्प में ऊर्ध्वपातित (sublime) हो जाएगी, बिना द्रव में बदले!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p11_5_3",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "At high altitudes, the boiling point of liquids:",
+      "hi": "अधिक ऊंचाइयों पर द्रवों का क्वथनांक -"
+    },
+    "options": {
+      "en": [
+        "Increases",
+        "Decreases",
+        "Remains same",
+        "Increases then decreases",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बढ़ता है।",
+        "घटता है।",
+        "समान रहता है।",
+        "बढ़ने के बाद घटता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Boiling point is directly proportional to external atmospheric pressure (Boiling Point ∝ Pressure).<br>• At high altitudes, atmospheric pressure decreases because the column of air above is thinner.<br>• With lower external pressure, liquid requires less heat energy for its vapor pressure to match atmospheric pressure, so its boiling point <b>decreases</b>.",
+      "hi": "• <b>अवधारणा:</b> क्वथनांक वायुमंडलीय दाब के समानुपाती होता है (क्वथनांक ∝ दाब)।<br>• अधिक ऊंचाई पर हवा की सघनता कम होने से वायुमंडलीय दाब घट जाता है।<br>• कम दाब के कारण द्रव के वाष्प दाब को बाहरी दाब के बराबर होने के लिए कम ऊष्मा चाहिए होती है, जिससे क्वथनांक <b>घट जाता है</b>।"
+    },
+    "whyWrong": {
+      "en": "• <b>Increases:</b> Boiling point increases when pressure is increased (e.g., inside a pressure cooker).<br>• <b>Remains same / Increases then decreases:</b> Factually incorrect as boiling point varies dynamically with ambient pressure.",
+      "hi": "• <b>बढ़ता है:</b> दाब बढ़ाने पर क्वथनांक बढ़ता है (जैसे कि प्रेशर कुकर के अंदर)।<br>• <b>समान रहता है / बढ़ने के बाद घटता है:</b> यह गलत है क्योंकि क्वथनांक बाहरी दाब के साथ बदलता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> High Altitude (Low Pressure) = Lower Boiling Point (cooking takes longer) | Pressure Cooker (High Pressure) = Higher Boiling Point (cooking is faster).<br>• <b>🎯 Next Exam Twist:</b> At the top of Mt. Everest (~8,848 m), water boils at just <b>~71°C</b> instead of 100°C!",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अधिक ऊंचाई (कम दाब) = कम क्वथनांक (खाना देर से पकता है) | प्रेशर कुकर (उच्च दाब) = अधिक क्वथनांक (खाना तेजी से पकता है)।<br>• <b>🎯 अगला संभावित सवाल:</b> माउंट एवरेस्ट की चोटी (~8,848 मी) पर पानी 100°C की बजाय केवल <b>~71°C</b> पर ही उबलने लगता है!"
+    },
+    "didYouKnow": {
+      "en": "Because water boils at lower temperatures at high altitudes, it cannot reach the heat needed to cook lentils quickly, making pressure cookers essential gear for mountain expeditions!",
+      "hi": "ऊंचाई पर पानी कम तापमान पर ही उबलने लगता है, जिससे दाल को पकाने के लिए पर्याप्त ऊष्मा नहीं मिल पाती; इसीलिए पर्वतारोहण अभियानों में प्रेशर कुकर अनिवार्य उपकरण माना जाता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p11_6_4",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Water is an excellent cooling agent due to its:",
+      "hi": "______ के कारण पानी एक उत्कृष्ट शीतलन कारक है।"
+    },
+    "options": {
+      "en": [
+        "Low boiling point",
+        "High boiling point",
+        "High specific heat",
+        "Low specific heat",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कम क्वथनांक",
+        "उच्च क्वथनांक",
+        "उच्च विशिष्ट ऊष्मा",
+        "कम विशिष्ट ऊष्मा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Water has a very <b>high specific heat capacity</b> (c ≈ 4184 J/kg·K or 1 cal/g·°C).<br>• High specific heat means water absorbs or releases a large amount of heat energy with minimal change in its own temperature.<br>• This property allows water to absorb huge amounts of heat from engines without boiling rapidly, making it an ideal coolant.",
+      "hi": "• <b>अवधारणा:</b> जल की <b>विशिष्ट ऊष्मा धारिता (Specific Heat Capacity) अत्यधिक उच्च</b> होती है (c ≈ 4184 जूल/किग्रा·K या 1 कैलोरी/ग्राम·°C)।<br>• उच्च विशिष्ट ऊष्मा के कारण जल अपने तापमान में मामूली बदलाव के साथ अत्यधिक ऊष्मा अवशोषित या उत्सर्जित कर सकता है।<br>• यह गुण पानी को बिना तुरंत वाष्पित हुए इंजनों से बड़ी मात्रा में ऊष्मा अवशोषित करने में मदद करता है, जिससे यह एक उत्कृष्ट कूलेंट बनता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Low / High boiling point:</b> Boiling point determines phase change temperature, whereas heat capacity per unit mass is governed by specific heat.<br>• <b>Low specific heat:</b> Substances with low specific heat heat up and cool down very rapidly, making them ineffective as coolants.",
+      "hi": "• <b>कम / उच्च क्वथनांक:</b> क्वथनांक अवस्था परिवर्तन ताप तय करता है, जबकि ऊष्मा अवशोषण क्षमता विशिष्ट ऊष्मा से निर्धारित होती है।<br>• <b>कम विशिष्ट ऊष्मा:</b> कम विशिष्ट ऊष्मा वाले पदार्थ तेजी से गर्म और ठंडे होते हैं, अतः वे शीतलक के रूप में अनुपयुक्त हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> High Specific Heat = Slow heating & cooling (Water) | Low Specific Heat = Rapid heating & cooling (Metals).<br>• <b>🎯 Next Exam Twist:</b> Water's high specific heat is also responsible for moderating coastal climates (land and sea breezes).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उच्च विशिष्ट ऊष्मा = धीरे-धीरे गर्म और ठंडा होना (जल) | कम विशिष्ट ऊष्मा = तेजी से गर्म और ठंडा होना (धातुएं)।<br>• <b>🎯 अगला संभावित सवाल:</b> तटीय क्षेत्रों की समकारी जलवायु (थल समीर व समुद्र समीर) के लिए भी जल की उच्च विशिष्ट ऊष्मा ही जिम्मेदार है।"
+    },
+    "didYouKnow": {
+      "en": "Water has the highest specific heat capacity among common liquids, which is why hot water bottles retain heat for a long time during hot fomentation therapy!",
+      "hi": "सभी सामान्य द्रवों में जल की विशिष्ट ऊष्मा धारिता सर्वाधिक होती है, यही कारण है कि सिकाई के लिए प्रयुक्त गर्म पानी की थैली (Hot water bag) बहुत देर तक गर्म रहती है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p11_7_5",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Prelims",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "A room can be cooled by:",
+      "hi": "कमरे को ठंडा किया जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "Flow of water",
+        "Releasing compressed gas",
+        "Cooking gas",
+        "Melting solid"
+      ],
+      "hi": [
+        "पानी के बहने से",
+        "संपीडित गैस को छोड़ने से",
+        "रसोई गैस से",
+        "ठोस को पिघलाने से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> When compressed gas expands rapidly into a lower-pressure region (Joule-Thomson effect / adiabatic expansion), it performs work against intermolecular forces.<br>• Since no external heat enters during rapid expansion, internal energy decreases, leading to a fall in temperature and cooling the surrounding room.",
+      "hi": "• <b>अवधारणा:</b> जब किसी संपीडित गैस (Compressed Gas) को कम दाब की ओर तेजी से प्रसारित किया जाता है (जूल-थॉमसन प्रभाव / रुद्धोष्म प्रसार), तो वह अंतर-आणविक बलों के विरुद्ध कार्य करती है।<br>• तीव्र प्रसार के दौरान बाहर से ऊष्मा नहीं ली जाती, जिससे आंतरिक ऊर्जा घट जाती है और तापमान गिरने से कमरा ठंडा होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Flow of water:</b> Water flow only cools if it evaporates or if cold water absorbs heat from room air.<br>• <b>Cooking gas (LPG):</b> Releasing LPG is extremely hazardous and flammable, not a cooling mechanism.<br>• <b>Melting solid:</b> Melting absorbs latent heat locally but is impractical for cooling room air efficiently.",
+      "hi": "• <b>पानी के बहने से:</b> केवल पानी बहने से कमरा ठंडा नहीं होता जब तक कि वाष्पीकरण न हो या पानी हवा से ठंडा न हो।<br>• <b>रसोई गैस से:</b> एलपीजी गैस छोड़ना अत्यधिक खतरनाक और ज्वलनशील है, यह शीतलन की विधि नहीं है।<br>• <b>ठोस के पिघलाने से:</b> ठोस के पिघलने से गुप्त ऊष्मा अवशोषित होती है परंतु यह कमरे की हवा को ठंडा करने में अक्षम है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Adiabatic Expansion = Gas expands without heat transfer → Temperature drops (Operating principle of ACs and refrigerators).<br>• <b>🎯 Next Exam Twist:</b> Refrigerator operation relies on the cyclic compression and expansion of refrigerant gases (like Freon or R-134a).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रुद्धोष्म प्रसार (Adiabatic Expansion) = बिना ऊष्मा स्थानांतरण के गैस प्रसार → तापमान में गिरावट (एसी और रेफ्रिजरेटर में शीतलन सिद्धांत)।<br>• <b>🎯 अगला संभावित सवाल:</b> रेफ्रिजरेटर के कार्य करने का सिद्धांत रेफ्रिजरेंट गैसों (जैसे फ्रियॉन या R-134a) के संपीड़न और प्रसार पर आधारित है।"
+    },
+    "didYouKnow": {
+      "en": "When you blow air through pursed lips, the air feels cool because compressed air expands adiabatically as it exits your narrow mouth!",
+      "hi": "जब आप होंठ सिकोड़कर फूंक मारते हैं, तो हवा ठंडी महसूस होती है क्योंकि संकीर्ण मुंह से बाहर आते समय संपीड़ित हवा का रुद्धोष्म प्रसार (Adiabatic expansion) होता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p12_1_6",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the poorest conductor of heat?",
+      "hi": "निम्न में से कौन-सा ऊष्मा का सबसे अधिक कुचालक है?"
+    },
+    "options": {
+      "en": [
+        "Copper",
+        "Lead",
+        "Mercury",
+        "Zinc",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "तांबा",
+        "सीसा",
+        "पारा",
+        "जस्ता",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Metals generally possess high thermal conductivity due to free electrons, but Lead (Pb) and Mercury (Hg) have exceptionally poor thermal conductivity.<br>• <b>Thermal Conductivity Comparison:</b> Copper (~385 W/mK) > Zinc (~116 W/mK) > Lead (~35 W/mK) > Mercury (~8.3 W/mK). While Mercury actually has lower thermal conductivity than Lead, BPSC officially designated Lead (सीसा) as the answer among standard solid metal choices in this question.",
+      "hi": "• <b>अवधारणा:</b> धातुओं में मुक्त इलेक्ट्रॉनों की उपस्थिति के कारण ऊष्मा चालकता उच्च होती है, परंतु सीसा (Pb) तथा पारा (Hg) ऊष्मा के बहुत कम चालक हैं।<br>• <b>ऊष्मा चालकता तुलना:</b> तांबा (~385 W/mK) > जस्ता (~116 W/mK) > सीसा (~35 W/mK) > पारा (~8.3 W/mK)। यद्यपि पारा का मान लेड से भी कम होता है, परंतु BPSC ने आयोग की उत्तर कुंजी में विकल्प (b) सीसा को सही उत्तर माना था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Copper:</b> Excellent thermal conductor (~385 W/mK), widely used in heat exchangers.<br>• <b>Mercury:</b> Liquid metal with thermal conductivity ~8.3 W/mK (physically lowest among options, but BPSC accepted Lead).<br>• <b>Zinc:</b> Good metal conductor (~116 W/mK).<br>• <b>None/More than one:</b> Standard BPSC 5th option, not accepted for this question.",
+      "hi": "• <b>तांबा:</b> अत्यंत उत्कृष्ट ऊष्मीय चालक है (~385 W/mK), इसका प्रयोग हीट एक्सचेंजर्स में होता है।<br>• <b>पारा:</b> द्रव धातु जिसकी चालकता ~8.3 W/mK होती है (भौतिक रूप से सबसे कम, किन्तु आयोग ने सीसा चुना)।<br>• <b>जस्ता:</b> अच्छा ऊष्मा चालक है (~116 W/mK)।<br>• <b>उपर्युक्त में से कोई नहीं/एक से अधिक:</b> इस प्रश्न में मान्य नहीं किया गया।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Thermal Conductivity Order (Metals): Silver (429 W/mK) > Copper (385 W/mK) > Gold (318 W/mK) > Aluminium (237 W/mK) >> Lead (35 W/mK) > Mercury (8.3 W/mK).<br>• <b>⚠️ Exam Trap:</b> Silver is the best conductor of both heat and electricity, NOT copper!<br>• <b>🎯 Next Exam Twist:</b> Question may ask for the liquid metal that expands uniformly with heat — answer is Mercury (Hg).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऊष्मीय चालकता क्रम (धातुएं): चांदी (429 W/mK) > तांबा (385 W/mK) > सोना (318 W/mK) > एल्युमीनियम (237 W/mK) >> सीसा (35 W/mK) > पारा (8.3 W/mK)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> ऊष्मा और विद्युत दोनों का सबसे अच्छा चालक चांदी है, तांबा नहीं!<br>• <b>🎯 अगला संभावित सवाल:</b> प्रश्न पूछा जा सकता है कि वह कौन सी द्रव धातु है जो ऊष्मा पाकर समान रूप से प्रसारित होती है — उत्तर पारा (Hg) है।"
+    },
+    "didYouKnow": {
+      "en": "Diamond (a non-metal allotrope of carbon) has a thermal conductivity of over 2000 W/mK — nearly 5 times higher than copper — because heat travels through diamond as lattice vibrations (phonons) rather than free electrons!",
+      "hi": "हीरा (कार्बन का एक अधातु अपररूप) की ऊष्मीय चालकता 2000 W/mK से अधिक होती है — जो तांबे से लगभग 5 गुना अधिक है — क्योंकि हीरे में ऊष्मा का संचरण मुक्त इलेक्ट्रॉनों के बजाय लैटिस कंपनों (फ़ोनॉन) द्वारा होता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p12_2_7",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Burns caused by steam at 100°C are more dangerous than burns caused by air/water at 100°C because -",
+      "hi": "100°C ताप पर वायु में जलने की तुलना में 100°C पर स्थित वाष्प में जलना -"
+    },
+    "options": {
+      "en": [
+        "It is less dangerous due to high latent heat of vaporization.",
+        "It is more dangerous due to high latent heat of vaporization.",
+        "It is less dangerous due to low latent heat of vaporization.",
+        "It is more dangerous due to low latent heat of vaporization."
+      ],
+      "hi": [
+        "ज्यादा वाष्पीकरण की गुप्त ऊष्मा के कारण कम खतरनाक है।",
+        "ज्यादा वाष्पीकरण की गुप्त ऊष्मा के कारण ज्यादा खतरनाक है।",
+        "कम वाष्पीकरण की गुप्त ऊष्मा के कारण कम खतरनाक है।",
+        "कम वाष्पीकरण की गुप्त ऊष्मा के कारण ज्यादा खतरनाक है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Latent heat of vaporization is the energy absorbed by a liquid to change into gas without any change in temperature.<br>• <b>Mechanism:</b> Steam at 100°C contains 22.6 × 10⁵ J/kg (approx 540 cal/g) of extra latent heat compared to boiling water/air at 100°C. When steam contacts the skin, it condenses back into water and releases this extra thermal energy directly into the skin tissue.",
+      "hi": "• <b>अवधारणा:</b> वाष्पीकरण की गुप्त ऊष्मा (Latent Heat of Vaporization) वह अतिरिक्त ऊर्जा है जो ताप में बिना परिवर्तन किए द्रव को गैस में बदलती है।<br>• <b>क्रियाविधि:</b> 100°C की वाष्प में 100°C के उबलते जल की तुलना में लगभग 22.6 × 10⁵ J/kg (या 540 cal/g) अतिरिक्त गुप्त ऊष्मा होती है। त्वचा के संपर्क में आने पर वाष्प संघनित होकर यह पूरी अतिरिक्त ऊष्मा त्वचा में छोड़ देती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Incorrect because steam causes more severe burns, not less.<br>• <b>Option (c):</b> Incorrect because the latent heat of vaporization of water is extremely high, not low.<br>• <b>Option (d):</b> Incorrect because latent heat is high (540 cal/g), making the statement contradictory.",
+      "hi": "• <b>विकल्प (a):</b> असत्य, क्योंकि भाप से जलना अधिक घातक होता है, कम नहीं।<br>• <b>विकल्प (c):</b> असत्य, जल की वाष्पीकरण गुप्त ऊष्मा उच्च होती है, कम नहीं।<br>• <b>विकल्प (d):</b> असत्य, क्योंकि गुप्त ऊष्मा का मान कम नहीं बल्कि बहुत अधिक (540 cal/g) होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Latent Heat of Fusion of Ice = 80 cal/g (3.33 × 10⁵ J/kg) vs Latent Heat of Vaporization of Water = 540 cal/g (22.6 × 10⁵ J/kg).<br>• <b>⚠️ Exam Trap:</b> Both boiling water and steam have the SAME temperature (100°C), but steam possesses significantly MORE energy due to latent heat.<br>• <b>🎯 Next Exam Twist:</b> Exam may ask why ice at 0°C is more effective at cooling than water at 0°C — answer is the absorption of 80 cal/g latent heat of fusion during melting.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बर्फ के गलन की गुप्त ऊष्मा = 80 cal/g (3.33 × 10⁵ J/kg) बनाम जल के वाष्पन की गुप्त ऊष्मा = 540 cal/g (22.6 × 10⁵ J/kg)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 100°C पर उबलते पानी और भाप दोनों का तापमान समान होता है, परंतु भाप में गुप्त ऊष्मा के रूप में अत्यधिक अतिरिक्त ऊर्जा होती है।<br>• <b>🎯 अगला संभावित सवाल:</b> 0°C पर बर्फ 0°C पर जल की तुलना में अधिक शीतलन क्यों करती है? — क्योंकि पिघलते समय वह 80 cal/g की गुप्त ऊष्मा अवशोषित करती है।"
+    },
+    "didYouKnow": {
+      "en": "Water has one of the highest latent heats of vaporization among all common liquids because of strong hydrogen bonding between H₂O molecules, requiring immense energy to separate them into gas!",
+      "hi": "जल के अणुओं के बीच मजबूत हाइड्रोजन बंधों की उपस्थिति के कारण जल की वाष्पीकरण गुप्त ऊष्मा सभी सामान्य द्रवों में सबसे उच्च होती है, जिससे उन्हें गैस में बदलने हेतु भारी ऊर्जा की आवश्यकता होती है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p12_3_8",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "How does a steam engine operate?",
+      "hi": "स्टीम इंजन कैसे चलता है?"
+    },
+    "options": {
+      "en": [
+        "From water",
+        "From heat",
+        "From sound",
+        "From oil"
+      ],
+      "hi": [
+        "जल से",
+        "ऊष्मा से",
+        "ध्वनि से",
+        "तेल से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A steam engine is a heat engine (external combustion engine) that converts thermal energy (heat) into mechanical work.<br>• <b>Mechanism:</b> Fuel burns to heat water into high-pressure steam; the expansion of steam performs work on a piston or turbine operating on the Rankine cycle.",
+      "hi": "• <b>अवधारणा:</b> भाप इंजन एक प्रकार का ऊष्मा इंजन (बाह्य दहन इंजन) है जो ऊष्मीय ऊर्जा (Heat Energy) को यांत्रिक कार्य में परिवर्तित करता है।<br>• <b>क्रियाविधि:</b> ईंधन के दहन से उत्पन्न ऊष्मा द्वारा जल को उच्च दाब भाप में बदला जाता है; रैनकाइन चक्र पर आधारित इस भाप का प्रसार पिस्टन को चलाकर यांत्रिक कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Water:</b> Water acts as the working fluid/medium, not the primary energy source powering the engine.<br>• <b>Sound:</b> Sound energy plays no role in powering a heat engine.<br>• <b>Oil:</b> Oil is a fuel source, but thermal energy (heat) generated from fuel is the direct driver.",
+      "hi": "• <b>जल से:</b> जल केवल एक कार्यकारी द्रव (working fluid) का माध्यम है, यह ऊर्जा का प्राथमिक स्रोत नहीं है।<br>• <b>ध्वनि से:</b> ध्वनि ऊर्जा का इंजन संचालन से कोई संबंध नहीं है।<br>• <b>तेल से:</b> तेल ईंधन हो सकता है, लेकिन कार्य में बदलने वाली प्रत्यक्ष ऊर्जा ऊष्मा है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Steam Engine = External Combustion Engine (Rankine cycle) vs Petrol/Diesel Engine = Internal Combustion Engine (Otto/Diesel cycle).<br>• <b>⚠️ Exam Trap:</b> Water is the working fluid, but heat energy is the actual driving force.<br>• <b>🎯 Next Exam Twist:</b> Who invented the modern condenser-based steam engine? James Watt (1769).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> भाप इंजन = बाह्य दहन इंजन (रैनकाइन चक्र) बनाम पेट्रोल/डीजल इंजन = आंतरिक दहन इंजन (ऑटो/डीजल चक्र)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> जल केवल माध्यम है, जबकि चलाने वाली वास्तविक शक्ति ऊष्मा ऊर्जा है।<br>• <b>🎯 अगला संभावित सवाल:</b> आधुनिक कंडेनसर-युक्त भाप इंजन का आविष्कार किसने किया था? जेम्स वॉट (1769)।"
+    },
+    "didYouKnow": {
+      "en": "The earliest crude steam device was the 'Aeolipile' invented by Hero of Alexandria in 1st century AD, but James Watt introduced the separate condenser in 1769 to make steam engines commercially efficient!",
+      "hi": "विश्व का सबसे पहला भाप चालित उपकरण 1ली शताब्दी ईस्वी में अलेक्जेंड्रिया के हीरो द्वारा बनाया गया 'एओलीपाइल' था, परंतु जेम्स वॉट ने 1769 में पृथक कंडेनसर जोड़कर इसे व्यावहारिक एवं कुशल इंजन बनाया!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p12_4_9",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "How does an air conditioner produce cooling?",
+      "hi": "वातानुकूलन यंत्र से किस कारण ठंडक होती है?"
+    },
+    "options": {
+      "en": [
+        "By compressing and releasing gas",
+        "By evaporation of water",
+        "By compressing water",
+        "By compressing solids"
+      ],
+      "hi": [
+        "गैस को दबाने एवं मुक्त करने से",
+        "जल के वाष्पीकरण से",
+        "जल को दबाने से",
+        "ठोस को दबाने से"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Air conditioners work on vapor-compression refrigeration cycles.<br>• <b>Mechanism:</b> The compressor compresses a gaseous refrigerant (increasing its pressure and temperature), which condenses into liquid, and then suddenly expands/releases through an expansion valve. Rapid expansion causes gas/refrigerant to cool down sharply, absorbing room heat.",
+      "hi": "• <b>अवधारणा:</b> एयर कंडीशनर (AC) वाष्प-संपीडन प्रशीतन चक्र पर कार्य करते हैं।<br>• <b>क्रियाविधि:</b> कंप्रेसर द्वारा प्रशीतक (Refrigerant) गैस को संपीडित (compress) किया जाता है और प्रसार वाल्व के माध्यम से मुक्त (release/expand) किया जाता है। दाब के अचानक घटने से प्रशीतक अत्यधिक ठंडा होकर कमरे की ऊष्मा को अवशोषित कर लेता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Evaporation of water:</b> This is the cooling mechanism of evaporative air coolers (desert coolers), not sealed air conditioners.<br>• <b>Compressing water:</b> Water is virtually incompressible and not used as an AC gas refrigerant.<br>• <b>Compressing solids:</b> Solids cannot flow or undergo phase-change expansion cycles in AC units.",
+      "hi": "• <b>जल के वाष्पीकरण से:</b> यह डेजर्ट एयर कूलर का सिद्धान्त है, बंद एयर कंडीशनर का नहीं।<br>• <b>जल को दबाने से:</b> जल लगभग असंपीड्य (incompressible) होता है और AC में रेफ्रिजरेंट गैस के रूप में प्रयुक्त नहीं होता।<br>• <b>ठोस को दबाने से:</b> ठोस पदार्थ AC में प्रशीतक चक्र का कार्य नहीं कर सकते।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Air Conditioner = Compression & Expansion of Refrigerant Gas (e.g., R-32, R-410A) vs Desert Air Cooler = Latent heat of evaporation of water.<br>• <b>⚠️ Exam Trap:</b> AC cool air is produced by gas phase-change cycle, NOT by evaporating room water.<br>• <b>🎯 Next Exam Twist:</b> Which law governs cooling on rapid gas expansion? Joule-Thomson Effect.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एयर कंडीशनर = प्रशीतक गैस का संपीडन एवं प्रसार (जैसे R-32, R-410A) बनाम डेजर्ट कूलर = जल के वाष्पीकरण की गुप्त ऊष्मा।<br>• <b>⚠️ परीक्षा ट्रैप:</b> एसी में ठंडक गैस के संपीडन-प्रसार चक्र से होती है, जल के वाष्पन से नहीं।<br>• <b>🎯 अगला संभावित सवाल:</b> गैस के तीव्र प्रसार पर ठंडे होने का नियम क्या कहलाता है? जूल-थॉमसन प्रभाव (Joule-Thomson Effect)।"
+    },
+    "didYouKnow": {
+      "en": "Willis Carrier invented the first modern electrical air conditioner in 1902 not for human comfort, but to control humidity at a printing plant in Brooklyn, New York to keep ink aligned!",
+      "hi": "विलिस करियर ने 1902 में पहला आधुनिक विद्युत एयर कंडीशनर इंसानों के लिए नहीं, बल्कि ब्रुकलिन (न्यूयार्क) के एक प्रिंटिंग प्रेस में स्याही को फैलने से रोकने और आर्द्रता नियंत्रित करने के लिए बनाया था!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p12_5_10",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "A fan produces a feeling of comfort during hot weather because -",
+      "hi": "एक पंखा गर्मी के मौसम में आराम की अनुभूति पैदा करता है, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "The fan supplies cold air",
+        "Our body radiates more heat into the air",
+        "The conductivity of air increases",
+        "Our sweat evaporates rapidly",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पंखा ठंडी हवा की आपूर्ति करता है",
+        "हमारा शरीर हवा में अधिक गर्मी विकरित करता है",
+        "हवा की चालकता बढ़ जाती है",
+        "हमारा पसीना तेजी से वाष्पित हो जाता है",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Evaporation is a cooling process because evaporating liquid absorbs its latent heat from the surrounding surface (human skin).<br>• <b>Mechanism:</b> Fan airflow replaces humid air near the skin with drier air, accelerating the evaporation rate of sweat, which extracts body heat and produces a cooling sensation.",
+      "hi": "• <b>अवधारणा:</b> वाष्पीकरण एक शीतलन प्रक्रिया (cooling process) है क्योंकि वाष्पित होता द्रव त्वचा से अपनी गुप्त ऊष्मा अवशोषित करता है।<br>• <b>क्रियाविधि:</b> पंखा चलाने पर वायु का प्रवाह त्वचा के पास की आर्द्र हवा को हटाकर शुष्क हवा लाता है, जिससे पसीने के वाष्पीकरण की दर तेज हो जाती है और शरीर में ठंडक का अनुभव होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Fans do not reduce room air temperature; they merely circulate air.<br>• <b>Option (b):</b> Radiative heat loss depends on temperature difference, not on air movement.<br>• <b>Option (c):</b> Air thermal conductivity remains unaffected by fan operation.<br>• <b>Option (e):</b> Option (d) is the single correct explanation.",
+      "hi": "• <b>विकल्प (a):</b> पंखा कमरे के तापमान को ठंडा नहीं करता, केवल हवा चलाता है।<br>• <b>विकल्प (b):</b> तापीय विकिरण का हवा के वेग से संबंध नहीं होता।<br>• <b>विकल्प (c):</b> वायु की तापीय चालकता पंखा चलने से परिवर्तित नहीं होती।<br>• <b>विकल्प (e):</b> विकल्प (d) पूर्णतः सही और स्पष्ट उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Evaporative Cooling Rate ∝ (Air Speed, Surface Area, Temperature) and ∝ 1 / Humidity.<br>• <b>⚠️ Exam Trap:</b> A fan running in a closed sealed room actually INCREASES room temperature slightly due to motor heat!<br>• <b>🎯 Next Exam Twist:</b> Why does sweat fail to cool the body on high humidity days? High relative humidity decreases the rate of evaporation.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वाष्पीकरण शीतलन दर ∝ (वायु वेग, पृष्ठ क्षेत्रफल, तापमान) और ∝ 1 / आर्द्रता।<br>• <b>⚠️ परीक्षा ट्रैप:</b> बंद कमरे में पंखा चलने से मोटर के घर्षण से कमरे का तापमान थोड़ा बढ़ जाता है, घटता नहीं!<br>• <b>🎯 अगला संभावित सवाल:</b> अधिक आर्द्रता वाले दिनों में पसीना आने पर भी ठंडक महसूस क्यों नहीं होती? सापेक्षिक आर्द्रता अधिक होने से वाष्पीकरण की दर घट जाती है।"
+    },
+    "didYouKnow": {
+      "en": "Earthen pots (Matka) cool water using the exact same principle: microscopic pores allow water to seep to the outer surface and evaporate, absorbing heat from inside the pot!",
+      "hi": "मिट्टी का घड़ा (मटका) भी इसी सिद्धांत पर पानी ठंडा करता है: उसके सूक्ष्म छिद्रों से पानी बाहर आता है और वाष्पित होकर घड़े के अंदर के पानी से गुप्त ऊष्मा खींच लेता है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p12_6_11",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "By keeping the door of a refrigerator open in a room -",
+      "hi": "कमरे में रखा रेफ्रीजरेटर का दरवाजा खोलकर-"
+    },
+    "options": {
+      "en": [
+        "You can cool the room by a few degrees.",
+        "You can cool the room to the temperature of the refrigerator.",
+        "You can ultimately warm up the room slightly.",
+        "You can neither warm nor cool the room."
+      ],
+      "hi": [
+        "आप कमरे को कुछ डिग्री ठंडा कर सकते हैं।",
+        "आप इसको रेफ्रीजरेटर के तापमान तक ठंडा कर सकते हैं।",
+        "आप अंततः कमरे को थोड़ा गर्म कर सकते हैं।",
+        "आप कमरे को न तो गर्म न ठंडा कर सकते हैं।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A refrigerator is a heat pump operating on the Second Law of Thermodynamics, extracting heat Q₂ from inside and exhausting heat Q₁ = Q₂ + W to the room.<br>• <b>Mechanism:</b> Opening the door causes heat extracted from the room to be dumped back into the same room, PLUS electrical work (W) done by the motor converted into heat. Net result: Room temperature increases.",
+      "hi": "• <b>अवधारणा:</b> रेफ्रिजरेटर ऊष्मा गतिकी के दूसरे नियम पर कार्य करने वाला एक हीट पंप है, जो अंदर से ऊष्मा Q₂ खींचकर बाहर कमरे में Q₁ = Q₂ + W ऊष्मा खारिज करता है।<br>• <b>क्रियाविधि:</b> दरवाजा खोलने पर कमरे से खींची गई ऊष्मा वापस कमरे में ही आती है, साथ ही कंप्रेसर मोटर द्वारा किया गया विद्युत कार्य (W) भी ऊष्मा में बदल जाता है। अतः कमरा ठंडा होने के बजाय अंततः थोड़ा गर्म हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) & (b):</b> Incorrect; heat rejected by the condenser coils plus motor heat exceeds heat absorbed from the open door.<br>• <b>Option (d):</b> Incorrect because electrical energy input continually converts into thermal energy, raising the total internal energy of the room.",
+      "hi": "• <b>विकल्प (a) और (b):</b> असत्य; कंडेनसर से निकली ऊष्मा और मोटर की ऊष्मा, खुले दरवाजे से सोखी गई ऊष्मा से अधिक होती है।<br>• <b>विकल्प (d):</b> असत्य; इनपुट विद्युत ऊर्जा लगातार तापीय ऊर्जा में बदलकर कमरे का तापमान बढ़ाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Coefficient of Performance (COP) of Refrigerator: β = Q₂ / W = Q₂ / (Q₁ - Q₂).<br>• <b>⚠️ Exam Trap:</b> Open refrigerator door cools the inside compartment momentarily, but warms the ROOM overall.<br>• <b>🎯 Next Exam Twist:</b> Can an ideal refrigerator transfer heat from cold to hot body without external work? No, forbidden by Clausius statement of Second Law of Thermodynamics.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रेफ्रिजरेटर का कार्य निष्पादन गुणांक (COP): β = Q₂ / W = Q₂ / (Q₁ - Q₂)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> फ्रिज का दरवाजा खोलने से फ्रिज का अंदरूनी हिस्सा कुछ पल ठंडा लग सकता है, परंतु सम्पूर्ण कमरा गर्म हो जाएगा।<br>• <b>🎯 अगला संभावित सवाल:</b> क्या बिना बाह्य कार्य के ठंडी वस्तु से गर्म वस्तु में ऊष्मा स्थानांतरित की जा सकती है? नहीं, यह ऊष्मा गतिकी के द्वितीय नियम (क्लॉसियस कथन) का उल्लंघन है।"
+    },
+    "didYouKnow": {
+      "en": "If you place an open refrigerator inside a perfectly insulated closed room, the room temperature will continuously rise until the compressor motor burns out!",
+      "hi": "यदि आप एक खुले रेफ्रिजरेटर को पूरी तरह से बंद और इंसुलेटेड कमरे में रख दें, तो कमरे का तापमान तब तक लगातार बढ़ता रहेगा जब तक कि कंप्रेसर मोटर जल न जाए!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p12_7_12",
+    "subject": "Science",
+    "topic": "Heat & Thermodynamics",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "If the door of a refrigerator is left open for a few hours, the room temperature will -",
+      "hi": "यदि रेफ्रीजरेटर के दरवाजे कुछ घंटों के लिए खुले छोड़ दें, तो कमरे का तापमान -"
+    },
+    "options": {
+      "en": [
+        "Decrease",
+        "Increase",
+        "Remain the same",
+        "Decrease only in the area around the refrigerator",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कम हो जाएगा",
+        "बढ़ जाएगा",
+        "वही रहेगा",
+        "केवल रेफ्रीजरेटर के आस-पास के क्षेत्र में घट जाएगा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Energy conservation in a closed system: Total Heat Added to Room = Exhaust Heat (Q₁) = Absorbed Heat (Q₂) + Electrical Work (W).<br>• <b>Mechanism:</b> Since Q₁ > Q₂, more heat is liberated from the back coils into the room than is removed from the front open door. Hence, room temperature increases.",
+      "hi": "• <b>अवधारणा:</b> बंद निकाय में ऊर्जा संरक्षण: कमरे में मुक्त कुल ऊष्मा = निष्कासित ऊष्मा (Q₁) = अवशोषित ऊष्मा (Q₂) + विद्युत कार्य (W)।<br>• <b>क्रियाविधि:</b> चूंकि Q₁ > Q₂ है, अतः फ्रिज की पिछली जाली से कमरे में छोड़ी गई ऊष्मा, सामने से ली गई ऊष्मा से अधिक होती है। इसीलिए कमरे का तापमान बढ़ जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) & (d):</b> Incorrect because net thermal energy added to the room is positive.<br>• <b>Option (c):</b> Incorrect because external electrical power is continuously fed into the motor and converted to heat.<br>• <b>Option (e):</b> Incorrect since option (b) is the correct answer.",
+      "hi": "• <b>विकल्प (a) और (d):</b> असत्य, क्योंकि कमरे में जोड़ी गई कुल तापीय ऊर्जा धनात्मक होती है।<br>• <b>विकल्प (c):</b> असत्य, बाहर से लगातार दी जा रही विद्युत ऊर्जा ऊष्मा में परिवर्तित होती है।<br>• <b>विकल्प (e):</b> असत्य, क्योंकि विकल्प (b) सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Air Conditioner exhausts heat outside the house (cools room) vs Refrigerator exhausts heat inside the room (warms room).<br>• <b>⚠️ Exam Trap:</b> Do not confuse an open refrigerator with an Air Conditioner; an AC vents heat to the exterior environment.<br>• <b>🎯 Next Exam Twist:</b> What refrigerant was historically blamed for ozone depletion in fridges? Chlorofluorocarbons (CFC-12 / Freon-12).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एयर कंडीशनर ऊष्मा को घर से बाहर निकालता है (कमरा ठंडा होता है) बनाम रेफ्रिजरेटर ऊष्मा कमरे के अंदर ही छोड़ता है (कमरा गर्म होता है)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> खुले रेफ्रिजरेटर और एसी में भ्रमित न हों; एसी अपनी गर्म हवा बाहर छोड़ता है।<br>• <b>🎯 अगला संभावित सवाल:</b> पुराने रेफ्रिजरेटरों में ओजोन परत के क्षरण के लिए कौन सा प्रशीतक जिम्मेदार था? क्लोरोफ्लोरोकार्बन (CFC-12 / फ्रीऑन-12)।"
+    },
+    "didYouKnow": {
+      "en": "Modern eco-friendly refrigerators use Hydrofluoroolefins (HFOs) or Isobutane (R-600a), which have zero Ozone Depletion Potential (ODP) and near-zero Global Warming Potential (GWP)!",
+      "hi": "आधुनिक पर्यावरण-अनुकूल रेफ्रिजरेटरों में आइसोब्यूटेन (R-600a) या हाइड्रोफ्लोरोओलेफिन (HFO) का उपयोग किया जाता है, जिनकी ओजोन क्षरण क्षमता (ODP) शून्य तथा ग्लोबल वार्मिंग क्षमता (GWP) नगण्य होती है!"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p13_1_1",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The time period of a simple pendulum depends upon:",
+      "hi": "लोलक की कालावधि (Time-Period)-"
+    },
+    "options": {
+      "en": [
+        "its mass.",
+        "its length.",
+        "time.",
+        "temperature."
+      ],
+      "hi": [
+        "(a) द्रव्यमान के ऊपर निर्भर करती है।",
+        "(b) लंबाई के ऊपर निर्भर करती है।",
+        "(c) समय के ऊपर निर्भर करती है।",
+        "(d) तापक्रम के ऊपर निर्भर करती है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The time period (T) of a simple pendulum is given by T = 2π√(l/g), where 'l' is the effective length of the pendulum and 'g' is the acceleration due to gravity.<br>• <b>Length Dependency:</b> The formula clearly shows that the time period is directly proportional to the square root of its length (T ∝ √l).<br>• <b>Independence:</b> It is completely independent of the mass of the bob and the amplitude of oscillation (for small angles).",
+      "hi": "• <b>अवधारणा:</b> सरल लोलक की कालावधि (T) का सूत्र T = 2π√(l/g) होता है, जहाँ 'l' लोलक की प्रभावी लंबाई और 'g' गुरुत्वीय त्वरण है।<br>• <b>लंबाई पर निर्भरता:</b> सूत्र स्पष्ट रूप से दर्शाता है कि कालावधि लोलक की लंबाई के वर्गमूल के अनुक्रमानुपाती (T ∝ √l) होती है।<br>• <b>स्वतंत्रता:</b> यह लोलक के द्रव्यमान (mass) और आयाम पर निर्भर नहीं करती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Mass (Option A):</b> Mass of the bob does not appear in the time period formula, meaning a heavy or light bob swings with the exact same time period.<br>• <b>Time (Option C):</b> Time period itself is a measure of duration; it does not depend on external elapsed time.<br>• <b>Temperature (Option D):</b> While temperature changes the physical length of the string/rod (thermal expansion), the time period directly depends on 'l', not temperature directly.",
+      "hi": "• <b>द्रव्यमान (विकल्प A):</b> लोलक के गोले (bob) का द्रव्यमान सूत्र में नहीं आता है, अतः भारी या हल्के गोले का आवर्तकाल समान होता है।<br>• <b>समय (विकल्प C):</b> आवर्तकाल स्वयं समय की माप है, यह बाहरी समय पर निर्भर नहीं करता।<br>• <b>तापक्रम (विकल्प D):</b> यद्यपि तापमान से धागे की लंबाई में परिवर्तन होता है, लेकिन आवर्तकाल प्रत्यक्ष रूप से लंबाई 'l' पर निर्भर करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> A pendulum clock runs slow in summer (due to thermal expansion increasing length 'l', increasing T) and fast in winter.<br><br>• <b>⚠️ Exam Trap:</b> Do not confuse the independence of mass in a simple pendulum with torsional pendulums or spring-mass systems where mass matters.<br><br>• <b>🎯 Next Exam Twist:</b> Questions on what happens to the time period of a pendulum inside an artificial satellite orbiting Earth (g = 0, so T becomes infinite/stops oscillating).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> गर्मियों में लोलक घड़ी सुस्त हो जाती है (क्योंकि लंबाई बढ़ने से आवर्तकाल बढ़ जाता है) और सर्दियों में तेज़ हो जाती है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> सरल लोलक के द्रव्यमान-स्वतंत्र होने के नियम को स्प्रिंग-द्रव्यमान निकाय से न मिलाएं जहाँ द्रव्यमान महत्वपूर्ण होता है।<br><br>• <b>🎯 अगला संभावित सवाल:</b> कृत्रिम उपग्रह के भीतर (जहाँ g = 0 होता है) सरल लोलक का आवर्तकाल क्या होगा? (अनंत हो जाएगा, दोलन रुक जाएगा)।"
+    },
+    "didYouKnow": {
+      "en": "• Galileo Galilei is credited with discovering that the time period of a pendulum is independent of its amplitude, allegedly observing a swinging chandelier in the cathedral of Pisa.<br>• <b>PYQ Linkage:</b> BPSC frequently asks conceptual questions regarding the factors affecting the time period of simple harmonic motion.",
+      "hi": "• गैलीलियो गैलीली ने सबसे पहले यह खोजा था कि लोलक का आवर्तकाल उसके आयाम से स्वतंत्र होता है, जिसे उन्होंने पीसा की कैथेड्रल में झूलते हुए झूमर को देखकर महसूस किया था।<br>• <b>PYQ लिंक:</b> BPSC सरल आवर्त गति और लोलक के आवर्तकाल को प्रभावित करने वाले कारकों पर बार-बार प्रश्न पूछता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p13_2_2",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "What is the distance between two successive crests or two successive troughs called?",
+      "hi": "दो उत्तरोत्तर श्रृंग अथवा दो उत्तरोत्तर गर्त के बीच की दूरी को क्या कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Amplitude",
+        "Wavelength",
+        "Frequency",
+        "None of the above"
+      ],
+      "hi": [
+        "(a) आयाम (Amplitude)",
+        "(b) तरंगदैर्ध्य",
+        "(c) आवृत्ति",
+        "(d) उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Wavelength is defined as the spatial period of a periodic wave—the distance over which the wave's shape repeats.<br>• <b>Crests and Troughs:</b> In transverse waves, the highest points are crests and the lowest points are troughs. The distance between two consecutive crests or two consecutive troughs is equal to one full wavelength (λ).<br>• <b>Unit:</b> It is measured in meters (m) or Angstroms (Å).",
+      "hi": "• <b>अवधारणा:</b> तरंगदैर्ध्य (Wavelength) किसी आवर्ती तरंग की वह न्यूनतम दूरी है जिसके बाद तरंग का पैटर्न खुद को दोहराता है।<br>• <b>शिखर और गर्त:</b> अनुप्रस्थ तरंगों में सबसे ऊंचे बिंदु को 'श्रृंग' (Crest) और सबसे नीचे के बिंदु को 'गर्त' (Trough) कहते हैं। दो क्रमागत श्रृंगों या गर्तों के बीच की दूरी एक पूर्ण तरंगदैर्ध्य (λ) होती है।<br>• <b>मात्रक:</b> इसे मीटर (m) या एंग्स्ट्रम (Å) में मापा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Amplitude (Option A):</b> Amplitude is the maximum displacement or height of a wave from its mean equilibrium position, not the distance between crests.<br>• <b>Frequency (Option C):</b> Frequency is the number of complete wave cycles passing a point per second, measured in Hertz (Hz).<br>• <b>None of the above (Option D):</b> Incorrect since Wavelength (Option B) is the correct standard term.",
+      "hi": "• <b>आयाम (विकल्प A):</b> आयाम तरंग का अपनी माध्य स्थिति से अधिकतम विस्थापन या ऊँचाई है, न कि श्रृंगों के बीच की दूरी।<br>• <b>आवृत्ति (विकल्प C):</b> आवृत्ति प्रति सेकंड गुजरने वाले तरंग चक्रों की संख्या है, जिसे हर्ट्ज (Hz) में मापते हैं।<br>• <b>उपर्युक्त में से कोई नहीं (विकल्प D):</b> गलत है क्योंकि 'तरंगदैर्ध्य' सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Frequency (ν) and Wavelength (λ) are inversely proportional via wave speed: c = ν·λ.<br><br>• <b>⚠️ Exam Trap:</b> Do not confuse wavelength (spatial distance) with time period (temporal duration of one wave cycle).<br><br>• <b>🎯 Next Exam Twist:</b> Questions on the electromagnetic spectrum ordering based on increasing or decreasing wavelengths.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवृत्ति (ν) और तरंगदैर्ध्य (λ) तरंग की चाल के जरिए व्युत्क्रमानुपाती होते हैं: c = ν·λ।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> तरंगदैर्ध्य (स्थान की दूरी) को आवर्तकाल (समय की अवधि) से न मिलाएं।<br><br>• <b>🎯 अगला संभावित सवाल:</b> विद्युत चुम्बकीय स्पेक्ट्रम में तरंगदैर्ध्य के बढ़ते या घटते क्रम पर आधारित प्रश्न।"
+    },
+    "didYouKnow": {
+      "en": "• Radio waves have the longest wavelengths in the electromagnetic spectrum (up to thousands of meters), while gamma rays have the shortest (less than an atomic nucleus).<br>• <b>PYQ Linkage:</b> Basic definitions of wave parameters like frequency, amplitude, and wavelength are staple questions in state PCS and SSC exams.",
+      "hi": "• विद्युत चुम्बकीय स्पेक्ट्रम में रेडियो तरंगों की तरंगदैर्ध्य सबसे लंबी (हजारों मीटर तक) होती है, जबकि गामा किरणों की सबसे छोटी (परमाणु नाभिक से भी कम) होती है।<br>• <b>PYQ लिंक:</b> आवृत्ति, आयाम और तरंगदैर्ध्य जैसी तरंग मापदंडों की बुनियादी परिभाषाएं राज्य पीसीएस और एसएससी परीक्षाओं में अक्सर पूछी जाती हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p14_1_3",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The velocity of electromagnetic waves is-",
+      "hi": "विद्युत चुंबकीय तरंगों का वेग होता है-"
+    },
+    "options": {
+      "en": [
+        "3×10⁸ ms⁻¹",
+        "3×10⁷ ms⁻¹",
+        "3×10⁶ ms⁻¹",
+        "3×10⁵ ms⁻¹",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "3×10⁸ ms⁻¹",
+        "3×10⁷ ms⁻¹",
+        "3×10⁶ ms⁻¹",
+        "3×10⁵ ms⁻¹",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electromagnetic waves (EM waves) are transverse waves that do not require a material medium for propagation. In a vacuum, all EM waves travel at the speed of light, which is approximately 3×10⁸ ms⁻¹.",
+      "hi": "• <b>अवधारणा:</b> विद्युत चुंबकीय तरंगें अनुप्रस्थ तरंगें हैं जिन्हें संचरण के लिए किसी भौतिक माध्यम की आवश्यकता नहीं होती है। निर्वात में, सभी विद्युत चुंबकीय तरंगें प्रकाश की गति से चलती हैं, जो लगभग 3×10⁸ ms⁻¹ है।"
+    },
+    "whyWrong": {
+      "en": "• Options (b), (c), and (d) provide incorrect orders of magnitude for the speed of light in a vacuum. The speed of light is a universal physical constant (c ≈ 299,792,458 ms⁻¹).",
+      "hi": "• विकल्प (b), (c), और (d) निर्वात में प्रकाश की गति के लिए गलत परिमाण प्रदान करते हैं। प्रकाश की गति एक सार्वभौमिक भौतिक स्थिरांक (c ≈ 299,792,458 ms⁻¹) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> EM waves (light, X-rays, radio waves) travel at 3×10⁸ ms⁻¹ in vacuum, whereas sound waves (mechanical) require a medium and travel at ~343 ms⁻¹ in air. • <b>🎯 Next Exam Twist:</b> Remember that EM waves are deflected by neither electric nor magnetic fields because they are neutral (no charge).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विद्युत चुंबकीय तरंगें (प्रकाश, एक्स-रे, रेडियो तरंगें) निर्वात में 3×10⁸ ms⁻¹ की गति से चलती हैं, जबकि ध्वनि तरंगें (यांत्रिक) माध्यम की आवश्यकता रखती हैं और हवा में ~343 ms⁻¹ की गति से चलती हैं। • <b>🎯 अगला संभावित सवाल:</b> याद रखें कि विद्युत चुंबकीय तरंगें न तो विद्युत क्षेत्र और न ही चुंबकीय क्षेत्र द्वारा विक्षेपित होती हैं क्योंकि वे उदासीन होती हैं।"
+    },
+    "didYouKnow": {
+      "en": "James Clerk Maxwell predicted the existence of EM waves and calculated their speed to be equal to the speed of light, proving that light itself is an electromagnetic wave.",
+      "hi": "जेम्स क्लर्क मैक्सवेल ने विद्युत चुंबकीय तरंगों के अस्तित्व की भविष्यवाणी की और उनकी गति की गणना प्रकाश की गति के बराबर की, जिससे यह सिद्ध हुआ कि प्रकाश स्वयं एक विद्युत चुंबकीय तरंग है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p14_2_4",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Cosmic rays are-",
+      "hi": "कॉस्मिक किरणें-"
+    },
+    "options": {
+      "en": [
+        "Charged particles",
+        "Uncharged particles",
+        "Can be both charged and uncharged",
+        "None of the above"
+      ],
+      "hi": [
+        "आवेशित कण हैं।",
+        "अनावेशित कण हैं।",
+        "आवेशित तथा अनावेशित दोनों हो सकती हैं।",
+        "उपर्युक्त में से कोई नहीं।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Cosmic rays are high-energy radiation, primarily originating outside the Solar System. They consist mostly of high-energy protons and atomic nuclei (charged particles).",
+      "hi": "• <b>अवधारणा:</b> कॉस्मिक किरणें उच्च-ऊर्जा विकिरण हैं, जो मुख्य रूप से सौर मंडल के बाहर से उत्पन्न होती हैं। इनमें मुख्य रूप से उच्च-ऊर्जा प्रोटॉन और परमाणु नाभिक (आवेशित कण) होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Option (b) is incorrect because cosmic rays are not neutral. Option (c) is incorrect as they are fundamentally charged particles, not a mix of neutral and charged radiation.",
+      "hi": "• विकल्प (b) गलत है क्योंकि कॉस्मिक किरणें उदासीन नहीं होती हैं। विकल्प (c) गलत है क्योंकि वे मूल रूप से आवेशित कण हैं, न कि उदासीन और आवेशित विकिरण का मिश्रण।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cosmic rays are NOT electromagnetic waves (like X-rays or Gamma rays); they are high-speed subatomic particles. • <b>⚠️ Exam Trap:</b> Do not confuse 'Cosmic Rays' with 'Cosmic Microwave Background Radiation' (which is electromagnetic).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कॉस्मिक किरणें विद्युत चुंबकीय तरंगें (जैसे एक्स-रे या गामा किरणें) नहीं हैं; वे उच्च गति वाले उप-परमाणु कण हैं। • <b>⚠️ परीक्षा ट्रैप:</b> 'कॉस्मिक किरणों' को 'कॉस्मिक माइक्रोवेव बैकग्राउंड रेडिएशन' (जो विद्युत चुंबकीय है) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Victor Hess won the Nobel Prize in 1936 for his discovery of cosmic rays by taking an electrometer up in a balloon to show that radiation increases with altitude.",
+      "hi": "विक्टर हेस ने 1936 में कॉस्मिक किरणों की खोज के लिए नोबेल पुरस्कार जीता, जिसमें उन्होंने एक गुब्बारे में इलेक्ट्रोमीटर ले जाकर दिखाया कि ऊंचाई के साथ विकिरण बढ़ता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p14_3_5",
+    "subject": "Science",
+    "topic": "Chemistry (X-Rays)",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rays are used in the diagnosis of intestinal diseases?",
+      "hi": "आंतों के रोगों के निदान में निम्न किरणों का उपयोग किया जाता है-"
+    },
+    "options": {
+      "en": [
+        "X-rays",
+        "α-rays",
+        "β-rays",
+        "γ-rays"
+      ],
+      "hi": [
+        "X-किरण",
+        "α-किरण",
+        "β-किरण",
+        "γ-किरण"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> X-rays have high penetrating power and are used in medical imaging (radiography) to visualize internal structures like the digestive tract (e.g., Barium meal X-ray).",
+      "hi": "• <b>अवधारणा:</b> एक्स-रे में उच्च भेदन क्षमता होती है और इनका उपयोग चिकित्सा इमेजिंग (रेडियोग्राफी) में पाचन तंत्र जैसी आंतरिक संरचनाओं को देखने के लिए किया जाता है (जैसे बेरियम मील एक्स-रे)।"
+    },
+    "whyWrong": {
+      "en": "• α and β rays are particulate radiation (helium nuclei and electrons respectively) and are highly ionizing, making them unsuitable for diagnostic imaging. γ-rays are used in cancer therapy (radiotherapy) rather than routine diagnostic imaging of the intestines.",
+      "hi": "• α और β किरणें कणिका विकिरण हैं (क्रमशः हीलियम नाभिक और इलेक्ट्रॉन) और अत्यधिक आयनकारी हैं, जो उन्हें नैदानिक इमेजिंग के लिए अनुपयुक्त बनाती हैं। γ-किरणों का उपयोग आंतों की नियमित नैदानिक इमेजिंग के बजाय कैंसर चिकित्सा (रेडियोथेरेपी) में किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diagnostic imaging uses X-rays (low energy, high penetration), while radiotherapy uses Gamma rays (high energy, destructive to cells).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नैदानिक इमेजिंग एक्स-रे (कम ऊर्जा, उच्च भेदन) का उपयोग करती है, जबकि रेडियोथेरेपी गामा किरणों (उच्च ऊर्जा, कोशिकाओं के लिए विनाशकारी) का उपयोग करती है।"
+    },
+    "didYouKnow": {
+      "en": "Wilhelm Röntgen discovered X-rays in 1895 and received the first Nobel Prize in Physics in 1901.",
+      "hi": "विल्हेम रोएंटजन ने 1895 में एक्स-रे की खोज की और 1901 में भौतिकी में पहला नोबेल पुरस्कार प्राप्त किया।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p14_4_6",
+    "subject": "Science",
+    "topic": "Chemistry (X-Rays)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "A property of X-rays is that they can be deflected by-",
+      "hi": "एक्स-रे का एक गुण यह है कि उन्हें विक्षेपित किया जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "Both electric and magnetic fields",
+        "Only electric field",
+        "Only magnetic field",
+        "None of the above"
+      ],
+      "hi": [
+        "विद्युत एवं चुंबकीय दोनों क्षेत्र के साथ",
+        "केवल विद्युत क्षेत्र से",
+        "केवल चुंबकीय क्षेत्र से",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> X-rays are electromagnetic waves. They carry no electric charge; therefore, they are not deflected by either electric or magnetic fields.",
+      "hi": "• <b>अवधारणा:</b> एक्स-रे विद्युत चुंबकीय तरंगें हैं। इनमें कोई विद्युत आवेश नहीं होता है; इसलिए, वे न तो विद्युत और न ही चुंबकीय क्षेत्रों द्वारा विक्षेपित होती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), and (c) are incorrect because deflection by fields only occurs for charged particles (like electrons, protons, or alpha particles).",
+      "hi": "• विकल्प (a), (b), और (c) गलत हैं क्योंकि क्षेत्रों द्वारा विक्षेपण केवल आवेशित कणों (जैसे इलेक्ट्रॉन, प्रोटॉन, या अल्फा कण) के लिए होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Charged particles (α, β, protons) are deflected by fields; neutral particles/waves (X-rays, Gamma rays, Neutrons) are not. • <b>🎯 Next Exam Twist:</b> X-rays can be diffracted by crystals, which is a key method for determining molecular structures.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवेशित कण (α, β, प्रोटॉन) क्षेत्रों द्वारा विक्षेपित होते हैं; उदासीन कण/तरंगें (एक्स-रे, गामा किरणें, न्यूट्रॉन) नहीं होते। • <b>🎯 अगला संभावित सवाल:</b> एक्स-रे को क्रिस्टल द्वारा विवर्तित (diffracted) किया जा सकता है, जो आणविक संरचनाओं को निर्धारित करने की एक प्रमुख विधि है।"
+    },
+    "didYouKnow": {
+      "en": "X-rays were originally called 'Röntgen rays' by the discoverer himself, but the term 'X-ray' (X for unknown) became the standard.",
+      "hi": "एक्स-रे को मूल रूप से खोजकर्ता ने स्वयं 'रोएंटजन किरणें' कहा था, लेकिन 'एक्स-रे' (X अज्ञात के लिए) शब्द मानक बन गया।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p14_5_1",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The shrillness of sound is determined by-",
+      "hi": "ध्वनि की तीक्ष्णता किसके द्वारा निर्धारित की जाती है?"
+    },
+    "options": {
+      "en": [
+        "Velocity of sound",
+        "Amplitude of sound",
+        "Wavelength of sound",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ध्वनि का वेग",
+        "ध्वनि का आयाम",
+        "ध्वनि का तरंगदैर्ध्य",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Shrillness (Pitch) is directly proportional to frequency (f). Since frequency and wavelength (λ) are inversely proportional (f = v/λ), a shorter wavelength implies higher frequency and higher shrillness.",
+      "hi": "• <b>अवधारणा:</b> तीक्ष्णता (तारत्व) सीधे आवृत्ति (f) के समानुपाती होती है। चूंकि आवृत्ति और तरंगदैर्ध्य (λ) व्युत्क्रमानुपाती होते हैं (f = v/λ), एक छोटी तरंगदैर्ध्य का अर्थ है उच्च आवृत्ति और उच्च तीक्ष्णता।"
+    },
+    "whyWrong": {
+      "en": "• Amplitude determines loudness, not pitch. Velocity of sound depends on the medium, not the pitch of the source.",
+      "hi": "• आयाम ध्वनि की प्रबलता निर्धारित करता है, तारत्व नहीं। ध्वनि का वेग माध्यम पर निर्भर करता है, स्रोत के तारत्व पर नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pitch (Shrillness) ∝ Frequency ∝ 1/Wavelength. Loudness ∝ Amplitude². • <b>⚠️ Exam Trap:</b> BPSC often tests the inverse relationship between frequency and wavelength.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तारत्व (तीक्ष्णता) ∝ आवृत्ति ∝ 1/तरंगदैर्ध्य। प्रबलता ∝ आयाम²। • <b>⚠️ परीक्षा ट्रैप:</b> BPSC अक्सर आवृत्ति और तरंगदैर्ध्य के बीच व्युत्क्रमानुपाती संबंध का परीक्षण करता है।"
+    },
+    "didYouKnow": {
+      "en": "Women's voices generally have higher pitch (higher frequency) than men's voices due to shorter vocal cords.",
+      "hi": "महिलाओं की आवाज आमतौर पर पुरुषों की तुलना में उच्च तारत्व (उच्च आवृत्ति) वाली होती है क्योंकि उनके वोकल कॉर्ड छोटे होते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p14_6_2",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "When a sound wave travels from one medium to another, the quantity that remains unchanged is-",
+      "hi": "जब एक ध्वनि तरंग एक माध्यम से दूसरे माध्यम में जाती है, तो वह राशि जो अपरिवर्तित रहती है, है-"
+    },
+    "options": {
+      "en": [
+        "Frequency",
+        "Amplitude",
+        "Wavelength",
+        "Velocity",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आवृत्ति",
+        "आयाम",
+        "तरंगदैर्ध्य",
+        "चाल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Frequency is a property of the source of the sound. When a wave changes medium, its speed and wavelength change, but its frequency remains constant.",
+      "hi": "• <b>अवधारणा:</b> आवृत्ति ध्वनि के स्रोत का एक गुण है। जब कोई तरंग माध्यम बदलती है, तो उसकी चाल और तरंगदैर्ध्य बदल जाती है, लेकिन उसकी आवृत्ति स्थिर रहती है।"
+    },
+    "whyWrong": {
+      "en": "• Velocity and wavelength change based on the medium's density and elasticity. Amplitude changes due to energy loss (absorption/reflection) at the interface.",
+      "hi": "• चाल और तरंगदैर्ध्य माध्यम के घनत्व और प्रत्यास्थता के आधार पर बदलते हैं। आयाम इंटरफ़ेस पर ऊर्जा हानि (अवशोषण/परावर्तन) के कारण बदलता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Frequency is source-dependent (constant across media). Velocity and Wavelength are medium-dependent.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आवृत्ति स्रोत पर निर्भर करती है (माध्यमों में स्थिर)। चाल और तरंगदैर्ध्य माध्यम पर निर्भर करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "This principle applies to all waves, including light. When light enters glass from air, its frequency remains constant, but its speed and wavelength decrease.",
+      "hi": "यह सिद्धांत प्रकाश सहित सभी तरंगों पर लागू होता है। जब प्रकाश हवा से कांच में प्रवेश करता है, तो उसकी आवृत्ति स्थिर रहती है, लेकिन उसकी चाल और तरंगदैर्ध्य कम हो जाते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p14_7_3",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Sound waves in air are-",
+      "hi": "वायु में ध्वनि तरंग होती है-"
+    },
+    "options": {
+      "en": [
+        "Transverse",
+        "Longitudinal",
+        "Electromagnetic",
+        "Polarized",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "तिरछी",
+        "अनुदैर्ध्य",
+        "विद्युत-चुंबकीय",
+        "ध्रुवीकृत",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sound waves are mechanical waves. In longitudinal waves, the particles of the medium oscillate parallel to the direction of wave propagation.",
+      "hi": "• <b>अवधारणा:</b> ध्वनि तरंगें यांत्रिक तरंगें हैं। अनुदैर्ध्य तरंगों में, माध्यम के कण तरंग प्रसार की दिशा के समानांतर दोलन करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Transverse waves (like light) oscillate perpendicular to the direction of propagation. Sound is not electromagnetic, as it requires a medium.",
+      "hi": "• अनुप्रस्थ तरंगें (जैसे प्रकाश) प्रसार की दिशा के लंबवत दोलन करती हैं। ध्वनि विद्युत-चुंबकीय नहीं है, क्योंकि इसे माध्यम की आवश्यकता होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sound = Longitudinal (needs medium). Light = Transverse (does not need medium).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ध्वनि = अनुदैर्ध्य (माध्यम की आवश्यकता)। प्रकाश = अनुप्रस्थ (माध्यम की आवश्यकता नहीं)।"
+    },
+    "didYouKnow": {
+      "en": "Sound cannot travel in a vacuum because there are no particles to oscillate. This is why space is silent.",
+      "hi": "ध्वनि निर्वात में यात्रा नहीं कर सकती क्योंकि दोलन करने के लिए कोई कण नहीं होते हैं। यही कारण है कि अंतरिक्ष शांत है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p15_1_4",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an example of longitudinal waves?",
+      "hi": "अनुदैर्ध्य तरंगों का उदाहरण है-"
+    },
+    "options": {
+      "en": [
+        "Radio waves",
+        "Sound waves",
+        "X-rays",
+        "Gamma rays",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रेडियो तरंग",
+        "ध्वनि तरंग",
+        "एक्स-किरण",
+        "गामा किरण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Longitudinal waves are waves where particle displacement is parallel to the direction of wave propagation. Sound waves require a medium (solid, liquid, or gas) to travel and are classic longitudinal waves.",
+      "hi": "• <b>अवधारणा:</b> अनुदैर्ध्य तरंगें वे तरंगें हैं जिनमें कणों का विस्थापन तरंग प्रसार की दिशा के समानांतर होता है। ध्वनि तरंगों को यात्रा करने के लिए एक माध्यम (ठोस, तरल या गैस) की आवश्यकता होती है और ये क्लासिक अनुदैर्ध्य तरंगें हैं।"
+    },
+    "whyWrong": {
+      "en": "• Radio waves, X-rays, and Gamma rays are electromagnetic waves, which are transverse in nature and do not require a medium to propagate.",
+      "hi": "• रेडियो तरंगें, एक्स-किरणें और गामा किरणें विद्युत-चुंबकीय तरंगें हैं, जो प्रकृति में अनुप्रस्थ (transverse) होती हैं और इन्हें प्रसार के लिए किसी माध्यम की आवश्यकता नहीं होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Longitudinal (Sound) vs Transverse (Light/EM waves). • <b>🎯 Next Exam Twist:</b> Can sound travel in a vacuum? No, because it is a mechanical longitudinal wave.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अनुदैर्ध्य (ध्वनि) बनाम अनुप्रस्थ (प्रकाश/EM तरंगें)। • <b>🎯 अगला संभावित सवाल:</b> क्या ध्वनि निर्वात में यात्रा कर सकती है? नहीं, क्योंकि यह एक यांत्रिक अनुदैर्ध्य तरंग है।"
+    },
+    "didYouKnow": {
+      "en": "Sound travels fastest in solids (like steel) and slowest in gases because of the density and elasticity of the medium.",
+      "hi": "ध्वनि ठोस पदार्थों (जैसे स्टील) में सबसे तेज और गैसों में सबसे धीमी गति से चलती है, जिसका कारण माध्यम का घनत्व और प्रत्यास्थता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p15_2_5",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Before playing an orchestra in a musical program, a sitar player tries to adjust the tension and tunes the string appropriately. By doing this, what is he trying to fix?",
+      "hi": "एक संगीत कार्यक्रम में ऑर्केस्ट्रा बजाने से पहले, एक सितार वादक तनाव को समायोजित करने की कोशिश करता है और स्ट्रिंग को उपयुक्त रूप से बांधता है। ऐसा करके वह क्या ठीक करने की कोशिश करता है?"
+    },
+    "options": {
+      "en": [
+        "Frequency of the sitar string with the frequency of other musical instruments",
+        "Amplitude of sound",
+        "Intensity of sound",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अन्य वाद्य यंत्रों की आवृत्ति के साथ सितार स्ट्रिंग की आवृत्ति",
+        "ध्वनि का आयाम",
+        "ध्वनि की तीव्रता",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Tuning a string instrument involves adjusting the tension (T) of the string. Since frequency (f) is proportional to the square root of tension (f ∝ √T), adjusting tension changes the pitch/frequency to match other instruments.",
+      "hi": "• <b>अवधारणा:</b> किसी तार वाले वाद्य यंत्र को ट्यून करने में तार के तनाव (T) को समायोजित करना शामिल है। चूंकि आवृत्ति (f) तनाव के वर्गमूल के समानुपाती होती है (f ∝ √T), तनाव को समायोजित करने से अन्य वाद्य यंत्रों के साथ मिलान करने के लिए पिच/आवृत्ति बदल जाती है।"
+    },
+    "whyWrong": {
+      "en": "• Amplitude and Intensity are related to the loudness of the sound, which is controlled by how hard the string is plucked, not by the initial tuning of the tension.",
+      "hi": "• आयाम और तीव्रता ध्वनि की प्रबलता से संबंधित हैं, जो इस बात से नियंत्रित होती है कि तार को कितनी जोर से छेड़ा गया है, न कि तनाव की प्रारंभिक ट्यूनिंग से।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Tension adjustment = Frequency (Pitch) control; Plucking force = Amplitude (Loudness) control. • <b>🎯 Next Exam Twist:</b> How does length affect frequency? Frequency is inversely proportional to length (f ∝ 1/L).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तनाव समायोजन = आवृत्ति (पिच) नियंत्रण; छेड़ने का बल = आयाम (प्रबलता) नियंत्रण। • <b>🎯 अगला संभावित सवाल:</b> लंबाई आवृत्ति को कैसे प्रभावित करती है? आवृत्ति लंबाई के व्युत्क्रमानुपाती होती है (f ∝ 1/L)।"
+    },
+    "didYouKnow": {
+      "en": "Equalization in audio engineering is the process of adjusting the balance between frequency components to ensure harmony between different instruments.",
+      "hi": "ऑडियो इंजीनियरिंग में इक्वलाइजेशन (Equalization) विभिन्न वाद्य यंत्रों के बीच सामंजस्य सुनिश्चित करने के लिए आवृत्ति घटकों के बीच संतुलन को समायोजित करने की प्रक्रिया है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p15_3_6",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "A loudness level of 100 decibels will correspond to:",
+      "hi": "100 डेसीबल का प्रबलता-स्तर संगत होगा-"
+    },
+    "options": {
+      "en": [
+        "Just audible sound",
+        "Normal conversation",
+        "Sound from a noisy street",
+        "Noise from a machine shop",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मात्र श्रव्य ध्वनि के",
+        "आम बातचीत के",
+        "एक शोरगुल वाली सड़क से आने वाली ध्वनि के",
+        "एक मशीन शॉप से आने वाले शोरगुल के",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Decibel (dB) is a logarithmic unit used to measure sound intensity. 100 dB is a high noise level typical of industrial environments like machine shops.",
+      "hi": "• <b>अवधारणा:</b> डेसीबल (dB) ध्वनि की तीव्रता को मापने के लिए उपयोग की जाने वाली एक लघुगणकीय इकाई है। 100 dB एक उच्च शोर स्तर है जो मशीन शॉप जैसे औद्योगिक वातावरण के लिए विशिष्ट है।"
+    },
+    "whyWrong": {
+      "en": "• Normal conversation is typically 40-60 dB. Just audible sound is near 0 dB. Noisy streets are usually 70-80 dB.",
+      "hi": "• सामान्य बातचीत आमतौर पर 40-60 dB होती है। मात्र श्रव्य ध्वनि 0 dB के करीब होती है। शोर वाली सड़कें आमतौर पर 70-80 dB होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> WHO standards: 50-55 dB for outdoor living areas, 30 dB for bedrooms at night. • <b>🎯 Next Exam Twist:</b> At what level does sound become painful? Usually above 120-130 dB.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> WHO मानक: बाहरी रहने वाले क्षेत्रों के लिए 50-55 dB, रात में शयनकक्ष के लिए 30 dB। • <b>🎯 अगला संभावित सवाल:</b> किस स्तर पर ध्वनि दर्दनाक हो जाती है? आमतौर पर 120-130 dB से ऊपर।"
+    },
+    "didYouKnow": {
+      "en": "The decibel scale is logarithmic, meaning an increase of 10 dB represents a tenfold increase in sound intensity.",
+      "hi": "डेसीबल पैमाना लघुगणकीय होता है, जिसका अर्थ है कि 10 dB की वृद्धि ध्वनि की तीव्रता में दस गुना वृद्धि का प्रतिनिधित्व करती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p15_4_7",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Ultrasonic waves are:",
+      "hi": "अल्ट्रासोनिक तरंगें-"
+    },
+    "options": {
+      "en": [
+        "Sound waves with frequency less than 20 kHz",
+        "Sound waves with frequency greater than 20 kHz",
+        "Sound waves with frequency between 20 Hz and 20 kHz",
+        "Electromagnetic waves",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "20 kHz से कम आवृत्ति की ध्वनि तरंगें हैं",
+        "20 kHz से ज्यादा आवृत्ति की ध्वनि तरंगें हैं",
+        "20 Hz और 20 kHz के बीच की आवृत्ति की ध्वनि तरंगें हैं",
+        "विद्युत-चुंबकीय तरंगें हैं",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ultrasonic waves (ultrasound) have frequencies above the human hearing range, which is 20 Hz to 20,000 Hz (20 kHz).",
+      "hi": "• <b>अवधारणा:</b> अल्ट्रासोनिक तरंगों (पराध्वनि) की आवृत्ति मानव श्रवण सीमा, जो 20 Hz से 20,000 Hz (20 kHz) है, से अधिक होती है।"
+    },
+    "whyWrong": {
+      "en": "• Waves below 20 Hz are infrasonic. Waves between 20 Hz and 20 kHz are audible. Electromagnetic waves do not require a medium.",
+      "hi": "• 20 Hz से कम की तरंगें अवश्रव्य (infrasonic) होती हैं। 20 Hz और 20 kHz के बीच की तरंगें श्रव्य होती हैं। विद्युत-चुंबकीय तरंगों को माध्यम की आवश्यकता नहीं होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Infrasonic (<20 Hz) vs Audible (20 Hz - 20 kHz) vs Ultrasonic (>20 kHz). • <b>🎯 Next Exam Twist:</b> Which animals can hear ultrasonic waves? Bats, dogs, and dolphins.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अवश्रव्य (<20 Hz) बनाम श्रव्य (20 Hz - 20 kHz) बनाम पराश्रव्य (>20 kHz)। • <b>🎯 अगला संभावित सवाल:</b> कौन से जानवर अल्ट्रासोनिक तरंगें सुन सकते हैं? चमगादड़, कुत्ते और डॉल्फिन।"
+    },
+    "didYouKnow": {
+      "en": "Galton's Whistle is a device used to produce ultrasonic sounds, often used for training dogs.",
+      "hi": "गाल्टन की सीटी (Galton's Whistle) एक उपकरण है जिसका उपयोग अल्ट्रासोनिक ध्वनियाँ उत्पन्न करने के लिए किया जाता है, जिसका उपयोग अक्सर कुत्तों को प्रशिक्षित करने के लिए किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p15_5_8",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The frequency range of hearing for a cat is:",
+      "hi": "बिल्ली के सुनने का आवृत्ति विस्तार होता है-"
+    },
+    "options": {
+      "en": [
+        "20 Hz to 20 kHz",
+        "20 Hz to 50 kHz",
+        "45 Hz to 64 kHz",
+        "10 Hz to 100 kHz",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "20 हर्ट्ज से 20 किलोहर्ट्ज",
+        "20 हर्ट्ज से 50 किलोहर्ट्ज",
+        "45 हर्ट्ज से 64 किलोहर्ट्ज",
+        "10 हर्ट्ज से 100 किलोहर्ट्ज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Cats have a highly developed sense of hearing, capable of detecting frequencies from approximately 45 Hz up to 64 kHz, which helps them hunt small prey like rodents.",
+      "hi": "• <b>तथ्य:</b> बिल्लियों की सुनने की क्षमता अत्यधिक विकसित होती है, जो लगभग 45 Hz से 64 kHz तक की आवृत्तियों का पता लगाने में सक्षम होती है, जो उन्हें कृंतक जैसे छोटे शिकार का शिकार करने में मदद करती है।"
+    },
+    "whyWrong": {
+      "en": "• 20 Hz to 20 kHz is the human hearing range. Other ranges provided are incorrect estimates for feline hearing.",
+      "hi": "• 20 Hz से 20 kHz मानव श्रवण सीमा है। प्रदान की गई अन्य सीमाएँ बिल्ली की सुनने की क्षमता के लिए गलत अनुमान हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Humans (20 Hz - 20 kHz) vs Cats (45 Hz - 64 kHz). • <b>🎯 Next Exam Twist:</b> Why can cats hear higher frequencies? Their ear structure is adapted to detect the ultrasonic squeaks of rodents.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मनुष्य (20 Hz - 20 kHz) बनाम बिल्ली (45 Hz - 64 kHz)। • <b>🎯 अगला संभावित सवाल:</b> बिल्लियाँ उच्च आवृत्तियों को क्यों सुन सकती हैं? उनकी कान की संरचना कृंतकों की अल्ट्रासोनिक चीख का पता लगाने के लिए अनुकूलित है।"
+    },
+    "didYouKnow": {
+      "en": "Dolphins and bats use echolocation (producing ultrasonic waves) to navigate and find prey in dark or murky environments.",
+      "hi": "डॉल्फिन और चमगादड़ अंधेरे या धुंधले वातावरण में नेविगेट करने और शिकार खोजने के लिए इकोलोकेशन (अल्ट्रासोनिक तरंगें उत्पन्न करना) का उपयोग करते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p15_6_9",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "In which medium is the speed of sound maximum?",
+      "hi": "किस माध्यम में ध्वनि की चाल अधिकतम होती है?"
+    },
+    "options": {
+      "en": [
+        "Steel",
+        "Water",
+        "Air",
+        "Hydrogen",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "स्टील",
+        "जल",
+        "वायु",
+        "हाइड्रोजन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Speed of sound depends on the elasticity and density of the medium. Sound travels fastest in solids (like steel, ~5960 m/s) because particles are closely packed, allowing faster energy transfer.",
+      "hi": "• <b>अवधारणा:</b> ध्वनि की चाल माध्यम की प्रत्यास्थता और घनत्व पर निर्भर करती है। ध्वनि ठोस पदार्थों (जैसे स्टील, ~5960 m/s) में सबसे तेज यात्रा करती है क्योंकि कण बारीकी से पैक होते हैं, जिससे तेजी से ऊर्जा हस्तांतरण होता है।"
+    },
+    "whyWrong": {
+      "en": "• Water (liquid) and Air/Hydrogen (gases) have lower speeds of sound compared to solids like steel. Hydrogen is faster than air but slower than steel.",
+      "hi": "• स्टील जैसे ठोस पदार्थों की तुलना में जल (तरल) और वायु/हाइड्रोजन (गैस) में ध्वनि की चाल कम होती है। हाइड्रोजन वायु से तेज है लेकिन स्टील से धीमी है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Speed order: Solid > Liquid > Gas. • <b>🎯 Next Exam Twist:</b> How does temperature affect sound speed in air? Speed increases with temperature (v ∝ √T).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> चाल का क्रम: ठोस > तरल > गैस। • <b>🎯 अगला संभावित सवाल:</b> तापमान हवा में ध्वनि की चाल को कैसे प्रभावित करता है? तापमान के साथ चाल बढ़ती है (v ∝ √T)।"
+    },
+    "didYouKnow": {
+      "en": "The speed of sound in steel is approximately 5960 m/s, while in air at 25°C it is only about 346 m/s.",
+      "hi": "स्टील में ध्वनि की चाल लगभग 5960 m/s है, जबकि 25°C पर हवा में यह केवल लगभग 346 m/s है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_1_10",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The speed of sound in air is approximately-",
+      "hi": "ध्वनि का वायु में वेग अनुमानत: है-"
+    },
+    "options": {
+      "en": [
+        "10 km/sec",
+        "330 m/sec",
+        "10 miles/min",
+        "3 × 10¹⁰ cm/sec"
+      ],
+      "hi": [
+        "10 किमी./सेकंड",
+        "330 मीटर/सेकंड",
+        "10 मील/मिनट",
+        "3 × 10¹⁰ सेमी./सेकंड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sound is a mechanical wave. In dry air at 20°C, the speed of sound is approximately 343 m/s; at 0°C, it is approximately 331-332 m/s.<br>• The standard accepted value in physics textbooks for general calculations is 330-332 m/s.",
+      "hi": "• <b>अवधारणा:</b> ध्वनि एक यांत्रिक तरंग है। 20°C पर शुष्क वायु में ध्वनि की गति लगभग 343 मीटर/सेकंड होती है; 0°C पर यह लगभग 331-332 मीटर/सेकंड होती है।<br>• सामान्य गणनाओं के लिए भौतिकी की पाठ्यपुस्तकों में स्वीकृत मानक मान 330-332 मीटर/सेकंड है।"
+    },
+    "whyWrong": {
+      "en": "• (a) 10 km/s is far too high (speed of sound in air is ~0.33 km/s).<br>• (c) 10 miles/min is ~268 m/s, which is incorrect.<br>• (d) 3 × 10¹⁰ cm/s (3 × 10⁸ m/s) is the speed of light in a vacuum, not sound.",
+      "hi": "• (a) 10 किमी./सेकंड बहुत अधिक है (वायु में ध्वनि की गति ~0.33 किमी./सेकंड है)।<br>• (c) 10 मील/मिनट ~268 मीटर/सेकंड है, जो गलत है।<br>• (d) 3 × 10¹⁰ सेमी./सेकंड (3 × 10⁸ मीटर/सेकंड) निर्वात में प्रकाश की गति है, ध्वनि की नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sound speed: Air (332 m/s) < Water (1480 m/s) < Steel (5000+ m/s).<br>• <b>🎯 Next Exam Twist:</b> Speed of sound is independent of pressure but increases with temperature (v ∝ √T).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ध्वनि की गति: वायु (332 मीटर/सेकंड) < जल (1480 मीटर/सेकंड) < इस्पात (5000+ मीटर/सेकंड)।<br>• <b>🎯 अगला संभावित सवाल:</b> ध्वनि की गति दबाव से स्वतंत्र होती है लेकिन तापमान बढ़ने पर बढ़ती है (v ∝ √T)।"
+    },
+    "didYouKnow": {
+      "en": "Sound travels faster in solids because particles are more closely packed, allowing for faster energy transfer compared to gases.",
+      "hi": "ध्वनि ठोस पदार्थों में तेजी से यात्रा करती है क्योंकि उनके कण अधिक सघन होते हैं, जिससे गैसों की तुलना में ऊर्जा का स्थानांतरण तेजी से होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_2_11",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "3 July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In which of the following is the speed of sound maximum?",
+      "hi": "निम्नलिखित में से किसमें ध्वनि की गति अधिकतम होती है?"
+    },
+    "options": {
+      "en": [
+        "Steel",
+        "Water",
+        "Air",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इस्पात",
+        "पानी",
+        "वायु",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Speed of sound depends on the elasticity and density of the medium. Speed is highest in solids (Steel ~5000-6000 m/s), followed by liquids (Water ~1480 m/s), and lowest in gases (Air ~332 m/s).",
+      "hi": "• <b>अवधारणा:</b> ध्वनि की गति माध्यम की प्रत्यास्थता (elasticity) और घनत्व पर निर्भर करती है। गति ठोस पदार्थों (इस्पात ~5000-6000 मीटर/सेकंड) में सबसे अधिक होती है, उसके बाद तरल (पानी ~1480 मीटर/सेकंड) और गैसों (वायु ~332 मीटर/सेकंड) में सबसे कम होती है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Water is a liquid; sound travels slower in liquids than in solids.<br>• (c) Air is a gas; sound travels slowest in gases due to low particle density.<br>• (d) Incorrect as Steel is the fastest among the options.",
+      "hi": "• (b) पानी एक तरल है; ध्वनि ठोस की तुलना में तरल में धीमी गति से चलती है।<br>• (c) वायु एक गैस है; कम कण घनत्व के कारण ध्वनि गैसों में सबसे धीमी गति से चलती है।<br>• (d) गलत क्योंकि विकल्पों में इस्पात सबसे तेज है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sound needs a medium (cannot travel in vacuum), while Light does not.<br>• <b>⚠️ Exam Trap:</b> Don't confuse speed of sound with speed of light (Light is fastest in vacuum, Sound is fastest in solids).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ध्वनि को माध्यम की आवश्यकता होती है (निर्वात में यात्रा नहीं कर सकती), जबकि प्रकाश को नहीं।<br>• <b>⚠️ परीक्षा ट्रैप:</b> ध्वनि की गति और प्रकाश की गति को भ्रमित न करें (प्रकाश निर्वात में सबसे तेज होता है, ध्वनि ठोस में)।"
+    },
+    "didYouKnow": {
+      "en": "The speed of sound in steel is approximately 15 times faster than in air.",
+      "hi": "इस्पात में ध्वनि की गति वायु की तुलना में लगभग 15 गुना अधिक होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_3_1",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which of the following ways can 1 Volt be expressed?",
+      "hi": "निम्नलिखित में से किस तरीके से 1 वोल्ट व्यक्त किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "1 Joule per Coulomb",
+        "1 Coulomb per Joule",
+        "1 Joule-Coulomb",
+        "1 Joule-Coulomb per second"
+      ],
+      "hi": [
+        "1 जूल प्रति कूलॉम",
+        "1 कूलॉम प्रति जूल",
+        "1 जूल-कूलॉम",
+        "1 जूल-कूलॉम प्रति सेकंड"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electric Potential (V) is defined as the work done (W) per unit charge (Q) to move it from infinity to a point. Formula: V = W / Q.<br>• 1 Volt = 1 Joule / 1 Coulomb.",
+      "hi": "• <b>अवधारणा:</b> विद्युत विभव (V) को किसी आवेश (Q) को अनंत से एक बिंदु तक लाने में किए गए कार्य (W) के रूप में परिभाषित किया जाता है। सूत्र: V = W / Q।<br>• 1 वोल्ट = 1 जूल / 1 कूलॉम।"
+    },
+    "whyWrong": {
+      "en": "• (b) Coulomb/Joule is the inverse of potential (1/V).<br>• (c) Joule-Coulomb is not a standard unit for potential.<br>• (d) Joule-Coulomb/second is not a standard unit.",
+      "hi": "• (b) कूलॉम/जूल विभव का व्युत्क्रम (1/V) है।<br>• (c) जूल-कूलॉम विभव के लिए मानक इकाई नहीं है।<br>• (d) जूल-कूलॉम/सेकंड मानक इकाई नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Potential difference (Volt) = Work/Charge; Current (Ampere) = Charge/Time.<br>• <b>🎯 Next Exam Twist:</b> What is the unit of Electric Field? (Volt/meter or Newton/Coulomb).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विभवांतर (वोल्ट) = कार्य/आवेश; विद्युत धारा (एम्पीयर) = आवेश/समय।<br>• <b>🎯 अगला संभावित सवाल:</b> विद्युत क्षेत्र की इकाई क्या है? (वोल्ट/मीटर या न्यूटन/कूलॉम)।"
+    },
+    "didYouKnow": {
+      "en": "The Volt is named after the Italian physicist Alessandro Volta, who invented the voltaic pile, the first chemical battery.",
+      "hi": "वोल्ट का नाम इतालवी भौतिक विज्ञानी एलेसेंड्रो वोल्टा के नाम पर रखा गया है, जिन्होंने पहली रासायनिक बैटरी, 'वोल्टाइक पाइल' का आविष्कार किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_4_2",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Electrical Energy can be produced from-",
+      "hi": "वैद्युितक ऊर्जा (Electrical Energy) पैदा की जा सकती है-"
+    },
+    "options": {
+      "en": [
+        "Iron",
+        "Aluminium",
+        "Copper",
+        "Uranium"
+      ],
+      "hi": [
+        "लोहा से",
+        "एल्युमीनियम से",
+        "तांबा से",
+        "यूरेनियम से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electrical energy is generated by converting other forms of energy. Uranium is a radioactive fuel used in nuclear reactors to produce heat, which turns water into steam to drive turbines for electricity generation.",
+      "hi": "• <b>अवधारणा:</b> विद्युत ऊर्जा अन्य ऊर्जा रूपों को परिवर्तित करके उत्पन्न की जाती है। यूरेनियम एक रेडियोधर्मी ईंधन है जिसका उपयोग परमाणु रिएक्टरों में गर्मी पैदा करने के लिए किया जाता है, जो पानी को भाप में बदलकर टर्बाइन चलाता है और बिजली उत्पन्न करता है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (c) Iron, Aluminium, and Copper are metals used for electrical wiring (conductors) but are not sources of energy themselves.",
+      "hi": "• (a), (b), (c) लोहा, एल्युमीनियम और तांबा धातुएं हैं जिनका उपयोग विद्युत तारों (चालक) के लिए किया जाता है, लेकिन वे स्वयं ऊर्जा के स्रोत नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Conductors (Cu, Al) vs. Fuel Sources (Uranium, Coal, Water).<br>• <b>⚠️ Exam Trap:</b> Don't mistake metals used in circuits for energy sources.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> चालक (Cu, Al) बनाम ईंधन स्रोत (यूरेनियम, कोयला, जल)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> सर्किट में उपयोग की जाने वाली धातुओं को ऊर्जा स्रोत न समझें।"
+    },
+    "didYouKnow": {
+      "en": "Nuclear fission of 1 kg of Uranium-235 releases as much energy as burning about 3,000 tons of coal.",
+      "hi": "यूरेनियम-235 के 1 किलोग्राम के नाभिकीय विखंडन से लगभग 3,000 टन कोयला जलाने के बराबर ऊर्जा निकलती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_5_3",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The element commonly used to generate electricity from nuclear fission in a nuclear reactor is-",
+      "hi": "नाभिकीय रिएक्टर में नाभिकीय विखंडन से विद्युत उत्पन्न करने के लिए साधारणत: प्रयोग किया जाने वाला तत्व है-"
+    },
+    "options": {
+      "en": [
+        "Radium",
+        "Plutonium",
+        "Uranium",
+        "Deuterium",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रेडियम",
+        "प्‍लूटोनियम",
+        "यूरेनियम",
+        "ड्‌यूटेरियम",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nuclear fission involves splitting heavy nuclei. Uranium-235 is the most common fissile material used in nuclear power plants due to its ability to sustain a chain reaction.",
+      "hi": "• <b>अवधारणा:</b> नाभिकीय विखंडन में भारी नाभिकों को तोड़ना शामिल है। यूरेनियम-235 परमाणु ऊर्जा संयंत्रों में उपयोग किया जाने वाला सबसे सामान्य विखंडनीय पदार्थ है क्योंकि इसमें श्रृंखला अभिक्रिया को बनाए रखने की क्षमता होती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Radium is radioactive but not used as a primary fuel for reactors.<br>• (b) Plutonium is used, but Uranium is the most common/standard answer.<br>• (d) Deuterium is used in nuclear fusion (not fission).",
+      "hi": "• (a) रेडियम रेडियोधर्मी है लेकिन रिएक्टरों के लिए प्राथमिक ईंधन के रूप में उपयोग नहीं किया जाता है।<br>• (b) प्लूटोनियम का उपयोग किया जाता है, लेकिन यूरेनियम सबसे सामान्य/मानक उत्तर है।<br>• (d) ड्यूटेरियम का उपयोग नाभिकीय संलयन (विखंडन नहीं) में किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fission (Uranium) vs. Fusion (Deuterium/Hydrogen).<br>• <b>🎯 Next Exam Twist:</b> Which isotope of Uranium is fissile? (U-235).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विखंडन (यूरेनियम) बनाम संलयन (ड्यूटेरियम/हाइड्रोजन)।<br>• <b>🎯 अगला संभावित सवाल:</b> यूरेनियम का कौन सा समस्थानिक विखंडनीय है? (U-235)।"
+    },
+    "didYouKnow": {
+      "en": "The first nuclear reactor, Chicago Pile-1, used natural uranium as fuel.",
+      "hi": "पहले परमाणु रिएक्टर, शिकागो पाइल-1 ने ईंधन के रूप में प्राकृतिक यूरेनियम का उपयोग किया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_6_4",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which metal is used to generate electricity?",
+      "hi": "विद्युत उत्पन्न करने के लिए कौन-सी धातु का उपयोग होता है?"
+    },
+    "options": {
+      "en": [
+        "Uranium",
+        "Iron",
+        "Copper",
+        "Aluminium"
+      ],
+      "hi": [
+        "यूरेनियम",
+        "लोहा",
+        "तांबा",
+        "एल्युमीनियम"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Uranium is a radioactive metal used as fuel in nuclear power plants to generate electricity via fission.",
+      "hi": "• <b>अवधारणा:</b> यूरेनियम एक रेडियोधर्मी धातु है जिसका उपयोग परमाणु ऊर्जा संयंत्रों में विखंडन के माध्यम से बिजली उत्पन्न करने के लिए ईंधन के रूप में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (b), (c), (d) Iron, Copper, and Aluminium are structural or conductive materials, not energy sources.",
+      "hi": "• (b), (c), (d) लोहा, तांबा और एल्युमीनियम संरचनात्मक या प्रवाहकीय सामग्री हैं, ऊर्जा स्रोत नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fuel (Uranium) vs. Conductor (Copper).<br>• <b>🎯 Next Exam Twist:</b> What is the role of Cadmium rods in a reactor? (Control rods to absorb neutrons).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ईंधन (यूरेनियम) बनाम चालक (तांबा)।<br>• <b>🎯 अगला संभावित सवाल:</b> रिएक्टर में कैडमियम छड़ों की क्या भूमिका है? (न्यूट्रॉन को अवशोषित करने के लिए नियंत्रण छड़ें)।"
+    },
+    "didYouKnow": {
+      "en": "Uranium is a heavy metal, and its density is about 19 times that of water.",
+      "hi": "यूरेनियम एक भारी धातु है, और इसका घनत्व पानी के घनत्व से लगभग 19 गुना अधिक है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_7_5",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "If a 100-watt electric bulb burns for 10 hours, how much electricity will be consumed?",
+      "hi": "100 वॉट का बिजली का बल्ब, यदि 10 घंटे जले, तो बिजली खर्च होगी-"
+    },
+    "options": {
+      "en": [
+        "0.1 unit",
+        "1 unit",
+        "10 units",
+        "100 units"
+      ],
+      "hi": [
+        "0.1 इकाई",
+        "1 इकाई",
+        "10 इकाई",
+        "100 इकाई"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electrical energy consumption (in units/kWh) = (Power in Watts × Time in hours) / 1000.<br>• Calculation: (100 W × 10 h) / 1000 = 1000 Wh / 1000 = 1 kWh = 1 unit.",
+      "hi": "• <b>अवधारणा:</b> विद्युत ऊर्जा खपत (इकाई/kWh में) = (वॉट में शक्ति × घंटे में समय) / 1000।<br>• गणना: (100 वॉट × 10 घंटा) / 1000 = 1000 वॉट-घंटा / 1000 = 1 किलोवॉट-घंटा = 1 इकाई।"
+    },
+    "whyWrong": {
+      "en": "• (a), (c), (d) Incorrect calculations based on the formula.",
+      "hi": "• (a), (c), (d) सूत्र के आधार पर गलत गणना।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 1 Unit = 1 kWh = 1000 Watt-hours.<br>• <b>🎯 Next Exam Twist:</b> If a 500W heater runs for 2 hours, how many units? (500*2/1000 = 1 unit).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 1 इकाई = 1 kWh = 1000 वॉट-घंटा।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि 500W का हीटर 2 घंटे चलता है, तो कितनी इकाइयां? (500*2/1000 = 1 इकाई)।"
+    },
+    "didYouKnow": {
+      "en": "The term 'unit' in electricity bills refers to the Kilowatt-hour (kWh), which is a unit of energy, not power.",
+      "hi": "बिजली के बिलों में 'इकाई' शब्द किलोवॉट-घंटा (kWh) को संदर्भित करता है, जो ऊर्जा की एक इकाई है, शक्ति की नहीं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p16_8_6",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The total resistance of a circuit with two parallel resistors is 1.403 kilo-ohms. If one resistor is 2.0 kilo-ohms, what is the value of the other resistor?",
+      "hi": "दो समानांतर प्रतिरोध वाले सर्किट का कुल प्रतिरोध 1.403 किलो-ओम है। यदि एक प्रतिरोधक का मान 2.0 किलो-ओम है, तो दूसरे प्रतिरोधक का मान होगा-"
+    },
+    "options": {
+      "en": [
+        "1.403 kilo-ohms",
+        "2.0 kilo-ohms",
+        "3.403 kilo-ohms",
+        "4.70 kilo-ohms",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1.403 किलो-ओम",
+        "2.0 किलो-ओम",
+        "3.403 किलो-ओम",
+        "4.70 किलो-ओम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> For parallel resistors, 1/Req = 1/R1 + 1/R2.<br>• Given: Req = 1.403, R1 = 2.0. So, 1/1.403 = 1/2.0 + 1/R2.<br>• 0.7127 = 0.5 + 1/R2 => 1/R2 = 0.2127 => R2 ≈ 4.70 kΩ.",
+      "hi": "• <b>अवधारणा:</b> समानांतर प्रतिरोधों के लिए, 1/Req = 1/R1 + 1/R2।<br>• दिया गया है: Req = 1.403, R1 = 2.0। अतः, 1/1.403 = 1/2.0 + 1/R2।<br>• 0.7127 = 0.5 + 1/R2 => 1/R2 = 0.2127 => R2 ≈ 4.70 किलो-ओम।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (c) These values do not satisfy the parallel resistance formula.",
+      "hi": "• (a), (b), (c) ये मान समानांतर प्रतिरोध सूत्र को संतुष्ट नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Parallel (1/R = 1/R1 + 1/R2) vs. Series (R = R1 + R2).<br>• <b>🎯 Next Exam Twist:</b> If resistors are equal in parallel, Req = R/n.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> समानांतर (1/R = 1/R1 + 1/R2) बनाम श्रेणी (R = R1 + R2)।<br>• <b>🎯 अगला संभावित सवाल:</b> यदि समानांतर में प्रतिरोध समान हैं, तो Req = R/n।"
+    },
+    "didYouKnow": {
+      "en": "In parallel circuits, the total resistance is always less than the smallest individual resistor.",
+      "hi": "समानांतर सर्किट में, कुल प्रतिरोध हमेशा सबसे छोटे व्यक्तिगत प्रतिरोधक से कम होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_1_7",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is the electrolyte in a common dry cell?",
+      "hi": "एक सामान्य शुष्क सेल में विद्युत अपघट्य होता है-"
+    },
+    "options": {
+      "en": [
+        "Zinc",
+        "Sulfuric acid",
+        "Ammonium chloride",
+        "Manganese dioxide"
+      ],
+      "hi": [
+        "जस्ता",
+        "सल्फ्यूरिक अम्ल",
+        "अमोनियम क्लोराइड",
+        "मैंगनीज डाइऑक्साइड"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A dry cell (Leclanché cell) uses a moist paste of ammonium chloride (NH₄Cl) or zinc chloride (ZnCl₂) as an electrolyte. The zinc container acts as the anode, while a carbon rod surrounded by manganese dioxide (MnO₂) acts as the cathode.",
+      "hi": "• <b>अवधारणा:</b> एक शुष्क सेल (लेक्लांशे सेल) में अमोनियम क्लोराइड (NH₄Cl) या जिंक क्लोराइड (ZnCl₂) के नम पेस्ट का उपयोग विद्युत अपघट्य के रूप में किया जाता है। जस्ता पात्र एनोड के रूप में कार्य करता है, जबकि मैंगनीज डाइऑक्साइड (MnO₂) से घिरा कार्बन रॉड कैथोड के रूप में कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• Zinc is the anode material. Sulfuric acid is used in lead-acid batteries. Manganese dioxide is the depolarizer/cathode material.",
+      "hi": "• जस्ता एनोड सामग्री है। सल्फ्यूरिक अम्ल लेड-एसिड बैटरी में उपयोग किया जाता है। मैंगनीज डाइऑक्साइड विध्रुवक/कैथोड सामग्री है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dry Cell Electrolyte = NH₄Cl vs Lead-Acid Battery Electrolyte = H₂SO₄. • <b>⚠️ Exam Trap:</b> Don't confuse the electrolyte (paste) with the cathode (MnO₂).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शुष्क सेल का विद्युत अपघट्य = NH₄Cl बनाम लेड-एसिड बैटरी का विद्युत अपघट्य = H₂SO₄। • <b>⚠️ परीक्षा ट्रैप:</b> विद्युत अपघट्य (पेस्ट) और कैथोड (MnO₂) के बीच भ्रमित न हों।"
+    },
+    "didYouKnow": {
+      "en": "The dry cell is 'dry' because it does not contain a liquid electrolyte; instead, it uses a paste, making it portable for devices like torches and radios.",
+      "hi": "शुष्क सेल 'शुष्क' होता है क्योंकि इसमें तरल विद्युत अपघट्य नहीं होता है; इसके बजाय, यह एक पेस्ट का उपयोग करता है, जो इसे टॉर्च और रेडियो जैसे उपकरणों के लिए पोर्टेबल बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_2_8",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "An electron with mass M kg and charge e coulombs moves from rest through a potential difference of V volts. Its final energy in Joules will be -",
+      "hi": "एक M किग्रा. भार एवं e कूलंब आवेश वाला इलेक्ट्रॉन स्थिर अवस्था में V वोल्ट के विभवांतर से गति करता है, तब उसकी अंतिम ऊर्जा जूल में होगी -"
+    },
+    "options": {
+      "en": [
+        "eV",
+        "M",
+        "V/e",
+        "MeV"
+      ],
+      "hi": [
+        "eV",
+        "M",
+        "V/e",
+        "MeV"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The work done on a charge 'e' moving through a potential difference 'V' is given by W = qV. Since q = e, the energy gained is eV Joules.",
+      "hi": "• <b>अवधारणा:</b> विभवांतर 'V' के माध्यम से गतिमान आवेश 'e' पर किया गया कार्य W = qV द्वारा दिया जाता है। चूंकि q = e, इसलिए प्राप्त ऊर्जा eV जूल है।"
+    },
+    "whyWrong": {
+      "en": "• M is mass, not energy. V/e is not a standard energy unit. MeV is a unit of energy, but 1 MeV = 10⁶ eV, which is a specific value, not the general formula for any V.",
+      "hi": "• M द्रव्यमान है, ऊर्जा नहीं। V/e मानक ऊर्जा इकाई नहीं है। MeV ऊर्जा की एक इकाई है, लेकिन 1 MeV = 10⁶ eV, जो एक विशिष्ट मान है, न कि किसी भी V के लिए सामान्य सूत्र।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 1 eV = 1.6 × 10⁻¹⁹ Joules. 1 MeV = 10⁶ eV = 1.6 × 10⁻¹³ Joules. • <b>🎯 Next Exam Twist:</b> Questions often ask for the velocity of the electron using 0.5·M·v² = eV.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 1 eV = 1.6 × 10⁻¹⁹ जूल। 1 MeV = 10⁶ eV = 1.6 × 10⁻¹³ जूल। • <b>🎯 अगला संभावित सवाल:</b> अक्सर 0.5·M·v² = eV का उपयोग करके इलेक्ट्रॉन का वेग पूछा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The electron-volt (eV) is a unit of energy commonly used in atomic and nuclear physics because it represents the energy gained by a single electron accelerated by 1 volt.",
+      "hi": "इलेक्ट्रॉन-वोल्ट (eV) परमाणु और परमाणु भौतिकी में आमतौर पर उपयोग की जाने वाली ऊर्जा की एक इकाई है क्योंकि यह 1 वोल्ट द्वारा त्वरित एक इलेक्ट्रॉन द्वारा प्राप्त ऊर्जा का प्रतिनिधित्व करती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_3_9",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a correct match?",
+      "hi": "निम्नलिखित में से कौन-सा सही मेल है?"
+    },
+    "options": {
+      "en": [
+        "Electric Motor - Electrical energy to Mechanical energy",
+        "Safety Fuse - Thermal effect of electric current",
+        "Electric Generator - Electromagnetic induction",
+        "More than one of the above"
+      ],
+      "hi": [
+        "विद्युत मोटर - विद्युत ऊर्जा से यांत्रिक ऊर्जा",
+        "सुरक्षा फ्यूज - विद्युत धारा का तापीय प्रभाव",
+        "विद्युत जेनरेटर - विद्युत चुंबकीय प्रेरण",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> All options are scientifically correct. Electric Motor converts electrical to mechanical energy. Fuse works on the heating effect (Joule's heating). Generator works on Faraday's law of electromagnetic induction.",
+      "hi": "• <b>अवधारणा:</b> सभी विकल्प वैज्ञानिक रूप से सही हैं। विद्युत मोटर विद्युत ऊर्जा को यांत्रिक ऊर्जा में परिवर्तित करती है। फ्यूज तापीय प्रभाव (जूल हीटिंग) पर कार्य करता है। जेनरेटर फैराडे के विद्युत चुंबकीय प्रेरण के नियम पर कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• None are wrong; therefore, 'More than one of the above' is the correct choice.",
+      "hi": "• कोई भी गलत नहीं है; इसलिए, 'उपर्युक्त में से एक से अधिक' सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Motor (Electrical → Mechanical) vs Generator (Mechanical → Electrical). • <b>⚠️ Exam Trap:</b> Always check if 'More than one' is an option in BPSC papers.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मोटर (विद्युत → यांत्रिक) बनाम जेनरेटर (यांत्रिक → विद्युत)। • <b>⚠️ परीक्षा ट्रैप:</b> हमेशा जांचें कि क्या BPSC प्रश्नपत्रों में 'उपर्युक्त में से एक से अधिक' एक विकल्प है।"
+    },
+    "didYouKnow": {
+      "en": "Electric motors and generators are essentially the same device operating in reverse; one uses electricity to create motion, the other uses motion to create electricity.",
+      "hi": "विद्युत मोटर और जेनरेटर अनिवार्य रूप से एक ही उपकरण हैं जो विपरीत दिशा में काम करते हैं; एक गति पैदा करने के लिए बिजली का उपयोग करता है, दूसरा बिजली पैदा करने के लिए गति का उपयोग करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_4_10",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What is produced from Uranium?",
+      "hi": "यूरेनियम से क्या बनता है?"
+    },
+    "options": {
+      "en": [
+        "Spoon",
+        "Medicines",
+        "Electricity",
+        "Money"
+      ],
+      "hi": [
+        "चम्मच",
+        "दवाइयां",
+        "बिजली",
+        "पैसा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Uranium-235 is a radioactive isotope used as fuel in nuclear reactors to generate electricity through nuclear fission.",
+      "hi": "• <b>अवधारणा:</b> यूरेनियम-235 एक रेडियोधर्मी समस्थानिक है जिसका उपयोग परमाणु विखंडन के माध्यम से बिजली उत्पन्न करने के लिए परमाणु रिएक्टरों में ईंधन के रूप में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Uranium is a heavy metal used primarily for nuclear energy, not for manufacturing household items like spoons or medicines.",
+      "hi": "• यूरेनियम एक भारी धातु है जिसका उपयोग मुख्य रूप से परमाणु ऊर्जा के लिए किया जाता है, न कि चम्मच या दवाओं जैसी घरेलू वस्तुओं के निर्माण के लिए।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Uranium is for Nuclear Fission (Energy) vs Thorium (India's potential future fuel).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> यूरेनियम परमाणु विखंडन (ऊर्जा) के लिए है बनाम थोरियम (भारत का संभावित भविष्य का ईंधन)।"
+    },
+    "didYouKnow": {
+      "en": "Nuclear power plants provide a significant portion of the world's base-load electricity, with Uranium being the primary fuel source.",
+      "hi": "परमाणु ऊर्जा संयंत्र दुनिया की आधार-भार बिजली का एक महत्वपूर्ण हिस्सा प्रदान करते हैं, जिसमें यूरेनियम प्राथमिक ईंधन स्रोत है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_5_11",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which energy is converted into electrical energy to obtain electricity from turbines and dynamos?",
+      "hi": "टरबाइन एवं डायनमो से बिजली प्राप्त करने में किस ऊर्जा को विद्युत ऊर्जा में परिवर्तित करते हैं?"
+    },
+    "options": {
+      "en": [
+        "Chemical energy",
+        "Solar energy",
+        "Mechanical energy",
+        "Magnetic energy"
+      ],
+      "hi": [
+        "रासायनिक ऊर्जा",
+        "सौर ऊर्जा",
+        "मैकेनिकल ऊर्जा",
+        "मैग्नेटिक ऊर्जा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Turbines and dynamos convert kinetic or mechanical energy into electrical energy using electromagnetic induction.",
+      "hi": "• <b>अवधारणा:</b> टर्बाइन और डायनमो विद्युत चुंबकीय प्रेरण का उपयोग करके गतिज या यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Chemical energy is for batteries. Solar energy is for PV cells. Magnetic energy is not an energy source but a field property.",
+      "hi": "• रासायनिक ऊर्जा बैटरी के लिए है। सौर ऊर्जा PV सेल के लिए है। चुंबकीय ऊर्जा ऊर्जा का स्रोत नहीं बल्कि एक क्षेत्र गुण है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Turbine (Mechanical → Electrical) vs Motor (Electrical → Mechanical).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टर्बाइन (यांत्रिक → विद्युत) बनाम मोटर (विद्युत → यांत्रिक)।"
+    },
+    "didYouKnow": {
+      "en": "The principle of electromagnetic induction was discovered by Michael Faraday in 1831, which is the basis for all modern power generation.",
+      "hi": "विद्युत चुंबकीय प्रेरण का सिद्धांत 1831 में माइकल फैराडे द्वारा खोजा गया था, जो सभी आधुनिक बिजली उत्पादन का आधार है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_6_12",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Dynamo-",
+      "hi": "डायनमो-"
+    },
+    "options": {
+      "en": [
+        "Converts electrical energy into kinetic energy.",
+        "Converts mechanical energy into electrical energy.",
+        "Converts electrical energy into mechanical energy.",
+        "Produces mechanical energy."
+      ],
+      "hi": [
+        "वैद्युत ऊर्जा को गतिज ऊर्जा में बदलता है।",
+        "यांत्रिक ऊर्जा को वैद्युत ऊर्जा में परिवर्तित करता है।",
+        "वैद्युत ऊर्जा को यांत्रिक ऊर्जा में परिवर्तित करता है।",
+        "यांत्रिक ऊर्जा उत्पन्न करता है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A dynamo is an electrical generator that creates direct current using a commutator, converting mechanical rotation into electricity.",
+      "hi": "• <b>अवधारणा:</b> डायनमो एक विद्युत जनरेटर है जो कम्यूटेटर का उपयोग करके प्रत्यक्ष धारा (DC) बनाता है, जो यांत्रिक घूर्णन को बिजली में परिवर्तित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) and (c) describe an electric motor. Option (d) is incorrect as it generates electricity, not mechanical energy.",
+      "hi": "• विकल्प (a) और (c) एक विद्युत मोटर का वर्णन करते हैं। विकल्प (d) गलत है क्योंकि यह बिजली उत्पन्न करता है, यांत्रिक ऊर्जा नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dynamo = Generator (Mechanical to Electrical).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डायनमो = जनरेटर (यांत्रिक से विद्युत)।"
+    },
+    "didYouKnow": {
+      "en": "The first dynamo was built by Hippolyte Pixii in 1832 based on Faraday's principles.",
+      "hi": "पहला डायनमो 1832 में हिप्पोलिट पिक्सी द्वारा फैराडे के सिद्धांतों के आधार पर बनाया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_7_13",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How is AC current produced?",
+      "hi": "AC करेंट को कैसे उत्पन्न करते हैं?"
+    },
+    "options": {
+      "en": [
+        "By transformer",
+        "By choke coil",
+        "By dynamo",
+        "None of the above"
+      ],
+      "hi": [
+        "ट्रांसफॉर्मर द्वारा",
+        "चोक कुंडली द्वारा",
+        "डायनमो द्वारा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An AC generator (alternator) is a type of dynamo that produces alternating current by rotating a coil in a magnetic field.",
+      "hi": "• <b>अवधारणा:</b> एक AC जनरेटर (अल्टरनेटर) एक प्रकार का डायनमो है जो चुंबकीय क्षेत्र में एक कुंडली को घुमाकर प्रत्यावर्ती धारा (AC) उत्पन्न करता है।"
+    },
+    "whyWrong": {
+      "en": "• Transformers change voltage levels, they don't generate current. Choke coils limit current in AC circuits.",
+      "hi": "• ट्रांसफॉर्मर वोल्टेज स्तर बदलते हैं, वे धारा उत्पन्न नहीं करते हैं। चोक कुंडली AC सर्किट में धारा को सीमित करती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dynamo generates current; Transformer only steps up/down voltage.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डायनमो धारा उत्पन्न करता है; ट्रांसफॉर्मर केवल वोल्टेज को बढ़ाता/घटाता है।"
+    },
+    "didYouKnow": {
+      "en": "Nikola Tesla was the primary proponent of AC current, which won the 'War of Currents' against Edison's DC system due to efficiency in long-distance transmission.",
+      "hi": "निकोला टेस्ला AC धारा के प्राथमिक प्रस्तावक थे, जिसने लंबी दूरी के संचरण में दक्षता के कारण एडिसन की DC प्रणाली के खिलाफ 'धाराओं का युद्ध' जीता था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p17_8_14",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In an electric motor-",
+      "hi": "विद्युत मोटर में-"
+    },
+    "options": {
+      "en": [
+        "Heat is converted into electrical energy.",
+        "Electrical energy is converted into heat.",
+        "Electrical energy is converted into mechanical energy.",
+        "Mechanical energy is converted into electrical energy.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऊष्मा को विद्युत ऊर्जा में बदला जाता है।",
+        "विद्युत ऊर्जा को ऊष्मा में बदला जाता है।",
+        "विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदला जाता है।",
+        "यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदला जाता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An electric motor uses the magnetic effect of current to convert electrical energy into mechanical rotation.",
+      "hi": "• <b>अवधारणा:</b> एक विद्युत मोटर विद्युत ऊर्जा को यांत्रिक घूर्णन में बदलने के लिए धारा के चुंबकीय प्रभाव का उपयोग करती है।"
+    },
+    "whyWrong": {
+      "en": "• Option (d) describes a generator. Options (a) and (b) are incorrect as they don't define the primary function of a motor.",
+      "hi": "• विकल्प (d) एक जनरेटर का वर्णन करता है। विकल्प (a) और (b) गलत हैं क्योंकि वे मोटर के प्राथमिक कार्य को परिभाषित नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Motor (Electrical → Mechanical) vs Generator (Mechanical → Electrical). • <b>🎯 Next Exam Twist:</b> Fleming's Left-Hand Rule is for Motors; Right-Hand Rule is for Generators.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मोटर (विद्युत → यांत्रिक) बनाम जनरेटर (यांत्रिक → विद्युत)। • <b>🎯 अगला संभावित सवाल:</b> फ्लेमिंग का बाएं हाथ का नियम मोटर के लिए है; दाएं हाथ का नियम जनरेटर के लिए है।"
+    },
+    "didYouKnow": {
+      "en": "Electric motors are governed by Fleming's Left-Hand Rule, which relates the direction of force, magnetic field, and current.",
+      "hi": "विद्युत मोटर फ्लेमिंग के बाएं हाथ के नियम द्वारा शासित होती है, जो बल, चुंबकीय क्षेत्र और धारा की दिशा से संबंधित है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p18_1_15",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "A photoelectric cell is a device that -",
+      "hi": "फोटोइलेक्ट्रिक सेल एक ऐसा उपकरण है‚ जो कि -"
+    },
+    "options": {
+      "en": [
+        "Stores light energy",
+        "Converts light energy into electrical energy",
+        "Converts electrical energy into light energy",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रकाश ऊर्जा का भंडारण करता है",
+        "प्रकाश ऊर्जा को विद्युत ऊर्जा में बदलता है",
+        "विद्युत ऊर्जा को प्रकाश ऊर्जा में बदलता है",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A photoelectric cell operates on the principle of the Photoelectric Effect, where incident photons strike a metal surface (emitter) to eject electrons, creating an electric current.<br>• It is also known as an 'Electric Eye' or 'Phototube'.",
+      "hi": "• <b>अवधारणा:</b> फोटोइलेक्ट्रिक सेल प्रकाश विद्युत प्रभाव के सिद्धांत पर कार्य करता है, जहाँ आपतित फोटॉन धातु की सतह (उत्सर्जक) से टकराकर इलेक्ट्रॉनों को उत्सर्जित करते हैं, जिससे विद्युत धारा उत्पन्न होती है।<br>• इसे 'इलेक्ट्रिक आई' या 'फोटो ट्यूब' भी कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: It does not store energy; it acts as a transducer.<br>• (c) Incorrect: This describes an LED or a light bulb, not a photoelectric cell.",
+      "hi": "• (a) गलत: यह ऊर्जा का भंडारण नहीं करता है; यह एक ट्रांसड्यूसर के रूप में कार्य करता है।<br>• (c) गलत: यह एलईडी या बल्ब का कार्य है, फोटोइलेक्ट्रिक सेल का नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Photoelectric Cell (Light → Electricity) vs. LED (Electricity → Light).<br>• <b>🎯 Next Exam Twist:</b> Which metal is most commonly used in photoelectric cells due to its low work function? (Answer: Cesium).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> फोटोइलेक्ट्रिक सेल (प्रकाश → विद्युत) बनाम एलईडी (विद्युत → प्रकाश)।<br>• <b>🎯 अगला संभावित सवाल:</b> अपनी कम कार्य-फलन (work function) के कारण फोटोइलेक्ट्रिक सेल में किस धातु का सबसे अधिक उपयोग किया जाता है? (उत्तर: सीज़ियम)।"
+    },
+    "didYouKnow": {
+      "en": "Albert Einstein received the 1921 Nobel Prize in Physics specifically for his explanation of the Photoelectric Effect, not for the Theory of Relativity.",
+      "hi": "अल्बर्ट आइंस्टीन को 1921 का भौतिकी का नोबेल पुरस्कार विशेष रूप से प्रकाश विद्युत प्रभाव की व्याख्या के लिए मिला था, न कि सापेक्षता के सिद्धांत के लिए।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p18_2_16",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "A solar cell is a device that converts light energy into electrical energy. We get maximum energy production at noon when the sun is directly overhead, because -",
+      "hi": "सौर सेल एक उपकरण है‚ जो प्रकाश ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है। हमें ऊर्जा का उच्चतम उत्पादन दोपहर के समय प्राप्त होता है‚ जब सूर्य हमारे सिर के ठीक ऊपर होता है, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "When sun rays fall vertically, the density of light radiation is maximum.",
+        "Maximum heat is generated at noon.",
+        "The sun is closest to the Earth at noon.",
+        "None of the above"
+      ],
+      "hi": [
+        "जब सूर्य की किरणें लंबवत गिरती हैं‚ तो प्रकाश विकिरण का घनत्व अधिकतम होता है।",
+        "दोपहर में सबसे अधिक ऊष्मा उत्पन्न होती है।",
+        "दोपहर के समय सूर्य पृथ्वी के सबसे निकट होता है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Solar radiation intensity (irradiance) is highest when rays strike the surface at a 90° angle (perpendicular/vertical).<br>• At noon, the path length of sunlight through the atmosphere is shortest, minimizing scattering and absorption.",
+      "hi": "• <b>अवधारणा:</b> सौर विकिरण की तीव्रता (irradiance) तब सबसे अधिक होती है जब किरणें सतह पर 90° के कोण (लंबवत) पर पड़ती हैं।<br>• दोपहर में, वायुमंडल के माध्यम से सूर्य के प्रकाश की पथ लंबाई सबसे कम होती है, जिससे प्रकीर्णन और अवशोषण न्यूनतम हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Incorrect: Heat generation is a consequence of radiation, not the primary reason for solar cell efficiency.<br>• (c) Incorrect: The distance between Earth and Sun changes minimally throughout the day; this is not the cause of noon-time peak.",
+      "hi": "• (b) गलत: ऊष्मा का उत्पन्न होना विकिरण का परिणाम है, सौर सेल की दक्षता का प्राथमिक कारण नहीं।<br>• (c) गलत: पृथ्वी और सूर्य के बीच की दूरी दिन भर में बहुत कम बदलती है; यह दोपहर के समय उत्पादन के चरम का कारण नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Solar cell efficiency depends on the 'Angle of Incidence' (closer to 90° is better).<br>• <b>🎯 Next Exam Twist:</b> What is the primary material used in commercial solar cells? (Answer: Silicon/Polycrystalline Silicon).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सौर सेल की दक्षता 'आपतन कोण' (90° के करीब बेहतर) पर निर्भर करती है।<br>• <b>🎯 अगला संभावित सवाल:</b> व्यावसायिक सौर सेल में उपयोग की जाने वाली प्राथमिक सामग्री क्या है? (उत्तर: सिलिकॉन/पॉलीक्रिस्टलाइन सिलिकॉन)।"
+    },
+    "didYouKnow": {
+      "en": "The maximum theoretical efficiency of a single-junction silicon solar cell is known as the Shockley-Queisser limit, which is about 33.7%.",
+      "hi": "एकल-जंक्शन सिलिकॉन सौर सेल की अधिकतम सैद्धांतिक दक्षता को शॉकली-क्वेसर सीमा कहा जाता है, जो लगभग 33.7% है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p18_3_17",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which direction does a magnetic needle point?",
+      "hi": "चुंबकीय सुई किस तरफ संकेत करती है?"
+    },
+    "options": {
+      "en": [
+        "East",
+        "West",
+        "North",
+        "Sky"
+      ],
+      "hi": [
+        "पूर्व",
+        "पश्चिम",
+        "उत्तर",
+        "आकाश"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A magnetic needle is a small magnet that aligns itself with the Earth's magnetic field.<br>• The North pole of the needle is attracted to the Earth's magnetic North pole (which is geographically near the North Pole).",
+      "hi": "• <b>अवधारणा:</b> चुंबकीय सुई एक छोटा चुंबक है जो पृथ्वी के चुंबकीय क्षेत्र के साथ संरेखित (align) हो जाता है।<br>• सुई का उत्तरी ध्रुव पृथ्वी के चुंबकीय उत्तरी ध्रुव की ओर आकर्षित होता है (जो भौगोलिक रूप से उत्तरी ध्रुव के निकट है)।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (d) Incorrect: These directions do not align with the Earth's magnetic field lines.",
+      "hi": "• (a), (b), (d) गलत: ये दिशाएँ पृथ्वी की चुंबकीय क्षेत्र रेखाओं के साथ संरेखित नहीं होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> The Earth's 'Magnetic North' is actually a magnetic South pole, which is why the North pole of a compass needle is attracted to it.<br>• <b>🎯 Next Exam Twist:</b> What is the angle between geographic north and magnetic north called? (Answer: Magnetic Declination).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पृथ्वी का 'चुंबकीय उत्तर' वास्तव में एक चुंबकीय दक्षिणी ध्रुव है, इसीलिए कंपास सुई का उत्तरी ध्रुव इसकी ओर आकर्षित होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> भौगोलिक उत्तर और चुंबकीय उत्तर के बीच के कोण को क्या कहा जाता है? (उत्तर: चुंबकीय दिक्पात/Magnetic Declination)।"
+    },
+    "didYouKnow": {
+      "en": "The Earth's magnetic field is generated by the movement of molten iron and nickel in the outer core, known as the 'Geodynamo'.",
+      "hi": "पृथ्वी का चुंबकीय क्षेत्र बाहरी कोर में पिघले हुए लोहे और निकल की गति से उत्पन्न होता है, जिसे 'जियोडायनेमो' कहा जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p18_4_18",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The principle of paramagnetism is demonstrated by which of the following?",
+      "hi": "चुंबकत्व का अनुचुंबकीय सिद्धांत निम्न में से किसके द्वारा प्रदर्शित होता है?"
+    },
+    "options": {
+      "en": [
+        "Nickel",
+        "Mercury",
+        "Iron",
+        "Platinum",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "निकेल",
+        "पारा",
+        "लोहा",
+        "प्लेटिनम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Paramagnetic materials are weakly attracted by an external magnetic field.<br>• Platinum is a classic example of a paramagnetic substance.",
+      "hi": "• <b>अवधारणा:</b> अनुचुंबकीय (Paramagnetic) पदार्थ बाहरी चुंबकीय क्षेत्र द्वारा हल्के से आकर्षित होते हैं।<br>• प्लेटिनम अनुचुंबकीय पदार्थ का एक उत्कृष्ट उदाहरण है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Nickel: Ferromagnetic.<br>• (b) Mercury: Diamagnetic.<br>• (c) Iron: Ferromagnetic.",
+      "hi": "• (a) निकेल: लौह-चुंबकीय (Ferromagnetic)।<br>• (b) पारा: प्रतिचुंबकीय (Diamagnetic)।<br>• (c) लोहा: लौह-चुंबकीय (Ferromagnetic)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diamagnetic (Repelled) vs. Paramagnetic (Weakly attracted) vs. Ferromagnetic (Strongly attracted).<br>• <b>🎯 Next Exam Twist:</b> Which temperature marks the transition from ferromagnetic to paramagnetic? (Answer: Curie Temperature).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रतिचुंबकीय (प्रतिकर्षित) बनाम अनुचुंबकीय (हल्के से आकर्षित) बनाम लौह-चुंबकीय (मजबूती से आकर्षित)।<br>• <b>🎯 अगला संभावित सवाल:</b> कौन सा तापमान लौह-चुंबकीय से अनुचुंबकीय में संक्रमण को चिह्नित करता है? (उत्तर: क्यूरी तापमान)।"
+    },
+    "didYouKnow": {
+      "en": "Oxygen is also paramagnetic in its liquid state, which is why it can be attracted to a strong magnet.",
+      "hi": "ऑक्सीजन भी अपनी तरल अवस्था में अनुचुंबकीय होती है, यही कारण है कि यह एक मजबूत चुंबक की ओर आकर्षित हो सकती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p18_5_19",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Bulbs used in street lighting are connected in -",
+      "hi": "सड़क प्रकाश में उपयोग आने वाले बल्बों को जोड़ा जाता है-"
+    },
+    "options": {
+      "en": [
+        "Both series and parallel",
+        "Parallel",
+        "Series",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दोनों श्रेणी तथा समानांतर क्रम में",
+        "समानांतर क्रम में",
+        "श्रेणी क्रम में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In a parallel circuit, the voltage across each bulb remains the same, ensuring consistent brightness.<br>• If one bulb fails, the others remain lit.",
+      "hi": "• <b>अवधारणा:</b> समानांतर परिपथ में, प्रत्येक बल्ब पर वोल्टेज समान रहता है, जिससे चमक बनी रहती है।<br>• यदि एक बल्ब खराब हो जाता है, तो अन्य बल्ब जलते रहते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (c) Series: In series, if one bulb fails, the entire circuit breaks. Also, voltage is divided, reducing brightness.",
+      "hi": "• (c) श्रेणी क्रम: श्रेणी क्रम में, यदि एक बल्ब खराब हो जाता है, तो पूरा परिपथ टूट जाता है। इसके अलावा, वोल्टेज विभाजित हो जाता है, जिससे चमक कम हो जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Household and street lighting are always Parallel. Decorative series lights (like Diwali lights) are the exception.<br>• <b>🎯 Next Exam Twist:</b> Why are household appliances connected in parallel? (Answer: To ensure independent operation and constant voltage).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> घरेलू और सड़क की रोशनी हमेशा समानांतर होती है। सजावटी श्रेणी वाली लाइटें (जैसे दिवाली की लाइटें) इसका अपवाद हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> घरेलू उपकरणों को समानांतर में क्यों जोड़ा जाता है? (उत्तर: स्वतंत्र संचालन और निरंतर वोल्टेज सुनिश्चित करने के लिए)।"
+    },
+    "didYouKnow": {
+      "en": "The concept of parallel circuits is fundamental to modern electrical grids, allowing individual control of devices without affecting the whole system.",
+      "hi": "समानांतर परिपथ की अवधारणा आधुनिक विद्युत ग्रिड के लिए मौलिक है, जो पूरे सिस्टम को प्रभावित किए बिना उपकरणों के व्यक्तिगत नियंत्रण की अनुमति देती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p18_6_20",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The device used to protect equipment from electrical shock is:",
+      "hi": "उपकरणों को विद्युत आघात से बचाने वाली युक्ति है:"
+    },
+    "options": {
+      "en": [
+        "Fuse",
+        "Generator",
+        "Motor",
+        "Current regulator"
+      ],
+      "hi": [
+        "फ्यूज",
+        "जनित्र",
+        "मोटर",
+        "धारा नियंत्रक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A fuse is a safety device containing a low-melting-point wire that melts when current exceeds a safe limit, breaking the circuit.<br>• It protects against short circuits and overloads.",
+      "hi": "• <b>अवधारणा:</b> फ्यूज एक सुरक्षा उपकरण है जिसमें कम गलनांक वाला तार होता है जो धारा के सुरक्षित सीमा से अधिक होने पर पिघल जाता है और परिपथ को तोड़ देता है।<br>• यह शॉर्ट सर्किट और ओवरलोड से सुरक्षा करता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Generator: Converts mechanical energy to electrical.<br>• (c) Motor: Converts electrical energy to mechanical.<br>• (d) Current Regulator: Controls the flow of current but is not primarily a safety fuse.",
+      "hi": "• (b) जनित्र: यांत्रिक ऊर्जा को विद्युत में बदलता है।<br>• (c) मोटर: विद्युत ऊर्जा को यांत्रिक में बदलता है।<br>• (d) धारा नियंत्रक: धारा के प्रवाह को नियंत्रित करता है लेकिन यह मुख्य रूप से सुरक्षा फ्यूज नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fuse is connected in 'Series' to the live wire.<br>• <b>🎯 Next Exam Twist:</b> What is the modern alternative to a fuse? (Answer: MCB - Miniature Circuit Breaker).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> फ्यूज को लाइव वायर के साथ 'श्रेणी' में जोड़ा जाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> फ्यूज का आधुनिक विकल्प क्या है? (उत्तर: एमसीबी - मिनिएचर सर्किट ब्रेकर)।"
+    },
+    "didYouKnow": {
+      "en": "The first electric fuse was patented by Thomas Edison in 1890 as part of his electrical distribution system.",
+      "hi": "पहला इलेक्ट्रिक फ्यूज थॉमस एडिसन द्वारा 1890 में उनकी विद्युत वितरण प्रणाली के हिस्से के रूप में पेटेंट कराया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p18_7_21",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "What material is the wire used for a safety fuse typically made of?",
+      "hi": "आमतौर पर सुरक्षा फ्यूज लगाने के लिए प्रयोग होने वाला तार किस पदार्थ का बना होता है?"
+    },
+    "options": {
+      "en": [
+        "Tin",
+        "Lead",
+        "Nickel",
+        "An alloy of tin and lead"
+      ],
+      "hi": [
+        "टिन",
+        "सीसा",
+        "निकेल",
+        "टिन और सीसे की एक मिश्रधातु"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A fuse wire must have a low melting point and high resistance.<br>• An alloy of Tin and Lead (Solder) provides these properties perfectly.",
+      "hi": "• <b>अवधारणा:</b> फ्यूज तार का गलनांक कम और प्रतिरोध उच्च होना चाहिए।<br>• टिन और सीसे की मिश्रधातु (सोल्डर) इन गुणों को पूरी तरह से प्रदान करती है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (c) Incorrect: Pure metals like Tin, Lead, or Nickel alone do not provide the ideal combination of low melting point and appropriate resistance required for a fuse.",
+      "hi": "• (a), (b), (c) गलत: केवल टिन, सीसा या निकेल जैसी शुद्ध धातुएं फ्यूज के लिए आवश्यक कम गलनांक और उचित प्रतिरोध का आदर्श संयोजन प्रदान नहीं करती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fuse wire = Low melting point, High resistance. (Opposite of heating element wire like Nichrome which has high melting point).<br>• <b>🎯 Next Exam Twist:</b> Why is the fuse wire thin? (Answer: To ensure high resistance and quick melting).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> फ्यूज तार = कम गलनांक, उच्च प्रतिरोध। (नाइक्रोम जैसे हीटिंग एलिमेंट तार के विपरीत, जिसका गलनांक उच्च होता है)।<br>• <b>🎯 अगला संभावित सवाल:</b> फ्यूज तार पतला क्यों होता है? (उत्तर: उच्च प्रतिरोध और तेजी से पिघलना सुनिश्चित करने के लिए)।"
+    },
+    "didYouKnow": {
+      "en": "The ratio of Tin to Lead in fuse wire is typically 63:37, which is the eutectic composition, meaning it melts at the lowest possible temperature for that alloy.",
+      "hi": "फ्यूज तार में टिन और सीसे का अनुपात आमतौर पर 63:37 होता है, जो यूटेक्टिक संरचना है, जिसका अर्थ है कि यह उस मिश्रधातु के लिए सबसे कम संभव तापमान पर पिघलता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p19_1_22",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "An electric fuse works on which effect?",
+      "hi": "एक विद्युत फ्यूज किस प्रभाव पर कार्य करता है?"
+    },
+    "options": {
+      "en": [
+        "Chemical effect of electric current",
+        "Magnetic effect of electric current",
+        "Heating effect of electric current",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विद्युत धारा का रासायनिक प्रभाव",
+        "विद्युत धारा का चुंबकीय प्रभाव",
+        "विद्युत धारा का तापीय प्रभाव",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An electric fuse is a safety device based on the Joule heating effect (H = I²Rt).<br>• When current exceeds a specific limit, the heat generated melts the fuse wire, breaking the circuit.",
+      "hi": "• <b>अवधारणा:</b> विद्युत फ्यूज जूल के तापीय प्रभाव (H = I²Rt) पर आधारित एक सुरक्षा उपकरण है।<br>• जब धारा एक निश्चित सीमा से अधिक हो जाती है, तो उत्पन्न ऊष्मा फ्यूज तार को पिघला देती है, जिससे परिपथ टूट जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Chemical effect is used in electroplating/electrolysis.<br>• (b) Magnetic effect is the principle behind electromagnets and motors.",
+      "hi": "• (a) रासायनिक प्रभाव का उपयोग इलेक्ट्रोप्लेटिंग/विद्युत अपघटन में किया जाता है।<br>• (b) चुंबकीय प्रभाव विद्युत चुंबक और मोटरों के पीछे का सिद्धांत है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fuse (Heating Effect) vs. Electromagnet (Magnetic Effect).<br>• <b>⚠️ Exam Trap:</b> Fuses are always connected in series with the live wire.<br>• <b>🎯 Next Exam Twist:</b> What material is used in a fuse? (Answer: Alloy of Lead and Tin due to low melting point).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> फ्यूज (तापीय प्रभाव) बनाम विद्युत चुंबक (चुंबकीय प्रभाव)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> फ्यूज हमेशा लाइव तार के साथ श्रेणीक्रम (series) में जुड़े होते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> फ्यूज में किस सामग्री का उपयोग किया जाता है? (उत्तर: सीसा और टिन की मिश्र धातु, कम गलनांक के कारण)।"
+    },
+    "didYouKnow": {
+      "en": "The fuse wire must have a low melting point and high resistance to ensure it melts before the appliance is damaged.",
+      "hi": "फ्यूज तार का गलनांक कम और प्रतिरोध उच्च होना चाहिए ताकि यह सुनिश्चित हो सके कि उपकरण के क्षतिग्रस्त होने से पहले यह पिघल जाए।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p19_2_23",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "A change in potential occurs due to a change in temperature of a conductor. This phenomenon is called-",
+      "hi": "एक संवाहक के तापक्रम परिवर्तन के कारण इसमें विभव परिवर्तन होता है। इस घटना को कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Thomson effect",
+        "Joule effect",
+        "Seebeck effect",
+        "Peltier effect",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "थॉमसन प्रभाव",
+        "जूल प्रभाव",
+        "सीबेक प्रभाव",
+        "पेल्टीयर प्रभाव",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Thomson effect describes the evolution or absorption of heat in a single conductor when an electric current flows through a temperature gradient.<br>• It is the reversible heating/cooling of a conductor.",
+      "hi": "• <b>अवधारणा:</b> थॉमसन प्रभाव एक एकल संवाहक में ऊष्मा के विकास या अवशोषण का वर्णन करता है जब विद्युत धारा एक तापमान प्रवणता (temperature gradient) से होकर बहती है।<br>• यह एक संवाहक का प्रतिवर्ती तापन/शीतलन है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Joule effect is heat production due to resistance (I²Rt).<br>• (c) Seebeck effect is the conversion of temperature difference directly into electricity in a thermocouple.<br>• (d) Peltier effect is the reverse of Seebeck effect (heat absorption/release at junctions).",
+      "hi": "• (b) जूल प्रभाव प्रतिरोध के कारण ऊष्मा उत्पादन (I²Rt) है।<br>• (c) सीबेक प्रभाव एक थर्मोकपल में तापमान अंतर को सीधे बिजली में बदलना है।<br>• (d) पेल्टीयर प्रभाव सीबेक प्रभाव का उल्टा है (जंक्शनों पर ऊष्मा का अवशोषण/विमोचन)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Seebeck (Temp diff → Voltage) vs. Peltier (Voltage → Temp diff).<br>• <b>🎯 Next Exam Twist:</b> Which effect is used in thermocouples for temperature measurement? (Answer: Seebeck effect).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सीबेक (तापमान अंतर → वोल्टेज) बनाम पेल्टीयर (वोल्टेज → तापमान अंतर)।<br>• <b>🎯 अगला संभावित सवाल:</b> तापमान माप के लिए थर्मोकपल में किस प्रभाव का उपयोग किया जाता है? (उत्तर: सीबेक प्रभाव)।"
+    },
+    "didYouKnow": {
+      "en": "The Thomson effect is the only one of the three thermoelectric effects (Seebeck, Peltier, Thomson) that occurs in a single material.",
+      "hi": "थॉमसन प्रभाव तीन थर्मोइलेक्ट्रिक प्रभावों (सीबेक, पेल्टीयर, थॉमसन) में से एकमात्र है जो एक ही सामग्री में होता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p19_3_24",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Fan speed depends on what?",
+      "hi": "पंखे की रफ्तार किस पर निर्भर रहती है?"
+    },
+    "options": {
+      "en": [
+        "Voltage",
+        "Metal",
+        "Aluminium in fan",
+        "Iron in fan"
+      ],
+      "hi": [
+        "वोल्टेज",
+        "धातु",
+        "पंखे में एल्युमीनियम",
+        "पंखे में लोहा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The speed of an induction motor (used in fans) is directly proportional to the voltage supplied.<br>• Controlling voltage is the most common method to regulate fan speed.",
+      "hi": "• <b>अवधारणा:</b> इंडक्शन मोटर (पंखों में प्रयुक्त) की गति आपूर्ति किए गए वोल्टेज के सीधे आनुपातिक होती है।<br>• वोल्टेज को नियंत्रित करना पंखे की गति को विनियमित करने का सबसे सामान्य तरीका है।"
+    },
+    "whyWrong": {
+      "en": "• (b, c, d) The material of the fan (Aluminium/Iron) affects weight and efficiency but is not the variable used to control speed during operation.",
+      "hi": "• (b, c, d) पंखे की सामग्री (एल्युमीनियम/लोहा) वजन और दक्षता को प्रभावित करती है, लेकिन यह वह चर नहीं है जिसका उपयोग संचालन के दौरान गति को नियंत्रित करने के लिए किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Voltage control is for speed; Frequency control (VFD) is for torque/speed in industrial motors.<br>• <b>⚠️ Exam Trap:</b> Don't confuse fan material with speed control mechanisms.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वोल्टेज नियंत्रण गति के लिए है; आवृत्ति नियंत्रण (VFD) औद्योगिक मोटरों में टॉर्क/गति के लिए है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> पंखे की सामग्री को गति नियंत्रण तंत्र के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Modern fan regulators use electronic triac-based circuits which are more energy-efficient than old resistive regulators.",
+      "hi": "आधुनिक पंखा नियामक इलेक्ट्रॉनिक ट्रायक-आधारित सर्किट का उपयोग करते हैं जो पुराने प्रतिरोधक नियामकों की तुलना में अधिक ऊर्जा-कुशल होते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p19_4_25",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "7.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The material generally used to make the core of an electromagnet is-",
+      "hi": "विद्युत चुंबक का कोर बनाने के लिए सामान्यत: उपयोग की जाने वाली सामग्री है-"
+    },
+    "options": {
+      "en": [
+        "Soft iron",
+        "Stainless steel",
+        "Aluminium",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नरम लोहा",
+        "स्टेनलेस स्टील",
+        "एल्युमीनियम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Soft iron is a 'soft' magnetic material with high magnetic permeability and low retentivity.<br>• It magnetizes and demagnetizes quickly, making it ideal for electromagnets.",
+      "hi": "• <b>अवधारणा:</b> नरम लोहा उच्च चुंबकीय पारगम्यता (permeability) और कम प्रतिधारण (retentivity) वाला एक 'नरम' चुंबकीय पदार्थ है।<br>• यह जल्दी से चुंबकित और विचुंबकित हो जाता है, जो इसे विद्युत चुंबक के लिए आदर्श बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Stainless steel is a hard magnetic material (high retentivity), used for permanent magnets.<br>• (c) Aluminium is non-magnetic.",
+      "hi": "• (b) स्टेनलेस स्टील एक कठोर चुंबकीय सामग्री (उच्च प्रतिधारण) है, जिसका उपयोग स्थायी चुंबक के लिए किया जाता है।<br>• (c) एल्युमीनियम गैर-चुंबकीय है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Electromagnet (Soft Iron) vs. Permanent Magnet (Steel/Alnico).<br>• <b>🎯 Next Exam Twist:</b> Why is soft iron used? (Answer: High permeability and low hysteresis loss).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विद्युत चुंबक (नरम लोहा) बनाम स्थायी चुंबक (स्टील/एल्निको)।<br>• <b>🎯 अगला संभावित सवाल:</b> नरम लोहे का उपयोग क्यों किया जाता है? (उत्तर: उच्च पारगम्यता और कम हिस्टैरिसीस हानि)।"
+    },
+    "didYouKnow": {
+      "en": "Soft iron is used in transformers and electric motors to reduce energy loss due to hysteresis.",
+      "hi": "हिस्टैरिसीस के कारण ऊर्जा हानि को कम करने के लिए ट्रांसफार्मर और इलेक्ट्रिक मोटरों में नरम लोहे का उपयोग किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p19_5_26",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "High voltage grids are used for electricity transmission because-",
+      "hi": "विद्युत संचरण (Transmit Electricity) के लिए उच्च वोल्ट ग्रिड का उपयोग किया जाता है, कारण-"
+    },
+    "options": {
+      "en": [
+        "Current is high",
+        "Power loss is high",
+        "Resistance is low",
+        "Heat loss is low",
+        "None of the above"
+      ],
+      "hi": [
+        "करेंट अधिक है",
+        "शक्ति की हानि अधिक है",
+        "प्रतिरोध कम है",
+        "ऊष्मा की हानि कम है",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Power loss in transmission lines is given by P = I²R.<br>• By increasing voltage (V), current (I) decreases for the same power (P=VI), significantly reducing I²R heat loss.",
+      "hi": "• <b>अवधारणा:</b> ट्रांसमिशन लाइनों में शक्ति हानि P = I²R द्वारा दी जाती है।<br>• वोल्टेज (V) बढ़ाकर, समान शक्ति (P=VI) के लिए धारा (I) कम हो जाती है, जिससे I²R ऊष्मा हानि काफी कम हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) High voltage actually results in lower current.<br>• (b) The goal is to minimize power loss, not increase it.",
+      "hi": "• (a) उच्च वोल्टेज वास्तव में कम धारा का परिणाम देता है।<br>• (b) लक्ष्य शक्ति हानि को कम करना है, न कि बढ़ाना।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> High Voltage = Low Current = Low Heat Loss.<br>• <b>🎯 Next Exam Twist:</b> Which device is used to step up voltage for transmission? (Answer: Step-up Transformer).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उच्च वोल्टेज = कम धारा = कम ऊष्मा हानि।<br>• <b>🎯 अगला संभावित सवाल:</b> ट्रांसमिशन के लिए वोल्टेज बढ़ाने के लिए किस उपकरण का उपयोग किया जाता है? (उत्तर: स्टेप-अप ट्रांसफार्मर)।"
+    },
+    "didYouKnow": {
+      "en": "Ohm's law (V=IR) and Joule's law (H=I²Rt) are the fundamental principles behind efficient power grid management.",
+      "hi": "ओम का नियम (V=IR) और जूल का नियम (H=I²Rt) कुशल पावर ग्रिड प्रबंधन के पीछे के मूलभूत सिद्धांत हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p19_6_27",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The number of neutral points around a bar magnet placed in the Earth's magnetic field with its North pole pointing towards the geographic North is-",
+      "hi": "पृथ्वी के चुंबकीय क्षेत्र में रखे गए दंड (बार) चुंबक, जिसका उत्तरी ध्रुव भौगोलिक उत्तर दिशा की ओर स्थित है, के चारों उदासीन बिंदुओं की संख्या होती है-"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "6",
+        "5",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2",
+        "4",
+        "6",
+        "5",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Neutral points are locations where the magnetic field of the magnet cancels the Earth's horizontal magnetic field.<br>• For a bar magnet with North pole facing geographic North, there are 2 neutral points (on the equatorial line).",
+      "hi": "• <b>अवधारणा:</b> उदासीन बिंदु वे स्थान हैं जहाँ चुंबक का चुंबकीय क्षेत्र पृथ्वी के क्षैतिज चुंबकीय क्षेत्र को रद्द कर देता है।<br>• भौगोलिक उत्तर की ओर उत्तरी ध्रुव वाले बार चुंबक के लिए, 2 उदासीन बिंदु (भूमध्यरेखीय रेखा पर) होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (b, c, d) These are incorrect counts for this specific orientation of the magnet.",
+      "hi": "• (b, c, d) चुंबक के इस विशिष्ट अभिविन्यास के लिए ये गलत गणनाएँ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> If North pole faces South, neutral points are on the axial line (still 2).<br>• <b>🎯 Next Exam Twist:</b> What happens at a neutral point? (Answer: Net magnetic field is zero).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> यदि उत्तरी ध्रुव दक्षिण की ओर है, तो उदासीन बिंदु अक्षीय रेखा पर होते हैं (फिर भी 2)।<br>• <b>🎯 अगला संभावित सवाल:</b> उदासीन बिंदु पर क्या होता है? (उत्तर: शुद्ध चुंबकीय क्षेत्र शून्य होता है)।"
+    },
+    "didYouKnow": {
+      "en": "Neutral points are essential in mapping magnetic fields and understanding the interaction between local magnets and the Earth's field.",
+      "hi": "चुंबकीय क्षेत्रों को मैप करने और स्थानीय चुंबकों और पृथ्वी के क्षेत्र के बीच बातचीत को समझने के लिए उदासीन बिंदु आवश्यक हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p19_7_28",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which metal is used as a filament in light bulbs?",
+      "hi": "निम्न में से कौन-सी धातु रोशनी के बल्बों में फिलामेंट के रूप में प्रयोग होती है?"
+    },
+    "options": {
+      "en": [
+        "Iron",
+        "Molybdenum",
+        "Silver",
+        "Tungsten"
+      ],
+      "hi": [
+        "लौह",
+        "मॉलिब्डेनम",
+        "चांदी",
+        "टंगस्टन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Tungsten has an extremely high melting point (~3422°C), allowing it to glow without melting.<br>• It also has high resistivity, producing heat and light when current passes through.",
+      "hi": "• <b>अवधारणा:</b> टंगस्टन का गलनांक अत्यधिक उच्च (~3422°C) होता है, जिससे यह पिघले बिना चमक सकता है।<br>• इसमें उच्च प्रतिरोधकता भी होती है, जो धारा गुजरने पर ऊष्मा और प्रकाश उत्पन्न करती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Iron melts at ~1538°C, too low for a bulb filament.<br>• (c) Silver has very low resistivity, making it a poor choice for heating elements.",
+      "hi": "• (a) लोहा ~1538°C पर पिघलता है, जो बल्ब फिलामेंट के लिए बहुत कम है।<br>• (c) चांदी में प्रतिरोधकता बहुत कम होती है, जो इसे हीटिंग तत्वों के लिए खराब विकल्प बनाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Tungsten (Filament) vs. Nichrome (Heating element in toasters/heaters).<br>• <b>🎯 Next Exam Twist:</b> Why is the bulb filled with Argon/Nitrogen? (Answer: To prevent oxidation of the tungsten filament).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टंगस्टन (फिलामेंट) बनाम नाइक्रोम (टोस्टर/हीटर में हीटिंग तत्व)।<br>• <b>🎯 अगला संभावित सवाल:</b> बल्ब को आर्गन/नाइट्रोजन से क्यों भरा जाता है? (उत्तर: टंगस्टन फिलामेंट के ऑक्सीकरण को रोकने के लिए)।"
+    },
+    "didYouKnow": {
+      "en": "Tungsten has the highest melting point of all pure metals, which is why it is the standard for incandescent bulbs.",
+      "hi": "टंगस्टन का गलनांक सभी शुद्ध धातुओं में सबसे अधिक होता है, यही कारण है कि यह तापदीप्त बल्बों (incandescent bulbs) के लिए मानक है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p20_1_29",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Electricity consumption bill is based on the measurement of?",
+      "hi": "बिजली की खपत का बिल किसके मापन पर आधारित होता है?"
+    },
+    "options": {
+      "en": [
+        "Watt",
+        "Voltage",
+        "Iron",
+        "Ampere"
+      ],
+      "hi": [
+        "वॉट",
+        "वोल्टेज",
+        "लोहा",
+        "एंपियर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electrical energy consumption is measured in kilowatt-hours (kWh). 1 kWh = 1 unit of electricity. Watt is the unit of power, but billing is based on total energy consumed (Power × Time).",
+      "hi": "• <b>अवधारणा:</b> विद्युत ऊर्जा की खपत किलोवाट-घंटा (kWh) में मापी जाती है। 1 kWh = 1 यूनिट बिजली। वॉट शक्ति की इकाई है, लेकिन बिल कुल खपत की गई ऊर्जा (शक्ति × समय) पर आधारित होता है।"
+    },
+    "whyWrong": {
+      "en": "• Voltage is the potential difference, not energy. Iron is a material. Ampere is the unit of current, not energy.",
+      "hi": "• वोल्टेज विभवांतर है, ऊर्जा नहीं। लोहा एक पदार्थ है। एंपियर विद्युत धारा की इकाई है, ऊर्जा की नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Power (Watt) vs Energy (kWh). • <b>🎯 Next Exam Twist:</b> 1 kWh is equal to 3.6 × 10⁶ Joules.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शक्ति (वॉट) बनाम ऊर्जा (kWh)। • <b>🎯 अगला संभावित सवाल:</b> 1 kWh, 3.6 × 10⁶ जूल के बराबर होता है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Unit' in electricity bills refers to 1 kWh of energy, which is the amount of energy used by a 1000-watt appliance running for 1 hour.",
+      "hi": "बिजली बिल में 'यूनिट' शब्द 1 kWh ऊर्जा को संदर्भित करता है, जो 1000-वॉट के उपकरण द्वारा 1 घंटे में उपयोग की गई ऊर्जा है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p20_2_30",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC BAO",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC BAO",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which phenomenon occurs during lightning?",
+      "hi": "बिजली गिरने के दौरान कौन-सी घटना होती है?"
+    },
+    "options": {
+      "en": [
+        "Electric charging",
+        "Electric discharge",
+        "Accumulation of electric charge",
+        "None of the above"
+      ],
+      "hi": [
+        "इलेक्ट्रिक चार्जिंग",
+        "बिजली का निर्वहन",
+        "विद्युत आवेश का संचय",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lightning is a massive electrostatic discharge between two electrically charged regions in the atmosphere. It involves the rapid flow of electrons to neutralize charge imbalance.",
+      "hi": "• <b>अवधारणा:</b> बिजली गिरना वायुमंडल में दो विद्युत आवेशित क्षेत्रों के बीच एक विशाल इलेक्ट्रोस्टैटिक डिस्चार्ज है। इसमें आवेश असंतुलन को बेअसर करने के लिए इलेक्ट्रॉनों का तेजी से प्रवाह होता है।"
+    },
+    "whyWrong": {
+      "en": "• Charging and Accumulation are processes leading up to the discharge, but the event itself is the discharge.",
+      "hi": "• चार्जिंग और संचय निर्वहन की ओर ले जाने वाली प्रक्रियाएं हैं, लेकिन वास्तविक घटना निर्वहन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Don't confuse the buildup of charge with the discharge event itself. • <b>🎯 Next Exam Twist:</b> Lightning rods work on the principle of 'point discharge' to safely conduct charge to the ground.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> आवेश के संचय और निर्वहन की घटना के बीच भ्रमित न हों। • <b>🎯 अगला संभावित सवाल:</b> तड़ित चालक (Lightning rods) 'पॉइंट डिस्चार्ज' के सिद्धांत पर काम करते हैं ताकि आवेश को सुरक्षित रूप से जमीन तक पहुंचाया जा सके।"
+    },
+    "didYouKnow": {
+      "en": "Lightning can reach temperatures of about 30,000°C, which is five times hotter than the surface of the Sun.",
+      "hi": "बिजली लगभग 30,000°C के तापमान तक पहुंच सकती है, जो सूर्य की सतह से पांच गुना अधिक गर्म है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p20_3_31",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 3.0",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following represents a non-ohmic resistance?",
+      "hi": "निम्न में कौन-सा गैर-ओहमिक प्रतिरोध का प्रतिनिधित्व करता है?"
+    },
+    "options": {
+      "en": [
+        "Copper",
+        "Torch bulb",
+        "Nichrome",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "तांबा",
+        "टार्च बल्ब",
+        "नाइक्रोम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Non-ohmic conductors do not follow Ohm's Law (V=IR is not constant). Torch bulbs (filament resistance changes with temperature) are classic examples of non-ohmic devices.",
+      "hi": "• <b>अवधारणा:</b> गैर-ओहमिक चालक ओम के नियम का पालन नहीं करते हैं (V=IR स्थिर नहीं रहता)। टॉर्च बल्ब (तापमान के साथ फिलामेंट का प्रतिरोध बदलता है) गैर-ओहमिक उपकरणों के उत्कृष्ट उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "• Copper and Nichrome are ohmic conductors as they maintain a constant resistance over a wide range of voltages.",
+      "hi": "• तांबा और नाइक्रोम ओहमिक चालक हैं क्योंकि वे वोल्टेज की एक विस्तृत श्रृंखला पर स्थिर प्रतिरोध बनाए रखते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ohmic (Linear V-I graph) vs Non-Ohmic (Non-linear V-I graph). • <b>🎯 Next Exam Twist:</b> Semiconductors (Diodes/Transistors) are also non-ohmic.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ओहमिक (रैखिक V-I ग्राफ) बनाम गैर-ओहमिक (गैर-रैखिक V-I ग्राफ)। • <b>🎯 अगला संभावित सवाल:</b> अर्धचालक (डायोड/ट्रांजिस्टर) भी गैर-ओहमिक होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The resistance of a filament lamp increases as it heats up, which is why it does not obey Ohm's Law.",
+      "hi": "फिलामेंट लैंप का प्रतिरोध गर्म होने पर बढ़ जाता है, यही कारण है कि यह ओम के नियम का पालन नहीं करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p20_4_32",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 3.0",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The magnetic field lines around a straight current-carrying conductor are?",
+      "hi": "एक सीधे विद्युत धारावाही चालक के चारों ओर चुंबकीय क्षेत्र रेखाएं होती हैं-"
+    },
+    "options": {
+      "en": [
+        "Parallel lines",
+        "Many points",
+        "Concentric circles",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "समानांतर रेखाएं",
+        "अनेक बिंदु",
+        "संकेंद्रित वृत्त",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Oersted's experiment showed that a current-carrying wire produces a magnetic field. For a straight wire, these field lines form concentric circles centered on the wire.",
+      "hi": "• <b>अवधारणा:</b> ओर्स्टेड के प्रयोग ने दिखाया कि एक धारावाही तार चुंबकीय क्षेत्र उत्पन्न करता है। एक सीधे तार के लिए, ये क्षेत्र रेखाएं तार पर केंद्रित संकेंद्रित वृत्त बनाती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Parallel lines represent a uniform magnetic field (like inside a solenoid).",
+      "hi": "• समानांतर रेखाएं एक समान चुंबकीय क्षेत्र (जैसे सोलेनोइड के अंदर) का प्रतिनिधित्व करती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Straight wire = Concentric circles; Solenoid = Parallel lines. • <b>🎯 Next Exam Twist:</b> Direction is determined by the Right-Hand Thumb Rule.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सीधा तार = संकेंद्रित वृत्त; सोलेनोइड = समानांतर रेखाएं। • <b>🎯 अगला संभावित सवाल:</b> दिशा दाहिने हाथ के अंगूठे के नियम द्वारा निर्धारित की जाती है।"
+    },
+    "didYouKnow": {
+      "en": "If the current direction is reversed, the direction of the magnetic field lines also reverses.",
+      "hi": "यदि धारा की दिशा उलट दी जाती है, तो चुंबकीय क्षेत्र रेखाओं की दिशा भी उलट जाती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p20_5_1",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "71st BPSC (Pre)",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "71st BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following terms does not represent electrical power in an electrical circuit?",
+      "hi": "निम्नलिखित में से कौन-सा पद विद्युत परिपथ में विद्युत शक्ति को निरूपित नहीं करता है?"
+    },
+    "options": {
+      "en": [
+        "I²R",
+        "IR²",
+        "VI",
+        "V²/R"
+      ],
+      "hi": [
+        "I²R",
+        "IR²",
+        "VI",
+        "V²/R"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electrical Power (P) = V × I. Using Ohm's Law (V=IR): P = (IR) × I = I²R. Also, P = V × (V/R) = V²/R.",
+      "hi": "• <b>अवधारणा:</b> विद्युत शक्ति (P) = V × I. ओम के नियम (V=IR) का उपयोग करते हुए: P = (IR) × I = I²R. साथ ही, P = V × (V/R) = V²/R।"
+    },
+    "whyWrong": {
+      "en": "• IR² is not a valid formula for power. It is dimensionally incorrect for power.",
+      "hi": "• IR² शक्ति के लिए एक वैध सूत्र नहीं है। यह शक्ति के लिए आयामी रूप से गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> I²R is correct, IR² is wrong. • <b>🎯 Next Exam Twist:</b> Power is the rate of doing work (Energy/Time).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> I²R सही है, IR² गलत है। • <b>🎯 अगला संभावित सवाल:</b> शक्ति कार्य करने की दर (ऊर्जा/समय) है।"
+    },
+    "didYouKnow": {
+      "en": "The SI unit of power is the Watt (W), named after James Watt.",
+      "hi": "शक्ति की SI इकाई वॉट (W) है, जिसका नाम जेम्स वॉट के नाम पर रखा गया है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p20_6_2",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the resistance of a given wire?",
+      "hi": "निम्नलिखित में से कौन-सा दिए गए तार का प्रतिरोध है?"
+    },
+    "options": {
+      "en": [
+        "R = IV",
+        "R = I/V",
+        "R = V/I",
+        "R = V/I"
+      ],
+      "hi": [
+        "R = IV",
+        "R = I/V",
+        "R = V/I",
+        "R = V/I"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ohm's Law states V = IR, where V is potential difference, I is current, and R is resistance. Rearranging gives R = V/I.",
+      "hi": "• <b>अवधारणा:</b> ओम का नियम कहता है V = IR, जहाँ V विभवांतर है, I धारा है, और R प्रतिरोध है। पुनर्व्यवस्थित करने पर R = V/I प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "• R = IV and R = I/V are incorrect rearrangements of Ohm's Law.",
+      "hi": "• R = IV और R = I/V ओम के नियम के गलत पुनर्व्यवस्था हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Resistance is the ratio of Voltage to Current (V/I). • <b>🎯 Next Exam Twist:</b> Resistance depends on length (L), area (A), and resistivity (ρ) as R = ρ(L/A).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रतिरोध वोल्टेज और धारा (V/I) का अनुपात है। • <b>🎯 अगला संभावित सवाल:</b> प्रतिरोध लंबाई (L), क्षेत्रफल (A), और प्रतिरोधकता (ρ) पर R = ρ(L/A) के रूप में निर्भर करता है।"
+    },
+    "didYouKnow": {
+      "en": "The unit of resistance is the Ohm (Ω), named after Georg Simon Ohm.",
+      "hi": "प्रतिरोध की इकाई ओम (Ω) है, जिसका नाम जॉर्ज साइमन ओम के नाम पर रखा गया है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p20_7_3",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 3.0",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following terms does not represent electrical power in a circuit?",
+      "hi": "निम्नलिखित में से कौन-सा शब्द किसी सर्किट में विद्युत शक्ति का प्रतिनिधित्व नहीं करता है?"
+    },
+    "options": {
+      "en": [
+        "VI",
+        "IR²",
+        "I²R",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "VI",
+        "IR²",
+        "I²R",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electrical power formulas are P = VI, P = I²R, and P = V²/R. IR² is not a valid formula for power.",
+      "hi": "• <b>अवधारणा:</b> विद्युत शक्ति के सूत्र P = VI, P = I²R, और P = V²/R हैं। IR² शक्ति के लिए एक वैध सूत्र नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• VI and I²R are standard power formulas.",
+      "hi": "• VI और I²R मानक शक्ति सूत्र हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always check the exponent placement: I²R is correct, IR² is wrong. • <b>🎯 Next Exam Twist:</b> Power dissipation in a resistor is always I²R.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हमेशा घातांक की स्थिति की जांच करें: I²R सही है, IR² गलत है। • <b>🎯 अगला संभावित सवाल:</b> प्रतिरोधक में शक्ति का क्षय हमेशा I²R होता है।"
+    },
+    "didYouKnow": {
+      "en": "Electrical power is the rate at which electrical energy is transferred by an electric circuit.",
+      "hi": "विद्युत शक्ति वह दर है जिस पर विद्युत ऊर्जा को एक विद्युत परिपथ द्वारा स्थानांतरित किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p21_1_4",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is the value of electric current in a circuit during a short circuit?",
+      "hi": "लघु पथन के समय परिपथ में विद्युत धारा का मान:"
+    },
+    "options": {
+      "en": [
+        "Becomes very low",
+        "Does not change",
+        "Increases very much",
+        "Continuously changes"
+      ],
+      "hi": [
+        "बहुत कम हो जाता है",
+        "परिवर्तित नहीं होता है",
+        "बहुत अधिक बढ़ जाता है",
+        "निरंतर परिवर्तित होता है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A short circuit occurs when the resistance of a circuit drops to near zero. According to Ohm's Law (I = V/R), as resistance (R) approaches zero, the current (I) tends toward infinity, causing a massive surge.",
+      "hi": "• <b>अवधारणा:</b> लघु पथन (शॉर्ट सर्किट) तब होता है जब परिपथ का प्रतिरोध शून्य के करीब हो जाता है। ओम के नियम (I = V/R) के अनुसार, जैसे-जैसे प्रतिरोध (R) शून्य की ओर जाता है, धारा (I) अनंत की ओर बढ़ती है, जिससे अत्यधिक प्रवाह होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: Current increases, not decreases. (b) Incorrect: Current changes drastically due to resistance drop. (d) Incorrect: While it changes, the defining characteristic is the massive increase, not just fluctuation.",
+      "hi": "• (a) गलत: धारा बढ़ती है, कम नहीं होती। (b) गलत: प्रतिरोध में कमी के कारण धारा में भारी बदलाव आता है। (d) गलत: हालांकि यह बदलती है, लेकिन मुख्य विशेषता इसका अत्यधिक बढ़ना है, न कि केवल उतार-चढ़ाव।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Short Circuit (R → 0, I → ∞) vs Open Circuit (R → ∞, I → 0). • <b>⚠️ Exam Trap:</b> Don't confuse 'Short Circuit' with 'Overloading'; overloading is due to excessive power draw, while short circuit is a direct path fault.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शॉर्ट सर्किट (R → 0, I → ∞) बनाम ओपन सर्किट (R → ∞, I → 0)। • <b>⚠️ परीक्षा ट्रैप:</b> 'शॉर्ट सर्किट' को 'ओवरलोडिंग' से भ्रमित न करें; ओवरलोडिंग अत्यधिक बिजली खींचने के कारण होती है, जबकि शॉर्ट सर्किट एक सीधा पथ दोष है।"
+    },
+    "didYouKnow": {
+      "en": "The heat generated during a short circuit is proportional to the square of the current (H = I²Rt). This is why fuses are designed to melt and break the circuit before wires catch fire.",
+      "hi": "शॉर्ट सर्किट के दौरान उत्पन्न ऊष्मा धारा के वर्ग के समानुपाती होती है (H = I²Rt)। यही कारण है कि फ्यूज को इस तरह डिज़ाइन किया जाता है कि तारों में आग लगने से पहले वे पिघल जाएं और परिपथ को तोड़ दें।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p21_2_5",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BAO",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BAO",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Semiconductors are materials that have the following properties:",
+      "hi": "अर्द्धचालक वे सामग्रियां हैं, जिनमें निम्न गुण होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Electrical conductivity is higher than that of metals",
+        "Electrical conductivity is lower than that of metals",
+        "Electrical conductivity is zero",
+        "None of the above"
+      ],
+      "hi": [
+        "विद्युत चालकता धातुओं की चालकता से अधिक होती है",
+        "विद्युत चालकता धातुओं की चालकता से कम होती है",
+        "विद्युत चालकता शून्य होती है",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Semiconductors have electrical conductivity between that of conductors (metals) and insulators. Their conductivity increases with temperature, unlike metals where it decreases.",
+      "hi": "• <b>अवधारणा:</b> अर्द्धचालकों की विद्युत चालकता चालकों (धातुओं) और कुचालकों के बीच होती है। धातुओं के विपरीत, तापमान बढ़ने पर इनकी चालकता बढ़ती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: Metals are the best conductors; semiconductors are less conductive. (c) Incorrect: Insulators have near-zero conductivity, not semiconductors.",
+      "hi": "• (a) गलत: धातुएं सबसे अच्छी चालक होती हैं; अर्द्धचालक कम चालक होते हैं। (c) गलत: कुचालकों की चालकता लगभग शून्य होती है, अर्द्धचालकों की नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Conductors (High Conductivity) > Semiconductors (Intermediate) > Insulators (Low/Zero). • <b>🎯 Next Exam Twist:</b> Why does semiconductor resistance decrease with temperature? Because more charge carriers (electrons) are excited into the conduction band.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> चालक (उच्च चालकता) > अर्द्धचालक (मध्यवर्ती) > कुचालक (निम्न/शून्य)। • <b>🎯 अगला संभावित सवाल:</b> तापमान के साथ अर्द्धचालक का प्रतिरोध क्यों घटता है? क्योंकि अधिक आवेश वाहक (इलेक्ट्रॉन) चालन बैंड में उत्तेजित हो जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Silicon (Si) and Germanium (Ge) are the most common semiconductors used in electronics. Their properties can be modified by 'doping' with impurities.",
+      "hi": "सिलिकॉन (Si) और जर्मेनियम (Ge) इलेक्ट्रॉनिक्स में उपयोग किए जाने वाले सबसे सामान्य अर्द्धचालक हैं। अशुद्धियों के साथ 'डोपिंग' करके इनके गुणों को बदला जा सकता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p21_3_6",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following metals is used as a semiconductor in transistors?",
+      "hi": "निम्न में से कौन-सी धातु अर्द्धचालक (Semi-conductor) के रूप में ट्रांजिस्टर में प्रयोग होती है?"
+    },
+    "options": {
+      "en": [
+        "Copper",
+        "Germanium",
+        "Graphite",
+        "Silver"
+      ],
+      "hi": [
+        "तांबा",
+        "जर्मेनियम",
+        "ग्रेफाइट",
+        "चांदी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Germanium and Silicon are the standard elements used for semiconductor devices like transistors. They are metalloids, not typical metals, but are often classified as such in general science contexts.",
+      "hi": "• <b>अवधारणा:</b> जर्मेनियम और सिलिकॉन ट्रांजिस्टर जैसे अर्द्धचालक उपकरणों के लिए उपयोग किए जाने वाले मानक तत्व हैं। ये उपधातु (metalloids) हैं, न कि विशिष्ट धातुएं, लेकिन सामान्य विज्ञान के संदर्भ में इन्हें अक्सर धातु माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Copper: Excellent conductor, not a semiconductor. (c) Graphite: An allotrope of carbon, conducts electricity but is not a semiconductor used in transistors. (d) Silver: The best electrical conductor.",
+      "hi": "• (a) तांबा: उत्कृष्ट चालक, अर्द्धचालक नहीं। (c) ग्रेफाइट: कार्बन का अपरूप, विद्युत का चालन करता है लेकिन ट्रांजिस्टर में उपयोग होने वाला अर्द्धचालक नहीं है। (d) चांदी: सबसे अच्छा विद्युत चालक।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Copper/Silver (Conductors) vs Germanium/Silicon (Semiconductors). • <b>⚠️ Exam Trap:</b> Graphite conducts electricity due to free electrons but is not a semiconductor.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तांबा/चांदी (चालक) बनाम जर्मेनियम/सिलिकॉन (अर्द्धचालक)। • <b>⚠️ परीक्षा ट्रैप:</b> ग्रेफाइट मुक्त इलेक्ट्रॉनों के कारण विद्युत का चालन करता है लेकिन यह अर्द्धचालक नहीं है।"
+    },
+    "didYouKnow": {
+      "en": "The first transistor was invented in 1947 at Bell Labs using Germanium. Silicon later became more popular due to its higher temperature tolerance.",
+      "hi": "पहला ट्रांजिस्टर 1947 में बेल लैब्स में जर्मेनियम का उपयोग करके बनाया गया था। बाद में सिलिकॉन अपनी उच्च तापमान सहनशीलता के कारण अधिक लोकप्रिय हो गया।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p21_4_7",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The resistance of a semiconductor on heating:",
+      "hi": "गर्म करने पर एक अर्धचालक का प्रतिरोध-"
+    },
+    "options": {
+      "en": [
+        "Increases",
+        "Decreases",
+        "Remains the same",
+        "First increases then decreases"
+      ],
+      "hi": [
+        "बढ़ता है",
+        "घटता है",
+        "वही रहता है",
+        "पहले बढ़ता है फिर घटता है"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In semiconductors, heating provides thermal energy to break covalent bonds, releasing more free electrons. This increase in charge carriers leads to a decrease in electrical resistance.",
+      "hi": "• <b>अवधारणा:</b> अर्द्धचालकों में, गर्म करने से सहसंयोजक बंधों को तोड़ने के लिए तापीय ऊर्जा मिलती है, जिससे अधिक मुक्त इलेक्ट्रॉन निकलते हैं। आवेश वाहकों में यह वृद्धि विद्युत प्रतिरोध में कमी लाती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: This is true for metals (conductors), where heating increases lattice vibrations, hindering electron flow. (c) Incorrect: Resistance is highly temperature-dependent in semiconductors.",
+      "hi": "• (a) गलत: यह धातुओं (चालकों) के लिए सत्य है, जहाँ गर्म करने पर जाली कंपन बढ़ जाते हैं, जो इलेक्ट्रॉन प्रवाह में बाधा डालते हैं। (c) गलत: अर्द्धचालकों में प्रतिरोध अत्यधिक तापमान पर निर्भर करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Metals (R increases with T) vs Semiconductors (R decreases with T). • <b>🎯 Next Exam Twist:</b> What is the temperature coefficient of resistance for semiconductors? It is negative.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> धातुएं (तापमान बढ़ने पर R बढ़ता है) बनाम अर्द्धचालक (तापमान बढ़ने पर R घटता है)। • <b>🎯 अगला संभावित सवाल:</b> अर्द्धचालकों के लिए प्रतिरोध का तापमान गुणांक क्या होता है? यह ऋणात्मक होता है।"
+    },
+    "didYouKnow": {
+      "en": "This negative temperature coefficient of resistance is why semiconductors are used in thermistors (temperature sensors).",
+      "hi": "प्रतिरोध का यही ऋणात्मक तापमान गुणांक कारण है कि अर्द्धचालकों का उपयोग थर्मिस्टर (तापमान सेंसर) में किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p21_5_8",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The characteristic of a superconductor is:",
+      "hi": "अतिचालक का लक्षण है-"
+    },
+    "options": {
+      "en": [
+        "High permeability",
+        "Low permeability",
+        "Zero permeability",
+        "Infinite permeability"
+      ],
+      "hi": [
+        "उच्च पारगम्यता",
+        "निम्न पारगम्यता",
+        "शून्य पारगम्यता",
+        "अनंत पारगम्यता"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Superconductors exhibit the Meissner effect, where they expel magnetic fields from their interior. This results in zero magnetic permeability (magnetic flux density B = 0 inside).",
+      "hi": "• <b>अवधारणा:</b> अतिचालक 'मीस्नर प्रभाव' प्रदर्शित करते हैं, जिसमें वे अपने भीतर से चुंबकीय क्षेत्रों को बाहर निकाल देते हैं। इसका परिणाम शून्य चुंबकीय पारगम्यता (भीतर चुंबकीय फ्लक्स घनत्व B = 0) होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (d) Incorrect: Any non-zero permeability would allow magnetic field penetration, which contradicts the definition of a perfect superconductor.",
+      "hi": "• (a), (b), (d) गलत: कोई भी गैर-शून्य पारगम्यता चुंबकीय क्षेत्र के प्रवेश की अनुमति देगी, जो एक पूर्ण अतिचालक की परिभाषा का खंडन करती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Superconductor (Zero Resistance + Zero Permeability) vs Perfect Conductor (Zero Resistance only). • <b>⚠️ Exam Trap:</b> Don't confuse 'Zero Resistance' with 'Zero Permeability'; they are distinct properties of superconductors.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अतिचालक (शून्य प्रतिरोध + शून्य पारगम्यता) बनाम पूर्ण चालक (केवल शून्य प्रतिरोध)। • <b>⚠️ परीक्षा ट्रैप:</b> 'शून्य प्रतिरोध' को 'शून्य पारगम्यता' से भ्रमित न करें; ये अतिचालकों के अलग-अलग गुण हैं।"
+    },
+    "didYouKnow": {
+      "en": "Heike Kamerlingh Onnes discovered superconductivity in mercury in 1911. It occurs only below a 'critical temperature' (Tc).",
+      "hi": "हेइके कामरलिंग ओनेस ने 1911 में पारे में अतिचालकता की खोज की थी। यह केवल 'क्रांतिक तापमान' (Tc) से नीचे होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p21_6_9",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "TRE 3.0",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Lenz's Law is based on the conservation of which of the following?",
+      "hi": "लेंज के नियम की व्युत्पत्ति के लिए निम्न में किसके संरक्षण नियम का उपयोग होता है?"
+    },
+    "options": {
+      "en": [
+        "Momentum",
+        "Magnetism",
+        "Charge",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "संवेग",
+        "चुंबकत्व",
+        "आवेश",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lenz's Law is a direct consequence of the Law of Conservation of Energy. If it were not based on energy conservation, it would violate the first law of thermodynamics by creating energy from nothing.",
+      "hi": "• <b>अवधारणा:</b> लेंज का नियम ऊर्जा संरक्षण के नियम का सीधा परिणाम है। यदि यह ऊर्जा संरक्षण पर आधारित नहीं होता, तो यह शून्य से ऊर्जा बनाकर ऊष्मागतिकी के प्रथम नियम का उल्लंघन करता।"
+    },
+    "whyWrong": {
+      "en": "• (a) Momentum: Not the basis for Lenz's Law. (b) Magnetism: While related to magnetic flux, it's not a conservation law. (c) Charge: Charge is conserved, but Lenz's Law specifically governs energy conversion in induction.",
+      "hi": "• (a) संवेग: लेंज के नियम का आधार नहीं है। (b) चुंबकत्व: हालांकि यह चुंबकीय फ्लक्स से संबंधित है, लेकिन यह संरक्षण का नियम नहीं है। (c) आवेश: आवेश संरक्षित रहता है, लेकिन लेंज का नियम विशेष रूप से प्रेरण में ऊर्जा रूपांतरण को नियंत्रित करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lenz's Law (Energy Conservation) vs Kirchhoff's Current Law (Charge Conservation). • <b>🎯 Next Exam Twist:</b> Why does the induced current oppose the change? To ensure that work must be done to move the magnet, thus conserving energy.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लेंज का नियम (ऊर्जा संरक्षण) बनाम किरचॉफ का धारा नियम (आवेश संरक्षण)। • <b>🎯 अगला संभावित सवाल:</b> प्रेरित धारा परिवर्तन का विरोध क्यों करती है? यह सुनिश्चित करने के लिए कि चुंबक को हिलाने के लिए कार्य करना पड़े, जिससे ऊर्जा संरक्षित रहे।"
+    },
+    "didYouKnow": {
+      "en": "Lenz's Law is often represented by a negative sign in Faraday's Law: ε = -dΦ/dt. The negative sign signifies the opposition.",
+      "hi": "लेंज के नियम को अक्सर फैराडे के नियम में ऋणात्मक चिह्न द्वारा दर्शाया जाता है: ε = -dΦ/dt। ऋणात्मक चिह्न विरोध को दर्शाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_1_10",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The process of charging a conductor by bringing it near another charged conductor without making contact is called-",
+      "hi": "एक सुचालक को दूसरे चार्ज किए गए सुचालक से पास लाकर बिना संपर्क बनाए चार्ज करने की प्रक्रिया कहलाती है-"
+    },
+    "options": {
+      "en": [
+        "Induction",
+        "Conduction",
+        "Convection",
+        "Radiation",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रेरण",
+        "चालन",
+        "संवहन",
+        "विकिरण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electrostatic Induction is the redistribution of electrical charge in an object, caused by the influence of nearby charges. It allows charging a neutral body without physical contact, unlike conduction which requires direct contact.",
+      "hi": "• <b>अवधारणा:</b> स्थिरवैद्युत प्रेरण (Electrostatic Induction) किसी वस्तु में विद्युत आवेश का पुनर्वितरण है, जो पास के आवेशों के प्रभाव के कारण होता है। यह बिना भौतिक संपर्क के एक तटस्थ निकाय को आवेशित करने की अनुमति देता है, जबकि चालन के लिए प्रत्यक्ष संपर्क की आवश्यकता होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Conduction:</b> Requires direct physical contact between charged and uncharged bodies. • <b>Convection:</b> Heat transfer process in fluids. • <b>Radiation:</b> Energy transfer via electromagnetic waves.",
+      "hi": "• <b>चालन:</b> आवेशित और अनावेशित निकायों के बीच प्रत्यक्ष भौतिक संपर्क की आवश्यकता होती है। • <b>संवहन:</b> तरल पदार्थों में ऊष्मा स्थानांतरण की प्रक्रिया। • <b>विकिरण:</b> विद्युत-चुंबकीय तरंगों के माध्यम से ऊर्जा का स्थानांतरण।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Induction (No contact) vs Conduction (Physical contact). • <b>🎯 Next Exam Twist:</b> Questions on the 'Gold Leaf Electroscope' often test the principle of electrostatic induction.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रेरण (बिना संपर्क) बनाम चालन (भौतिक संपर्क)। • <b>🎯 अगला संभावित सवाल:</b> 'गोल्ड लीफ इलेक्ट्रोस्कोप' पर आधारित प्रश्न अक्सर स्थिरवैद्युत प्रेरण के सिद्धांत का परीक्षण करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Electrostatic induction is the fundamental principle behind the operation of the Van de Graaff generator, used to create high-voltage electricity.",
+      "hi": "स्थिरवैद्युत प्रेरण वैन डी ग्राफ जनरेटर के संचालन के पीछे का मूलभूत सिद्धांत है, जिसका उपयोग उच्च-वोल्टेज बिजली उत्पन्न करने के लिए किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_2_11",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following liquids is an insulator of electricity?",
+      "hi": "निम्नलिखित में से कौन-सा तरल बिजली का कुचालक है?"
+    },
+    "options": {
+      "en": [
+        "Lemon juice",
+        "Salt water",
+        "Orange juice",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "नींबू का रस",
+        "नमकीन पानी",
+        "संतरे का रस",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Liquids conduct electricity if they contain free ions (electrolytes). Lemon juice, salt water, and orange juice all contain dissolved ions, making them good conductors.",
+      "hi": "• <b>अवधारणा:</b> तरल पदार्थ बिजली का संचालन करते हैं यदि उनमें मुक्त आयन (इलेक्ट्रोलाइट्स) होते हैं। नींबू का रस, नमकीन पानी और संतरे का रस, सभी में घुले हुए आयन होते हैं, जो उन्हें अच्छा सुचालक बनाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Lemon/Orange Juice:</b> Contain citric acid which dissociates into ions. • <b>Salt water:</b> Contains Na+ and Cl- ions, making it a strong electrolyte.",
+      "hi": "• <b>नींबू/संतरे का रस:</b> इनमें साइट्रिक एसिड होता है जो आयनों में विघटित हो जाता है। • <b>नमकीन पानी:</b> इसमें Na+ और Cl- आयन होते हैं, जो इसे एक मजबूत इलेक्ट्रोलाइट बनाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Distilled water is an insulator, but tap water/salt water is a conductor due to dissolved minerals/ions. • <b>⚠️ Exam Trap:</b> Pure water (distilled) does not conduct electricity; only ionic solutions do.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आसुत जल (Distilled water) एक कुचालक है, लेकिन नल का पानी/नमकीन पानी घुले हुए खनिजों/आयनों के कारण सुचालक होता है। • <b>⚠️ परीक्षा ट्रैप:</b> शुद्ध जल (आसुत) बिजली का संचालन नहीं करता है; केवल आयनिक समाधान ही करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Distilled water is a poor conductor because it lacks the dissolved ions necessary to carry an electric current.",
+      "hi": "आसुत जल एक खराब सुचालक है क्योंकि इसमें विद्युत धारा ले जाने के लिए आवश्यक घुले हुए आयनों की कमी होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_3_12",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The conductivity of a strong electrolyte -",
+      "hi": "एक प्रबल विद्युत अपघट्‌य की चालकता -"
+    },
+    "options": {
+      "en": [
+        "Decreases on dilution",
+        "Does not change on dilution",
+        "Increases slightly on dilution",
+        "None of the above"
+      ],
+      "hi": [
+        "तनुकरण पर घटती है।",
+        "तनुकरण पर नहीं परिवर्तित होती है।",
+        "तनुकरण पर थोड़ी बढ़ती है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Conductivity (κ) is the conductance of a solution per unit volume. Upon dilution, the number of ions per unit volume decreases, leading to a decrease in conductivity.",
+      "hi": "• <b>अवधारणा:</b> चालकता (κ) प्रति इकाई आयतन विलयन का चालन है। तनुकरण पर, प्रति इकाई आयतन आयनों की संख्या कम हो जाती है, जिससे चालकता में कमी आती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Molar Conductivity:</b> Increases on dilution because the total number of ions remains the same but they move more freely. • <b>Strong Electrolytes:</b> Fully dissociate in water (e.g., NaCl, KCl).",
+      "hi": "• <b>मोलर चालकता:</b> तनुकरण पर बढ़ती है क्योंकि आयनों की कुल संख्या समान रहती है लेकिन वे अधिक स्वतंत्र रूप से गति करते हैं। • <b>प्रबल विद्युत अपघट्य:</b> पानी में पूरी तरह से विघटित हो जाते हैं (जैसे NaCl, KCl)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Conductivity (κ) decreases on dilution vs Molar Conductivity (Λm) increases on dilution. • <b>🎯 Next Exam Twist:</b> Kohlrausch's Law is often asked in relation to molar conductivity at infinite dilution.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> चालकता (κ) तनुकरण पर घटती है बनाम मोलर चालकता (Λm) तनुकरण पर बढ़ती है। • <b>🎯 अगला संभावित सवाल:</b> अनंत तनुकरण पर मोलर चालकता के संबंध में कोहलराउश का नियम अक्सर पूछा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Strong electrolytes like NaCl are completely ionized in solution, meaning their degree of dissociation (α) is approximately 1.",
+      "hi": "NaCl जैसे प्रबल विद्युत अपघट्य विलयन में पूरी तरह से आयनित होते हैं, जिसका अर्थ है कि उनके वियोजन की डिग्री (α) लगभग 1 होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_4_1",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The principle of an atom bomb is based on-",
+      "hi": "परमाणु बम का सिद्धांत आधारित है-"
+    },
+    "options": {
+      "en": [
+        "Nuclear fusion",
+        "Nuclear fission",
+        "Both (a) and (b)",
+        "None of the above"
+      ],
+      "hi": [
+        "नाभिकीय संलयन पर",
+        "नाभिकीय विखंडन पर",
+        "(a) तथा (b) दोनों पर",
+        "उपर्युक्त किसी पर नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nuclear fission involves splitting a heavy nucleus (like U-235 or Pu-239) into lighter nuclei, releasing massive energy. Atom bombs use uncontrolled chain reactions of fission.",
+      "hi": "• <b>अवधारणा:</b> नाभिकीय विखंडन में एक भारी नाभिक (जैसे U-235 या Pu-239) को हल्के नाभिकों में विभाजित करना शामिल है, जिससे भारी ऊर्जा निकलती है। परमाणु बम विखंडन की अनियंत्रित श्रृंखला प्रतिक्रियाओं का उपयोग करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Nuclear Fusion:</b> Basis of Hydrogen bombs (combining light nuclei). • <b>Both:</b> Incorrect, as they are distinct physical processes.",
+      "hi": "• <b>नाभिकीय संलयन:</b> हाइड्रोजन बम का आधार (हल्के नाभिकों को जोड़ना)। • <b>दोनों:</b> गलत, क्योंकि ये अलग-अलग भौतिक प्रक्रियाएं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Atom Bomb = Fission (splitting) vs Hydrogen Bomb = Fusion (joining). • <b>⚠️ Exam Trap:</b> Do not confuse the two; fission is for atomic bombs, fusion is for stars and H-bombs.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> परमाणु बम = विखंडन (विभाजन) बनाम हाइड्रोजन बम = संलयन (जुड़ना)। • <b>⚠️ परीक्षा ट्रैप:</b> दोनों को भ्रमित न करें; विखंडन परमाणु बम के लिए है, संलयन तारों और हाइड्रोजन बम के लिए है।"
+    },
+    "didYouKnow": {
+      "en": "The first atomic bomb used in war was 'Little Boy' dropped on Hiroshima, which utilized Uranium-235 fission.",
+      "hi": "युद्ध में इस्तेमाल किया गया पहला परमाणु बम हिरोशिमा पर गिराया गया 'लिटिल बॉय' था, जिसमें यूरेनियम-235 विखंडन का उपयोग किया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_5_2",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Nuclear fission is caused by the impact of which of the following?",
+      "hi": "नाभिकीय विखंडन किसके संघात के कारण होता है?"
+    },
+    "options": {
+      "en": [
+        "Proton",
+        "Electron",
+        "Neutron",
+        "Both (a) and (b)",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रोटॉन",
+        "इलेक्ट्रॉन",
+        "न्यूट्रॉन",
+        "(a) तथा (b) दोनों",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Neutrons are neutral particles, allowing them to penetrate the positively charged nucleus without electrostatic repulsion. Bombarding heavy nuclei with neutrons triggers fission.",
+      "hi": "• <b>अवधारणा:</b> न्यूट्रॉन तटस्थ कण होते हैं, जो उन्हें इलेक्ट्रोस्टैटिक प्रतिकर्षण के बिना सकारात्मक रूप से आवेशित नाभिक में प्रवेश करने की अनुमति देते हैं। न्यूट्रॉन के साथ भारी नाभिकों पर बमबारी विखंडन को ट्रिगर करती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Proton/Electron:</b> Being charged, they face electrostatic repulsion from the nucleus, making them ineffective for inducing fission.",
+      "hi": "• <b>प्रोटॉन/इलेक्ट्रॉन:</b> आवेशित होने के कारण, वे नाभिक से इलेक्ट्रोस्टैटिक प्रतिकर्षण का सामना करते हैं, जिससे वे विखंडन को प्रेरित करने के लिए अप्रभावी हो जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Only neutrons are used for fission because they lack charge. • <b>🎯 Next Exam Twist:</b> The role of 'moderators' (like D2O or Graphite) is to slow down these neutrons to sustain the chain reaction.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> केवल न्यूट्रॉन का उपयोग विखंडन के लिए किया जाता है क्योंकि उनमें आवेश नहीं होता है। • <b>🎯 अगला संभावित सवाल:</b> 'मंदक' (जैसे D2O या ग्रेफाइट) की भूमिका इन न्यूट्रॉनों को धीमा करना है ताकि श्रृंखला प्रतिक्रिया बनी रहे।"
+    },
+    "didYouKnow": {
+      "en": "Neutrons were discovered by James Chadwick in 1932, a discovery that paved the way for nuclear fission research.",
+      "hi": "न्यूट्रॉन की खोज जेम्स चैडविक ने 1932 में की थी, एक ऐसी खोज जिसने नाभिकीय विखंडन अनुसंधान का मार्ग प्रशस्त किया।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_6_3",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The hydrogen bomb is based on which principle?",
+      "hi": "हाइड्रोजन बम किसके सिद्धांत पर आधारित है?"
+    },
+    "options": {
+      "en": [
+        "Controlled fusion reaction",
+        "Uncontrolled fusion reaction",
+        "Controlled fission reaction",
+        "Uncontrolled fission reaction",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नियंत्रित संलयन प्रतिक्रिया",
+        "अनियंत्रित संलयन प्रतिक्रिया",
+        "नियंत्रित विखंडन प्रतिक्रिया",
+        "अनियंत्रित विखंडन प्रतिक्रिया",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nuclear fusion is the process where light nuclei (isotopes of hydrogen) combine to form a heavier nucleus, releasing immense energy. Hydrogen bombs use uncontrolled fusion.",
+      "hi": "• <b>अवधारणा:</b> नाभिकीय संलयन वह प्रक्रिया है जहाँ हल्के नाभिक (हाइड्रोजन के समस्थानिक) मिलकर एक भारी नाभिक बनाते हैं, जिससे अपार ऊर्जा निकलती है। हाइड्रोजन बम अनियंत्रित संलयन का उपयोग करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Fission:</b> Used in atomic bombs. • <b>Controlled Fusion:</b> Currently a research goal for clean energy (e.g., ITER project).",
+      "hi": "• <b>विखंडन:</b> परमाणु बमों में उपयोग किया जाता है। • <b>नियंत्रित संलयन:</b> वर्तमान में स्वच्छ ऊर्जा के लिए एक शोध लक्ष्य (जैसे ITER परियोजना)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> H-Bomb = Uncontrolled Fusion. Stars also produce energy via fusion. • <b>🎯 Next Exam Twist:</b> The high temperature required for fusion is typically provided by a small fission bomb trigger.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हाइड्रोजन बम = अनियंत्रित संलयन। तारे भी संलयन के माध्यम से ऊर्जा उत्पन्न करते हैं। • <b>🎯 अगला संभावित सवाल:</b> संलयन के लिए आवश्यक उच्च तापमान आमतौर पर एक छोटे विखंडन बम ट्रिगर द्वारा प्रदान किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The energy released in a fusion reaction is significantly higher than that in a fission reaction for the same mass of fuel.",
+      "hi": "ईंधन के समान द्रव्यमान के लिए संलयन प्रतिक्रिया में निकलने वाली ऊर्जा विखंडन प्रतिक्रिया की तुलना में काफी अधिक होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_7_4",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "D2O is used in nuclear reactors as-",
+      "hi": "नाभिकीय रिएक्टरों में D2O का उपयोग होता है-"
+    },
+    "options": {
+      "en": [
+        "As an engine",
+        "As a source of deuterons",
+        "As a moderator",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इंजन के रूप में",
+        "ड्यूटेरॉनों के स्रोत के रूप में",
+        "मंदक के रूप में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A moderator is a substance that slows down fast neutrons produced in fission to increase the probability of further fission. D2O (Heavy Water) is an excellent moderator.",
+      "hi": "• <b>अवधारणा:</b> मंदक एक ऐसा पदार्थ है जो विखंडन में उत्पन्न तेज न्यूट्रॉनों को धीमा करता है ताकि आगे विखंडन की संभावना बढ़ सके। D2O (भारी जल) एक उत्कृष्ट मंदक है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Engine:</b> Reactors are not engines; they are heat sources for power generation. • <b>Deuteron Source:</b> While it contains deuterium, its primary reactor function is moderation.",
+      "hi": "• <b>इंजन:</b> रिएक्टर इंजन नहीं होते; वे बिजली उत्पादन के लिए ऊष्मा स्रोत होते हैं। • <b>ड्यूटेरॉन स्रोत:</b> हालांकि इसमें ड्यूटेरियम होता है, लेकिन इसका प्राथमिक रिएक्टर कार्य मंदन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Moderator (slows neutrons) vs Control Rods (absorb neutrons to stop reaction). • <b>⚠️ Exam Trap:</b> Graphite is also used as a moderator, not just D2O.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मंदक (न्यूट्रॉन को धीमा करता है) बनाम नियंत्रण छड़ें (प्रतिक्रिया रोकने के लिए न्यूट्रॉन को अवशोषित करती हैं)। • <b>⚠️ परीक्षा ट्रैप:</b> ग्रेफाइट का उपयोग भी मंदक के रूप में किया जाता है, न कि केवल D2O का।"
+    },
+    "didYouKnow": {
+      "en": "Heavy water (D2O) is chemically similar to normal water (H2O) but has a higher density due to the presence of deuterium (an isotope of hydrogen).",
+      "hi": "भारी जल (D2O) रासायनिक रूप से सामान्य पानी (H2O) के समान है लेकिन ड्यूटेरियम (हाइड्रोजन का एक समस्थानिक) की उपस्थिति के कारण इसका घनत्व अधिक होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p22_8_5",
+    "subject": "Science",
+    "topic": "Chemistry (X-Rays)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not an electromagnetic wave?",
+      "hi": "निम्नलिखित में से कौन-सी विद्युत-चुंबकीय तरंग नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Gamma rays",
+        "Alpha rays",
+        "X-rays",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गामा किरण",
+        "अल्फा किरण",
+        "एक्स-किरण",
+        "उपर्युक्त में से एक अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Electromagnetic waves are oscillations of electric and magnetic fields. Alpha rays are particles (helium nuclei). Alpha rays consist of 2 protons and 2 neutrons, hence they are matter, not waves.",
+      "hi": "• <b>अवधारणा:</b> विद्युत-चुंबकीय तरंगें विद्युत और चुंबकीय क्षेत्रों के दोलन हैं। अल्फा किरणें कण (हीलियम नाभिक) हैं। अल्फा किरणों में 2 प्रोटॉन और 2 न्यूट्रॉन होते हैं, इसलिए वे पदार्थ हैं, तरंगें नहीं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Gamma/X-rays:</b> Both are high-energy electromagnetic radiation. • <b>Electromagnetic Spectrum:</b> Includes Radio, Micro, Infrared, Visible, UV, X-ray, Gamma.",
+      "hi": "• <b>गामा/एक्स-किरण:</b> दोनों उच्च-ऊर्जा विद्युत-चुंबकीय विकिरण हैं। • <b>विद्युत-चुंबकीय स्पेक्ट्रम:</b> इसमें रेडियो, सूक्ष्म, अवरक्त, दृश्य, पराबैंगनी, एक्स-रे, गामा शामिल हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Alpha/Beta rays are particles (matter); Gamma/X-rays are waves (energy). • <b>🎯 Next Exam Twist:</b> Alpha particles have high ionizing power but low penetration power compared to Gamma rays.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अल्फा/बीटा किरणें कण (पदार्थ) हैं; गामा/एक्स-किरणें तरंगें (ऊर्जा) हैं। • <b>🎯 अगला संभावित सवाल:</b> गामा किरणों की तुलना में अल्फा कणों में उच्च आयनीकरण शक्ति होती है लेकिन कम भेदन शक्ति होती है।"
+    },
+    "didYouKnow": {
+      "en": "Alpha particles are essentially helium nuclei (He2+) and are emitted during radioactive decay of heavy elements.",
+      "hi": "अल्फा कण अनिवार्य रूप से हीलियम नाभिक (He2+) होते हैं और भारी तत्वों के रेडियोधर्मी क्षय के दौरान उत्सर्जित होते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_1_6",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "68th BPSC (Pre)",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "68th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a positively charged particle emitted by a radioactive element?",
+      "hi": "निम्नलिखित में से कौन-सा एक रेडियोधर्मी तत्व द्वारा उत्सर्जित धनात्मक रूप से आवेशित कण है?"
+    },
+    "options": {
+      "en": [
+        "Cathode ray",
+        "Beta ray",
+        "Alpha ray",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कैथोड किरण",
+        "बीटा किरण",
+        "अल्फा किरण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An alpha particle consists of two protons and two neutrons, making it a helium nucleus (He²⁺) with a +2 charge. Alpha particles are heavy and positively charged, whereas beta particles are high-energy electrons (negatively charged).",
+      "hi": "• <b>अवधारणा:</b> एक अल्फा कण दो प्रोटॉन और दो न्यूट्रॉन से मिलकर बना होता है, जो इसे +2 आवेश वाला हीलियम नाभिक (He²⁺) बनाता है। अल्फा कण भारी और धनात्मक रूप से आवेशित होते हैं, जबकि बीटा कण उच्च-ऊर्जा वाले इलेक्ट्रॉन (ऋणात्मक रूप से आवेशित) होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Cathode rays are streams of electrons (negative) emitted from the cathode in a vacuum tube. Beta rays are high-energy electrons (negative). Gamma rays are electromagnetic radiation with no charge.",
+      "hi": "• कैथोड किरणें वैक्यूम ट्यूब में कैथोड से निकलने वाले इलेक्ट्रॉनों (ऋणात्मक) की धाराएं हैं। बीटा किरणें उच्च-ऊर्जा वाले इलेक्ट्रॉन (ऋणात्मक) हैं। गामा किरणें विद्युत चुम्बकीय विकिरण हैं जिन पर कोई आवेश नहीं होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Alpha (Positive/He nucleus) vs Beta (Negative/Electron) vs Gamma (Neutral/EM wave). • <b>🎯 Next Exam Twist:</b> Which particle has the highest ionizing power? (Alpha particles, due to their mass and charge).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अल्फा (धनात्मक/He नाभिक) बनाम बीटा (ऋणात्मक/इलेक्ट्रॉन) बनाम गामा (उदासीन/EM तरंग)। • <b>🎯 अगला संभावित सवाल:</b> किस कण की आयनीकरण शक्ति सबसे अधिक होती है? (अल्फा कण, उनके द्रव्यमान और आवेश के कारण)।"
+    },
+    "didYouKnow": {
+      "en": "Alpha decay is a common process for heavy elements like Uranium-238 to achieve stability by reducing their atomic number by 2 and mass number by 4.",
+      "hi": "अल्फा क्षय यूरेनियम-238 जैसे भारी तत्वों के लिए अपनी परमाणु संख्या को 2 और द्रव्यमान संख्या को 4 कम करके स्थिरता प्राप्त करने की एक सामान्य प्रक्रिया है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_2_7",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Radioactive material emits-",
+      "hi": "रेडियोधर्मी पदार्थ उत्सर्जित करता है-"
+    },
+    "options": {
+      "en": [
+        "Alpha ray",
+        "Beta ray",
+        "Gamma ray",
+        "All of the above"
+      ],
+      "hi": [
+        "अल्फा किरण",
+        "बीटा किरण",
+        "गामा किरण",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• Radioactive decay is the process by which an unstable atomic nucleus loses energy by radiation. The three most common types of decay are alpha, beta, and gamma emission.",
+      "hi": "• रेडियोधर्मी क्षय वह प्रक्रिया है जिसके द्वारा एक अस्थिर परमाणु नाभिक विकिरण द्वारा ऊर्जा खो देता है। क्षय के तीन सबसे सामान्य प्रकार अल्फा, बीटा और गामा उत्सर्जन हैं।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), and (c) are all individual components of radioactive emissions. Since all three are emitted by radioactive materials, 'All of the above' is the correct choice.",
+      "hi": "• विकल्प (a), (b), और (c) सभी रेडियोधर्मी उत्सर्जन के व्यक्तिगत घटक हैं। चूंकि तीनों रेडियोधर्मी पदार्थों द्वारा उत्सर्जित होते हैं, इसलिए 'उपर्युक्त सभी' सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Radioactive decay is not limited to one type; it depends on the isotope's instability. • <b>🎯 Next Exam Twist:</b> Which emission has the highest penetrating power? (Gamma rays).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रेडियोधर्मी क्षय केवल एक प्रकार तक सीमित नहीं है; यह समस्थानिक की अस्थिरता पर निर्भर करता है। • <b>🎯 अगला संभावित सवाल:</b> किस उत्सर्जन की भेदन क्षमता सबसे अधिक होती है? (गामा किरणें)।"
+    },
+    "didYouKnow": {
+      "en": "Henri Becquerel discovered radioactivity in 1896 while studying uranium salts, which earned him a Nobel Prize in 1903 alongside the Curies.",
+      "hi": "हेनरी बेकरेल ने 1896 में यूरेनियम लवणों का अध्ययन करते समय रेडियोधर्मिता की खोज की, जिसके लिए उन्हें 1903 में क्यूरी दंपत्ति के साथ नोबेल पुरस्कार मिला।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_3_8",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC",
+      "stage": "45th BPSC (Pre)",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "45th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following has a negative charge?",
+      "hi": "निम्नलिखित में से किसमें ऋणात्मक आवेश होता है?"
+    },
+    "options": {
+      "en": [
+        "X-ray",
+        "Alpha ray",
+        "Beta ray",
+        "Gamma ray"
+      ],
+      "hi": [
+        "X- किरण",
+        "अल्फा किरण",
+        "बीटा किरण",
+        "गामा किरण"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Beta particles are high-speed electrons emitted from the nucleus during radioactive decay, carrying a unit negative charge (-1).",
+      "hi": "• <b>अवधारणा:</b> बीटा कण रेडियोधर्मी क्षय के दौरान नाभिक से उत्सर्जित उच्च गति वाले इलेक्ट्रॉन होते हैं, जिन पर इकाई ऋणात्मक आवेश (-1) होता है।"
+    },
+    "whyWrong": {
+      "en": "• X-rays and Gamma rays are electromagnetic waves (neutral). Alpha rays are helium nuclei (positive).",
+      "hi": "• X-किरणें और गामा किरणें विद्युत चुम्बकीय तरंगें (उदासीन) हैं। अल्फा किरणें हीलियम नाभिक (धनात्मक) हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Beta decay converts a neutron into a proton and an electron (the beta particle). • <b>🎯 Next Exam Twist:</b> What is the charge of a positron? (+1, it is the antiparticle of the electron).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बीटा क्षय एक न्यूट्रॉन को प्रोटॉन और इलेक्ट्रॉन (बीटा कण) में परिवर्तित करता है। • <b>🎯 अगला संभावित सवाल:</b> पॉज़िट्रॉन का आवेश क्या होता है? (+1, यह इलेक्ट्रॉन का प्रतिकण है)।"
+    },
+    "didYouKnow": {
+      "en": "Beta particles are much smaller and lighter than alpha particles, allowing them to penetrate deeper into materials.",
+      "hi": "बीटा कण अल्फा कणों की तुलना में बहुत छोटे और हल्के होते हैं, जिससे वे पदार्थों में गहराई तक प्रवेश कर सकते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_4_9",
+    "subject": "Science",
+    "topic": "Atomic Theory",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 1.0",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 1.0",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The critical mass of a fissile material will be -",
+      "hi": "किसी विखंडनीय द्रव्य का क्रांतिक द्रव्यमान होगा -"
+    },
+    "options": {
+      "en": [
+        "Equivalent to one kilogram",
+        "Minimum mass required for a chain reaction",
+        "Rest mass equivalent to 10¹⁰ Joules",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एक किलोग्राम समतुल्य",
+        "श्रृंखला अभिक्रिया हेतु आवश्यक न्यूनतम द्रव्यमान",
+        "10¹⁰ जूल के समतुल्य विराम द्रव्यमान",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Critical mass is the smallest amount of fissile material needed to sustain a self-sustaining nuclear chain reaction. Below this mass, neutrons escape before causing further fission.",
+      "hi": "• <b>अवधारणा:</b> क्रांतिक द्रव्यमान वह न्यूनतम मात्रा है जो आत्मनिर्भर परमाणु श्रृंखला प्रतिक्रिया को बनाए रखने के लिए आवश्यक है। इस द्रव्यमान से नीचे, न्यूट्रॉन आगे विखंडन पैदा करने से पहले ही बाहर निकल जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Critical mass is not a fixed value like 1 kg; it depends on the material (e.g., U-235 vs Pu-239), shape, and density. Option (c) is a distractor related to mass-energy equivalence (E=mc²).",
+      "hi": "• क्रांतिक द्रव्यमान 1 किग्रा जैसा कोई निश्चित मान नहीं है; यह सामग्री (जैसे U-235 बनाम Pu-239), आकार और घनत्व पर निर्भर करता है। विकल्प (c) द्रव्यमान-ऊर्जा तुल्यता (E=mc²) से संबंधित एक भ्रामक विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Critical mass is about geometry and density, not just weight. • <b>🎯 Next Exam Twist:</b> What is the role of a moderator in a nuclear reactor? (To slow down fast neutrons to increase fission probability).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्रांतिक द्रव्यमान ज्यामिति और घनत्व के बारे में है, न कि केवल वजन के बारे में। • <b>🎯 अगला संभावित सवाल:</b> परमाणु रिएक्टर में मॉडरेटर की भूमिका क्या है? (विखंडन की संभावना बढ़ाने के लिए तेज न्यूट्रॉन को धीमा करना)।"
+    },
+    "didYouKnow": {
+      "en": "The critical mass of Uranium-235 is about 52 kg in a bare sphere, but it can be reduced significantly using a neutron reflector.",
+      "hi": "यूरेनियम-235 का क्रांतिक द्रव्यमान एक नग्न गोले में लगभग 52 किग्रा होता है, लेकिन इसे न्यूट्रॉन रिफ्लेक्टर का उपयोग करके काफी कम किया जा सकता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_5_1",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "53rd to 55th BPSC (Pre)",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "53rd to 55th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In '2G spectrum', the letter 'G' stands for which word?",
+      "hi": "'2G स्पेक्ट्रम' में अक्षर 'G' किस शब्द के लिए प्रयुक्त है?"
+    },
+    "options": {
+      "en": [
+        "Global",
+        "Government",
+        "Generation",
+        "Google"
+      ],
+      "hi": [
+        "ग्लोबल",
+        "गवर्नमेंट",
+        "जेनरेशन",
+        "गूगल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In mobile telecommunications, 'G' stands for 'Generation'. 2G refers to the second generation of wireless cellular technology, which introduced digital voice calls.",
+      "hi": "• <b>अवधारणा:</b> मोबाइल दूरसंचार में, 'G' का अर्थ 'जेनरेशन' (पीढ़ी) है। 2G वायरलेस सेलुलर तकनीक की दूसरी पीढ़ी को संदर्भित करता है, जिसने डिजिटल वॉयस कॉल की शुरुआत की थी।"
+    },
+    "whyWrong": {
+      "en": "• Global, Government, and Google are not standard technical terms for mobile network generations.",
+      "hi": "• ग्लोबल, गवर्नमेंट और गूगल मोबाइल नेटवर्क पीढ़ियों के लिए मानक तकनीकी शब्द नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 1G (Analog) vs 2G (Digital) vs 3G (Mobile Data) vs 4G (LTE) vs 5G (High speed/Low latency). • <b>🎯 Next Exam Twist:</b> Which technology introduced packet switching for data? (3G and beyond).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 1G (एनालॉग) बनाम 2G (डिजिटल) बनाम 3G (मोबाइल डेटा) बनाम 4G (LTE) बनाम 5G (उच्च गति/कम विलंबता)। • <b>🎯 अगला संभावित सवाल:</b> किस तकनीक ने डेटा के लिए पैकेट स्विचिंग की शुरुआत की? (3G और उसके बाद)।"
+    },
+    "didYouKnow": {
+      "en": "The transition from 2G to 3G was a major leap that enabled mobile internet access, changing how the world consumes information.",
+      "hi": "2G से 3G में संक्रमण एक बड़ी छलांग थी जिसने मोबाइल इंटरनेट एक्सेस को सक्षम बनाया, जिससे दुनिया के सूचना उपभोग का तरीका बदल गया।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_6_2",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 2.0",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 2.0",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How is the quality of a printer determined?",
+      "hi": "एक प्रिंटर की गुणवत्ता किससे निर्धारित की जाती है?"
+    },
+    "options": {
+      "en": [
+        "Words per inch",
+        "Strikes per inch",
+        "Dots per inch",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शब्द प्रति इंच",
+        "प्रहार प्रति इंच",
+        "बिंदु प्रति इंच",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Printer resolution is measured in DPI (Dots Per Inch). Higher DPI means more dots are printed in a square inch, resulting in sharper and clearer images.",
+      "hi": "• <b>अवधारणा:</b> प्रिंटर रिज़ॉल्यूशन को DPI (डॉट्स प्रति इंच) में मापा जाता है। उच्च DPI का अर्थ है कि एक वर्ग इंच में अधिक बिंदु मुद्रित होते हैं, जिसके परिणामस्वरूप चित्र अधिक स्पष्ट और तीक्ष्ण होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• 'Words per inch' and 'Strikes per inch' are not standard metrics for modern printer quality.",
+      "hi": "• 'शब्द प्रति इंच' और 'प्रहार प्रति इंच' आधुनिक प्रिंटर गुणवत्ता के लिए मानक मेट्रिक्स नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> DPI measures resolution (quality), whereas PPM (Pages Per Minute) measures speed. • <b>🎯 Next Exam Twist:</b> What is the standard DPI for high-quality professional printing? (Usually 300 DPI or higher).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> DPI रिज़ॉल्यूशन (गुणवत्ता) को मापता है, जबकि PPM (पेज प्रति मिनट) गति को मापता है। • <b>🎯 अगला संभावित सवाल:</b> उच्च गुणवत्ता वाली पेशेवर प्रिंटिंग के लिए मानक DPI क्या है? (आमतौर पर 300 DPI या अधिक)।"
+    },
+    "didYouKnow": {
+      "en": "Early dot-matrix printers used 'strikes per inch' (SPI) to measure speed, but DPI became the standard for image quality with inkjet and laser printers.",
+      "hi": "प्रारंभिक डॉट-मैट्रिक्स प्रिंटर गति को मापने के लिए 'स्ट्राइक प्रति इंच' (SPI) का उपयोग करते थे, लेकिन इंकजेट और लेजर प्रिंटर के साथ DPI छवि गुणवत्ता के लिए मानक बन गया।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_7_3",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "69th BPSC (Pre)",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "69th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following are computer languages? 1. Cobra 2. Python 3. Squirrel 4. Java. Choose the correct answer using the code given below.",
+      "hi": "निम्नलिखित में से कौन-सी कंप्यूटर भाषाएं हैं? 1. कोबरा 2. पाइथन 3. स्किरल 4. जावा। नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "Only 1, 2 and 3",
+        "Only 1 and 2",
+        "Only 3 and 4",
+        "All of the above"
+      ],
+      "hi": [
+        "केवल 1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 3 और 4",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Cobra, Python, Squirrel, and Java are all recognized programming languages. Python is a high-level general-purpose language; Squirrel is used for embedded systems and games.",
+      "hi": "• <b>अवधारणा:</b> कोबरा, पाइथन, स्किरल और जावा सभी मान्यता प्राप्त प्रोग्रामिंग भाषाएं हैं। पाइथन एक उच्च-स्तरीय सामान्य-उद्देश्य वाली भाषा है; स्किरल का उपयोग एम्बेडेड सिस्टम और गेम के लिए किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• The question asks to identify computer languages from the list. Since all four are valid, 'All of the above' is the correct choice.",
+      "hi": "• प्रश्न सूची में से कंप्यूटर भाषाओं की पहचान करने के लिए कहता है। चूंकि चारों वैध हैं, इसलिए 'उपर्युक्त सभी' सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Don't assume a name isn't a language just because it's less common (e.g., Squirrel). • <b>🎯 Next Exam Twist:</b> Which language is primarily used for Data Science? (Python/R).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> यह न मानें कि कोई नाम भाषा नहीं है सिर्फ इसलिए कि वह कम सामान्य है (जैसे स्किरल)। • <b>🎯 अगला संभावित सवाल:</b> डेटा साइंस के लिए मुख्य रूप से किस भाषा का उपयोग किया जाता है? (पाइथन/R)।"
+    },
+    "didYouKnow": {
+      "en": "Python was named after the British comedy group 'Monty Python', not the snake.",
+      "hi": "पाइथन का नाम ब्रिटिश कॉमेडी समूह 'मोंटी पाइथन' के नाम पर रखा गया था, न कि सांप के नाम पर।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_8_4",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "41st BPSC (Pre)",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "41st BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a computer language?",
+      "hi": "निम्नलिखित में से कौन एक कंप्यूटर की भाषा नहीं है?"
+    },
+    "options": {
+      "en": [
+        "BASIC",
+        "C",
+        "FAST",
+        "FORTRAN"
+      ],
+      "hi": [
+        "BASIC",
+        "C",
+        "FAST",
+        "FORTRAN"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> BASIC, C, and FORTRAN are well-known programming languages. 'FAST' is not a standard programming language.",
+      "hi": "• <b>अवधारणा:</b> BASIC, C, और FORTRAN प्रसिद्ध प्रोग्रामिंग भाषाएं हैं। 'FAST' कोई मानक प्रोग्रामिंग भाषा नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• BASIC (Beginner's All-purpose Symbolic Instruction Code), C, and FORTRAN (Formula Translation) are foundational languages in computer science history.",
+      "hi": "• BASIC, C, और FORTRAN कंप्यूटर विज्ञान के इतिहास में आधारभूत भाषाएं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Distinguish between acronyms that are languages (FORTRAN) and those that are not (FAST). • <b>🎯 Next Exam Twist:</b> Which language is the oldest among these? (FORTRAN, developed in 1957).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उन संक्षिप्त रूपों के बीच अंतर करें जो भाषाएं हैं (FORTRAN) और जो नहीं हैं (FAST)। • <b>🎯 अगला संभावित सवाल:</b> इनमें से सबसे पुरानी भाषा कौन सी है? (FORTRAN, 1957 में विकसित)।"
+    },
+    "didYouKnow": {
+      "en": "FORTRAN was the first high-level programming language, created by IBM for scientific and engineering applications.",
+      "hi": "FORTRAN पहली उच्च-स्तरीय प्रोग्रामिंग भाषा थी, जिसे IBM द्वारा वैज्ञानिक और इंजीनियरिंग अनुप्रयोगों के लिए बनाया गया था।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p23_9_5",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "69th BPSC (Pre)",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "69th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following technologies will be enabled by 5G mobile communication network? 1. Internet of Things 2. Edge Computing 3. Network Slicing. Choose the correct answer using the code given below.",
+      "hi": "निम्नलिखित में से कौन-सी तकनीकें 5G मोबाइल संचार नेटवर्क द्वारा सक्षम की जाएंगी? 1. इंटरनेट ऑफ थिंग्स 2. एज कंप्यूटिंग 3. नेटवर्क स्लाइसिंग। नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "Only 1 and 2",
+        "Only 2 and 3",
+        "Only 1 and 3"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> 5G technology supports massive IoT (connecting billions of devices), Edge Computing (processing data near the source), and Network Slicing (creating virtual networks for specific needs).",
+      "hi": "• <b>अवधारणा:</b> 5G तकनीक मैसिव IoT (अरबों उपकरणों को जोड़ना), एज कंप्यूटिंग (स्रोत के पास डेटा संसाधित करना), और नेटवर्क स्लाइसिंग (विशिष्ट आवश्यकताओं के लिए वर्चुअल नेटवर्क बनाना) का समर्थन करती है।"
+    },
+    "whyWrong": {
+      "en": "• All three listed technologies are core pillars of the 5G architecture, making '1, 2 and 3' the correct answer.",
+      "hi": "• सूचीबद्ध तीनों तकनीकें 5G आर्किटेक्चर के मुख्य स्तंभ हैं, इसलिए '1, 2 और 3' सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 5G is not just about faster downloads; it's about low latency and massive connectivity. • <b>🎯 Next Exam Twist:</b> What is the primary benefit of Network Slicing? (Optimizing network resources for different types of traffic).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 5G केवल तेज़ डाउनलोड के बारे में नहीं है; यह कम विलंबता और व्यापक कनेक्टिविटी के बारे में है। • <b>🎯 अगला संभावित सवाल:</b> नेटवर्क स्लाइसिंग का प्राथमिक लाभ क्या है? (विभिन्न प्रकार के ट्रैफ़िक के लिए नेटवर्क संसाधनों का अनुकूलन)।"
+    },
+    "didYouKnow": {
+      "en": "Network Slicing allows a single physical 5G network to be partitioned into multiple virtual networks, each optimized for a specific application like autonomous driving or smart cities.",
+      "hi": "नेटवर्क स्लाइसिंग एक एकल भौतिक 5G नेटवर्क को कई वर्चुअल नेटवर्क में विभाजित करने की अनुमति देता है, जिनमें से प्रत्येक को स्वायत्त ड्राइविंग या स्मार्ट शहरों जैसे विशिष्ट अनुप्रयोग के लिए अनुकूलित किया जाता है।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_1_6",
+    "subject": "Current Affairs",
+    "topic": "Emerging Technology (AI & Deepfake)",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of GPT in the recently seen 'Chat-GPT'?",
+      "hi": "हाल ही में समाचारों में देखी गई 'चैट-जी.पी.टी.' में, जी.पी.टी. का पूर्ण रूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Generative Pre-trained Transformer",
+        "Glutamic Pyruvic Transaminase",
+        "GUID Partition Table",
+        "Grubbed Pegboard Test"
+      ],
+      "hi": [
+        "जेनरेटिव प्री-ट्रेंड ट्रांसफॉर्मर",
+        "ग्लूटामिक पाइरुविक ट्रांसएमिनेज़",
+        "जी.यू. आई.डी. पार्टिशन टेबल",
+        "ग्रूब्ड पेगबोर्ड टेस्ट"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> GPT stands for Generative Pre-trained Transformer. It is an AI-based large language model developed by OpenAI, capable of understanding and generating human-like text.",
+      "hi": "• <b>अवधारणा:</b> जी.पी.टी. का पूर्ण रूप 'जेनरेटिव प्री-ट्रेंड ट्रांसफॉर्मर' है। यह OpenAI द्वारा विकसित एक AI-आधारित भाषा मॉडल है, जो मानव जैसी भाषा समझने और जवाब देने में सक्षम है।"
+    },
+    "whyWrong": {
+      "en": "• Option (b) Glutamic Pyruvic Transaminase (GPT) is a liver enzyme (also known as ALT) measured in medical blood tests. • Option (c) GUID Partition Table is a standard for the layout of partition tables on a physical storage device. • Option (d) Grubbed Pegboard Test is a psychological test for motor dexterity.",
+      "hi": "• विकल्प (b) ग्लूटामिक पाइरुविक ट्रांसएमिनेज़ (GPT) एक लिवर एंजाइम (ALT) है, जो रक्त परीक्षण में मापा जाता है। • विकल्प (c) GUID पार्टिशन टेबल भौतिक स्टोरेज डिवाइस पर पार्टिशन लेआउट का एक मानक है। • विकल्प (d) ग्रूब्ड पेगबोर्ड टेस्ट मोटर निपुणता के लिए एक मनोवैज्ञानिक परीक्षण है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> GPT (AI) vs GPT (Medical Enzyme/ALT). • <b>🎯 Next Exam Twist:</b> Questions on LLMs (Large Language Models) like Claude, Gemini, or Llama are highly probable.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जी.पी.टी. (AI) बनाम जी.पी.टी. (मेडिकल एंजाइम/ALT)। • <b>🎯 अगला संभावित सवाल:</b> क्लॉड (Claude), जेमिनी (Gemini) या लामा (Llama) जैसे LLMs पर सवाल पूछे जा सकते हैं।"
+    },
+    "didYouKnow": {
+      "en": "OpenAI released ChatGPT in November 2022, which triggered a global AI race. The 'Transformer' architecture, introduced by Google researchers in 2017, is the foundation for all modern LLMs.",
+      "hi": "OpenAI ने नवंबर 2022 में ChatGPT लॉन्च किया, जिसने वैश्विक AI दौड़ शुरू कर दी। 2017 में गूगल शोधकर्ताओं द्वारा पेश किया गया 'ट्रांसफॉर्मर' आर्किटेक्चर सभी आधुनिक LLMs की नींव है।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_2_7",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC TRE 4.0",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 4.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the name of India's first 3D printed humanoid robot?",
+      "hi": "भारत में प्रथम 3d मुद्रित मानव जैसे रोबोट का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Indro",
+        "Robocop",
+        "Mitra",
+        "Manav"
+      ],
+      "hi": [
+        "इंद्रो",
+        "रॉबकॉप",
+        "मित्र",
+        "मानव"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• 'Manav' is India's first 3D-printed humanoid robot. It was unveiled at IIT-Bombay's Techfest in 2014-2015 and was developed by Diwakar Vaish.",
+      "hi": "• 'मानव' भारत का पहला 3डी मुद्रित मानवरूपी रोबोट है। इसे 2014-2015 में IIT-बॉम्बे के टेकफेस्ट में पेश किया गया था और इसे दिवाकर वैश द्वारा विकसित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "• 'Indro' is a humanoid robot developed for educational purposes. • 'Mitra' is a service robot developed by Invento Robotics, often seen in hospitals and malls. • 'Robocop' is a fictional character, not a real Indian robot.",
+      "hi": "• 'इंद्रो' शैक्षिक उद्देश्यों के लिए विकसित एक मानवरूपी रोबोट है। • 'मित्र' Invento Robotics द्वारा विकसित एक सर्विस रोबोट है, जो अक्सर अस्पतालों और मॉल में देखा जाता है। • 'रॉबकॉप' एक काल्पनिक पात्र है, वास्तविक भारतीय रोबोट नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Manav (3D printed) vs Mitra (Service robot). • <b>🎯 Next Exam Twist:</b> Questions on 'Vyommitra' (ISRO's space humanoid) are highly likely.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मानव (3D मुद्रित) बनाम मित्र (सर्विस रोबोट)। • <b>🎯 अगला संभावित सवाल:</b> 'व्योममित्र' (ISRO का अंतरिक्ष मानवरूपी रोबोट) पर सवाल पूछे जाने की संभावना है।"
+    },
+    "didYouKnow": {
+      "en": "Manav is approximately 2 feet tall and contains 21 sensors, including cameras in its eyes and microphones on both sides of its head.",
+      "hi": "मानव लगभग 2 फीट लंबा है और इसमें 21 सेंसर लगे हैं, जिसमें आंखों में कैमरे और सिर के दोनों तरफ माइक्रोफोन शामिल हैं।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_3_1",
+    "subject": "Current Affairs",
+    "topic": "ISRO & Space Missions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "29 January 2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is true about ISRO's GSLV-F15 mission?",
+      "hi": "इसरो के GSLV-F15 मिशन के बारे में क्या सत्य है?"
+    },
+    "options": {
+      "en": [
+        "It carried the NVS-02 satellite",
+        "It was ISRO's 101st launch from Sriharikota",
+        "It was ISRO's 100th launch from Sriharikota",
+        "More than one of the above"
+      ],
+      "hi": [
+        "इससे NVS-02 उपग्रह को ले जाया गया",
+        "यह श्रीहरिकोटा से इसरो का 101वां प्रक्षेपण था",
+        "यह श्रीहरिकोटा से इसरो का 100वां प्रक्षेपण था",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• GSLV-F15 was launched on 29 Jan 2025, carrying the NVS-02 navigation satellite. It marked the 100th launch mission from the Satish Dhawan Space Centre, Sriharikota.",
+      "hi": "• GSLV-F15 को 29 जनवरी 2025 को लॉन्च किया गया, जो NVS-02 नेविगेशन उपग्रह ले गया था। यह सतीश धवन अंतरिक्ष केंद्र, श्रीहरिकोटा से 100वां प्रक्षेपण मिशन था।"
+    },
+    "whyWrong": {
+      "en": "• Options (a) and (c) are both factually correct, making (d) the appropriate choice.",
+      "hi": "• विकल्प (a) और (c) दोनों तथ्यात्मक रूप से सही हैं, इसलिए (d) सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Always check if 'More than one' is an option when multiple statements seem correct. • <b>🎯 Next Exam Twist:</b> NavIC system details and GTO (Geostationary Transfer Orbit) failures are high-yield topics.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> हमेशा जांचें कि क्या 'उपर्युक्त में से एक से अधिक' विकल्प मौजूद है जब कई कथन सही लग रहे हों। • <b>🎯 अगला संभावित सवाल:</b> NavIC प्रणाली का विवरण और GTO (भू-समकालिक स्थानांतरण कक्षा) की विफलताएं उच्च-उपज वाले विषय हैं।"
+    },
+    "didYouKnow": {
+      "en": "The mission faced a setback during orbit-raising due to an oxidizer valve failure, leaving the satellite in a non-operational elliptical orbit.",
+      "hi": "ऑक्सीडाइज़र वाल्व के न खुलने के कारण कक्षा-वृद्धि के दौरान मिशन को झटका लगा, जिससे उपग्रह एक गैर-कार्यशील दीर्घवृत्तीय कक्षा में रह गया।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_4_2",
+    "subject": "Current Affairs",
+    "topic": "ISRO & Space Missions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "22 July 2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What is the name of the lander part of the Chandrayaan-2 spacecraft recently launched by India?",
+      "hi": "भारत द्वारा हाल ही में प्रक्षेपित किए गए अंतरिक्षयान चंद्रयान-2 के एक भाग लैंडर का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Vikram",
+        "Pragyan",
+        "Rover",
+        "Satish",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विक्रम",
+        "प्रज्ञान",
+        "रोवर",
+        "सतीश",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• Chandrayaan-2's lander was named 'Vikram' after Dr. Vikram Sarabhai, the father of the Indian space program.",
+      "hi": "• चंद्रयान-2 के लैंडर का नाम भारतीय अंतरिक्ष कार्यक्रम के जनक डॉ. विक्रम साराभाई के नाम पर 'विक्रम' रखा गया था।"
+    },
+    "whyWrong": {
+      "en": "• 'Pragyan' was the name of the rover carried by the Vikram lander. • 'Satish' refers to Satish Dhawan Space Centre, not a spacecraft part.",
+      "hi": "• 'प्रज्ञान' विक्रम लैंडर द्वारा ले जाए गए रोवर का नाम था। • 'सतीश' सतीश धवन अंतरिक्ष केंद्र को संदर्भित करता है, न कि अंतरिक्ष यान के किसी भाग को।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vikram (Lander) vs Pragyan (Rover). • <b>🎯 Next Exam Twist:</b> Chandrayaan-3 lander (Vikram) and rover (Pragyan) names remained the same.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विक्रम (लैंडर) बनाम प्रज्ञान (रोवर)। • <b>🎯 अगला संभावित सवाल:</b> चंद्रयान-3 के लैंडर (विक्रम) और रोवर (प्रज्ञान) के नाम वही रहे।"
+    },
+    "didYouKnow": {
+      "en": "Chandrayaan-2 was launched on 22 July 2019 using the GSLV Mk-III M1 launch vehicle.",
+      "hi": "चंद्रयान-2 को 22 जुलाई 2019 को GSLV Mk-III M1 प्रक्षेपण यान का उपयोग करके लॉन्च किया गया था।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_5_3",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Satellites are used for:",
+      "hi": "उपग्रह (Satellites) का उपयोग किया जाता है-"
+    },
+    "options": {
+      "en": [
+        "Generating energy",
+        "Television",
+        "Radio",
+        "Light",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ऊर्जा पैदा करने के लिए",
+        "टेलीविजन के लिए",
+        "रेडियो के लिए",
+        "प्रकाश हेतु",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• Satellites are used for communication, broadcasting, weather forecasting, and navigation. Since both Television (broadcasting) and Radio (communication) are correct, the answer is 'More than one'.",
+      "hi": "• उपग्रहों का उपयोग संचार, प्रसारण, मौसम पूर्वानुमान और नेविगेशन के लिए किया जाता है। चूंकि टेलीविजन (प्रसारण) और रेडियो (संचार) दोनों सही हैं, इसलिए उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "• Satellites do not generate energy (they use solar panels to power themselves) nor do they provide light to Earth.",
+      "hi": "• उपग्रह ऊर्जा उत्पन्न नहीं करते (वे खुद को बिजली देने के लिए सौर पैनलों का उपयोग करते हैं) और न ही वे पृथ्वी को प्रकाश प्रदान करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Artificial satellites (man-made) vs Natural satellites (like the Moon). • <b>🎯 Next Exam Twist:</b> Types of orbits (LEO, MEO, GEO) and their specific uses.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कृत्रिम उपग्रह (मानव निर्मित) बनाम प्राकृतिक उपग्रह (जैसे चंद्रमा)। • <b>🎯 अगला संभावित सवाल:</b> कक्षाओं के प्रकार (LEO, MEO, GEO) और उनके विशिष्ट उपयोग।"
+    },
+    "didYouKnow": {
+      "en": "An artificial satellite is an electronic device sent for a specific purpose to orbit Earth or other celestial bodies.",
+      "hi": "कृत्रिम उपग्रह एक विशेष प्रयोजन से पृथ्वी या अन्य खगोलीय पिंडों की परिक्रमा करने के लिए भेजा गया एक इलेक्ट्रॉनिक उपकरण है।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_6_4",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "When was INSAT-2A launched?",
+      "hi": "इन्सैट-2A कब छोड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "4 February 1975",
+        "18 May 1974",
+        "10 July 1992",
+        "19 April 1975"
+      ],
+      "hi": [
+        "4 फरवरी 1975",
+        "18 मई 1974",
+        "10 जुलाई 1992",
+        "19 अप्रैल 1975"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• INSAT-2A was launched on 10 July 1992 from French Guiana.",
+      "hi": "• इन्सैट-2A को 10 जुलाई 1992 को फ्रेंच गुयाना से लॉन्च किया गया था।"
+    },
+    "whyWrong": {
+      "en": "• 19 April 1975 is the launch date of Aryabhata, India's first satellite. • 18 May 1974 is the date of India's first nuclear test (Smiling Buddha).",
+      "hi": "• 19 अप्रैल 1975 भारत के पहले उपग्रह 'आर्यभट्ट' की लॉन्च तिथि है। • 18 मई 1974 भारत के पहले परमाणु परीक्षण (स्माइलिंग बुद्धा) की तिथि है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Aryabhata (1975) vs INSAT series (Communication satellites). • <b>🎯 Next Exam Twist:</b> Questions on the evolution of Indian communication satellites (INSAT to GSAT).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आर्यभट्ट (1975) बनाम इन्सैट श्रृंखला (संचार उपग्रह)। • <b>🎯 अगला संभावित सवाल:</b> भारतीय संचार उपग्रहों (INSAT से GSAT) के विकास पर सवाल।"
+    },
+    "didYouKnow": {
+      "en": "INSAT-2A was the first satellite in the second generation of the Indian National Satellite System.",
+      "hi": "इन्सैट-2A भारतीय राष्ट्रीय उपग्रह प्रणाली की दूसरी पीढ़ी का पहला उपग्रह था।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p24_7_1",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who was the inventor of Radar?",
+      "hi": "राडार का आविष्कारक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Robert Watson",
+        "Fleming",
+        "Bush Wall",
+        "Austin"
+      ],
+      "hi": [
+        "रॉबर्ट वाटसन",
+        "फ्‍लेमिंग",
+        "बुश वाल",
+        "ऑस्टिन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> RADAR stands for Radio Detection and Ranging. Scottish physicist Robert Watson-Watt developed the first practical radar system in 1935.",
+      "hi": "• <b>अवधारणा:</b> राडार (RADAR) का अर्थ 'रेडियो डिटेक्शन एंड रेंजिंग' है। स्कॉटिश भौतिकविद रॉबर्ट वाटसन-वॉट ने 1935 में पहली व्यावहारिक राडार प्रणाली विकसित की थी।"
+    },
+    "whyWrong": {
+      "en": "• Fleming is known for the discovery of Penicillin (Alexander Fleming). • Bush Wall and Austin are not associated with the invention of Radar.",
+      "hi": "• फ्लेमिंग पेनिसिलिन की खोज (अलेक्जेंडर फ्लेमिंग) के लिए जाने जाते हैं। • बुश वाल और ऑस्टिन राडार के आविष्कार से संबंधित नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Radar (Watson-Watt) vs Radio (Marconi). • <b>🎯 Next Exam Twist:</b> Applications of Radar in modern aviation and defense.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> राडार (वाटसन-वॉट) बनाम रेडियो (मार्कोनी)। • <b>🎯 अगला संभावित सवाल:</b> आधुनिक विमानन और रक्षा में राडार के अनुप्रयोग।"
+    },
+    "didYouKnow": {
+      "en": "Radar was extensively used during World War II to provide early warnings of incoming enemy aircraft.",
+      "hi": "द्वितीय विश्व युद्ध के दौरान दुश्मन के विमानों की पूर्व चेतावनी देने के लिए राडार का व्यापक रूप से उपयोग किया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_1_2",
+    "subject": "Science",
+    "topic": "Nobel Prize & Science",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Sir C.V. Raman was awarded the Nobel Prize in Physics in-",
+      "hi": "सर सी.वी. रमन को भौतिकी का नोबेल पुरस्कार प्राप्त हुआ था-"
+    },
+    "options": {
+      "en": [
+        "1928",
+        "1930",
+        "1932",
+        "1950"
+      ],
+      "hi": [
+        "सन् 1928 में",
+        "सन् 1930 में",
+        "सन् 1932 में",
+        "सन् 1950 में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Sir C.V. Raman received the Nobel Prize in Physics in 1930 for his work on the scattering of light and for the discovery of the effect named after him (Raman Effect).<br>• He was the first Asian to receive a Nobel Prize in any branch of science.",
+      "hi": "• <b>तथ्य:</b> सर सी.वी. रमन को प्रकाश के प्रकीर्णन पर उनके काम और उनके नाम पर रखे गए प्रभाव (रमन प्रभाव) की खोज के लिए 1930 में भौतिकी का नोबेल पुरस्कार मिला।<br>• वे विज्ञान की किसी भी शाखा में नोबेल पुरस्कार पाने वाले पहले एशियाई थे।"
+    },
+    "whyWrong": {
+      "en": "• 1928: This is the year the Raman Effect was discovered (February 28, celebrated as National Science Day).<br>• 1932 & 1950: These years are not associated with his Nobel recognition.",
+      "hi": "• 1928: यह वह वर्ष है जब रमन प्रभाव की खोज हुई थी (28 फरवरी, जिसे राष्ट्रीय विज्ञान दिवस के रूप में मनाया जाता है)।<br>• 1932 और 1950: ये वर्ष उनके नोबेल सम्मान से संबंधित नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Discovery Year (1928) vs Nobel Prize Year (1930).<br>• <b>🎯 Next Exam Twist:</b> Question on 'National Science Day' (Feb 28) is a frequent follow-up.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> खोज का वर्ष (1928) बनाम नोबेल पुरस्कार का वर्ष (1930)।<br>• <b>🎯 अगला संभावित सवाल:</b> 'राष्ट्रीय विज्ञान दिवस' (28 फरवरी) पर प्रश्न एक सामान्य अनुवर्ती सवाल है।"
+    },
+    "didYouKnow": {
+      "en": "• Raman Effect is the inelastic scattering of photons by matter, meaning the energy of the scattered photon changes.",
+      "hi": "• रमन प्रभाव पदार्थ द्वारा फोटॉन का अप्रत्यास्थ प्रकीर्णन है, जिसका अर्थ है कि प्रकीर्णित फोटॉन की ऊर्जा बदल जाती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_2_3",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Raman effect is caused by Sir C.V. Raman. Which of the following statements is correct about the 'Raman Effect'?",
+      "hi": "रमन प्रभाव सर सी.वी. रमन के कारण है। ‘रमन प्रभाव’ के बारे में निम्नलिखित में से कौन-सा कथन सही है?"
+    },
+    "options": {
+      "en": [
+        "Raman effect is an example of elastic scattering of light.",
+        "The frequency of scattered light increases and decreases after scattering.",
+        "The frequency of incident light can only decrease after scattering.",
+        "None of the above"
+      ],
+      "hi": [
+        "रमन प्रभाव प्रकाश के प्रत्यास्थ प्रकीर्णन का एक उदाहरण है।",
+        "प्रकीर्णित प्रकाश की आवृत्ति प्रकीर्णन के बाद बढ़ती भी है और घटती भी है।",
+        "आपतित प्रकाश की आवृत्ति प्रकीर्णन के बाद केवल कम हो सकती है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Raman scattering is the <i>inelastic</i> scattering of a photon. In this process, the energy (and frequency) of the scattered photon changes compared to the incident photon.<br>• It can result in a frequency shift (Stokes or Anti-Stokes lines).",
+      "hi": "• <b>अवधारणा:</b> रमन प्रकीर्णन फोटॉन का <i>अप्रत्यास्थ</i> (inelastic) प्रकीर्णन है। इस प्रक्रिया में, प्रकीर्णित फोटॉन की ऊर्जा (और आवृत्ति) आपतित फोटॉन की तुलना में बदल जाती है।<br>• इसके परिणामस्वरूप आवृत्ति में बदलाव (स्टोक्स या एंटी-स्टोक्स रेखाएं) हो सकता है।"
+    },
+    "whyWrong": {
+      "en": "• Elastic scattering (Option A) refers to Rayleigh scattering, where frequency remains constant.<br>• Option C is incorrect because frequency can increase (Anti-Stokes) as well as decrease (Stokes).",
+      "hi": "• प्रत्यास्थ प्रकीर्णन (विकल्प A) रेले प्रकीर्णन को संदर्भित करता है, जहाँ आवृत्ति स्थिर रहती है।<br>• विकल्प C गलत है क्योंकि आवृत्ति बढ़ (एंटी-स्टोक्स) भी सकती है और घट (स्टोक्स) भी सकती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Rayleigh Scattering (Elastic, constant frequency) vs Raman Scattering (Inelastic, variable frequency).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रेले प्रकीर्णन (प्रत्यास्थ, स्थिर आवृत्ति) बनाम रमन प्रकीर्णन (अप्रत्यास्थ, परिवर्तनीय आवृत्ति)।"
+    },
+    "didYouKnow": {
+      "en": "• Raman spectroscopy is widely used in chemistry to identify molecules based on their vibrational modes.",
+      "hi": "• रमन स्पेक्ट्रोस्कोपी का उपयोग रसायन विज्ञान में अणुओं को उनके कंपन मोड के आधार पर पहचानने के लिए व्यापक रूप से किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_3_4",
+    "subject": "Science",
+    "topic": "Nobel Prize & Science",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "For which work did Einstein receive the 'Nobel Prize'?",
+      "hi": "आइंस्टीन को ‘नोबेल प्राइज’ किस कार्य पर मिला?"
+    },
+    "options": {
+      "en": [
+        "Relativity",
+        "Bose-Einstein Condensate",
+        "Equivalence of Mass and Energy",
+        "Photoelectric Effect",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आपेक्षिकता",
+        "बोस-आइंस्टीन संघनन",
+        "संहति एवं ऊर्जा की तुल्यता",
+        "प्रकाश-विद्युत प्रभाव",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Albert Einstein was awarded the 1921 Nobel Prize in Physics (awarded in 1922) specifically for his explanation of the 'Photoelectric Effect'.",
+      "hi": "• <b>तथ्य:</b> अल्बर्ट आइंस्टीन को 1921 का भौतिकी का नोबेल पुरस्कार (1922 में प्रदान किया गया) विशेष रूप से 'प्रकाश-विद्युत प्रभाव' की उनकी व्याख्या के लिए दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "• Relativity (Option A) and Mass-Energy Equivalence (Option C) are his most famous theories but were not the basis for his Nobel Prize.",
+      "hi": "• आपेक्षिकता (विकल्प A) और द्रव्यमान-ऊर्जा तुल्यता (विकल्प C) उनके सबसे प्रसिद्ध सिद्धांत हैं, लेकिन वे उनके नोबेल पुरस्कार का आधार नहीं थे।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Students often mistakenly link Einstein's Nobel to the Theory of Relativity. Always remember it was the Photoelectric Effect.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> छात्र अक्सर गलती से आइंस्टीन के नोबेल को सापेक्षता के सिद्धांत से जोड़ देते हैं। हमेशा याद रखें कि यह प्रकाश-विद्युत प्रभाव था।"
+    },
+    "didYouKnow": {
+      "en": "• The Photoelectric Effect proved the particle nature of light (photons), which was crucial for the development of quantum mechanics.",
+      "hi": "• प्रकाश-विद्युत प्रभाव ने प्रकाश (फोटॉन) की कण प्रकृति को सिद्ध किया, जो क्वांटम यांत्रिकी के विकास के लिए महत्वपूर्ण था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_4_5",
+    "subject": "Science",
+    "topic": "Atomic Theory",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Name the scientist who said that matter can be converted into energy-",
+      "hi": "उस वैज्ञानिक का नाम बताएं, जिसने कहा था कि पदार्थ को ऊर्जा में बदला जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "Boyle",
+        "Lavoisier",
+        "Avogadro",
+        "Einstein",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बॉयल",
+        "लेवोजियर",
+        "आवोगाद्रो",
+        "आइंस्टीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Formula:</b> E = mc², where E is energy, m is mass, and c is the speed of light.<br>• Einstein proposed that mass and energy are interchangeable.",
+      "hi": "• <b>सूत्र:</b> E = mc², जहाँ E ऊर्जा है, m द्रव्यमान है, और c प्रकाश की गति है।<br>• आइंस्टीन ने प्रस्तावित किया कि द्रव्यमान और ऊर्जा आपस में परिवर्तनीय हैं।"
+    },
+    "whyWrong": {
+      "en": "• Boyle: Known for gas laws (Boyle's Law).<br>• Lavoisier: Known as the father of modern chemistry (Law of Conservation of Mass).<br>• Avogadro: Known for Avogadro's Law and the mole concept.",
+      "hi": "• बॉयल: गैस नियमों (बॉयल का नियम) के लिए जाने जाते हैं।<br>• लेवोजियर: आधुनिक रसायन विज्ञान के जनक (द्रव्यमान संरक्षण का नियम) के रूप में जाने जाते हैं।<br>• आवोगाद्रो: आवोगाद्रो के नियम और मोल अवधारणा के लिए जाने जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> The value of 'c' (speed of light) is approx 3 × 10⁸ m/s, which explains why a small amount of mass releases huge energy.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> 'c' (प्रकाश की गति) का मान लगभग 3 × 10⁸ m/s है, जो बताता है कि द्रव्यमान की एक छोटी मात्रा भारी ऊर्जा क्यों छोड़ती है।"
+    },
+    "didYouKnow": {
+      "en": "• This mass-energy equivalence is the fundamental principle behind nuclear power and the energy produced by stars.",
+      "hi": "• यह द्रव्यमान-ऊर्जा तुल्यता परमाणु ऊर्जा और तारों द्वारा उत्पादित ऊर्जा के पीछे का मूलभूत सिद्धांत है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_5_6",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which scientist discovered the telescope?",
+      "hi": "टेलीस्कोप की खोज किस वैज्ञानिक ने की थी?"
+    },
+    "options": {
+      "en": [
+        "Newton",
+        "James Watt",
+        "Humphry Davy",
+        "Galileo"
+      ],
+      "hi": [
+        "न्यूटन",
+        "जेम्स वॉट",
+        "हम्फी डेवी",
+        "गैलीलियो"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Galileo Galilei is credited with significantly improving the telescope and using it for astronomical observations in 1609.",
+      "hi": "• <b>तथ्य:</b> गैलीलियो गैलीली को टेलीस्कोप में काफी सुधार करने और 1609 में खगोलीय अवलोकनों के लिए इसका उपयोग करने का श्रेय दिया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Newton: Invented the reflecting telescope.<br>• James Watt: Known for the steam engine.<br>• Humphry Davy: Known for the miner's safety lamp and electrolysis.",
+      "hi": "• न्यूटन: परावर्तक टेलीस्कोप का आविष्कार किया।<br>• जेम्स वॉट: भाप के इंजन के लिए जाने जाते हैं।<br>• हम्फी डेवी: खनिकों की सुरक्षा लैंप और इलेक्ट्रोलिसिस के लिए जाने जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hans Lippershey is often cited as the inventor of the first patent, but Galileo is the one who pioneered its use in astronomy.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हंस लिपरशे को अक्सर पहले पेटेंट के आविष्कारक के रूप में उद्धृत किया जाता है, लेकिन गैलीलियो वह व्यक्ति हैं जिन्होंने खगोल विज्ञान में इसके उपयोग का बीड़ा उठाया।"
+    },
+    "didYouKnow": {
+      "en": "• Galileo's observations of the moons of Jupiter provided evidence for the heliocentric model.",
+      "hi": "• बृहस्पति के चंद्रमाओं के गैलीलियो के अवलोकनों ने सूर्य-केंद्रित मॉडल के लिए प्रमाण प्रदान किए।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_6_7",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who invented the airplane at the beginning of this century?",
+      "hi": "इस सदी की शुरुआत में हवाई जहाज का आविष्कार किसने किया था?"
+    },
+    "options": {
+      "en": [
+        "Wright Brothers",
+        "James Watt",
+        "Humphry Davy",
+        "Von Braun"
+      ],
+      "hi": [
+        "राइट ब्रदर्स",
+        "जेम्स वॉट",
+        "हम्फी डेवी",
+        "वोन ब्राउन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Orville and Wilbur Wright (Wright Brothers) achieved the first powered, sustained, and controlled airplane flight on December 17, 1903.",
+      "hi": "• <b>तथ्य:</b> ओरविल और विल्बर राइट (राइट ब्रदर्स) ने 17 दिसंबर, 1903 को पहली संचालित, निरंतर और नियंत्रित हवाई जहाज की उड़ान हासिल की।"
+    },
+    "whyWrong": {
+      "en": "• Von Braun: Known for rocket technology (V-2 rocket).",
+      "hi": "• वोन ब्राउन: रॉकेट तकनीक (V-2 रॉकेट) के लिए जाने जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> The date (1903) is a classic static GK question.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> तारीख (1903) एक क्लासिक स्टेटिक जीके प्रश्न है।"
+    },
+    "didYouKnow": {
+      "en": "• The Wright brothers' first flight lasted only 12 seconds and covered 120 feet.",
+      "hi": "• राइट ब्रदर्स की पहली उड़ान केवल 12 सेकंड तक चली और 120 फीट की दूरी तय की।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_7_8",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Modern telephone uses-",
+      "hi": "आधुनिक टेलीफोन उपयोग करता है-"
+    },
+    "options": {
+      "en": [
+        "Radio waves",
+        "Sound waves",
+        "Visible light",
+        "Magnet"
+      ],
+      "hi": [
+        "रेडियो तरंगों का",
+        "ध्वनि तरंगों का",
+        "दृश्य प्रकाश का",
+        "चुंबक का"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Modern mobile and wireless communication systems rely on radio waves (electromagnetic waves) to transmit data over long distances.",
+      "hi": "• <b>अवधारणा:</b> आधुनिक मोबाइल और वायरलेस संचार प्रणालियाँ लंबी दूरी पर डेटा संचारित करने के लिए रेडियो तरंगों (विद्युत चुम्बकीय तरंगों) पर निर्भर करती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Sound waves: These are mechanical waves and cannot travel through a vacuum or over long distances without conversion to electrical/radio signals.",
+      "hi": "• ध्वनि तरंगें: ये यांत्रिक तरंगें हैं और विद्युत/रेडियो संकेतों में परिवर्तित हुए बिना निर्वात या लंबी दूरी तक यात्रा नहीं कर सकती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Telephone converts sound waves into electrical signals, which are then transmitted via radio waves in modern systems.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टेलीफोन ध्वनि तरंगों को विद्युत संकेतों में परिवर्तित करता है, जिन्हें आधुनिक प्रणालियों में रेडियो तरंगों के माध्यम से प्रेषित किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• Radio waves are part of the electromagnetic spectrum with frequencies ranging from 3 kHz to 300 GHz.",
+      "hi": "• रेडियो तरंगें विद्युत चुम्बकीय स्पेक्ट्रम का हिस्सा हैं जिनकी आवृत्ति 3 kHz से 300 GHz तक होती है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p25_8_1",
+    "subject": "Current Affairs",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not a result of the Science, Technology and Innovation Policy 2020?",
+      "hi": "निम्नलिखित में से क्या विज्ञान, प्रौद्योगिकी और नवाचार नीति 2020 का परिणाम नहीं था?"
+    },
+    "options": {
+      "en": [
+        "One Nation One Subscription",
+        "Research and Innovation Excellence Framework (RIEF)",
+        "Atal Innovation Mission",
+        "More than one of the above"
+      ],
+      "hi": [
+        "एक राष्ट्र एक सदस्यता",
+        "अनुसंधान और नवाचार उत्कृष्टता फ्रेमवर्क (आरआईईएफ)",
+        "अटल इनोवेशन मिशन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Atal Innovation Mission (AIM) was launched in 2016 by NITI Aayog, well before the 2020 policy.",
+      "hi": "• <b>तथ्य:</b> अटल इनोवेशन मिशन (AIM) 2016 में नीति आयोग द्वारा शुरू किया गया था, जो 2020 की नीति से काफी पहले था।"
+    },
+    "whyWrong": {
+      "en": "• One Nation One Subscription and RIEF were key proposals under the STIP 2020.",
+      "hi": "• 'एक राष्ट्र एक सदस्यता' और RIEF, STIP 2020 के तहत प्रमुख प्रस्ताव थे।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Always check the launch year of major government missions (AIM = 2016).",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> प्रमुख सरकारी मिशनों के लॉन्च वर्ष (AIM = 2016) की हमेशा जांच करें।"
+    },
+    "didYouKnow": {
+      "en": "• The Atal Innovation Mission aims to create and promote an ecosystem of innovation and entrepreneurship across the country.",
+      "hi": "• अटल इनोवेशन मिशन का उद्देश्य देश भर में नवाचार और उद्यमिता के पारिस्थितिकी तंत्र को बनाना और बढ़ावा देना है।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p26_1_2",
+    "subject": "Science",
+    "topic": "Atmosphere & Winds",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher/Headmaster",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "On a rainy day-",
+      "hi": "एक बरसाती दिन में-"
+    },
+    "options": {
+      "en": [
+        "Dry and wet bulb thermometers show the same reading.",
+        "Dry bulb thermometer shows a lower reading than wet bulb thermometer.",
+        "Dry bulb thermometer shows a higher reading than wet bulb thermometer.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शुष्क एवं आर्द्र बल्ब तापमापी समान माप दर्शाते हैं।",
+        "शुष्क बल्ब तापमापी, आर्द्र बल्ब तापमापी की तुलना में कम माप दर्शाता है।",
+        "शुष्क बल्ब तापमापी, आर्द्र बल्ब तापमापी की तुलना में ज्यादा माप दर्शाता है।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A wet bulb thermometer measures temperature by evaporation. On a rainy day, the relative humidity is high, but the wet bulb still experiences evaporative cooling, making its reading lower than the dry bulb thermometer.<br>• The dry bulb thermometer measures the actual ambient air temperature.",
+      "hi": "• <b>अवधारणा:</b> आर्द्र बल्ब तापमापी वाष्पीकरण द्वारा तापमान मापता है। बरसाती दिन में सापेक्ष आर्द्रता अधिक होती है, फिर भी आर्द्र बल्ब वाष्पीकृत शीतलता का अनुभव करता है, जिससे उसका पाठ्यांक शुष्क बल्ब तापमापी से कम होता है।<br>• शुष्क बल्ब तापमापी वास्तविक परिवेशी वायु तापमान को मापता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Readings are only equal when relative humidity is 100% (saturation).<br>• (b) The dry bulb is never lower than the wet bulb in standard atmospheric conditions.",
+      "hi": "• (a) पाठ्यांक केवल तब समान होते हैं जब सापेक्ष आर्द्रता 100% (संतृप्ति) हो।<br>• (b) मानक वायुमंडलीय स्थितियों में शुष्क बल्ब कभी भी आर्द्र बल्ब से कम नहीं होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Humidity 100% → Dry Bulb = Wet Bulb. Humidity < 100% → Dry Bulb > Wet Bulb.<br>• <b>🎯 Next Exam Twist:</b> What happens to the difference between dry and wet bulb readings as humidity decreases? (It increases).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आर्द्रता 100% → शुष्क बल्ब = आर्द्र बल्ब। आर्द्रता < 100% → शुष्क बल्ब > आर्द्र बल्ब।<br>• <b>🎯 अगला संभावित सवाल:</b> जैसे-जैसे आर्द्रता कम होती है, शुष्क और आर्द्र बल्ब के पाठ्यांकों के बीच का अंतर क्या होता है? (यह बढ़ता है)।"
+    },
+    "didYouKnow": {
+      "en": "The difference between dry and wet bulb temperatures is used to calculate the dew point and relative humidity using a psychrometric chart.",
+      "hi": "शुष्क और आर्द्र बल्ब तापमान के बीच के अंतर का उपयोग साइक्रोमेट्रिक चार्ट का उपयोग करके ओसांक (dew point) और सापेक्ष आर्द्रता की गणना करने के लिए किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p26_2_3",
+    "subject": "Science",
+    "topic": "Defence & International",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "N/A",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is/are correct about 'Akashtir'?",
+      "hi": "आकाशतीर के बारे में निम्न में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Akashtir is the core of the Indian Army's air defence system.",
+        "It seamlessly integrates India's comprehensive C4ISR system.",
+        "It represents a strategic shift from passive defence to active retaliation.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आकाशतीर भारतीय सेना की एयर डिफेंस प्रणाली का मूल है।",
+        "यह भारत की व्यापक C4ISR प्रणाली को सहजता से एकीकृत करता है।",
+        "यह निष्क्रिय रक्षा से सक्रिय प्रतिकार के रणनीतिक बदलाव को दर्शाता है।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Akashtir is an automated Air Defence Control and Reporting System (AD C&R System) developed by BEL.<br>• It integrates various air defence units, radars, and weapon systems into a single network, enabling coordinated action and shifting strategy from passive to active defence.",
+      "hi": "• <b>अवधारणा:</b> आकाशतीर BEL द्वारा विकसित एक स्वचालित एयर डिफेंस कंट्रोल एंड रिपोर्टिंग सिस्टम (AD C&R System) है।<br>• यह विभिन्न एयर डिफेंस इकाइयों, रडार और हथियार प्रणालियों को एक नेटवर्क में एकीकृत करता है, जिससे समन्वित कार्रवाई संभव होती है और रणनीति निष्क्रिय से सक्रिय रक्षा की ओर स्थानांतरित होती है।"
+    },
+    "whyWrong": {
+      "en": "• All statements (a), (b), and (c) are factually correct regarding the functionality and strategic importance of the Akashtir system.",
+      "hi": "• आकाशतीर प्रणाली की कार्यक्षमता और रणनीतिक महत्व के संबंध में सभी कथन (a), (b) और (c) तथ्यात्मक रूप से सही हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> C4ISR stands for Command, Control, Communications, Computers, Intelligence, Surveillance, and Reconnaissance.<br>• <b>🎯 Next Exam Twist:</b> Which organization developed Akashtir? (Bharat Electronics Limited - BEL).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> C4ISR का अर्थ है कमांड, कंट्रोल, कम्युनिकेशंस, कंप्यूटर्स, इंटेलिजेंस, सर्विलांस और रिकोनिसेंस।<br>• <b>🎯 अगला संभावित सवाल:</b> आकाशतीर किस संगठन ने विकसित किया है? (भारत इलेक्ट्रॉनिक्स लिमिटेड - BEL)।"
+    },
+    "didYouKnow": {
+      "en": "Akashtir allows for real-time monitoring of low-altitude airspace, significantly enhancing the reaction time of ground-based air defence systems.",
+      "hi": "आकाशतीर कम ऊंचाई वाले हवाई क्षेत्र की वास्तविक समय में निगरानी करने की अनुमति देता है, जिससे ग्राउंड-बेस्ड एयर डिफेंस सिस्टम की प्रतिक्रिया समय में काफी सुधार होता है।"
+    },
+    "subSubject": "Space & Tech"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p26_3_4",
+    "subject": "Science",
+    "topic": "Atmosphere & Winds",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "N/A",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "A sudden rise in the barometer reading indicates-",
+      "hi": "बैरोमीटर की ऊंचाई में अचानक वृद्धि इंगित करती है-"
+    },
+    "options": {
+      "en": [
+        "Arrival of storm or cyclone",
+        "Possibility of rain",
+        "Dry weather",
+        "Very dry weather",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "तूफान या चक्रवात का आना",
+        "बारिश की संभावना",
+        "शुष्क मौसम",
+        "अत्यंत शुष्क मौसम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A barometer measures atmospheric pressure. Sudden rise indicates high pressure, which is associated with stable, very dry, and clear weather conditions.<br>• Sudden fall indicates low pressure, often preceding storms.",
+      "hi": "• <b>अवधारणा:</b> बैरोमीटर वायुमंडलीय दाब मापता है। अचानक वृद्धि उच्च दाब को इंगित करती है, जो स्थिर, अत्यंत शुष्क और साफ मौसम की स्थिति से जुड़ी है।<br>• अचानक गिरावट निम्न दाब को इंगित करती है, जो अक्सर तूफानों से पहले होती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Sudden fall indicates storms/cyclones.<br>• (b) Slow, gradual fall indicates rain.<br>• (c) Dry weather is indicated by a steady rise, but 'very dry' is the specific indicator for a sudden sharp rise.",
+      "hi": "• (a) अचानक गिरावट तूफान/चक्रवात का संकेत देती है।<br>• (b) धीमी, क्रमिक गिरावट बारिश का संकेत देती है।<br>• (c) शुष्क मौसम स्थिर वृद्धि द्वारा इंगित किया जाता है, लेकिन 'अत्यंत शुष्क' अचानक तेज वृद्धि के लिए विशिष्ट संकेतक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sudden Fall = Storm; Slow Fall = Rain; Sudden Rise = Very Dry; Steady Rise = Fine/Dry Weather.<br>• <b>🎯 Next Exam Twist:</b> What does a slow, gradual fall in barometer reading suggest? (Rain).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अचानक गिरावट = तूफान; धीमी गिरावट = बारिश; अचानक वृद्धि = अत्यंत शुष्क; स्थिर वृद्धि = अच्छा/शुष्क मौसम।<br>• <b>🎯 अगला संभावित सवाल:</b> बैरोमीटर के पाठ्यांक में धीमी, क्रमिक गिरावट क्या दर्शाती है? (बारिश)।"
+    },
+    "didYouKnow": {
+      "en": "The barometer was invented by Evangelista Torricelli in 1643. It uses mercury to balance the atmospheric pressure.",
+      "hi": "बैरोमीटर का आविष्कार 1643 में इवांजेलिस्टा टोरिसेली ने किया था। यह वायुमंडलीय दाब को संतुलित करने के लिए पारे (mercury) का उपयोग करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p26_4_5",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "N/A",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The quartz crystals used in clocks are-",
+      "hi": "घड़ी में प्रयोग होने वाले क्‍वाट्र्ज क्रिस्टल होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Sodium silicate",
+        "Silicon dioxide",
+        "Germanium oxide",
+        "Titanium dioxide",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सोडियम सिलिकेट",
+        "सिलिकन डाइऑक्साइड",
+        "जर्मेनियम ऑक्साइड",
+        "टाइटेनियम डाइऑक्साइड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Quartz is a crystalline form of silicon dioxide (SiO₂).<br>• In clocks, it is used for its piezoelectric properties, where it vibrates at a precise frequency when an electric current is applied, ensuring accurate timekeeping.",
+      "hi": "• <b>अवधारणा:</b> क्वार्ट्ज सिलिकन डाइऑक्साइड (SiO₂) का एक क्रिस्टलीय रूप है।<br>• घड़ियों में, इसका उपयोग इसके पीजोइलेक्ट्रिक गुणों के लिए किया जाता है, जहाँ विद्युत धारा प्रवाहित करने पर यह एक सटीक आवृत्ति पर कंपन करता है, जिससे सटीक समय बना रहता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Sodium silicate is 'water glass', used in detergents/adhesives.<br>• (c) Germanium oxide is used in optical fibers.<br>• (d) Titanium dioxide is a white pigment used in paints and sunscreens.",
+      "hi": "• (a) सोडियम सिलिकेट 'वाटर ग्लास' है, जिसका उपयोग डिटर्जेंट/चिपकने वाले पदार्थों में किया जाता है।<br>• (c) जर्मेनियम ऑक्साइड का उपयोग ऑप्टिकल फाइबर में किया जाता है।<br>• (d) टाइटेनियम डाइऑक्साइड एक सफेद रंगद्रव्य है जिसका उपयोग पेंट और सनस्क्रीन में किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Quartz = SiO₂ (Crystal); Glass = Amorphous SiO₂.<br>• <b>🎯 Next Exam Twist:</b> What property makes quartz useful in watches? (Piezoelectric effect).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्वार्ट्ज = SiO₂ (क्रिस्टल); कांच = अनाकार (Amorphous) SiO₂।<br>• <b>🎯 अगला संभावित सवाल:</b> क्वार्ट्ज को घड़ियों में उपयोगी बनाने वाला गुण कौन सा है? (पीजोइलेक्ट्रिक प्रभाव)।"
+    },
+    "didYouKnow": {
+      "en": "Most quartz crystals used in electronics are synthetic, grown in laboratories to ensure high purity and consistency.",
+      "hi": "इलेक्ट्रॉनिक्स में उपयोग किए जाने वाले अधिकांश क्वार्ट्ज क्रिस्टल सिंथेटिक होते हैं, जिन्हें उच्च शुद्धता और स्थिरता सुनिश्चित करने के लिए प्रयोगशालाओं में उगाया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p26_5_6",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "N/A",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following values is the solar constant?",
+      "hi": "निम्नलिखित में से कौन-सी वैल्यू सोलर स्थिरांक का मान है?"
+    },
+    "options": {
+      "en": [
+        "1.6 kW/m²",
+        "1.4 kW/m²",
+        "1.2 kW/m²",
+        "1.8 kW/m²",
+        "None of the above"
+      ],
+      "hi": [
+        "1.6 kW/m²",
+        "1.4 kW/m²",
+        "1.2 kW/m²",
+        "1.8 kW/m²",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The solar constant is the amount of solar energy received per unit area per second at the top of Earth's atmosphere.<br>• The average value is approximately 1.361 kW/m², which is closest to 1.4 kW/m².",
+      "hi": "• <b>अवधारणा:</b> सोलर स्थिरांक पृथ्वी के वायुमंडल के ऊपरी हिस्से में प्रति इकाई क्षेत्रफल प्रति सेकंड प्राप्त सौर ऊर्जा की मात्रा है।<br>• इसका औसत मान लगभग 1.361 kW/m² है, जो 1.4 kW/m² के सबसे निकट है।"
+    },
+    "whyWrong": {
+      "en": "• Other options (1.6, 1.2, 1.8) are significantly far from the accepted scientific value of ~1.36 kW/m².",
+      "hi": "• अन्य विकल्प (1.6, 1.2, 1.8) ~1.36 kW/m² के स्वीकृत वैज्ञानिक मान से काफी दूर हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Solar constant is not truly 'constant' as it varies with solar activity and Earth's orbit.<br>• <b>🎯 Next Exam Twist:</b> Does the solar constant remain fixed? (No, it varies between 1.360 and 1.367 kW/m²).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सोलर स्थिरांक वास्तव में 'स्थिर' नहीं है क्योंकि यह सौर गतिविधि और पृथ्वी की कक्षा के साथ बदलता रहता है।<br>• <b>🎯 अगला संभावित सवाल:</b> क्या सोलर स्थिरांक स्थिर रहता है? (नहीं, यह 1.360 और 1.367 kW/m² के बीच बदलता रहता है)।"
+    },
+    "didYouKnow": {
+      "en": "The solar constant is also known as total solar irradiance (TSI).",
+      "hi": "सोलर स्थिरांक को कुल सौर विकिरण (TSI) के रूप में भी जाना जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p26_6_7",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "N/A",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "'God Particle' is-",
+      "hi": "‘गॉड पार्टिकल’ है-"
+    },
+    "options": {
+      "en": [
+        "Neutrino",
+        "Higgs Boson",
+        "Meson",
+        "Positron",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "न्यूट्रिनो",
+        "हिग्स बोसॉन",
+        "मेसॉन",
+        "पॉजिट्रॉन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Higgs Boson is an elementary particle in the Standard Model of particle physics.<br>• It is associated with the Higgs field, which gives mass to other fundamental particles.",
+      "hi": "• <b>अवधारणा:</b> हिग्स बोसॉन कण भौतिकी के मानक मॉडल में एक मूल कण है।<br>• यह हिग्स क्षेत्र से जुड़ा है, जो अन्य मूल कणों को द्रव्यमान प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Neutrino: A nearly massless subatomic particle.<br>• (c) Meson: A hadron composed of one quark and one antiquark.<br>• (d) Positron: The antiparticle of the electron.",
+      "hi": "• (a) न्यूट्रिनो: एक लगभग द्रव्यमानहीन उप-परमाणु कण।<br>• (c) मेसॉन: एक क्वार्क और एक एंटीक्वार्क से बना हैड्रोन।<br>• (d) पॉजिट्रॉन: इलेक्ट्रॉन का प्रतिकण (antiparticle)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Higgs Boson gives mass; Neutrino is nearly massless.<br>• <b>🎯 Next Exam Twist:</b> When was the Higgs Boson experimentally verified? (2013, at CERN).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हिग्स बोसॉन द्रव्यमान देता है; न्यूट्रिनो लगभग द्रव्यमानहीन है।<br>• <b>🎯 अगला संभावित सवाल:</b> हिग्स बोसॉन का प्रायोगिक सत्यापन कब हुआ था? (2013, CERN में)।"
+    },
+    "didYouKnow": {
+      "en": "The term 'God Particle' was popularized by Nobel laureate Leon Lederman in his book, though many physicists dislike the term.",
+      "hi": "'गॉड पार्टिकल' शब्द को नोबेल पुरस्कार विजेता लियोन लेडरमैन ने अपनी पुस्तक में लोकप्रिय बनाया था, हालांकि कई भौतिक विज्ञानी इस शब्द को पसंद नहीं करते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p27_1_8",
+    "subject": "Science",
+    "topic": "Mechanics",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a non-contact force?",
+      "hi": "निम्नलिखित में से कौन-सा एक गैर-संपर्क बल है?"
+    },
+    "options": {
+      "en": [
+        "Magnetic force",
+        "Frictional force",
+        "Effective force",
+        "None of the above"
+      ],
+      "hi": [
+        "चुंबकीय बल",
+        "घर्षण बल",
+        "प्रभावी बल",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A non-contact force acts on an object without physical contact. Magnetic, gravitational, and electrostatic forces are classic examples.<br>• Magnetic force acts through a field, allowing interaction at a distance.",
+      "hi": "• <b>अवधारणा:</b> गैर-संपर्क बल वह है जो बिना भौतिक संपर्क के कार्य करता है। चुंबकीय, गुरुत्वाकर्षण और स्थिर वैद्युत बल इसके प्रमुख उदाहरण हैं।<br>• चुंबकीय बल एक क्षेत्र के माध्यम से कार्य करता है, जिससे दूरी पर भी प्रभाव पड़ता है।"
+    },
+    "whyWrong": {
+      "en": "• Frictional force (b) and Effective/Contact force (c) require physical contact between surfaces to manifest.",
+      "hi": "• घर्षण बल (b) और प्रभावी बल (c) को कार्य करने के लिए सतहों के बीच भौतिक संपर्क की आवश्यकता होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Contact forces (Friction, Tension, Normal force) vs Non-contact forces (Magnetic, Gravitational, Electrostatic).<br>• <b>🎯 Next Exam Twist:</b> Which force is responsible for the motion of planets around the Sun? (Gravitational force - a non-contact force).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> संपर्क बल (घर्षण, तनाव, अभिलंब बल) बनाम गैर-संपर्क बल (चुंबकीय, गुरुत्वाकर्षण, स्थिर वैद्युत)।<br>• <b>🎯 अगला संभावित सवाल:</b> सूर्य के चारों ओर ग्रहों की गति के लिए कौन सा बल जिम्मेदार है? (गुरुत्वाकर्षण बल - एक गैर-संपर्क बल)।"
+    },
+    "didYouKnow": {
+      "en": "The concept of 'Field' was introduced by Michael Faraday to explain how non-contact forces like magnetism work across empty space.",
+      "hi": "माइकल फैराडे ने 'क्षेत्र' (Field) की अवधारणा पेश की थी ताकि यह समझाया जा सके कि चुंबकत्व जैसे गैर-संपर्क बल खाली स्थान में कैसे कार्य करते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p27_2_9",
+    "subject": "Science",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC BAO",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC BAO",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In 2012, a much-publicized 'God-particle' was discovered at the CERN European laboratory. What is the scientific name of this particle?",
+      "hi": "2012 में CERN यूरोपीय प्रयोगशाला में एक बहुप्रचारित ‘गॉड-कण’ की खोज की गई थी। इस कण का वैज्ञानिक नाम है-"
+    },
+    "options": {
+      "en": [
+        "Higgs electron",
+        "Higgs boson",
+        "A quark",
+        "None of the above"
+      ],
+      "hi": [
+        "हिग्स इलेक्ट्रॉन",
+        "हिग्स बोसॉन",
+        "एक क्वार्क",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Higgs boson is an elementary particle in the Standard Model of particle physics, responsible for giving mass to other particles.<br>• Discovered at the Large Hadron Collider (LHC) at CERN in 2012.",
+      "hi": "• <b>अवधारणा:</b> हिग्स बोसॉन कण भौतिकी के मानक मॉडल में एक प्राथमिक कण है, जो अन्य कणों को द्रव्यमान प्रदान करने के लिए जिम्मेदार है।<br>• 2012 में CERN के लार्ज हैड्रॉन कोलाइडर (LHC) में इसकी खोज हुई थी।"
+    },
+    "whyWrong": {
+      "en": "• Higgs electron (a) is a non-existent term. Quarks (c) are fundamental constituents of matter but distinct from the Higgs boson.",
+      "hi": "• हिग्स इलेक्ट्रॉन (a) एक काल्पनिक शब्द है। क्वार्क (c) पदार्थ के मूलभूत घटक हैं लेकिन वे हिग्स बोसॉन से भिन्न हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Higgs Boson (gives mass) vs Quarks (make up protons/neutrons).<br>• <b>🎯 Next Exam Twist:</b> Who was the Indian scientist associated with the naming of the 'Boson'? (Satyendra Nath Bose).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हिग्स बोसॉन (द्रव्यमान देता है) बनाम क्वार्क (प्रोटॉन/न्यूट्रॉन बनाते हैं)।<br>• <b>🎯 अगला संभावित सवाल:</b> 'बोसॉन' के नामकरण से जुड़े भारतीय वैज्ञानिक कौन थे? (सत्येंद्र नाथ बोस)।"
+    },
+    "didYouKnow": {
+      "en": "The term 'God Particle' was coined by Nobel laureate Leon Lederman in his book, though physicists generally prefer the term 'Higgs Boson'.",
+      "hi": "'गॉड पार्टिकल' शब्द नोबेल पुरस्कार विजेता लियोन लेडरमैन द्वारा उनकी पुस्तक में गढ़ा गया था, हालांकि भौतिक विज्ञानी आमतौर पर 'हिग्स बोसॉन' शब्द को प्राथमिकता देते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p27_3_10",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "42nd BPSC (Pre)",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "42nd BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Chromatography technique is used for-",
+      "hi": "क्रोमेटोग्राफी की तकनीक का प्रयोग होता है-"
+    },
+    "options": {
+      "en": [
+        "Identifying colored substances",
+        "Determining the structure of substances",
+        "Effective distillation of colored substances",
+        "Separating substances from a mixture"
+      ],
+      "hi": [
+        "रंगीन पदार्थों की पहचान करने में",
+        "पदार्थों की संरचना निर्धारण में",
+        "रंगीन पदार्थों के प्रभावी आसवन में",
+        "एक मिश्रण से पदार्थों को अलग करने में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Chromatography is a laboratory technique for the separation of a mixture. The mixture is dissolved in a fluid (gas or liquid) called the mobile phase, which carries it through a stationary phase.",
+      "hi": "• <b>अवधारणा:</b> क्रोमेटोग्राफी मिश्रण को अलग करने की एक प्रयोगशाला तकनीक है। मिश्रण को एक तरल (गैस या द्रव) में घोला जाता है जिसे मोबाइल चरण कहा जाता है, जो इसे स्थिर चरण के माध्यम से ले जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), and (c) are partial applications or incorrect descriptions of the primary function of chromatography.",
+      "hi": "• विकल्प (a), (b), और (c) क्रोमेटोग्राफी के प्राथमिक कार्य के आंशिक अनुप्रयोग या गलत विवरण हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chromatography (Separation based on differential migration) vs Distillation (Separation based on boiling points).<br>• <b>🎯 Next Exam Twist:</b> Which chromatography is used for separating amino acids? (Paper Chromatography).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्रोमेटोग्राफी (विभेदक प्रवास के आधार पर पृथक्करण) बनाम आसवन (क्वथनांक के आधार पर पृथक्करण)।<br>• <b>🎯 अगला संभावित सवाल:</b> अमीनो एसिड को अलग करने के लिए किस क्रोमेटोग्राफी का उपयोग किया जाता है? (पेपर क्रोमेटोग्राफी)।"
+    },
+    "didYouKnow": {
+      "en": "The name 'Chromatography' comes from the Greek words 'chroma' (color) and 'graphein' (to write), as it was originally used to separate plant pigments.",
+      "hi": "'क्रोमेटोग्राफी' नाम ग्रीक शब्दों 'क्रोमा' (रंग) और 'ग्राफिन' (लिखना) से आया है, क्योंकि इसका उपयोग मूल रूप से पौधों के रंजकों (pigments) को अलग करने के लिए किया गया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p27_5_12",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 1.0",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 1.0",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following photo-electric devices is most suitable for digital applications?",
+      "hi": "निम्नलिखित में से कौन-सा फोटो-इलेक्ट्रिक उपकरण डिजिटल अनुप्रयोगों के लिए सबसे उपयुक्त है?"
+    },
+    "options": {
+      "en": [
+        "Photo-voltaic cell",
+        "Photo-emitter cell",
+        "Photo-diode",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "फोटो-वोल्टिक सेल",
+        "फोटो-उत्सर्जक सेल",
+        "फोटो-डायोड",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> As established, the photo-diode is the standard device for digital signal processing due to its rapid switching capabilities.",
+      "hi": "• <b>अवधारणा:</b> जैसा कि स्थापित किया गया है, फोटो-डायोड अपनी तीव्र स्विचिंग क्षमताओं के कारण डिजिटल सिग्नल प्रोसेसिंग के लिए मानक उपकरण है।"
+    },
+    "whyWrong": {
+      "en": "• Other options are either for power generation or light emission, lacking the high-speed detection required for digital logic circuits.",
+      "hi": "• अन्य विकल्प या तो बिजली उत्पादन के लिए हैं या प्रकाश उत्सर्जन के लिए, जिनमें डिजिटल लॉजिक सर्किट के लिए आवश्यक उच्च-गति डिटेक्शन की कमी होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always choose Photo-diode for 'Digital Applications' or 'Signal Detection' in BPSC exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> BPSC परीक्षाओं में 'डिजिटल अनुप्रयोगों' या 'सिग्नल डिटेक्शन' के लिए हमेशा फोटो-डायोड चुनें।"
+    },
+    "didYouKnow": {
+      "en": "The response time of a photo-diode can be in the nanosecond range, which is why it is used in high-speed optical communications.",
+      "hi": "फोटो-डायोड का प्रतिक्रिया समय नैनोसेकंड रेंज में हो सकता है, यही कारण है कि इसका उपयोग उच्च-गति ऑप्टिकल संचार में किया जाता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p27_6_13",
+    "subject": "Science",
+    "topic": "Science & Tech",
+    "source": {
+      "exam": "BPSC",
+      "stage": "65th BPSC Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "65th BPSC Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In the context of LED (Light Emitting Diode), which statement is wrong?",
+      "hi": "LED (प्रकाश-उत्सर्जक डायोड) के संदर्भ में, कौन-सा कथन गलत है?"
+    },
+    "options": {
+      "en": [
+        "LEDs consume less energy as a light source.",
+        "LEDs work for a longer duration than light bulbs.",
+        "LEDs contain mercury, which is harmful to humans.",
+        "LEDs are used in traffic signal lights.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "LED प्रकाश स्रोत ऊर्जा की कम खपत करते हैं।",
+        "LED, प्रकाश-बल्बों से अधिक अवधि तक कार्य करते हैं।",
+        "LED में पारा प्रयुक्त होता है, जो मनुष्यों के लिए हानिकारक है।",
+        "LED का ट्रैफिक सिग्नल लाइटों में प्रयोग किया जाता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> LEDs are semiconductor devices that emit light via electroluminescence. They do NOT contain mercury (Hg).<br>• Mercury is typically found in CFLs (Compact Fluorescent Lamps), not LEDs.",
+      "hi": "• <b>अवधारणा:</b> LED अर्धचालक उपकरण हैं जो इलेक्ट्रो-ल्यूमिनेसेंस के माध्यम से प्रकाश उत्सर्जित करते हैं। इनमें पारा (Hg) नहीं होता है।<br>• पारा आमतौर पर CFL (कॉम्पैक्ट फ्लोरोसेंट लैंप) में पाया जाता है, LED में नहीं।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), and (d) are correct statements regarding the efficiency, longevity, and application of LEDs.",
+      "hi": "• (a), (b), और (d) LED की दक्षता, दीर्घायु और अनुप्रयोग के संबंध में सही कथन हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> LED (No Mercury, Semiconductor) vs CFL (Contains Mercury, Gas Discharge).<br>• <b>🎯 Next Exam Twist:</b> What material is commonly used in LEDs? (Gallium Phosphide, Indium Gallium Nitride).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> LED (कोई पारा नहीं, अर्धचालक) बनाम CFL (पारा होता है, गैस डिस्चार्ज)।<br>• <b>🎯 अगला संभावित सवाल:</b> LED में आमतौर पर किस सामग्री का उपयोग किया जाता है? (गैलियम फॉस्फाइड, इंडियम गैलियम नाइट्राइड)।"
+    },
+    "didYouKnow": {
+      "en": "LEDs are 'solid-state' lighting, meaning they don't have fragile filaments or glass tubes like traditional incandescent or fluorescent bulbs.",
+      "hi": "LED 'सॉलिड-स्टेट' लाइटिंग हैं, जिसका अर्थ है कि उनमें पारंपरिक तापदीप्त (incandescent) या फ्लोरोसेंट बल्बों की तरह नाजुक फिलामेंट या कांच की ट्यूब नहीं होती हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p27_7_14",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The reactance of a capacitor is-",
+      "hi": "एक संधारित्र का प्रतिघात होता है-"
+    },
+    "options": {
+      "en": [
+        "Directly proportional to frequency",
+        "Inversely proportional to the square root of frequency",
+        "Inversely proportional to frequency",
+        "None of the above"
+      ],
+      "hi": [
+        "आवृत्ति के समानुपाती",
+        "आवृत्ति के वर्गमूल के व्युत्क्रमानुपाती",
+        "आवृत्ति के व्युत्क्रमानुपाती",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Capacitive Reactance (Xc) is the opposition to alternating current flow in a capacitor.<br>• Formula: Xc = 1 / (2πfC), where f is frequency. Thus, Xc ∝ 1/f.",
+      "hi": "• <b>अवधारणा:</b> कैपेसिटिव रिएक्टेंस (Xc) एक संधारित्र में प्रत्यावर्ती धारा प्रवाह का विरोध है।<br>• सूत्र: Xc = 1 / (2πfC), जहाँ f आवृत्ति है। अतः, Xc ∝ 1/f।"
+    },
+    "whyWrong": {
+      "en": "• (a) is incorrect as it describes Inductive Reactance (XL = 2πfL). (b) is mathematically incorrect.",
+      "hi": "• (a) गलत है क्योंकि यह इंडक्टिव रिएक्टेंस (XL = 2πfL) का वर्णन करता है। (b) गणितीय रूप से गलत है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Capacitive Reactance (Xc ∝ 1/f) vs Inductive Reactance (XL ∝ f).<br>• <b>🎯 Next Exam Twist:</b> What happens to Xc at DC (f=0)? (Xc becomes infinite, blocking DC).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कैपेसिटिव रिएक्टेंस (Xc ∝ 1/f) बनाम इंडक्टिव रिएक्टेंस (XL ∝ f)।<br>• <b>🎯 अगला संभावित सवाल:</b> DC (f=0) पर Xc का क्या होता है? (Xc अनंत हो जाता है, DC को रोकता है)।"
+    },
+    "didYouKnow": {
+      "en": "Capacitors act as 'DC blocks' because their reactance is infinite at zero frequency, preventing direct current from passing through.",
+      "hi": "संधारित्र 'DC ब्लॉक' के रूप में कार्य करते हैं क्योंकि शून्य आवृत्ति पर उनका प्रतिघात अनंत होता है, जो प्रत्यक्ष धारा (DC) को गुजरने से रोकता है।"
+    },
+    "subSubject": "Physics"
   }
 ];
