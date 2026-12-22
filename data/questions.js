@@ -11406,57 +11406,60 @@ window.MASTER_QUESTIONS = [
     }
   },
   {
-    "id": "bpsc_aedo_p2_2026_99",
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_8_10",
     "subject": "Science",
     "topic": "Biomolecules (Carbohydrates)",
     "source": {
-      "exam": "BPSC AEDO",
-      "stage": "Phase-II",
-      "date": "17 Apr 2026",
-      "shift": "Series P"
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
     },
     "exams": [
-      "BPSC AEDO"
+      "BPSC"
     ],
-    "stage": "Phase-II",
+    "stage": "Pre",
     "difficulty": "Easy",
-    "year": "2026",
-    "shift": "Series P",
+    "year": "2020",
+    "shift": "",
     "q": {
       "en": "Which of the following is the sweetest sugar?",
-      "hi": "इनमें से कौन सबसे मीठी शर्करा (sugar) है?"
+      "hi": "निम्न में सबसे मीठी चीनी है-"
     },
     "options": {
       "en": [
-        "Maltose",
+        "Fructose",
         "Glucose",
+        "Maltose",
         "Sucrose",
-        "Fructose"
+        "None of the above/More than one of the above"
       ],
       "hi": [
-        "माल्टोज",
+        "फ्रक्टोज",
         "ग्लूकोज",
+        "माल्टोज",
         "सुक्रोज",
-        "फ्रुक्टोज"
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
       ]
     },
-    "correct": 3,
+    "correct": 0,
     "whyCorrect": {
-      "en": "Fructose (fruit sugar / levulose) is the sweetest naturally occurring sugar—roughly 1.5 to 1.7 times sweeter than sucrose (table sugar).",
-      "hi": "फ्रुक्टोज (फल शर्करा) प्राकृतिक रूप से पाई जाने वाली सबसे मीठी शर्करा है, जो सामान्य चीनी (सुक्रोज) से लगभग 1.7 गुना अधिक मीठी होती है।"
+      "en": "• <b>Concept:</b> Fructose is a natural monosaccharide found in fruits and honey, and it is the sweetest naturally occurring sugar.",
+      "hi": "• <b>अवधारणा:</b> फ्रक्टोज फलों और शहद में पाया जाने वाला एक प्राकृतिक मोनोसैकराइड है, और यह सबसे मीठी प्राकृतिक रूप से पाई जाने वाली शर्करा है।"
     },
     "whyWrong": {
-      "en": "Relative sweetness order (taking Sucrose = 100): Fructose (~173) > Sucrose (100) > Glucose (~74) > Maltose (~32).",
-      "hi": "मिठास का घटता क्रम: फ्रुक्टोज > सुक्रोज > ग्लूकोज > माल्टोज।"
+      "en": "• Glucose (b) is less sweet than fructose. • Maltose (c) is a disaccharide, less sweet. • Sucrose (d) is table sugar, sweeter than glucose but less sweet than fructose.",
+      "hi": "• ग्लूकोज (b) फ्रक्टोज से कम मीठा होता है। • माल्टोज (c) एक डिसैकराइड है, जो कम मीठा होता है। • सुक्रोज (d) टेबल शुगर है, जो ग्लूकोज से अधिक मीठा है लेकिन फ्रक्टोज से कम।"
     },
     "keyTakeaway": {
-      "en": "Sweetest natural sugar = Fructose (a ketohexose monosaccharide); Table sugar = Sucrose (disaccharide of Glucose + Fructose).",
-      "hi": "सबसे मीठी प्राकृतिक शर्करा = फ्रुक्टोज; सामान्य टेबल शुगर = सुक्रोज (ग्लूकोज + फ्रुक्टोज)।"
+      "en": "• <b>⚡ Confusion Killer:</b> Relative sweetness order: Fructose > Sucrose > Glucose > Lactose. • <b>🎯 Next Exam Twist:</b> Which sugar is known as 'Fruit Sugar'? (Fructose).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सापेक्ष मिठास का क्रम: फ्रक्टोज > सुक्रोज > ग्लूकोज > लैक्टोज। • <b>🎯 अगला संभावित सवाल:</b> किस शर्करा को 'फ्रूट शुगर' कहा जाता है? (फ्रक्टोज)।"
     },
     "didYouKnow": {
-      "en": "Among artificial sweeteners, Alitame (~2000× sweeter than sucrose) and Sucralose (~600×) are far sweeter than natural sugars.",
-      "hi": "कृत्रिम मिठास (Artificial sweeteners) में एलिटेम (Alitame) सुक्रोज से लगभग 2000 गुना अधिक मीठा होता है।"
-    }
+      "en": "High-fructose corn syrup (HFCS) is used in processed foods because it is cheap and very sweet.",
+      "hi": "हाई-फ्रक्टोज कॉर्न सिरप (HFCS) का उपयोग प्रसंस्कृत खाद्य पदार्थों में किया जाता है क्योंकि यह सस्ता और बहुत मीठा होता है।"
+    },
+    "subSubject": "Biology"
   },
   {
     "id": "bpsc_aedo_p2_2026_100",
@@ -44332,5 +44335,7405 @@ window.MASTER_QUESTIONS = [
       "hi": "जब अनबुझे चूने (CaO) में पानी मिलाया जाता है तो इतनी भीषण ऊष्मा निकलती है कि प्राचीन काल में इसका प्रयोग नौसैनिक युद्धों में अस्त्र के रूप में किया जाता था!"
     },
     "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_1_5",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Limewater turns milky due to which of the following?",
+      "hi": "चूने का पानी किसके द्वारा दुधिया हो जाता है?"
+    },
+    "options": {
+      "en": [
+        "CO",
+        "CO2",
+        "O2",
+        "O3",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "CO",
+        "CO2",
+        "O2",
+        "O3",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Limewater is a saturated solution of calcium hydroxide [Ca(OH)₂]. When CO₂ gas is passed through it, it forms insoluble calcium carbonate (CaCO₃), which gives the solution a milky appearance.",
+      "hi": "• <b>अवधारणा:</b> चूने का पानी कैल्शियम हाइड्रॉक्साइड [Ca(OH)₂] का संतृप्त विलयन है। जब इसमें CO₂ गैस प्रवाहित की जाती है, तो यह अघुलनशील कैल्शियम कार्बोनेट (CaCO₃) बनाता है, जिससे विलयन दुधिया हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• CO (Carbon Monoxide) is a neutral oxide and does not react with limewater. O₂ (Oxygen) and O₃ (Ozone) do not react with calcium hydroxide to form precipitates.",
+      "hi": "• CO (कार्बन मोनोऑक्साइड) एक उदासीन ऑक्साइड है और चूने के पानी के साथ अभिक्रिया नहीं करता है। O₂ (ऑक्सीजन) और O₃ (ओजोन) कैल्शियम हाइड्रॉक्साइड के साथ अभिक्रिया करके अवक्षेप नहीं बनाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> CO₂ turns limewater milky (test for CO₂), whereas SO₂ turns acidified potassium dichromate solution green. • <b>🎯 Next Exam Twist:</b> What happens if excess CO₂ is passed? The milky color disappears due to the formation of soluble calcium bicarbonate [Ca(HCO₃)₂].",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> CO₂ चूने के पानी को दुधिया कर देता है (CO₂ का परीक्षण), जबकि SO₂ अम्लीकृत पोटेशियम डाइक्रोमेट विलयन को हरा कर देता है। • <b>🎯 अगला संभावित सवाल:</b> यदि अतिरिक्त CO₂ प्रवाहित की जाए तो क्या होगा? घुलनशील कैल्शियम बाइकार्बोनेट [Ca(HCO₃)₂] बनने के कारण दुधिया रंग गायब हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Limewater is commonly used in laboratories to detect the presence of carbon dioxide in exhaled breath or combustion gases.",
+      "hi": "चूने के पानी का उपयोग प्रयोगशालाओं में सांस या दहन गैसों में कार्बन डाइऑक्साइड की उपस्थिति का पता लगाने के लिए किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_2_6",
+    "subject": "Science",
+    "topic": "Atomic Theory",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the first artificially prepared element?",
+      "hi": "निम्नलिखित में से प्रथम कृत्रिम रूप से तैयार किया गया तत्व है-"
+    },
+    "options": {
+      "en": [
+        "Te",
+        "Tc",
+        "Th",
+        "Tl"
+      ],
+      "hi": [
+        "Te",
+        "Tc",
+        "Th",
+        "Tl"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Technetium (Tc) is the first element to be produced artificially. It has an atomic number of 43 and was isolated in 1937 by Carlo Perrier and Emilio Segrè.",
+      "hi": "• <b>अवधारणा:</b> टेक्नेटियम (Tc) कृत्रिम रूप से उत्पादित पहला तत्व है। इसका परमाणु क्रमांक 43 है और इसे 1937 में कार्लो पेरियर और एमिलियो सेग्रे द्वारा अलग किया गया था।"
+    },
+    "whyWrong": {
+      "en": "• Te (Tellurium) is a naturally occurring metalloid. Th (Thorium) is a naturally occurring radioactive metal. Tl (Thallium) is a naturally occurring post-transition metal.",
+      "hi": "• Te (टेल्यूरियम) एक प्राकृतिक रूप से पाया जाने वाला उपधातु है। Th (थोरियम) एक प्राकृतिक रूप से पाया जाने वाला रेडियोधर्मी धातु है। Tl (थैलियम) एक प्राकृतिक रूप से पाया जाने वाला पोस्ट-ट्रांजिशन धातु है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Technetium is the first artificial element, while Promethium (Pm) is the first artificial lanthanide. • <b>🎯 Next Exam Twist:</b> Why is Tc unique? It is the lightest element that has no stable isotopes.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टेक्नेटियम पहला कृत्रिम तत्व है, जबकि प्रोमेथियम (Pm) पहला कृत्रिम लैंथेनाइड है। • <b>🎯 अगला संभावित सवाल:</b> Tc अद्वितीय क्यों है? यह सबसे हल्का तत्व है जिसका कोई स्थिर समस्थानिक नहीं है।"
+    },
+    "didYouKnow": {
+      "en": "Technetium is widely used in nuclear medicine for diagnostic imaging (e.g., bone scans).",
+      "hi": "टेक्नेटियम का उपयोग परमाणु चिकित्सा में नैदानिक इमेजिंग (जैसे, बोन स्कैन) के लिए व्यापक रूप से किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_3_7",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the main component of cement?",
+      "hi": "निम्नलिखित में से कौन-सा सीमेंट का मुख्य घटक है?"
+    },
+    "options": {
+      "en": [
+        "Limestone",
+        "Silica clay",
+        "Gypsum",
+        "Ash",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चूना-पत्थर",
+        "सिलिका मिट्टी",
+        "जिप्सम",
+        "राख",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Portland cement is primarily composed of calcium carbonate (limestone). Limestone provides the calcium oxide (CaO) necessary for the clinker formation.",
+      "hi": "• <b>अवधारणा:</b> पोर्टलैंड सीमेंट मुख्य रूप से कैल्शियम कार्बोनेट (चूना-पत्थर) से बना होता है। चूना-पत्थर क्लिंकर निर्माण के लिए आवश्यक कैल्शियम ऑक्साइड (CaO) प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "• Silica clay provides SiO₂ for strength. Gypsum is added to control the setting time of cement (retarder). Ash is not a primary raw material for cement production.",
+      "hi": "• सिलिका मिट्टी मजबूती के लिए SiO₂ प्रदान करती है। जिप्सम को सीमेंट के जमने के समय को नियंत्रित करने (रिटार्डर) के लिए मिलाया जाता है। राख सीमेंट उत्पादन के लिए प्राथमिक कच्चा माल नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Limestone is the raw material, while Gypsum is an additive to prevent flash setting. • <b>🎯 Next Exam Twist:</b> What is the chemical formula of Gypsum? CaSO₄·2H₂O.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> चूना-पत्थर कच्चा माल है, जबकि जिप्सम सीमेंट को जल्दी जमने से रोकने के लिए मिलाया जाने वाला पदार्थ है। • <b>🎯 अगला संभावित सवाल:</b> जिप्सम का रासायनिक सूत्र क्या है? CaSO₄·2H₂O।"
+    },
+    "didYouKnow": {
+      "en": "Joseph Aspdin patented Portland cement in 1824, naming it after the high-quality building stone found in Portland, England.",
+      "hi": "जोसेफ एस्पडिन ने 1824 में पोर्टलैंड सीमेंट का पेटेंट कराया था, जिसका नाम इंग्लैंड के पोर्टलैंड में पाए जाने वाले उच्च गुणवत्ता वाले निर्माण पत्थर के नाम पर रखा गया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_4_8",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The electrolyte used in a car battery is-",
+      "hi": "एक कार बैटरी में प्रयुक्त विद्युत अपघट्य होता है-"
+    },
+    "options": {
+      "en": [
+        "Hydrochloric acid",
+        "Sulphuric acid",
+        "Nitric acid",
+        "Distilled water"
+      ],
+      "hi": [
+        "हाइड्रोक्‍लोरिक अम्ल",
+        "सल्फ्यूरिक अम्ल",
+        "नाइट्रिक अम्ल",
+        "आसुत जल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lead-acid batteries (secondary cells) use dilute sulphuric acid (H₂SO₄) as the electrolyte. The electrodes consist of lead (Pb) and lead dioxide (PbO₂).",
+      "hi": "• <b>अवधारणा:</b> लेड-एसिड बैटरी (द्वितीयक सेल) में तनु सल्फ्यूरिक अम्ल (H₂SO₄) का उपयोग विद्युत अपघट्य के रूप में किया जाता है। इलेक्ट्रोड लेड (Pb) और लेड डाइऑक्साइड (PbO₂) से बने होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Hydrochloric acid and Nitric acid are not used in lead-acid batteries due to their corrosive nature and reaction with lead plates. Distilled water is used to dilute the acid, not as the electrolyte itself.",
+      "hi": "• हाइड्रोक्लोरिक अम्ल और नाइट्रिक अम्ल का उपयोग लेड-एसिड बैटरी में उनकी संक्षारक प्रकृति और लेड प्लेटों के साथ अभिक्रिया के कारण नहीं किया जाता है। आसुत जल का उपयोग अम्ल को तनु करने के लिए किया जाता है, न कि स्वयं विद्युत अपघट्य के रूप में।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Secondary cells are rechargeable (e.g., Car battery), while Primary cells are non-rechargeable (e.g., Dry cell). • <b>🎯 Next Exam Twist:</b> What happens during discharge? H₂SO₄ is consumed and water is produced, lowering the specific gravity of the electrolyte.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> द्वितीयक सेल रिचार्जेबल होते हैं (जैसे, कार बैटरी), जबकि प्राथमिक सेल रिचार्जेबल नहीं होते हैं (जैसे, ड्राई सेल)। • <b>🎯 अगला संभावित सवाल:</b> डिस्चार्ज के दौरान क्या होता है? H₂SO₄ की खपत होती है और पानी का उत्पादन होता है, जिससे विद्युत अपघट्य का विशिष्ट गुरुत्व कम हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The lead-acid battery was the first type of rechargeable battery ever created for commercial use (invented by Gaston Planté in 1859).",
+      "hi": "लेड-एसिड बैटरी व्यावसायिक उपयोग के लिए बनाई गई पहली रिचार्जेबल बैटरी थी (गैस्टन प्लांट द्वारा 1859 में आविष्कार किया गया)।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_5_9",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The acid used in a car battery is-",
+      "hi": "कार की बैटरी में प्रयोग होने वाला अम्ल है -"
+    },
+    "options": {
+      "en": [
+        "Acetic acid",
+        "Hydrochloric acid",
+        "Nitric acid",
+        "Sulphuric acid",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एसीटिक अम्ल",
+        "हाइड्रोक्‍लोरिक अम्ल",
+        "नाइट्रिक अम्ल",
+        "सल्फ्यूरिक अम्ल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lead-acid batteries use dilute H₂SO₄ as the electrolyte. It facilitates the flow of ions between the lead and lead dioxide plates during charging and discharging.",
+      "hi": "• <b>अवधारणा:</b> लेड-एसिड बैटरी में तनु H₂SO₄ का उपयोग विद्युत अपघट्य के रूप में किया जाता है। यह चार्जिंग और डिस्चार्जिंग के दौरान लेड और लेड डाइऑक्साइड प्लेटों के बीच आयनों के प्रवाह को सुगम बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• Acetic acid is a weak organic acid (vinegar). Hydrochloric and Nitric acids are strong mineral acids but unsuitable for lead-acid battery chemistry.",
+      "hi": "• एसीटिक अम्ल एक कमजोर कार्बनिक अम्ल (सिरका) है। हाइड्रोक्लोरिक और नाइट्रिक अम्ल मजबूत खनिज अम्ल हैं लेकिन लेड-एसिड बैटरी रसायन विज्ञान के लिए अनुपयुक्त हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Car batteries are 'Lead-Acid' batteries. Always associate them with Sulphuric acid (H₂SO₄). • <b>🎯 Next Exam Twist:</b> Why is it called a 'Secondary' cell? Because the chemical reaction is reversible.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कार बैटरी 'लेड-एसिड' बैटरी होती हैं। उन्हें हमेशा सल्फ्यूरिक अम्ल (H₂SO₄) के साथ जोड़ें। • <b>🎯 अगला संभावित सवाल:</b> इसे 'द्वितीयक' सेल क्यों कहा जाता है? क्योंकि रासायनिक अभिक्रिया प्रतिवर्ती (reversible) होती है।"
+    },
+    "didYouKnow": {
+      "en": "The specific gravity of the electrolyte in a fully charged car battery is typically around 1.265 to 1.285.",
+      "hi": "पूरी तरह से चार्ज कार बैटरी में विद्युत अपघट्य का विशिष्ट गुरुत्व आमतौर पर 1.265 से 1.285 के आसपास होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_6_10",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "The smoke coming out from ammonium chloride powder used for cleaning hot brass utensils during tinning is-",
+      "hi": "पीतल के बर्तनों को कलई करते समय गरम बर्तन की सफाई के लिए प्रयोग किए जाने वाले अमोनियम क्‍लोराइड चूर्ण से निकलने वाला धुआं है-"
+    },
+    "options": {
+      "en": [
+        "Ammonia",
+        "Carbon monoxide",
+        "Chloric acid hydrogen",
+        "Ammonia and Hydrochloric acid"
+      ],
+      "hi": [
+        "अमोनिया का",
+        "कार्बन मोनोऑक्साइड का",
+        "क्‍लोरिक एसिड हाइड्रोजन का",
+        "अमोनिया और हाइड्रोक्‍लोरिक एसिड का"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ammonium chloride (NH₄Cl) undergoes thermal decomposition when heated. NH₄Cl → NH₃ (Ammonia) + HCl (Hydrogen Chloride).",
+      "hi": "• <b>अवधारणा:</b> अमोनियम क्लोराइड (NH₄Cl) गर्म करने पर तापीय अपघटन से गुजरता है। NH₄Cl → NH₃ (अमोनिया) + HCl (हाइड्रोजन क्लोराइड)।"
+    },
+    "whyWrong": {
+      "en": "• Carbon monoxide is not produced in this reaction. 'Chloric acid hydrogen' is not a standard chemical term; the products are ammonia gas and hydrogen chloride gas.",
+      "hi": "• इस अभिक्रिया में कार्बन मोनोऑक्साइड का उत्पादन नहीं होता है। 'क्लोरिक एसिड हाइड्रोजन' कोई मानक रासायनिक शब्द नहीं है; उत्पाद अमोनिया गैस और हाइड्रोजन क्लोराइड गैस हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> The white smoke is actually a mixture of NH₃ and HCl gases, which react to form solid NH₄Cl particles in the air. • <b>🎯 Next Exam Twist:</b> Why is NH₄Cl used? It acts as a flux to remove metal oxides from the surface of the brass.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सफेद धुआं वास्तव में NH₃ और HCl गैसों का मिश्रण है, जो हवा में ठोस NH₄Cl कण बनाने के लिए अभिक्रिया करते हैं। • <b>🎯 अगला संभावित सवाल:</b> NH₄Cl का उपयोग क्यों किया जाता है? यह पीतल की सतह से धातु ऑक्साइड को हटाने के लिए फ्लक्स के रूप में कार्य करता है।"
+    },
+    "didYouKnow": {
+      "en": "Tinning (Kalai) is a process of coating copper or brass vessels with tin to prevent corrosion and reaction with acidic food.",
+      "hi": "कलई (Tinning) तांबे या पीतल के बर्तनों पर टिन की परत चढ़ाने की एक प्रक्रिया है ताकि जंग और अम्लीय भोजन के साथ अभिक्रिया को रोका जा सके।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_7_11",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Gold can be dissolved in-",
+      "hi": "सोने को घोला जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "Sulphuric acid",
+        "Nitric acid",
+        "Mixture of Sulphuric and Nitric acids",
+        "Hydrochloric acid",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "सल्फ्यूरिक एसिड में",
+        "नाइट्रिक एसिड में",
+        "सल्फ्यूरिक तथा नाइट्रिक एसिडों के मिश्रण में",
+        "हाइड्रोक्‍लोरिक एसिड में",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Gold is a noble metal and does not dissolve in individual mineral acids. It dissolves in 'Aqua Regia', which is a 1:3 mixture of concentrated Nitric acid (HNO₃) and Hydrochloric acid (HCl).",
+      "hi": "• <b>अवधारणा:</b> सोना एक उत्कृष्ट धातु है और व्यक्तिगत खनिज अम्लों में नहीं घुलता है। यह 'एक्वा रेजिया' में घुलता है, जो सांद्र नाइट्रिक अम्ल (HNO₃) और हाइड्रोक्लोरिक अम्ल (HCl) का 1:3 का मिश्रण है।"
+    },
+    "whyWrong": {
+      "en": "• Sulphuric acid, Nitric acid, and Hydrochloric acid individually cannot dissolve gold. The option 'Mixture of Sulphuric and Nitric acids' is incorrect as it is not Aqua Regia.",
+      "hi": "• सल्फ्यूरिक अम्ल, नाइट्रिक अम्ल और हाइड्रोक्लोरिक अम्ल व्यक्तिगत रूप से सोने को नहीं घोल सकते। 'सल्फ्यूरिक और नाइट्रिक एसिड का मिश्रण' विकल्प गलत है क्योंकि यह एक्वा रेजिया नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Aqua Regia = 1 part HNO₃ + 3 parts HCl. Remember the ratio 1:3. • <b>🎯 Next Exam Twist:</b> What is the reaction? Gold reacts with nascent chlorine produced by the mixture to form soluble gold chloride (AuCl₃).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एक्वा रेजिया = 1 भाग HNO₃ + 3 भाग HCl। अनुपात 1:3 याद रखें। • <b>🎯 अगला संभावित सवाल:</b> अभिक्रिया क्या है? सोना मिश्रण द्वारा उत्पादित नवजात क्लोरीन के साथ अभिक्रिया करके घुलनशील गोल्ड क्लोराइड (AuCl₃) बनाता है।"
+    },
+    "didYouKnow": {
+      "en": "Aqua Regia is Latin for 'Royal Water', so named because it can dissolve the 'noble' metals like gold and platinum.",
+      "hi": "एक्वा रेजिया का लैटिन अर्थ 'शाही पानी' है, इसका नाम इसलिए रखा गया क्योंकि यह सोने और प्लैटिनम जैसी 'उत्कृष्ट' धातुओं को घोल सकता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_8_12",
+    "subject": "Science",
+    "topic": "Chemical Bonding & Oxoacids",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What is the bond order of the CO group?",
+      "hi": "CO समूह का आबंध क्रम क्या है?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2.5",
+        "3.5",
+        "3",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1",
+        "2.5",
+        "3.5",
+        "3",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Bond order is the number of chemical bonds between a pair of atoms. In Carbon Monoxide (CO), there is a triple bond between Carbon and Oxygen (C≡O).",
+      "hi": "• <b>अवधारणा:</b> आबंध क्रम परमाणुओं के एक जोड़े के बीच रासायनिक बंधों की संख्या है। कार्बन मोनोऑक्साइड (CO) में, कार्बन और ऑक्सीजन के बीच एक ट्रिपल बॉन्ड (C≡O) होता है।"
+    },
+    "whyWrong": {
+      "en": "• Bond order 1 corresponds to a single bond. Bond order 2 corresponds to a double bond. Bond order 3.5 is not applicable for CO.",
+      "hi": "• आबंध क्रम 1 एकल बंध के अनुरूप है। आबंध क्रम 2 द्वि-बंध के अनुरूप है। आबंध क्रम 3.5 CO के लिए लागू नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> N₂ and CO are isoelectronic (both have 14 electrons) and both have a bond order of 3. • <b>🎯 Next Exam Twist:</b> How does bond order affect stability? Higher bond order = shorter bond length = higher bond energy (stability).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> N₂ और CO आइसोइलेक्ट्रॉनिक हैं (दोनों में 14 इलेक्ट्रॉन हैं) और दोनों का आबंध क्रम 3 है। • <b>🎯 अगला संभावित सवाल:</b> आबंध क्रम स्थिरता को कैसे प्रभावित करता है? उच्च आबंध क्रम = छोटी आबंध लंबाई = उच्च आबंध ऊर्जा (स्थिरता)।"
+    },
+    "didYouKnow": {
+      "en": "Carbon monoxide is a toxic gas because it binds to hemoglobin in the blood 200 times more strongly than oxygen.",
+      "hi": "कार्बन मोनोऑक्साइड एक जहरीली गैस है क्योंकि यह रक्त में हीमोग्लोबिन से ऑक्सीजन की तुलना में 200 गुना अधिक मजबूती से जुड़ती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p38_9_13",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What is obtained by using the steam methane reforming technique?",
+      "hi": "वाष्प मीथेन रिफार्मिंग तकनीक के उपयोग से प्राप्त करते हैं-"
+    },
+    "options": {
+      "en": [
+        "Brown hydrogen",
+        "Grey hydrogen",
+        "Green hydrogen",
+        "None of the above"
+      ],
+      "hi": [
+        "ब्राउन हाइड्रोजन",
+        "ग्रे हाइड्रोजन",
+        "ग्रीन हाइड्रोजन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Steam Methane Reforming (SMR) is the most common method for producing hydrogen from natural gas (methane). Since the CO₂ byproduct is released into the atmosphere, it is classified as 'Grey Hydrogen'.",
+      "hi": "• <b>अवधारणा:</b> स्टीम मीथेन रिफॉर्मिंग (SMR) प्राकृतिक गैस (मीथेन) से हाइड्रोजन उत्पादन की सबसे आम विधि है। चूंकि उप-उत्पाद CO₂ वायुमंडल में छोड़ा जाता है, इसलिए इसे 'ग्रे हाइड्रोजन' के रूप में वर्गीकृत किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Brown hydrogen is produced from coal gasification. Green hydrogen is produced via electrolysis of water using renewable energy sources.",
+      "hi": "• ब्राउन हाइड्रोजन का उत्पादन कोयला गैसीकरण से होता है। ग्रीन हाइड्रोजन का उत्पादन नवीकरणीय ऊर्जा स्रोतों का उपयोग करके पानी के इलेक्ट्रोलिसिस के माध्यम से होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Grey Hydrogen = SMR (fossil fuel + CO₂ release). Blue Hydrogen = SMR + Carbon Capture (CCS). Green Hydrogen = Electrolysis (Renewable). • <b>🎯 Next Exam Twist:</b> What is the chemical reaction? CH₄ + H₂O → CO + 3H₂.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ग्रे हाइड्रोजन = SMR (जीवाश्म ईंधन + CO₂ उत्सर्जन)। ब्लू हाइड्रोजन = SMR + कार्बन कैप्चर (CCS)। ग्रीन हाइड्रोजन = इलेक्ट्रोलिसिस (नवीकरणीय)। • <b>🎯 अगला संभावित सवाल:</b> रासायनिक अभिक्रिया क्या है? CH₄ + H₂O → CO + 3H₂।"
+    },
+    "didYouKnow": {
+      "en": "Hydrogen is color-coded based on the production method and environmental impact; 'Green' is the cleanest, while 'Grey' is the most common.",
+      "hi": "हाइड्रोजन को उत्पादन विधि और पर्यावरणीय प्रभाव के आधार पर रंग-कोडित किया गया है; 'ग्रीन' सबसे स्वच्छ है, जबकि 'ग्रे' सबसे आम है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p39_1_14",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher",
+      "date": "7.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which compound makes water hard when dissolved in it?",
+      "hi": "पानी में घुलने पर उसे कठोर बनाने वाला यौगिक है-"
+    },
+    "options": {
+      "en": [
+        "CaCO3",
+        "MgSO4",
+        "Ca(HCO3)2",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "CaCO3",
+        "MgSO4",
+        "Ca(HCO3)2",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Water hardness is caused by dissolved calcium and magnesium salts. Calcium bicarbonate [Ca(HCO3)2] causes temporary hardness, while magnesium sulfate (MgSO4) and calcium chloride (CaCl2) cause permanent hardness. Since both (b) and (c) are correct, the answer is (d).",
+      "hi": "• <b>अवधारणा:</b> जल की कठोरता कैल्शियम और मैग्नीशियम के घुले हुए लवणों के कारण होती है। कैल्शियम बाइकार्बोनेट [Ca(HCO3)2] अस्थायी कठोरता पैदा करता है, जबकि मैग्नीशियम सल्फेट (MgSO4) और कैल्शियम क्लोराइड (CaCl2) स्थायी कठोरता पैदा करते हैं। चूंकि (b) और (c) दोनों सही हैं, इसलिए उत्तर (d) है।"
+    },
+    "whyWrong": {
+      "en": "• CaCO3 is generally insoluble in water and does not contribute to hardness unless converted to bicarbonate. MgSO4 and Ca(HCO3)2 are both valid contributors to water hardness, hence they cannot be selected individually.",
+      "hi": "• CaCO3 आमतौर पर पानी में अघुलनशील होता है और जब तक बाइकार्बोनेट में परिवर्तित न हो, कठोरता में योगदान नहीं देता है। MgSO4 और Ca(HCO3)2 दोनों ही जल की कठोरता के लिए जिम्मेदार हैं, इसलिए उन्हें व्यक्तिगत रूप से नहीं चुना जा सकता।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Temporary Hardness = Bicarbonates (removed by boiling); Permanent Hardness = Chlorides/Sulfates (removed by chemical treatment like Zeolite/Ion exchange).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अस्थायी कठोरता = बाइकार्बोनेट (उबालने से दूर); स्थायी कठोरता = क्लोराइड/सल्फेट (रासायनिक उपचार जैसे जिओलाइट/आयन विनिमय से दूर)।"
+    },
+    "didYouKnow": {
+      "en": "Hard water prevents soap from lathering effectively because calcium/magnesium ions react with soap to form 'scum' (insoluble precipitates).",
+      "hi": "कठोर जल साबुन के साथ झाग नहीं बनने देता क्योंकि कैल्शियम/मैग्नीशियम आयन साबुन के साथ अभिक्रिया करके 'स्कम' (अघुलनशील अवक्षेप) बनाते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p39_2_15",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "School Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "School Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the trade name of basic lead carbonate?",
+      "hi": "क्षारीय (बेसिक) लेड कार्बोनेट का व्यापारिक नाम है -"
+    },
+    "options": {
+      "en": [
+        "White Lead",
+        "Red Lead (Sindoor)",
+        "Litharge",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सफेदा (ह्वाइट लेड)",
+        "सिंदूर (रेड लेड)",
+        "लिथार्ज",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Basic lead carbonate is chemically known as White Lead. Its chemical formula is 2PbCO3·Pb(OH)2.",
+      "hi": "• <b>अवधारणा:</b> क्षारीय लेड कार्बोनेट को रासायनिक रूप से 'सफेदा' (White Lead) कहा जाता है। इसका रासायनिक सूत्र 2PbCO3·Pb(OH)2 है।"
+    },
+    "whyWrong": {
+      "en": "• Red Lead (Sindoor) is Pb3O4. Litharge is Lead(II) oxide (PbO).",
+      "hi": "• रेड लेड (सिंदूर) Pb3O4 है। लिथार्ज लेड(II) ऑक्साइड (PbO) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Do not confuse White Lead (Basic Lead Carbonate) with Litharge (Lead Oxide) or Red Lead (Lead Tetroxide).",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> व्हाइट लेड (क्षारीय लेड कार्बोनेट) को लिथार्ज (लेड ऑक्साइड) या रेड लेड (लेड टेट्रॉक्साइड) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "White lead was historically used as a pigment in paints, but its use is now restricted due to lead toxicity.",
+      "hi": "सफेदा का उपयोग ऐतिहासिक रूप से पेंट में वर्णक के रूप में किया जाता था, लेकिन लेड विषाक्तता के कारण अब इसका उपयोग प्रतिबंधित है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p39_3_16",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following will have the highest weight?",
+      "hi": "निम्नलिखित में से किसका वजन सबसे अधिक होगा?"
+    },
+    "options": {
+      "en": [
+        "0.2 mole of Sucrose (C12H22O11)",
+        "2 moles of CO2",
+        "2 moles of CaCO3",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "सुक्रोज (C12H22O11) का 0.2 मोल",
+        "CO2 के 2 मोल",
+        "CaCO3 के 2 मोल",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Calculation:</b> Sucrose (342g/mol) × 0.2 = 68.4g. CO2 (44g/mol) × 2 = 88g. CaCO3 (100g/mol) × 2 = 200g. 200g is the highest.",
+      "hi": "• <b>गणना:</b> सुक्रोज (342g/mol) × 0.2 = 68.4g. CO2 (44g/mol) × 2 = 88g. CaCO3 (100g/mol) × 2 = 200g. 200g सबसे अधिक है।"
+    },
+    "whyWrong": {
+      "en": "• Sucrose (0.2 mol) weighs 68.4g. CO2 (2 mol) weighs 88g. Both are significantly lighter than 2 moles of CaCO3 (200g).",
+      "hi": "• सुक्रोज (0.2 मोल) का वजन 68.4g है। CO2 (2 मोल) का वजन 88g है। दोनों CaCO3 के 2 मोल (200g) से काफी हल्के हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Always calculate molar mass first: Molar Mass = Sum of (Atomic Mass × Number of atoms).",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> हमेशा पहले मोलर द्रव्यमान की गणना करें: मोलर द्रव्यमान = (परमाणु द्रव्यमान × परमाणुओं की संख्या) का योग।"
+    },
+    "didYouKnow": {
+      "en": "CaCO3 is the primary component of limestone, marble, and chalk.",
+      "hi": "CaCO3 चूना पत्थर, संगमरमर और खड़िया का मुख्य घटक है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p39_4_17",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following oxides is soluble in water?",
+      "hi": "निम्न ऑक्साइडों में कौन-सा जल में घुलनशील है?"
+    },
+    "options": {
+      "en": [
+        "FeO",
+        "ZnO",
+        "CaO",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "FeO",
+        "ZnO",
+        "CaO",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Calcium oxide (CaO), also known as quicklime, reacts exothermically with water to form calcium hydroxide [Ca(OH)2]. Reaction: CaO + H2O → Ca(OH)2.",
+      "hi": "• <b>अवधारणा:</b> कैल्शियम ऑक्साइड (CaO), जिसे बिना बुझा चूना भी कहा जाता है, पानी के साथ ऊष्माक्षेपी अभिक्रिया करके कैल्शियम हाइड्रॉक्साइड [Ca(OH)2] बनाता है। अभिक्रिया: CaO + H2O → Ca(OH)2।"
+    },
+    "whyWrong": {
+      "en": "• FeO (Iron(II) oxide) and ZnO (Zinc oxide) are insoluble in water.",
+      "hi": "• FeO (आयरन(II) ऑक्साइड) और ZnO (जिंक ऑक्साइड) पानी में अघुलनशील होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> CaO is basic and soluble, whereas most transition metal oxides like FeO and ZnO are insoluble.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> CaO क्षारीय और घुलनशील है, जबकि अधिकांश संक्रमण धातु ऑक्साइड जैसे FeO और ZnO अघुलनशील होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The reaction of CaO with water is used in white-washing, where it forms a thin layer of CaCO3 on walls by reacting with atmospheric CO2.",
+      "hi": "CaO की पानी के साथ अभिक्रिया का उपयोग सफेदी (white-washing) में किया जाता है, जहाँ यह वायुमंडलीय CO2 के साथ अभिक्रिया करके दीवारों पर CaCO3 की एक पतली परत बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p39_5_18",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Prelims",
+      "date": "Re-Exam (Pre)",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Hard",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not an electrophile?",
+      "hi": "निम्न में से कौन-सा इलेक्ट्रोफाइल नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Na+",
+        "BF3",
+        "H+",
+        "All of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "Na+",
+        "BF3",
+        "H+",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An electrophile is an electron-deficient species that seeks electrons. Na+ has a stable octet configuration (like Neon), so it is not an electrophile.",
+      "hi": "• <b>अवधारणा:</b> इलेक्ट्रोफाइल एक इलेक्ट्रॉन-न्यून प्रजाति है जो इलेक्ट्रॉनों की तलाश करती है। Na+ का अष्टक पूर्ण (नियोन जैसा) होता है, इसलिए यह इलेक्ट्रोफाइल नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• H+ is a proton and acts as a strong electrophile. BF3 has an incomplete octet (6 electrons around Boron), making it a Lewis acid and an electrophile.",
+      "hi": "• H+ एक प्रोटॉन है और एक मजबूत इलेक्ट्रोफाइल के रूप में कार्य करता है। BF3 का अष्टक अधूरा होता है (बोरॉन के चारों ओर 6 इलेक्ट्रॉन), जो इसे लुईस एसिड और इलेक्ट्रोफाइल बनाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Just having a positive charge does not make a species an electrophile; it must be electron-deficient (incomplete octet or empty orbitals).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> केवल धनात्मक आवेश होने से कोई प्रजाति इलेक्ट्रोफाइल नहीं बन जाती; उसे इलेक्ट्रॉन-न्यून (अधूरा अष्टक या रिक्त कक्षक) होना चाहिए।"
+    },
+    "didYouKnow": {
+      "en": "Lewis acids (like BF3) are electrophiles, while Lewis bases (like NH3) are nucleophiles.",
+      "hi": "लुईस एसिड (जैसे BF3) इलेक्ट्रोफाइल होते हैं, जबकि लुईस बेस (जैसे NH3) न्यूक्लियोफाइल होते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p39_6_1",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Prelims",
+      "date": "Pre",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which metal compound is used for the treatment of carcinoma?",
+      "hi": "कार्सिनोमा के उपचार के लिए किस धातु यौगिक का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Platinum",
+        "Chromium",
+        "Iron",
+        "Chlorine",
+        "None of the above"
+      ],
+      "hi": [
+        "प्लेटिनम",
+        "क्रोमियम",
+        "आयरन",
+        "क्लोरीन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Platinum-based compounds like Cisplatin, Carboplatin, and Oxaliplatin are widely used in chemotherapy for solid tumors (carcinoma).",
+      "hi": "• <b>अवधारणा:</b> प्लेटिनम-आधारित यौगिक जैसे सिस्प्लैटिन, कार्बोप्लेटिन और ऑक्सालिप्लेटिन का उपयोग ठोस ट्यूमर (कार्सिनोमा) के लिए कीमोथेरेपी में व्यापक रूप से किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Chromium, Iron, and Chlorine do not have the specific anti-tumor properties associated with platinum complexes in clinical oncology.",
+      "hi": "• क्रोमियम, आयरन और क्लोरीन में नैदानिक ऑन्कोलॉजी में प्लेटिनम परिसरों से जुड़े विशिष्ट एंटी-ट्यूमर गुण नहीं होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Cisplatin is a coordination complex of Platinum. Remember it as a key anti-cancer drug.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> सिस्प्लैटिन प्लेटिनम का एक समन्वय परिसर (coordination complex) है। इसे एक प्रमुख कैंसर-रोधी दवा के रूप में याद रखें।"
+    },
+    "didYouKnow": {
+      "en": "Carcinoma originates from epithelial tissue, which covers the body's internal and external surfaces.",
+      "hi": "कार्सिनोमा उपकला ऊतक (epithelial tissue) से उत्पन्न होता है, जो शरीर की आंतरिक और बाहरी सतहों को कवर करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p39_7_2",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "Pre",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which is the purest form of iron?",
+      "hi": "लोहे का विशुद्धतम रूप है-"
+    },
+    "options": {
+      "en": [
+        "Steel",
+        "Pig iron",
+        "Cast iron",
+        "Wrought iron",
+        "More than one of the above"
+      ],
+      "hi": [
+        "स्टील",
+        "कच्चा लोहा",
+        "ढलवां लोहा",
+        "पिटवां लोहा",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Wrought iron is the purest form of iron, containing very low carbon content (usually less than 0.25%).",
+      "hi": "• <b>अवधारणा:</b> पिटवां लोहा (Wrought iron) लोहे का सबसे शुद्ध रूप है, जिसमें कार्बन की मात्रा बहुत कम (आमतौर पर 0.25% से कम) होती है।"
+    },
+    "whyWrong": {
+      "en": "• Pig iron contains 2-4% carbon and impurities like Silicon, Manganese, and Phosphorus. Cast iron is also less pure than wrought iron.",
+      "hi": "• कच्चे लोहे (Pig iron) में 2-4% कार्बन और सिलिकॉन, मैंगनीज और फास्फोरस जैसी अशुद्धियाँ होती हैं। ढलवां लोहा भी पिटवां लोहे की तुलना में कम शुद्ध होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Wrought Iron (Purest) vs Pig Iron (Impure, high carbon).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पिटवां लोहा (सबसे शुद्ध) बनाम कच्चा लोहा (अशुद्ध, उच्च कार्बन)।"
+    },
+    "didYouKnow": {
+      "en": "Wrought iron is malleable and ductile, making it ideal for blacksmithing.",
+      "hi": "पिटवां लोहा आघातवर्धनीय और तन्य होता है, जो इसे लोहार के काम के लिए आदर्श बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_1_3",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following has the highest melting point?",
+      "hi": "निम्नलिखित में से किसका गलनांक सबसे उच्‍च होता है?"
+    },
+    "options": {
+      "en": [
+        "Boron",
+        "Iron",
+        "Silicon",
+        "Aluminium",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बोरॉन",
+        "लोहा",
+        "सिलिकॉन",
+        "एल्युमीनियम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Melting point is the temperature at which a solid transitions to a liquid state. Boron has a very high melting point of approximately 2350K.<br>• <b>Comparison:</b> Silicon (1687K) < Aluminium (933K) < Iron (1811K) < Boron (2350K).",
+      "hi": "• <b>अवधारणा:</b> गलनांक वह तापमान है जिस पर कोई ठोस द्रव अवस्था में परिवर्तित होता है। बोरॉन का गलनांक लगभग 2350K है जो दिए गए विकल्पों में सर्वाधिक है।<br>• <b>तुलना:</b> सिलिकॉन (1687K) < एल्युमीनियम (933K) < लोहा (1811K) < बोरॉन (2350K)।"
+    },
+    "whyWrong": {
+      "en": "• Iron (1811K) and Silicon (1687K) are high-melting point elements but significantly lower than Boron.<br>• Aluminium has a relatively low melting point (933K) compared to the others.",
+      "hi": "• लोहा (1811K) और सिलिकॉन (1687K) उच्च गलनांक वाले तत्व हैं, लेकिन बोरॉन से काफी कम हैं।<br>• एल्युमीनियम का गलनांक (933K) अन्य की तुलना में काफी कम होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Boron is a metalloid with a giant covalent structure, leading to its exceptionally high melting point compared to metals like Iron or Aluminium.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बोरॉन एक उपधातु है जिसकी विशाल सहसंयोजक संरचना (giant covalent structure) होती है, जो इसे लोहा या एल्युमीनियम जैसी धातुओं की तुलना में असाधारण रूप से उच्च गलनांक प्रदान करती है।"
+    },
+    "didYouKnow": {
+      "en": "Boron is essential for plant cell wall integrity and is often used in borosilicate glass (Pyrex) due to its thermal shock resistance.",
+      "hi": "बोरॉन पौधों की कोशिका भित्ति की अखंडता के लिए आवश्यक है और अपनी तापीय आघात प्रतिरोधक क्षमता के कारण अक्सर बोरोसिलिकेट ग्लास (पाइरेक्स) में उपयोग किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_2_4",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The chemical formula of Ruby (Neelam) is -",
+      "hi": "नीलम (रूबी) का रासायनिक सूत्र है -"
+    },
+    "options": {
+      "en": [
+        "Al₂O₃",
+        "Al₃O₂",
+        "N₂O",
+        "NO₂",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "Al₂O₃",
+        "Al₃O₂",
+        "N₂O",
+        "NO₂",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ruby is a gemstone variety of the mineral corundum, which is composed primarily of aluminium oxide (Al₂O₃).",
+      "hi": "• <b>अवधारणा:</b> रूबी (नीलम) खनिज कोरंडम की एक रत्न किस्म है, जो मुख्य रूप से एल्युमीनियम ऑक्साइड (Al₂O₃) से बनी होती है।"
+    },
+    "whyWrong": {
+      "en": "• Al₃O₂ is not a standard chemical compound.<br>• N₂O (Nitrous oxide) is laughing gas.<br>• NO₂ (Nitrogen dioxide) is a toxic air pollutant.",
+      "hi": "• Al₃O₂ कोई मानक रासायनिक यौगिक नहीं है।<br>• N₂O (नाइट्रस ऑक्साइड) लाफिंग गैस है।<br>• NO₂ (नाइट्रोजन डाइऑक्साइड) एक जहरीली वायु प्रदूषक गैस है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Corundum (Al₂O₃) is the base mineral; trace impurities (like Chromium) give Ruby its red color, while others give Sapphire its blue color.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> कोरंडम (Al₂O₃) आधार खनिज है; इसमें मौजूद अशुद्धियाँ (जैसे क्रोमियम) रूबी को लाल रंग देती हैं, जबकि अन्य अशुद्धियाँ नीलम (Sapphire) को नीला रंग प्रदान करती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Synthetic rubies were first created in the late 19th century using the Verneuil process, making them chemically identical to natural rubies.",
+      "hi": "सिंथेटिक रूबी पहली बार 19वीं सदी के अंत में वर्न्यूइल प्रक्रिया (Verneuil process) का उपयोग करके बनाए गए थे, जो रासायनिक रूप से प्राकृतिक रूबी के समान होते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_3_5",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following are important ores of Corundum and Cryolite metal?",
+      "hi": "निम्नलिखित में से कौन-से महत्वपूर्ण कोरंडम और क्रायोलाइट धातु के अयस्क हैं?"
+    },
+    "options": {
+      "en": [
+        "Aluminium",
+        "Silver",
+        "Tin",
+        "Iron",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एल्युमीनियम",
+        "चांदी",
+        "टिन",
+        "लोहा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Corundum (Al₂O₃) and Cryolite (Na₃AlF₆) are both primary ores of Aluminium.<br>• <b>Fact:</b> Bauxite (Al₂O₃·2H₂O) is the most common ore of Aluminium.",
+      "hi": "• <b>अवधारणा:</b> कोरंडम (Al₂O₃) और क्रायोलाइट (Na₃AlF₆) दोनों एल्युमीनियम के प्रमुख अयस्क हैं।<br>• <b>तथ्य:</b> बॉक्साइट (Al₂O₃·2H₂O) एल्युमीनियम का सबसे सामान्य अयस्क है।"
+    },
+    "whyWrong": {
+      "en": "• Silver, Tin, and Iron have their own distinct ores (e.g., Argentite for Silver, Cassiterite for Tin, Hematite for Iron).",
+      "hi": "• चांदी, टिन और लोहे के अपने अलग अयस्क होते हैं (जैसे चांदी के लिए अर्जेंटाइट, टिन के लिए कैसिटेराइट, लोहे के लिए हेमेटाइट)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Cryolite is specifically used in the Hall-Héroult process to lower the melting point of Alumina (Al₂O₃) during Aluminium extraction.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> क्रायोलाइट का उपयोग विशेष रूप से हॉल-हेरॉल्ट प्रक्रिया (Hall-Héroult process) में एल्युमीनियम निष्कर्षण के दौरान एल्युमिना (Al₂O₃) के गलनांक को कम करने के लिए किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Aluminium is the most abundant metal in the Earth's crust, but it is never found in its free metallic state due to its high reactivity.",
+      "hi": "एल्युमीनियम पृथ्वी की पपड़ी में सबसे प्रचुर मात्रा में पाई जाने वाली धातु है, लेकिन अपनी उच्च अभिक्रियाशीलता के कारण यह कभी भी मुक्त धात्विक अवस्था में नहीं पाई जाती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_4_6",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The gases used in welding are -",
+      "hi": "वेल्डिंग में प्रयोग होने वाली गैसें हैं -"
+    },
+    "options": {
+      "en": [
+        "Oxygen and Hydrogen",
+        "Oxygen and Nitrogen",
+        "Oxygen and Acetylene",
+        "Hydrogen and Acetylene",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऑक्सीजन तथा हाइड्रोजन",
+        "ऑक्सीजन तथा नाइट्रोजन",
+        "ऑक्सीजन तथा एसीटिलीन",
+        "हाइड्रोजन तथा एसीटिलीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Oxy-acetylene welding uses a mixture of oxygen and acetylene (C₂H₂) to produce a high-temperature flame (up to 3500°C) capable of melting metals.",
+      "hi": "• <b>अवधारणा:</b> ऑक्सी-एसीटिलीन वेल्डिंग में ऑक्सीजन और एसीटिलीन (C₂H₂) के मिश्रण का उपयोग किया जाता है, जो 3500°C तक की उच्च तापमान वाली ज्वाला उत्पन्न करता है, जिससे धातुएं पिघल जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Hydrogen and Nitrogen do not provide the necessary combustion characteristics for high-temperature metal fusion welding.",
+      "hi": "• हाइड्रोजन और नाइट्रोजन उच्च तापमान वाली धातु संलयन वेल्डिंग के लिए आवश्यक दहन विशेषताएँ प्रदान नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Oxy-acetylene is the standard for gas welding; Arc welding uses electricity to create the heat, not gas combustion.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑक्सी-एसीटिलीन गैस वेल्डिंग के लिए मानक है; आर्क वेल्डिंग में गर्मी पैदा करने के लिए बिजली का उपयोग होता है, गैस दहन का नहीं।"
+    },
+    "didYouKnow": {
+      "en": "Acetylene is highly unstable and is stored in cylinders dissolved in acetone to prevent explosion.",
+      "hi": "एसीटिलीन अत्यधिक अस्थिर होती है और विस्फोट से बचने के लिए इसे एसीटोन में घोलकर सिलेंडरों में रखा जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_5_7",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Why is oil not kept in a galvanized iron pot?",
+      "hi": "तेल को गैल्वनाइज्ड आयरन पॉट में क्यों नहीं रखा जाता है?"
+    },
+    "options": {
+      "en": [
+        "It forms toxic compounds",
+        "It reduces the quality of oil",
+        "Rusting is observed",
+        "All of the above",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "यह जहरीला यौगिक बनाता है",
+        "यह तेल की गुणवत्ता को कम करता है",
+        "जंग देखी जाती है",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Galvanized iron is coated with Zinc. Zinc reacts with free fatty acids in oil to form toxic zinc salts.<br>• <b>Process:</b> These salts and metal ions catalyze the oxidation (rancidity) of oil, degrading its quality and exposing the underlying iron to corrosion.",
+      "hi": "• <b>अवधारणा:</b> गैल्वनाइज्ड आयरन पर जिंक की परत होती है। जिंक तेल में मुक्त वसीय अम्लों के साथ अभिक्रिया करके जहरीले जिंक लवण बनाता है।<br>• <b>प्रक्रिया:</b> ये लवण और धातु आयन तेल के ऑक्सीकरण (विकृतगंधिता) को उत्प्रेरित करते हैं, जिससे तेल की गुणवत्ता खराब हो जाती है और नीचे का लोहा संक्षारण के संपर्क में आ जाता है।"
+    },
+    "whyWrong": {
+      "en": "• All options (a, b, c) are scientifically correct consequences of the reaction between Zinc and oil components.",
+      "hi": "• सभी विकल्प (a, b, c) जिंक और तेल के घटकों के बीच अभिक्रिया के वैज्ञानिक रूप से सही परिणाम हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Galvanization prevents rusting in water/air, but it is chemically incompatible with acidic substances like oils or food items.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> गैल्वनीकरण पानी/हवा में जंग को रोकता है, लेकिन यह तेल या खाद्य पदार्थों जैसे अम्लीय पदार्थों के साथ रासायनिक रूप से असंगत है।"
+    },
+    "didYouKnow": {
+      "en": "Rancidity is the oxidation of fats and oils, which produces unpleasant odors and flavors. Antioxidants are often added to food to prevent this.",
+      "hi": "विकृतगंधिता (Rancidity) वसा और तेलों का ऑक्सीकरण है, जो अप्रिय गंध और स्वाद पैदा करता है। इसे रोकने के लिए अक्सर भोजन में एंटीऑक्सीडेंट मिलाए जाते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_6_8",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Galvanized iron pipe has a coating of -",
+      "hi": "गैल्वेनाइ़ज्ड लोहे की पाइप पर परत होती है-"
+    },
+    "options": {
+      "en": [
+        "Zinc",
+        "Mercury",
+        "Lead",
+        "Chromium",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जस्ते की",
+        "पारे की",
+        "लेड की",
+        "क्रोमियम की",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Galvanization is the process of applying a protective zinc coating to iron or steel to prevent rusting.",
+      "hi": "• <b>अवधारणा:</b> गैल्वनीकरण लोहे या स्टील को जंग से बचाने के लिए उस पर सुरक्षात्मक जस्ते (Zinc) की परत चढ़ाने की प्रक्रिया है।"
+    },
+    "whyWrong": {
+      "en": "• Mercury, Lead, and Chromium are not used in the standard galvanization process.",
+      "hi": "• पारा, लेड और क्रोमियम का उपयोग मानक गैल्वनीकरण प्रक्रिया में नहीं किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Galvanization = Zinc coating. Tin plating (Tinned iron) is a different process used for food containers.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> गैल्वनीकरण = जस्ते की परत। टिन प्लेटिंग (टिनयुक्त लोहा) खाद्य कंटेनरों के लिए उपयोग की जाने वाली एक अलग प्रक्रिया है।"
+    },
+    "didYouKnow": {
+      "en": "Zinc acts as a sacrificial anode in galvanization; it corrodes preferentially to protect the underlying iron.",
+      "hi": "गैल्वनीकरण में जस्ता एक बलि एनोड (sacrificial anode) के रूप में कार्य करता है; यह लोहे को बचाने के लिए स्वयं पहले संक्षारित होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_7_9",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The element(s) excreted through human sweat is/are -",
+      "hi": "वह तत्व‚ जो मानव पसीने के माध्यम से उत्सर्जित होता है/ हैं-"
+    },
+    "options": {
+      "en": [
+        "Sulphur",
+        "Iron",
+        "Magnesium",
+        "Zinc",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गंधक",
+        "लोहा",
+        "मैग्‍नीशियम",
+        "जस्ता",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Human sweat contains water, urea, and various minerals including Sodium, Potassium, Calcium, Magnesium, Zinc, and Iron.<br>• <b>Conclusion:</b> Since multiple elements listed are present, the correct choice is 'More than one of the above'.",
+      "hi": "• <b>अवधारणा:</b> मानव पसीने में पानी, यूरिया और सोडियम, पोटैशियम, कैल्शियम, मैग्नीशियम, जस्ता और लोहा सहित विभिन्न खनिज होते हैं।<br>• <b>निष्कर्ष:</b> चूंकि सूचीबद्ध कई तत्व मौजूद हैं, इसलिए सही विकल्प 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "• Each individual option (a, b, c, d) is only a partial answer, as sweat contains all these minerals.",
+      "hi": "• प्रत्येक व्यक्तिगत विकल्प (a, b, c, d) केवल एक आंशिक उत्तर है, क्योंकि पसीने में ये सभी खनिज होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Excessive sweating can lead to electrolyte imbalance (hyponatremia), which is why athletes consume electrolyte drinks.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> अत्यधिक पसीना आने से इलेक्ट्रोलाइट असंतुलन (हाइपोनेट्रेमिया) हो सकता है, यही कारण है कि एथलीट इलेक्ट्रोलाइट पेय का सेवन करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Sweat is primarily produced by eccrine glands, which help regulate body temperature through evaporative cooling.",
+      "hi": "पसीना मुख्य रूप से एक्राइन ग्रंथियों (eccrine glands) द्वारा उत्पन्न होता है, जो वाष्पीकरणीय शीतलन के माध्यम से शरीर के तापमान को नियंत्रित करने में मदद करती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p40_8_10",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a non-ferrous metallic mineral?",
+      "hi": "निम्न में से कौन-सा एक अलौह धात्विक खनिज है?"
+    },
+    "options": {
+      "en": [
+        "Manganese",
+        "Nickel",
+        "Cobalt",
+        "Tin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मैंगनीज",
+        "निकेल",
+        "कोबाल्ट",
+        "टिन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Non-ferrous metals are those that do not contain iron in appreciable amounts. Manganese, Nickel, Cobalt, and Tin are all non-ferrous metals.<br>• <b>Conclusion:</b> Since all options are non-ferrous, 'More than one of the above' is the correct answer.",
+      "hi": "• <b>अवधारणा:</b> अलौह धातुएं वे हैं जिनमें लोहे की मात्रा नहीं होती है। मैंगनीज, निकेल, कोबाल्ट और टिन सभी अलौह धातुएं हैं।<br>• <b>निष्कर्ष:</b> चूंकि सभी विकल्प अलौह हैं, इसलिए 'उपर्युक्त में से एक से अधिक' सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• None of the listed options are ferrous (iron-based) metals.",
+      "hi": "• सूचीबद्ध विकल्पों में से कोई भी लौह (लोहे पर आधारित) धातु नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ferrous metals (Iron, Steel) are magnetic and prone to rust. Non-ferrous metals (Copper, Aluminium, Tin, etc.) are generally more corrosion-resistant.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लौह धातुएं (लोहा, स्टील) चुंबकीय होती हैं और उनमें जंग लगने की संभावना होती है। अलौह धातुएं (तांबा, एल्युमीनियम, टिन, आदि) आमतौर पर अधिक संक्षारण प्रतिरोधी होती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Non-ferrous metals are widely used in electronics and aerospace due to their high conductivity and low weight compared to steel.",
+      "hi": "अलौह धातुओं का उपयोग इलेक्ट्रॉनिक्स और एयरोस्पेस में उनकी उच्च चालकता और स्टील की तुलना में कम वजन के कारण व्यापक रूप से किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p41_1_11",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020-11-25",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "General Studies",
+    "q": {
+      "en": "What is the glass used in tube lights and test tubes made of?",
+      "hi": "ट्यूब लाइटों तथा परखनलियों में प्रयोग किया जाने वाला ग्लास किससे बनता है?"
+    },
+    "options": {
+      "en": [
+        "Silica",
+        "Calcium carbonate",
+        "Sodium carbonate",
+        "Pieces of glass",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सिलिका",
+        "कैल्शियम कार्बोनेट",
+        "सोडियम कार्बोनेट",
+        "ग्लास के टुकड़े",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The glass used in tube lights and test tubes is typically borosilicate glass, which is a mixture of silica, sodium oxide, and other oxides. Since none of the individual options (a, b, c) represent the complete composition, the correct choice is 'More than one of the above'.",
+      "hi": "ट्यूब लाइटों और परखनलियों में प्रयुक्त ग्लास आमतौर पर बोरोसिलिकेट ग्लास होता है, जो सिलिका, सोडियम ऑक्साइड और अन्य ऑक्साइड का मिश्रण है। चूंकि कोई भी व्यक्तिगत विकल्प (a, b, c) पूर्ण संरचना का प्रतिनिधित्व नहीं करता है, इसलिए सही विकल्प 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "Silica, calcium carbonate, and sodium carbonate are raw materials used in glass manufacturing, but none of them alone constitutes the final product used in laboratory glassware.",
+      "hi": "सिलिका, कैल्शियम कार्बोनेट और सोडियम कार्बोनेट ग्लास निर्माण में प्रयुक्त कच्चे माल हैं, लेकिन इनमें से कोई भी अकेले प्रयोगशाला के कांच के सामान में प्रयुक्त अंतिम उत्पाद नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Glass is an amorphous solid, not a crystalline one. 🎯 Next Exam Twist: Which oxide is added to glass to absorb UV rays? Answer: Cerium oxide.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: ग्लास एक अक्रिस्टलीय ठोस है, न कि क्रिस्टलीय। 🎯 अगला संभावित सवाल: यूवी किरणों को अवशोषित करने के लिए ग्लास में कौन सा ऑक्साइड मिलाया जाता है? उत्तर: सेरियम ऑक्साइड।"
+    },
+    "didYouKnow": {
+      "en": "Borosilicate glass (like Pyrex) has a very low coefficient of thermal expansion, making it highly resistant to thermal shock.",
+      "hi": "बोरोसिलिकेट ग्लास (जैसे पाइरेक्स) का तापीय प्रसार गुणांक बहुत कम होता है, जिससे यह तापीय झटके के प्रति अत्यधिक प्रतिरोधी होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p41_2_12",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020-11-25",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "General Studies",
+    "q": {
+      "en": "Which of the following metals has the highest electrical conductivity?",
+      "hi": "निम्न में से किस धातु की विद्युत चालकता सबसे अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Gold",
+        "Silver",
+        "Copper",
+        "Iron",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सोना",
+        "रजत",
+        "तांबा",
+        "लोहा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Silver (Ag) has the highest electrical conductivity of all metals because its valence electrons are loosely bound, allowing for easy flow of current.",
+      "hi": "चांदी (Ag) की विद्युत चालकता सभी धातुओं में सबसे अधिक होती है क्योंकि इसके संयोजी इलेक्ट्रॉन ढीले ढंग से बंधे होते हैं, जिससे धारा का प्रवाह आसानी से होता है।"
+    },
+    "whyWrong": {
+      "en": "Copper is the second most conductive metal, followed by Gold. Iron has significantly higher resistance and lower conductivity compared to these.",
+      "hi": "तांबा दूसरी सबसे अधिक सुचालक धातु है, उसके बाद सोना आता है। लोहे की प्रतिरोधकता काफी अधिक होती है और चालकता इन धातुओं की तुलना में कम होती है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Silver is the best conductor, but Copper is used in wiring due to cost-effectiveness. 🎯 Next Exam Twist: Which metal is the best conductor of heat? Answer: Silver.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: चांदी सबसे अच्छी सुचालक है, लेकिन लागत-प्रभावशीलता के कारण वायरिंग में तांबे का उपयोग किया जाता है। 🎯 अगला संभावित सवाल: ऊष्मा का सबसे अच्छा सुचालक कौन सी धातु है? उत्तर: चांदी।"
+    },
+    "didYouKnow": {
+      "en": "The high conductivity of silver is due to its crystal lattice structure which allows electrons to move with minimal scattering.",
+      "hi": "चांदी की उच्च चालकता इसकी क्रिस्टल जाली संरचना के कारण है जो इलेक्ट्रॉनों को न्यूनतम प्रकीर्णन के साथ चलने की अनुमति देती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_3_35",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the heaviest metal?",
+      "hi": "निम्नलिखित में सबसे भारी धातु है-"
+    },
+    "options": {
+      "en": [
+        "Copper",
+        "Uranium",
+        "Aluminum",
+        "Silver",
+        "None of the above"
+      ],
+      "hi": [
+        "तांबा",
+        "यूरेनियम",
+        "एल्युमीनियम",
+        "चांदी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Among the given options, Uranium has the highest atomic mass.<br>• <b>Data:</b> Uranium has an atomic number of 92 and an atomic mass of approximately 238.029 u.",
+      "hi": "• <b>अवधारणा:</b> दिए गए विकल्पों में, यूरेनियम का परमाणु द्रव्यमान सबसे अधिक है।<br>• <b>डेटा:</b> यूरेनियम की परमाणु संख्या 92 है और परमाणु भार लगभग 238.029 u है।"
+    },
+    "whyWrong": {
+      "en": "• Copper (Cu): Atomic mass ~63.5 u.<br>• Aluminum (Al): Atomic mass ~27 u.<br>• Silver (Ag): Atomic mass ~107.9 u.",
+      "hi": "• तांबा (Cu): परमाणु भार ~63.5 u।<br>• एल्युमीनियम (Al): परमाणु भार ~27 u।<br>• चांदी (Ag): परमाणु भार ~107.9 u।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Heaviest metal vs. Densest metal (Osmium is the densest naturally occurring metal).<br>• <b>🎯 Next Exam Twist:</b> Questions on atomic mass trends in the periodic table.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सबसे भारी धातु बनाम सबसे सघन धातु (ओस्मियम सबसे सघन प्राकृतिक धातु है)।<br>• <b>🎯 अगला संभावित सवाल:</b> आवर्त सारणी में परमाणु द्रव्यमान के रुझान पर प्रश्न।"
+    },
+    "didYouKnow": {
+      "en": "Uranium is a radioactive metal and is the primary fuel used in nuclear power plants.",
+      "hi": "यूरेनियम एक रेडियोधर्मी धातु है और परमाणु ऊर्जा संयंत्रों में उपयोग किया जाने वाला प्राथमिक ईंधन है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p41_4_14",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017-07-01",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "General Studies",
+    "q": {
+      "en": "Plaster of Paris is used for the protection of broken bones. It is -",
+      "hi": "टूटी हुई हड्डियों की रक्षा के लिए प्लास्टर ऑफ पेरिस का प्रयोग होता है। यह है -"
+    },
+    "options": {
+      "en": [
+        "Quick lime",
+        "Calcium carbonate",
+        "Calcium oxide",
+        "Gypsum",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बुझा चूना",
+        "कैल्शियम कार्बोनेट",
+        "कैल्शियम ऑक्साइड",
+        "जिप्सम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Plaster of Paris (CaSO₄·½H₂O) is derived from Gypsum (CaSO₄·2H₂O) by heating it to 150°C. In the context of BPSC options, Gypsum is the source material.",
+      "hi": "प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) को जिप्सम (CaSO₄·2H₂O) को 150°C तक गर्म करके प्राप्त किया जाता है। BPSC विकल्पों के संदर्भ में, जिप्सम स्रोत सामग्री है।"
+    },
+    "whyWrong": {
+      "en": "Quick lime is Calcium Oxide (CaO). Calcium carbonate is limestone. These are chemically distinct from the hemihydrate form of calcium sulfate.",
+      "hi": "बुझा चूना कैल्शियम ऑक्साइड (CaO) है। कैल्शियम कार्बोनेट चूना पत्थर है। ये रासायनिक रूप से कैल्शियम सल्फेट के हेमीहाइड्रेट रूप से भिन्न हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Gypsum is the dihydrate form, while POP is the hemihydrate form. 🎯 Next Exam Twist: What is the chemical name of POP? Answer: Calcium Sulfate Hemihydrate.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: जिप्सम डाईहाइड्रेट रूप है, जबकि POP हेमीहाइड्रेट रूप है। 🎯 अगला संभावित सवाल: POP का रासायनिक नाम क्या है? उत्तर: कैल्शियम सल्फेट हेमीहाइड्रेट।"
+    },
+    "didYouKnow": {
+      "en": "When water is added to POP, it rehydrates to form a hard mass of gypsum.",
+      "hi": "जब POP में पानी मिलाया जाता है, तो यह जिप्सम का कठोर द्रव्यमान बनाने के लिए पुनर्जलीकृत (rehydrate) हो जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p41_5_15",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1998-01-01",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "General Studies",
+    "q": {
+      "en": "The formula for Plaster of Paris is -",
+      "hi": "प्लास्टर ऑफ पेरिस का सूत्र है-"
+    },
+    "options": {
+      "en": [
+        "CaSO₄",
+        "(CaSO₄)₂·H₂O",
+        "CaSO₄·H₂O",
+        "CaSO₄·2H₂O",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "CaSO₄",
+        "(CaSO₄)₂·H₂O",
+        "CaSO₄·H₂O",
+        "CaSO₄·2H₂O",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The standard chemical formula for Plaster of Paris is CaSO₄·½H₂O. Multiplying by 2 gives (CaSO₄)₂·H₂O, which is the correct representation in the options.",
+      "hi": "प्लास्टर ऑफ पेरिस का मानक रासायनिक सूत्र CaSO₄·½H₂O है। 2 से गुणा करने पर (CaSO₄)₂·H₂O प्राप्त होता है, जो विकल्पों में सही निरूपण है।"
+    },
+    "whyWrong": {
+      "en": "CaSO₄·2H₂O is Gypsum. CaSO₄ is anhydrous calcium sulfate. CaSO₄·H₂O is not the standard formula for POP.",
+      "hi": "CaSO₄·2H₂O जिप्सम है। CaSO₄ निर्जल कैल्शियम सल्फेट है। CaSO₄·H₂O POP का मानक सूत्र नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Both CaSO₄·½H₂O and (CaSO₄)₂·H₂O are correct. 🎯 Next Exam Twist: What is the formula for Gypsum? Answer: CaSO₄·2H₂O.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: CaSO₄·½H₂O और (CaSO₄)₂·H₂O दोनों सही हैं। 🎯 अगला संभावित सवाल: जिप्सम का सूत्र क्या है? उत्तर: CaSO₄·2H₂O।"
+    },
+    "didYouKnow": {
+      "en": "The name 'Plaster of Paris' originates from the large gypsum deposits in the Montmartre district of Paris.",
+      "hi": "'प्लास्टर ऑफ पेरिस' नाम पेरिस के मोंटमार्ट्रे जिले में जिप्सम के बड़े भंडार से उत्पन्न हुआ है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p41_6_16",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011-01-01",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "General Studies",
+    "q": {
+      "en": "What is a mineral?",
+      "hi": "खनिज (मिनरल) क्या है?"
+    },
+    "options": {
+      "en": [
+        "Liquid",
+        "Inorganic solid",
+        "Gas",
+        "All of the above",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "द्रव",
+        "अकार्बनिक ठोस",
+        "गैस",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "A mineral is defined as a naturally occurring, inorganic solid with a definite chemical composition and a crystalline structure.",
+      "hi": "खनिज को एक प्राकृतिक रूप से पाए जाने वाले, अकार्बनिक ठोस के रूप में परिभाषित किया गया है जिसकी एक निश्चित रासायनिक संरचना और क्रिस्टलीय संरचना होती है।"
+    },
+    "whyWrong": {
+      "en": "Liquids and gases do not meet the definition of a mineral because they lack a fixed crystalline structure.",
+      "hi": "द्रव और गैस खनिज की परिभाषा को पूरा नहीं करते हैं क्योंकि उनमें एक निश्चित क्रिस्टलीय संरचना का अभाव होता है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Minerals must be inorganic. Coal and petroleum are organic and thus not minerals. 🎯 Next Exam Twist: What is the study of minerals called? Answer: Mineralogy.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: खनिज अकार्बनिक होने चाहिए। कोयला और पेट्रोलियम कार्बनिक हैं और इसलिए खनिज नहीं हैं। 🎯 अगला संभावित सवाल: खनिजों के अध्ययन को क्या कहा जाता है? उत्तर: खनिज विज्ञान (Mineralogy)।"
+    },
+    "didYouKnow": {
+      "en": "There are over 4,000 known minerals, but only a few dozen are common in the Earth's crust.",
+      "hi": "4,000 से अधिक ज्ञात खनिज हैं, लेकिन पृथ्वी की पपड़ी में केवल कुछ दर्जन ही सामान्य हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p41_7_17",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014-01-01",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "General Studies",
+    "q": {
+      "en": "Which is the most reactive metal?",
+      "hi": "सबसे अधिक क्रियाशील धातु कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "Sodium",
+        "Calcium",
+        "Iron",
+        "Potassium",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सोडियम",
+        "कैल्शियम",
+        "आयरन (लोहा)",
+        "पोटैशियम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the reactivity series of metals, Potassium (K) is more reactive than Sodium (Na), Calcium (Ca), and Iron (Fe).",
+      "hi": "धातुओं की सक्रियता श्रेणी के अनुसार, पोटैशियम (K) सोडियम (Na), कैल्शियम (Ca) और आयरन (Fe) से अधिक अभिक्रियाशील है।"
+    },
+    "whyWrong": {
+      "en": "Sodium is highly reactive but ranks below Potassium. Calcium and Iron are significantly less reactive in the series.",
+      "hi": "सोडियम अत्यधिक अभिक्रियाशील है लेकिन पोटैशियम से नीचे आता है। कैल्शियम और आयरन श्रेणी में काफी कम अभिक्रियाशील हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Potassium and Sodium are stored in kerosene to prevent reaction with oxygen and moisture. 🎯 Next Exam Twist: Which metal is the least reactive? Answer: Gold/Platinum.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: पोटैशियम और सोडियम को ऑक्सीजन और नमी के साथ प्रतिक्रिया को रोकने के लिए मिट्टी के तेल में रखा जाता है। 🎯 अगला संभावित सवाल: सबसे कम अभिक्रियाशील धातु कौन सी है? उत्तर: सोना/प्लेटिनम।"
+    },
+    "didYouKnow": {
+      "en": "Potassium reacts violently with water to produce hydrogen gas and heat, which can ignite the gas.",
+      "hi": "पोटैशियम पानी के साथ हिंसक रूप से प्रतिक्रिया करके हाइड्रोजन गैस और गर्मी पैदा करता है, जो गैस को प्रज्वलित कर सकती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p42_1_18",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "11th-12th",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "11th-12th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Tin cans used for packing food are coated with tin and not with zinc because -",
+      "hi": "जिन डिब्बों में खाना पैक किया जाता है, उन पर टिन की परत चढ़ी होती है न कि जिंक की, क्योंकि -"
+    },
+    "options": {
+      "en": [
+        "Tin is more reactive than zinc",
+        "Zinc is more reactive than tin",
+        "Zinc is more expensive than tin",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "टिन, जिंक की तुलना में अधिक प्रतिक्रियाशील है",
+        "जिंक, टिन की तुलना में अधिक प्रतिक्रियाशील है",
+        "जिंक, टिन से महंगा है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Reactivity series determines how easily a metal reacts with food acids. Zinc is higher in the reactivity series than tin. Zinc reacts with organic acids in food, potentially causing toxicity, whereas tin is less reactive and safer for food storage.",
+      "hi": "• <b>अवधारणा:</b> सक्रियता श्रेणी यह निर्धारित करती है कि धातु खाद्य अम्लों के साथ कितनी आसानी से प्रतिक्रिया करती है। जिंक, सक्रियता श्रेणी में टिन से ऊपर है। जिंक खाद्य पदार्थों में मौजूद कार्बनिक अम्लों के साथ प्रतिक्रिया कर सकता है, जिससे विषाक्तता हो सकती है, जबकि टिन कम प्रतिक्रियाशील है और खाद्य भंडारण के लिए सुरक्षित है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: Tin is less reactive than zinc, not more. (c) Incorrect: While cost is a factor, the primary reason for food safety is chemical reactivity, not price.",
+      "hi": "• (a) गलत: टिन, जिंक की तुलना में कम प्रतिक्रियाशील है, अधिक नहीं। (c) गलत: हालांकि लागत एक कारक है, लेकिन खाद्य सुरक्षा का प्राथमिक कारण रासायनिक प्रतिक्रियाशीलता है, न कि कीमत।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Zinc (more reactive) vs Tin (less reactive). • <b>🎯 Next Exam Twist:</b> Why is iron galvanized with zinc? To prevent rusting (sacrificial protection), which is different from food storage requirements.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जिंक (अधिक प्रतिक्रियाशील) बनाम टिन (कम प्रतिक्रियाशील)। • <b>🎯 अगला संभावित सवाल:</b> लोहे पर जिंक की परत (गैल्वनीकरण) क्यों चढ़ाई जाती है? जंग से बचाने के लिए (बलिदान सुरक्षा), जो खाद्य भंडारण की आवश्यकताओं से भिन्न है।"
+    },
+    "didYouKnow": {
+      "en": "Tin is used because it is non-toxic and resists corrosion from food acids. This is a classic application of the reactivity series in metallurgy.",
+      "hi": "टिन का उपयोग इसलिए किया जाता है क्योंकि यह गैर-विषाक्त है और खाद्य अम्लों से होने वाले क्षरण का प्रतिरोध करता है। यह धातु विज्ञान में सक्रियता श्रेणी का एक उत्कृष्ट अनुप्रयोग है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p42_2_19",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Food cans are coated with tin, not zinc, because:",
+      "hi": "खाद्य पदार्थों के डिब्बे टिन से लेपित होते हैं, जिंक से नहीं क्योंकि"
+    },
+    "options": {
+      "en": [
+        "Zinc is more reactive than tin.",
+        "The melting point of zinc is higher than that of tin.",
+        "Zinc is more expensive than tin.",
+        "More than one of the above.",
+        "None of the above."
+      ],
+      "hi": [
+        "जिंक टिन की तुलना में अधिक प्रतिक्रियाशील है।",
+        "जिंक का गलनांक टिन से अधिक होता है।",
+        "जिंक टिन से महंगा है।",
+        "उपर्युक्त में से एक से अधिक।",
+        "उपर्युक्त में से कोई नहीं।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Zinc is higher in the reactivity series (more electropositive) than tin, making it prone to reacting with food contents. Tin provides a stable, inert layer that prevents chemical contamination of the food.",
+      "hi": "• <b>अवधारणा:</b> जिंक, सक्रियता श्रेणी में टिन से ऊपर (अधिक विद्युत-धनात्मक) है, जिससे यह खाद्य सामग्री के साथ प्रतिक्रिया करने के लिए प्रवृत्त होता है। टिन एक स्थिर, अक्रिय परत प्रदान करता है जो भोजन के रासायनिक संदूषण को रोकता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Incorrect: Melting point is irrelevant to the chemical reactivity issue in food storage. (c) Incorrect: Cost is not the primary technical reason for choosing tin over zinc in this context.",
+      "hi": "• (b) गलत: खाद्य भंडारण में रासायनिक प्रतिक्रियाशीलता के मुद्दे के लिए गलनांक अप्रासंगिक है। (c) गलत: इस संदर्भ में जिंक के बजाय टिन चुनने का प्राथमिक तकनीकी कारण लागत नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Reactivity vs Melting point. Reactivity is the key factor for food safety. • <b>⚠️ Exam Trap:</b> Don't confuse the use of zinc in galvanization (rust prevention) with its use in food containers.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रतिक्रियाशीलता बनाम गलनांक। खाद्य सुरक्षा के लिए प्रतिक्रियाशीलता मुख्य कारक है। • <b>⚠️ परीक्षा ट्रैप:</b> गैल्वनीकरण (जंग की रोकथाम) में जिंक के उपयोग को खाद्य कंटेनरों में इसके उपयोग के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Tin plating is also known as 'tinning'. It is widely used in the canning industry to preserve food quality.",
+      "hi": "टिन प्लेटिंग को 'टिनिंग' भी कहा जाता है। खाद्य गुणवत्ता को संरक्षित करने के लिए कैनिंग उद्योग में इसका व्यापक रूप से उपयोग किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p42_3_20",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is also called 'White Metal'?",
+      "hi": "निम्न में से किसे ‘श्वेत धातु’ भी कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Nickel",
+        "Rhodium",
+        "Platinum",
+        "Palladium",
+        "More than one of the above"
+      ],
+      "hi": [
+        "निकेल",
+        "रोडियम",
+        "प्लेटिनम",
+        "पैलेडियम",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> 'White metal' is a generic term for various alloys, often containing lead, tin, antimony, bismuth, or zinc. Since the definition includes multiple metals/alloys, option (e) is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> 'श्वेत धातु' विभिन्न मिश्र धातुओं के लिए एक सामान्य शब्द है, जिसमें अक्सर लेड, टिन, एंटीमनी, बिस्मथ या जिंक शामिल होते हैं। चूंकि परिभाषा में कई धातुएं/मिश्र धातुएं शामिल हैं, इसलिए विकल्प (e) सही विकल्प है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (c), (d) are individual metals. 'White metal' refers to the alloy class, not a single pure element.",
+      "hi": "• (a), (b), (c), (d) व्यक्तिगत धातुएं हैं। 'श्वेत धातु' मिश्र धातु वर्ग को संदर्भित करता है, न कि किसी एक शुद्ध तत्व को।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> White metal (alloy) vs Precious white metals (Platinum/Palladium). • <b>🎯 Next Exam Twist:</b> Questions on 'White Gold' (Gold + Nickel/Palladium) are common in SSC/BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> श्वेत धातु (मिश्र धातु) बनाम कीमती श्वेत धातुएं (प्लेटिनम/पैलेडियम)। • <b>🎯 अगला संभावित सवाल:</b> 'व्हाइट गोल्ड' (सोना + निकेल/पैलेडियम) पर सवाल SSC/BPSC में आम हैं।"
+    },
+    "didYouKnow": {
+      "en": "White metals are often used in bearings and jewelry due to their low friction and aesthetic appeal.",
+      "hi": "श्वेत धातुओं का उपयोग अक्सर उनके कम घर्षण और सौंदर्य अपील के कारण बेयरिंग और आभूषणों में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p42_4_21",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following seeds is used in the production of engineered diamonds?",
+      "hi": "निम्न में से किस बीज का उपयोग अभियांत्रिकीकृत हीरों के उत्पादन में होता है?"
+    },
+    "options": {
+      "en": [
+        "Moissanite",
+        "White Sapphire",
+        "Graphite",
+        "Cubic Zirconia",
+        "None of the above"
+      ],
+      "hi": [
+        "मोइजानाइट",
+        "सफेद नीलम",
+        "ग्रेफाइट",
+        "घनाकार जिरकोनिया",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Synthetic diamonds are created using high-pressure, high-temperature (HPHT) or Chemical Vapor Deposition (CVD) processes. Graphite is a carbon allotrope used as a source material for these processes.",
+      "hi": "• <b>अवधारणा:</b> सिंथेटिक हीरे उच्च-दबाव, उच्च-तापमान (HPHT) या रासायनिक वाष्प जमाव (CVD) प्रक्रियाओं का उपयोग करके बनाए जाते हैं। ग्रेफाइट कार्बन का एक अपरूप है जिसका उपयोग इन प्रक्रियाओं के लिए स्रोत सामग्री के रूप में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (d) are diamond simulants (they look like diamonds but are chemically different), not raw materials for creating real diamonds.",
+      "hi": "• (a), (b), (d) हीरा अनुकरणकर्ता (सिमुलेंट्स) हैं (वे हीरे की तरह दिखते हैं लेकिन रासायनिक रूप से भिन्न हैं), न कि असली हीरे बनाने के लिए कच्चा माल।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Synthetic diamond (real diamond made in lab) vs Diamond simulant (fake diamond). • <b>⚠️ Exam Trap:</b> Graphite is the carbon source; don't confuse it with the final diamond product.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सिंथेटिक हीरा (प्रयोगशाला में बना असली हीरा) बनाम हीरा अनुकरणकर्ता (नकली हीरा)। • <b>⚠️ परीक्षा ट्रैप:</b> ग्रेफाइट कार्बन का स्रोत है; इसे अंतिम हीरा उत्पाद के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "CVD (Chemical Vapor Deposition) allows for the growth of diamond layers on a substrate, often using methane gas as the carbon source.",
+      "hi": "CVD (रासायनिक वाष्प जमाव) एक सब्सट्रेट पर हीरे की परतों के विकास की अनुमति देता है, अक्सर कार्बन स्रोत के रूप में मीथेन गैस का उपयोग किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p42_5_22",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding 'Noble Metals': 1. 'Noble metals' are found in nature in pure form. 2. Uranium and Lead are examples of noble metals. Which of the above statements is/are correct?",
+      "hi": "‘उत्कृष्ट धातुओं’ के संदर्भ में, निम्न वाक्यों पर विचार कीजिए: 1. ‘उत्कृष्ट धातुएं’ प्रकृति में शुद्ध रूप में प्राप्त होती हैं। 2. यूरेनियम एवं सीसा, उत्कृष्ट धातु के उदाहरण हैं। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Brass is also a noble metal",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 1",
+        "केवल 2",
+        "1 एवं 2 दोनों",
+        "पीतल भी उत्कृष्ट धातु है",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Noble metals (e.g., Gold, Silver, Platinum) are chemically inert and resistant to oxidation, thus found in native (pure) form. Uranium and Lead are reactive and not classified as noble metals.",
+      "hi": "• <b>अवधारणा:</b> उत्कृष्ट धातुएं (जैसे सोना, चांदी, प्लेटिनम) रासायनिक रूप से अक्रिय होती हैं और ऑक्सीकरण के प्रति प्रतिरोधी होती हैं, इसलिए ये मूल (शुद्ध) रूप में पाई जाती हैं। यूरेनियम और सीसा प्रतिक्रियाशील हैं और इन्हें उत्कृष्ट धातुओं के रूप में वर्गीकृत नहीं किया गया है।"
+    },
+    "whyWrong": {
+      "en": "• (b), (c) Incorrect: Uranium and Lead are not noble metals. Lead is a post-transition metal; Uranium is an actinide. (d) Incorrect: Brass is an alloy of Copper and Zinc, not a noble metal.",
+      "hi": "• (b), (c) गलत: यूरेनियम और सीसा उत्कृष्ट धातुएं नहीं हैं। सीसा एक पोस्ट-ट्रांजिशन धातु है; यूरेनियम एक एक्टिनाइड है। (d) गलत: पीतल तांबा और जिंक की मिश्र धातु है, उत्कृष्ट धातु नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Noble metals (Gold, Platinum, Silver) vs Base metals (Iron, Lead, Zinc). • <b>🎯 Next Exam Twist:</b> Which metal is the most noble? Gold is the most resistant to corrosion.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उत्कृष्ट धातुएं (सोना, प्लेटिनम, चांदी) बनाम आधार धातुएं (लोहा, सीसा, जिंक)। • <b>🎯 अगला संभावित सवाल:</b> कौन सी धातु सबसे उत्कृष्ट है? सोना क्षरण के प्रति सबसे अधिक प्रतिरोधी है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'noble' comes from the ancient belief that these metals were 'noble' because they did not react with acids like common metals.",
+      "hi": "'उत्कृष्ट' (Noble) शब्द इस प्राचीन विश्वास से आया है कि ये धातुएं 'उत्कृष्ट' हैं क्योंकि वे सामान्य धातुओं की तरह अम्लों के साथ प्रतिक्रिया नहीं करती थीं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p42_6_23",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following metals is liquid at room temperature?",
+      "hi": "निम्न धातुओं में से कौन सामान्य ताप पर द्रव है?"
+    },
+    "options": {
+      "en": [
+        "Lead",
+        "Mercury",
+        "Nickel",
+        "Tin",
+        "None of the above"
+      ],
+      "hi": [
+        "सीसा",
+        "पारा",
+        "निकेल",
+        "टिन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mercury (Hg) is the only metal that remains in a liquid state at standard room temperature (approx 25°C).",
+      "hi": "• <b>अवधारणा:</b> पारा (Hg) एकमात्र धातु है जो मानक कमरे के तापमान (लगभग 25°C) पर तरल अवस्था में रहती है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (c), (d) are solid metals at room temperature. Lead (Pb), Nickel (Ni), and Tin (Sn) have high melting points.",
+      "hi": "• (a), (c), (d) कमरे के तापमान पर ठोस धातुएं हैं। सीसा (Pb), निकेल (Ni), और टिन (Sn) का गलनांक उच्च होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mercury (metal) vs Bromine (non-metal) — both are liquid at room temperature.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पारा (धातु) बनाम ब्रोमीन (अधातु) — दोनों कमरे के तापमान पर तरल होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Mercury is used in thermometers because it has a high coefficient of expansion and a wide liquid range.",
+      "hi": "पारे का उपयोग थर्मामीटर में किया जाता है क्योंकि इसमें विस्तार का गुणांक उच्च होता है और इसकी तरल सीमा विस्तृत होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p42_7_24",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Lead (Pb) is used for -",
+      "hi": "सीसे (Pb) का उपयोग किया जाता है-"
+    },
+    "options": {
+      "en": [
+        "For cleaning",
+        "For light transmission",
+        "For power",
+        "For weakness",
+        "None of the above"
+      ],
+      "hi": [
+        "सफाई के लिए",
+        "प्रकाश संचरण हेतु",
+        "शक्ति के लिए",
+        "कमजोरी के लिए",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lead (Pb) is used in various applications including radiation shielding, batteries, and optical glass (lead glass) for light transmission.",
+      "hi": "• <b>अवधारणा:</b> सीसे (Pb) का उपयोग विकिरण परिरक्षण, बैटरी और प्रकाश संचरण के लिए ऑप्टिकल ग्लास (लेड ग्लास) सहित विभिन्न अनुप्रयोगों में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (c), (d) are not primary industrial applications of Lead. Lead is toxic and not used for cleaning or power generation (except in lead-acid batteries).",
+      "hi": "• (a), (c), (d) सीसे के प्राथमिक औद्योगिक अनुप्रयोग नहीं हैं। सीसा विषाक्त है और सफाई या बिजली उत्पादन (लेड-एसिड बैटरी को छोड़कर) के लिए उपयोग नहीं किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lead (Pb) uses: Radiation shielding (due to high density) vs Lead glass (optical properties).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सीसे (Pb) के उपयोग: विकिरण परिरक्षण (उच्च घनत्व के कारण) बनाम लेड ग्लास (ऑप्टिकल गुण)।"
+    },
+    "didYouKnow": {
+      "en": "Lead is a post-transition metal with atomic number 82. It is highly effective at blocking X-rays and gamma rays.",
+      "hi": "सीसा 82 परमाणु क्रमांक वाली एक पोस्ट-ट्रांजिशन धातु है। यह एक्स-रे और गामा किरणों को रोकने में अत्यधिक प्रभावी है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_1_25",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "From which mineral was radium obtained?",
+      "hi": "किस खनिज से रेडियम प्राप्त किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Limestone",
+        "Pitchblende",
+        "Rutile",
+        "Hematite"
+      ],
+      "hi": [
+        "चूना पत्थर",
+        "पिचब्लेंड",
+        "रुटाइल",
+        "हेमेटाइट"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pitchblende is a primary ore of Uranium, which also contains trace amounts of Radium. Marie and Pierre Curie extracted Radium from Pitchblende residues in 1898.",
+      "hi": "• <b>अवधारणा:</b> पिचब्लेंड यूरेनियम का प्राथमिक अयस्क है, जिसमें रेडियम की अल्प मात्रा भी पाई जाती है। मैरी और पियरे क्यूरी ने 1898 में पिचब्लेंड के अवशेषों से रेडियम निकाला था।"
+    },
+    "whyWrong": {
+      "en": "• Limestone (CaCO₃) is a source of Calcium. Rutile (TiO₂) is a primary ore of Titanium. Hematite (Fe₂O₃) is a primary ore of Iron.",
+      "hi": "• चूना पत्थर (CaCO₃) कैल्शियम का स्रोत है। रुटाइल (TiO₂) टाइटेनियम का प्राथमिक अयस्क है। हेमेटाइट (Fe₂O₃) लोहे का प्राथमिक अयस्क है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pitchblende (Uranium ore) vs. Hematite (Iron ore). • <b>🎯 Next Exam Twist:</b> Who discovered Radium? (Marie Curie).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पिचब्लेंड (यूरेनियम अयस्क) बनाम हेमेटाइट (लोहा अयस्क)। • <b>🎯 अगला संभावित सवाल:</b> रेडियम की खोज किसने की थी? (मैरी क्यूरी)।"
+    },
+    "didYouKnow": {
+      "en": "Marie Curie was the first person to win two Nobel Prizes in different scientific fields (Physics and Chemistry).",
+      "hi": "मैरी क्यूरी दो अलग-अलग वैज्ञानिक क्षेत्रों (भौतिकी और रसायन विज्ञान) में नोबेल पुरस्कार जीतने वाली पहली व्यक्ति थीं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_2_26",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which metal develops a green layer of basic carbonate when kept in air for some time?",
+      "hi": "वायु में थोड़ी देर रखने पर किसी धातु के ऊपर हरे रंग के बेसिक कार्बोनेट की परत जम जाती है‚ वह धातु है-"
+    },
+    "options": {
+      "en": [
+        "Copper",
+        "Silver",
+        "Nickel",
+        "Zinc"
+      ],
+      "hi": [
+        "तांबा",
+        "चांदी",
+        "निकेल",
+        "जस्ता"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Corrosion of Copper in moist air leads to the formation of basic copper carbonate [CuCO₃·Cu(OH)₂], which is green in color. This is a result of oxidation and reaction with CO₂ and moisture.",
+      "hi": "• <b>अवधारणा:</b> नम हवा में तांबे का संक्षारण बेसिक कॉपर कार्बोनेट [CuCO₃·Cu(OH)₂] के निर्माण की ओर ले जाता है, जो हरे रंग का होता है। यह ऑक्सीकरण और CO₂ तथा नमी के साथ प्रतिक्रिया का परिणाम है।"
+    },
+    "whyWrong": {
+      "en": "• Silver turns black due to the formation of Silver Sulfide (Ag₂S). Zinc forms a protective layer of Zinc Carbonate (white/grey) which prevents further corrosion. Nickel is relatively resistant to corrosion in air.",
+      "hi": "• चांदी सिल्वर सल्फाइड (Ag₂S) के निर्माण के कारण काली पड़ जाती है। जस्ता जिंक कार्बोनेट (सफेद/धूसर) की एक सुरक्षात्मक परत बनाता है जो आगे के संक्षारण को रोकता है। निकेल हवा में संक्षारण के प्रति अपेक्षाकृत प्रतिरोधी है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Copper (Green layer) vs. Silver (Black layer). • <b>⚠️ Exam Trap:</b> Don't confuse basic carbonate with simple oxide.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तांबा (हरी परत) बनाम चांदी (काली परत)। • <b>⚠️ परीक्षा ट्रैप:</b> बेसिक कार्बोनेट को साधारण ऑक्साइड समझने की गलती न करें।"
+    },
+    "didYouKnow": {
+      "en": "The Statue of Liberty is made of copper and has turned green over time due to this exact chemical process.",
+      "hi": "स्टैच्यू ऑफ लिबर्टी तांबे से बनी है और इसी रासायनिक प्रक्रिया के कारण समय के साथ हरी हो गई है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_3_27",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "From which of the following minerals is iron obtained?",
+      "hi": "निम्नलिखित में से किस खनिज द्वारा लोहा प्राप्त किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Limestone",
+        "Pitchblende",
+        "Monazite",
+        "Hematite"
+      ],
+      "hi": [
+        "चूने का पत्थर",
+        "पिचब्लेंड",
+        "मोनाजाइट",
+        "हेमेटाइट"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hematite (Fe₂O₃) is the most important commercial ore of iron. Other ores include Magnetite (Fe₃O₄), Limonite, and Siderite (FeCO₃).",
+      "hi": "• <b>अवधारणा:</b> हेमेटाइट (Fe₂O₃) लोहे का सबसे महत्वपूर्ण व्यावसायिक अयस्क है। अन्य अयस्कों में मैग्नेटाइट (Fe₃O₄), लिमोनाइट और सिडेराइट (FeCO₃) शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "• Limestone is Calcium Carbonate (CaCO₃). Pitchblende is an Uranium ore. Monazite is a source of Thorium and Rare Earth Elements.",
+      "hi": "• चूना पत्थर कैल्शियम कार्बोनेट (CaCO₃) है। पिचब्लेंड यूरेनियम का अयस्क है। मोनाजाइट थोरियम और दुर्लभ मृदा तत्वों का स्रोत है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hematite (Fe₂O₃) vs. Magnetite (Fe₃O₄). • <b>🎯 Next Exam Twist:</b> Which is the purest form of iron ore? (Magnetite).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हेमेटाइट (Fe₂O₃) बनाम मैग्नेटाइट (Fe₃O₄)। • <b>🎯 अगला संभावित सवाल:</b> लौह अयस्क का सबसे शुद्ध रूप कौन सा है? (मैग्नेटाइट)।"
+    },
+    "didYouKnow": {
+      "en": "Magnetite is naturally magnetic, which is how it got its name.",
+      "hi": "मैग्नेटाइट प्राकृतिक रूप से चुंबकीय होता है, इसी कारण इसका यह नाम पड़ा।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_4_28",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which statement is false for bleaching powder?",
+      "hi": "विरंजक चूर्ण के लिए कौन-सा कथन असत्य है?"
+    },
+    "options": {
+      "en": [
+        "It is highly soluble in water.",
+        "It is a light yellow colored powder.",
+        "It is an oxidizing agent.",
+        "It releases chlorine upon reaction with dilute acid."
+      ],
+      "hi": [
+        "जल में अधिक विलेय होता है।",
+        "हल्के पीले रंग का चूर्ण है।",
+        "ऑक्सीकारक है।",
+        "तनु अम्ल की प्रतिक्रिया से क्लोरीन निष्कासित करता है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Bleaching powder (CaOCl₂) is not highly soluble in water; it forms a milky suspension. It is a pale yellow powder that releases chlorine gas when exposed to air or acids.",
+      "hi": "• <b>अवधारणा:</b> विरंजक चूर्ण (CaOCl₂) पानी में अत्यधिक विलेय नहीं होता है; यह एक दूधिया निलंबन बनाता है। यह हल्के पीले रंग का चूर्ण है जो हवा या अम्लों के संपर्क में आने पर क्लोरीन गैस छोड़ता है।"
+    },
+    "whyWrong": {
+      "en": "• It is indeed a pale yellow powder. It acts as an oxidizing agent due to the release of nascent oxygen/chlorine. It reacts with acids (HCl, H₂SO₄) to release chlorine gas.",
+      "hi": "• यह वास्तव में हल्के पीले रंग का चूर्ण है। यह नवजात ऑक्सीजन/क्लोरीन के निकलने के कारण ऑक्सीकारक के रूप में कार्य करता है। यह अम्लों (HCl, H₂SO₄) के साथ प्रतिक्रिया करके क्लोरीन गैस छोड़ता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Bleaching powder is a suspension, not a true solution. • <b>⚠️ Exam Trap:</b> Don't confuse it with pure Chlorine gas.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विरंजक चूर्ण एक निलंबन है, वास्तविक घोल नहीं। • <b>⚠️ परीक्षा ट्रैप:</b> इसे शुद्ध क्लोरीन गैस के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Bleaching powder is chemically Calcium Oxychloride (CaOCl₂).",
+      "hi": "विरंजक चूर्ण रासायनिक रूप से कैल्शियम ऑक्सीक्लोराइड (CaOCl₂) है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_5_29",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The metallurgical process in which the metal is found in a fused state is called-",
+      "hi": "जिस धातुकर्म प्रक्रिया के अंतर्गत‚ धातु मिश्रित अवस्था में पाई जाती है‚ को कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Smelting",
+        "Roasting",
+        "Calcination",
+        "Froth Flotation",
+        "None of the above/More than one"
+      ],
+      "hi": [
+        "प्रगलन",
+        "भर्जन",
+        "कैल्सीकरण",
+        "झाग प्लवन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Smelting is a process of applying heat to ore in order to extract a base metal. It involves the reduction of ore at high temperatures where the metal is obtained in a fused (molten) state.",
+      "hi": "• <b>अवधारणा:</b> प्रगलन (Smelting) आधार धातु निकालने के लिए अयस्क पर ऊष्मा लागू करने की एक प्रक्रिया है। इसमें उच्च तापमान पर अयस्क का अपचयन शामिल है जहाँ धातु संगलित (पिघली हुई) अवस्था में प्राप्त होती है।"
+    },
+    "whyWrong": {
+      "en": "• Roasting is heating sulfide ores in excess air. Calcination is heating carbonate ores in limited air. Froth Flotation is a physical method for concentrating sulfide ores.",
+      "hi": "• भर्जन (Roasting) सल्फाइड अयस्कों को अतिरिक्त हवा में गर्म करना है। कैल्सीकरण (Calcination) कार्बोनेट अयस्कों को सीमित हवा में गर्म करना है। झाग प्लवन (Froth Flotation) सल्फाइड अयस्कों को केंद्रित करने की एक भौतिक विधि है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Smelting (Fused metal) vs. Roasting (Solid state oxidation). • <b>🎯 Next Exam Twist:</b> Which process uses a flux? (Smelting).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रगलन (पिघली धातु) बनाम भर्जन (ठोस अवस्था ऑक्सीकरण)। • <b>🎯 अगला संभावित सवाल:</b> किस प्रक्रिया में फ्लक्स का उपयोग किया जाता है? (प्रगलन)।"
+    },
+    "didYouKnow": {
+      "en": "Smelting is one of the oldest metallurgical processes, dating back to the Bronze Age.",
+      "hi": "प्रगलन सबसे पुरानी धातुकर्म प्रक्रियाओं में से एक है, जो कांस्य युग से चली आ रही है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_6_30",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "In the process of electroplating a vessel with zinc-",
+      "hi": "जस्ते से एक बर्तन पर विद्युत लेपन की विधि में-"
+    },
+    "options": {
+      "en": [
+        "The vessel is made the negative electrode.",
+        "Pure zinc is made the positive electrode.",
+        "The vessel is made the negative electrode and pure zinc the positive electrode.",
+        "The vessel is made the positive electrode and zinc the negative electrode."
+      ],
+      "hi": [
+        "बर्तन को ऋण ध्रुव बनाया जाता है।",
+        "शुद्ध जस्ते को धन ध्रुव बनाया जाता है।",
+        "बर्तन को ऋण ध्रुव और शुद्ध जस्ते को धन ध्रुव बनाया जाता है।",
+        "बर्तन को धन ध्रुव और जस्ते को ऋण ध्रुव बनाया जाता है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In electroplating, the object to be plated (vessel) is the cathode (negative electrode), and the metal to be deposited (zinc) is the anode (positive electrode).",
+      "hi": "• <b>अवधारणा:</b> विद्युत लेपन में, जिस वस्तु पर लेपन करना है (बर्तन) वह कैथोड (ऋण ध्रुव) होती है, और जिस धातु को जमा करना है (जस्ता) वह एनोड (धन ध्रुव) होती है।"
+    },
+    "whyWrong": {
+      "en": "• If the vessel were the positive electrode, it would dissolve instead of being plated. Zinc must be the source of ions (anode).",
+      "hi": "• यदि बर्तन धन ध्रुव होता, तो वह लेपित होने के बजाय घुल जाता। जस्ता को आयनों का स्रोत (एनोड) होना चाहिए।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cathode = Object to be plated; Anode = Plating metal. • <b>🎯 Next Exam Twist:</b> What is the electrolyte used? (Usually a salt of the plating metal).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कैथोड = लेपित होने वाली वस्तु; एनोड = लेपन वाली धातु। • <b>🎯 अगला संभावित सवाल:</b> इलेक्ट्रोलाइट के रूप में क्या उपयोग किया जाता है? (आमतौर पर लेपन वाली धातु का लवण)।"
+    },
+    "didYouKnow": {
+      "en": "Galvanization is a specific type of zinc electroplating used to prevent iron from rusting.",
+      "hi": "गैल्वनीकरण जस्ता विद्युत लेपन का एक विशिष्ट प्रकार है जिसका उपयोग लोहे को जंग से बचाने के लिए किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_7_31",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following changes occurs in the weight of rusted iron?",
+      "hi": "जंग लगे लोहे के वजन में‚ निम्न में से कौन-सा परिवर्तन होता है?"
+    },
+    "options": {
+      "en": [
+        "It increases for a long time.",
+        "It decreases first and then increases.",
+        "It increases first and then decreases.",
+        "It remains the same.",
+        "None of the above/More than one"
+      ],
+      "hi": [
+        "यह लंबे समय तक बढ़ता है।",
+        "यह पहले घटता है और फिर बढ़ता है।",
+        "यह पहले बढ़ता है और फिर घटता है।",
+        "यह एकसमान रहता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Rusting is the oxidation of iron to form hydrated iron oxide (Fe₂O₃·nH₂O). The addition of oxygen and water molecules increases the mass of the iron object.",
+      "hi": "• <b>अवधारणा:</b> जंग लगना लोहे का ऑक्सीकरण है जिससे हाइड्रेटेड आयरन ऑक्साइड (Fe₂O₃·nH₂O) बनता है। ऑक्सीजन और पानी के अणुओं के जुड़ने से लोहे की वस्तु का द्रव्यमान बढ़ जाता है।"
+    },
+    "whyWrong": {
+      "en": "• While the iron may eventually flake off, the initial and primary chemical change is the addition of mass. BPSC officially accepted 'increases for a long time' as the correct answer.",
+      "hi": "• हालांकि लोहा अंततः झड़ सकता है, लेकिन प्रारंभिक और प्राथमिक रासायनिक परिवर्तन द्रव्यमान का जुड़ना है। बीपीएससी ने आधिकारिक तौर पर 'यह लंबे समय तक बढ़ता है' को सही उत्तर माना है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Rusting = Mass gain (due to oxygen/water). • <b>⚠️ Exam Trap:</b> Don't confuse physical loss of flakes with chemical mass gain.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जंग लगना = द्रव्यमान में वृद्धि (ऑक्सीजन/पानी के कारण)। • <b>⚠️ परीक्षा ट्रैप:</b> पपड़ी के भौतिक नुकसान को रासायनिक द्रव्यमान वृद्धि के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Rusting is an electrochemical process that requires both oxygen and water to occur.",
+      "hi": "जंग लगना एक विद्युत रासायनिक प्रक्रिया है जिसे होने के लिए ऑक्सीजन और पानी दोनों की आवश्यकता होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p43_8_32",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Zinc is used to make-",
+      "hi": "जस्ते से बनता है-"
+    },
+    "options": {
+      "en": [
+        "Steel",
+        "Furniture",
+        "Electric battery",
+        "Bus"
+      ],
+      "hi": [
+        "इस्पात",
+        "फर्नीचर",
+        "विद्युत बैटरी",
+        "बस"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Zinc is a key component in the construction of dry cells (electric batteries) as the outer casing or electrode.",
+      "hi": "• <b>अवधारणा:</b> जस्ता शुष्क सेल (विद्युत बैटरी) के निर्माण में बाहरी आवरण या इलेक्ट्रोड के रूप में एक प्रमुख घटक है।"
+    },
+    "whyWrong": {
+      "en": "• Steel is an alloy of Iron and Carbon. Furniture is usually made of wood, iron, or plastic. Buses are primarily made of steel/aluminum.",
+      "hi": "• इस्पात लोहे और कार्बन का मिश्र धातु है। फर्नीचर आमतौर पर लकड़ी, लोहे या प्लास्टिक से बना होता है। बसें मुख्य रूप से स्टील/एल्यूमीनियम से बनी होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Zinc (Batteries) vs. Iron (Steel). • <b>🎯 Next Exam Twist:</b> What is the electrolyte in a dry cell? (Ammonium Chloride).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जस्ता (बैटरी) बनाम लोहा (इस्पात)। • <b>🎯 अगला संभावित सवाल:</b> शुष्क सेल में इलेक्ट्रोलाइट क्या होता है? (अमोनियम क्लोराइड)।"
+    },
+    "didYouKnow": {
+      "en": "Zinc is also used in brass, which is an alloy of copper and zinc.",
+      "hi": "जस्ते का उपयोग पीतल में भी किया जाता है, जो तांबे और जस्ते की मिश्र धातु है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_1_33",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Al₂O₃.2SiO₂.2H₂O is the chemical formula of which of the following?",
+      "hi": "Al₂O₃.2SiO₂.2H₂O निम्नलिखित में से किसका रासायनिक सूत्र है?"
+    },
+    "options": {
+      "en": [
+        "Monazite",
+        "China clay (Kaolin)",
+        "Sand",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मोनाजाइट",
+        "चीनी मिट्टी (काओलिन)",
+        "रेत",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Kaolin (China clay) is a soft white mineral, chemically known as hydrated aluminum silicate.<br>• <b>Formula:</b> Its chemical composition is Al₂O₃·2SiO₂·2H₂O.",
+      "hi": "• <b>अवधारणा:</b> काओलिन (चीनी मिट्टी) एक नरम सफेद खनिज है, जिसे रासायनिक रूप से हाइड्रेटेड एल्युमीनियम सिलिकेट कहा जाता है।<br>• <b>सूत्र:</b> इसका रासायनिक संगठन Al₂O₃·2SiO₂·2H₂O है।"
+    },
+    "whyWrong": {
+      "en": "• Monazite is a phosphate mineral (Ce, La, Nd, Th)PO₄, a major source of Thorium.<br>• Sand is primarily Silicon Dioxide (SiO₂).",
+      "hi": "• मोनाजाइट एक फॉस्फेट खनिज (Ce, La, Nd, Th)PO₄ है, जो थोरियम का प्रमुख स्रोत है।<br>• रेत मुख्य रूप से सिलिकॉन डाइऑक्साइड (SiO₂) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Kaolin (Al₂O₃·2SiO₂·2H₂O) vs. Bauxite (Al₂O₃·2H₂O).<br>• <b>🎯 Next Exam Twist:</b> Questions on ores of Aluminum (Bauxite, Cryolite, Kaolin) are frequent in BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> काओलिन (Al₂O₃·2SiO₂·2H₂O) बनाम बॉक्साइट (Al₂O₃·2H₂O)।<br>• <b>🎯 अगला संभावित सवाल:</b> एल्युमीनियम के अयस्कों (बॉक्साइट, क्रायोलाइट, काओलिन) पर सवाल BPSC में अक्सर पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Kaolin is named after the 'Gaoling' village in China, where it was first discovered and used for high-quality porcelain production.",
+      "hi": "काओलिन का नाम चीन के 'गाओलिंग' गांव के नाम पर रखा गया है, जहां इसे पहली बार खोजा गया था और उच्च गुणवत्ता वाले चीनी मिट्टी के बर्तनों के उत्पादन के लिए उपयोग किया गया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_2_34",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE-3",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Zinc oxide is commonly used in the production of which of the following?",
+      "hi": "जिंक ऑक्साइड का साधारण रूप से किसके उत्पादन में उपयोग होता है?"
+    },
+    "options": {
+      "en": [
+        "Explosives",
+        "Paint",
+        "Solvents",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विस्फोटकों",
+        "पेंट",
+        "घोलकों",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Zinc Oxide (ZnO) is a versatile inorganic compound.<br>• <b>Applications:</b> It is used in the manufacturing of rubber, plastics, ceramics, glass, cement, paints, ointments, and also as a secondary component in solvents and explosives.",
+      "hi": "• <b>अवधारणा:</b> जिंक ऑक्साइड (ZnO) एक बहुमुखी अकार्बनिक यौगिक है।<br>• <b>अनुप्रयोग:</b> इसका उपयोग रबर, प्लास्टिक, सिरेमिक, कांच, सीमेंट, पेंट, मलहम के निर्माण में होता है, और विलायकों एवं विस्फोटकों में द्वितीयक घटक के रूप में भी किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Since ZnO is used in paints, solvents, and explosives, option (d) is the correct choice as it covers multiple valid applications.",
+      "hi": "• चूंकि ZnO का उपयोग पेंट, विलायकों और विस्फोटकों में किया जाता है, इसलिए विकल्प (d) सही उत्तर है क्योंकि यह कई वैध अनुप्रयोगों को कवर करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Always check for 'More than one' options in BPSC exams when a substance has multiple industrial uses.<br>• <b>🎯 Next Exam Twist:</b> ZnO is also known as 'Philosopher's Wool'.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> BPSC परीक्षाओं में 'उपर्युक्त में से एक से अधिक' विकल्प की हमेशा जांच करें जब किसी पदार्थ के कई औद्योगिक उपयोग हों।<br>• <b>🎯 अगला संभावित सवाल:</b> ZnO को 'फिलॉसफर्स वूल' (Philosopher's Wool) के नाम से भी जाना जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Zinc oxide is a semiconductor and is widely used in sunscreen lotions due to its ability to absorb UV radiation.",
+      "hi": "जिंक ऑक्साइड एक अर्धचालक है और UV विकिरण को अवशोषित करने की क्षमता के कारण सनस्क्रीन लोशन में व्यापक रूप से उपयोग किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_4_36",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE-3",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which method is suitable to protect iron frying pans from rusting?",
+      "hi": "लोहे के फ्राइंग पैन को जंग लगने से बचाने के लिए निम्नलिखित में से कौन-सी विधि उपयुक्त है?"
+    },
+    "options": {
+      "en": [
+        "Applying a layer of zinc",
+        "Applying paint",
+        "Applying grease",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जिंक की परत लगाना",
+        "पेंट लगाना",
+        "ग्रीस लगाना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Galvanization is the process of applying a protective zinc coating to iron or steel to prevent rusting.<br>• <b>Mechanism:</b> Zinc is more reactive than iron, so it acts as a sacrificial anode.",
+      "hi": "• <b>अवधारणा:</b> गैल्वनीकरण लोहे या स्टील को जंग से बचाने के लिए उस पर जिंक की सुरक्षात्मक परत चढ़ाने की प्रक्रिया है।<br>• <b>तंत्र:</b> जिंक लोहे की तुलना में अधिक अभिक्रियाशील होता है, इसलिए यह एक बलि एनोड (sacrificial anode) के रूप में कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• Applying paint or grease is generally not suitable for frying pans as they can melt or contaminate food when heated.",
+      "hi": "• पेंट या ग्रीस लगाना आमतौर पर फ्राइंग पैन के लिए उपयुक्त नहीं है क्योंकि गर्म होने पर वे पिघल सकते हैं या भोजन को दूषित कर सकते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Galvanization (Zinc) vs. Tinning (Tin coating used for food containers).<br>• <b>🎯 Next Exam Twist:</b> Why is Zinc used? (It prevents oxidation of iron).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> गैल्वनीकरण (जिंक) बनाम टिनिंग (खाद्य कंटेनरों के लिए टिन कोटिंग)।<br>• <b>🎯 अगला संभावित सवाल:</b> जिंक का उपयोग क्यों किया जाता है? (यह लोहे के ऑक्सीकरण को रोकता है)।"
+    },
+    "didYouKnow": {
+      "en": "Galvanization is named after Luigi Galvani, who discovered the electrical nature of chemical reactions.",
+      "hi": "गैल्वनीकरण का नाम लुइगी गैल्वानी के नाम पर रखा गया है, जिन्होंने रासायनिक अभिक्रियाओं की विद्युत प्रकृति की खोज की थी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_5_37",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE-3",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Where is Manganese used?",
+      "hi": "मैंगनीज का उपयोग कहां किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Match industry",
+        "Battery production",
+        "Photography industry",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "माचिस उद्योग",
+        "बैटरी उत्पादन",
+        "फोटोग्राफी उद्योग",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Manganese is a versatile metal used in various industrial applications.<br>• <b>Applications:</b> It is used in the production of matches, leather tanning, photography chemicals, and dry cell batteries.",
+      "hi": "• <b>अवधारणा:</b> मैंगनीज एक बहुमुखी धातु है जिसका उपयोग विभिन्न औद्योगिक अनुप्रयोगों में किया जाता है।<br>• <b>अनुप्रयोग:</b> इसका उपयोग माचिस, चमड़ा उद्योग, फोटोग्राफी रसायन और शुष्क सेल बैटरी के उत्पादन में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Since it is used in all three mentioned industries, option (d) is the correct choice.",
+      "hi": "• चूंकि इसका उपयोग तीनों उल्लिखित उद्योगों में किया जाता है, इसलिए विकल्प (d) सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Major Manganese producing states in India include Madhya Pradesh, Maharashtra, and Odisha.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> भारत में मैंगनीज उत्पादक प्रमुख राज्यों में मध्य प्रदेश, महाराष्ट्र और ओडिशा शामिल हैं।"
+    },
+    "didYouKnow": {
+      "en": "Manganese is essential for the production of steel, as it helps remove sulfur and oxygen during the smelting process.",
+      "hi": "मैंगनीज स्टील के उत्पादन के लिए आवश्यक है, क्योंकि यह गलाने की प्रक्रिया के दौरान सल्फर और ऑक्सीजन को हटाने में मदद करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_6_38",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE-3",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the common name of Calcium Hydroxide?",
+      "hi": "कैल्शियम हाइड्रॉक्साइड का सामान्य नाम क्या है?"
+    },
+    "options": {
+      "en": [
+        "Lime water",
+        "Baking soda",
+        "Slaked lime",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नींबू पानी",
+        "बेकिंग सोडा",
+        "बुझा हुआ चूना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Calcium Hydroxide [Ca(OH)₂] is commonly known as Slaked Lime.<br>• <b>Properties:</b> It is an inorganic compound that appears as a white powder in solid form.",
+      "hi": "• <b>अवधारणा:</b> कैल्शियम हाइड्रॉक्साइड [Ca(OH)₂] को सामान्यतः बुझा हुआ चूना (Slaked Lime) कहा जाता है।<br>• <b>गुण:</b> यह एक अकार्बनिक यौगिक है जो ठोस अवस्था में सफेद पाउडर जैसा दिखता है।"
+    },
+    "whyWrong": {
+      "en": "• Lime water is a dilute solution of calcium hydroxide.<br>• Baking soda is Sodium Bicarbonate (NaHCO₃).",
+      "hi": "• नींबू पानी (Lime water) कैल्शियम हाइड्रॉक्साइड का तनु घोल है।<br>• बेकिंग सोडा सोडियम बाइकार्बोनेट (NaHCO₃) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Quick Lime (CaO) vs. Slaked Lime [Ca(OH)₂].<br>• <b>🎯 Next Exam Twist:</b> Reaction of Slaked Lime with CO₂ produces Calcium Carbonate (CaCO₃), used in whitewashing.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बिना बुझा चूना (CaO) बनाम बुझा हुआ चूना [Ca(OH)₂]।<br>• <b>🎯 अगला संभावित सवाल:</b> बुझे हुए चूने की CO₂ के साथ अभिक्रिया से कैल्शियम कार्बोनेट (CaCO₃) बनता है, जिसका उपयोग सफेदी करने में होता है।"
+    },
+    "didYouKnow": {
+      "en": "Slaked lime is used in the treatment of acidic soil to neutralize its pH.",
+      "hi": "बुझे हुए चूने का उपयोग अम्लीय मिट्टी के pH को उदासीन करने के लिए किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_7_39",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Hard",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The standard electrode potentials of three metals A, B, and C are 0.5 V, –3 V, and –1.2 V respectively. The reducing power of these metals will be:",
+      "hi": "तीन धातुओं A, B एवं C का मानक इलेक्ट्रोड विभव क्रमश: 0.5 V, – 3 V एवं – 1.2 V है। इन धातुओं की अपचयन शक्ति होगी -"
+    },
+    "options": {
+      "en": [
+        "A > C > B",
+        "B > C > A",
+        "C > B > A",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "A > C > B",
+        "B > C > A",
+        "C > B > A",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The more negative the standard electrode potential, the stronger the reducing agent.<br>• <b>Calculation:</b> B (–3 V) < C (–1.2 V) < A (0.5 V). Therefore, reducing power order: B > C > A.",
+      "hi": "• <b>अवधारणा:</b> मानक इलेक्ट्रोड विभव जितना अधिक ऋणात्मक होता है, वह उतना ही प्रबल अपचायक (reducing agent) होता है।<br>• <b>गणना:</b> B (–3 V) < C (–1.2 V) < A (0.5 V)। अतः, अपचयन शक्ति का क्रम: B > C > A।"
+    },
+    "whyWrong": {
+      "en": "• A has a positive potential, making it the weakest reducing agent among the three.",
+      "hi": "• A का विभव धनात्मक है, जो इसे तीनों में सबसे कमजोर अपचायक बनाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Reducing power (proportional to negative potential) vs. Oxidizing power (proportional to positive potential).<br>• <b>🎯 Next Exam Twist:</b> Electrochemical series order is crucial for displacement reactions.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अपचयन शक्ति (ऋणात्मक विभव के समानुपाती) बनाम ऑक्सीकरण शक्ति (धनात्मक विभव के समानुपाती)।<br>• <b>🎯 अगला संभावित सवाल:</b> विस्थापन अभिक्रियाओं के लिए विद्युत-रासायनिक श्रेणी (Electrochemical series) का क्रम महत्वपूर्ण है।"
+    },
+    "didYouKnow": {
+      "en": "Lithium has the most negative standard electrode potential (–3.04 V), making it the strongest reducing agent.",
+      "hi": "लिथियम का मानक इलेक्ट्रोड विभव सबसे अधिक ऋणात्मक (–3.04 V) होता है, जो इसे सबसे प्रबल अपचायक बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p44_8_1",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Amalgam is:",
+      "hi": "पारद धातु मिश्रण-"
+    },
+    "options": {
+      "en": [
+        "A highly colored alloy",
+        "A carbon-containing alloy",
+        "A mercury-containing alloy",
+        "An alloy with high resistance to abrasion",
+        "None of the above"
+      ],
+      "hi": [
+        "अति रंगीन मिश्रधातु होती है।",
+        "कार्बनयुक्त मिश्रधातु होती है।",
+        "पारदयुक्त मिश्रधातु होती है।",
+        "अपघर्षण के लिए अति प्रतिरोधक क्षमता वाली मिश्रधातु होती है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An amalgam is an alloy of mercury with another metal.<br>• <b>Fact:</b> Almost all metals form amalgams with mercury except iron, platinum, tungsten, and tantalum.",
+      "hi": "• <b>अवधारणा:</b> अमलगम (पारद धातु मिश्रण) पारे (mercury) और किसी अन्य धातु की मिश्रधातु है।<br>• <b>तथ्य:</b> लोहा, प्लैटिनम, टंगस्टन और टैंटलम को छोड़कर लगभग सभी धातुएं पारे के साथ अमलगम बनाती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Amalgams are not defined by color, carbon content, or abrasion resistance.",
+      "hi": "• अमलगम को रंग, कार्बन सामग्री या अपघर्षण प्रतिरोध द्वारा परिभाषित नहीं किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Amalgam (Mercury alloy) vs. Steel (Iron-Carbon alloy).<br>• <b>🎯 Next Exam Twist:</b> Why is iron not used in mercury containers? (Because it doesn't form an amalgam).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अमलगम (पारा मिश्रधातु) बनाम स्टील (लोहा-कार्बन मिश्रधातु)।<br>• <b>🎯 अगला संभावित सवाल:</b> पारे के कंटेनरों में लोहे का उपयोग क्यों किया जाता है? (क्योंकि यह अमलगम नहीं बनाता है)।"
+    },
+    "didYouKnow": {
+      "en": "Dental amalgams (used for fillings) are a mixture of mercury with silver, tin, and copper.",
+      "hi": "दंत अमलगम (जो दांतों की फिलिंग के लिए उपयोग किए जाते हैं) पारा, चांदी, टिन और तांबे का मिश्रण होते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_1_2",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Brass is an alloy of-",
+      "hi": "पीतल एक मिश्रधातु है-"
+    },
+    "options": {
+      "en": [
+        "Nickel and Copper",
+        "Copper and Silver",
+        "Nickel and Zinc",
+        "Zinc and Copper",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "निकेल तथा तांबा का",
+        "तांबा तथा चांदी का",
+        "निकेल तथा जस्ता का",
+        "जस्ता तथा तांबा का",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Brass is a binary alloy primarily composed of Copper (Cu) and Zinc (Zn), typically containing 60-90% Copper and 10-40% Zinc.",
+      "hi": "पीतल मुख्य रूप से तांबा (Cu) और जस्ता (Zn) से बनी एक द्वि-मिश्रधातु है, जिसमें आमतौर पर 60-90% तांबा और 10-40% जस्ता होता है।"
+    },
+    "whyWrong": {
+      "en": "Nickel and Copper form Cupronickel; Copper and Silver are used for sterling silver; Nickel and Zinc are components of German Silver.",
+      "hi": "निकेल और तांबा मिलकर क्यूप्रोनिकेल बनाते हैं; तांबा और चांदी का उपयोग स्टर्लिंग सिल्वर के लिए किया जाता है; निकेल और जस्ता जर्मन सिल्वर के घटक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Brass = Copper + Zinc; Bronze = Copper + Tin (Sn). 🎯 Next Exam Twist: Questions often ask for specific uses like 'cartridges' or 'utensils'.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: पीतल = तांबा + जस्ता; कांसा (Bronze) = तांबा + टिन (Sn)। 🎯 अगला संभावित सवाल: अक्सर विशिष्ट उपयोग जैसे 'कारतूस' या 'बर्तन' पर सवाल पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Alloys are stronger than base metals because different-sized atoms disrupt the regular lattice structure, preventing layers from sliding.",
+      "hi": "मिश्रधातुएं आधार धातुओं से अधिक मजबूत होती हैं क्योंकि अलग-अलग आकार के परमाणु नियमित जाली संरचना को बाधित करते हैं, जिससे परतें फिसल नहीं पाती हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_2_3",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Brass is formed by mixing one volume part of Zinc (density 7100 kg/m³) with two volume parts of Copper (density 8900 kg/m³). The density of brass is-",
+      "hi": "जस्ते से एक आयतन भाग (घनत्व 7100 किग्रा./मीटर³) को दो आयतन भाग तांबा (घनत्व 8900 किग्रा./मीटर³) से मिलाने पर पीतल बनता है। पीतल का घनत्व है-"
+    },
+    "options": {
+      "en": [
+        "8000 kg/m³",
+        "8300 kg/m³",
+        "9500 kg/m³",
+        "9800 kg/m³"
+      ],
+      "hi": [
+        "8000 किग्रा./मीटर³",
+        "8300 किग्रा./मीटर³",
+        "9500 किग्रा./मीटर³",
+        "9800 किग्रा./मीटर³"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Total Density = (Total Mass) / (Total Volume). Total Mass = (1*7100) + (2*8900) = 24900 kg. Total Volume = 3 m³. Density = 24900 / 3 = 8300 kg/m³.",
+      "hi": "कुल घनत्व = (कुल द्रव्यमान) / (कुल आयतन)। कुल द्रव्यमान = (1*7100) + (2*8900) = 24900 किग्रा। कुल आयतन = 3 मीटर³। घनत्व = 24900 / 3 = 8300 किग्रा./मीटर³।"
+    },
+    "whyWrong": {
+      "en": "Other options result from miscalculating the weighted average or ignoring volume ratios.",
+      "hi": "अन्य विकल्प भारित औसत की गलत गणना या आयतन अनुपात को नजरअंदाज करने के कारण गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Calculate density using total mass divided by total volume. ⚠️ Exam Trap: Students often calculate the arithmetic mean (8000), which is a distractor.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: घनत्व की गणना कुल द्रव्यमान को कुल आयतन से विभाजित करके करें। ⚠️ परीक्षा ट्रैप: छात्र अक्सर अंकगणितीय माध्य (8000) निकालते हैं, जो एक भ्रमित करने वाला विकल्प है।"
+    },
+    "didYouKnow": {
+      "en": "Density is an intensive property, but the density of an alloy depends on the mass-volume contribution of its constituent elements.",
+      "hi": "घनत्व एक गहन गुण है, लेकिन मिश्रधातु का घनत्व उसके घटक तत्वों के द्रव्यमान-आयतन योगदान पर निर्भर करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_4_5",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Stainless steel is an alloy of-",
+      "hi": "स्टेनलेस स्टील एक मिश्रधातु है -"
+    },
+    "options": {
+      "en": [
+        "Iron and Nickel",
+        "Iron and Chromium",
+        "Copper and Chromium",
+        "Iron and Zinc",
+        "More than one of the above"
+      ],
+      "hi": [
+        "लोहे और निकेल की",
+        "लोहे और क्रोमियम की",
+        "तांबे और क्रोमियम की",
+        "लोहे और जस्ते की",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Stainless steel is an alloy of Iron, Chromium, and Nickel. Since it contains both Iron-Nickel and Iron-Chromium combinations, option (E) is the correct choice.",
+      "hi": "स्टेनलेस स्टील लोहा, क्रोमियम और निकेल की मिश्रधातु है। चूंकि इसमें लोहा-निकेल और लोहा-क्रोमियम दोनों संयोजन शामिल हैं, इसलिए विकल्प (E) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "Options (A) and (B) are partially correct but incomplete, hence (E) is the best fit.",
+      "hi": "विकल्प (A) और (B) आंशिक रूप से सही हैं लेकिन अधूरे हैं, इसलिए (E) सबसे उपयुक्त है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Always look for 'More than one' options in BPSC when an alloy has 3+ components.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: जब किसी मिश्रधातु में 3+ घटक हों, तो BPSC में हमेशा 'उपर्युक्त में से एक से अधिक' विकल्प देखें।"
+    },
+    "didYouKnow": {
+      "en": "Stainless steel was discovered by Harry Brearley in 1913 while trying to solve gun barrel erosion.",
+      "hi": "स्टेनलेस स्टील की खोज 1913 में हैरी ब्रेयरली ने बंदूक की नली के कटाव की समस्या को हल करने के प्रयास के दौरान की थी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_5_6",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following metals does not corrode?",
+      "hi": "निम्नलिखित में से कौन-सी धातु संक्षारण नहीं करती है?"
+    },
+    "options": {
+      "en": [
+        "Gold",
+        "Iron",
+        "Platinum",
+        "More than one of the above"
+      ],
+      "hi": [
+        "सोना",
+        "लोहा",
+        "प्लेटिनम",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Noble metals like Gold (Au) and Platinum (Pt) are highly unreactive and do not corrode in air or water.",
+      "hi": "सोना (Au) और प्लेटिनम (Pt) जैसी उत्कृष्ट धातुएं अत्यधिक अक्रिय होती हैं और हवा या पानी में संक्षारित नहीं होती हैं।"
+    },
+    "whyWrong": {
+      "en": "Iron is highly reactive and corrodes (rusts) easily in the presence of oxygen and moisture.",
+      "hi": "लोहा अत्यधिक प्रतिक्रियाशील है और ऑक्सीजन और नमी की उपस्थिति में आसानी से संक्षारित (जंग) हो जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Noble metals (Gold, Platinum, Silver) are resistant to oxidation. 🎯 Next Exam Twist: Questions on 'Aqua Regia' are common.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: उत्कृष्ट धातुएं (सोना, प्लेटिनम, चांदी) ऑक्सीकरण के प्रति प्रतिरोधी होती हैं। 🎯 अगला संभावित सवाल: 'एक्वा रेजिया' पर सवाल सामान्य हैं।"
+    },
+    "didYouKnow": {
+      "en": "Gold is so unreactive that it is found in its native state in nature, unlike iron which is found as ores.",
+      "hi": "सोना इतना अक्रिय है कि यह प्रकृति में अपनी मूल अवस्था में पाया जाता है, लोहे के विपरीत जो अयस्कों के रूप में पाया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_6_1",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The gas released upon opening a soda water bottle is-",
+      "hi": "सोडा वाटर की बोतल खोलने पर निकलने वाली गैस है-"
+    },
+    "options": {
+      "en": [
+        "Carbon dioxide",
+        "Hydrogen",
+        "Nitrogen",
+        "Sulfur dioxide",
+        "None of the above"
+      ],
+      "hi": [
+        "कार्बन डाइऑक्साइड",
+        "हाइड्रोजन",
+        "नाइट्रोजन",
+        "सल्फर डाइऑक्साइड",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Soda water is carbonated water containing dissolved Carbon Dioxide (CO₂) under high pressure. When opened, pressure decreases, and CO₂ escapes.",
+      "hi": "सोडा वाटर कार्बोनेटेड पानी है जिसमें उच्च दबाव में घुली हुई कार्बन डाइऑक्साइड (CO₂) होती है। बोतल खोलने पर दबाव कम हो जाता है और CO₂ बाहर निकल जाती है।"
+    },
+    "whyWrong": {
+      "en": "Hydrogen, Nitrogen, and Sulfur dioxide are not used for carbonation in soda water.",
+      "hi": "हाइड्रोजन, नाइट्रोजन और सल्फर डाइऑक्साइड का उपयोग सोडा वाटर में कार्बोनेशन के लिए नहीं किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Carbonation = CO₂ dissolved in water. 🎯 Next Exam Twist: Henry's Law explains gas solubility with pressure.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: कार्बोनेशन = पानी में घुली हुई CO₂। 🎯 अगला संभावित सवाल: हेनरी का नियम दबाव के साथ गैस की घुलनशीलता की व्याख्या करता है।"
+    },
+    "didYouKnow": {
+      "en": "The fizz in soda is due to the rapid release of CO₂ bubbles when the pressure inside the bottle is suddenly released.",
+      "hi": "सोडा में झाग बोतल के अंदर के दबाव के अचानक कम होने पर CO₂ बुलबुलों के तेजी से निकलने के कारण होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_7_2",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements about Graphite and Diamond is true?",
+      "hi": "ग्रेफाइट और हीरे के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?"
+    },
+    "options": {
+      "en": [
+        "They have the same crystal structure.",
+        "They have the same hardness.",
+        "They have the same electrical conductivity.",
+        "They can undergo the same chemical reaction.",
+        "None of the above"
+      ],
+      "hi": [
+        "उनके पास एक-जैसी क्रिस्टल संरचना है।",
+        "उनकी कठोरता समान है।",
+        "उनकी विद्युत चालकता समान है।",
+        "वे एक-समान रासायनिक प्रतिक्रिया से गुजर सकते हैं।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Diamond and Graphite are allotropes of Carbon. They have different physical structures but identical chemical properties as they are both made of Carbon atoms.",
+      "hi": "हीरा और ग्रेफाइट कार्बन के अपरूप हैं। उनकी भौतिक संरचनाएं अलग-अलग होती हैं लेकिन रासायनिक गुण समान होते हैं क्योंकि वे दोनों कार्बन परमाणुओं से बने होते हैं।"
+    },
+    "whyWrong": {
+      "en": "Crystal structure, hardness, and electrical conductivity differ significantly between Diamond and Graphite.",
+      "hi": "हीरे और ग्रेफाइट के बीच क्रिस्टल संरचना, कठोरता और विद्युत चालकता काफी भिन्न होती है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Allotropes have different physical properties but same chemical properties. 🎯 Next Exam Twist: Structure (Diamond: Tetrahedral; Graphite: Hexagonal) is frequent.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: अपरूपों के भौतिक गुण अलग-अलग होते हैं लेकिन रासायनिक गुण समान होते हैं। 🎯 अगला संभावित सवाल: संरचना (हीरा: चतुष्फलकीय; ग्रेफाइट: हेक्सागोनल) पर सवाल अक्सर पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Graphite is a good conductor due to free electrons in its layers, while Diamond is an insulator.",
+      "hi": "ग्रेफाइट अपनी परतों में मुक्त इलेक्ट्रॉनों के कारण सुचालक है, जबकि हीरा एक कुचालक है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_8_3",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Dry ice is-",
+      "hi": "शुष्क बर्फ है-"
+    },
+    "options": {
+      "en": [
+        "Solid water",
+        "Solid carbon dioxide",
+        "Anhydrous ice",
+        "Solid hydrogen peroxide"
+      ],
+      "hi": [
+        "ठोस पानी",
+        "ठोस कार्बन डाइऑक्साइड",
+        "निर्जल बर्फ",
+        "ठोस हाइड्रोजन परॉक्साइड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dry ice is the solid form of Carbon Dioxide (CO₂). It undergoes sublimation at atmospheric pressure.",
+      "hi": "शुष्क बर्फ कार्बन डाइऑक्साइड (CO₂) का ठोस रूप है। यह वायुमंडलीय दबाव पर ऊर्ध्वपातन से गुजरती है।"
+    },
+    "whyWrong": {
+      "en": "Solid water is regular ice; Anhydrous ice is a misnomer.",
+      "hi": "ठोस पानी सामान्य बर्फ है; निर्जल बर्फ एक गलत नाम है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Dry ice = Solid CO₂. 🎯 Next Exam Twist: Sublimation is the key process associated with dry ice.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: शुष्क बर्फ = ठोस CO₂। 🎯 अगला संभावित सवाल: ऊर्ध्वपातन (Sublimation) शुष्क बर्फ से जुड़ी मुख्य प्रक्रिया है।"
+    },
+    "didYouKnow": {
+      "en": "Dry ice is used in stage effects to create fog because it sublimes into cold CO₂ gas, which condenses water vapor.",
+      "hi": "शुष्क बर्फ का उपयोग मंच के प्रभावों में कोहरा पैदा करने के लिए किया जाता है क्योंकि यह ठंडी CO₂ गैस में ऊर्ध्वपातित हो जाती है, जो जल वाष्प को संघनित करती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p45_9_4",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which of the following does not contain carbon?",
+      "hi": "निम्नलिखित में किसमें कार्बन नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Diamond",
+        "Graphite",
+        "Coal",
+        "None of the above"
+      ],
+      "hi": [
+        "हीरा",
+        "ग्रेफाइट",
+        "कोयला",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Diamond, Graphite, and Coal are all forms of Carbon. Diamond and Graphite are pure allotropes, while Coal is an impure form.",
+      "hi": "हीरा, ग्रेफाइट और कोयला सभी कार्बन के रूप हैं। हीरा और ग्रेफाइट शुद्ध अपरूप हैं, जबकि कोयला एक अशुद्ध रूप है।"
+    },
+    "whyWrong": {
+      "en": "All options (A, B, C) contain Carbon as their primary constituent.",
+      "hi": "सभी विकल्प (A, B, C) में कार्बन उनके प्राथमिक घटक के रूप में होता है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Coal is not an allotrope but a mixture containing carbon. 🎯 Next Exam Twist: Carbon content percentage in coal types is common.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: कोयला एक अपरूप नहीं है बल्कि कार्बन युक्त मिश्रण है। 🎯 अगला संभावित सवाल: कोयले के प्रकारों में कार्बन प्रतिशत पर सवाल सामान्य हैं।"
+    },
+    "didYouKnow": {
+      "en": "Anthracite is the highest quality coal with the highest carbon content (over 85-90%).",
+      "hi": "एंथ्रासाइट उच्चतम गुणवत्ता वाला कोयला है जिसमें सबसे अधिक कार्बन सामग्री (85-90% से अधिक) होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_1_5",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the hardest?",
+      "hi": "निम्न में से सबसे सख्त (Hard) कौन है?"
+    },
+    "options": {
+      "en": [
+        "Diamond",
+        "Glass",
+        "Quartz",
+        "Platinum"
+      ],
+      "hi": [
+        "हीरा",
+        "ग्लास",
+        "क्वाट्‌र्ज",
+        "प्लेटिनम"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Diamond is the hardest naturally occurring substance known. Its extreme hardness is due to its rigid three-dimensional crystal lattice structure where each carbon atom is covalently bonded to four other carbon atoms.",
+      "hi": "• <b>अवधारणा:</b> हीरा ज्ञात सबसे कठोर प्राकृतिक पदार्थ है। इसकी अत्यधिक कठोरता इसकी दृढ़ त्रिआयामी क्रिस्टल जालक संरचना के कारण है, जहाँ प्रत्येक कार्बन परमाणु चार अन्य कार्बन परमाणुओं से सहसंयोजक बंध द्वारा जुड़ा होता है।"
+    },
+    "whyWrong": {
+      "en": "• Glass is an amorphous solid, significantly softer than diamond. Quartz (SiO₂) has a hardness of 7 on the Mohs scale, while diamond is 10. Platinum is a malleable metal, much softer than diamond.",
+      "hi": "• ग्लास एक अक्रिस्टलीय ठोस है, जो हीरे की तुलना में काफी नरम है। क्वार्ट्ज (SiO₂) की कठोरता मोह पैमाने पर 7 है, जबकि हीरे की 10 है। प्लेटिनम एक आघातवर्धनीय धातु है, जो हीरे से बहुत नरम है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diamond (Hardest natural) vs. Graphite (Softest allotrope). <b>🎯 Next Exam Twist:</b> Questions on the Mohs scale of mineral hardness are common in BPSC/SSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हीरा (सबसे कठोर प्राकृतिक) बनाम ग्रेफाइट (सबसे नरम अपरूप)। <b>🎯 अगला संभावित सवाल:</b> खनिज कठोरता के मोह पैमाने (Mohs scale) पर आधारित प्रश्न BPSC/SSC में सामान्य हैं।"
+    },
+    "didYouKnow": {
+      "en": "Diamond's hardness makes it ideal for industrial cutting tools and drilling bits for hard rock.",
+      "hi": "हीरे की कठोरता इसे औद्योगिक कटिंग टूल्स और कठोर चट्टानों में ड्रिलिंग बिट्स के लिए आदर्श बनाती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_2_6",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which gas is emitted from vehicles?",
+      "hi": "वाहनों से निकलने वाली गैस कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "Carbon dioxide",
+        "Carbon monoxide",
+        "Marsh gas",
+        "Nitrogen oxide",
+        "More than one of the above"
+      ],
+      "hi": [
+        "कार्बन डाइऑक्साइड",
+        "कार्बन मोनोऑक्साइड",
+        "मार्श गैस",
+        "नाइट्रोजन ऑक्साइड",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vehicular exhaust is a complex mixture of gases. Vehicles emit Carbon dioxide (CO₂), Carbon monoxide (CO), Nitrogen oxides (NOₓ), and hydrocarbons simultaneously.",
+      "hi": "• <b>अवधारणा:</b> वाहनों का निकास गैसों का एक जटिल मिश्रण है। वाहन एक साथ कार्बन डाइऑक्साइड (CO₂), कार्बन मोनोऑक्साइड (CO), नाइट्रोजन ऑक्साइड (NOₓ) और हाइड्रोकार्बन उत्सर्जित करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), and (d) are all correct components of vehicular exhaust, hence the need for a 'more than one' option.",
+      "hi": "• विकल्प (a), (b) और (d) सभी वाहनों के निकास के सही घटक हैं, इसलिए 'एक से अधिक' विकल्प की आवश्यकता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Always check if the question allows multiple correct answers in BPSC exams. <b>🎯 Next Exam Twist:</b> Focus on catalytic converters which reduce these toxic emissions.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> BPSC परीक्षाओं में हमेशा जांचें कि क्या प्रश्न में एक से अधिक सही उत्तर की अनुमति है। <b>🎯 अगला संभावित सवाल:</b> उत्प्रेरक परिवर्तकों (catalytic converters) पर ध्यान दें जो इन विषाक्त उत्सर्जन को कम करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Carbon monoxide is highly toxic as it binds to hemoglobin more strongly than oxygen, preventing oxygen transport.",
+      "hi": "कार्बन मोनोऑक्साइड अत्यधिक विषाक्त है क्योंकि यह ऑक्सीजन की तुलना में हीमोग्लोबिन से अधिक मजबूती से जुड़ता है, जिससे ऑक्सीजन परिवहन बाधित होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_3_7",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "What is increased to provide hardness to steel?",
+      "hi": "स्टील को कठोरता प्रदान करने के लिए बढ़ाई जाती है-"
+    },
+    "options": {
+      "en": [
+        "Amount of carbon",
+        "Amount of manganese",
+        "Amount of silicon",
+        "Amount of chromium"
+      ],
+      "hi": [
+        "कार्बन की मात्रा",
+        "मैंगनीज की मात्रा",
+        "सिलिकॉन की मात्रा",
+        "क्रोमियम की मात्रा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Steel is an alloy of iron and carbon. Increasing the carbon content increases the hardness of steel, though it also increases brittleness.",
+      "hi": "• <b>अवधारणा:</b> स्टील लोहा और कार्बन का एक मिश्र धातु है। कार्बन की मात्रा बढ़ाने से स्टील की कठोरता बढ़ती है, हालांकि यह भंगुरता (brittleness) भी बढ़ाती है।"
+    },
+    "whyWrong": {
+      "en": "• Manganese is added to increase tensile strength. Nickel is added to make steel corrosion-resistant (stainless steel). Chromium is added to provide corrosion resistance and hardness in stainless steel.",
+      "hi": "• मैंगनीज को तन्य शक्ति (tensile strength) बढ़ाने के लिए मिलाया जाता है। निकेल को स्टील को जंगरोधी (स्टेनलेस स्टील) बनाने के लिए मिलाया जाता है। क्रोमियम को स्टेनलेस स्टील में जंग प्रतिरोध और कठोरता प्रदान करने के लिए मिलाया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Carbon for Hardness vs. Nickel/Chromium for Corrosion resistance. <b>🎯 Next Exam Twist:</b> Composition of Stainless Steel (Fe + Cr + Ni + C).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कठोरता के लिए कार्बन बनाम जंग प्रतिरोध के लिए निकेल/क्रोमियम। <b>🎯 अगला संभावित सवाल:</b> स्टेनलेस स्टील का संगठन (Fe + Cr + Ni + C)।"
+    },
+    "didYouKnow": {
+      "en": "High-carbon steel is harder but more brittle, making it suitable for tools like knives, while low-carbon steel is more ductile.",
+      "hi": "उच्च-कार्बन स्टील कठोर होता है लेकिन अधिक भंगुर होता है, जो इसे चाकू जैसे उपकरणों के लिए उपयुक्त बनाता है, जबकि निम्न-कार्बन स्टील अधिक तन्य होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_4_8",
+    "subject": "Science",
+    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The catalyst used for the hydrogenation of vegetable oil into vegetable ghee is -",
+      "hi": "वनस्पति तेल को वनस्पति घी में हाइड्रोजनीकरण हेतु उपयोग में आने वाला उत्प्रेरक है -"
+    },
+    "options": {
+      "en": [
+        "Pd",
+        "Fe",
+        "Ni",
+        "None of the above"
+      ],
+      "hi": [
+        "Pd",
+        "Fe",
+        "Ni",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hydrogenation is the addition of hydrogen to unsaturated fats. Nickel (Ni) is the standard catalyst used to convert liquid vegetable oils into semi-solid vegetable ghee (hydrogenated fats).",
+      "hi": "• <b>अवधारणा:</b> हाइड्रोजनीकरण असंतृप्त वसा में हाइड्रोजन का योग है। निकेल (Ni) का उपयोग तरल वनस्पति तेलों को अर्ध-ठोस वनस्पति घी (हाइड्रोजनीकृत वसा) में बदलने के लिए मानक उत्प्रेरक के रूप में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Pd (Palladium) is a catalyst, but Ni is the industrial standard for ghee production. Fe (Iron) is typically used in the Haber process for ammonia synthesis.",
+      "hi": "• Pd (पैलेडियम) एक उत्प्रेरक है, लेकिन घी उत्पादन के लिए Ni औद्योगिक मानक है। Fe (लोहा) का उपयोग आमतौर पर अमोनिया संश्लेषण के लिए हैबर प्रक्रिया में किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hydrogenation (Ni catalyst) vs. Haber Process (Fe catalyst). <b>🎯 Next Exam Twist:</b> Why does the melting point increase? (Unsaturated to Saturated fats).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हाइड्रोजनीकरण (Ni उत्प्रेरक) बनाम हैबर प्रक्रिया (Fe उत्प्रेरक)। <b>🎯 अगला संभावित सवाल:</b> गलनांक क्यों बढ़ता है? (असंतृप्त से संतृप्त वसा)।"
+    },
+    "didYouKnow": {
+      "en": "Hydrogenation converts unsaturated fatty acids into saturated ones, which are solid at room temperature.",
+      "hi": "हाइड्रोजनीकरण असंतृप्त वसा अम्लों को संतृप्त वसा अम्लों में परिवर्तित करता है, जो कमरे के तापमान पर ठोस होते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_5_9",
+    "subject": "Science",
+    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The gas used in making vegetable ghee from vegetable oil is -",
+      "hi": "वनस्पति तेल से वनस्पति घी बनाने में प्रयुक्त होने वाली गैस है-"
+    },
+    "options": {
+      "en": [
+        "Hydrogen",
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "हाइड्रोजन",
+        "ऑक्सीजन",
+        "नाइट्रोजन",
+        "कार्बन डाइऑक्साइड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hydrogenation is the chemical reaction of vegetable oil with Hydrogen gas in the presence of a Nickel catalyst.",
+      "hi": "• <b>अवधारणा:</b> हाइड्रोजनीकरण निकेल उत्प्रेरक की उपस्थिति में वनस्पति तेल की हाइड्रोजन गैस के साथ रासायनिक प्रतिक्रिया है।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen causes oxidation (rancidity), not hydrogenation. Nitrogen is inert and used for packaging to prevent oxidation.",
+      "hi": "• ऑक्सीजन ऑक्सीकरण (दुर्गंध) का कारण बनता है, हाइड्रोजनीकरण का नहीं। नाइट्रोजन अक्रिय है और ऑक्सीकरण को रोकने के लिए पैकेजिंग में उपयोग किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hydrogen (Reactant) vs. Nickel (Catalyst). <b>🎯 Next Exam Twist:</b> Identify the process: Hydrogenation.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हाइड्रोजन (अभिकारक) बनाम निकेल (उत्प्रेरक)। <b>🎯 अगला संभावित सवाल:</b> प्रक्रिया की पहचान करें: हाइड्रोजनीकरण।"
+    },
+    "didYouKnow": {
+      "en": "The process of hydrogenation increases the shelf life of oils by making them more stable.",
+      "hi": "हाइड्रोजनीकरण की प्रक्रिया तेलों को अधिक स्थिर बनाकर उनकी शेल्फ लाइफ बढ़ाती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_6_10",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Diamond is an allotrope (form) of -",
+      "hi": "हीरा अपररूप (Form) है-"
+    },
+    "options": {
+      "en": [
+        "Gold",
+        "Silver",
+        "Carbon",
+        "Soil"
+      ],
+      "hi": [
+        "सोने का",
+        "चांदी का",
+        "कार्बन का",
+        "मिट्टी का"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Allotropy is the property of an element to exist in two or more different physical forms in the same state. Diamond, Graphite, and Fullerene are the primary allotropes of Carbon.",
+      "hi": "• <b>अवधारणा:</b> अपररूपता किसी तत्व का एक ही अवस्था में दो या दो से अधिक विभिन्न भौतिक रूपों में मौजूद होने का गुण है। हीरा, ग्रेफाइट और फुलरीन कार्बन के प्राथमिक अपररूप हैं।"
+    },
+    "whyWrong": {
+      "en": "• Gold, Silver, and Soil are not elements that exhibit allotropy in the same way as carbon.",
+      "hi": "• सोना, चांदी और मिट्टी ऐसे तत्व नहीं हैं जो कार्बन की तरह अपररूपता प्रदर्शित करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Allotrope (same element, different structure) vs. Isotope (same element, different neutrons). <b>🎯 Next Exam Twist:</b> Which allotrope is a conductor? (Graphite).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अपररूप (समान तत्व, भिन्न संरचना) बनाम समस्थानिक (समान तत्व, भिन्न न्यूट्रॉन)। <b>🎯 अगला संभावित सवाल:</b> कौन सा अपररूप सुचालक है? (ग्रेफाइट)।"
+    },
+    "didYouKnow": {
+      "en": "Diamond's tetrahedral structure makes it the hardest, while graphite's hexagonal layers make it slippery.",
+      "hi": "हीरे की चतुष्फलकीय संरचना इसे सबसे कठोर बनाती है, जबकि ग्रेफाइट की षट्कोणीय परतें इसे फिसलन भरा बनाती हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_7_11",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is true about diamond and graphite?",
+      "hi": "हीरे और ग्रेफाइट के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?"
+    },
+    "options": {
+      "en": [
+        "They have the same electrical conductivity.",
+        "They have the same crystal structure.",
+        "They have the same degree of hardness.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "उनकी विद्युत चालकता समान होती है।",
+        "उनके पास समान क्रिस्टल संरचना है।",
+        "उनके पास समान डिग्री की कठोरता है।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Diamond and Graphite are allotropes with vastly different properties. Diamond: Insulator, tetrahedral structure, hardest. Graphite: Conductor, hexagonal layers, soft.",
+      "hi": "• <b>अवधारणा:</b> हीरा और ग्रेफाइट बहुत अलग गुणों वाले अपररूप हैं। हीरा: कुचालक, चतुष्फलकीय संरचना, सबसे कठोर। ग्रेफाइट: सुचालक, षट्कोणीय परतें, नरम।"
+    },
+    "whyWrong": {
+      "en": "• All options (a), (b), and (c) are false, hence (e) is the correct choice.",
+      "hi": "• सभी विकल्प (a), (b) और (c) गलत हैं, इसलिए (e) सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diamond (Insulator) vs. Graphite (Conductor). <b>🎯 Next Exam Twist:</b> Why is graphite a conductor? (Presence of free electrons in delocalized pi-bonds).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हीरा (कुचालक) बनाम ग्रेफाइट (सुचालक)। <b>🎯 अगला संभावित सवाल:</b> ग्रेफाइट सुचालक क्यों है? (विस्थानीकृत पाई-बंधों में मुक्त इलेक्ट्रॉनों की उपस्थिति)।"
+    },
+    "didYouKnow": {
+      "en": "Graphite is used as a lubricant because its layers can slide over each other easily.",
+      "hi": "ग्रेफाइट का उपयोग स्नेहक (lubricant) के रूप में किया जाता है क्योंकि इसकी परतें एक-दूसरे पर आसानी से फिसल सकती हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_8_12",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The purest form of amorphous carbon is -",
+      "hi": "अक्रिस्टलीय कार्बन का शुद्धतम रूप है-"
+    },
+    "options": {
+      "en": [
+        "Wood charcoal",
+        "Sugar charcoal",
+        "Bone charcoal",
+        "Lamp black",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लकड़ी चारकोल",
+        "चीनी चारकोल",
+        "अस्थित चारकोल",
+        "दीपक की कालिख",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Amorphous carbon lacks a crystalline structure. Lamp black (soot) is considered the purest form of amorphous carbon obtained by incomplete combustion of hydrocarbons.",
+      "hi": "• <b>अवधारणा:</b> अक्रिस्टलीय कार्बन में क्रिस्टलीय संरचना का अभाव होता है। दीपक की कालिख (soot) को हाइड्रोकार्बन के अधूरे दहन से प्राप्त अक्रिस्टलीय कार्बन का शुद्धतम रूप माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Wood, Sugar, and Bone charcoals are other forms of amorphous carbon but contain impurities.",
+      "hi": "• लकड़ी, चीनी और हड्डी के चारकोल अक्रिस्टलीय कार्बन के अन्य रूप हैं लेकिन इनमें अशुद्धियाँ होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Amorphous (Lamp black) vs. Crystalline (Diamond/Graphite). <b>🎯 Next Exam Twist:</b> Uses of lamp black (ink, rubber reinforcement).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अक्रिस्टलीय (दीपक की कालिख) बनाम क्रिस्टलीय (हीरा/ग्रेफाइट)। <b>🎯 अगला संभावित सवाल:</b> दीपक की कालिख के उपयोग (स्याही, रबर सुदृढीकरण)।"
+    },
+    "didYouKnow": {
+      "en": "Lamp black is used in the manufacture of black pigments, printing inks, and as a filler in rubber tires.",
+      "hi": "दीपक की कालिख का उपयोग काले रंगद्रव्य, प्रिंटिंग स्याही के निर्माण में और रबर के टायरों में फिलर के रूप में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p46_9_13",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In the context of Lab Grown Diamonds (LGD), what is used as a diamond seed?",
+      "hi": "प्रयोगशाला में विकसित हीरे (एल.जी.डी.) के संदर्भ में, हीरे के बीज के रूप में किसका उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Cubic Zirconia (CZ)",
+        "White Sapphire",
+        "Moissanite",
+        "Graphite"
+      ],
+      "hi": [
+        "क्यूबिक जिरकोनिया (सी.जे.डी.)",
+        "सफेद नीलम",
+        "मोइसानाइट",
+        "ग्रेफाइट"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lab-grown diamonds are created using HPHT (High Pressure High Temperature) or CVD (Chemical Vapor Deposition). A thin slice of natural diamond or high-quality synthetic diamond acts as a 'seed' for carbon atoms to deposit upon.",
+      "hi": "• <b>अवधारणा:</b> प्रयोगशाला में विकसित हीरे HPHT (उच्च दबाव उच्च तापमान) या CVD (रासायनिक वाष्प जमाव) का उपयोग करके बनाए जाते हैं। प्राकृतिक हीरे या उच्च गुणवत्ता वाले सिंथेटिक हीरे का एक पतला टुकड़ा कार्बन परमाणुओं के जमा होने के लिए 'बीज' के रूप में कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• Cubic Zirconia, White Sapphire, and Moissanite are diamond simulants (they look like diamonds but are chemically different), not seeds for growing actual diamonds.",
+      "hi": "• क्यूबिक जिरकोनिया, सफेद नीलम और मोइसानाइट हीरे के विकल्प (simulants) हैं (वे हीरे जैसे दिखते हैं लेकिन रासायनिक रूप से भिन्न हैं), न कि वास्तविक हीरे उगाने के लिए बीज।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diamond Simulant (CZ/Moissanite) vs. Lab-Grown Diamond (Real diamond, just grown in a lab). <b>🎯 Next Exam Twist:</b> Difference between CVD and HPHT methods.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हीरा विकल्प (CZ/मोइसानाइट) बनाम प्रयोगशाला-विकसित हीरा (असली हीरा, बस प्रयोगशाला में उगाया गया)। <b>🎯 अगला संभावित सवाल:</b> CVD और HPHT विधियों के बीच अंतर।"
+    },
+    "didYouKnow": {
+      "en": "Lab-grown diamonds are chemically, physically, and optically identical to natural diamonds.",
+      "hi": "प्रयोगशाला में विकसित हीरे रासायनिक, भौतिक और ऑप्टिकल रूप से प्राकृतिक हीरों के समान होते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_1_14",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Fullerene or buckyball is made of _____ carbon atoms.",
+      "hi": "फुलरीन अथवा बकीबॉल _____ कार्बन परमाणुओं का बना होता है।"
+    },
+    "options": {
+      "en": [
+        "20",
+        "40",
+        "45",
+        "50",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "20",
+        "40",
+        "45",
+        "50",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fullerenes are allotropes of carbon consisting of carbon atoms connected by single and double bonds to form a closed or partially closed mesh. • <b>Fact:</b> The most common fullerene is C60 (Buckminsterfullerene), which contains 60 carbon atoms arranged in a sphere.",
+      "hi": "• <b>अवधारणा:</b> फुलरीन कार्बन का एक अपरूप है, जिसमें कार्बन परमाणु एकल और द्वि-आबंधों द्वारा जुड़कर एक बंद या आंशिक रूप से बंद जाल बनाते हैं। • <b>तथ्य:</b> सबसे सामान्य फुलरीन C60 (बकमिन्स्टरफुलरीन) है, जिसमें 60 कार्बन परमाणु एक गोले के रूप में व्यवस्थित होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), (c), and (d) are incorrect because the standard stable buckyball molecule consists of 60 carbon atoms, not 20, 40, 45, or 50.",
+      "hi": "• विकल्प (a), (b), (c) और (d) गलत हैं क्योंकि मानक स्थिर बकीबॉल अणु में 60 कार्बन परमाणु होते हैं, न कि 20, 40, 45 या 50।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Graphite (layered structure) vs Diamond (tetrahedral network) vs Fullerene (spherical/cage structure). • <b>🎯 Next Exam Twist:</b> Questions on the hybridization of carbon in fullerenes (sp2) are frequently asked in competitive exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ग्रेफाइट (परतीय संरचना) बनाम हीरा (चतुष्फलकीय नेटवर्क) बनाम फुलरीन (गोलाकार/पिंजरे जैसी संरचना)। • <b>🎯 अगला संभावित सवाल:</b> फुलरीन में कार्बन के संकरण (sp2) पर आधारित प्रश्न अक्सर प्रतियोगी परीक्षाओं में पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Fullerenes are named after architect Buckminster Fuller, who designed geodesic domes that resemble the structure of C60.",
+      "hi": "• फुलरीन का नाम वास्तुकार बकमिन्स्टर फुलर के नाम पर रखा गया है, जिन्होंने जियोडेसिक गुंबद डिजाइन किए थे जो C60 की संरचना से मिलते-जुलते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_2_1",
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The speed of an electron in the orbit of a hydrogen atom in the ground state is -",
+      "hi": "निम्नतम अवस्था में हाइड्रोजन परमाणु की कक्षा में एक इलेक्ट्रॉन की चाल होती है -"
+    },
+    "options": {
+      "en": [
+        "c",
+        "c/2",
+        "c/137",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "c",
+        "c/2",
+        "c/137",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to Bohr's model of the hydrogen atom, the velocity (v) of an electron in the nth orbit is given by v = (Z/n) × (e²/2ε₀h). • <b>Calculation:</b> For the ground state (n=1) of Hydrogen (Z=1), this simplifies to v = αc, where α (fine-structure constant) ≈ 1/137. Thus, v = c/137.",
+      "hi": "• <b>अवधारणा:</b> हाइड्रोजन परमाणु के बोहर मॉडल के अनुसार, n-वीं कक्षा में इलेक्ट्रॉन का वेग (v) v = (Z/n) × (e²/2ε₀h) द्वारा दिया जाता है। • <b>गणना:</b> हाइड्रोजन (Z=1) की निम्नतम अवस्था (n=1) के लिए, यह v = αc में सरल हो जाता है, जहाँ α (फाइन-स्ट्रक्चर स्थिरांक) ≈ 1/137 है। अतः, v = c/137।"
+    },
+    "whyWrong": {
+      "en": "• Options (a) and (b) are incorrect as they represent speeds significantly higher than the calculated value for a ground-state electron in a hydrogen atom.",
+      "hi": "• विकल्प (a) और (b) गलत हैं क्योंकि ये हाइड्रोजन परमाणु में निम्नतम अवस्था वाले इलेक्ट्रॉन के लिए गणना किए गए मान से काफी अधिक गति का प्रतिनिधित्व करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> The fine-structure constant α ≈ 1/137 is dimensionless and relates the speed of the electron to the speed of light. • <b>⚠️ Exam Trap:</b> Do not confuse this with the speed of light (c) itself; the electron speed is a small fraction of c.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> फाइन-स्ट्रक्चर स्थिरांक α ≈ 1/137 आयामहीन है और यह इलेक्ट्रॉन की गति को प्रकाश की गति से संबंधित करता है। • <b>⚠️ परीक्षा ट्रैप:</b> इसे स्वयं प्रकाश की गति (c) के साथ भ्रमित न करें; इलेक्ट्रॉन की गति c का एक छोटा सा अंश है।"
+    },
+    "didYouKnow": {
+      "en": "• The fine-structure constant is one of the most important fundamental constants in physics, determining the strength of electromagnetic interactions.",
+      "hi": "• फाइन-स्ट्रक्चर स्थिरांक भौतिकी में सबसे महत्वपूर्ण मूलभूत स्थिरांकों में से एक है, जो विद्युत चुम्बकीय अंतःक्रियाओं की शक्ति को निर्धारित करता है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_3_2",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What will be formed by burning hydrogen?",
+      "hi": "हाइड्रोजन को जलाने से क्या बनेगा?"
+    },
+    "options": {
+      "en": [
+        "Oxygen",
+        "Ash",
+        "Soil",
+        "Water"
+      ],
+      "hi": [
+        "ऑक्सीजन",
+        "राख",
+        "मिट्टी",
+        "पानी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Combustion of hydrogen is a chemical reaction where hydrogen reacts with oxygen to form water. • <b>Equation:</b> 2H₂ + O₂ → 2H₂O.",
+      "hi": "• <b>अवधारणा:</b> हाइड्रोजन का दहन एक रासायनिक अभिक्रिया है जिसमें हाइड्रोजन ऑक्सीजन के साथ अभिक्रिया करके पानी बनाता है। • <b>समीकरण:</b> 2H₂ + O₂ → 2H₂O।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen (a) is a reactant, not a product. Ash (b) and Soil (c) are not products of hydrogen combustion, as hydrogen contains no carbon or mineral impurities.",
+      "hi": "• ऑक्सीजन (a) एक अभिकारक है, उत्पाद नहीं। राख (b) और मिट्टी (c) हाइड्रोजन दहन के उत्पाद नहीं हैं, क्योंकि हाइड्रोजन में कोई कार्बन या खनिज अशुद्धियाँ नहीं होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Hydrogen is often called a 'clean fuel' because its combustion produces only water, unlike fossil fuels that produce CO₂.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> हाइड्रोजन को अक्सर 'स्वच्छ ईंधन' कहा जाता है क्योंकि इसके दहन से केवल पानी निकलता है, जीवाश्म ईंधन के विपरीत जो CO₂ उत्पन्न करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Hydrogen combustion is highly exothermic, releasing significant energy, which is why it is used as rocket fuel.",
+      "hi": "• हाइड्रोजन दहन अत्यधिक ऊष्माक्षेपी होता है, जिससे काफी ऊर्जा निकलती है, यही कारण है कि इसका उपयोग रॉकेट ईंधन के रूप में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_4_3",
+    "subject": "Science",
+    "topic": "Chemical Bonding & Oxoacids",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "An element X has four electrons in its outermost shell. What will be the formula of its compound with hydrogen?",
+      "hi": "एक तत्व X की बाह्यतम कक्षा में चार इलेक्ट्रॉन हैं। हाइड्रोजन के साथ इसके यौगिक का कौन-सा सूत्र होगा?"
+    },
+    "options": {
+      "en": [
+        "X4H",
+        "X4H4",
+        "XH3",
+        "XH4"
+      ],
+      "hi": [
+        "X4H",
+        "X4H4",
+        "XH3",
+        "XH4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An element with 4 valence electrons (like Carbon) needs 4 more electrons to complete its octet. • <b>Bonding:</b> It forms 4 covalent bonds with 4 hydrogen atoms (each providing 1 electron), resulting in the formula XH₄.",
+      "hi": "• <b>अवधारणा:</b> 4 संयोजी इलेक्ट्रॉनों वाले तत्व (जैसे कार्बन) को अपना अष्टक पूरा करने के लिए 4 और इलेक्ट्रॉनों की आवश्यकता होती है। • <b>आबंधन:</b> यह 4 हाइड्रोजन परमाणुओं (प्रत्येक 1 इलेक्ट्रॉन प्रदान करता है) के साथ 4 सह-संयोजी बंध बनाता है, जिससे सूत्र XH₄ प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "• X4H, X4H4, and XH3 do not satisfy the valency requirements for an element with 4 valence electrons to achieve a stable octet configuration.",
+      "hi": "• X4H, X4H4, और XH3 4 संयोजी इलेक्ट्रॉनों वाले तत्व के लिए स्थिर अष्टक विन्यास प्राप्त करने हेतु संयोजकता आवश्यकताओं को पूरा नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Valency is the combining capacity. For Group 14 elements (4 valence electrons), the valency is 4.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> संयोजकता संयोजन क्षमता है। समूह 14 के तत्वों (4 संयोजी इलेक्ट्रॉन) के लिए, संयोजकता 4 होती है।"
+    },
+    "didYouKnow": {
+      "en": "• This is the basis for the formation of methane (CH₄), the simplest alkane, where Carbon is the element X.",
+      "hi": "• यह मीथेन (CH₄) के निर्माण का आधार है, जो सबसे सरल एल्केन है, जहाँ कार्बन तत्व X है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_5_4",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which compound is used in contraceptive pills?",
+      "hi": "गर्भनिरोधक गोलियों में किस यौगिक का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Cholecalciferol",
+        "Levonorgestrel",
+        "Venlafaxine",
+        "Cetirizine"
+      ],
+      "hi": [
+        "कोलेकैल्सीफेरोल",
+        "लेवोनोर्गेस्ट्रेल",
+        "वैनलाफ्लेक्सिन",
+        "सेट्रीजीन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Levonorgestrel is a synthetic progestogen used in hormonal contraceptives. • <b>Application:</b> It is widely used in both daily oral contraceptive pills and emergency contraceptive pills (morning-after pills).",
+      "hi": "• <b>अवधारणा:</b> लेवोनोर्गेस्ट्रेल एक सिंथेटिक प्रोजेस्टोजेन है जिसका उपयोग हार्मोनल गर्भनिरोधकों में किया जाता है। • <b>अनुप्रयोग:</b> इसका व्यापक रूप से दैनिक गर्भनिरोधक गोलियों और आपातकालीन गर्भनिरोधक गोलियों (मॉर्निंग-आफ्टर पिल्स) दोनों में उपयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Cholecalciferol (a) is Vitamin D3. Venlafaxine (c) is an antidepressant. Cetirizine (d) is an antihistamine used for allergies.",
+      "hi": "• कोलेकैल्सीफेरोल (a) विटामिन D3 है। वैनलाफ्लेक्सिन (c) एक एंटीडिप्रेसेंट है। सेट्रीजीन (d) एलर्जी के लिए उपयोग की जाने वाली एक एंटीहिस्टामाइन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Know the difference between hormonal contraceptives (progestogen-based) and other drug classes like antihistamines or vitamins.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> हार्मोनल गर्भनिरोधकों (प्रोजेस्टोजेन-आधारित) और अन्य दवा श्रेणियों जैसे एंटीहिस्टामाइन या विटामिन के बीच अंतर जानें।"
+    },
+    "didYouKnow": {
+      "en": "• Levonorgestrel works primarily by preventing ovulation and altering the cervical mucus to prevent sperm from reaching the egg.",
+      "hi": "• लेवोनोर्गेस्ट्रेल मुख्य रूप से ओव्यूलेशन को रोककर और शुक्राणु को अंडे तक पहुँचने से रोकने के लिए गर्भाशय ग्रीवा के बलगम को बदलकर काम करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_6_5",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Heavy water is water in which -",
+      "hi": "भारी पानी वह पानी होता है-"
+    },
+    "options": {
+      "en": [
+        "The temperature is kept constant at 4°C.",
+        "It contains insoluble salts of calcium and potassium.",
+        "Hydrogen is replaced by its isotope.",
+        "Oxygen is replaced by its isotope."
+      ],
+      "hi": [
+        "जिसका तापमान 4°C पर स्थिर रखा जाता है।",
+        "जिसमें कैल्शियम और पोटैशियम के अविलेय लवण होते हैं।",
+        "जिसमें हाइड्रोजन का स्थान आइसोटोप ले लेता है।",
+        "जिसमें ऑक्सीजन का स्थान उसका आइसोटोप ले लेता है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Heavy water (Deuterium oxide, D₂O) is a form of water where the hydrogen atoms are replaced by deuterium (an isotope of hydrogen). • <b>Formula:</b> D₂O.",
+      "hi": "• <b>अवधारणा:</b> भारी पानी (ड्यूटेरियम ऑक्साइड, D₂O) पानी का एक रूप है जहाँ हाइड्रोजन परमाणुओं को ड्यूटेरियम (हाइड्रोजन का एक समस्थानिक) द्वारा प्रतिस्थापित किया जाता है। • <b>सूत्र:</b> D₂O।"
+    },
+    "whyWrong": {
+      "en": "• 4°C (a) is the temperature of maximum density of normal water. Insoluble salts (b) refer to 'hard water', not heavy water.",
+      "hi": "• 4°C (a) सामान्य पानी के अधिकतम घनत्व का तापमान है। अविलेय लवण (b) 'खारे पानी' को संदर्भित करते हैं, भारी पानी को नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hard water (minerals like Ca/Mg) vs Heavy water (D₂O). • <b>🎯 Next Exam Twist:</b> Heavy water is used as a moderator in nuclear reactors to slow down neutrons.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> खारा पानी (Ca/Mg जैसे खनिज) बनाम भारी पानी (D₂O)। • <b>🎯 अगला संभावित सवाल:</b> भारी पानी का उपयोग परमाणु रिएक्टरों में न्यूट्रॉन की गति को धीमा करने के लिए मंदक (moderator) के रूप में किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• Deuterium is also known as 'heavy hydrogen' because it has one neutron in its nucleus, unlike normal hydrogen.",
+      "hi": "• ड्यूटेरियम को 'भारी हाइड्रोजन' भी कहा जाता है क्योंकि इसके नाभिक में एक न्यूट्रॉन होता है, सामान्य हाइड्रोजन के विपरीत।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p47_7_6",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Water gas is a mixture of _____.",
+      "hi": "वाॅटर गैस _____ का मिश्रण हेाता है।"
+    },
+    "options": {
+      "en": [
+        "CO + H2",
+        "CO + O2",
+        "CO + N2",
+        "CO2 + H2",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "CO + H2",
+        "CO + O2",
+        "CO + N2",
+        "CO2 + H2",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Water gas is a synthesis gas containing carbon monoxide (CO) and hydrogen (H₂). • <b>Production:</b> It is produced by passing steam over red-hot coke.",
+      "hi": "• <b>अवधारणा:</b> वाटर गैस एक संश्लेषण गैस है जिसमें कार्बन मोनोऑक्साइड (CO) और हाइड्रोजन (H₂) होता है। • <b>उत्पादन:</b> यह लाल-तप्त कोक पर भाप प्रवाहित करके उत्पादित की जाती है।"
+    },
+    "whyWrong": {
+      "en": "• CO + N₂ (c) is known as Producer gas. CO₂ + H₂ is not a standard industrial gas mixture like Water gas.",
+      "hi": "• CO + N₂ (c) को प्रोड्यूसर गैस के रूप में जाना जाता है। CO₂ + H₂ वाटर गैस जैसा कोई मानक औद्योगिक गैस मिश्रण नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Water gas (CO + H₂) vs Producer gas (CO + N₂). • <b>🎯 Next Exam Twist:</b> Water gas is used as a fuel and in the production of methanol and ammonia.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वाटर गैस (CO + H₂) बनाम प्रोड्यूसर गैस (CO + N₂)। • <b>🎯 अगला संभावित सवाल:</b> वाटर गैस का उपयोग ईंधन के रूप में और मेथनॉल तथा अमोनिया के उत्पादन में किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• Water gas has a high calorific value and is an important industrial feedstock.",
+      "hi": "• वाटर गैस का ऊष्मीय मान उच्च होता है और यह एक महत्वपूर्ण औद्योगिक फीडस्टॉक है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p48_1_2",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following has a pH value of 7?",
+      "hi": "निम्न में से किसका pH मान 7 है?"
+    },
+    "options": {
+      "en": [
+        "Pure water",
+        "Neutral solution",
+        "Alkaline solution",
+        "Acidic solution",
+        "None of the above / More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "शुद्ध पानी",
+        "उदासीन विलयन",
+        "क्षारीय विलयन",
+        "अम्लीय विलयन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> pH scale measures acidity/alkalinity (0-14). pH 7 is neutral. • Both 'Pure water' and 'Neutral solution' have a pH of 7 at 25°C, making the options overlapping.",
+      "hi": "• <b>अवधारणा:</b> pH पैमाना अम्लता/क्षारीयता (0-14) मापता है। pH 7 उदासीन होता है। • 'शुद्ध पानी' और 'उदासीन विलयन' दोनों का pH 25°C पर 7 होता है, जिससे विकल्प ओवरलैप हो रहे हैं।"
+    },
+    "whyWrong": {
+      "en": "• Alkaline solution (pH > 7). • Acidic solution (pH < 7). • Pure water and Neutral solution are both correct, hence the starred option.",
+      "hi": "• क्षारीय विलयन (pH > 7)। • अम्लीय विलयन (pH < 7)। • शुद्ध पानी और उदासीन विलयन दोनों सही हैं, इसलिए स्टार-चिह्नित विकल्प चुना गया।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> pH 7 = Neutral (Pure Water/Neutral Solution). • <b>⚠️ Exam Trap:</b> Always check for 'More than one' options in BPSC when two options are scientifically identical. • <b>🎯 Next Exam Twist:</b> pH of rainwater is slightly acidic (~5.6) due to dissolved CO₂.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> pH 7 = उदासीन (शुद्ध जल/उदासीन विलयन)। • <b>⚠️ परीक्षा ट्रैप:</b> BPSC में हमेशा 'एक से अधिक' विकल्पों की जाँच करें जब दो विकल्प वैज्ञानिक रूप से समान हों। • <b>🎯 अगला संभावित सवाल:</b> घुली हुई CO₂ के कारण वर्षा जल का pH थोड़ा अम्लीय (~5.6) होता है।"
+    },
+    "didYouKnow": {
+      "en": "The pH scale was introduced by Danish chemist Søren Sørensen in 1909. 'p' stands for 'potenz' (power in German) and 'H' for Hydrogen ion concentration.",
+      "hi": "pH पैमाना 1909 में डेनिश रसायनज्ञ सोरेन सोरेनसन द्वारा पेश किया गया था। 'p' का अर्थ 'पोटेंज़' (जर्मन में शक्ति) और 'H' का अर्थ हाइड्रोजन आयन सांद्रता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p48_2_3",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following solutions has a pH value greater than 7?",
+      "hi": "निम्नलिखित में से किस विलयन के pH का मान 7 से अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Buffer solution",
+        "Alkaline solution",
+        "Acidic solution",
+        "Neutral solution",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बफर विलयन",
+        "क्षारीय विलयन",
+        "अम्लीय विलयन",
+        "उदासीन विलयन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> pH > 7 indicates a basic or alkaline solution. • Alkaline solutions contain a higher concentration of OH⁻ ions compared to H⁺ ions.",
+      "hi": "• <b>अवधारणा:</b> pH > 7 क्षारीय विलयन को दर्शाता है। • क्षारीय विलयन में H⁺ आयनों की तुलना में OH⁻ आयनों की सांद्रता अधिक होती है।"
+    },
+    "whyWrong": {
+      "en": "• Buffer solution: Can be acidic, basic, or neutral depending on composition. • Acidic solution: pH < 7. • Neutral solution: pH = 7.",
+      "hi": "• बफर विलयन: संरचना के आधार पर अम्लीय, क्षारीय या उदासीन हो सकता है। • अम्लीय विलयन: pH < 7। • उदासीन विलयन: pH = 7।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> pH scale: 0-6.9 (Acidic), 7 (Neutral), 7.1-14 (Alkaline). • <b>🎯 Next Exam Twist:</b> Blood pH is slightly alkaline (7.35-7.45).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> pH पैमाना: 0-6.9 (अम्लीय), 7 (उदासीन), 7.1-14 (क्षारीय)। • <b>🎯 अगला संभावित सवाल:</b> रक्त का pH थोड़ा क्षारीय (7.35-7.45) होता है।"
+    },
+    "didYouKnow": {
+      "en": "The human body maintains blood pH within a very narrow range; even slight deviations can lead to conditions like acidosis or alkalosis.",
+      "hi": "मानव शरीर रक्त के pH को बहुत संकीर्ण सीमा के भीतर बनाए रखता है; मामूली विचलन भी एसिडोसिस या अल्कलॉसिस जैसी स्थितियों का कारण बन सकते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p48_3_4",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The pH value of water is-",
+      "hi": "पानी का pH मान है-"
+    },
+    "options": {
+      "en": [
+        "4",
+        "7",
+        "12",
+        "18",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "4",
+        "7",
+        "12",
+        "18",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pure water is neutral and has a pH of 7 at 25°C. • It dissociates into equal amounts of H⁺ and OH⁻ ions.",
+      "hi": "• <b>अवधारणा:</b> शुद्ध जल उदासीन होता है और 25°C पर इसका pH 7 होता है। • यह H⁺ और OH⁻ आयनों की समान मात्रा में वियोजित होता है।"
+    },
+    "whyWrong": {
+      "en": "• 4: Acidic range. • 12: Strongly alkaline range. • 18: Outside the standard 0-14 pH scale.",
+      "hi": "• 4: अम्लीय सीमा। • 12: अत्यधिक क्षारीय सीमा। • 18: मानक 0-14 pH पैमाने के बाहर।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> pH of pure water is 7, but tap water may vary due to dissolved minerals. • <b>🎯 Next Exam Twist:</b> At higher temperatures, the pH of pure water decreases because the dissociation constant (Kw) increases.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शुद्ध जल का pH 7 होता है, लेकिन नल के पानी में घुले खनिजों के कारण यह भिन्न हो सकता है। • <b>🎯 अगला संभावित सवाल:</b> उच्च तापमान पर, शुद्ध जल का pH कम हो जाता है क्योंकि वियोजन स्थिरांक (Kw) बढ़ जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Water is amphoteric, meaning it can act as both an acid and a base depending on the reaction.",
+      "hi": "जल उभयधर्मी (amphoteric) है, जिसका अर्थ है कि यह प्रतिक्रिया के आधार पर अम्ल और क्षार दोनों के रूप में कार्य कर सकता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p48_4_5",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The pH of a solution changes from 3 to 6. The H⁺ ion concentration-",
+      "hi": "एक घोल का pH, 3 से 6 बदलता है। H⁺ आयन की सांद्रता-"
+    },
+    "options": {
+      "en": [
+        "Will increase 3 times",
+        "Will decrease 3 times",
+        "Will decrease 10 times",
+        "Will decrease 1000 times",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "3 गुना बढ़ जाएगी",
+        "3 गुना कम हो जाएगी",
+        "10 गुना कम हो जाएगी",
+        "1000 गुना कम हो जाएगी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> pH = -log[H⁺]. A change of 1 pH unit represents a 10-fold change in H⁺ concentration. • For a change from 3 to 6 (ΔpH = 3), the concentration changes by 10³ = 1000 times.",
+      "hi": "• <b>अवधारणा:</b> pH = -log[H⁺]। 1 pH इकाई का परिवर्तन H⁺ सांद्रता में 10-गुना परिवर्तन दर्शाता है। • 3 से 6 के परिवर्तन (ΔpH = 3) के लिए, सांद्रता 10³ = 1000 गुना बदल जाती है।"
+    },
+    "whyWrong": {
+      "en": "• 3 times/10 times: Incorrect logarithmic scaling. • Increase: pH increase means H⁺ concentration decreases (inverse relationship).",
+      "hi": "• 3 गुना/10 गुना: गलत लॉगरिदमिक स्केलिंग। • वृद्धि: pH बढ़ने का मतलब है H⁺ सांद्रता कम होना (व्युत्क्रमानुपाती संबंध)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> pH change of 'n' means H⁺ concentration changes by 10ⁿ. • <b>⚠️ Exam Trap:</b> Remember the inverse relationship: Higher pH = Lower H⁺ concentration. • <b>🎯 Next Exam Twist:</b> Calculate H⁺ concentration change if pH changes from 2 to 4 (Answer: 100 times decrease).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 'n' का pH परिवर्तन मतलब H⁺ सांद्रता 10ⁿ गुना बदलती है। • <b>⚠️ परीक्षा ट्रैप:</b> व्युत्क्रमानुपाती संबंध याद रखें: उच्च pH = कम H⁺ सांद्रता। • <b>🎯 अगला संभावित सवाल:</b> यदि pH 2 से 4 हो जाए तो H⁺ सांद्रता परिवर्तन की गणना करें (उत्तर: 100 गुना कमी)।"
+    },
+    "didYouKnow": {
+      "en": "This logarithmic nature of the pH scale is why even small changes in pH can have massive biological effects on enzymes and cellular processes.",
+      "hi": "pH पैमाने की यह लॉगरिदमिक प्रकृति ही कारण है कि pH में छोटे बदलाव भी एंजाइमों और कोशिकीय प्रक्रियाओं पर भारी जैविक प्रभाव डाल सकते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_1_6",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a specific property of an acid?",
+      "hi": "निम्नलिखित में से कौन-सा एसिड का एक विशिष्ट गुण है?"
+    },
+    "options": {
+      "en": [
+        "Turns blue litmus paper red",
+        "pH is greater than 7",
+        "Turns red litmus paper blue",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नीले लिटमस पेपर को लाल कर दें",
+        "pH 7 से अधिक हो",
+        "लाल लिटमस पेपर को नीला कर दें",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Acids are proton donors (Brønsted-Lowry) or electron-pair acceptors (Lewis) that have a pH < 7.<br>• Acids turn blue litmus red, while bases turn red litmus blue.",
+      "hi": "• <b>अवधारणा:</b> अम्ल प्रोटॉन दाता (ब्रोंस्टेड-लॉरी) या इलेक्ट्रॉन-युग्म ग्राही (लुईस) होते हैं जिनका pH < 7 होता है।<br>• अम्ल नीले लिटमस को लाल कर देते हैं, जबकि क्षार लाल लिटमस को नीला कर देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (b) pH > 7 is a property of bases.<br>• (c) Turning red litmus blue is a property of bases.",
+      "hi": "• (b) pH > 7 क्षार का गुण है।<br>• (c) लाल लिटमस को नीला करना क्षार का गुण है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Acid (Blue to Red) vs Base (Red to Blue).<br>• <b>🎯 Next Exam Twist:</b> Remember the pH scale range (0-14) where 7 is neutral.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अम्ल (नीला से लाल) बनाम क्षार (लाल से नीला)।<br>• <b>🎯 अगला संभावित सवाल:</b> pH स्केल (0-14) याद रखें जहाँ 7 उदासीन होता है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Acid' comes from the Latin word 'acidus', meaning sour, as most acids taste sour.",
+      "hi": "अम्ल (Acid) शब्द लैटिन शब्द 'acidus' से आया है, जिसका अर्थ है खट्टा, क्योंकि अधिकांश अम्लों का स्वाद खट्टा होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_2_7",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which fiber is used in the construction of light bulletproof helmets and covers?",
+      "hi": "हल्के बुलेटप्रूफ हेलमेट तथा आवरण अपने निर्माण में निम्न में किस फाइबर का उपयोग करते हैं?"
+    },
+    "options": {
+      "en": [
+        "Terylene",
+        "Nylon",
+        "Kevlar",
+        "None of the above"
+      ],
+      "hi": [
+        "टेरीलीन",
+        "नाइलोन",
+        "केवलार",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Kevlar is a synthetic aramid fiber known for its high tensile strength-to-weight ratio.<br>• It is heat-resistant and used in body armor, bulletproof vests, and helmets.",
+      "hi": "• <b>अवधारणा:</b> केवलार एक सिंथेटिक एरामिड फाइबर है जो अपने उच्च तन्यता शक्ति-से-वजन अनुपात के लिए जाना जाता है।<br>• यह गर्मी प्रतिरोधी है और इसका उपयोग बॉडी आर्मर, बुलेटप्रूफ जैकेट और हेलमेट में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Terylene is a polyester fiber used in clothing.<br>• (b) Nylon is a synthetic polymer used in ropes and fabrics, but lacks the specific ballistic resistance of Kevlar.",
+      "hi": "• (a) टेरीलीन एक पॉलिएस्टर फाइबर है जिसका उपयोग कपड़ों में होता है।<br>• (b) नाइलोन एक सिंथेटिक बहुलक है जिसका उपयोग रस्सियों और कपड़ों में होता है, लेकिन इसमें केवलार जैसी विशिष्ट बैलिस्टिक प्रतिरोध क्षमता नहीं होती।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Kevlar (Ballistic protection) vs Nylon (General textiles).<br>• <b>🎯 Next Exam Twist:</b> Kevlar is a polymer of para-phenylenediamine and terephthaloyl chloride.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> केवलार (बैलिस्टिक सुरक्षा) बनाम नाइलोन (सामान्य वस्त्र)।<br>• <b>🎯 अगला संभावित सवाल:</b> केवलार पैरा-फेनिलीनडायमाइन और टेरेफ्थालॉयल क्लोराइड का बहुलक है।"
+    },
+    "didYouKnow": {
+      "en": "Kevlar was invented by Stephanie Kwolek at DuPont in 1965, revolutionizing personal protective equipment.",
+      "hi": "केवलार का आविष्कार 1965 में ड्यूपॉन्ट (DuPont) में स्टेफनी क्वोलेक द्वारा किया गया था, जिसने व्यक्तिगत सुरक्षा उपकरणों में क्रांति ला दी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_3_8",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "What is the general property of oxides of the third and fourth group?",
+      "hi": "तीसरे और चौथे समूह के ऑक्साइड का सामान्य गुणधर्म क्या है?"
+    },
+    "options": {
+      "en": [
+        "Basic and Acidic (Amphoteric)",
+        "Basic",
+        "Acidic",
+        "Neutral"
+      ],
+      "hi": [
+        "बेसिक और एसिडिक (Amphoteric)",
+        "बेसिक",
+        "एसिडिक",
+        "उदासीन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Amphoteric oxides react with both acids and bases to form salt and water.<br>• Elements in groups 3 and 4 (like Al, Zn) often form oxides that exhibit dual character.",
+      "hi": "• <b>अवधारणा:</b> उभयधर्मी (Amphoteric) ऑक्साइड अम्ल और क्षार दोनों के साथ प्रतिक्रिया करके नमक और पानी बनाते हैं।<br>• समूह 3 और 4 के तत्व (जैसे Al, Zn) अक्सर ऐसे ऑक्साइड बनाते हैं जो दोहरा चरित्र प्रदर्शित करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (b) Basic oxides are typically formed by metals (Group 1 & 2).<br>• (c) Acidic oxides are typically formed by non-metals.<br>• (d) Neutral oxides (like CO, NO) do not react with acids or bases.",
+      "hi": "• (b) बेसिक ऑक्साइड आमतौर पर धातुओं (समूह 1 और 2) द्वारा बनाए जाते हैं।<br>• (c) एसिडिक ऑक्साइड आमतौर पर अधातुओं द्वारा बनाए जाते हैं।<br>• (d) उदासीन ऑक्साइड (जैसे CO, NO) अम्ल या क्षार के साथ प्रतिक्रिया नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Amphoteric (Dual) vs Basic (Metal) vs Acidic (Non-metal).<br>• <b>🎯 Next Exam Twist:</b> Al₂O₃ and ZnO are the most common PYQ examples of amphoteric oxides.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उभयधर्मी (दोहरा) बनाम बेसिक (धातु) बनाम एसिडिक (अधातु)।<br>• <b>🎯 अगला संभावित सवाल:</b> Al₂O₃ और ZnO उभयधर्मी ऑक्साइड के सबसे सामान्य PYQ उदाहरण हैं।"
+    },
+    "didYouKnow": {
+      "en": "Amphoterism is a key concept in understanding the transition from metallic to non-metallic character across the periodic table.",
+      "hi": "आवर्त सारणी में धात्विक से अधात्विक चरित्र में संक्रमण को समझने के लिए उभयधर्मी (Amphoterism) एक प्रमुख अवधारणा है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_4_9",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Heating which substance with another substance produces an acid?",
+      "hi": "किस पदार्थ को एक अन्य पदार्थ के साथ गर्म करने से अम्ल बनता है?"
+    },
+    "options": {
+      "en": [
+        "Sodium chloride",
+        "Potassium chloride",
+        "Rubidium chloride",
+        "Ammonium chloride"
+      ],
+      "hi": [
+        "सोडियम क्लोराइड",
+        "पोटैशियम क्लोराइड",
+        "रूबीडियम क्लोराइड",
+        "अमोनियम क्लोराइड"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ammonium chloride (NH₄Cl) is an acidic salt.<br>• When heated with a strong base (like NaOH), it releases ammonia gas, but in specific chemical contexts, its thermal decomposition or reaction can lead to the formation of HCl (acid).",
+      "hi": "• <b>अवधारणा:</b> अमोनियम क्लोराइड (NH₄Cl) एक अम्लीय लवण है।<br>• जब इसे एक मजबूत क्षार (जैसे NaOH) के साथ गर्म किया जाता है, तो यह अमोनिया गैस छोड़ता है, लेकिन विशिष्ट रासायनिक संदर्भों में, इसका तापीय अपघटन या प्रतिक्रिया HCl (अम्ल) के निर्माण की ओर ले जा सकती है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (c) These are neutral salts formed from strong acids and strong bases (e.g., NaCl from HCl + NaOH), which are stable and do not produce acids upon simple heating.",
+      "hi": "• (a), (b), (c) ये मजबूत अम्ल और मजबूत क्षार से बने उदासीन लवण हैं (जैसे HCl + NaOH से NaCl), जो स्थिर होते हैं और साधारण गर्म करने पर अम्ल उत्पन्न नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ammonium salts are generally acidic due to the NH₄⁺ ion.<br>• <b>🎯 Next Exam Twist:</b> Reaction of NH₄Cl with NaOH is a standard test for ammonium ions.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अमोनियम लवण NH₄⁺ आयन के कारण आमतौर पर अम्लीय होते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> NH₄Cl की NaOH के साथ प्रतिक्रिया अमोनियम आयनों के लिए एक मानक परीक्षण है।"
+    },
+    "didYouKnow": {
+      "en": "Ammonium chloride is also known as sal ammoniac and is used in dry cells as an electrolyte.",
+      "hi": "अमोनियम क्लोराइड को 'सैल अमोनियाक' भी कहा जाता है और इसका उपयोग शुष्क सेल (dry cells) में इलेक्ट्रोलाइट के रूप में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_5_10",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Some metal oxides react with acids and bases to form salt and water. These are called amphoteric oxides. Examples of amphoteric oxides are-",
+      "hi": "कुछ धातु ऑक्साइड अम्ल और क्षार के साथ अभिक्रिया कर नमक और पानी बनाते हैं। इन्हें उभयधर्मी ऑक्साइड कहते हैं। उभयधर्मी ऑक्साइड के उदाहरण हैं-"
+    },
+    "options": {
+      "en": [
+        "CuO and ZnO",
+        "Al₂O₃ and ZnO",
+        "Al₂O₃ and CuO",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "CuO और ZnO",
+        "Al₂O₃ और ZnO",
+        "Al₂O₃ और CuO",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Amphoteric oxides exhibit both acidic and basic properties.<br>• Al₂O₃ (Aluminum Oxide) and ZnO (Zinc Oxide) are the classic examples of amphoteric oxides.",
+      "hi": "• <b>अवधारणा:</b> उभयधर्मी ऑक्साइड अम्लीय और क्षारीय दोनों गुण प्रदर्शित करते हैं।<br>• Al₂O₃ (एल्युमिनियम ऑक्साइड) और ZnO (जिंक ऑक्साइड) उभयधर्मी ऑक्साइड के उत्कृष्ट उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a) CuO is basic, not amphoteric.<br>• (c) CuO is basic, making the pair incorrect.",
+      "hi": "• (a) CuO क्षारीय है, उभयधर्मी नहीं।<br>• (c) CuO क्षारीय है, जिससे यह युग्म गलत हो जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Al₂O₃/ZnO (Amphoteric) vs CuO (Basic).<br>• <b>🎯 Next Exam Twist:</b> Lead oxide (PbO) and Tin oxide (SnO) are also amphoteric.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> Al₂O₃/ZnO (उभयधर्मी) बनाम CuO (क्षारीय)।<br>• <b>🎯 अगला संभावित सवाल:</b> लेड ऑक्साइड (PbO) और टिन ऑक्साइड (SnO) भी उभयधर्मी होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Amphoteric oxides are crucial in metallurgy for separating metals from their ores.",
+      "hi": "धातुओं को उनके अयस्कों से अलग करने के लिए धातु विज्ञान में उभयधर्मी ऑक्साइड महत्वपूर्ण होते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_6_11",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Acids react with metal carbonates to release ______ gas.",
+      "hi": "अम्ल धातु कार्बोनेट से अभिक्रिया कर ______ गैस मुक्त करते हैं।"
+    },
+    "options": {
+      "en": [
+        "H₂",
+        "CO₂",
+        "CO",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "H₂",
+        "CO₂",
+        "CO",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Acid + Metal Carbonate → Salt + Water + Carbon Dioxide (CO₂).<br>• Example: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂.",
+      "hi": "• <b>अवधारणा:</b> अम्ल + धातु कार्बोनेट → लवण + जल + कार्बन डाइऑक्साइड (CO₂)।<br>• उदाहरण: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂।"
+    },
+    "whyWrong": {
+      "en": "• (a) H₂ gas is released when acids react with active metals (not carbonates).<br>• (c) CO is a toxic gas, not a product of this reaction.",
+      "hi": "• (a) H₂ गैस तब निकलती है जब अम्ल सक्रिय धातुओं के साथ प्रतिक्रिया करते हैं (कार्बोनेट के साथ नहीं)।<br>• (c) CO एक जहरीली गैस है, जो इस प्रतिक्रिया का उत्पाद नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Acid + Metal = H₂; Acid + Carbonate = CO₂.<br>• <b>🎯 Next Exam Twist:</b> The CO₂ gas turns lime water milky (Ca(OH)₂).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अम्ल + धातु = H₂; अम्ल + कार्बोनेट = CO₂।<br>• <b>🎯 अगला संभावित सवाल:</b> CO₂ गैस चूने के पानी (Ca(OH)₂) को दूधिया कर देती है।"
+    },
+    "didYouKnow": {
+      "en": "This reaction is the basis for the 'fizz' in antacids and baking soda-based fire extinguishers.",
+      "hi": "यह प्रतिक्रिया एंटासिड और बेकिंग सोडा-आधारित अग्निशामक यंत्रों में 'फिज़' (झाग) का आधार है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_7_12",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "You are given three test tubes. One contains distilled water, and the other two contain an acidic solution and a basic solution, respectively. In which of these will red litmus turn blue?",
+      "hi": "आपको तीन परखनलियां दी गई हैं। उनमें से एक में आसुत जल है और अन्य दो में से एक में अम्लीय विलयन तथा दूसरे में क्षारीय विलयन है। इनमें से किसमें लाल लिटमस नीला हो जाएगा?"
+    },
+    "options": {
+      "en": [
+        "Distilled water",
+        "Acid",
+        "Base",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आसुत जल",
+        "अम्ल",
+        "क्षार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Bases (alkalis) turn red litmus blue.<br>• Distilled water is neutral and does not change the color of litmus.",
+      "hi": "• <b>अवधारणा:</b> क्षार (alkalis) लाल लिटमस को नीला कर देते हैं।<br>• आसुत जल उदासीन होता है और लिटमस का रंग नहीं बदलता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Distilled water is neutral (pH 7).<br>• (b) Acid turns blue litmus red.",
+      "hi": "• (a) आसुत जल उदासीन (pH 7) होता है।<br>• (b) अम्ल नीले लिटमस को लाल कर देता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Red to Blue = Base; Blue to Red = Acid.<br>• <b>🎯 Next Exam Twist:</b> Phenolphthalein turns pink in base and remains colorless in acid.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लाल से नीला = क्षार; नीला से लाल = अम्ल।<br>• <b>🎯 अगला संभावित सवाल:</b> फेनोल्फथेलिन क्षार में गुलाबी हो जाता है और अम्ल में रंगहीन रहता है।"
+    },
+    "didYouKnow": {
+      "en": "Litmus is a natural dye extracted from lichens, used as an acid-base indicator.",
+      "hi": "लिटमस एक प्राकृतिक रंजक है जिसे लाइकेन से निकाला जाता है, जिसका उपयोग अम्ल-क्षार संकेतक के रूप में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p49_8_13",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Why does dry HCl gas not change the color of dry litmus paper?",
+      "hi": "शुष्क HCl गैस, शुष्क लिटमस पत्र का रंग क्यों नहीं बदलती?"
+    },
+    "options": {
+      "en": [
+        "HCl gas acts as a dehydrating agent.",
+        "Blue litmus dries in the presence of dry HCl gas.",
+        "No H₃O⁺ ions will be present. Litmus changes color only in the presence of H₃O⁺ ions.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "HCl गैस निर्जलीकरण एजेंट के रूप में कार्य करती है।",
+        "सूखी HCl गैस की उपस्थिति में नीला लिटमस सूख जाता है।",
+        "कोई H₃O⁺ आयन मौजूद नहीं होंगे। लिटमस केवल H₃O⁺ आयन की उपस्थिति में रंग बदलता है।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Acids show their properties only in the presence of water (aqueous medium) because they dissociate to form H₃O⁺ (hydronium) ions.<br>• Dry HCl gas does not contain H₃O⁺ ions.",
+      "hi": "• <b>अवधारणा:</b> अम्ल अपने गुण केवल पानी (जलीय माध्यम) की उपस्थिति में दिखाते हैं क्योंकि वे H₃O⁺ (हाइड्रोनियम) आयन बनाने के लिए अलग हो जाते हैं।<br>• शुष्क HCl गैस में H₃O⁺ आयन नहीं होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a) HCl is not primarily a dehydrating agent like H₂SO₄.<br>• (b) The dryness of litmus is not the cause of color change inhibition.",
+      "hi": "• (a) HCl मुख्य रूप से H₂SO₄ की तरह निर्जलीकरण एजेंट नहीं है।<br>• (b) लिटमस का सूखना रंग परिवर्तन न होने का कारण नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> HCl (gas) vs HCl (aqueous). Only aqueous shows acidic properties.<br>• <b>🎯 Next Exam Twist:</b> H⁺ ions exist as H₃O⁺ in water.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> HCl (गैस) बनाम HCl (जलीय)। केवल जलीय रूप अम्लीय गुण दिखाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> H⁺ आयन पानी में H₃O⁺ के रूप में मौजूद होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The Arrhenius theory states that acids produce H⁺ ions in water, which then combine with water molecules to form H₃O⁺.",
+      "hi": "अरेनियस सिद्धांत बताता है कि अम्ल पानी में H⁺ आयन उत्पन्न करते हैं, जो फिर पानी के अणुओं के साथ मिलकर H₃O⁺ बनाते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p50_1_14",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "What is common salt (NaCl) made of?",
+      "hi": "खाने का नमक (NaCl) किससे बनता है?"
+    },
+    "options": {
+      "en": [
+        "Weak acid and weak base",
+        "Strong acid and strong base",
+        "Weak acid and strong base",
+        "Strong acid and weak base"
+      ],
+      "hi": [
+        "कमजोर अम्ल और कमजोर क्षार से",
+        "मजबूत अम्ल और मजबूत क्षार से",
+        "कमजोर अम्ल और मजबूत क्षार से",
+        "मजबूत अम्ल और कमजोर क्षार से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Neutralization reaction occurs between a strong acid (HCl) and a strong base (NaOH) to form a neutral salt (NaCl) and water. NaCl is a salt of strong acid (HCl) and strong base (NaOH), resulting in a pH of 7.",
+      "hi": "• <b>अवधारणा:</b> उदासीनीकरण अभिक्रिया एक प्रबल अम्ल (HCl) और एक प्रबल क्षार (NaOH) के बीच होती है, जिससे उदासीन लवण (NaCl) और जल बनता है। NaCl प्रबल अम्ल (HCl) और प्रबल क्षार (NaOH) का लवण है, जिसका pH मान 7 होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Weak acid + weak base forms a salt that may be slightly acidic or basic depending on dissociation constants. (c) Weak acid + strong base forms a basic salt (e.g., CH₃COONa). (d) Strong acid + weak base forms an acidic salt (e.g., NH₄Cl).",
+      "hi": "• (a) कमजोर अम्ल + कमजोर क्षार एक ऐसा लवण बनाते हैं जो वियोजन स्थिरांक के आधार पर थोड़ा अम्लीय या क्षारीय हो सकता है। (c) कमजोर अम्ल + मजबूत क्षार एक क्षारीय लवण बनाते हैं (जैसे CH₃COONa)। (d) मजबूत अम्ल + कमजोर क्षार एक अम्लीय लवण बनाते हैं (जैसे NH₄Cl)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Strong Acid + Strong Base = Neutral Salt (pH 7). • <b>🎯 Next Exam Twist:</b> Which salt is acidic? (Look for salts of strong acid + weak base like NH₄Cl).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रबल अम्ल + प्रबल क्षार = उदासीन लवण (pH 7)। • <b>🎯 अगला संभावित सवाल:</b> कौन सा लवण अम्लीय है? (प्रबल अम्ल + कमजोर क्षार के लवण जैसे NH₄Cl को पहचानें)।"
+    },
+    "didYouKnow": {
+      "en": "NaCl is essential for human nerve impulse transmission and fluid balance. It is also known as Halite in mineral form.",
+      "hi": "NaCl मानव तंत्रिका आवेग संचरण और द्रव संतुलन के लिए आवश्यक है। खनिज रूप में इसे 'हेलाइट' भी कहा जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p50_2_1",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "A hydrocarbon in which two carbon atoms are joined by a double bond is called-",
+      "hi": "एक हाइड्रोकार्बन, जिसमें कार्बन के दो परमाणु द्विबंध द्वारा जुड़े हों, कहलाता है-"
+    },
+    "options": {
+      "en": [
+        "Alkane",
+        "Alkene",
+        "Alkyne",
+        "Ionic bond"
+      ],
+      "hi": [
+        "ऐल्केन",
+        "ऐल्कीन",
+        "ऐल्काइन",
+        "आयनिक बंध"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Alkenes are unsaturated hydrocarbons containing at least one carbon-carbon double bond (C=C). General formula for alkenes is CnH₂n.",
+      "hi": "• <b>अवधारणा:</b> ऐल्कीन असंतृप्त हाइड्रोकार्बन हैं जिनमें कम से कम एक कार्बन-कार्बन द्वि-आबंध (C=C) होता है। ऐल्कीन का सामान्य सूत्र CnH₂n है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Alkanes have only single bonds (C-C), formula CnH₂n+₂. (c) Alkynes have at least one triple bond (C≡C), formula CnH₂n-₂. (d) Ionic bond is a type of chemical bonding, not a class of hydrocarbons.",
+      "hi": "• (a) ऐल्केन में केवल एकल आबंध (C-C) होते हैं, सूत्र CnH₂n+₂ है। (c) ऐल्काइन में कम से कम एक त्रि-आबंध (C≡C) होता है, सूत्र CnH₂n-₂ है। (d) आयनिक बंध रासायनिक बंधन का एक प्रकार है, न कि हाइड्रोकार्बन का वर्ग।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Alkane (Single, -ane), Alkene (Double, -ene), Alkyne (Triple, -yne). • <b>⚠️ Exam Trap:</b> Don't confuse 'Ionic bond' with hydrocarbon nomenclature.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऐल्केन (एकल, -एन), ऐल्कीन (द्वि, -ईन), ऐल्काइन (त्रि, -आइन)। • <b>⚠️ परीक्षा ट्रैप:</b> 'आयनिक बंध' को हाइड्रोकार्बन नामकरण के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Ethene (C₂H₄) is the simplest alkene and is widely used in the fruit ripening industry.",
+      "hi": "ईथीन (C₂H₄) सबसे सरल ऐल्कीन है और इसका उपयोग फलों को पकाने के उद्योग में व्यापक रूप से किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p50_3_2",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an unsaturated hydrocarbon?",
+      "hi": "निम्नलिखित में से कौन-सा असंतृप्त हाइड्रोकार्बन है?"
+    },
+    "options": {
+      "en": [
+        "Ethane",
+        "Methane",
+        "Ethene",
+        "None of the above"
+      ],
+      "hi": [
+        "ईथेन",
+        "मीथेन",
+        "ईथीन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Unsaturated hydrocarbons contain double or triple bonds between carbon atoms. Ethene (C₂H₄) contains a C=C double bond, making it unsaturated.",
+      "hi": "• <b>अवधारणा:</b> असंतृप्त हाइड्रोकार्बन में कार्बन परमाणुओं के बीच द्वि-आबंध या त्रि-आबंध होते हैं। ईथीन (C₂H₄) में C=C द्वि-आबंध होता है, जो इसे असंतृप्त बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Ethane (C₂H₆) is a saturated hydrocarbon (alkane) with single bonds. (b) Methane (CH₄) is a saturated hydrocarbon (alkane) with single bonds.",
+      "hi": "• (a) ईथेन (C₂H₆) एक संतृप्त हाइड्रोकार्बन (ऐल्केन) है जिसमें एकल आबंध होते हैं। (b) मीथेन (CH₄) एक संतृप्त हाइड्रोकार्बन (ऐल्केन) है जिसमें एकल आबंध होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Saturated = Single bonds (Alkanes); Unsaturated = Double/Triple bonds (Alkenes/Alkynes). • <b>🎯 Next Exam Twist:</b> Identify the general formula of unsaturated hydrocarbons (CnH₂n or CnH₂n-₂).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> संतृप्त = एकल आबंध (ऐल्केन); असंतृप्त = द्वि/त्रि आबंध (ऐल्कीन/ऐल्काइन)। • <b>🎯 अगला संभावित सवाल:</b> असंतृप्त हाइड्रोकार्बन का सामान्य सूत्र (CnH₂n या CnH₂n-₂) पहचानें।"
+    },
+    "didYouKnow": {
+      "en": "Methane is the primary component of natural gas and is a potent greenhouse gas.",
+      "hi": "मीथेन प्राकृतिक गैस का मुख्य घटक है और एक शक्तिशाली ग्रीनहाउस गैस है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p50_4_3",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "The essential basic element of all organic compounds is-",
+      "hi": "सभी जैव यौगिक का अनिवार्य मूल तत्व है-"
+    },
+    "options": {
+      "en": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon",
+        "Sulfur"
+      ],
+      "hi": [
+        "नाइट्रोजन",
+        "ऑक्सीजन",
+        "कार्बन",
+        "गंधक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Organic chemistry is the study of carbon-based compounds. Carbon's unique ability to form stable covalent bonds with itself (catenation) makes it the backbone of all organic life.",
+      "hi": "• <b>अवधारणा:</b> कार्बनिक रसायन विज्ञान कार्बन-आधारित यौगिकों का अध्ययन है। कार्बन की स्वयं के साथ स्थिर सहसंयोजक बंध बनाने की अद्वितीय क्षमता (श्रृंखलन) इसे सभी जैविक जीवन का आधार बनाती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Nitrogen is present in proteins/DNA but not in every organic compound. (b) Oxygen is common but not present in all hydrocarbons. (d) Sulfur is found in specific amino acids but is not a universal requirement.",
+      "hi": "• (a) नाइट्रोजन प्रोटीन/DNA में मौजूद होता है लेकिन हर कार्बनिक यौगिक में नहीं। (b) ऑक्सीजन सामान्य है लेकिन सभी हाइड्रोकार्बन में मौजूद नहीं है। (d) गंधक विशिष्ट अमीनो एसिड में पाया जाता है लेकिन यह एक सार्वभौमिक आवश्यकता नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Organic compounds = Carbon-based. Inorganic = Non-carbon (with exceptions like CO₂, CO, carbonates). • <b>🎯 Next Exam Twist:</b> Why is CO₂ considered inorganic? (Due to its simple structure and historical classification).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कार्बनिक यौगिक = कार्बन-आधारित। अकार्बनिक = गैर-कार्बन (CO₂, CO, कार्बोनेट जैसे अपवादों के साथ)। • <b>🎯 अगला संभावित सवाल:</b> CO₂ को अकार्बनिक क्यों माना जाता है? (इसकी सरल संरचना और ऐतिहासिक वर्गीकरण के कारण)।"
+    },
+    "didYouKnow": {
+      "en": "Carbon is the 15th most abundant element in the Earth's crust and the 4th most abundant in the universe by mass.",
+      "hi": "कार्बन पृथ्वी की पपड़ी में 15वां सबसे प्रचुर तत्व है और द्रव्यमान के अनुसार ब्रह्मांड में 4था सबसे प्रचुर तत्व है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p50_5_4",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of HMX?",
+      "hi": "एच.एम.एक्स. का/के पूर्ण रूप क्या है/हैं?"
+    },
+    "options": {
+      "en": [
+        "High Melting Explosive",
+        "High Molecular Explosive",
+        "High Mass Explosive",
+        "High Mixture Explosive"
+      ],
+      "hi": [
+        "हाई मेल्टिंग एक्सप्लोसिव",
+        "हाई मॉलिक्यूलर एक्सप्लोसिव",
+        "हाई मास एक्सप्लोसिव",
+        "हाई मिक्सचर एक्सप्लोसिव"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> HMX stands for 'High Melting Explosive'. It is also known as Octogen or Cyclotetramethylene-tetranitramine.",
+      "hi": "• <b>अवधारणा:</b> HMX का पूर्ण रूप 'हाई मेल्टिंग एक्सप्लोसिव' है। इसे ऑक्टोजन या साइक्लोटेट्रामेथिलीन-टेट्रानिट्रामाइन के नाम से भी जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Options 1, 2, and 3 are incorrect expansions of the acronym HMX. HMX is a powerful military explosive.",
+      "hi": "• विकल्प 1, 2 और 3 HMX संक्षिप्त नाम के गलत विस्तार हैं। HMX एक शक्तिशाली सैन्य विस्फोटक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> HMX = High Melting Explosive. RDX = Research Department Explosive. • <b>⚠️ Exam Trap:</b> Don't confuse HMX with noble gases like Xenon.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> HMX = हाई मेल्टिंग एक्सप्लोसिव। RDX = रिसर्च डिपार्टमेंट एक्सप्लोसिव। • <b>⚠️ परीक्षा ट्रैप:</b> HMX को जीनॉन जैसी उत्कृष्ट गैसों के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "HMX is more stable and powerful than RDX, making it a preferred choice for high-performance rocket propellants.",
+      "hi": "HMX, RDX की तुलना में अधिक स्थिर और शक्तिशाली है, जो इसे उच्च-प्रदर्शन वाले रॉकेट प्रणोदकों के लिए एक पसंदीदा विकल्प बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p50_6_5",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In what physical form is hydrogen stored?",
+      "hi": "भौतिक रूप में किस प्रकार हाइड्रोजन को भंडारित किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "As hydride",
+        "As water",
+        "By compression of hydrogen gas",
+        "None of the above"
+      ],
+      "hi": [
+        "हाइड्रॉइड के रूप में",
+        "जल के रूप में",
+        "हाइड्रोजन गैस के संपीडन से",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hydrogen is physically stored as a compressed gas at high pressure in cylinders. While metal hydrides are used for storage, the primary physical method for transport/storage is compression.",
+      "hi": "• <b>अवधारणा:</b> हाइड्रोजन को भौतिक रूप से सिलेंडरों में उच्च दबाव पर संपीड़ित गैस के रूप में संग्रहीत किया जाता है। हालांकि भंडारण के लिए धातु हाइड्राइड का उपयोग किया जाता है, परिवहन/भंडारण के लिए प्राथमिक भौतिक विधि संपीडन है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Metal hydrides are a chemical storage method, not the primary physical form. (b) Storing as water is not a practical method for hydrogen fuel usage.",
+      "hi": "• (a) धातु हाइड्राइड एक रासायनिक भंडारण विधि है, न कि प्राथमिक भौतिक रूप। (b) हाइड्रोजन ईंधन उपयोग के लिए जल के रूप में भंडारण एक व्यावहारिक विधि नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Physical storage = Compression/Liquefaction. Chemical storage = Metal Hydrides. • <b>🎯 Next Exam Twist:</b> Why are metal hydrides useful? (They can absorb H₂ gas and release it upon heating).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> भौतिक भंडारण = संपीडन/द्रवीकरण। रासायनिक भंडारण = धातु हाइड्राइड। • <b>🎯 अगला संभावित सवाल:</b> धातु हाइड्राइड उपयोगी क्यों हैं? (वे H₂ गैस को अवशोषित कर सकते हैं और गर्म करने पर इसे छोड़ सकते हैं)।"
+    },
+    "didYouKnow": {
+      "en": "Hydrogen has the highest energy density per unit mass of any fuel, but its low density makes storage challenging.",
+      "hi": "हाइड्रोजन में किसी भी ईंधन की तुलना में प्रति इकाई द्रव्यमान ऊर्जा घनत्व सबसे अधिक होता है, लेकिन इसका कम घनत्व भंडारण को चुनौतीपूर्ण बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p50_7_6",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Oxygen is absent in-",
+      "hi": "ऑक्सीजन अनुपस्थित होती है-"
+    },
+    "options": {
+      "en": [
+        "Kerosene",
+        "Glass",
+        "Soil",
+        "Cement"
+      ],
+      "hi": [
+        "केरोसिन में",
+        "कांच में",
+        "मिट्टी में",
+        "सीमेंट में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Kerosene is a mixture of hydrocarbons (alkanes, cycloalkanes, aromatics) consisting only of Carbon and Hydrogen. Therefore, it contains no oxygen atoms.",
+      "hi": "• <b>अवधारणा:</b> केरोसिन हाइड्रोकार्बन (ऐल्केन, साइक्लोऐल्केन, एरोमैटिक्स) का एक मिश्रण है जिसमें केवल कार्बन और हाइड्रोजन होते हैं। इसलिए, इसमें ऑक्सीजन परमाणु नहीं होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (b) Glass (silicates) contains oxygen (SiO₂). (c) Soil contains various minerals (oxides) and organic matter with oxygen. (d) Cement (calcium silicates/aluminates) contains oxygen.",
+      "hi": "• (b) कांच (सिलिकेट्स) में ऑक्सीजन (SiO₂) होती है। (c) मिट्टी में विभिन्न खनिज (ऑक्साइड) और ऑक्सीजन युक्त कार्बनिक पदार्थ होते हैं। (d) सीमेंट (कैल्शियम सिलिकेट्स/एल्युमिनेट्स) में ऑक्सीजन होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hydrocarbons = C + H only. Kerosene is a pure hydrocarbon mixture. • <b>⚠️ Exam Trap:</b> Don't confuse the 'oil' in kerosene with vegetable oils (which contain oxygen).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हाइड्रोकार्बन = केवल C + H। केरोसिन एक शुद्ध हाइड्रोकार्बन मिश्रण है। • <b>⚠️ परीक्षा ट्रैप:</b> केरोसिन के 'तेल' को वनस्पति तेलों (जिनमें ऑक्सीजन होती है) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Kerosene was historically used for lighting and heating; its chemical composition is typically C₁₀ to C₁₆ hydrocarbons.",
+      "hi": "केरोसिन का उपयोग ऐतिहासिक रूप से प्रकाश और हीटिंग के लिए किया जाता था; इसकी रासायनिक संरचना आमतौर पर C₁₀ से C₁₆ हाइड्रोकार्बन होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p51_1_7",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which of the following gases is used in cigarette lighters?",
+      "hi": "सिगरेट लाइटर में निम्नलिखित में से कौन-सी गैस प्रयुक्त होती है?"
+    },
+    "options": {
+      "en": [
+        "Butane",
+        "Methane",
+        "Propane",
+        "Radon"
+      ],
+      "hi": [
+        "ब्यूटेन",
+        "मीथेन",
+        "प्रोपेन",
+        "रेडॉन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Butane (C₄H₁₀) is a highly flammable, easily liquefiable hydrocarbon gas. It is the primary fuel used in disposable cigarette lighters because it remains liquid under moderate pressure and vaporizes easily upon release.",
+      "hi": "• <b>अवधारणा:</b> ब्यूटेन (C₄H₁₀) एक अत्यधिक ज्वलनशील, आसानी से द्रवीभूत होने वाली हाइड्रोकार्बन गैस है। यह डिस्पोजेबल सिगरेट लाइटर में उपयोग किया जाने वाला प्राथमिक ईंधन है क्योंकि यह मध्यम दबाव में तरल रहता है और रिलीज होने पर आसानी से वाष्पित हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Methane (CH₄) is the primary component of natural gas/biogas. • Propane (C₃H₈) is used in LPG cylinders and heating, but butane is preferred for lighters due to its lower vapor pressure. • Radon is a radioactive noble gas, not a fuel.",
+      "hi": "• मीथेन (CH₄) प्राकृतिक गैस/बायोगैस का प्राथमिक घटक है। • प्रोपेन (C₃H₈) का उपयोग एलपीजी सिलेंडर और हीटिंग में किया जाता है, लेकिन कम वाष्प दबाव के कारण लाइटर के लिए ब्यूटेन को प्राथमिकता दी जाती है। • रेडॉन एक रेडियोधर्मी उत्कृष्ट गैस है, ईंधन नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Butane (C₄H₁₀) vs Propane (C₃H₈) — Both are LPG components, but Butane is the standard for pocket lighters. • <b>🎯 Next Exam Twist:</b> Why is Butane preferred? Because it liquefies at lower pressures than Propane, making lighter construction safer and cheaper.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ब्यूटेन (C₄H₁₀) बनाम प्रोपेन (C₃H₈) — दोनों एलपीजी के घटक हैं, लेकिन ब्यूटेन पॉकेट लाइटर के लिए मानक है। • <b>🎯 अगला संभावित सवाल:</b> ब्यूटेन को प्राथमिकता क्यों दी जाती है? क्योंकि यह प्रोपेन की तुलना में कम दबाव पर द्रवीभूत हो जाता है, जिससे लाइटर का निर्माण सुरक्षित और सस्ता हो जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Butane is an isomer of isobutane. The chemical formula C₄H₁₀ represents both, but n-butane is the straight-chain isomer used in fuel applications.",
+      "hi": "ब्यूटेन, आइसोब्यूटेन का एक आइसोमर (समावयवी) है। रासायनिक सूत्र C₄H₁₀ दोनों का प्रतिनिधित्व करता है, लेकिन एन-ब्यूटेन वह सीधी-श्रृंखला वाला आइसोमर है जिसका उपयोग ईंधन अनुप्रयोगों में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p51_2_8",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What is the number of sigma and pi bonds in benzene?",
+      "hi": "बेंजीन में सिग्मा और पाई बंध की संख्या होती-"
+    },
+    "options": {
+      "en": [
+        "3, 3",
+        "3, 6",
+        "12, 3",
+        "12, 6"
+      ],
+      "hi": [
+        "3, 3",
+        "3, 6",
+        "12, 3",
+        "12, 6"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Benzene (C₆H₆) has a cyclic hexagonal structure with alternating single and double bonds. It contains 6 C-C sigma bonds, 6 C-H sigma bonds (Total 12 sigma), and 3 pi bonds (from the 3 double bonds).",
+      "hi": "• <b>अवधारणा:</b> बेंजीन (C₆H₆) की संरचना चक्रीय षट्कोणीय होती है जिसमें एकांतर एकल और द्वि-बंध होते हैं। इसमें 6 C-C सिग्मा बंध, 6 C-H सिग्मा बंध (कुल 12 सिग्मा), और 3 पाई बंध (3 द्वि-बंधों से) होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Options (a) and (b) incorrectly count the bonds. • Option (d) suggests 6 pi bonds, which would imply 6 double bonds, violating Hückel's rule for aromaticity.",
+      "hi": "• विकल्प (a) और (b) बंधों की गलत गणना करते हैं। • विकल्प (d) 6 पाई बंधों का सुझाव देता है, जिसका अर्थ 6 द्वि-बंध होगा, जो सुगंधितता के लिए हकल के नियम का उल्लंघन करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sigma (σ) bonds are formed by head-on overlap; Pi (π) bonds by lateral overlap. Benzene = 12σ + 3π. • <b>⚠️ Exam Trap:</b> Don't forget the 6 C-H bonds! Many students count only the C-C bonds (6σ + 3π).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सिग्मा (σ) बंध हेड-ऑन ओवरलैप से बनते हैं; पाई (π) बंध पार्श्व ओवरलैप से। बेंजीन = 12σ + 3π। • <b>⚠️ परीक्षा ट्रैप:</b> 6 C-H बंधों को न भूलें! कई छात्र केवल C-C बंधों (6σ + 3π) की गणना करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Benzene was discovered by Michael Faraday in 1825. Its structure was famously proposed by August Kekulé in 1865, who claimed to have seen the cyclic structure in a dream of a snake biting its own tail.",
+      "hi": "बेंजीन की खोज माइकल फैराडे ने 1825 में की थी। इसकी संरचना का प्रस्ताव 1865 में अगस्त केकुले ने दिया था, जिन्होंने दावा किया था कि उन्होंने अपनी पूंछ काटते हुए सांप के सपने में यह चक्रीय संरचना देखी थी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p51_3_1",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Alcohol can be converted into carboxylic acid by:",
+      "hi": "एल्कोहॉल को कार्बोक्सिलिक अम्ल में परिवर्तित किया जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "Only by oxidation",
+        "Only by reduction",
+        "By esterification",
+        "By both oxidation and reduction"
+      ],
+      "hi": [
+        "मात्र ऑक्सिडेशन द्वारा",
+        "मात्र रिडक्शन द्वारा",
+        "एस्टरीफिकेशन द्वारा",
+        "ऑक्सिडेशन तथा रिडक्शन दोनों द्वारा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Oxidation is the process of adding oxygen or removing hydrogen. Primary alcohols (R-CH₂OH) are oxidized to aldehydes and then to carboxylic acids (R-COOH).",
+      "hi": "• <b>अवधारणा:</b> ऑक्सीकरण ऑक्सीजन जोड़ने या हाइड्रोजन हटाने की प्रक्रिया है। प्राथमिक एल्कोहॉल (R-CH₂OH) ऑक्सीकृत होकर एल्डिहाइड और फिर कार्बोक्सिलिक अम्ल (R-COOH) में बदल जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Reduction is the reverse process (adding hydrogen), which converts acids back to alcohols. • Esterification is the reaction between an alcohol and an acid to form an ester, not an acid.",
+      "hi": "• रिडक्शन (अपचयन) विपरीत प्रक्रिया है (हाइड्रोजन जोड़ना), जो अम्लों को वापस एल्कोहॉल में बदल देती है। • एस्टरीफिकेशन एक एल्कोहॉल और एक अम्ल के बीच की अभिक्रिया है जिससे एस्टर बनता है, न कि अम्ल।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Oxidation = Alcohol → Aldehyde → Acid. Reduction = Acid → Aldehyde → Alcohol. • <b>🎯 Next Exam Twist:</b> Which oxidizing agents are used? Common ones are Potassium Permanganate (KMnO₄) or Potassium Dichromate (K₂Cr₂O₇).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑक्सीकरण = एल्कोहॉल → एल्डिहाइड → अम्ल। रिडक्शन = अम्ल → एल्डिहाइड → एल्कोहॉल। • <b>🎯 अगला संभावित सवाल:</b> कौन से ऑक्सीकरण एजेंटों का उपयोग किया जाता है? सामान्यतः पोटेशियम परमैंगनेट (KMnO₄) या पोटेशियम डाइक्रोमेट (K₂Cr₂O₇) का उपयोग होता है।"
+    },
+    "didYouKnow": {
+      "en": "The breathalyzer test used by police works on this principle: it detects the oxidation of ethanol in the breath to acetic acid using a chemical sensor.",
+      "hi": "पुलिस द्वारा उपयोग किया जाने वाला ब्रेथलाइज़र टेस्ट इसी सिद्धांत पर काम करता है: यह रासायनिक सेंसर का उपयोग करके सांस में इथेनॉल के एसिटिक एसिड में ऑक्सीकरण का पता लगाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p51_4_2",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What is formed by the fermentation of sugar?",
+      "hi": "शक्कर के किण्वन से क्या बनता है?"
+    },
+    "options": {
+      "en": [
+        "Ethyl alcohol",
+        "Methyl alcohol",
+        "Acetic acid",
+        "Chlorophyll"
+      ],
+      "hi": [
+        "इथाइल अल्कोहल",
+        "मिथाइल अल्कोहल",
+        "एसिटिक एसिड",
+        "क्लोरोफिल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fermentation is an anaerobic metabolic process where microorganisms (like yeast) convert sugars (C₁₂H₂₂O₁₁) into ethyl alcohol (C₂H₅OH) and carbon dioxide.",
+      "hi": "• <b>अवधारणा:</b> किण्वन एक अवायवीय चयापचय प्रक्रिया है जिसमें सूक्ष्मजीव (जैसे खमीर) शर्करा (C₁₂H₂₂O₁₁) को इथाइल अल्कोहल (C₂H₅OH) और कार्बन डाइऑक्साइड में बदल देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Methyl alcohol (Methanol) is toxic. • Acetic acid is produced by the oxidation of ethanol (vinegar production). • Chlorophyll is a pigment found in plants, not a fermentation product.",
+      "hi": "• मिथाइल अल्कोहल (मेथनॉल) जहरीला होता है। • एसिटिक एसिड इथेनॉल के ऑक्सीकरण (सिरका उत्पादन) द्वारा निर्मित होता है। • क्लोरोफिल पौधों में पाया जाने वाला एक वर्णक है, किण्वन उत्पाद नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fermentation = Sugar to Ethanol. Oxidation of Ethanol = Acetic Acid (Vinegar). • <b>🎯 Next Exam Twist:</b> Which enzyme is responsible for this? Zymase, found in yeast, catalyzes the conversion of glucose to ethanol.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> किण्वन = शर्करा से इथेनॉल। इथेनॉल का ऑक्सीकरण = एसिटिक एसिड (सिरका)। • <b>🎯 अगला संभावित सवाल:</b> इसके लिए कौन सा एंजाइम जिम्मेदार है? खमीर में पाया जाने वाला जाइमेज, ग्लूकोज को इथेनॉल में बदलने के लिए उत्प्रेरित करता है।"
+    },
+    "didYouKnow": {
+      "en": "Louis Pasteur was the first to discover that fermentation is caused by living microorganisms (yeast), debunking the theory of spontaneous generation.",
+      "hi": "लुई पाश्चर पहले व्यक्ति थे जिन्होंने यह खोजा कि किण्वन जीवित सूक्ष्मजीवों (खमीर) के कारण होता है, जिसने स्वतः स्फूर्त पीढ़ी (spontaneous generation) के सिद्धांत को गलत साबित कर दिया।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p51_5_1",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Natural rubber is a polymer of which of the following?",
+      "hi": "प्राकृतिक रबर किसका बहुलक है?"
+    },
+    "options": {
+      "en": [
+        "Isoprene",
+        "Styrene",
+        "Vinyl acetate",
+        "Propene"
+      ],
+      "hi": [
+        "आइसोप्रीन",
+        "स्टाइरीन",
+        "विनाइल एसीटेट",
+        "प्रोपेन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Natural rubber is a polymer of isoprene (2-methyl-1,3-butadiene). Polymerization involves linking many monomer units to form a long chain.",
+      "hi": "• <b>अवधारणा:</b> प्राकृतिक रबर आइसोप्रीन (2-मिथाइल-1,3-ब्यूटाडाईन) का एक बहुलक है। बहुलकीकरण में लंबी श्रृंखला बनाने के लिए कई एकलक इकाइयों को जोड़ना शामिल है।"
+    },
+    "whyWrong": {
+      "en": "• Styrene is the monomer for Polystyrene. • Vinyl acetate is the monomer for Polyvinyl acetate (PVA). • Propene is the monomer for Polypropylene.",
+      "hi": "• स्टाइरीन, पॉलीस्टाइरीन का एकलक है। • विनाइल एसीटेट, पॉलीविनाइल एसीटेट (PVA) का एकलक है। • प्रोपेन, पॉलीप्रोपाइलीन का एकलक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Isoprene (Natural Rubber) vs Neoprene (Synthetic Rubber). • <b>🎯 Next Exam Twist:</b> What is the process of improving rubber properties? Vulcanization (adding sulfur to rubber to make it harder and more durable).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आइसोप्रीन (प्राकृतिक रबर) बनाम नियोप्रीन (संश्लेषित रबर)। • <b>🎯 अगला संभावित सवाल:</b> रबर के गुणों को सुधारने की प्रक्रिया क्या है? वल्केनाइजेशन (रबर को कठोर और अधिक टिकाऊ बनाने के लिए सल्फर मिलाना)।"
+    },
+    "didYouKnow": {
+      "en": "Charles Goodyear discovered vulcanization by accident in 1839 when he dropped a mixture of rubber and sulfur onto a hot stove.",
+      "hi": "चार्ल्स गुडइयर ने 1839 में गलती से वल्केनाइजेशन की खोज की थी जब उन्होंने रबर और सल्फर के मिश्रण को गर्म चूल्हे पर गिरा दिया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p51_6_2",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Teflon is a polymer of which of the following monomers?",
+      "hi": "टेफ्‍लॉन निम्नलिखित में से किस एकलक का बहुलक है?"
+    },
+    "options": {
+      "en": [
+        "Tetrafluoroethylene",
+        "Vinyl chloride",
+        "Chloroprene",
+        "Acetylene dichloride"
+      ],
+      "hi": [
+        "टेट्राफ्‍लोरोएथिलीन",
+        "विनाइल क्‍लोराइड",
+        "क्‍लोरोप्रिन",
+        "ऐसीटिलीन डाइक्‍लोराइड"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Teflon (PTFE - Polytetrafluoroethylene) is formed by the polymerization of tetrafluoroethylene (CF₂=CF₂). It is known for its non-stick properties and high thermal stability.",
+      "hi": "• <b>अवधारणा:</b> टेफ्लॉन (PTFE - पॉलीटेट्राफ्लोरोएथिलीन) टेट्राफ्लोरोएथिलीन (CF₂=CF₂) के बहुलकीकरण से बनता है। यह अपनी नॉन-स्टिक विशेषताओं और उच्च तापीय स्थिरता के लिए जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Vinyl chloride is the monomer for PVC. • Chloroprene is the monomer for Neoprene. • Acetylene dichloride is not a common monomer for commercial plastics.",
+      "hi": "• विनाइल क्लोराइड, पीवीसी का एकलक है। • क्लोरोप्रिन, नियोप्रीन का एकलक है। • ऐसीटिलीन डाइक्लोराइड व्यावसायिक प्लास्टिक के लिए सामान्य एकलक नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Teflon (Fluorine) vs PVC (Chlorine). • <b>🎯 Next Exam Twist:</b> Why is Teflon non-stick? The C-F bond is extremely strong and chemically inert, preventing other substances from sticking to it.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टेफ्लॉन (फ्लोरीन) बनाम पीवीसी (क्लोरीन)। • <b>🎯 अगला संभावित सवाल:</b> टेफ्लॉन नॉन-स्टिक क्यों है? C-F बंध अत्यधिक मजबूत और रासायनिक रूप से निष्क्रिय होता है, जो अन्य पदार्थों को इससे चिपकने से रोकता है।"
+    },
+    "didYouKnow": {
+      "en": "Teflon was discovered by Roy Plunkett in 1938 while he was working on refrigerants; he found that a gas cylinder had polymerized into a white, slippery solid.",
+      "hi": "टेफ्लॉन की खोज रॉय प्लंकेट ने 1938 में की थी जब वह रेफ्रिजरेंट पर काम कर रहे थे; उन्होंने पाया कि एक गैस सिलेंडर सफेद, फिसलन भरे ठोस में बहुलकीकृत हो गया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p51_7_3",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Bakelite is formed by the condensation of which of the following?",
+      "hi": "बैकेलाइट निम्नलिखित के संघनन से बनता है-"
+    },
+    "options": {
+      "en": [
+        "Urea and Formaldehyde",
+        "Phenol and Formaldehyde",
+        "Phenol and Acetaldehyde",
+        "Melamine and Formaldehyde"
+      ],
+      "hi": [
+        "यूरिया एवं फॉर्मेल्डिहाइड",
+        "फिनॉल तथा फॉर्मेल्डिहाइड",
+        "फिनॉल तथा एसीटैल्डिहाइड",
+        "मेलामिन एवं फॉर्मेल्डिहाइड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Bakelite is a thermosetting plastic formed by the condensation polymerization of Phenol and Formaldehyde. It is one of the oldest synthetic plastics.",
+      "hi": "• <b>अवधारणा:</b> बैकेलाइट एक थर्मोसेटिंग प्लास्टिक है जो फिनॉल और फॉर्मेल्डिहाइड के संघनन बहुलकीकरण द्वारा बनता है। यह सबसे पुराने कृत्रिम प्लास्टिक में से एक है।"
+    },
+    "whyWrong": {
+      "en": "• Urea + Formaldehyde = Urea-Formaldehyde resin. • Melamine + Formaldehyde = Melamine resin.",
+      "hi": "• यूरिया + फॉर्मेल्डिहाइड = यूरिया-फॉर्मेल्डिहाइड रेजिन। • मेलामिन + फॉर्मेल्डिहाइड = मेलामिन रेजिन।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Phenol + Formaldehyde = Bakelite. Urea + Formaldehyde = Urea-Formaldehyde. • <b>🎯 Next Exam Twist:</b> Bakelite is a thermosetting plastic, meaning it cannot be reshaped once molded (unlike thermoplastics like PVC).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> फिनॉल + फॉर्मेल्डिहाइड = बैकेलाइट। यूरिया + फॉर्मेल्डिहाइड = यूरिया-फॉर्मेल्डिहाइड। • <b>🎯 अगला संभावित सवाल:</b> बैकेलाइट एक थर्मोसेटिंग प्लास्टिक है, जिसका अर्थ है कि इसे एक बार ढालने के बाद दोबारा आकार नहीं दिया जा सकता (पीवीसी जैसे थर्मोप्लास्टिक्स के विपरीत)।"
+    },
+    "didYouKnow": {
+      "en": "Bakelite was the first plastic made from synthetic components. It was used for electrical insulators, radio cases, and telephone housings due to its heat resistance.",
+      "hi": "बैकेलाइट सिंथेटिक घटकों से बना पहला प्लास्टिक था। इसका उपयोग इसकी गर्मी प्रतिरोध क्षमता के कारण विद्युत इंसुलेटर, रेडियो केस और टेलीफोन हाउसिंग के लिए किया जाता था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_1_5",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the 'fiber' used to make bullet-proof jackets?",
+      "hi": "बुलेट-प्रूफ जैकेट बनाने के लिए उपयोग किया जाने वाला 'फाइबर' क्या है?"
+    },
+    "options": {
+      "en": [
+        "Kevlar",
+        "Nylon",
+        "Terylene",
+        "Tweed"
+      ],
+      "hi": [
+        "केवलर",
+        "नायलॉन",
+        "टेरिलीन",
+        "ट्वीड"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Kevlar is a high-strength, heat-resistant synthetic aramid fiber (polyamide). Its molecular structure allows it to absorb the kinetic energy of projectiles, making it ideal for ballistic protection.",
+      "hi": "• <b>अवधारणा:</b> केवलर एक उच्च-शक्ति, ऊष्मा-प्रतिरोधी सिंथेटिक एरामिड फाइबर (पॉलिएमाइड) है। इसकी आणविक संरचना इसे प्रक्षेप्यों की गतिज ऊर्जा को अवशोषित करने की अनुमति देती है, जो इसे बैलिस्टिक सुरक्षा के लिए आदर्श बनाती है।"
+    },
+    "whyWrong": {
+      "en": "• Nylon (b) is a synthetic polymer used in textiles and ropes. • Terylene (c) is a polyester fiber used in clothing. • Tweed (d) is a rough, woolen fabric used for traditional clothing.",
+      "hi": "• नायलॉन (b) एक सिंथेटिक बहुलक है जिसका उपयोग वस्त्रों और रस्सियों में किया जाता है। • टेरिलीन (c) कपड़ों में उपयोग किया जाने वाला एक पॉलिएस्टर फाइबर है। • ट्वीड (d) पारंपरिक कपड़ों के लिए उपयोग किया जाने वाला एक खुरदरा, ऊनी कपड़ा है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Kevlar (Aramid) vs. Nylon (Polyamide). Both are polymers, but Kevlar's para-phenylenediamine structure provides superior tensile strength. • <b>🎯 Next Exam Twist:</b> Know the monomers of Kevlar: para-phenylenediamine and terephthaloyl chloride.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> केवलर (एरामिड) बनाम नायलॉन (पॉलिएमाइड)। दोनों बहुलक हैं, लेकिन केवलर की पैरा-फेनिलीनडायमाइन संरचना बेहतर तन्य शक्ति प्रदान करती है। • <b>🎯 अगला संभावित सवाल:</b> केवलर के मोनोमर्स के नाम याद रखें: पैरा-फेनिलीनडायमाइन और टेरेफ्थालॉयल क्लोराइड।"
+    },
+    "didYouKnow": {
+      "en": "Kevlar was invented by Stephanie Kwolek at DuPont in 1965. It is about 5 times stronger than steel on an equal weight basis.",
+      "hi": "केवलर का आविष्कार 1965 में ड्यूपॉन्ट में स्टेफ़नी क्वोलेक द्वारा किया गया था। यह समान वजन के आधार पर स्टील से लगभग 5 गुना अधिक मजबूत होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_2_6",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Melamine, used for making floor tiles, is an example of which of the following?",
+      "hi": "निम्नलिखित में से फर्श टाइल्स बनाने के लिए उपयोग किया जाने वाला मेलामाइन एक उदाहरण है -"
+    },
+    "options": {
+      "en": [
+        "Polyethylene",
+        "Thermoplastic",
+        "PVC",
+        "Thermosetting plastic"
+      ],
+      "hi": [
+        "पॉलीथीन",
+        "थर्मोप्लास्टिक",
+        "पी बी सी",
+        "थर्मोसेटिंग प्लास्टिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Thermosetting plastics are polymers that undergo a chemical change during molding and cannot be remelted or reshaped upon heating. Melamine is highly heat-resistant and durable.",
+      "hi": "• <b>अवधारणा:</b> थर्मोसेटिंग प्लास्टिक वे बहुलक हैं जो मोल्डिंग के दौरान रासायनिक परिवर्तन से गुजरते हैं और गर्म करने पर उन्हें दोबारा पिघलाया या आकार नहीं दिया जा सकता है। मेलामाइन अत्यधिक ऊष्मा-प्रतिरोधी और टिकाऊ होता है।"
+    },
+    "whyWrong": {
+      "en": "• Polyethylene (a) and PVC (c) are thermoplastics, which soften when heated. • Thermoplastics (b) can be reshaped repeatedly, unlike thermosetting plastics.",
+      "hi": "• पॉलीथीन (a) और पीवीसी (c) थर्मोप्लास्टिक हैं, जो गर्म करने पर नरम हो जाते हैं। • थर्मोप्लास्टिक (b) को बार-बार आकार दिया जा सकता है, थर्मोसेटिंग प्लास्टिक के विपरीत।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Thermoplastic (reversible, e.g., PE, PVC) vs. Thermosetting (irreversible, e.g., Melamine, Bakelite). • <b>⚠️ Exam Trap:</b> Bakelite is also a thermosetting plastic; often confused with Melamine.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> थर्मोप्लास्टिक (प्रतिवर्ती, जैसे PE, PVC) बनाम थर्मोसेटिंग (अपरिवर्तनीय, जैसे मेलामाइन, बैकेलाइट)। • <b>⚠️ परीक्षा ट्रैप:</b> बैकेलाइट भी एक थर्मोसेटिंग प्लास्टिक है; अक्सर मेलामाइन के साथ भ्रमित किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Melamine is a nitrogen-rich compound. Because of its high nitrogen content, it is sometimes illegally added to food products to falsely inflate protein test results.",
+      "hi": "मेलामाइन नाइट्रोजन से भरपूर यौगिक है। अपनी उच्च नाइट्रोजन सामग्री के कारण, इसे कभी-कभी प्रोटीन परीक्षण परिणामों को गलत तरीके से बढ़ाने के लिए खाद्य उत्पादों में अवैध रूप से मिलाया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_3_1",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following gases is used for forced ripening of fruits?",
+      "hi": "फलों को जबरदस्ती पकाने के लिए निम्नलिखित में से किस गैस का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Ethane",
+        "Ethylene",
+        "Methylene",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ईथेन",
+        "एथिलीन",
+        "मेथिलीन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ethylene (C₂H₄) is a gaseous plant hormone that promotes fruit ripening by triggering the breakdown of starch into sugars and softening cell walls.",
+      "hi": "• <b>अवधारणा:</b> एथिलीन (C₂H₄) एक गैसीय पादप हॉर्मोन है जो स्टार्च को शर्करा में तोड़ने और कोशिका भित्तियों को नरम करने की प्रक्रिया को प्रेरित करके फलों के पकने को बढ़ावा देता है।"
+    },
+    "whyWrong": {
+      "en": "• Ethane (a) is an alkane and not involved in ripening. • Methylene (c) is a reactive intermediate, not a ripening agent.",
+      "hi": "• ईथेन (a) एक एल्केन है और पकने की प्रक्रिया में शामिल नहीं है। • मेथिलीन (c) एक प्रतिक्रियाशील मध्यवर्ती है, न कि पकने वाला एजेंट।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ethylene (gas) vs. Ethephon (liquid solution that releases ethylene). • <b>🎯 Next Exam Twist:</b> Ethylene is the only gaseous hormone in plants.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एथिलीन (गैस) बनाम एथेफोन (तरल घोल जो एथिलीन छोड़ता है)। • <b>🎯 अगला संभावित सवाल:</b> एथिलीन पौधों में एकमात्र गैसीय हॉर्मोन है।"
+    },
+    "didYouKnow": {
+      "en": "Naturally, fruits produce ethylene to signal their own ripening. Commercial ripening uses controlled exposure to ethylene gas to ensure uniform quality.",
+      "hi": "स्वाभाविक रूप से, फल अपने पकने का संकेत देने के लिए एथिलीन का उत्पादन करते हैं। व्यावसायिक रूप से पकने के लिए समान गुणवत्ता सुनिश्चित करने के लिए एथिलीन गैस के नियंत्रित संपर्क का उपयोग किया जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_4_2",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What is the reason for the sourness of lemon?",
+      "hi": "नींबू खट्टा किस कारण से होता है?"
+    },
+    "options": {
+      "en": [
+        "Due to Hydrochloric acid",
+        "Due to Acetic acid",
+        "Due to Tartaric acid",
+        "Due to Citric acid"
+      ],
+      "hi": [
+        "हाइड्रोक्लोरिक अम्ल के कारण",
+        "एसीटिक अम्ल के कारण",
+        "टार्टरिक अम्ल के कारण",
+        "साइट्रिक अम्ल के कारण"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Citric acid is a weak organic acid found naturally in citrus fruits (lemon, orange, lime).",
+      "hi": "• <b>अवधारणा:</b> साइट्रिक अम्ल एक कमजोर कार्बनिक अम्ल है जो प्राकृतिक रूप से खट्टे फलों (नींबू, संतरा, लाइम) में पाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Hydrochloric acid (a) is a strong mineral acid. • Acetic acid (b) is found in vinegar. • Tartaric acid (c) is found in tamarind and grapes.",
+      "hi": "• हाइड्रोक्लोरिक अम्ल (a) एक मजबूत खनिज अम्ल है। • एसीटिक अम्ल (b) सिरके में पाया जाता है। • टार्टरिक अम्ल (c) इमली और अंगूर में पाया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Citric acid (Lemon) vs. Tartaric acid (Tamarind) vs. Malic acid (Apple). • <b>🎯 Next Exam Twist:</b> Citric acid is also used as a food preservative.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> साइट्रिक अम्ल (नींबू) बनाम टार्टरिक अम्ल (इमली) बनाम मैलिक अम्ल (सेब)। • <b>🎯 अगला संभावित सवाल:</b> साइट्रिक अम्ल का उपयोग खाद्य संरक्षक के रूप में भी किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Citric acid was first isolated by Carl Wilhelm Scheele in 1784 from lemon juice.",
+      "hi": "साइट्रिक अम्ल को पहली बार 1784 में कार्ल विल्हेम शील द्वारा नींबू के रस से अलग किया गया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_5_3",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which acid is called HOOCCOOH?",
+      "hi": "HOOCCOOH को कौन-सा अम्ल कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Carbonic acid",
+        "Oxalic acid",
+        "Acetic acid",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कार्बोनिक अम्ल",
+        "ऑक्सेलिक अम्ल",
+        "एसीटिक अम्ल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> HOOCCOOH is the chemical formula for Oxalic acid (C₂H₂O₄), a dicarboxylic acid.",
+      "hi": "• <b>अवधारणा:</b> HOOCCOOH ऑक्सेलिक अम्ल (C₂H₂O₄) का रासायनिक सूत्र है, जो एक डाइकार्बोक्सिलिक अम्ल है।"
+    },
+    "whyWrong": {
+      "en": "• Carbonic acid (a) is H₂CO₃. • Acetic acid (c) is CH₃COOH.",
+      "hi": "• कार्बोनिक अम्ल (a) H₂CO₃ है। • एसीटिक अम्ल (c) CH₃COOH है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Oxalic acid is found in spinach and tomatoes. • <b>🎯 Next Exam Twist:</b> Oxalic acid reacts with calcium to form calcium oxalate, which is the main component of kidney stones.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑक्सेलिक अम्ल पालक और टमाटर में पाया जाता है। • <b>🎯 अगला संभावित सवाल:</b> ऑक्सेलिक अम्ल कैल्शियम के साथ प्रतिक्रिया करके कैल्शियम ऑक्सालेट बनाता है, जो गुर्दे की पथरी का मुख्य घटक है।"
+    },
+    "didYouKnow": {
+      "en": "Oxalic acid was first extracted from wood sorrel (Oxalis) by Herman Boerhaave.",
+      "hi": "ऑक्सेलिक अम्ल को पहली बार हरमन बोएरहावे द्वारा वुड सोरेल (ऑक्सालिस) से निकाला गया था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_6_4",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The smell of acetic acid is similar to which of the following?",
+      "hi": "एसीटिक अम्ल की गंध किसके समान होती है?"
+    },
+    "options": {
+      "en": [
+        "Vinegar",
+        "Tomato",
+        "Kerosene",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सिरका",
+        "टमाटर",
+        "मिट्टी का तेल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vinegar is essentially a dilute solution of acetic acid (typically 5-8% in water).",
+      "hi": "• <b>अवधारणा:</b> सिरका अनिवार्य रूप से एसीटिक अम्ल का एक तनु घोल है (आमतौर पर पानी में 5-8%)।"
+    },
+    "whyWrong": {
+      "en": "• Tomato (b) contains citric and malic acids. • Kerosene (c) is a mixture of hydrocarbons with a distinct petroleum odor.",
+      "hi": "• टमाटर (b) में साइट्रिक और मैलिक अम्ल होते हैं। • मिट्टी का तेल (c) हाइड्रोकार्बन का मिश्रण है जिसमें एक विशिष्ट पेट्रोलियम गंध होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Acetic acid (Ethanoic acid) is the main component of vinegar. It is a weak acid.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एसीटिक अम्ल (एथेनोइक अम्ल) सिरके का मुख्य घटक है। यह एक कमजोर अम्ल है।"
+    },
+    "didYouKnow": {
+      "en": "Glacial acetic acid is the name for pure, water-free acetic acid, which freezes at 16.6°C into ice-like crystals.",
+      "hi": "ग्लेशियल एसीटिक अम्ल शुद्ध, पानी रहित एसीटिक अम्ल का नाम है, जो 16.6°C पर बर्फ जैसे क्रिस्टल में जम जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_7_5",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the chemical name of vinegar?",
+      "hi": "सिरके का रासायनिक नाम है -"
+    },
+    "options": {
+      "en": [
+        "Methanol",
+        "Ethanol",
+        "Acetic acid",
+        "Ethyl acetate",
+        "More than one of the above"
+      ],
+      "hi": [
+        "मेथेनॉल",
+        "एथेनॉल",
+        "एसीटिक अम्ल",
+        "एथिल एसीटेट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vinegar is a solution of acetic acid (CH₃COOH) in water.",
+      "hi": "• <b>अवधारणा:</b> सिरका पानी में एसीटिक अम्ल (CH₃COOH) का एक घोल है।"
+    },
+    "whyWrong": {
+      "en": "• Methanol (a) is wood alcohol. • Ethanol (b) is grain alcohol. • Ethyl acetate (d) is an ester used as a solvent.",
+      "hi": "• मेथेनॉल (a) वुड अल्कोहल है। • एथेनॉल (b) ग्रेन अल्कोहल है। • एथिल एसीटेट (d) एक एस्टर है जिसका उपयोग विलायक के रूप में किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ethanol is the alcohol found in beverages; Acetic acid is the acid found in vinegar.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एथेनॉल पेय पदार्थों में पाया जाने वाला अल्कोहल है; एसीटिक अम्ल सिरके में पाया जाने वाला अम्ल है।"
+    },
+    "didYouKnow": {
+      "en": "Vinegar is produced by the fermentation of ethanol by acetic acid bacteria (Acetobacter).",
+      "hi": "सिरका एसीटिक अम्ल बैक्टीरिया (एसिटोबैक्टर) द्वारा एथेनॉल के किण्वन से उत्पन्न होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p52_8_6",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "Which of the following acids is present in vinegar?",
+      "hi": "निम्नलिखित में कौन-सा अम्ल सिरके में उपस्थित है?"
+    },
+    "options": {
+      "en": [
+        "Hydrochloric acid",
+        "Citric acid",
+        "Oxalic acid",
+        "Acetic acid"
+      ],
+      "hi": [
+        "हाइड्रोक्लोरिक अम्ल",
+        "साइट्रिक अम्ल",
+        "ऑक्जेलिक अम्ल",
+        "एसीटिक अम्ल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Acetic acid (CH₃COOH) is the primary organic acid in vinegar.",
+      "hi": "• <b>अवधारणा:</b> एसीटिक अम्ल (CH₃COOH) सिरके में प्राथमिक कार्बनिक अम्ल है।"
+    },
+    "whyWrong": {
+      "en": "• Hydrochloric acid (a) is a strong mineral acid. • Citric acid (b) is in citrus fruits. • Oxalic acid (c) is in spinach.",
+      "hi": "• हाइड्रोक्लोरिक अम्ल (a) एक मजबूत खनिज अम्ल है। • साइट्रिक अम्ल (b) खट्टे फलों में होता है। • ऑक्जेलिक अम्ल (c) पालक में होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vinegar = Acetic Acid. Always remember this basic chemistry fact.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सिरका = एसीटिक अम्ल। इस बुनियादी रसायन विज्ञान तथ्य को हमेशा याद रखें।"
+    },
+    "didYouKnow": {
+      "en": "The term 'vinegar' comes from the French 'vin aigre', meaning 'sour wine'.",
+      "hi": "शब्द 'सिरका' फ्रेंच 'vin aigre' से आया है, जिसका अर्थ है 'खट्टी शराब'।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_1_1",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which explosive was used in the bombs dropped on Nagasaki (Japan) in the year 1945?",
+      "hi": "वर्ष 1945 में नागासाकी (जापान) में गिराए गए बमों में कौन-सा विस्फोटक प्रयुक्त किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Sodium",
+        "Potassium",
+        "Plutonium",
+        "Uranium"
+      ],
+      "hi": [
+        "सोडियम",
+        "पोटैशियम",
+        "प्‍लूटोनियम",
+        "यूरेनियम"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The bomb dropped on Nagasaki on August 9, 1945, codenamed 'Fat Man', utilized a plutonium-239 core as its fissile material. • Plutonium is a synthetic radioactive element (atomic number 94) used in nuclear weaponry.",
+      "hi": "• <b>अवधारणा:</b> 9 अगस्त, 1945 को नागासाकी पर गिराए गए 'फैट मैन' बम में विखंडनीय पदार्थ के रूप में प्लूटोनियम-239 का उपयोग किया गया था। • प्लूटोनियम एक कृत्रिम रेडियोधर्मी तत्व (परमाणु क्रमांक 94) है जिसका उपयोग परमाणु हथियारों में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Sodium and Potassium are highly reactive alkali metals, not fissionable materials. • Uranium-235 was the fissile material used in the 'Little Boy' bomb dropped on Hiroshima on August 6, 1945.",
+      "hi": "• सोडियम और पोटैशियम अत्यधिक अभिक्रियाशील क्षार धातुएं हैं, विखंडनीय पदार्थ नहीं। • यूरेनियम-235 का उपयोग 6 अगस्त, 1945 को हिरोशिमा पर गिराए गए 'लिटिल बॉय' बम में किया गया था।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hiroshima = Uranium (Little Boy) vs Nagasaki = Plutonium (Fat Man). • <b>🎯 Next Exam Twist:</b> Know the difference between fission (atomic bomb) and fusion (hydrogen bomb) reactions.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हिरोशिमा = यूरेनियम (लिटिल बॉय) बनाम नागासाकी = प्लूटोनियम (फैट मैन)। • <b>🎯 अगला संभावित सवाल:</b> विखंडन (परमाणु बम) और संलयन (हाइड्रोजन बम) अभिक्रियाओं के बीच का अंतर जानें।"
+    },
+    "didYouKnow": {
+      "en": "The 'Fat Man' design was an implosion-type weapon, whereas 'Little Boy' was a gun-type weapon. Both events remain the only instances of nuclear weapons used in warfare.",
+      "hi": "'फैट मैन' डिज़ाइन एक इम्प्लोजन-प्रकार का हथियार था, जबकि 'लिटिल बॉय' गन-प्रकार का हथियार था। ये दोनों घटनाएं युद्ध में परमाणु हथियारों के उपयोग का एकमात्र उदाहरण हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_2_2",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Due to which chemical does a bright red color appear when a firecracker explodes?",
+      "hi": "निम्न में से किस रसायन के कारण, पटाखा फूटने से चमकदार लाल रंग दिखाई देता है?"
+    },
+    "options": {
+      "en": [
+        "Strontium",
+        "Sodium",
+        "Sulfur",
+        "Magnesium",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "स्ट्रांशियम",
+        "सोडियम",
+        "सल्फर",
+        "मैग्‍नीशियम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Flame test principle; metal salts emit specific wavelengths of light when heated. • Strontium salts (like Strontium Nitrate, Carbonate, or Sulfate) produce a characteristic deep red color in fireworks.",
+      "hi": "• <b>अवधारणा:</b> ज्वाला परीक्षण सिद्धांत; धातु लवण गर्म होने पर प्रकाश की विशिष्ट तरंग दैर्ध्य उत्सर्जित करते हैं। • स्ट्रांशियम लवण (जैसे स्ट्रांशियम नाइट्रेट, कार्बोनेट या सल्फेट) आतिशबाजी में चमकदार लाल रंग उत्पन्न करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Sodium produces a bright yellow flame. • Magnesium produces a brilliant white light. • Sulfur is primarily used as a fuel in fireworks, not for color.",
+      "hi": "• सोडियम चमकदार पीली ज्वाला उत्पन्न करता है। • मैग्नीशियम चमकदार सफेद रोशनी उत्पन्न करता है। • सल्फर का उपयोग मुख्य रूप से आतिशबाजी में ईंधन के रूप में किया जाता है, रंग के लिए नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Strontium = Red vs Barium = Green vs Copper = Blue/Green. • <b>🎯 Next Exam Twist:</b> Identify the chemical responsible for the 'Green' color in fireworks (Barium).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्ट्रांशियम = लाल बनाम बेरियम = हरा बनाम कॉपर = नीला/हरा। • <b>🎯 अगला संभावित सवाल:</b> आतिशबाजी में 'हरे' रंग के लिए जिम्मेदार रसायन (बेरियम) की पहचान करें।"
+    },
+    "didYouKnow": {
+      "en": "The colors in fireworks are a practical application of atomic emission spectroscopy, where electrons jump between energy levels and release energy as photons.",
+      "hi": "आतिशबाजी में रंग परमाणु उत्सर्जन स्पेक्ट्रोस्कोपी का एक व्यावहारिक अनुप्रयोग है, जहाँ इलेक्ट्रॉन ऊर्जा स्तरों के बीच कूदते हैं और फोटॉन के रूप में ऊर्जा छोड़ते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_3_3",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Explosive Nitroglycerin is a/an-",
+      "hi": "विस्फोटक नाइट्रोग्लिसरीन है, एक-"
+    },
+    "options": {
+      "en": [
+        "Salt",
+        "Nitro hydrocarbon",
+        "Complex hydrocarbon",
+        "Ester"
+      ],
+      "hi": [
+        "नमक",
+        "नाइट्रो हाइड्रोकार्बन",
+        "सम्मिश्र हाइड्रोकार्बन",
+        "एस्टर"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nitroglycerin (C3H5N3O9) is chemically known as glyceryl trinitrate. • It is an organic nitrate ester formed by the nitration of glycerol with nitric acid.",
+      "hi": "• <b>अवधारणा:</b> नाइट्रोग्लिसरीन (C3H5N3O9) को रासायनिक रूप से ग्लिसरील ट्राइनाइट्रेट के रूप में जाना जाता है। • यह नाइट्रिक एसिड के साथ ग्लिसरॉल के नाइट्रीकरण द्वारा निर्मित एक कार्बनिक नाइट्रेट एस्टर है।"
+    },
+    "whyWrong": {
+      "en": "• It is not a salt (ionic compound). • It is not a hydrocarbon (contains oxygen and nitrogen in its structure). • It is specifically classified as a nitrate ester.",
+      "hi": "• यह नमक (आयनिक यौगिक) नहीं है। • यह हाइड्रोकार्बन नहीं है (इसकी संरचना में ऑक्सीजन और नाइट्रोजन शामिल हैं)। • इसे विशेष रूप से नाइट्रेट एस्टर के रूप में वर्गीकृत किया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nitroglycerin is an ester, not a nitro-hydrocarbon (like TNT). • <b>⚠️ Exam Trap:</b> Many confuse it with TNT (Trinitrotoluene), which is a nitro-hydrocarbon.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाइट्रोग्लिसरीन एक एस्टर है, न कि नाइट्रो-हाइड्रोकार्बन (जैसे TNT)। • <b>⚠️ परीक्षा ट्रैप:</b> कई लोग इसे TNT (ट्राइनाइट्रोटोल्यूइन) के साथ भ्रमित करते हैं, जो एक नाइट्रो-हाइड्रोकार्बन है।"
+    },
+    "didYouKnow": {
+      "en": "Alfred Nobel stabilized nitroglycerin by mixing it with an absorbent material (kieselguhr) to create dynamite, making it safer to handle.",
+      "hi": "अल्फ्रेड नोबेल ने नाइट्रोग्लिसरीन को एक शोषक सामग्री (कीसेलगुहर) के साथ मिलाकर डायनामाइट बनाया, जिससे इसे संभालना सुरक्षित हो गया।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_4_4",
+    "subject": "Science",
+    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The device that converts chemical energy of fuel directly into electrical energy is-",
+      "hi": "वह उपकरण जो ईंधन की रासायनिक ऊर्जा को सीधे विद्युत ऊर्जा में बदलता है, है-"
+    },
+    "options": {
+      "en": [
+        "Concentration cell",
+        "Galvanic cell",
+        "Fuel cell",
+        "Both (b) and (c)"
+      ],
+      "hi": [
+        "सांद्रता सेल",
+        "गैल्वेनिक सेल",
+        "ईंधन सेल",
+        "(b) और (c) दोनों"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A fuel cell is an electrochemical device that converts chemical energy from a fuel (like Hydrogen) and an oxidant (Oxygen) directly into electricity. • Unlike batteries, they do not store energy; they require a continuous supply of fuel.",
+      "hi": "• <b>अवधारणा:</b> ईंधन सेल एक विद्युत रासायनिक उपकरण है जो ईंधन (जैसे हाइड्रोजन) और ऑक्सीडेंट (ऑक्सीजन) से रासायनिक ऊर्जा को सीधे बिजली में परिवर्तित करता है। • बैटरी के विपरीत, वे ऊर्जा का भंडारण नहीं करते हैं; उन्हें ईंधन की निरंतर आपूर्ति की आवश्यकता होती है।"
+    },
+    "whyWrong": {
+      "en": "• A Galvanic cell (or Voltaic cell) converts chemical energy into electrical energy, but it is typically a closed system (like a battery) that runs out of reactants. • A concentration cell is a specific type of galvanic cell where electrodes are the same but concentrations differ.",
+      "hi": "• गैल्वेनिक सेल रासायनिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है, लेकिन यह आमतौर पर एक बंद प्रणाली (जैसे बैटरी) है जो अभिकारकों के समाप्त होने पर काम करना बंद कर देती है। • सांद्रता सेल गैल्वेनिक सेल का एक विशिष्ट प्रकार है जहाँ इलेक्ट्रोड समान होते हैं लेकिन सांद्रता भिन्न होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fuel cell = Continuous supply required vs Battery = Stored energy. • <b>🎯 Next Exam Twist:</b> What is the byproduct of a Hydrogen-Oxygen fuel cell? (Water).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ईंधन सेल = निरंतर आपूर्ति आवश्यक बनाम बैटरी = संग्रहीत ऊर्जा। • <b>🎯 अगला संभावित सवाल:</b> हाइड्रोजन-ऑक्सीजन ईंधन सेल का उपोत्पाद क्या है? (जल)।"
+    },
+    "didYouKnow": {
+      "en": "Fuel cells are used in space missions (like Apollo) because they are lightweight and produce pure water as a byproduct, which is useful for the crew.",
+      "hi": "ईंधन सेल का उपयोग अंतरिक्ष मिशनों (जैसे अपोलो) में किया जाता है क्योंकि वे हल्के होते हैं और उपोत्पाद के रूप में शुद्ध जल का उत्पादन करते हैं, जो चालक दल के लिए उपयोगी होता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_5_5",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the main component of Liquefied Petroleum Gas (LPG)?",
+      "hi": "निम्नलिखित में से कौन-सा तरलीकृत पेट्रोलियम गैस का प्रमुख घटक है?"
+    },
+    "options": {
+      "en": [
+        "Methane",
+        "Ethane",
+        "Propane",
+        "Butane",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मीथेन",
+        "ईथेन",
+        "प्रोपेन",
+        "ब्यूटेन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> LPG is a mixture of hydrocarbon gases. • <b>Fact:</b> LPG primarily consists of a mixture of Propane (C3H8) and Butane (C4H10). Since both are major components, the correct answer is 'More than one of the above'.",
+      "hi": "• <b>अवधारणा:</b> एलपीजी हाइड्रोकार्बन गैसों का मिश्रण है। • <b>तथ्य:</b> एलपीजी मुख्य रूप से प्रोपेन (C3H8) और ब्यूटेन (C4H10) का मिश्रण है। चूंकि दोनों प्रमुख घटक हैं, इसलिए सही उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "• Methane is the primary component of Natural Gas (CNG), not LPG. • Ethane is present in small quantities but is not a primary component.",
+      "hi": "• मीथेन प्राकृतिक गैस (CNG) का प्राथमिक घटक है, एलपीजी का नहीं। • ईथेन कम मात्रा में मौजूद होता है लेकिन प्राथमिक घटक नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> LPG (Propane + Butane) vs CNG (Methane). • <b>⚠️ Exam Trap:</b> Always check for 'More than one' options in BPSC when multiple components are valid.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एलपीजी (प्रोपेन + ब्यूटेन) बनाम सीएनजी (मीथेन)। • <b>⚠️ परीक्षा ट्रैप:</b> बीपीएससी में हमेशा 'उपर्युक्त में से एक से अधिक' विकल्पों की जांच करें जब कई घटक मान्य हों।"
+    },
+    "didYouKnow": {
+      "en": "LPG is naturally odorless. Ethyl Mercaptan (Ethanethiol) is added to it to provide a distinct smell so that leaks can be detected.",
+      "hi": "एलपीजी प्राकृतिक रूप से गंधहीन होती है। इसमें एथिल मरकैप्टन (एथेनथियोल) मिलाया जाता है ताकि एक विशिष्ट गंध प्रदान की जा सके जिससे रिसाव का पता लगाया जा सके।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_6_6",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "LPG used as domestic fuel mainly contains-",
+      "hi": "घरेलू ईंधन के रूप में प्रयुक्त एलपीजी में मुख्यत: होती है-"
+    },
+    "options": {
+      "en": [
+        "Methane",
+        "Propane",
+        "Ethylene",
+        "Butane",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मीथेन",
+        "प्रोपेन",
+        "एथिलीन",
+        "ब्यूटेन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Domestic LPG is a mixture of propane and butane. • Since both are major components, 'More than one of the above' is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> घरेलू एलपीजी प्रोपेन और ब्यूटेन का मिश्रण है। • चूंकि दोनों प्रमुख घटक हैं, इसलिए 'उपर्युक्त में से एक से अधिक' सही विकल्प है।"
+    },
+    "whyWrong": {
+      "en": "• Methane is the main component of CNG. • Ethylene is an unsaturated hydrocarbon used in plastics, not a primary fuel component.",
+      "hi": "• मीथेन सीएनजी का मुख्य घटक है। • एथिलीन एक असंतृप्त हाइड्रोकार्बन है जिसका उपयोग प्लास्टिक में किया जाता है, न कि प्राथमिक ईंधन घटक के रूप में।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> LPG = Propane + Butane. Always look for the 'More than one' option in BPSC exams for this question.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एलपीजी = प्रोपेन + ब्यूटेन। इस प्रश्न के लिए बीपीएससी परीक्षाओं में हमेशा 'उपर्युक्त में से एक से अधिक' विकल्प देखें।"
+    },
+    "didYouKnow": {
+      "en": "The ratio of propane to butane in LPG varies depending on the season and the region to ensure proper vaporization pressure.",
+      "hi": "एलपीजी में प्रोपेन और ब्यूटेन का अनुपात मौसम और क्षेत्र के आधार पर भिन्न होता है ताकि उचित वाष्पीकरण दबाव सुनिश्चित किया जा सके।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_7_7",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Incomplete combustion of petrol and diesel produces-",
+      "hi": "पेट्रोल तथा डीजल के अधूरे जलने से उत्पन्‍न होती है-"
+    },
+    "options": {
+      "en": [
+        "Nitric oxide",
+        "Nitrogen dioxide",
+        "Carbon dioxide",
+        "Carbon monoxide",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नाइट्रिक ऑक्साइड",
+        "नाइट्रोजन डाइऑक्साइड",
+        "कार्बन डाइऑक्साइड",
+        "कार्बन मोनोऑक्साइड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Incomplete combustion occurs when there is insufficient oxygen. • Carbon monoxide (CO) is a toxic gas produced during the incomplete combustion of fossil fuels like petrol and diesel.",
+      "hi": "• <b>अवधारणा:</b> अधूरा दहन तब होता है जब ऑक्सीजन अपर्याप्त होती है। • कार्बन मोनोऑक्साइड (CO) एक जहरीली गैस है जो पेट्रोल और डीजल जैसे जीवाश्म ईंधन के अधूरे दहन के दौरान उत्पन्न होती है।"
+    },
+    "whyWrong": {
+      "en": "• Carbon dioxide (CO2) is the product of complete combustion. • Nitric oxide and Nitrogen dioxide are primarily produced due to high-temperature reactions with atmospheric nitrogen.",
+      "hi": "• कार्बन डाइऑक्साइड (CO2) पूर्ण दहन का उत्पाद है। • नाइट्रिक ऑक्साइड और नाइट्रोजन डाइऑक्साइड मुख्य रूप से वायुमंडलीय नाइट्रोजन के साथ उच्च तापमान वाली प्रतिक्रियाओं के कारण उत्पन्न होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Complete combustion = CO2 vs Incomplete combustion = CO. • <b>🎯 Next Exam Twist:</b> Why is CO dangerous? (It binds to hemoglobin more strongly than oxygen).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पूर्ण दहन = CO2 बनाम अधूरा दहन = CO। • <b>🎯 अगला संभावित सवाल:</b> CO खतरनाक क्यों है? (यह ऑक्सीजन की तुलना में हीमोग्लोबिन से अधिक मजबूती से जुड़ता है)।"
+    },
+    "didYouKnow": {
+      "en": "Carbon monoxide is known as a 'silent killer' because it is colorless, odorless, and tasteless, making it impossible to detect without sensors.",
+      "hi": "कार्बन मोनोऑक्साइड को 'साइलेंट किलर' के रूप में जाना जाता है क्योंकि यह रंगहीन, गंधहीन और स्वादहीन है, जिससे सेंसर के बिना इसका पता लगाना असंभव है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p53_8_8",
+    "subject": "Science",
+    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which compound is used to increase the octane rating?",
+      "hi": "ऑक्टेन रेटिंग बढ़ाने के लिए किस यौगिक का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Trimethyl hexane",
+        "Tetramethyl oxide",
+        "Tetraethyl lead",
+        "Triethyl toluene"
+      ],
+      "hi": [
+        "ट्राइमेथिल हेक्सेन",
+        "टेट्रामिथाइल ऑक्साइड",
+        "टेट्राएथिल लेड",
+        "ट्राइएथिल टोल्यूनि"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Octane rating measures a fuel's resistance to 'knocking' or premature detonation in an engine. • Tetraethyl lead (TEL) was historically used as an anti-knock agent to increase the octane rating of gasoline.",
+      "hi": "• <b>अवधारणा:</b> ऑक्टेन रेटिंग इंजन में 'नॉकिंग' या समय से पहले विस्फोट के प्रति ईंधन के प्रतिरोध को मापती है। • टेट्राएथिल लेड (TEL) का उपयोग ऐतिहासिक रूप से गैसोलीन की ऑक्टेन रेटिंग बढ़ाने के लिए एंटी-नॉकिंग एजेंट के रूप में किया जाता था।"
+    },
+    "whyWrong": {
+      "en": "• Trimethyl hexane, Tetramethyl oxide, and Triethyl toluene are not standard anti-knock additives used in fuel chemistry.",
+      "hi": "• ट्राइमेथिल हेक्सेन, टेट्रामिथाइल ऑक्साइड और ट्राइएथिल टोल्यूनि ईंधन रसायन विज्ञान में उपयोग किए जाने वाले मानक एंटी-नॉकिंग योजक नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> TEL is an anti-knock agent. Note: It is now largely phased out due to lead toxicity. • <b>⚠️ Exam Trap:</b> Don't confuse octane rating with cetane rating (used for diesel).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> TEL एक एंटी-नॉकिंग एजेंट है। ध्यान दें: सीसा विषाक्तता के कारण अब इसे काफी हद तक बंद कर दिया गया है। • <b>⚠️ परीक्षा ट्रैप:</b> ऑक्टेन रेटिंग को सीटेन रेटिंग (डीजल के लिए प्रयुक्त) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Modern fuels use safer alternatives like ethanol or MTBE (Methyl Tertiary-Butyl Ether) to increase octane rating instead of toxic lead compounds.",
+      "hi": "आधुनिक ईंधन जहरीले सीसा यौगिकों के बजाय ऑक्टेन रेटिंग बढ़ाने के लिए इथेनॉल या MTBE (मिथाइल टर्शियरी-ब्यूटाइल ईथर) जैसे सुरक्षित विकल्पों का उपयोग करते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p54_1_6",
+    "subject": "Science",
+    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Petrol quality is expressed by -",
+      "hi": "पेट्रोल की गुणवत्ता को व्यक्त किया जाता है -"
+    },
+    "options": {
+      "en": [
+        "Cetane number",
+        "Octane number",
+        "Butane number",
+        "Reynolds number",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सीटेन संख्या द्वारा",
+        "ऑक्टेन संख्या द्वारा",
+        "ब्यूटेन संख्या द्वारा",
+        "रेनॉल्ड्‌स संख्या द्वारा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Octane number is a measure of the anti-knock quality of petrol. Higher octane rating means the fuel is more resistant to premature ignition (knocking) during compression. Petrol with a higher octane rating burns more smoothly in high-compression engines.",
+      "hi": "• <b>अवधारणा:</b> ऑक्टेन संख्या पेट्रोल की एंटी-नॉक गुणवत्ता का माप है। उच्च ऑक्टेन रेटिंग का अर्थ है कि ईंधन संपीड़न के दौरान समय से पहले प्रज्वलन (नॉकिंग) के प्रति अधिक प्रतिरोधी है। उच्च ऑक्टेन रेटिंग वाला पेट्रोल उच्च-संपीड़न वाले इंजनों में अधिक सुचारू रूप से जलता है।"
+    },
+    "whyWrong": {
+      "en": "• Cetane number (a) measures the ignition quality of diesel fuel, not petrol. Butane number (c) is not a standard measure for fuel quality. Reynolds number (d) is a dimensionless quantity in fluid mechanics used to predict flow patterns.",
+      "hi": "• सीटेन संख्या (a) डीजल ईंधन की इग्निशन गुणवत्ता को मापती है, पेट्रोल को नहीं। ब्यूटेन संख्या (c) ईंधन गुणवत्ता के लिए मानक माप नहीं है। रेनॉल्ड्स संख्या (d) द्रव यांत्रिकी में प्रवाह पैटर्न की भविष्यवाणी करने के लिए उपयोग की जाने वाली एक आयामहीन राशि है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Octane number = Petrol (Anti-knocking); Cetane number = Diesel (Ignition quality). • <b>🎯 Next Exam Twist:</b> What is the standard reference fuel for Octane rating? (Answer: Iso-octane = 100, n-Heptane = 0).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑक्टेन संख्या = पेट्रोल (एंटी-नॉकिंग); सीटेन संख्या = डीजल (इग्निशन गुणवत्ता)। • <b>🎯 अगला संभावित सवाल:</b> ऑक्टेन रेटिंग के लिए मानक संदर्भ ईंधन क्या है? (उत्तर: आइसो-ऑक्टेन = 100, n-हेप्टेन = 0)।"
+    },
+    "didYouKnow": {
+      "en": "Tetraethyl lead (TEL) was historically used as an octane booster but was phased out due to lead toxicity and environmental concerns.",
+      "hi": "टेट्राएथिल लेड (TEL) का उपयोग ऐतिहासिक रूप से ऑक्टेन बूस्टर के रूप में किया जाता था, लेकिन लेड की विषाक्तता और पर्यावरणीय चिंताओं के कारण इसे चरणबद्ध तरीके से बंद कर दिया गया।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p54_2_7",
+    "subject": "Science",
+    "topic": "Chemistry (Chemical Kinetics & Catalysis)",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Pre",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following has an octane number of zero?",
+      "hi": "निम्नलिखित में से किसकी ऑक्टेन संख्या शून्य है?"
+    },
+    "options": {
+      "en": [
+        "Iso-octane",
+        "Neo-octane",
+        "n-octane",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आइसो-ऑक्टेन",
+        "निओ-ऑक्टेन",
+        "n-ऑक्टेन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The octane rating scale uses n-Heptane as the zero point (0) and Iso-octane (2,2,4-trimethylpentane) as the 100 point. Since n-Heptane is not listed as an option, the correct answer is 'None of the above'.",
+      "hi": "• <b>अवधारणा:</b> ऑक्टेन रेटिंग स्केल n-हेप्टेन को शून्य बिंदु (0) और आइसो-ऑक्टेन (2,2,4-ट्राइमिथाइलपेंटेन) को 100 बिंदु के रूप में उपयोग करता है। चूंकि n-हेप्टेन विकल्प के रूप में सूचीबद्ध नहीं है, इसलिए सही उत्तर 'उपर्युक्त में से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "• Iso-octane (a) has an octane rating of 100. n-octane (c) is a straight-chain alkane with an octane rating significantly different from zero (it is actually around -20).",
+      "hi": "• आइसो-ऑक्टेन (a) की ऑक्टेन रेटिंग 100 है। n-ऑक्टेन (c) एक सीधी-श्रृंखला वाला एल्केन है जिसकी ऑक्टेन रेटिंग शून्य से काफी अलग है (यह वास्तव में -20 के आसपास है)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Students often confuse n-octane with n-heptane. n-Heptane is the standard for 0, not n-octane. • <b>🎯 Next Exam Twist:</b> What is the octane number of Iso-octane? (Answer: 100).",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> छात्र अक्सर n-ऑक्टेन को n-हेप्टेन के साथ भ्रमित करते हैं। n-हेप्टेन 0 के लिए मानक है, n-ऑक्टेन नहीं। • <b>🎯 अगला संभावित सवाल:</b> आइसो-ऑक्टेन की ऑक्टेन संख्या क्या है? (उत्तर: 100)।"
+    },
+    "didYouKnow": {
+      "en": "The octane rating system was developed by Russell Marker in 1926 while working at the Ethyl Gasoline Corporation.",
+      "hi": "ऑक्टेन रेटिंग प्रणाली 1926 में रसेल मार्कर द्वारा एथिल गैसोलीन कॉर्पोरेशन में काम करते समय विकसित की गई थी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p54_3_8",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The main component of CNG is -",
+      "hi": "CNG का मुख्य घटक है -"
+    },
+    "options": {
+      "en": [
+        "CO2",
+        "N2",
+        "H2",
+        "CH4",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "CO2",
+        "N2",
+        "H2",
+        "CH4",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Compressed Natural Gas (CNG) is primarily composed of Methane (CH4), typically making up 80-90% of its volume. It is considered a cleaner fuel compared to petrol and diesel as it produces fewer pollutants.",
+      "hi": "• <b>अवधारणा:</b> संपीड़ित प्राकृतिक गैस (CNG) मुख्य रूप से मीथेन (CH4) से बनी होती है, जो आमतौर पर इसके आयतन का 80-90% हिस्सा होती है। इसे पेट्रोल और डीजल की तुलना में एक स्वच्छ ईंधन माना जाता है क्योंकि यह कम प्रदूषक उत्पन्न करती है।"
+    },
+    "whyWrong": {
+      "en": "• CO2 (a) is a greenhouse gas but not a fuel component. N2 (b) is an inert gas making up most of the atmosphere. H2 (c) is a clean fuel but not the primary component of CNG.",
+      "hi": "• CO2 (a) एक ग्रीनहाउस गैस है लेकिन ईंधन घटक नहीं है। N2 (b) एक अक्रिय गैस है जो वायुमंडल का अधिकांश हिस्सा बनाती है। H2 (c) एक स्वच्छ ईंधन है लेकिन CNG का प्राथमिक घटक नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> CNG = Methane (CH4); LPG = Propane and Butane. • <b>🎯 Next Exam Twist:</b> Which gas is the major contributor to global warming among these? (Answer: CO2, though Methane is more potent per molecule).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> CNG = मीथेन (CH4); LPG = प्रोपेन और ब्यूटेन। • <b>🎯 अगला संभावित सवाल:</b> इनमें से ग्लोबल वार्मिंग में सबसे बड़ा योगदानकर्ता कौन सी गैस है? (उत्तर: CO2, हालांकि मीथेन प्रति अणु अधिक शक्तिशाली है)।"
+    },
+    "didYouKnow": {
+      "en": "CNG is stored at high pressure (200-250 bar) in cylindrical or spherical containers.",
+      "hi": "CNG को बेलनाकार या गोलाकार कंटेनरों में उच्च दबाव (200-250 बार) पर संग्रहीत किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p54_4_9",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which oil is generally used in automatic cars?",
+      "hi": "स्वचालित कारों में सामान्यतया कौन-सा तेल लगता है?"
+    },
+    "options": {
+      "en": [
+        "Kerosene oil",
+        "Vegetable oil",
+        "Alcohol",
+        "Petrol",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मिट्टी का तेल",
+        "वनस्पति तेल",
+        "एल्कोहॉल",
+        "पेट्रोल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Gasoline (Petrol) is the primary fuel used in most internal combustion engines for passenger cars. It is a liquid mixture derived from petroleum through fractional distillation.",
+      "hi": "• <b>अवधारणा:</b> गैसोलीन (पेट्रोल) यात्री कारों के लिए अधिकांश आंतरिक दहन इंजनों में उपयोग किया जाने वाला प्राथमिक ईंधन है। यह प्रभाजी आसवन के माध्यम से पेट्रोलियम से प्राप्त एक तरल मिश्रण है।"
+    },
+    "whyWrong": {
+      "en": "• Kerosene (a) is used in jet engines and heaters, not standard car engines. Vegetable oil (b) can be used as biodiesel but is not the standard fuel for cars. Alcohol (c) (like Ethanol) is used as a fuel additive or in flex-fuel engines, but petrol remains the standard.",
+      "hi": "• मिट्टी का तेल (a) का उपयोग जेट इंजन और हीटर में किया जाता है, मानक कार इंजन में नहीं। वनस्पति तेल (b) का उपयोग बायोडीजल के रूप में किया जा सकता है लेकिन यह कारों के लिए मानक ईंधन नहीं है। एल्कोहॉल (c) (जैसे इथेनॉल) का उपयोग ईंधन योज्य या फ्लेक्स-फ्यूल इंजन में किया जाता है, लेकिन पेट्रोल मानक बना हुआ है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Petrol is for spark-ignition engines; Diesel is for compression-ignition engines. • <b>🎯 Next Exam Twist:</b> What is the process of separating components of petroleum? (Answer: Fractional Distillation).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पेट्रोल स्पार्क-इग्निशन इंजन के लिए है; डीजल कंप्रेशन-इग्निशन इंजन के लिए है। • <b>🎯 अगला संभावित सवाल:</b> पेट्रोलियम के घटकों को अलग करने की प्रक्रिया क्या है? (उत्तर: प्रभाजी आसवन)।"
+    },
+    "didYouKnow": {
+      "en": "Petrol is also known as gasoline in North America.",
+      "hi": "पेट्रोल को उत्तरी अमेरिका में गैसोलीन के रूप में जाना जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p54_5_10",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Select the incorrect statement from the following.",
+      "hi": "निम्नलिखित में से गलत कथन का चयन करें।"
+    },
+    "options": {
+      "en": [
+        "Cotton is suitable for summer clothing because it absorbs moisture.",
+        "Polycarbonate is used to make CDs.",
+        "Acrylic is also called artificial silk because it is made from cotton but shines like silk.",
+        "Teflon is used for coating non-stick cookware.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कपास गर्मियों में कपड़े के रूप में उपयोग के लिए उपयुक्त है, क्योंकि यह नमी को अवशोषित करता है।",
+        "CD बनाने के लिए पॉलीकार्बोनेट का उपयोग किया जाता है।",
+        "ऐक्रेलिक को कृत्रिम रेशम भी कहा जाता है, क्योंकि यह कपास से तैयार होता है, लेकिन रेशम की तरह चमकता है।",
+        "टेफ्लॉन का उपयोग नॉन-स्टिक रसोई के सामान की कोटिंग के लिए किया जाता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Acrylic is known as 'artificial wool', not 'artificial silk'. Rayon is the synthetic fiber commonly referred to as 'artificial silk' because it is regenerated cellulose.",
+      "hi": "• <b>अवधारणा:</b> ऐक्रेलिक को 'कृत्रिम ऊन' कहा जाता है, 'कृत्रिम रेशम' नहीं। रेयॉन वह सिंथेटिक फाइबर है जिसे आमतौर पर 'कृत्रिम रेशम' कहा जाता है क्योंकि यह पुनर्जीवित सेलुलोज है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Cotton is indeed good for summer due to its high moisture-absorbing capacity. (b) Polycarbonate is a durable plastic used for optical discs like CDs. (d) Teflon (PTFE) is a fluoropolymer with high heat resistance, making it ideal for non-stick coatings.",
+      "hi": "• (a) कपास वास्तव में अपनी उच्च नमी-अवशोषक क्षमता के कारण गर्मियों के लिए अच्छा है। (b) पॉलीकार्बोनेट एक टिकाऊ प्लास्टिक है जिसका उपयोग CD जैसी ऑप्टिकल डिस्क के लिए किया जाता है। (d) टेफ्लॉन (PTFE) उच्च गर्मी प्रतिरोध वाला एक फ्लोरोपॉलिमर है, जो इसे नॉन-स्टिक कोटिंग के लिए आदर्श बनाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Acrylic = Artificial Wool; Rayon = Artificial Silk. • <b>🎯 Next Exam Twist:</b> Which polymer is used for non-stick coating? (Answer: Teflon/PTFE).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऐक्रेलिक = कृत्रिम ऊन; रेयॉन = कृत्रिम रेशम। • <b>🎯 अगला संभावित सवाल:</b> नॉन-स्टिक कोटिंग के लिए किस पॉलिमर का उपयोग किया जाता है? (उत्तर: टेफ्लॉन/PTFE)।"
+    },
+    "didYouKnow": {
+      "en": "Rayon is made from wood pulp, making it a semi-synthetic fiber.",
+      "hi": "रेयॉन लकड़ी की लुगदी से बनाया जाता है, जो इसे एक अर्ध-सिंथेटिक फाइबर बनाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p54_6_1",
+    "subject": "Science",
+    "topic": "Chemistry (Acids, Bases & Salts)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Iodized salt contains -",
+      "hi": "आयोडीकृत लवण में रहता है-"
+    },
+    "options": {
+      "en": [
+        "Free iodine",
+        "Calcium iodide",
+        "Magnesium iodide",
+        "Potassium iodide",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मुक्त आयोडीन",
+        "कैल्शियम आयोडाइड",
+        "मैग्नीशियम आयोडाइड",
+        "पोटैशियम आयोडाइड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Iodized salt is table salt fortified with iodine compounds like Potassium Iodide (KI) or Potassium Iodate (KIO3). Potassium Iodide is the most common form used for fortification.",
+      "hi": "• <b>अवधारणा:</b> आयोडीकृत लवण टेबल सॉल्ट है जिसे पोटैशियम आयोडाइड (KI) या पोटैशियम आयोडेट (KIO3) जैसे आयोडीन यौगिकों के साथ फोर्टिफाई किया जाता है। पोटैशियम आयोडाइड फोर्टिफिकेशन के लिए उपयोग किया जाने वाला सबसे सामान्य रूप है।"
+    },
+    "whyWrong": {
+      "en": "• Free iodine (a) is toxic and not used in food. Calcium iodide (b) and Magnesium iodide (c) are not standard additives for table salt.",
+      "hi": "• मुक्त आयोडीन (a) विषाक्त है और भोजन में उपयोग नहीं किया जाता है। कैल्शियम आयोडाइड (b) और मैग्नीशियम आयोडाइड (c) टेबल सॉल्ट के लिए मानक योज्य नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Iodized salt uses KI/KIO3, not elemental iodine. • <b>🎯 Next Exam Twist:</b> Deficiency of iodine leads to which disease? (Answer: Goiter).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आयोडीकृत लवण KI/KIO3 का उपयोग करता है, न कि मौलिक आयोडीन का। • <b>🎯 अगला संभावित सवाल:</b> आयोडीन की कमी से कौन सा रोग होता है? (उत्तर: घेंघा/गोइटर)।"
+    },
+    "didYouKnow": {
+      "en": "Iodine is essential for the production of thyroid hormones, which regulate metabolism.",
+      "hi": "आयोडीन थायराइड हार्मोन के उत्पादन के लिए आवश्यक है, जो चयापचय को नियंत्रित करते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p54_7_2",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is triglyceride?",
+      "hi": "ट्राइग्लिसराइड क्या है?"
+    },
+    "options": {
+      "en": [
+        "Protein",
+        "Carbohydrate",
+        "Fat",
+        "Mineral",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रोटीन",
+        "कार्बोहाइड्रेट",
+        "वसा",
+        "खनिज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Triglycerides are the main constituents of body fat in humans and animals. They are esters derived from glycerol and three fatty acids.",
+      "hi": "• <b>अवधारणा:</b> ट्राइग्लिसराइड मनुष्यों और जानवरों में शरीर की वसा के मुख्य घटक हैं। वे ग्लिसरॉल और तीन फैटी एसिड से प्राप्त एस्टर हैं।"
+    },
+    "whyWrong": {
+      "en": "• Protein (a) is made of amino acids. Carbohydrate (b) is a sugar/starch molecule. Mineral (d) refers to inorganic elements like iron, calcium, etc.",
+      "hi": "• प्रोटीन (a) अमीनो एसिड से बना होता है। कार्बोहाइड्रेट (b) एक शर्करा/स्टार्च अणु है। खनिज (d) आयरन, कैल्शियम आदि जैसे अकार्बनिक तत्वों को संदर्भित करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Triglyceride = Fat; Glycogen = Carbohydrate storage. • <b>🎯 Next Exam Twist:</b> Where are triglycerides stored in the body? (Answer: Adipose tissue/Fat cells).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ट्राइग्लिसराइड = वसा; ग्लाइकोजन = कार्बोहाइड्रेट भंडारण। • <b>🎯 अगला संभावित सवाल:</b> शरीर में ट्राइग्लिसराइड कहाँ जमा होते हैं? (उत्तर: वसा ऊतक/फैट सेल्स)।"
+    },
+    "didYouKnow": {
+      "en": "High levels of triglycerides in the blood are linked to an increased risk of heart disease.",
+      "hi": "रक्त में ट्राइग्लिसराइड का उच्च स्तर हृदय रोग के बढ़ते जोखिम से जुड़ा है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_1_3",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a chlorine-containing artificial sweetener that remains stable at cooking temperature and has the appearance and taste of sugar?",
+      "hi": "कुकिंग ताप पर स्थिर रहने वाला क्लोरीनयुक्त कृत्रिम स्वीटनर, जिसका रूप तथा स्वाद शक्कर की तरह होता है, निम्नलिखित में से कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Aspartame",
+        "Saccharin",
+        "Sucralose",
+        "Alitame",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऐस्पार्टेम",
+        "सैकरीन",
+        "सुक्रालोज",
+        "ऐलिटेम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sucralose is a trichlorinated derivative of sucrose. • It is heat-stable, making it suitable for baking and cooking, unlike Aspartame which breaks down at high temperatures.",
+      "hi": "• <b>अवधारणा:</b> सुक्रालोज सुक्रोज का एक ट्राई-क्लोरीनेटेड व्युत्पन्न है। • यह ताप-स्थिर (heat-stable) है, जो इसे बेकिंग और कुकिंग के लिए उपयुक्त बनाता है, जबकि ऐस्पार्टेम उच्च तापमान पर टूट जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Aspartame (a) is unstable at cooking temperatures. • Saccharin (b) is an early artificial sweetener but has a bitter aftertaste. • Alitame (d) is high-potency but difficult to control in cooking.",
+      "hi": "• ऐस्पार्टेम (a) कुकिंग तापमान पर अस्थिर होता है। • सैकरीन (b) एक प्रारंभिक कृत्रिम स्वीटनर है लेकिन इसका स्वाद कड़वा होता है। • ऐलिटेम (d) उच्च क्षमता वाला है लेकिन कुकिंग में इसे नियंत्रित करना कठिन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Aspartame is 100x sweeter than sugar but heat-sensitive; Sucralose is 600x sweeter and heat-stable. • <b>🎯 Next Exam Twist:</b> Which sweetener is recommended for diabetics? (Answer: Sucralose/Stevia).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऐस्पार्टेम चीनी से 100 गुना मीठा है लेकिन ताप-संवेदनशील है; सुक्रालोज 600 गुना मीठा और ताप-स्थिर है। • <b>🎯 अगला संभावित सवाल:</b> मधुमेह रोगियों के लिए कौन सा स्वीटनर अनुशंसित है? (उत्तर: सुक्रालोज/स्टीविया)।"
+    },
+    "didYouKnow": {
+      "en": "Sucralose was discovered accidentally in 1976 by researchers at Tate & Lyle while working on chlorinated sugar derivatives.",
+      "hi": "सुक्रालोज की खोज 1976 में टेट एंड लायल के शोधकर्ताओं द्वारा क्लोरीनेटेड शर्करा व्युत्पन्न पर काम करते समय गलती से हुई थी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_2_4",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following substances is used for the preservation of food items?",
+      "hi": "निम्न पदार्थों में से कौन-सा पदार्थ खाने की वस्तुओं के परिरक्षण हेतु प्रयोग होता है?"
+    },
+    "options": {
+      "en": [
+        "Citric Acid",
+        "Potassium Chloride",
+        "Sodium Benzoate",
+        "Sodium Chloride"
+      ],
+      "hi": [
+        "साइट्रिक एसिड",
+        "पोटैशियम क्लोराइड",
+        "सोडियम बेन्जोएट",
+        "सोडियम क्लोराइड"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sodium Benzoate (C₆H₅COONa) is the sodium salt of benzoic acid. • It acts as a bacteriostatic and fungistatic agent in acidic conditions, preventing spoilage in jams, pickles, and soft drinks.",
+      "hi": "• <b>अवधारणा:</b> सोडियम बेंजोएट (C₆H₅COONa) बेंजोइक एसिड का सोडियम लवण है। • यह अम्लीय परिस्थितियों में बैक्टीरियोस्टेटिक और फंगीस्टेटिक एजेंट के रूप में कार्य करता है, जो जैम, अचार और शीतल पेय को खराब होने से बचाता है।"
+    },
+    "whyWrong": {
+      "en": "• Citric acid (a) is a flavoring agent. • Potassium Chloride (b) is a salt substitute. • Sodium Chloride (d) is common table salt, used for curing but less effective as a broad-spectrum preservative compared to Sodium Benzoate.",
+      "hi": "• साइट्रिक एसिड (a) एक स्वाद बढ़ाने वाला एजेंट है। • पोटैशियम क्लोराइड (b) नमक का विकल्प है। • सोडियम क्लोराइड (d) सामान्य टेबल सॉल्ट है, जिसका उपयोग क्योरिंग के लिए किया जाता है, लेकिन सोडियम बेंजोएट की तुलना में यह व्यापक स्पेक्ट्रम परिरक्षक के रूप में कम प्रभावी है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sodium Benzoate is for acidic foods (pH < 4.5); Potassium Sorbate is often used for dairy/wine. • <b>🎯 Next Exam Twist:</b> What is the chemical formula of Sodium Benzoate? (C₆H₅COONa).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सोडियम बेंजोएट अम्लीय खाद्य पदार्थों (pH < 4.5) के लिए है; पोटैशियम सोर्बेट का उपयोग अक्सर डेयरी/वाइन के लिए किया जाता है। • <b>🎯 अगला संभावित सवाल:</b> सोडियम बेंजोएट का रासायनिक सूत्र क्या है? (C₆H₅COONa)।"
+    },
+    "didYouKnow": {
+      "en": "Benzoic acid occurs naturally in many plants, including cranberries and plums, acting as a natural defense against microbes.",
+      "hi": "बेंजोइक एसिड कई पौधों में प्राकृतिक रूप से पाया जाता है, जिसमें क्रैनबेरी और आलूबुखारा शामिल हैं, जो रोगाणुओं के खिलाफ प्राकृतिक रक्षा के रूप में कार्य करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_3_5",
+    "subject": "Science",
+    "topic": "Chemistry (Allotropes of Carbon)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The gas mainly used for cooking is-",
+      "hi": "खाना बनाने में प्रयोग की जाने वाली गैस मुख्यत: है-"
+    },
+    "options": {
+      "en": [
+        "Carbon Dioxide",
+        "Carbon Monoxide",
+        "Methane",
+        "Mixture of Nitrogen and Oxide gases"
+      ],
+      "hi": [
+        "कार्बन डाइऑक्साइड",
+        "कार्बन मोनोऑक्साइड",
+        "मीथेन",
+        "नाइट्रोजन एवं ऑक्साइड गैस का मिश्रण"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Biogas is primarily composed of Methane (CH₄), which is a clean-burning fuel. • It is produced by the anaerobic decomposition of organic matter (cow dung, waste).",
+      "hi": "• <b>अवधारणा:</b> बायोगैस मुख्य रूप से मीथेन (CH₄) से बनी होती है, जो एक स्वच्छ जलने वाला ईंधन है। • यह कार्बनिक पदार्थों (गोबर, कचरा) के अवायवीय अपघटन द्वारा उत्पन्न होती है।"
+    },
+    "whyWrong": {
+      "en": "• Carbon Dioxide (a) is a fire extinguisher, not a fuel. • Carbon Monoxide (b) is a toxic byproduct of incomplete combustion. • Nitrogen oxides (d) are pollutants.",
+      "hi": "• कार्बन डाइऑक्साइड (a) एक अग्निशामक है, ईंधन नहीं। • कार्बन मोनोऑक्साइड (b) अधूरे दहन का एक जहरीला उप-उत्पाद है। • नाइट्रोजन ऑक्साइड (d) प्रदूषक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Biogas = Methane (CH₄); LPG = Propane + Butane. • <b>🎯 Next Exam Twist:</b> What is the main component of CNG? (Methane).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बायोगैस = मीथेन (CH₄); एलपीजी = प्रोपेन + ब्यूटेन। • <b>🎯 अगला संभावित सवाल:</b> सीएनजी का मुख्य घटक क्या है? (मीथेन)।"
+    },
+    "didYouKnow": {
+      "en": "Methane is also known as 'Marsh Gas' because it is produced in wetlands and swamps by methanogenic bacteria.",
+      "hi": "मीथेन को 'मार्श गैस' भी कहा जाता है क्योंकि यह आर्द्रभूमि और दलदलों में मेथनोजेनिक बैक्टीरिया द्वारा उत्पन्न होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_4_6",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the final product formed after the decomposition of carbohydrates?",
+      "hi": "कार्बोहाइड्रेट के अपघटनोपरांत, अंतिम रूप से क्या बनता है?"
+    },
+    "options": {
+      "en": [
+        "Amino Acid",
+        "Glycerol",
+        "Glucose",
+        "Maltose",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अमीनो अम्ल",
+        "ग्लिसरॉल",
+        "ग्लूकोज़",
+        "माल्टोज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Digestion breaks down complex carbohydrates (polysaccharides) into simple sugars like Glucose (monosaccharide). • Glucose is the primary energy source for cellular respiration.",
+      "hi": "• <b>अवधारणा:</b> पाचन जटिल कार्बोहाइड्रेट (पॉलीसैकराइड) को ग्लूकोज (मोनोसैकराइड) जैसी सरल शर्करा में तोड़ देता है। • ग्लूकोज कोशिकीय श्वसन के लिए प्राथमिक ऊर्जा स्रोत है।"
+    },
+    "whyWrong": {
+      "en": "• Amino acids (a) are the end products of protein digestion. • Glycerol (b) is a product of fat digestion. • Maltose (d) is a disaccharide, an intermediate product, not the final one.",
+      "hi": "• अमीनो एसिड (a) प्रोटीन पाचन के अंतिम उत्पाद हैं। • ग्लिसरॉल (b) वसा पाचन का उत्पाद है। • माल्टोज (d) एक डिसैकराइड है, जो एक मध्यवर्ती उत्पाद है, अंतिम नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Carbohydrates → Glucose; Proteins → Amino Acids; Fats → Fatty Acids + Glycerol. • <b>🎯 Next Exam Twist:</b> Which enzyme starts carbohydrate digestion in the mouth? (Salivary Amylase).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कार्बोहाइड्रेट → ग्लूकोज; प्रोटीन → अमीनो एसिड; वसा → फैटी एसिड + ग्लिसरॉल। • <b>🎯 अगला संभावित सवाल:</b> कौन सा एंजाइम मुंह में कार्बोहाइड्रेट पाचन शुरू करता है? (लार एमाइलेज)।"
+    },
+    "didYouKnow": {
+      "en": "Glucose is the only fuel that the brain can use under normal conditions, which is why blood sugar levels are tightly regulated.",
+      "hi": "ग्लूकोज एकमात्र ईंधन है जिसे मस्तिष्क सामान्य परिस्थितियों में उपयोग कर सकता है, यही कारण है कि रक्त शर्करा के स्तर को सख्ती से नियंत्रित किया जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_5_7",
+    "subject": "Science",
+    "topic": "Cellular Respiration",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "What is the final product of alcoholic fermentation?",
+      "hi": "अल्कोहलिक खमीर (Fermentation) का आखिरी उत्पाद (Product) क्या है?"
+    },
+    "options": {
+      "en": [
+        "Pyruvic Acid",
+        "Acetaldehyde",
+        "Ethyl Alcohol",
+        "Formic Acid"
+      ],
+      "hi": [
+        "पाइरुविक एसिड",
+        "ऐसिटेल्डिहाइड",
+        "इथाइल अल्कोहल",
+        "फॉर्मिक एसिड"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Alcoholic fermentation is an anaerobic process where yeast converts glucose into ethyl alcohol (ethanol) and carbon dioxide. • Equation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.",
+      "hi": "• <b>अवधारणा:</b> अल्कोहलिक किण्वन एक अवायवीय प्रक्रिया है जहाँ यीस्ट ग्लूकोज को इथाइल अल्कोहल (इथेनॉल) और कार्बन डाइऑक्साइड में बदल देता है। • समीकरण: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂।"
+    },
+    "whyWrong": {
+      "en": "• Pyruvic acid (a) is an intermediate product of glycolysis before fermentation. • Acetaldehyde (b) is a transient intermediate in the pathway to ethanol. • Formic acid (d) is not a product of yeast fermentation.",
+      "hi": "• पाइरुविक एसिड (a) किण्वन से पहले ग्लाइकोलाइसिस का एक मध्यवर्ती उत्पाद है। • ऐसिटेल्डिहाइड (b) इथेनॉल के मार्ग में एक क्षणिक मध्यवर्ती है। • फॉर्मिक एसिड (d) यीस्ट किण्वन का उत्पाद नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fermentation in yeast = Ethanol; Fermentation in human muscles = Lactic Acid. • <b>🎯 Next Exam Twist:</b> Which enzyme is responsible for converting glucose to ethanol in yeast? (Zymase).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> यीस्ट में किण्वन = इथेनॉल; मानव मांसपेशियों में किण्वन = लैक्टिक एसिड। • <b>🎯 अगला संभावित सवाल:</b> यीस्ट में ग्लूकोज को इथेनॉल में बदलने के लिए कौन सा एंजाइम जिम्मेदार है? (जाइमेज)।"
+    },
+    "didYouKnow": {
+      "en": "Fermentation is used not just for alcohol, but also to produce yogurt, cheese, and sourdough bread.",
+      "hi": "किण्वन का उपयोग केवल शराब के लिए ही नहीं, बल्कि दही, पनीर और खट्टे ब्रेड (sourdough) बनाने के लिए भी किया जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_6_8",
+    "subject": "Science",
+    "topic": "Cellular Respiration",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which enzyme converts glucose into ethyl alcohol?",
+      "hi": "ग्लूकोज को एथिल एल्कोहल में किस एंजाइम द्वारा बदल दिया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Maltase",
+        "Invertase",
+        "Zymase",
+        "Diastase",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "माल्टेज",
+        "इन्वर्टेज",
+        "जाइमेज",
+        "डायस्टेज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Zymase is a complex of enzymes found in yeast that catalyzes the fermentation of sugars into ethanol and CO₂.",
+      "hi": "• <b>अवधारणा:</b> जाइमेज यीस्ट में पाया जाने वाला एंजाइमों का एक समूह है जो शर्करा के इथेनॉल और CO₂ में किण्वन को उत्प्रेरित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Maltase (a) breaks down maltose into glucose. • Invertase (b) breaks down sucrose into glucose and fructose. • Diastase (d) breaks down starch into maltose.",
+      "hi": "• माल्टेज (a) माल्टोज को ग्लूकोज में तोड़ता है। • इन्वर्टेज (b) सुक्रोज को ग्लूकोज और फ्रक्टोज में तोड़ता है। • डायस्टेज (d) स्टार्च को माल्टोज में तोड़ता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Invertase (Sucrose → Glucose+Fructose) vs Zymase (Glucose → Ethanol). • <b>🎯 Next Exam Twist:</b> Which enzyme is used in the commercial production of alcohol? (Zymase).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इन्वर्टेज (सुक्रोज → ग्लूकोज+फ्रक्टोज) बनाम जाइमेज (ग्लूकोज → इथेनॉल)। • <b>🎯 अगला संभावित सवाल:</b> अल्कोहल के व्यावसायिक उत्पादन में किस एंजाइम का उपयोग किया जाता है? (जाइमेज)।"
+    },
+    "didYouKnow": {
+      "en": "Eduard Buchner won the 1907 Nobel Prize in Chemistry for his discovery of cell-free fermentation using Zymase.",
+      "hi": "एडवर्ड बुचनर ने जाइमेज का उपयोग करके सेल-फ्री किण्वन की खोज के लिए 1907 में रसायन विज्ञान में नोबेल पुरस्कार जीता।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_7_9",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The formula of glucose is-",
+      "hi": "ग्लूकोज का सूत्र है-"
+    },
+    "options": {
+      "en": [
+        "C₆H₂₂O₁₁",
+        "C₆H₁₀O₅",
+        "C₆H₁₂O₆",
+        "C₆H₆O₆",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "C₆H₂₂O₁₁",
+        "C₆H₁₀O₅",
+        "C₆H₁₂O₆",
+        "C₆H₆O₆",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Glucose is a simple hexose sugar with the molecular formula C₆H₁₂O₆.",
+      "hi": "• <b>अवधारणा:</b> ग्लूकोज एक सरल हेक्सोज शर्करा है जिसका आणविक सूत्र C₆H₁₂O₆ है।"
+    },
+    "whyWrong": {
+      "en": "• C₁₂H₂₂O₁₁ (a) is the formula for Sucrose/Maltose/Lactose. • C₆H₁₀O₅ (b) is the formula for starch/cellulose units. • C₆H₆O₆ (d) is not a standard carbohydrate formula.",
+      "hi": "• C₁₂H₂₂O₁₁ (a) सुक्रोज/माल्टोज/लैक्टोज का सूत्र है। • C₆H₁₀O₅ (b) स्टार्च/सेलुलोज इकाइयों का सूत्र है। • C₆H₆O₆ (d) एक मानक कार्बोहाइड्रेट सूत्र नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Monosaccharides (C₆H₁₂O₆) vs Disaccharides (C₁₂H₂₂O₁₁). • <b>🎯 Next Exam Twist:</b> What is the isomer of glucose? (Fructose).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मोनोसैकराइड (C₆H₁₂O₆) बनाम डिसैकराइड (C₁₂H₂₂O₁₁)। • <b>🎯 अगला संभावित सवाल:</b> ग्लूकोज का आइसोमर क्या है? (फ्रक्टोज)।"
+    },
+    "didYouKnow": {
+      "en": "Glucose is also known as 'dextrose' or 'blood sugar'.",
+      "hi": "ग्लूकोज को 'डेक्सट्रोज' या 'ब्लड शुगर' के रूप में भी जाना जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p55_9_11",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which of the following sugars is the sweetest?",
+      "hi": "शर्कराओं में सबसे मीठी है-"
+    },
+    "options": {
+      "en": [
+        "Fructose",
+        "Glucose",
+        "Sucrose",
+        "Lactose"
+      ],
+      "hi": [
+        "फ्रक्टोज",
+        "ग्लूकोज",
+        "सुक्रोज",
+        "लैक्टोज"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fructose is the sweetest naturally occurring carbohydrate.",
+      "hi": "• <b>अवधारणा:</b> फ्रक्टोज सबसे मीठी प्राकृतिक रूप से पाई जाने वाली कार्बोहाइड्रेट है।"
+    },
+    "whyWrong": {
+      "en": "• Glucose (b) is the standard for sweetness comparison. • Sucrose (c) is common sugar. • Lactose (d) is the least sweet, found in milk.",
+      "hi": "• ग्लूकोज (b) मिठास की तुलना के लिए मानक है। • सुक्रोज (c) सामान्य चीनी है। • लैक्टोज (d) सबसे कम मीठा होता है, जो दूध में पाया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lactose is the least sweet sugar; Fructose is the sweetest. • <b>🎯 Next Exam Twist:</b> Which sugar is found in milk? (Lactose).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लैक्टोज सबसे कम मीठी शर्करा है; फ्रक्टोज सबसे मीठी है। • <b>🎯 अगला संभावित सवाल:</b> दूध में कौन सी शर्करा पाई जाती है? (लैक्टोज)।"
+    },
+    "didYouKnow": {
+      "en": "Lactose intolerance is caused by the body's inability to produce enough lactase enzyme to break down lactose.",
+      "hi": "लैक्टोज असहिष्णुता शरीर द्वारा लैक्टोज को तोड़ने के लिए पर्याप्त लैक्टेज एंजाइम का उत्पादन करने में असमर्थता के कारण होती है।"
+    },
+    "subSubject": "Biology"
   }
 ];
