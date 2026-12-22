@@ -76,9 +76,9 @@ class ModelSwitcher:
 
         self.client = genai.Client(api_key=key)
         self.models = self._discover_models()
-        self.dead_models = set()        # 404 / 403 / unsupported for this run
-        self.exhausted_models = set()   # Repeated 429 daily quota hit
-        self.cooldown_until = {}        # Temporary 429 RPM or 503 overload pause
+        self.dead_models = set()
+        self.exhausted_models = set()
+        self.cooldown_until = {}
         self.quota_hits = {}
         self.active_model = self.models[0]
         print(f"🚀 Model Switcher Pool ({len(self.models)} models): {self.models}")
@@ -146,7 +146,6 @@ class ModelSwitcher:
         if not candidates:
             return None, 0
 
-        # Prefer active model if ready, otherwise highest-ranked ready model
         if self.active_model in candidates and self.cooldown_until.get(self.active_model, 0) <= now:
             return self.active_model, 0
 
@@ -154,7 +153,6 @@ class ModelSwitcher:
             if self.cooldown_until.get(m, 0) <= now:
                 return m, 0
 
-        # All remaining models are in brief cooldown — pick earliest available
         soonest = min(candidates, key=lambda m: self.cooldown_until.get(m, 0))
         wait_sec = max(1, int(self.cooldown_until.get(soonest, now) - now) + 1)
         return soonest, wait_sec
@@ -190,7 +188,6 @@ class ModelSwitcher:
                         max_output_tokens=65536,
                     ),
                 )
-                # Success resets quota warning counter for this model
                 self.quota_hits[model_name] = 0
                 if resp.parsed:
                     return [item.model_dump() for item in resp.parsed]
@@ -302,9 +299,7 @@ def format_rich_html(text: str) -> str:
     if not text:
         return ""
     s = str(text).strip()
-    # Convert accidental Markdown bold **text** into clean HTML <b>text</b>
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
-    # Normalize newlines into clean HTML <br>
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"\n{2,}", "<br>", s)
     s = s.replace("\n", "<br>")
@@ -545,7 +540,7 @@ def sanitize_and_merge(
     return added, updated
 
 
-# ================= AGENT 1: READER + AESTHETIC DEEP WRITER =================
+# ================= AGENT 1: READER + SUBJECT-ADAPTIVE TOPPER WRITER =================
 def run_agent_1_extract(
     switcher: ModelSwitcher,
     pdf_bytes: bytes,
@@ -562,17 +557,17 @@ def run_agent_1_extract(
             f"Keep using these until a new chapter/subject heading appears on this page.\n"
         )
 
-    prompt = f"""You are Agent 1 (Senior Competitive Exam Mentor & Content Architect) for Indian exams (Default commission: {fallback_exam}).
+    prompt = f"""You are Agent 1 (Senior Indian Competitive Exam Mentor & PYQ Strategist) for BPSC, SSC, RRB, CDS, NDA & State PCS (Default commission: {fallback_exam}).
 Read ALL complete MCQs on this PDF page (2-column layout: read left column top-to-bottom, then right column top-to-bottom).
 {carry_note}
-STRICT EXTRACTION & QUALITY RULES:
+STRICT EXTRACTION & TOPPER-GRADE QUALITY RULES:
 1. ZERO-SKIP RULE: Extract EVERY complete MCQ on this page. Ignore ONLY orphan explanation text at the top of a column left over from the previous page.
 2. STARRED (*) & DISPUTED QUESTIONS — NEVER SKIP:
    - If marked `उत्तर-(*)` because all 4 printed options are wrong/incomplete, keep the 4 options and append a 5th option:
      en: "None of the above [BPSC Starred (*) — Flawed Options]"
      hi: "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
-     Set `correct = 4`, and explain the true fact AND why the printed options were flawed.
-   - If marked `उत्तर-(*)` because multiple printed options are right (and no "More than one" exists), append a 5th option:
+     Set `correct = 4`, and clearly state the true answer AND why the commission's options were flawed.
+   - If marked `उत्तर-(*)` because multiple printed options are right (and no "More than one" option exists), append a 5th option:
      en: "More than one of the above [BPSC Starred (*)]"
      hi: "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
      Set `correct = 4`.
@@ -585,14 +580,27 @@ STRICT EXTRACTION & QUALITY RULES:
      * `Teacher`/`Headmaster` in Aug 2023 -> `BPSC TRE 1.0`, year `2023`
      * `Teacher`/`Headmaster` in Dec 2023 -> `BPSC TRE 2.0`, year `2023`
    - Put exact stage/class in `stage`, exact date (if printed) in `date`, and 4-digit year in `year` (fallback: "{fallback_year}").
-4. AESTHETIC, CRISP, EXAM-ORIENTED EXPLANATIONS (ZERO FLUFF, NO "उपर्युक्त प्रश्न की व्याख्या देखें"):
-   Use clean HTML formatting ONLY with `<b>...</b>` for key terms/values/formulas and `<br>` for line breaks (NEVER use markdown `**`). Every box must be bilingual (`en` & `hi`) and completely standalone:
-   - `whyCorrect`: 2-3 crisp bullet points (`• ...<br>• ...`) covering the exact principle, formula/value, and exam-relevant factual data (bold key terms, units, laws, years). Zero filler sentences.
-   - `whyWrong`: Bullet-by-bullet elimination of EACH wrong option so 1 question teaches 3-4 extra PYQ facts (e.g., `• <b>Option A (Watt):</b> SI unit of Power.<br>• <b>Option B (Newton):</b> SI unit of Force.`).
-   - `keyTakeaway`:
-     Line 1: Ultra-crisp high-yield revision capsule / formula / comparison table in 1 line (`• <b>Revision:</b> ...`).
-     Line 2 (ONLY when a genuine PYQ examiner trap exists — NEVER invent fake/imaginary traps!): `<br>• <b>⚠️ Exam Trap:</b> ...` highlighting a real mistake students make in BPSC/SSC/RRB PYQs (e.g., confusing Hygrometer vs Hydrometer, Light Year = distance not time, Mass vs Weight).
-   - `didYouKnow`: Make it genuinely engaging and memorable (NOT dry textbook prose!) while staying 100% exam-useful: include a real historical/scientific anecdote, discovery/origin story, or surprising real-world application tied to a likely next PYQ fact.
+4. SUBJECT-ADAPTIVE TOPPER 4-BOX FORMAT (STRICTLY EXAM-LEVEL & PYQ-DRIVEN):
+   Use ONLY clean HTML `<b>...</b>` and `<br>` (NEVER markdown `**`, NEVER copy "उपर्युक्त प्रश्न की व्याख्या देखें"). Every box must be standalone and bilingual (`en` & `hi`). Zero childish/irrelevant GK trivia — every extra fact must be a genuine competitive-exam PYQ fact!
+   Adapt your depth to the subject naturally:
+   - **Science:** Define any core technical term first (e.g., Enthalpy, Entropy, Dispersion, Osmosis) in 1 crisp exam-level line -> exact principle/formula/order -> exam application.
+   - **History:** Exact chronology/year -> cause-effect, key personalities/treaties/sessions/books -> authentic historical backstory in `didYouKnow`.
+   - **Polity:** Exact Article/Schedule/Amendment/Committee/SC judgment -> Constitutional Assembly/political backstory in `didYouKnow`.
+   - **Geography:** Location/map anchor -> physical process/climate/resource mechanism -> India/Bihar PYQ linkage.
+   - **Economy:** Crisp definition of any economic term (e.g., Fiscal Deficit, Stagflation, Repo Rate) -> RBI/Budget/Committee PYQ linkage -> real Indian economy context.
+
+   BOX-BY-BOX BLUEPRINT:
+   - `whyCorrect`: 2-3 crisp `•` bullets (`• ...<br>• ...`).
+     * Bullet 1: If the question involves a technical/academic term, define it crisply in 1 line (`• <b>Concept:</b> ...` / `• <b>अवधारणा:</b> ...`) and state why the correct option wins.
+     * Bullet 2-3: Exact formula, order/trend, Article/year, or numerical derivation (no repetitive fluff like Testbook essays).
+   - `whyWrong`: Option-to-PYQ Mining! For EACH wrong option, explain why it is wrong AND state the exact PYQ fact/identity associated with that option so 1 question builds 4 PYQs (e.g., `• <b>Option C (Bromine):</b> Only non-metal that is liquid at room temperature (frequent BPSC/SSC PYQ).`).
+   - `keyTakeaway`: High-yield competitive micro-cards (use exact labels below so the app renders colored callout cards!):
+     * `• <b>⚡ Confusion Killer:</b> ...` (Hindi: `• <b>⚡ कन्फ़्यूज़न किलर:</b> ...`) — crisp side-by-side contrast of closely confused exam facts/formulas/articles (e.g. `A vs B`).
+     * `<br>• <b>⚠️ Exam Trap:</b> ...` (Hindi: `<br>• <b>⚠️ परीक्षा ट्रैप:</b> ...`) — include ONLY when a genuine PYQ examiner trap exists (never invent fake traps).
+     * `<br>• <b>🎯 Next Exam Twist:</b> ...` (Hindi: `<br>• <b>🎯 अगला संभावित सवाल:</b> ...`) — exact angle/sister-exception from which the next PYQ in BPSC/SSC/RRB/CDS is framed.
+   - `didYouKnow`: Keep it engaging yet 100% exam-worthy (NO childish trivia!):
+     * Where an authentic historical, constitutional, or scientific anecdote/origin story exists for the topic, share it crisply + link 1 bonus PYQ fact.
+     * Where no natural anecdote fits, give a sharp Memory Hook / real-world Indian application + 1 high-yield PYQ fact asked in UPSC/BPSC/SSC/CDS/RRB.
 5. CLEAN UNICODE MATH/CHEMISTRY ONLY:
    NEVER output LaTeX (`$`, `$$`, `\\frac`, `\\times`, `\\rightarrow`). Always use clean Unicode (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `°F`, `α`, `β`, `γ`, `μ`, `ρ`, `Δ`, `⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻`, `₀₁₂₃₄₅₆₇₈₉`), e.g., `H₂SO₄`, `10⁻¹⁰ m`, `F = G·m₁·m₂ / r²`.
 6. SUBJECT & METADATA:
@@ -618,11 +626,12 @@ Audit all {len(draft_questions)} questions below in ONE pass and return the exac
 AUDIT CHECKLIST:
 1. FACT & ANSWER KEY LOCK: Verify `correct` index (0=A..4=E) strictly matches `whyCorrect` and factual/official PYQ accuracy. Fix any index mismatch immediately.
 2. TAG ACCURACY: Ensure `examName` has NO dots (`BPSC`, not `B.P.S.C.`), Teacher exams use `BPSC TRE 1.0`/`2.0`/`3.0`/`4.0`, and `year` is a clean 4-digit year.
-3. GENUINE TRAP & ENGAGING STYLE AUDIT:
+3. TOPPER-GRADE QUALITY AUDIT:
    - Remove any lazy cross-reference ("see previous question" / "उपर्युक्त प्रश्न की व्याख्या देखें").
-   - Ensure `whyCorrect` and `whyWrong` use crisp `•` bullets, `<br>`, and `<b>` highlights with zero fluff.
-   - Ensure any `⚠️ Exam Trap:` in `keyTakeaway` is a genuine PYQ confusion (remove fake/forced traps).
-   - Ensure `didYouKnow` is crisp, engaging (real anecdote/origin/application + exam fact) and non-repetitive.
+   - Ensure core technical terms in Science/Economy/Polity are crisply defined in `whyCorrect`, with zero childish/irrelevant fluff or repetitive prose.
+   - Ensure `whyWrong` mines exam-relevant PYQ facts from the other options.
+   - Ensure `keyTakeaway` uses exact labels `⚡ Confusion Killer:` / `⚡ कन्फ़्यूज़न किलर:`, genuine `⚠️ Exam Trap:` / `⚠️ परीक्षा ट्रैप:` (remove fake/forced traps), and `🎯 Next Exam Twist:` / `🎯 अगला संभावित सवाल:`.
+   - Ensure `didYouKnow` has an authentic topic-linked anecdote or memory hook + exam-relevant PYQ fact (no kiddie trivia).
 4. UNICODE & SCHEMA CHECK: Replace any accidental LaTeX (`$`, `\\frac`, `\\times`) with Unicode and any markdown `**` with `<b>...</b>`. Ensure `subject` is strictly one of {json.dumps(ALLOWED_SUBJECTS)} and `options.en` & `options.hi` match in length and order. Keep all `qNum` values intact.
 
 DRAFT JSON:
