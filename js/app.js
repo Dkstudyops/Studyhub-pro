@@ -36,14 +36,99 @@ function getDualHtml(v) {
   return v[appLang] || v.en || v.hi || '';
 }
 
+function beautifySolutionText(raw) {
+  if (!raw) return '';
+  let s = String(raw).trim();
+  if (!s) return '';
+
+  // 1. Convert accidental Markdown bold (**text**) -> clean HTML <b>text</b>
+  s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+
+  // 2. Normalize newlines and <br> tags
+  s = s.replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n');
+
+  const hasRichStructure = s.includes('\n') || s.includes('•');
+
+  // 3. Auto-format legacy plain paragraphs into crisp bullets
+  if (!hasRichStructure) {
+    s = s.replace(
+      /\s*(?:;\s*|\|\s*|\s+)(?=(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[A-Eक-ङa-e]|Statement\s+\d|कथन\s+\d|Note:|नोट:|Exception:|अपवाद:|Formula:|सूत्र:|⚡|⚠️|🎯))/gi,
+      '\n• '
+    );
+
+    if (!s.includes('\n') && s.length > 150) {
+      s = s.replace(/([a-z]{3,}|\)|%)\.\s+(?=[A-Z])/g, '$1.\n');
+      s = s.replace(/।\s+(?=[^\s])/g, '।\n');
+    }
+  }
+
+  const lines = s.split('\n').map(l => l.trim()).filter(Boolean);
+
+  return lines.map(line => {
+    let txt = line.replace(/^[•\-\*▪▸]\s*/, '');
+
+    // Micro-Card 1: Confusion Killer (Cyan/Blue)
+    const confRegex = /^(?:<(?:b|strong)>\s*)?⚡?\s*(?:<(?:b|strong)>\s*)?(?:Confusion\s*Killer|कन्फ़्यूज़न\s*किलर|कन्फ्यूजन\s*किलर)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+    if (confRegex.test(txt)) {
+      txt = txt.replace(
+        confRegex,
+        '<span style="display:inline-block;padding:1px 7px;margin-right:6px;border-radius:6px;background:rgba(6,182,212,0.16);border:1px solid rgba(6,182,212,0.42);color:#06b6d4;font-weight:700;font-size:0.84em;">⚡ Confusion Killer</span>'
+      );
+      return `<div style="margin-top:6px;padding:7px 9px;border-radius:8px;background:rgba(6,182,212,0.08);border-left:3px solid #06b6d4;line-height:1.58;">${txt}</div>`;
+    }
+
+    // Micro-Card 2: Exam Trap (Amber)
+    const trapRegex = /^(?:<(?:b|strong)>\s*)?⚠️?\s*(?:<(?:b|strong)>\s*)?(?:Exam\s*Trap|परीक्षा\s*ट्रैप|एग्जाम\s*ट्रैप)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+    if (trapRegex.test(txt)) {
+      txt = txt.replace(
+        trapRegex,
+        '<span style="display:inline-block;padding:1px 7px;margin-right:6px;border-radius:6px;background:rgba(245,158,11,0.18);border:1px solid rgba(245,158,11,0.45);color:#f59e0b;font-weight:700;font-size:0.84em;">⚠️ Exam Trap</span>'
+      );
+      return `<div style="margin-top:6px;padding:7px 9px;border-radius:8px;background:rgba(245,158,11,0.08);border-left:3px solid #f59e0b;line-height:1.58;">${txt}</div>`;
+    }
+
+    // Micro-Card 3: Next Exam Twist (Purple)
+    const twistRegex = /^(?:<(?:b|strong)>\s*)?🎯?\s*(?:<(?:b|strong)>\s*)?(?:Next\s*Exam\s*Twist|अगला\s*संभावित\s*सवाल|एग्जाम\s*ट्विस्ट)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+    if (twistRegex.test(txt)) {
+      txt = txt.replace(
+        twistRegex,
+        '<span style="display:inline-block;padding:1px 7px;margin-right:6px;border-radius:6px;background:rgba(139,92,246,0.18);border:1px solid rgba(139,92,246,0.45);color:#a78bfa;font-weight:700;font-size:0.84em;">🎯 Next Exam Twist</span>'
+      );
+      return `<div style="margin-top:6px;padding:7px 9px;border-radius:8px;background:rgba(139,92,246,0.08);border-left:3px solid #8b5cf6;line-height:1.58;">${txt}</div>`;
+    }
+
+    // Auto-bold leading labels on legacy & new entries
+    if (!/^<(?:b|strong)>/i.test(txt)) {
+      txt = txt.replace(
+        /^((?:Options?\s+\(?[A-E](?:\s*(?:&|and)\s*\(?[A-E]\)?)?\)?(?:\s*\([^)]+\))?|विकल्प\s*\(?[A-Eक-ङa-e](?:\s*(?:एवं|व|&)\s*\(?[A-Eक-ङa-e]\)?)?\)?(?:\s*\([^)]+\))?|Statement\s+\d+|कथन\s+\d+|Concept|अवधारणा|Definition|परिभाषा|Revision|रिवीज़न|Formula|सूत्र|Note|नोट|Exception|अपवाद|Memory\s*Hook|मेमोरी\s*हुक|Bonus\s*PYQ|बोनस\s*PYQ)\s*:)/i,
+        '<b>$1</b>'
+      );
+    }
+
+    // Auto-bold key exam references in plain legacy lines
+    if (!/<[a-z]/i.test(txt)) {
+      txt = txt.replace(/\b(Article\s+\d+[A-Z]?|Schedule\s+\d+|Section\s+\d+|Part\s+[IVX]+|\d+(?:st|nd|rd|th)\s+Amendment)\b/gi, '<b>$1</b>');
+      txt = txt.replace(/(अनुच्छेद\s+\d+[क-घ]?|अनुसूची\s+\d+|\d+वाँ\s+संशोधन)/g, '<b>$1</b>');
+    }
+
+    const hadBullet = /^[•\-\*▪▸]\s*/.test(line);
+    if (hadBullet || lines.length > 1) {
+      return `<div style="display:flex;gap:7px;align-items:flex-start;margin-bottom:5px;line-height:1.58;"><span style="color:#10b981;font-weight:700;flex-shrink:0;">•</span><span>${txt}</span></div>`;
+    }
+    return `<div style="margin-bottom:4px;line-height:1.58;">${txt}</div>`;
+  }).join('');
+}
+
 function getDualBlockHtml(v) {
   if (!v) return '';
-  if (typeof v === 'string') return `<div>${v}</div>`;
+  if (typeof v === 'string') return `<div class="sol-rich">${beautifySolutionText(v)}</div>`;
   if (appLang === 'both') {
-    if (v.en && v.hi) return `<div>${v.en}</div><div class="sol-hi-sub">${v.hi}</div>`;
-    return `<div>${v.en || v.hi || ''}</div>`;
+    if (v.en && v.hi) {
+      return `<div class="sol-rich">${beautifySolutionText(v.en)}</div><div class="sol-hi-sub sol-rich" style="margin-top:8px;padding-top:8px;border-top:1px dashed rgba(148,163,184,0.28);">${beautifySolutionText(v.hi)}</div>`;
+    }
+    return `<div class="sol-rich">${beautifySolutionText(v.en || v.hi || '')}</div>`;
   }
-  return `<div>${v[appLang] || v.en || v.hi || ''}</div>`;
+  return `<div class="sol-rich">${beautifySolutionText(v[appLang] || v.en || v.hi || '')}</div>`;
 }
 
 function getDualOptHtml(optsObj, idx) {
