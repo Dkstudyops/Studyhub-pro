@@ -395,10 +395,21 @@ def get_pdf_state(progress: dict, fname: str) -> dict:
     if isinstance(val, dict):
         return {
             "page": int(val.get("page", 0)),
+            "last_subject": str(val.get("last_subject", "")),
             "last_sub_subject": str(val.get("last_sub_subject", "")),
             "last_topic": str(val.get("last_topic", "")),
         }
-    return {"page": int(val or 0), "last_sub_subject": "", "last_topic": ""}
+    return {"page": int(val or 0), "last_subject": "", "last_sub_subject": "", "last_topic": ""}
+
+
+def get_existing_topics_by_subject(master: list) -> dict:
+    by_sub = {}
+    for q in master:
+        sub = str(q.get("subject") or "").strip()
+        top = str(q.get("topic") or "").strip()
+        if sub and top and top.lower() != "general":
+            by_sub.setdefault(sub, set()).add(top)
+    return {k: sorted(v)[:45] for k, v in by_sub.items()}
 
 
 def clean_trial_entries(master: list, progress: dict) -> bool:
@@ -540,26 +551,37 @@ def sanitize_and_merge(
     return added, updated
 
 
-# ================= AGENT 1: READER + SUBJECT-ADAPTIVE TOPPER WRITER =================
+# ================= AGENT 1: AUTONOMOUS READER + SUBJECT-ADAPTIVE TOPPER WRITER =================
 def run_agent_1_extract(
     switcher: ModelSwitcher,
     pdf_bytes: bytes,
     fallback_exam: str,
     fallback_year: str,
+    last_subject: str = "",
     last_sub_subject: str = "",
     last_topic: str = "",
+    existing_topics: dict | None = None,
 ) -> list:
     carry_note = ""
-    if last_sub_subject or last_topic:
+    if last_subject or last_sub_subject or last_topic:
         carry_note = (
             f"\nCONTINUATION CONTEXT FROM PREVIOUS PAGE: "
-            f"Active subSubject = '{last_sub_subject}', Active topic = '{last_topic}'. "
-            f"Keep using these until a new chapter/subject heading appears on this page.\n"
+            f"Previous subject = '{last_subject}', subSubject = '{last_sub_subject}', topic = '{last_topic}'. "
+            f"Use this ONLY as a hint if this page continues the exact same chapter without a new heading. "
+            f"ALWAYS verify from each question's actual content and switch immediately whenever a new subject, subSubject (e.g., Physics -> Chemistry -> Biology), or chapter starts!\n"
         )
 
-    prompt = f"""You are Agent 1 (Senior Indian Competitive Exam Mentor & PYQ Strategist) for BPSC, SSC, RRB, CDS, NDA & State PCS (Default commission: {fallback_exam}).
+    topics_note = ""
+    if existing_topics:
+        topics_note = (
+            f"\nEXISTING MASTER TOPIC NAMES IN DATABASE (REUSE EXACTLY WHENEVER A QUESTION FITS — DO NOT INVENT SYNONYMS like 'Laws of Motion' if 'Mechanics' already exists):\n"
+            f"{json.dumps(existing_topics, ensure_ascii=False)}\n"
+        )
+
+    prompt = f"""You are Agent 1 (Autonomous Senior Competitive Exam Mentor & PYQ Strategist) for BPSC, SSC, RRB, CDS, NDA & State PCS (Default commission: {fallback_exam}).
 Read ALL complete MCQs on this PDF page (2-column layout: read left column top-to-bottom, then right column top-to-bottom).
-{carry_note}
+The PDF may contain MIXED subjects (e.g., History, Polity, Physics, Chemistry, Biology, Geography, Economy) and may start mid-chapter without a heading. You MUST autonomously classify every single question accurately from its content!
+{carry_note}{topics_note}
 STRICT EXTRACTION & TOPPER-GRADE QUALITY RULES:
 1. ZERO-SKIP RULE: Extract EVERY complete MCQ on this page. Ignore ONLY orphan explanation text at the top of a column left over from the previous page.
 2. STARRED (*) & DISPUTED QUESTIONS — NEVER SKIP:
@@ -582,7 +604,7 @@ STRICT EXTRACTION & TOPPER-GRADE QUALITY RULES:
    - Put exact stage/class in `stage`, exact date (if printed) in `date`, and 4-digit year in `year` (fallback: "{fallback_year}").
 4. SUBJECT-ADAPTIVE TOPPER 4-BOX FORMAT (STRICTLY EXAM-LEVEL & PYQ-DRIVEN):
    Use ONLY clean HTML `<b>...</b>` and `<br>` (NEVER markdown `**`, NEVER copy "उपर्युक्त प्रश्न की व्याख्या देखें"). Every box must be standalone and bilingual (`en` & `hi`). Zero childish/irrelevant GK trivia — every extra fact must be a genuine competitive-exam PYQ fact!
-   Adapt your depth to the subject naturally:
+   Adapt your depth to each question's subject naturally:
    - **Science:** Define any core technical term first (e.g., Enthalpy, Entropy, Dispersion, Osmosis) in 1 crisp exam-level line -> exact principle/formula/order -> exam application.
    - **History:** Exact chronology/year -> cause-effect, key personalities/treaties/sessions/books -> authentic historical backstory in `didYouKnow`.
    - **Polity:** Exact Article/Schedule/Amendment/Committee/SC judgment -> Constitutional Assembly/political backstory in `didYouKnow`.
@@ -592,10 +614,10 @@ STRICT EXTRACTION & TOPPER-GRADE QUALITY RULES:
    BOX-BY-BOX BLUEPRINT:
    - `whyCorrect`: 2-3 crisp `•` bullets (`• ...<br>• ...`).
      * Bullet 1: If the question involves a technical/academic term, define it crisply in 1 line (`• <b>Concept:</b> ...` / `• <b>अवधारणा:</b> ...`) and state why the correct option wins.
-     * Bullet 2-3: Exact formula, order/trend, Article/year, or numerical derivation (no repetitive fluff like Testbook essays).
-   - `whyWrong`: Option-to-PYQ Mining! For EACH wrong option, explain why it is wrong AND state the exact PYQ fact/identity associated with that option so 1 question builds 4 PYQs (e.g., `• <b>Option C (Bromine):</b> Only non-metal that is liquid at room temperature (frequent BPSC/SSC PYQ).`).
-   - `keyTakeaway`: High-yield competitive micro-cards (use exact labels below so the app renders colored callout cards!):
-     * `• <b>⚡ Confusion Killer:</b> ...` (Hindi: `• <b>⚡ कन्फ़्यूज़न किलर:</b> ...`) — crisp side-by-side contrast of closely confused exam facts/formulas/articles (e.g. `A vs B`).
+     * Bullet 2-3: Exact formula, order/trend, Article/year, or numerical derivation (zero repetitive prose).
+   - `whyWrong`: Option-to-PYQ Mining! For EACH wrong option, explain why it is wrong AND state the exact PYQ fact/identity associated with that option so 1 question builds 4 PYQs.
+   - `keyTakeaway`: High-yield competitive micro-cards (use EXACT labels below so the app renders colored callout cards!):
+     * `• <b>⚡ Confusion Killer:</b> ...` (Hindi: `• <b>⚡ कन्फ़्यूज़न किलर:</b> ...`) — crisp side-by-side contrast of closely confused exam facts/formulas/articles (`A vs B`).
      * `<br>• <b>⚠️ Exam Trap:</b> ...` (Hindi: `<br>• <b>⚠️ परीक्षा ट्रैप:</b> ...`) — include ONLY when a genuine PYQ examiner trap exists (never invent fake traps).
      * `<br>• <b>🎯 Next Exam Twist:</b> ...` (Hindi: `<br>• <b>🎯 अगला संभावित सवाल:</b> ...`) — exact angle/sister-exception from which the next PYQ in BPSC/SSC/RRB/CDS is framed.
    - `didYouKnow`: Keep it engaging yet 100% exam-worthy (NO childish trivia!):
@@ -603,10 +625,11 @@ STRICT EXTRACTION & TOPPER-GRADE QUALITY RULES:
      * Where no natural anecdote fits, give a sharp Memory Hook / real-world Indian application + 1 high-yield PYQ fact asked in UPSC/BPSC/SSC/CDS/RRB.
 5. CLEAN UNICODE MATH/CHEMISTRY ONLY:
    NEVER output LaTeX (`$`, `$$`, `\\frac`, `\\times`, `\\rightarrow`). Always use clean Unicode (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `°F`, `α`, `β`, `γ`, `μ`, `ρ`, `Δ`, `⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻`, `₀₁₂₃₄₅₆₇₈₉`), e.g., `H₂SO₄`, `10⁻¹⁰ m`, `F = G·m₁·m₂ / r²`.
-6. SUBJECT & METADATA:
-   - `subject`: strictly one of {json.dumps(ALLOWED_SUBJECTS)}.
-   - If `subject == "Science"`, set `subSubject` to `"Physics"`, `"Chemistry"`, `"Biology"`, or `"Space & Tech"`; else `""`.
-   - `topic`: clean English topic name. `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`. `shift`: `""` if not printed.
+6. AUTONOMOUS SUBJECT, SUB-SUBJECT & TOPIC CLASSIFICATION:
+   - `subject`: strictly one of {json.dumps(ALLOWED_SUBJECTS)}, determined independently from each question's content.
+   - If `subject == "Science"`, set `subSubject` strictly to `"Physics"`, `"Chemistry"`, `"Biology"`, or `"Space & Tech"` based on the question's actual domain (switch automatically even without a heading!). For non-Science subjects, set `subSubject` to `""`.
+   - `topic`: clean standard English topic name — REUSE an exact matching name from EXISTING MASTER TOPIC NAMES whenever applicable so topics stay unified across PDFs!
+   - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`. `shift`: `""` if not printed.
    - `correct`: 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Preserve original `qNum`."""
 
     return switcher.generate_structured(
@@ -616,23 +639,29 @@ STRICT EXTRACTION & TOPPER-GRADE QUALITY RULES:
 
 
 # ================= AGENT 2: SINGLE-CALL AUDITOR & FACT-CHECKER =================
-def run_agent_2_review(switcher: ModelSwitcher, draft_questions: list) -> list:
+def run_agent_2_review(switcher: ModelSwitcher, draft_questions: list, existing_topics: dict | None = None) -> list:
     if not draft_questions:
         return []
 
+    topics_hint = ""
+    if existing_topics:
+        topics_hint = f"\nEXISTING MASTER TOPICS (prefer these exact topic names when matching): {json.dumps(existing_topics, ensure_ascii=False)}\n"
+
     prompt = f"""You are Agent 2 (Strict PYQ Auditor & Quality Editor) for StudyHub Pro.
 Audit all {len(draft_questions)} questions below in ONE pass and return the exact same number of verified questions.
-
+{topics_hint}
 AUDIT CHECKLIST:
 1. FACT & ANSWER KEY LOCK: Verify `correct` index (0=A..4=E) strictly matches `whyCorrect` and factual/official PYQ accuracy. Fix any index mismatch immediately.
-2. TAG ACCURACY: Ensure `examName` has NO dots (`BPSC`, not `B.P.S.C.`), Teacher exams use `BPSC TRE 1.0`/`2.0`/`3.0`/`4.0`, and `year` is a clean 4-digit year.
+2. AUTONOMOUS CLASSIFICATION & TAG ACCURACY:
+   - Verify `subject` (strictly one of {json.dumps(ALLOWED_SUBJECTS)}), `subSubject` (`Physics`/`Chemistry`/`Biology`/`Space & Tech` for Science, else `""`), and `topic` match each question's true content (reuse existing master topic names where appropriate).
+   - Ensure `examName` has NO dots (`BPSC`, not `B.P.S.C.`), Teacher exams use `BPSC TRE 1.0`/`2.0`/`3.0`/`4.0`, and `year` is a clean 4-digit year.
 3. TOPPER-GRADE QUALITY AUDIT:
    - Remove any lazy cross-reference ("see previous question" / "उपर्युक्त प्रश्न की व्याख्या देखें").
    - Ensure core technical terms in Science/Economy/Polity are crisply defined in `whyCorrect`, with zero childish/irrelevant fluff or repetitive prose.
    - Ensure `whyWrong` mines exam-relevant PYQ facts from the other options.
    - Ensure `keyTakeaway` uses exact labels `⚡ Confusion Killer:` / `⚡ कन्फ़्यूज़न किलर:`, genuine `⚠️ Exam Trap:` / `⚠️ परीक्षा ट्रैप:` (remove fake/forced traps), and `🎯 Next Exam Twist:` / `🎯 अगला संभावित सवाल:`.
    - Ensure `didYouKnow` has an authentic topic-linked anecdote or memory hook + exam-relevant PYQ fact (no kiddie trivia).
-4. UNICODE & SCHEMA CHECK: Replace any accidental LaTeX (`$`, `\\frac`, `\\times`) with Unicode and any markdown `**` with `<b>...</b>`. Ensure `subject` is strictly one of {json.dumps(ALLOWED_SUBJECTS)} and `options.en` & `options.hi` match in length and order. Keep all `qNum` values intact.
+4. UNICODE & SCHEMA CHECK: Replace any accidental LaTeX (`$`, `\\frac`, `\\times`) with Unicode and any markdown `**` with `<b>...</b>`. Ensure `options.en` & `options.hi` match in length and order. Keep all `qNum` values intact.
 
 DRAFT JSON:
 {json.dumps(draft_questions, ensure_ascii=False)}"""
@@ -682,6 +711,7 @@ def main():
         total_pages = len(PdfReader(str(pdf_path)).pages)
         state = get_pdf_state(progress, fname)
         page = state["page"]
+        last_subject = state["last_subject"]
         last_sub_subject = state["last_sub_subject"]
         last_topic = state["last_topic"]
 
@@ -699,6 +729,7 @@ def main():
                 break
 
             end_page = min(page + PAGES_PER_CHUNK, total_pages)
+            existing_topics = get_existing_topics_by_subject(master)
             print(f"  🤖 Agent 1 reading page {page + 1}/{total_pages} [{switcher.active_model}]...")
             chunk_bytes = extract_pdf_chunk_bytes(pdf_path, page, end_page)
 
@@ -708,15 +739,17 @@ def main():
                     chunk_bytes,
                     fallback_exam,
                     fallback_year,
+                    last_subject,
                     last_sub_subject,
                     last_topic,
+                    existing_topics,
                 )
                 print(f"     ↳ Agent 1 extracted {len(draft)} questions.")
                 time.sleep(SLEEP_BETWEEN_CALLS)
 
                 if draft:
                     print(f"  🛡️ Agent 2 auditing {len(draft)} questions in 1 fast pass [{switcher.active_model}]...")
-                    verified = run_agent_2_review(switcher, draft)
+                    verified = run_agent_2_review(switcher, draft, existing_topics)
                     added, updated = sanitize_and_merge(
                         master,
                         verified,
@@ -731,8 +764,12 @@ def main():
 
                     last_item = verified[-1]
                     if isinstance(last_item, dict):
-                        if last_item.get("subSubject"):
+                        if last_item.get("subject"):
+                            last_subject = str(last_item["subject"]).strip()
+                        if last_subject == "Science" and last_item.get("subSubject"):
                             last_sub_subject = str(last_item["subSubject"]).strip()
+                        elif last_subject != "Science":
+                            last_sub_subject = ""
                         if last_item.get("topic"):
                             last_topic = str(last_item["topic"]).strip()
 
@@ -741,6 +778,7 @@ def main():
                 page = end_page
                 progress[fname] = {
                     "page": page,
+                    "last_subject": last_subject,
                     "last_sub_subject": last_sub_subject,
                     "last_topic": last_topic,
                 }
