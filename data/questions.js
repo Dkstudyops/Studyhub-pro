@@ -42724,5 +42724,1613 @@ window.MASTER_QUESTIONS = [
       "hi": "शुष्क बर्फ (ठोस कार्बन डाइऑक्साइड) सामान्य वायुमंडलीय दाब पर -78.5 °C पर सीधे गैस में परिवर्तित हो जाती है। चूंकि यह पिघलकर गीला नहीं करती, इसलिए इसका उपयोग कोल्ड-स्टोरेज परिवहन और मंचों पर कृत्रिम धुंध उत्पन्न करने में किया जाता है।"
     },
     "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p34_1_12",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the process of changing a substance directly from solid to gas called?",
+      "hi": "किसी पदार्थ की सीधे ठोस से गैस में बदलने की प्रक्रिया क्या कहलाती है?"
+    },
+    "options": {
+      "en": [
+        "Sublimation",
+        "Evaporation",
+        "Melting",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "उर्ध्वपातन",
+        "वाष्पीकरण",
+        "पिघलना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sublimation is the phase transition of a substance directly from the solid to the gas state without passing through the intermediate liquid phase. Examples include camphor, naphthalene, and ammonium chloride.",
+      "hi": "• <b>अवधारणा:</b> उर्ध्वपातन (Sublimation) वह प्रक्रिया है जिसमें कोई पदार्थ बिना द्रव अवस्था में आए सीधे ठोस से गैस में परिवर्तित हो जाता है। कपूर, नेफ्थलीन और अमोनियम क्लोराइड इसके प्रमुख उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "• Evaporation (b) is the conversion of liquid to gas at the surface. Melting (c) is the conversion of solid to liquid.",
+      "hi": "• वाष्पीकरण (b) द्रव का गैस में सतह से बदलने की प्रक्रिया है। पिघलना (c) ठोस का द्रव में बदलने की प्रक्रिया है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sublimation (Solid → Gas) vs. Deposition (Gas → Solid). • <b>🎯 Next Exam Twist:</b> Which of these substances sublimes? (Options: Camphor, Iodine, Dry Ice).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उर्ध्वपातन (ठोस → गैस) बनाम निक्षेपण (गैस → ठोस)। • <b>🎯 अगला संभावित सवाल:</b> इनमें से कौन सा पदार्थ उर्ध्वपातित होता है? (कपूर, आयोडीन, शुष्क बर्फ)।"
+    },
+    "didYouKnow": {
+      "en": "Dry ice (solid CO₂) is a classic example of sublimation used in stage effects and food preservation.",
+      "hi": "शुष्क बर्फ (ठोस CO₂) उर्ध्वपातन का एक उत्कृष्ट उदाहरण है, जिसका उपयोग स्टेज इफेक्ट्स और खाद्य संरक्षण में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p34_2_13",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Why are pressure gauges not provided in domestic LPG cylinders?",
+      "hi": "घरेलू एल.पी.जी. सिलेण्डरों में दाब मापक नहीं प्रदान किए जाते हैं, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "They are very expensive.",
+        "They cannot display the quantity of gas in LPG cylinders.",
+        "Their use is not safe.",
+        "They get choked by LPG."
+      ],
+      "hi": [
+        "ये बहुत महंगे होते हैं।",
+        "ये एल.पी.जी. सिलेंडरों में गैस की मात्रा को प्रदर्शित नहीं कर सकते।",
+        "इनका प्रयोग निरापद नहीं है।",
+        "ये एल.पी.जी. द्वारा चोक हो जाते हैं।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> LPG in cylinders exists in a liquid-vapor equilibrium. As long as liquid is present, the pressure remains constant regardless of the amount of gas consumed. Therefore, a pressure gauge cannot indicate the remaining quantity.",
+      "hi": "• <b>अवधारणा:</b> एल.पी.जी. सिलेंडर में गैस द्रव-वाष्प संतुलन में होती है। जब तक सिलेंडर में द्रव मौजूद है, दबाव स्थिर रहता है, चाहे गैस की मात्रा कितनी भी कम हो जाए। इसलिए, दाब मापक गैस की सही मात्रा नहीं बता सकता।"
+    },
+    "whyWrong": {
+      "en": "• Cost (a) is not the primary technical reason. Safety (c) and Choking (d) are incorrect; the fundamental physical property of saturated vapor pressure is the reason.",
+      "hi": "• लागत (a) मुख्य तकनीकी कारण नहीं है। सुरक्षा (c) और चोक होना (d) गलत हैं; संतृप्त वाष्प दबाव का भौतिक गुण ही इसका मुख्य कारण है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pressure gauge measures pressure, not mass. In a closed container with liquid-gas equilibrium, pressure is independent of mass. • <b>⚠️ Exam Trap:</b> Students often think pressure drops as gas is used, but it only drops when all liquid is converted to gas.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> दाब मापक दबाव मापता है, द्रव्यमान नहीं। द्रव-गैस संतुलन में दबाव द्रव्यमान पर निर्भर नहीं करता। • <b>⚠️ परीक्षा ट्रैप:</b> छात्र अक्सर सोचते हैं कि गैस उपयोग करने पर दबाव गिरता है, लेकिन यह केवल तब गिरता है जब सारा द्रव गैस में बदल जाता है।"
+    },
+    "didYouKnow": {
+      "en": "LPG is primarily a mixture of propane and butane. The weight of the cylinder is the only reliable way to measure the remaining gas.",
+      "hi": "एल.पी.जी. मुख्य रूप से प्रोपेन और ब्यूटेन का मिश्रण है। सिलेंडर का वजन ही बची हुई गैस को मापने का एकमात्र विश्वसनीय तरीका है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p34_3_14",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements: 1. Dissolving salt in pure water increases the boiling point and decreases the freezing point. 2. Adding methyl alcohol to water decreases the boiling point. Which of the statements is/are correct?",
+      "hi": "निम्न कथनों पर विचार कीजिए : 1. शुद्ध जल में नमक को घोलने से जल का क्वथनांक बढ़ जाता है एवं जल का हिमांक घट जाता है। 2. जल में जब मिथाइल अल्कोहल डालते हैं, तो जल का क्वथनांक घट जाता है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Salt and methyl alcohol behave in the same way.",
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नमक एवं मिथाइल अल्कोहल एक तरह से व्यवहार करते हैं।",
+        "केवल 1",
+        "केवल 2",
+        "1 एवं 2 दोनों",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Colligative properties. Adding non-volatile solutes (salt) increases boiling point (ebullioscopic constant) and decreases freezing point (cryoscopic constant). Adding volatile solutes (methyl alcohol) disrupts hydrogen bonding, lowering the boiling point.",
+      "hi": "• <b>अवधारणा:</b> अणुसंख्यक गुणधर्म (Colligative properties)। अवाष्पशील विलेय (नमक) मिलाने से क्वथनांक बढ़ता है और हिमांक घटता है। वाष्पशील विलेय (मिथाइल अल्कोहल) हाइड्रोजन आबंधन को कमजोर करता है, जिससे क्वथनांक घट जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) is incorrect as they have opposite effects on boiling point. Options (b) and (c) are incomplete as both statements are scientifically accurate.",
+      "hi": "• विकल्प (a) गलत है क्योंकि क्वथनांक पर इनका प्रभाव विपरीत होता है। विकल्प (b) और (c) अधूरे हैं क्योंकि दोनों कथन वैज्ञानिक रूप से सही हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Non-volatile solute (Salt) → Boiling Point ↑. Volatile solute (Alcohol) → Boiling Point ↓. • <b>🎯 Next Exam Twist:</b> Why does salt melt ice on roads? (Freezing point depression).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अवाष्पशील विलेय (नमक) → क्वथनांक ↑। वाष्पशील विलेय (अल्कोहल) → क्वथनांक ↓। • <b>🎯 अगला संभावित सवाल:</b> सड़कों पर नमक बर्फ को क्यों पिघलाता है? (हिमांक में अवनमन)।"
+    },
+    "didYouKnow": {
+      "en": "This principle is used in car radiators (antifreeze) to prevent water from boiling or freezing at extreme temperatures.",
+      "hi": "इस सिद्धांत का उपयोग कार रेडिएटर (एंटीफ्रीज) में किया जाता है ताकि पानी को अत्यधिक तापमान पर उबलने या जमने से रोका जा सके।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p34_4_15",
+    "subject": "Science",
+    "topic": "Chemical Kinetics & Catalysis",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following slows down the rate of reaction?",
+      "hi": "निम्नलिखित में से कौन-सी प्रतिक्रिया की दर को धीमा करता है?"
+    },
+    "options": {
+      "en": [
+        "Heterogeneous catalyst",
+        "Catalytic promoter",
+        "Homogeneous catalyst",
+        "None of the above"
+      ],
+      "hi": [
+        "विषमांगी उत्प्रेरक",
+        "उत्प्रेरक वर्धक",
+        "समांगी उत्प्रेरक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Catalysts generally increase the rate of reaction by providing an alternative pathway with lower activation energy. Negative catalysts (inhibitors) slow down reactions, but none of the options provided are inhibitors.",
+      "hi": "• <b>अवधारणा:</b> उत्प्रेरक आमतौर पर सक्रियण ऊर्जा को कम करके अभिक्रिया की दर को बढ़ाते हैं। ऋणात्मक उत्प्रेरक (Inhibitors) दर को धीमा करते हैं, लेकिन दिए गए विकल्पों में कोई भी अवरोधक नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• Heterogeneous (a) and Homogeneous (c) catalysts increase reaction rates. Promoters (b) increase the efficiency of a catalyst.",
+      "hi": "• विषमांगी (a) और समांगी (c) उत्प्रेरक अभिक्रिया की दर बढ़ाते हैं। वर्धक (b) उत्प्रेरक की दक्षता बढ़ाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Catalyst vs. Inhibitor. Catalyst = Speed up; Inhibitor = Slow down. • <b>⚠️ Exam Trap:</b> Do not confuse 'Promoter' (increases catalyst activity) with 'Inhibitor' (decreases reaction rate).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उत्प्रेरक बनाम अवरोधक। उत्प्रेरक = गति बढ़ाना; अवरोधक = गति धीमा करना। • <b>⚠️ परीक्षा ट्रैप:</b> 'वर्धक' (उत्प्रेरक की सक्रियता बढ़ाना) और 'अवरोधक' (अभिक्रिया की दर घटाना) में भ्रमित न हों।"
+    },
+    "didYouKnow": {
+      "en": "Negative catalysts are used in the storage of hydrogen peroxide to prevent its decomposition.",
+      "hi": "हाइड्रोजन पेरोक्साइड के अपघटन को रोकने के लिए उसके भंडारण में ऋणात्मक उत्प्रेरकों का उपयोग किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p34_5_16",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "A substance that easily absorbs moisture from other substances without chemical reaction is called ______.",
+      "hi": "ऐसे पदार्थ को, जो बिना रासायनिक प्रतिक्रिया के अन्य पदार्थों से नमी को आसानी से अवशोषित कर लेते हैं, ______ कहा जाता है।"
+    },
+    "options": {
+      "en": [
+        "Desiccant",
+        "Deliquescent substance",
+        "Hygroscopic substance",
+        "Dehydrating agent",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जलशुष्कक",
+        "प्रस्वेद्य पदार्थ",
+        "लोनिया पदार्थ",
+        "निर्जलीकरण कारक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Desiccants are substances that induce or sustain a state of dryness (desiccation) in their vicinity by absorbing moisture. They work through physical adsorption or chemical absorption.",
+      "hi": "• <b>अवधारणा:</b> जलशुष्कक (Desiccants) वे पदार्थ हैं जो नमी को अवशोषित करके अपने आसपास शुष्कता बनाए रखते हैं। ये भौतिक अधिशोषण या रासायनिक अवशोषण के माध्यम से कार्य करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Deliquescent substances (b) absorb so much moisture they dissolve in it. Dehydrating agents (d) remove water from compounds chemically.",
+      "hi": "• प्रस्वेद्य पदार्थ (b) इतनी नमी सोखते हैं कि वे उसी में घुल जाते हैं। निर्जलीकरण कारक (d) यौगिकों से रासायनिक रूप से पानी निकालते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Desiccant (General drying agent) vs. Deliquescent (Absorbs moisture until it liquefies). • <b>🎯 Next Exam Twist:</b> Silica gel is a common example of a desiccant.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जलशुष्कक (सामान्य सुखाने वाला पदार्थ) बनाम प्रस्वेद्य (नमी सोखकर पिघलने वाला)। • <b>🎯 अगला संभावित सवाल:</b> सिलिका जेल जलशुष्कक का एक सामान्य उदाहरण है।"
+    },
+    "didYouKnow": {
+      "en": "Silica gel packets found in shoe boxes or electronics are desiccants used to prevent mold and corrosion.",
+      "hi": "जूते के डिब्बों या इलेक्ट्रॉनिक्स में पाए जाने वाले सिलिका जेल पैकेट जलशुष्कक होते हैं जिनका उपयोग फफूंदी और जंग को रोकने के लिए किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p34_6_17",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements: 1. Crystallization is the process of extracting crystals of a pure substance from its solution. 2. During crystallization, a bond is established between component atoms and molecules. 3. It is an example of a chemical change. Which of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए : 1. क्रिस्टलीकरण शुद्ध पदार्थ के क्रिस्टलों को उनके विलयन से निकालने की प्रक्रिया है। 2. क्रिस्टलीकरण के दौरान घटक परमाणुओं और अणुओं के बीच एक बंधन स्थापित होता है। 3. यह रासायनिक परिवर्तन का उदाहरण है। ऊपर दिए गए कथनों में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "Only 1 and 2",
+        "Only 1",
+        "None of the above"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Crystallization is a physical separation process. It involves the formation of a solid crystal structure from a solution. It is a physical change, not a chemical one, as no new substance is formed.",
+      "hi": "• <b>अवधारणा:</b> क्रिस्टलीकरण एक भौतिक पृथक्करण प्रक्रिया है। इसमें विलयन से ठोस क्रिस्टल संरचना का निर्माण होता है। यह एक भौतिक परिवर्तन है, रासायनिक नहीं, क्योंकि इसमें कोई नया पदार्थ नहीं बनता है।"
+    },
+    "whyWrong": {
+      "en": "• Statement 3 is wrong because crystallization is a physical change, not a chemical change.",
+      "hi": "• कथन 3 गलत है क्योंकि क्रिस्टलीकरण एक भौतिक परिवर्तन है, रासायनिक परिवर्तन नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Physical Change (Crystallization, Sublimation, Evaporation) vs. Chemical Change (Rusting, Combustion, Digestion). • <b>⚠️ Exam Trap:</b> Many students mistake crystallization for a chemical change because it involves bond formation, but it is purely physical.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> भौतिक परिवर्तन (क्रिस्टलीकरण, उर्ध्वपातन, वाष्पीकरण) बनाम रासायनिक परिवर्तन (जंग लगना, दहन, पाचन)। • <b>⚠️ परीक्षा ट्रैप:</b> कई छात्र क्रिस्टलीकरण को रासायनिक परिवर्तन समझ लेते हैं क्योंकि इसमें बंधन बनते हैं, लेकिन यह पूरी तरह भौतिक है।"
+    },
+    "didYouKnow": {
+      "en": "Crystallization is widely used in the pharmaceutical industry to purify drugs.",
+      "hi": "क्रिस्टलीकरण का उपयोग दवा उद्योग में दवाओं को शुद्ध करने के लिए व्यापक रूप से किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p34_7_18",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Milk is an example of a-",
+      "hi": "दूध उदाहरण है, एक-"
+    },
+    "options": {
+      "en": [
+        "Solution",
+        "Colloidal solution",
+        "Emulsion",
+        "Air solution"
+      ],
+      "hi": [
+        "विलयन का",
+        "कोलाॅइड विलयन का",
+        "इमल्‍शन का",
+        "वायु विलयन का"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Milk is a colloidal system where fat globules are dispersed in water. Specifically, it is an emulsion (liquid-in-liquid colloid).",
+      "hi": "• <b>अवधारणा:</b> दूध एक कोलाइडल प्रणाली है जिसमें वसा की बूंदें पानी में परिक्षिप्त होती हैं। विशेष रूप से, यह एक इमल्शन (द्रव-में-द्रव कोलाइड) है।"
+    },
+    "whyWrong": {
+      "en": "• Solution (a) is a homogeneous mixture (e.g., salt water). Air solution (d) is not a standard chemical term.",
+      "hi": "• विलयन (a) एक समांगी मिश्रण है (जैसे नमक का पानी)। वायु विलयन (d) कोई मानक रासायनिक शब्द नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Milk is both a colloid and an emulsion. If both options are present, 'Emulsion' is more specific. • <b>🎯 Next Exam Twist:</b> Is butter an emulsion? Yes (Water-in-oil).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> दूध कोलाइड और इमल्शन दोनों है। यदि दोनों विकल्प हों, तो 'इमल्शन' अधिक सटीक है। • <b>🎯 अगला संभावित सवाल:</b> क्या मक्खन एक इमल्शन है? हाँ (तेल में पानी)।"
+    },
+    "didYouKnow": {
+      "en": "The protein casein in milk helps stabilize the emulsion of fat in water.",
+      "hi": "दूध में मौजूद प्रोटीन 'केसीन' पानी में वसा के इमल्शन को स्थिर करने में मदद करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_1_19",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "3 July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a colloid?",
+      "hi": "निम्न में कौन-सा कोलाॅइड नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Vinegar",
+        "Smoke",
+        "Blood",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सिरका",
+        "धुआं",
+        "रक्त",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A colloid is a heterogeneous mixture where particle size is between 1 nm and 1000 nm. Vinegar is a true solution (homogenous mixture) of acetic acid in water, not a colloid.",
+      "hi": "• <b>अवधारणा:</b> कोलाॅइड एक विषमांगी मिश्रण है जिसमें कणों का आकार 1 nm से 1000 nm के बीच होता है। सिरका पानी में एसिटिक एसिड का एक वास्तविक विलयन (समांगी मिश्रण) है, कोलाॅइड नहीं।"
+    },
+    "whyWrong": {
+      "en": "• Smoke is an aerosol (solid in gas).<br>• Blood is a complex colloid (cells in plasma).<br>• Both are classic examples of colloids.",
+      "hi": "• धुआं एक एरोसोल है (गैस में ठोस)।<br>• रक्त एक जटिल कोलाॅइड है (प्लाज्मा में कोशिकाएं)।<br>• ये दोनों कोलाॅइड के प्रमुख उदाहरण हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> True Solution (Homogeneous, <1 nm) vs Colloid (Heterogeneous, 1-1000 nm) vs Suspension (>1000 nm).<br>• <b>🎯 Next Exam Twist:</b> Identify the dispersed phase and dispersion medium in 'Fog' (Liquid in Gas).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वास्तविक विलयन (समांगी, <1 nm) बनाम कोलाॅइड (विषमांगी, 1-1000 nm) बनाम निलंबन (>1000 nm)।<br>• <b>🎯 अगला संभावित सवाल:</b> 'कोहरा' (Fog) में परिक्षिप्त प्रावस्था और परिक्षेपण माध्यम की पहचान करें (गैस में द्रव)।"
+    },
+    "didYouKnow": {
+      "en": "Vinegar typically contains 5-8% acetic acid by volume. It is a classic example of a solute-solvent system that forms a clear, transparent solution.",
+      "hi": "सिरका में आमतौर पर आयतन के अनुसार 5-8% एसिटिक एसिड होता है। यह विलेय-विलायक प्रणाली का एक उत्कृष्ट उदाहरण है जो एक स्पष्ट, पारदर्शी विलयन बनाती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_2_20",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "39th Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "39th Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Air is a-",
+      "hi": "वायु एक-"
+    },
+    "options": {
+      "en": [
+        "Compound",
+        "Element",
+        "Mixture",
+        "Electrolyte",
+        "None of the above"
+      ],
+      "hi": [
+        "यौगिक है।",
+        "तत्व है।",
+        "मिश्रण है।",
+        "विद्युत अपघट्य है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Air is a mixture of various gases (Nitrogen, Oxygen, Argon, CO₂, etc.) because its components do not chemically combine in a fixed ratio and retain their individual properties.",
+      "hi": "• <b>अवधारणा:</b> वायु विभिन्न गैसों (नाइट्रोजन, ऑक्सीजन, आर्गन, CO₂ आदि) का मिश्रण है क्योंकि इसके घटक निश्चित अनुपात में रासायनिक रूप से नहीं जुड़ते हैं और अपने व्यक्तिगत गुणों को बनाए रखते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Compound: Components are chemically bonded in a fixed ratio (e.g., H₂O).<br>• Element: Pure substance consisting of one type of atom (e.g., O₂).<br>• Electrolyte: Substance that produces ions in solution.",
+      "hi": "• यौगिक: घटक एक निश्चित अनुपात में रासायनिक रूप से बंधे होते हैं (जैसे H₂O)।<br>• तत्व: एक ही प्रकार के परमाणुओं से बना शुद्ध पदार्थ (जैसे O₂)।<br>• विद्युत अपघट्य: वह पदार्थ जो विलयन में आयन उत्पन्न करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Air is a mixture (physical), while Water (H₂O) is a compound (chemical).<br>• <b>🎯 Next Exam Twist:</b> Which gas is the most abundant in the atmosphere? (Nitrogen ~78%).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वायु एक मिश्रण (भौतिक) है, जबकि जल (H₂O) एक यौगिक (रासायनिक) है।<br>• <b>🎯 अगला संभावित सवाल:</b> वायुमंडल में सबसे प्रचुर मात्रा में कौन सी गैस है? (नाइट्रोजन ~78%)।"
+    },
+    "didYouKnow": {
+      "en": "The composition of dry air is remarkably constant up to an altitude of about 80 km, known as the Homosphere.",
+      "hi": "शुष्क वायु का संगठन लगभग 80 किमी की ऊंचाई तक उल्लेखनीय रूप से स्थिर रहता है, जिसे होमोस्फीयर कहा जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_3_21",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "41st Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "41st Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The gas present in the highest quantity in air is-",
+      "hi": "हवा में जिस गैस की मात्रा सबसे अधिक है, वह है-"
+    },
+    "options": {
+      "en": [
+        "Hydrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "None of the above"
+      ],
+      "hi": [
+        "हाइड्रोजन",
+        "कार्बन डाइऑक्साइड",
+        "ऑक्सीजन",
+        "नाइट्रोजन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nitrogen (N₂) constitutes approximately 78.08% of the Earth's atmosphere by volume, making it the most abundant gas.",
+      "hi": "• <b>अवधारणा:</b> नाइट्रोजन (N₂) आयतन के अनुसार पृथ्वी के वायुमंडल का लगभग 78.08% हिस्सा है, जो इसे सबसे प्रचुर गैस बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen: ~20.95% (2nd most abundant).<br>• Argon: ~0.93% (3rd most abundant).<br>• CO₂: ~0.04%.<br>• Hydrogen: Trace amounts.",
+      "hi": "• ऑक्सीजन: ~20.95% (दूसरी सबसे प्रचुर)।<br>• आर्गन: ~0.93% (तीसरी सबसे प्रचुर)।<br>• CO₂: ~0.04%。<br>• हाइड्रोजन: बहुत कम मात्रा में।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nitrogen is inert and essential for plant growth, unlike Oxygen which is highly reactive.<br>• <b>🎯 Next Exam Twist:</b> Which noble gas is most abundant in the atmosphere? (Argon).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाइट्रोजन अक्रिय है और पौधों की वृद्धि के लिए आवश्यक है, ऑक्सीजन के विपरीत जो अत्यधिक प्रतिक्रियाशील है।<br>• <b>🎯 अगला संभावित सवाल:</b> वायुमंडल में कौन सी नोबल गैस सबसे अधिक प्रचुर है? (आर्गन)।"
+    },
+    "didYouKnow": {
+      "en": "Nitrogen's triple bond makes it very stable and difficult for most organisms to use directly, requiring nitrogen fixation.",
+      "hi": "नाइट्रोजन का त्रि-आबंध इसे बहुत स्थिर बनाता है और अधिकांश जीवों के लिए सीधे उपयोग करना कठिन होता है, जिसके लिए नाइट्रोजन स्थिरीकरण की आवश्यकता होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_4_22",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "65th Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "65th Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The gas found in the highest quantity in the Earth's atmosphere is-",
+      "hi": "पृथ्वी के वातावरण में सबसे प्रचुर मात्रा में पाई जाने वाली गैस है-"
+    },
+    "options": {
+      "en": [
+        "Hydrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "More than one of the above"
+      ],
+      "hi": [
+        "हाइड्रोजन",
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "नाइट्रोजन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nitrogen (N₂) is the most abundant gas in the Earth's atmosphere, accounting for about 78% of the total volume.",
+      "hi": "• <b>अवधारणा:</b> नाइट्रोजन (N₂) पृथ्वी के वायुमंडल में सबसे प्रचुर गैस है, जो कुल आयतन का लगभग 78% है।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen (21%) and Argon (0.9%) follow Nitrogen. CO₂ is a minor component (0.04%).",
+      "hi": "• ऑक्सीजन (21%) और आर्गन (0.9%) नाइट्रोजन के बाद आते हैं। CO₂ एक छोटा घटक (0.04%) है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Atmosphere composition is by volume, not mass.<br>• <b>🎯 Next Exam Twist:</b> Why is Nitrogen used in food packaging? (To prevent oxidation/spoilage).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वायुमंडल का संगठन आयतन के आधार पर है, द्रव्यमान के आधार पर नहीं।<br>• <b>🎯 अगला संभावित सवाल:</b> खाद्य पैकेजिंग में नाइट्रोजन का उपयोग क्यों किया जाता है? (ऑक्सीकरण/खराब होने से रोकने के लिए)।"
+    },
+    "didYouKnow": {
+      "en": "Nitrogen is essential for the synthesis of proteins and nucleic acids in all living organisms.",
+      "hi": "नाइट्रोजन सभी जीवित जीवों में प्रोटीन और न्यूक्लिक एसिड के संश्लेषण के लिए आवश्यक है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_5_23",
+    "subject": "Science",
+    "topic": "Chemistry (Noble Gases)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "46th Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "46th Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which noble gas is not present in the air?",
+      "hi": "वायु में कौन-सी नोबल गैस नहीं होती?"
+    },
+    "options": {
+      "en": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Radon",
+        "None of the above"
+      ],
+      "hi": [
+        "हीलियम",
+        "नियॉन",
+        "ऑर्गन",
+        "रेडॉन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Radon is a radioactive noble gas produced by the decay of radium in the Earth's crust. It is not naturally present in the atmosphere in significant amounts due to its short half-life.",
+      "hi": "• <b>अवधारणा:</b> रेडॉन एक रेडियोधर्मी नोबल गैस है जो पृथ्वी की पपड़ी में रेडियम के क्षय से उत्पन्न होती है। अपने कम अर्ध-आयु काल के कारण यह वायुमंडल में महत्वपूर्ण मात्रा में प्राकृतिक रूप से मौजूद नहीं होती है।"
+    },
+    "whyWrong": {
+      "en": "• Helium, Neon, and Argon are present in trace amounts in the atmosphere (Argon being the most abundant noble gas at ~0.93%).",
+      "hi": "• हीलियम, नियॉन और आर्गन वायुमंडल में बहुत कम मात्रा में मौजूद हैं (आर्गन ~0.93% के साथ सबसे प्रचुर नोबल गैस है)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Radon is the only radioactive noble gas. It is often a hazard in basements due to soil seepage.<br>• <b>🎯 Next Exam Twist:</b> Which noble gas is used in advertising signs? (Neon).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रेडॉन एकमात्र रेडियोधर्मी नोबल गैस है। यह अक्सर मिट्टी के रिसाव के कारण बेसमेंट में खतरा पैदा करती है।<br>• <b>🎯 अगला संभावित सवाल:</b> विज्ञापन संकेतों में किस नोबल गैस का उपयोग किया जाता है? (नियॉन)।"
+    },
+    "didYouKnow": {
+      "en": "Radon is the second leading cause of lung cancer after smoking, as it can accumulate in poorly ventilated buildings.",
+      "hi": "रेडॉन धूम्रपान के बाद फेफड़ों के कैंसर का दूसरा प्रमुख कारण है, क्योंकि यह खराब हवादार इमारतों में जमा हो सकती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_6_24",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following substances will show the Tyndall effect?",
+      "hi": "निम्नलिखित में से कौन-सा पदार्थ टिंडल प्रभाव दिखाएगा?"
+    },
+    "options": {
+      "en": [
+        "Dilute solution of NaCl",
+        "Milk",
+        "Starch solution",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "NaCl का पतला घोल",
+        "दूध",
+        "स्टार्च सॉल्यूशन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Tyndall effect is the scattering of light by colloidal particles. Milk and Starch solution are both colloids, so both exhibit this effect.",
+      "hi": "• <b>अवधारणा:</b> टिंडल प्रभाव कोलाॅइडी कणों द्वारा प्रकाश का प्रकीर्णन है। दूध और स्टार्च सॉल्यूशन दोनों कोलाॅइड हैं, इसलिए दोनों यह प्रभाव दिखाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• NaCl solution is a true solution (particles < 1 nm), which does not scatter light significantly.",
+      "hi": "• NaCl का घोल एक वास्तविक विलयन है (कण < 1 nm), जो प्रकाश को महत्वपूर्ण रूप से प्रकीर्णित नहीं करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> True solutions (salt water) = No Tyndall effect; Colloids (milk, starch) = Tyndall effect.<br>• <b>🎯 Next Exam Twist:</b> Can a suspension show the Tyndall effect? (Yes, but it is often opaque).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वास्तविक विलयन (खारा पानी) = टिंडल प्रभाव नहीं; कोलाॅइड (दूध, स्टार्च) = टिंडल प्रभाव।<br>• <b>🎯 अगला संभावित सवाल:</b> क्या निलंबन (suspension) टिंडल प्रभाव दिखा सकता है? (हाँ, लेकिन यह अक्सर अपारदर्शी होता है)।"
+    },
+    "didYouKnow": {
+      "en": "The Tyndall effect is why you can see a beam of light in a dusty room or through a forest canopy (sunbeams).",
+      "hi": "टिंडल प्रभाव के कारण ही आप धूल भरे कमरे में या जंगल की छतरी (सूर्य की किरणें) के माध्यम से प्रकाश की किरण देख सकते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_7_25",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "26 August 2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The release of molecular oxygen from leaves is which physical process?",
+      "hi": "आणविक ऑक्सीजन का पत्तियों से निकलना कौन-सी भौतिक क्रिया है?"
+    },
+    "options": {
+      "en": [
+        "Diffusion",
+        "Transpiration",
+        "Osmosis",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विसरण",
+        "वाष्पोत्सर्जन",
+        "परासरण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Diffusion is the movement of molecules from a region of higher concentration to lower concentration. Oxygen produced during photosynthesis diffuses out of the leaves through stomata.",
+      "hi": "• <b>अवधारणा:</b> विसरण अणुओं का उच्च सांद्रता वाले क्षेत्र से निम्न सांद्रता वाले क्षेत्र की ओर गति करना है। प्रकाश संश्लेषण के दौरान उत्पन्न ऑक्सीजन रंध्रों (stomata) के माध्यम से पत्तियों से बाहर निकलती है।"
+    },
+    "whyWrong": {
+      "en": "• Transpiration: Loss of water vapor from leaves.<br>• Osmosis: Movement of water across a semi-permeable membrane.",
+      "hi": "• वाष्पोत्सर्जन: पत्तियों से जलवाष्प का नुकसान।<br>• परासरण: अर्ध-पारगम्य झिल्ली के माध्यम से पानी की गति।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diffusion (gases) vs Osmosis (water/solvent).<br>• <b>🎯 Next Exam Twist:</b> Which part of the leaf controls gas exchange? (Stomata).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विसरण (गैसें) बनाम परासरण (पानी/विलायक)।<br>• <b>🎯 अगला संभावित सवाल:</b> पत्ती का कौन सा भाग गैस विनिमय को नियंत्रित करता है? (रंध्र/Stomata)।"
+    },
+    "didYouKnow": {
+      "en": "Photosynthesis is the only biological process that releases oxygen as a byproduct, which is essential for aerobic life on Earth.",
+      "hi": "प्रकाश संश्लेषण एकमात्र जैविक प्रक्रिया है जो उप-उत्पाद के रूप में ऑक्सीजन छोड़ती है, जो पृथ्वी पर एरोबिक जीवन के लिए आवश्यक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p35_8_26",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "68th Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "68th Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Find the odd one out.",
+      "hi": "विषम का पता लगाइए।"
+    },
+    "options": {
+      "en": [
+        "Ripening of fruit",
+        "Setting of cement",
+        "Burning of coal",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "फल का पकना",
+        "सीमेंट की सेटिंग",
+        "कोयले का जलना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> All three (Ripening of fruit, Setting of cement, Burning of coal) are chemical changes. Since the question asks for the odd one and all are chemical changes, 'None of the above' is the correct choice as there is no odd one.",
+      "hi": "• <b>अवधारणा:</b> तीनों (फल का पकना, सीमेंट की सेटिंग, कोयले का जलना) रासायनिक परिवर्तन हैं। चूंकि प्रश्न विषम के बारे में पूछता है और सभी रासायनिक परिवर्तन हैं, इसलिए 'उपर्युक्त में से कोई नहीं' सही विकल्प है क्योंकि कोई विषम नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• All options are examples of irreversible chemical changes. There is no physical change listed to act as an 'odd one'.",
+      "hi": "• सभी विकल्प अपरिवर्तनीय रासायनिक परिवर्तनों के उदाहरण हैं। 'विषम' के रूप में कार्य करने के लिए कोई भौतिक परिवर्तन सूचीबद्ध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chemical change (new substance formed, irreversible) vs Physical change (state change, reversible).<br>• <b>🎯 Next Exam Twist:</b> Is melting of ice a chemical change? (No, physical).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रासायनिक परिवर्तन (नया पदार्थ बनता है, अपरिवर्तनीय) बनाम भौतिक परिवर्तन (अवस्था परिवर्तन, प्रतिवर्ती)।<br>• <b>🎯 अगला संभावित सवाल:</b> क्या बर्फ का पिघलना रासायनिक परिवर्तन है? (नहीं, भौतिक)।"
+    },
+    "didYouKnow": {
+      "en": "Setting of cement is an exothermic chemical reaction involving hydration of calcium silicates.",
+      "hi": "सीमेंट की सेटिंग कैल्शियम सिलिकेट्स के जलयोजन (hydration) से जुड़ी एक ऊष्माक्षेपी रासायनिक प्रतिक्रिया है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p36_1_27",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "15.05.2022",
+      "shift": "Morning"
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Morning",
+    "q": {
+      "en": "Which of the following characteristics is NOT a feature of a chemical change?",
+      "hi": "निम्नलिखित विशेषताओं में से कौन-सी रासायनिक परिवर्तन की विशेषता नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Being irreversible",
+        "Formation of new substances",
+        "No net change in energy",
+        "Absorption of energy",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अनुत्क्रमणीय होना",
+        "नए पदार्थ बनना",
+        "ऊर्जा में कोई निवल परिवर्तन नहीं होना",
+        "ऊर्जा का अवशोषण होना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Chemical changes involve the breaking and forming of chemical bonds, which inherently involves energy changes (exothermic or endothermic). A chemical change is typically irreversible, results in new substances, and involves energy exchange.",
+      "hi": "रासायनिक परिवर्तनों में रासायनिक बंधों का टूटना और बनना शामिल है, जिसमें अनिवार्य रूप से ऊर्जा परिवर्तन (ऊष्माक्षेपी या ऊष्माशोषी) शामिल होते हैं। रासायनिक परिवर्तन आमतौर पर अनुत्क्रमणीय होते हैं, नए पदार्थ बनाते हैं और इनमें ऊर्जा का आदान-प्रदान होता है।"
+    },
+    "whyWrong": {
+      "en": "Irreversibility is a hallmark of chemical changes. Formation of new substances is the definition of a chemical reaction. Energy absorption (endothermic) is a common feature of many chemical reactions.",
+      "hi": "अनुत्क्रमणीयता रासायनिक परिवर्तनों की एक पहचान है। नए पदार्थों का निर्माण रासायनिक अभिक्रिया की परिभाषा है। ऊर्जा का अवशोषण (ऊष्माशोषी) कई रासायनिक अभिक्रियाओं की एक सामान्य विशेषता है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Physical change (reversible, no new substance) vs Chemical change (irreversible, new substance formed). ⚠️ Exam Trap: Chemical reactions almost always involve enthalpy changes (ΔH ≠ 0).",
+      "hi": "⚡ कन्फ़्यूज़न किलर: भौतिक परिवर्तन (उत्क्रमणीय, कोई नया पदार्थ नहीं) बनाम रासायनिक परिवर्तन (अनुत्क्रमणीय, नया पदार्थ बनता है)। ⚠️ परीक्षा ट्रैप: रासायनिक अभिक्रियाओं में लगभग हमेशा एन्थैल्पी परिवर्तन (ΔH ≠ 0) शामिल होता है।"
+    },
+    "didYouKnow": {
+      "en": "The rusting of iron is a classic example of a slow chemical change, whereas the burning of magnesium ribbon is a fast chemical change.",
+      "hi": "लोहे में जंग लगना धीमी रासायनिक परिवर्तन का एक उत्कृष्ट उदाहरण है, जबकि मैग्नीशियम रिबन का जलना एक तीव्र रासायनिक परिवर्तन है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p36_2_28",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": "Morning"
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "Morning",
+    "q": {
+      "en": "The process in which atmospheric carbon dioxide is converted into carbohydrates during photosynthesis is:",
+      "hi": "वह प्रक्रिया, जिसमें प्रकाश-संश्लेषण के दौरान वायुमंडलीय कार्बन डाइऑक्साइड को कार्बोहाइड्रेट में परिवर्तित किया जाता है, है -"
+    },
+    "options": {
+      "en": [
+        "Oxidation",
+        "Reduction",
+        "Hydrolysis",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ऑक्सीकरण",
+        "अपचयन",
+        "जलीय-विश्लेषण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In photosynthesis, CO₂ is reduced to glucose (carbohydrate). The addition of hydrogen or removal of oxygen from CO₂ defines reduction.",
+      "hi": "प्रकाश-संश्लेषण में, CO₂ को ग्लूकोज (कार्बोहाइड्रेट) में अपचयित (reduce) किया जाता है। CO₂ में हाइड्रोजन का जुड़ना या ऑक्सीजन का हटना अपचयन को परिभाषित करता है।"
+    },
+    "whyWrong": {
+      "en": "Oxidation is the loss of electrons or gain of oxygen; here, water is oxidized to oxygen. Hydrolysis involves the breakdown of a compound by water.",
+      "hi": "ऑक्सीकरण इलेक्ट्रॉनों का नुकसान या ऑक्सीजन का लाभ है; यहाँ, जल का ऑक्सीकरण ऑक्सीजन में होता है। जलीय-विश्लेषण में जल द्वारा यौगिक का टूटना शामिल है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: In photosynthesis, CO₂ is reduced (gains H), while H₂O is oxidized (loses H). 🎯 Next Exam Twist: Which molecule acts as the electron donor in photosynthesis? (Answer: Water/H₂O).",
+      "hi": "⚡ कन्फ़्यूज़न किलर: प्रकाश-संश्लेषण में, CO₂ अपचयित (H प्राप्त करता है) होता है, जबकि H₂O ऑक्सीकृत (H खोता है) होता है। 🎯 अगला संभावित सवाल: प्रकाश-संश्लेषण में कौन सा अणु इलेक्ट्रॉन दाता के रूप में कार्य करता है? (उत्तर: जल/H₂O)।"
+    },
+    "didYouKnow": {
+      "en": "Photosynthesis is the primary source of organic matter on Earth and is responsible for maintaining atmospheric oxygen levels.",
+      "hi": "प्रकाश-संश्लेषण पृथ्वी पर कार्बनिक पदार्थों का प्राथमिक स्रोत है और वायुमंडलीय ऑक्सीजन के स्तर को बनाए रखने के लिए जिम्मेदार है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p36_3_29",
+    "subject": "Science",
+    "topic": "Chemistry (Metals & Alloys)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "13.12.2024",
+      "shift": "Morning"
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Morning",
+    "q": {
+      "en": "Which of the following pairs will give a displacement reaction?",
+      "hi": "निम्नलिखित में से कौन-सा जोड़ा विस्थापन प्रतिक्रिया देगा?"
+    },
+    "options": {
+      "en": [
+        "AgNO₃ solution and copper metal",
+        "NaCl solution and copper metal",
+        "FeSO₄ solution and copper silver metal",
+        "MgCl₂ solution and aluminium metal",
+        "None of the above"
+      ],
+      "hi": [
+        "AgNO₃ विलयन और कॉपर धातु",
+        "NaCl विलयन और कॉपर धातु",
+        "FeSO₄ विलयन और कॉपर सिल्वर धातु",
+        "MgCl₂ विलयन और एल्युमीनियम धातु",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A more reactive metal displaces a less reactive metal from its salt solution. Reactivity Series: Cu > Ag. Therefore, Cu displaces Ag from AgNO₃ solution.",
+      "hi": "एक अधिक प्रतिक्रियाशील धातु अपने लवण विलयन से कम प्रतिक्रियाशील धातु को विस्थापित कर देती है। प्रतिक्रियाशीलता श्रेणी: Cu > Ag. इसलिए, Cu, AgNO₃ विलयन से Ag को विस्थापित करता है।"
+    },
+    "whyWrong": {
+      "en": "Cu is less reactive than Na (Sodium is at the top of the series). Cu is less reactive than Fe. Al is less reactive than Mg.",
+      "hi": "Cu, Na से कम प्रतिक्रियाशील है (सोडियम श्रेणी में सबसे ऊपर है)। Cu, Fe से कम प्रतिक्रियाशील है। Al, Mg से कम प्रतिक्रियाशील है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Remember the reactivity series: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Ag > Au. ⚠️ Exam Trap: Do not confuse displacement with double displacement reactions.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: प्रतिक्रियाशीलता श्रेणी याद रखें: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Ag > Au. ⚠️ परीक्षा ट्रैप: विस्थापन को द्विविस्थापन अभिक्रियाओं के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The reactivity series is based on the standard electrode potential of metals. Metals with more negative standard reduction potentials are more reactive.",
+      "hi": "प्रतिक्रियाशीलता श्रेणी धातुओं के मानक इलेक्ट्रोड विभव पर आधारित है। अधिक ऋणात्मक मानक अपचयन विभव वाली धातुएं अधिक प्रतिक्रियाशील होती हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p36_4_30",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "10.12.2023",
+      "shift": "Morning"
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "Morning",
+    "q": {
+      "en": "The reaction in which the oxidation number decreases is called:",
+      "hi": "अभिक्रिया, जिसमें ऑक्सीकरण संख्या घटती है, को कहा जाता है-"
+    },
+    "options": {
+      "en": [
+        "Reduction",
+        "Oxidation",
+        "Redox reaction",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अपचयन",
+        "उपचयन",
+        "अपोपचय अभिक्रिया",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Reduction is defined as the gain of electrons or a decrease in oxidation number. Mnemonic: OIL RIG (Oxidation Is Loss, Reduction Is Gain of electrons).",
+      "hi": "अपचयन को इलेक्ट्रॉनों के लाभ या ऑक्सीकरण संख्या में कमी के रूप में परिभाषित किया गया है। स्मृति सहायक: OIL RIG (ऑक्सीकरण इलेक्ट्रॉनों का नुकसान है, अपचयन इलेक्ट्रॉनों का लाभ है)।"
+    },
+    "whyWrong": {
+      "en": "Oxidation is the increase in oxidation number or loss of electrons. Redox reaction involves both oxidation and reduction occurring simultaneously.",
+      "hi": "उपचयन (ऑक्सीकरण) ऑक्सीकरण संख्या में वृद्धि या इलेक्ट्रॉनों का नुकसान है। अपोपचय (रेडॉक्स) अभिक्रिया में ऑक्सीकरण और अपचयन दोनों एक साथ होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Oxidation = Increase in oxidation state; Reduction = Decrease in oxidation state. 🎯 Next Exam Twist: In a redox reaction, the substance that undergoes reduction is called the 'oxidizing agent'.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: ऑक्सीकरण = ऑक्सीकरण अवस्था में वृद्धि; अपचयन = ऑक्सीकरण अवस्था में कमी। 🎯 अगला संभावित सवाल: रेडॉक्स अभिक्रिया में, जो पदार्थ अपचयित होता है उसे 'ऑक्सीकारक' कहा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Redox reactions are essential for life; cellular respiration is a series of redox reactions that generate ATP.",
+      "hi": "रेडॉक्स अभिक्रियाएं जीवन के लिए आवश्यक हैं; कोशिकीय श्वसन रेडॉक्स अभिक्रियाओं की एक श्रृंखला है जो ATP उत्पन्न करती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p36_5_31",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "01.03.2024",
+      "shift": "Morning"
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Morning",
+    "q": {
+      "en": "In which of the following options are the materials arranged in increasing order of the force of attraction between their particles?",
+      "hi": "निम्नलिखित विकल्पों में से किसी एक विकल्प में सामग्रियों को उनके कणों के बीच के आकर्षण - बल के बढ़ते क्रम में व्यवस्थित किया गया है। सही विकल्प चुनिए।"
+    },
+    "options": {
+      "en": [
+        "Hydrogen gas, water, iron metal",
+        "Air, salt, juice",
+        "Salt, juice, air",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "हाइड्रोजन गैस, पानी, लौह धातु",
+        "वायु, नमक, रस",
+        "नमक, रस, वायु",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Intermolecular force of attraction is highest in solids, moderate in liquids, and lowest in gases. Order: Gas < Liquid < Solid. Hydrogen gas (gas) < Water (liquid) < Iron (solid).",
+      "hi": "अंतराणुक आकर्षण बल ठोस में सबसे अधिक, द्रव में मध्यम और गैस में सबसे कम होता है। क्रम: गैस < द्रव < ठोस। हाइड्रोजन गैस (गैस) < पानी (द्रव) < लोहा (ठोस)।"
+    },
+    "whyWrong": {
+      "en": "Air (gas) < Salt (solid) < Juice (liquid) is incorrect. Salt (solid) > Juice (liquid) > Air (gas) is decreasing order.",
+      "hi": "वायु (गैस) < नमक (ठोस) < रस (द्रव) गलत क्रम है। नमक (ठोस) > रस (द्रव) > वायु (गैस) घटता हुआ क्रम है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Solid particles are tightly packed (high force), gas particles are far apart (low force). 🎯 Next Exam Twist: Which state of matter has the highest kinetic energy? (Answer: Gas).",
+      "hi": "⚡ कन्फ़्यूज़न किलर: ठोस कण कसकर पैक होते हैं (उच्च बल), गैस के कण दूर-दूर होते हैं (कम बल)। 🎯 अगला संभावित सवाल: पदार्थ की किस अवस्था में गतिज ऊर्जा सबसे अधिक होती है? (उत्तर: गैस)।"
+    },
+    "didYouKnow": {
+      "en": "The state of matter is determined by the balance between intermolecular forces (pulling together) and thermal energy (pushing apart).",
+      "hi": "पदार्थ की अवस्था अंतराणुक बलों (एक साथ खींचने) और तापीय ऊर्जा (अलग धकेलने) के बीच संतुलन द्वारा निर्धारित होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p36_6_32",
+    "subject": "Science",
+    "topic": "Alcohols (Physical Properties)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "19.07.2024",
+      "shift": "Morning"
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Morning",
+    "q": {
+      "en": "In the production of which type of medicine can ethyl alcohol be used?",
+      "hi": "निम्न में किस प्रकार की दवाई उत्पादन में इथाइल एल्कोहल का उपयोग किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Anti-pyretic",
+        "Anti-septic",
+        "Anti-allergic",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एंटी पाइरेटिक",
+        "एंटी सेप्टिक",
+        "एंटी एलर्जिक",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ethyl alcohol (Ethanol) is a versatile solvent used in pharmaceuticals. It is used in the preparation of various medicines including antiseptics, antipyretics, and anti-allergics.",
+      "hi": "इथाइल अल्कोहल (इथेनॉल) फार्मास्यूटिकल्स में उपयोग किया जाने वाला एक बहुमुखी विलायक है। इसका उपयोग एंटीसेप्टिक्स, एंटीपायरेटिक्स और एंटी-एलर्जिक सहित विभिन्न दवाओं की तैयारी में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "Since it is used in all three (antiseptic, antipyretic, anti-allergic), option (d) is the correct choice.",
+      "hi": "चूंकि इसका उपयोग तीनों (एंटीसेप्टिक, एंटीपायरेटिक, एंटी-एलर्जिक) में किया जाता है, इसलिए विकल्प (d) सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Ethanol is a solvent, not the active drug itself in most cases. ⚠️ Exam Trap: Do not assume it is only an antiseptic; it is a universal solvent in drug formulations.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: इथेनॉल एक विलायक है, न कि अधिकांश मामलों में सक्रिय दवा। ⚠️ परीक्षा ट्रैप: यह न मानें कि यह केवल एक एंटीसेप्टिक है; यह दवा निर्माण में एक सार्वभौमिक विलायक है।"
+    },
+    "didYouKnow": {
+      "en": "Ethanol is also used as a fuel additive and in the production of vinegar (acetic acid) via fermentation.",
+      "hi": "इथेनॉल का उपयोग ईंधन योज्य के रूप में और किण्वन के माध्यम से सिरका (एसिटिक एसिड) के उत्पादन में भी किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_1_33",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher Recruitment Exam",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher Recruitment Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is NOT a characteristic of a solid?",
+      "hi": "निम्नलिखित में से कौन-सा ठोस की विशेषता नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Molecules closely packed",
+        "Ability to flow easily",
+        "Definite shape",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अणु बारीकी से पैक किए गए",
+        "आसानी से बहने की क्षमता",
+        "निश्चित आकार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Solids have strong intermolecular forces, giving them a fixed volume and rigid shape; they do not possess fluidity.<br>• <b>Explanation:</b> Fluidity (ability to flow easily) is a characteristic property of liquids and gases, not solids.",
+      "hi": "• <b>अवधारणा:</b> ठोसों में प्रबल अंतर-आणविक बल होते हैं, जिसके कारण उनका आयतन और आकार निश्चित होता है; इनमें तरलता (बहाव) नहीं होती है।<br>• <b>स्पष्टीकरण:</b> आसानी से बहने की क्षमता (तरलता) द्रव और गैसों का मुख्य गुण है, ठोस का नहीं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> True characteristic — solid particles are tightly held together in a fixed structure.<br>• <b>Option (c):</b> True characteristic — solids maintain a definite shape due to strong cohesion.",
+      "hi": "• <b>विकल्प (a):</b> सही विशेषता है — ठोसों के अणु पास-पास (निबिड़ संकुलित) होते हैं।<br>• <b>विकल्प (c):</b> सही विशेषता है — ठोसों का आकार निश्चित और दृढ़ होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fluids = Liquids + Gases (capable of flow). Solids = Rigid structures (resist shear stress).<br>• <b>⚠️ Exam Trap:</b> Amorphous solids (like window glass) are supercooled liquids and can flow extremely slowly over decades.<br>• <b>🎯 Next Exam Twist:</b> BPSC frequently tests whether Glass is crystalline or amorphous (Answer: Amorphous solid / Supercooled liquid).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तरल (Fluids) = द्रव + गैस (बहने में सक्षम)। ठोस = दृढ़ संरचना (बहाव अनुपस्थित)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> अक्रिस्टलीय ठोस (जैसे कांच) अतिशीतित द्रव (Supercooled liquids) होते हैं जो दशकों में अत्यंत धीमी गति से बह सकते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> कांच को क्रिस्टलीय या अक्रिस्टलीय किस श्रेणी में रखा जाता है (उत्तर: अक्रिस्टलीय ठोस / अतिशीतित द्रव)।"
+    },
+    "didYouKnow": {
+      "en": "Quartz is a crystalline solid with a long-range repeating atomic pattern, whereas Quartz Glass is an amorphous solid with short-range order — yet both share the exact same chemical formula (SiO₂)!",
+      "hi": "क्वार्ट्ज एक क्रिस्टलीय ठोस है जिसमें लंबी दूरी का परमाणविक क्रम होता है, जबकि क्वार्ट्ज कांच एक अक्रिस्टलीय ठोस है — दोनों का रासायनिक सूत्र (SiO₂) बिल्कुल समान है!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_2_34",
+    "subject": "Science",
+    "topic": "Chemical Bonding & Thermodynamics",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Prelims",
+      "date": "13 December 2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following are exothermic processes?\n(i) Evaporation of water\n(ii) Dilution of sulfuric acid (H₂SO₄)\n(iii) Reaction of water with quicklime\n(iv) Sublimation of camphor (crystal)",
+      "hi": "निम्नलिखित में से कौन-सी ऊष्माक्षेपी प्रक्रियाएं हैं?\n(i) पानी का वाष्पीकरण\n(ii) सल्फ्यूरिक अम्ल (H₂SO₄) का तनुकरण\n(iii) बिना बूझे चूने के साथ पानी की प्रतिक्रिया\n(iv) कपूर (क्रिस्टल) का उर्ध्वपातन"
+    },
+    "options": {
+      "en": [
+        "(iii) and (iv)",
+        "(ii) and (iii)",
+        "(i) and (iv)",
+        "(i) and (ii)"
+      ],
+      "hi": [
+        "(iii) और (iv)",
+        "(ii) और (iii)",
+        "(i) और (iv)",
+        "(i) और (ii)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Exothermic reactions release thermal energy to the surroundings (ΔH < 0).<br>• <b>Explanation:</b> Dilution of concentrated H₂SO₄ releases a large amount of heat. Similarly, quicklime (CaO) reacting with water to form slaked lime [Ca(OH)₂] is a highly exothermic reaction.",
+      "hi": "• <b>अवधारणा:</b> ऊष्माक्षेपी (Exothermic) अभिक्रियाओं में पर्यावरण में ऊष्मा ऊर्जा उत्सर्जित होती है (ΔH < 0)।<br>• <b>स्पष्टीकरण:</b> सांद्र H₂SO₄ का तनुकरण तथा बिना बुझे चूने (CaO) की जल से अभिक्रिया दोनों अत्यधिक ऊष्मा उत्पन्न करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Statement (i) - Evaporation of water:</b> Endothermic process (absorbs heat from surroundings to convert liquid to vapor).<br>• <b>Statement (iv) - Sublimation of camphor:</b> Endothermic process (absorbs energy to change directly from solid to gas).",
+      "hi": "• <b>कथन (i) - पानी का वाष्पीकरण:</b> ऊष्माशोषी (Endothermic) प्रक्रिया है (ऊष्मा का अवशोषण होता है)।<br>• <b>कथन (iv) - कपूर का उर्ध्वपातन:</b> ऊष्माशोषी प्रक्रिया है (ठोस से सीधे गैस में बदलने हेतु ऊर्जा अवशोषित होती है)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Exothermic = Heat Released (ΔH < 0, e.g., Respiration, Combustion, Dilution of Acid). Endothermic = Heat Absorbed (ΔH > 0, e.g., Photosynthesis, Evaporation, Sublimation).<br>• <b>⚠️ Exam Trap:</b> Always add Acid to Water slowly with constant stirring, NEVER Water to Acid, to prevent explosive heat release.<br>• <b>🎯 Next Exam Twist:</b> Human cellular respiration is an exothermic biological oxidation reaction (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऊष्माक्षेपी = ऊष्मा उत्सर्जन (ΔH < 0, जैसे- श्वसन, दहन, अम्ल का तनुकरण)। ऊष्माशोषी = ऊष्मा अवशोषण (ΔH > 0, जैसे- प्रकाश संश्लेषण, वाष्पीकरण, उर्ध्वपातन)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> सांद्र अम्ल में पानी मिलाने के बजाय हमेशा पानी में धीरे-धीरे अम्ल मिलाया जाता है ताकि ऊष्मा का अचानक विस्फोट न हो।<br>• <b>🎯 अगला संभावित सवाल:</b> मानव कोशिकीय श्वसन एक जैविक ऊष्माक्षेपी ऑक्सीकरण अभिक्रिया (Exothermic Reaction) है।"
+    },
+    "didYouKnow": {
+      "en": "The reaction between quicklime (CaO) and water releases enough intense heat to instantly bring the surrounding water to a boiling point!",
+      "hi": "बिना बुझे चूने (CaO) में जल मिलाने पर इतना तीव्र ऊष्मा का उत्सर्जन होता है कि बर्तन का पानी उबलने लगता है!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_3_35",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Prelims",
+      "date": "13 December 2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following represents the suitable condition for the liquefaction of gases?",
+      "hi": "निम्नलिखित में से कौन गैसों के द्रवीकरण के लिए उपयुक्त स्थिति का प्रतिनिधित्व करता है?"
+    },
+    "options": {
+      "en": [
+        "Low temperature, high pressure",
+        "Low temperature, low pressure",
+        "High temperature, high pressure",
+        "High temperature, low pressure"
+      ],
+      "hi": [
+        "कम तापमान, उच्च दाब",
+        "कम तापमान, कम दाब",
+        "उच्च तापमान, उच्च दाब",
+        "उच्च तापमान, कम दाब"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Liquefaction requires reducing molecular kinetic energy so intermolecular attractive forces can pull gas molecules into a condensed liquid phase.<br>• <b>Explanation:</b> Low temperature decreases kinetic energy, while High pressure forces molecules close together.",
+      "hi": "• <b>अवधारणा:</b> गैसों के द्रवीकरण के लिए अणुओं की गतिज ऊर्जा को कम करना और उनके बीच के आकर्षण बलों को बढ़ाना आवश्यक होता है।<br>• <b>स्पष्टीकरण:</b> कम तापमान अणुओं की गतिज ऊर्जा घटाता है, जबकि उच्च दाब उन्हें पास-पास लाकर अंतर-आणविक बलों को प्रभावी बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (b):</b> Low pressure allows molecules to stay far apart, preventing liquefaction.<br>• <b>Option (c):</b> High temperature provides high kinetic energy, keeping molecules in the gas phase.<br>• <b>Option (d):</b> High temperature and low pressure is the ideal gas behavior condition (farthest from liquefaction).",
+      "hi": "• <b>विकल्प (b):</b> कम दाब से अणु दूर-दूर रहते हैं, द्रवीकरण संभव नहीं होता।<br>• <b>विकल्प (c):</b> उच्च तापमान अणुओं को अत्यधिक गतिज ऊर्जा देता है जिससे वे दूर भागते हैं।<br>• <b>विकल्प (d):</b> यह स्थिति आदर्श गैस (Ideal Gas) के व्यवहार की है जो द्रवीकरण के ठीक विपरीत है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Real Gas → Liquid: Low T + High P. Real Gas → Ideal Gas behavior: High T + Low P.<br>• <b>⚠️ Exam Trap:</b> A gas CANNOT be liquefied above its Critical Temperature (T_c), regardless of how much pressure is applied!<br>• <b>🎯 Next Exam Twist:</b> Andrews Curves demonstrate that the Critical Temperature of CO₂ is 31.1°C, above which CO₂ remains strictly gaseous.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वास्तविक गैस → द्रव: निम्न ताप + उच्च दाब। वास्तविक गैस → आदर्श गैस व्यवहार: उच्च ताप + निम्न दाब।<br>• <b>⚠️ परीक्षा ट्रैप:</b> क्रांतिक ताप (Critical Temperature) के ऊपर गैस को केवल दाब बढ़ाकर कभी द्रवीभूत नहीं किया जा सकता।<br>• <b>🎯 अगला संभावित सवाल:</b> CO₂ का क्रांतिक तापमान 31.1°C होता है; इसके ऊपर CO₂ केवल गैसीय अवस्था में ही रह सकती है।"
+    },
+    "didYouKnow": {
+      "en": "LPG (Liquefied Petroleum Gas, mostly propane and butane) is kept under high pressure inside domestic cylinders, maintaining it as a liquid at room temperature until the valve is opened!",
+      "hi": "रसोई गैस (LPG - प्रोपेन और ब्यूटेन) को सिलेंडर में अत्यधिक उच्च दाब पर भरा जाता है ताकि वह कमरे के ताप पर भी द्रव अवस्था में बनी रहे!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_4_36",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Prelims",
+      "date": "13 December 2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a component of a soda-acid fire extinguisher?",
+      "hi": "निम्नलिखित में से कौन-सा सोडा अम्ल अग्निशामक का घटक है?"
+    },
+    "options": {
+      "en": [
+        "Concentrated sulfuric acid and aluminium sulfate",
+        "Dilute sulfuric acid and sodium carbonate",
+        "Dilute sulfuric acid and bicarbonate solution",
+        "Concentrated sulfuric acid and sodium carbonate solution"
+      ],
+      "hi": [
+        "सांद्र सल्फ्यूरिक अम्ल और एल्युमीनियम सल्फेट",
+        "तनु सल्फ्यूरिक अम्ल और सोडियम कार्बोनेट",
+        "तनु सल्फ्यूरिक अम्ल और बाइकार्बोनेट विलयन",
+        "सांद्र सल्फ्यूरिक अम्ल और सोडियम कार्बोनेट विलयन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Soda-acid fire extinguishers generate carbon dioxide (CO₂) through an acid-base neutralization reaction.<br>• <b>Reaction:</b> 2NaHCO₃ + H₂SO₄ → Na₂SO₄ + 2H₂O + 2CO₂↑.<br>• <b>Explanation:</b> Dilute sulfuric acid reacts with sodium bicarbonate solution to rapidly evolve CO₂ gas, displacing atmospheric oxygen around the fire.",
+      "hi": "• <b>अवधारणा:</b> सोडा-अम्ल अग्निशामक में अम्ल-क्षार अभिक्रिया के द्वारा कार्बन डाइऑक्साइड (CO₂) गैस उत्पन्न होती है।<br>• <b>रासायनिक समीकरण:</b> 2NaHCO₃ + H₂SO₄ → Na₂SO₄ + 2H₂O + 2CO₂↑।<br>• <b>स्पष्टीकरण:</b> तनु सल्फ्यूरिक अम्ल और सोडियम बाइकार्बोनेट (बेकिंग सोडा) के विलयन की परस्पर अभिक्रिया से निकली CO₂ गैस ऑक्सीजन आपूर्ति काटकर आग बुझाती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Aluminium sulfate is used in foam-type extinguishers, not soda-acid.<br>• <b>Option (b):</b> Sodium carbonate (Na₂CO₃) is washing soda; sodium bicarbonate (NaHCO₃) is the required constituent.<br>• <b>Option (d):</b> Concentrated H₂SO₄ is dangerous and not used; dilute acid ensures controlled gas release.",
+      "hi": "• <b>विकल्प (a):</b> एल्युमीनियम सल्फेट का प्रयोग झाग वाले (Foam-type) अग्निशामक उपकरणों में होता है।<br>• <b>विकल्प (b):</b> सोडियम कार्बोनेट धावन सोडा है; अग्निशामक में सोडियम बाइकार्बोनेट (मीठा सोडा) प्रयुक्त होता है।<br>• <b>विकल्प (d):</b> नियंत्रित अभिक्रिया के लिए सांद्र की जगह तनु H₂SO₄ का उपयोग किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Soda-Acid Extinguisher = Dilute H₂SO₄ + NaHCO₃. Foam Extinguisher = Aluminium Sulfate + NaHCO₃.<br>• <b>⚠️ Exam Trap:</b> CO₂ extinguishers do not conduct electricity, making them ideal for electrical (Class C) fires where water cannot be used.<br>• <b>🎯 Next Exam Twist:</b> Modern portable dry powder fire extinguishers use pressurized sodium or potassium bicarbonate powder.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सोडा-अम्ल अग्निशामक = तनु H₂SO₄ + सोडियम बाइकार्बोनेट। झाग (Foam) अग्निशामक = एल्युमीनियम सल्फेट + NaHCO₃।<br>• <b>⚠️ परीक्षा ट्रैप:</b> CO₂ विद्युत का कुचालक है इसलिए इसका प्रयोग बिजली से लगी आग बुझाने में सुरक्षित होता है, जहाँ जल का उपयोग वर्जित है।<br>• <b>🎯 अगला संभावित सवाल:</b> शुष्क रासायनिक पाउडर अग्निशामक में सोडियम या पोटेशियम बाइकार्बोनेट पाउडर का प्रयोग किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "CO₂ gas is heavier than air, so it forms a blanket over the burning material, cutting off oxygen and extinguishing flames cleanly without leaving messy chemical residues!",
+      "hi": "CO₂ गैस हवा से भारी होने के कारण जलती वस्तु पर एक आवरण बना लेती है, जिससे बिना कोई अवशेष छोड़े आग तुरंत बुझ जाती है!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_5_1",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of PHBV biodegradable polymer?",
+      "hi": "PHBV बायोडिग्रेडेबल पॉलीमर का पूर्ण रूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Polyhydroxy butyl vanillin",
+        "Poly hydroxy butane veratric acid",
+        "Poly(3-hydroxybutyrate-co-3-hydroxyvalerate)",
+        "Poly hydroxy butyric acid veratric acid"
+      ],
+      "hi": [
+        "पॉलीहाइड्रॉक्सी ब्यूटाइल वैनिलीन",
+        "पॉली हाइड्रॉक्सी ब्यूटेन वेराट्रिक एसिड",
+        "पॉली (3-हाइड्रॉक्सी ब्यूटाइरेट-co-3 हाइड्रॉक्सी वैलेरेट)",
+        "पॉली हाइड्रॉक्सी ब्यूटाइरिक एसिड वेराट्रिक एसिड"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> PHBV is a biodegradable copolymer belonging to the polyhydroxyalkanoate (PHA) family.<br>• <b>Explanation:</b> Its full chemical name is Poly(3-hydroxybutyrate-co-3-hydroxyvalerate). It is produced naturally by bacterial fermentation and degrades safely into harmless compounds in the environment.",
+      "hi": "• <b>अवधारणा:</b> PHBV एक जैव-निम्नीकरणीय (biodegradable) सह-बहुलक है जो पॉलीहाइड्रॉक्सी अल्केनोएट (PHA) परिवार का सदस्य है।<br>• <b>स्पष्टीकरण:</b> इसका पूरा रासायनिक नाम 'पॉली (3-हाइड्रॉक्सी ब्यूटाइरेट-co-3 हाइड्रॉक्सी वैलेरेट)' है। यह जीवाणुओं द्वारा संश्लेषित होता है और पर्यावरण में स्वाभाविक रूप से नष्ट हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Options (a), (b), (d):</b> Incorrect distractor names containing non-monomeric units like vanillin and veratric acid.",
+      "hi": "• <b>विकल्प (a), (b), (d):</b> असत्य विकल्प हैं जिनमें वैनिलीन या वेराट्रिक एसिड जैसे काल्पनिक नाम जोड़े गए हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Monomers of PHBV = 3-hydroxybutanoic acid + 3-hydroxypentanoic acid (valeric acid). Monomers of Nylon-2-Nylon-6 = Glycine + Aminocaproic acid.<br>• <b>⚠️ Exam Trap:</b> PHBV is widely used in orthopedic devices, controlled drug delivery capsules, and eco-friendly packaging.<br>• <b>🎯 Next Exam Twist:</b> NCERT standard examples of synthetic biodegradable polymers asked in BPSC: PHBV and Nylon-2-Nylon-6.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> PHBV के एकलक (Monomers) = 3-हाइड्रॉक्सीब्यूटेनॉइक अम्ल + 3-हाइड्रॉक्सीपेंटेनॉइक अम्ल। नायलॉन-2-नायलॉन-6 के एकलक = ग्लाइसीन + एमीनोकैप्रोइक अम्ल।<br>• <b>⚠️ परीक्षा ट्रैप:</b> PHBV का उपयोग आर्थोपेडिक सिलन/उपकरणों तथा कैप्सूल कोटिंग (औषधि वितरण) में किया जाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> संश्लेषित जैव-निम्नीकरणीय बहुलक के दो प्रमुख उदाहरण हैं - PHBV और नायलॉन-2-नायलॉन-6।"
+    },
+    "didYouKnow": {
+      "en": "PHBV is synthesized by bacteria (like *Ralstonia eutropha*) inside their cells as energy storage granules, acting as the bacterial equivalent of human body fat!",
+      "hi": "PHBV बहुलक को जीवाणु (जैसे *Ralstonia eutropha*) अपनी कोशिकाओं के अंदर ऊर्जा भंडार के रूप में जमा करते हैं, ठीक जैसे मानव शरीर वसा (fat) संचित करता है!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_6_2",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Prelims",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following is NOT an element?",
+      "hi": "निम्नलिखित में से कौन-सा एक तत्व नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Metal",
+        "Non-metal",
+        "Gas",
+        "Metalloid",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "धातु",
+        "अधातु",
+        "गैस",
+        "उपधातु",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Elements in the Periodic Table are chemically classified into Metals, Non-metals, and Metalloids.<br>• <b>Explanation:</b> 'Gas' represents a physical state of matter, not a fundamental chemical classification of an element. (For example, Oxygen is a gas and a non-metal element, whereas Water Vapor is a gas but a chemical compound).",
+      "hi": "• <b>अवधारणा:</b> आवर्त सारणी में तत्वों का रासायनिक वर्गीकरण तीन श्रेणियों में है — धातु, अधातु तथा उपधातु।<br>• <b>स्पष्टीकरण:</b> 'गैस' पदार्थ की एक भौतिक अवस्था (State of matter) है, तत्वों का रासायनिक वर्गीकरण नहीं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) - Metal:</b> Chemical category of elements (e.g., Iron, Copper, Gold).<br>• <b>Option (b) - Non-metal:</b> Chemical category of elements (e.g., Carbon, Oxygen, Nitrogen).<br>• <b>Option (d) - Metalloid:</b> Category of elements possessing properties of both metals and non-metals (e.g., Silicon, Germanium, Arsenic).",
+      "hi": "• <b>विकल्प (a) - धातु:</b> तत्वों की रासायनिक श्रेणी है (जैसे- लोहा, तांबा)।<br>• <b>विकल्प (b) - अधातु:</b> तत्वों की रासायनिक श्रेणी है (जैसे- कार्बन, ऑक्सीजन)।<br>• <b>विकल्प (d) - उपधातु:</b> धातु और अधातु दोनों के उभयनिष्ठ गुण वाले तत्व (जैसे- सिलिकॉन, जर्मेनियम)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chemical Classification of Elements = Metals, Non-metals, Metalloids. Physical States of Matter = Solid, Liquid, Gas, Plasma, BEC.<br>• <b>⚠️ Exam Trap:</b> Mercury (Hg) and Bromine (Br₂) are the only two liquid elements at room temperature (25°C) (Hg = Metal, Br₂ = Non-metal).<br>• <b>🎯 Next Exam Twist:</b> Silicon (Si) and Germanium (Ge) are metalloids widely used as semiconductors in modern electronics.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तत्वों का वर्गीकरण (रासायनिक) = धातु, अधातु, उपधातु। पदार्थ की अवस्थाएं (भौतिक) = ठोस, द्रव, गैस, प्लाज्मा, BEC।<br>• <b>⚠️ परीक्षा ट्रैप:</b> कमरे के तापमान पर केवल 2 तत्व द्रव अवस्था में होते हैं — पारा (धातु) और ब्रोमीन (अधातु)।<br>• <b>🎯 अगला संभावित सवाल:</b> सिलिकॉन (Si) और जर्मेनियम (Ge) उपधातु हैं जिनका उपयोग सेमीकंडक्टर निर्माण में किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Out of the 118 known elements in the modern periodic table, 94 occur naturally on Earth while 24 are artificially synthesized in nuclear reactors and particle accelerators!",
+      "hi": "आधुनिक आवर्त सारणी के 118 ज्ञात तत्वों में से 94 प्राकृतिक रूप से पाए जाते हैं और 24 कृत्रिम रूप से प्रयोगशालाओं में निर्मित किए गए हैं!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_7_3",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Prelims",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Blue vitriol is chemically:",
+      "hi": "नीला थोथा रासायनिक रूप से है-"
+    },
+    "options": {
+      "en": [
+        "Sodium sulfate",
+        "Nickel sulfate",
+        "Copper sulfate",
+        "Iron sulfate",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सोडियम सल्फेट",
+        "निकेल सल्फेट",
+        "कॉपर सल्फेट",
+        "आयरन सल्फेट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Blue vitriol is the chemical common name for hydrated copper(II) sulfate pentahydrate.<br>• <b>Formula:</b> CuSO₄·5H₂O.<br>• <b>Explanation:</b> Anhydrous copper sulfate is white, but binding 5 molecules of water of crystallization gives it a characteristic bright blue crystalline color.",
+      "hi": "• <b>अवधारणा:</b> 'नीला थोथा' (Blue Vitriol) कॉपर सल्फेट पेंटाहाइड्रेट का प्रचलित नाम है।<br>• <b>रासायनिक सूत्र:</b> CuSO₄·5H₂O।<br>• <b>स्पष्टीकरण:</b> निर्जलीकृत कॉपर सल्फेट (CuSO₄) सफेद होता है, परंतु 5 जल अणुओं के जुड़ने पर यह नीले रंग का क्रिस्टलीय लवण बन जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) - Sodium sulfate:</b> Na₂SO₄·10H₂O is known as Glauber's salt.<br>• <b>Option (b) - Nickel sulfate:</b> NiSO₄ forms emerald green crystals.<br>• <b>Option (d) - Iron sulfate:</b> FeSO₄·7H₂O is known as Green Vitriol (हरा थोथा / हरा कसीस).",
+      "hi": "• <b>विकल्प (a) - सोडियम सल्फेट:</b> Na₂SO₄·10H₂O को ग्लॉबर साल्ट (Glauber's salt) कहते हैं।<br>• <b>विकल्प (b) - निकेल सल्फेट:</b> NiSO₄ हरे रंग का लवण है।<br>• <b>विकल्प (d) - आयरन सल्फेट:</b> FeSO₄·7H₂O को 'हरा थोथा' या 'हरा कसीस' (Green Vitriol) कहा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Blue Vitriol = CuSO₄·5H₂O | Green Vitriol = FeSO₄·7H₂O | White Vitriol = ZnSO₄·7H₂O | Oil of Vitriol = H₂SO₄.<br>• <b>⚠️ Exam Trap:</b> Blue vitriol is soluble in water but insoluble in alcohol.<br>• <b>🎯 Next Exam Twist:</b> Bordeaux mixture, used extensively in agriculture as a fungicide, is a mixture of Copper Sulfate (CuSO₄) and Slaked Lime [Ca(OH)₂].",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नीला थोथा = CuSO₄·5H₂O | हरा थोथा = FeSO₄·7H₂O | सफेद थोथा = ZnSO₄·7H₂O | थोथे का तेल (Oil of Vitriol) = H₂SO₄।<br>• <b>⚠️ परीक्षा ट्रैप:</b> नीला थोथा जल में आसानी से घुलनशील है, परन्तु एल्कोहल में अघुलनशील होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> कृषि में प्रयुक्त बॉरड्यू मिश्रण (फफूंदनाशी) कॉपर सल्फेट और बुझे चूने [Ca(OH)₂] का मिश्रण होता है।"
+    },
+    "didYouKnow": {
+      "en": "Ancient alchemists named concentrated sulfuric acid 'Oil of Vitriol' because it was originally produced by the destructive distillation of green vitriol (iron sulfate) crystals!",
+      "hi": "प्राचीन रसायनशास्त्रियों ने सांद्र सल्फ्यूरिक अम्ल को 'ऑयल ऑफ विट्रिओल' नाम दिया था क्योंकि इसे हरे थोथे (आयरन सल्फेट) के क्रिस्टलों से तैयार किया जाता था!"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p37_8_4",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam Prelims",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is called 'Quick Lime'?",
+      "hi": "निम्न में से किसे 'अनबुझा चूना' कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "CaO",
+        "CaCO₃",
+        "Ca(OH)₂",
+        "CaCl₂",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "CaO",
+        "CaCO₃",
+        "Ca(OH)₂",
+        "CaCl₂",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Quick lime (अनबुझा चूना) is Calcium Oxide (CaO), a white crystalline solid at room temperature.<br>• <b>Explanation:</b> Produced commercially by thermal decomposition of limestone in a kiln: CaCO₃ ⎯Δ→ CaO + CO₂↑.",
+      "hi": "• <b>अवधारणा:</b> 'अनबुझा चूना' (Quick Lime) कैल्शियम ऑक्साइड (CaO) को कहा जाता है।<br>• <b>स्पष्टीकरण:</b> चूना पत्थर (CaCO₃) को उच्च ताप पर गर्म करने पर CaO और CO₂ प्राप्त होते हैं। यह कमरे के ताप पर क्रिस्टलीय ठोस होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (b) - CaCO₃:</b> Calcium Carbonate = Limestone, Marble, Chalk.<br>• <b>Option (c) - Ca(OH)₂:</b> Calcium Hydroxide = Slaked Lime / Lime Water (बुझा हुआ चूना).<br>• <b>Option (d) - CaCl₂:</b> Calcium Chloride = Hygroscopic salt used as a drying agent and for de-icing roads.",
+      "hi": "• <b>विकल्प (b) - CaCO₃:</b> कैल्शियम कार्बोनेट = चूना पत्थर/संगमरमर/चौक।<br>• <b>विकल्प (c) - Ca(OH)₂:</b> कैल्शियम हाइड्रोक्साइड = बुझा हुआ चूना (Slaked Lime)।<br>• <b>विकल्प (d) - CaCl₂:</b> कैल्शियम क्लोराइड = शुष्कन कर्मक तथा सड़कों से बर्फ पिघलाने में प्रयुक्त।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Quick Lime = CaO | Slaked Lime / Lime Water = Ca(OH)₂ | Limestone / Marble = CaCO₃.<br>• <b>⚠️ Exam Trap:</b> Passing CO₂ through lime water turns it milky due to insoluble CaCO₃ formation; passing excess CO₂ clears the cloudiness due to soluble Ca(HCO₃)₂ formation.<br>• <b>🎯 Next Exam Twist:</b> Quick lime (CaO) is used as a basic flux in steel manufacturing to remove acidic impurities like SiO₂ as slag (CaSiO₃).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अनबुझा चूना = CaO | बुझा हुआ चूना = Ca(OH)₂ | चूना पत्थर/संगमरमर = CaCO₃।<br>• <b>⚠️ परीक्षा ट्रैप:</b> चूने के पानी में CO₂ प्रवाहित करने पर अघुलनशील CaCO₃ बनने से दुधियापन आता है, परन्तु अधिक CO₂ प्रवाहित करने पर विलेयशील Ca(HCO₃)₂ बनने से दुधियापन गायब हो जाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> स्टील निर्माण में अम्लीय अशुद्धि (SiO₂) को धातुमल (CaSiO₃) के रूप में हटाने के लिए CaO फ्लक्स का प्रयोग होता है।"
+    },
+    "didYouKnow": {
+      "en": "When quicklime (CaO) reacts with water (slaking), it releases so much intense heat that historical armies used quicklime containers as naval and battlefield weapons!",
+      "hi": "जब अनबुझे चूने (CaO) में पानी मिलाया जाता है तो इतनी भीषण ऊष्मा निकलती है कि प्राचीन काल में इसका प्रयोग नौसैनिक युद्धों में अस्त्र के रूप में किया जाता था!"
+    },
+    "subSubject": "Chemistry"
   }
 ];
