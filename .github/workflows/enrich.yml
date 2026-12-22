@@ -1,0 +1,56 @@
+name: StudyHub 360° Auto-Enricher
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_batches:
+        description: "Batches to process (1 batch = 4 Qs). Use 2 for 8-Q test, 25 for ~100 Qs"
+        required: true
+        default: "25"
+      order:
+        description: "Which questions to upgrade first?"
+        required: true
+        type: choice
+        default: "newest_first"
+        options:
+          - newest_first
+          - oldest_first
+
+permissions:
+  contents: write
+
+jobs:
+  enrich-questions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout Studyhub-pro repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install required packages
+        run: pip install --upgrade google-genai pydantic
+
+      - name: Run 360° Deep Mentor Auto-Enricher
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_BATCHES: ${{ github.event.inputs.max_batches }}
+          ENRICH_ORDER: ${{ github.event.inputs.order }}
+        run: python scripts/enrich.py
+
+      - name: Commit and publish enriched questions
+        run: |
+          git config user.name "StudyHub Auto-Enricher"
+          git config user.email "actions@github.com"
+          git add data/questions.js scripts/enrich_progress.json
+          if git diff --staged --quiet; then
+            echo "No new changes to commit."
+          else
+            git commit -m "Auto-Enricher: Upgraded explanations to 360° Deep Mentor"
+            git push
+          fi
