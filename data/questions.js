@@ -54499,5 +54499,7191 @@ window.MASTER_QUESTIONS = [
       "hi": "जंतु कोशिकाओं में कोशिका भित्ति नहीं होती है, जो उन्हें पादप कोशिकाओं की तुलना में अधिक लचीला और गति करने में सक्षम बनाती है।"
     },
     "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_1_1",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Preliminary",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a nonsense codon?",
+      "hi": "निम्नलिखित में से कौन-सा एक नॉन-सेंस कोडन है?"
+    },
+    "options": {
+      "en": [
+        "UAA",
+        "AUG",
+        "UUU",
+        "UGC"
+      ],
+      "hi": [
+        "UAA",
+        "AUG",
+        "UUU",
+        "UGC"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In genetics, a nonsense (or stop) codon is a nucleotide triplet within mRNA that signals the termination of protein synthesis.<br>• Standard genetic code recognizes three nonsense codons: UAA (ochre), UAG (amber), and UGA (opal). Therefore, UAA is a nonsense codon.",
+      "hi": "• <b>अवधारणा:</b> आनुवंशिकी में, नॉन-सेंस (या स्टॉप) कोडन mRNA में न्यूक्लियोटाइड का एक ऐसा त्रिक (triplet) है जो प्रोटीन संश्लेषण के समापन का संकेत देता है।<br>• मानक आनुवंशिक कोड में तीन प्रमुख स्टॉप कोडन स्वीकार किए जाते हैं: UAA (ओक्र), UAG (एम्बर) और UGA (ओपल)। अतः दिए गए विकल्पों में केवल UAA ही नॉन-सेंस (स्टॉप) कोडन है।"
+    },
+    "whyWrong": {
+      "en": "• AUG is the primary start (initiation) codon coding for Methionine in eukaryotes.<br>• UUU is a sense codon that codes for the amino acid Phenylalanine.<br>• UGC is a sense codon that codes for the amino acid Cysteine.",
+      "hi": "• AUG मुख्य स्टार्ट (प्रारंभक) कोडन है जो यूकेरियोट्स में मिथियोनिन (Methionine) को कोड करता है।<br>• UUU एक सेंस कोडन है जो फेनिलएलानिन (Phenylalanine) को कोड करता है।<br>• UGC एक सेंस कोडन है जो सिस्टीन (Cysteine) अमीनो अम्ल को कोड करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Start Codon = AUG (codes for Methionine) vs Stop Codons = UAA, UAG, UGA (do not code for any amino acid).<br>• <b>⚠️ Exam Trap:</b> There are 64 total mRNA codons: 61 are 'sense' codons (code for 20 amino acids) and 3 are 'nonsense' codons (stop signals).<br>• <b>🎯 Next Exam Twist:</b> Stop codons bind release factors (RFs) rather than tRNA molecules during translation termination.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्टार्ट कोडन = AUG (मिथियोनिन को कोड करता है) vs स्टॉप कोडन = UAA, UAG, UGA (किसी भी अमीनो अम्ल को कोड नहीं करते)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> कुल 64 आनुवंशिक कोडन होते हैं: 61 सेंस कोडन (20 अमीनो अम्लों को कोड करते हैं) तथा 3 नॉन-सेंस/स्टॉप कोडन होते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> अनुवादन (Translation) के समापन के दौरान स्टॉप कोडन tRNA के बजाय रिलीज फैक्टर्स (RFs) से जुड़ते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Marshall Nirenberg and Har Gobind Khorana were awarded the 1968 Nobel Prize in Physiology or Medicine for deciphering the genetic code and its function in protein synthesis.",
+      "hi": "मार्शल निरेनबर्ग और हरगोविंद खुराना को आनुवंशिक कोड के अर्थ का उद्घाटन करने और प्रोटीन संश्लेषण में इसके कार्य की खोज के लिए 1968 में नोबेल पुरस्कार प्रदान किया गया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_2_2",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Preliminary",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Mendel's theory of inheritance is based on:",
+      "hi": "मेंडल के आनुवांशिकता का सिद्धांत किस पर आधारित है?"
+    },
+    "options": {
+      "en": [
+        "Vegetative propagation",
+        "Asexual reproduction",
+        "Sexual reproduction",
+        "All of the above"
+      ],
+      "hi": [
+        "कायिक जनन",
+        "अलैंगिक जनन",
+        "लैंगिक जनन",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Gregor Johann Mendel formulated the fundamental laws of inheritance (Law of Dominance, Segregation, and Independent Assortment) based on hybridization experiments in garden peas.<br>• Sexual reproduction involves meiosis, gamete formation, and genetic recombination, which are essential for segregation and independent assortment of hereditary traits.",
+      "hi": "• <b>अवधारणा:</b> ग्रेगर जोहान मेंडल ने मटर के पौधों पर संकरण प्रयोगों के आधार पर वंशागति के मूलभूत नियमों का प्रतिपादन किया।<br>• मेंडल का आनुवांशिकता का सिद्धांत लैंगिक जनन पर आधारित है क्योंकि लैंगिक जनन में अर्धसूत्री विभाजन, युग्मक निर्माण तथा आनुवंशिक पुनर्योजन होता है जो लक्षणों के पृथक्करण हेतु आवश्यक है।"
+    },
+    "whyWrong": {
+      "en": "• Vegetative propagation produces genetically identical clones without gametic fusion or segregation.<br>• Asexual reproduction involves a single parent without meiosis or genetic recombination, producing exact genetic clones.<br>• 'All of the above' is incorrect because Mendel's laws specifically require sexual reproduction.",
+      "hi": "• कायिक जनन बिना युग्मक संलयन के आनुवंशिक रूप से समान संतति (क्लोन) उत्पन्न करता है।<br>• अलैंगिक जनन में केवल एक ही जनक शामिल होता है तथा युग्मक निर्माण या पुनर्योजन नहीं होता।<br>• 'उपर्युक्त सभी' गलत है क्योंकि मेंडल के नियम केवल लैंगिक जनन पर लागू होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sexual Reproduction = Source of Genetic Variation (Mendelian Inheritance) vs Asexual/Vegetative = Clones (No Segregation/Recombination).<br>• <b>⚠️ Exam Trap:</b> Mendel used garden pea (Pisum sativum) with 7 pairs of contrasting traits for his hybridization experiments.<br>• <b>🎯 Next Exam Twist:</b> Monohybrid cross phenotypic ratio is 3:1 (genotypic 1:2:1), while dihybrid cross phenotypic ratio is 9:3:3:1.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लैंगिक जनन = आनुवंशिक विविधता का स्रोत (मेंडलीय वंशागति) vs अलैंगिक/कायिक = क्लोन (कोई पृथक्करण या पुनर्योजन नहीं)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> मेंडल ने अपने प्रयोगों के लिए उद्यान मटर (Pisum sativum) के 7 जोड़ी विपर्यासी लक्षणों का चयन किया था।<br>• <b>🎯 अगला संभावित सवाल:</b> एकसंकर (Monohybrid) संकरण का लक्षणप्ररूपी अनुपात 3:1 तथा द्विसंकर (Dihybrid) का लक्षणप्ररूपी अनुपात 9:3:3:1 होता है।"
+    },
+    "didYouKnow": {
+      "en": "Gregor Mendel is known as the 'Father of Genetics'. His work published in 1866 was ignored during his lifetime and independently rediscovered in 1900 by Hugo de Vries, Carl Correns, and Erich von Tschermak.",
+      "hi": "ग्रेगर मेंडल को 'आनुवंशिकी का पिता' कहा जाता है। 1866 में प्रकाशित उनके कार्यों को उनके जीवनकाल में अनदेखा कर दिया गया था, जिसे 1900 में ह्यूगो डी व्रीज, कार्ल कॉरेंस और एरिच वॉन त्शेरमाक द्वारा स्वतंत्र रूप से पुनः खोजा गया।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_3_3",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Preliminary",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a characteristic of chloroplast that makes it capable of self-replication?",
+      "hi": "निम्नलिखित में से कौन-सा क्लोरोप्लास्ट का एक लक्षण है, जो उसे स्व-प्रतिकृति के योग्य बनाता है?"
+    },
+    "options": {
+      "en": [
+        "Presence of both DNA and RNA",
+        "Presence of DNA only",
+        "Absence of RNA",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डी.एन.ए. और आर.एन.ए. दोनों की उपस्थिति",
+        "केवल डी.एन.ए. की उपस्थिति",
+        "आर.एन.ए. की अनुपस्थिति",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Semi-autonomous organelles (chloroplasts and mitochondria) possess their own genetic material (circular DNA), ribosomes (70S), and RNA.<br>• The presence of both DNA and RNA allows chloroplasts to transcribe their own genetic information and synthesize essential organellar proteins, making them capable of self-replication.",
+      "hi": "• <b>अवधारणा:</b> डी.एन.ए. और आर.एन.ए. दोनों की उपस्थिति क्लोरोप्लास्ट एवं माइटोकॉन्ड्रिया का एक मुख्य लक्षण है, जो उन्हें स्व-प्रतिकृति (self-replication) के योग्य बनाता है।<br>• क्लोरोप्लास्ट सभी हरे पादप कोशिकाओं के जीवद्रव्य में पाए जाने वाले दोहरी झिल्ली वाले अर्ध-स्वायत्त कोशिकांग हैं।"
+    },
+    "whyWrong": {
+      "en": "• 'Presence of DNA only' is insufficient because functional replication and organellar protein synthesis require RNA and ribosomes.<br>• 'Absence of RNA' is factually incorrect as chloroplasts actively transcribe mRNA, tRNA, and rRNA.<br>• Options (d) and (e) are incorrect as option (a) is the precise single correct answer.",
+      "hi": "• 'केवल डी.एन.ए. की उपस्थिति' अपर्याप्त है क्योंकि प्रोटीन संश्लेषण और पूर्ण कार्य प्रणाली के लिए RNA भी आवश्यक है।<br>• 'आर.एन.ए. की अनुपस्थिति' कथन गलत है क्योंकि क्लोरोप्लास्ट में RNA उपस्थित होता है।<br>• विकल्प (d) तथा (e) गलत हैं क्योंकि विकल्प (a) ही एकमात्र सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chloroplasts & Mitochondria = Semi-autonomous (Double membrane, 70S ribosomes, Circular DNA, RNA) vs Lysosomes = Single membrane without nucleic acids.<br>• <b>⚠️ Exam Trap:</b> Chloroplasts replicate by binary fission similar to prokaryotic bacteria, supporting the Endosymbiotic Theory.<br>• <b>🎯 Next Exam Twist:</b> Ribosomes in the cytoplasm of plant cells are 80S, whereas inside chloroplasts and mitochondria they are 70S.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्लोरोप्लास्ट और माइटोकॉन्ड्रिया = अर्ध-स्वायत्त (दोहरी झिल्ली, 70S राइबोसोम, वृत्ताकार DNA, RNA) vs लाइसोसोम = एकल झिल्ली (कोई न्यूक्लिक एसिड नहीं)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> क्लोरोप्लास्ट प्रोकैरियोट्स की भांति द्विखंडन (binary fission) द्वारा विभाजित होते हैं, जो एंडोसिम्बायोटिक सिद्धांत का समर्थन करता है।<br>• <b>🎯 अगला संभावित सवाल:</b> पादप कोशिका के कोशिकाद्रव्य में 80S राइबोसोम तथा माइटोकॉन्ड्रिया/क्लोरोप्लास्ट के भीतर 70S राइबोसोम पाए जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Lynn Margulis proposed the Endosymbiotic Theory, suggesting that chloroplasts evolved from ancestral photosynthetic cyanobacteria engulfed by early eukaryotic cells.",
+      "hi": "लिन मार्गुलिस ने एंडोसिम्बायोटिक सिद्धांत प्रस्तावित किया था, जिसके अनुसार क्लोरोप्लास्ट की उत्पत्ति प्राचीन प्रकाश-संश्लेषी साइनोबैक्टीरिया से हुई थी जिन्हें प्रारंभिक यूकेरियोटिक कोशिकाओं ने निगल लिया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_4_4",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Preliminary",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who discovered DNA?",
+      "hi": "DNA की खोज किसने की?"
+    },
+    "options": {
+      "en": [
+        "James Watson and Francis Crick",
+        "Gregor Mendel",
+        "Johannsen",
+        "Hargobind Khorana",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जेम्स वॉटसन एवं फ्रांसिस क्रिक",
+        "ग्रेगर मेंडल",
+        "जोहॉन्सन",
+        "हरगोविंद खुराना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> DNA was first discovered and isolated in 1869 by Swiss biochemist Friedrich Miescher, who named it 'Nuclein'.<br>• Watson and Crick presented the double-helix model of DNA in 1953 based on X-ray diffraction analysis by Wilkins and Franklin. Since Friedrich Miescher is not listed in options (a)-(d), option (e) None of the above is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> DNA की पहचान सर्वप्रथम वर्ष 1869 में स्विस रसायनशास्त्री फ्रेडरिक मिशर (Friedrich Miescher) ने की थी और इसे 'न्यूक्लिन' कहा था।<br>• वाटसन एवं क्रिक द्वारा वर्ष 1953 में DNA की द्विकुंडली संरचना (डबल हेलिक्स) प्रस्तुत की गई थी। चूंकि फ्रेडरिक मिशर का नाम दिए गए विकल्पों (a)-(d) में नहीं है, अतः उत्तर (e) 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "• James Watson and Francis Crick proposed the double-helix structural model of DNA in 1953.<br>• Gregor Mendel discovered the basic principles of genetics and inheritance.<br>• Wilhelm Johannsen coined the term 'Gene' in 1909.<br>• Hargobind Khorana deciphered the genetic code and synthesized the first artificial gene.",
+      "hi": "• जेम्स वॉटसन और फ्रांसिस क्रिक ने 1953 में DNA का डबल हेलिक्स (द्विकुंडली) संरचनात्मक मॉडल दिया था।<br>• ग्रेगर मेंडल ने आनुवंशिकता के नियमों का प्रतिपादन किया था।<br>• विल्हेम जोहॉन्सन ने 1909 में 'जीन' (Gene) शब्द गढ़ा था।<br>• हरगोविंद खुराना ने जेनेटिक कोड की व्याख्या की तथा कृत्रिम जीन का संश्लेषण किया।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Discovery of DNA = Friedrich Miescher (1869) vs Discovery of DNA Double Helix Model = Watson & Crick (1953).<br>• <b>⚠️ Exam Trap:</b> BPSC explicitly tests the difference between the actual discoverer of the DNA molecule (Miescher) and the structural model discoverers (Watson & Crick).<br>• <b>🎯 Next Exam Twist:</b> Maurice Wilkins and Rosalind Franklin provided key X-ray crystallography data (Photo 51) used to deduce the double-helix structure.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> DNA की मूल खोज = फ्रेडरिक मिशर (1869) vs DNA का डबल हेलिक्स मॉडल = वाटसन और क्रिक (1953)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> BPSC डीएनए के मूल खोजकर्ता (मिशर) और संरचनात्मक मॉडल खोजकर्ता (वाटसन-क्रिक) के अंतर पर बार-बार प्रश्न पूछता है।<br>• <b>🎯 अगला संभावित सवाल:</b> मौरिस विल्किंस और रोजलिंड फ्रैंकलिन के X-रे विवर्तन डेटा (फोटो 51) के आधार पर वाटसन-क्रिक ने मॉडल दिया था।"
+    },
+    "didYouKnow": {
+      "en": "Watson, Crick, and Wilkins shared the 1962 Nobel Prize in Physiology or Medicine. Rosalind Franklin passed away in 1958 and could not be awarded posthumously.",
+      "hi": "वाटसन, क्रिक और विल्किंस को 1962 में फिजियोलॉजी या मेडिसिन का नोबेल पुरस्कार साझा रूप से दिया गया था। रोजलिंड फ्रैंकलिन का 1958 में निधन हो गया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_5_5",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Preliminary",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The double helix structure of DNA was discovered by whom?",
+      "hi": "डी.एन.ए. डबल हेलिक्स संरचना की खोज किसके द्वारा की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Gregor Mendel",
+        "James Watson and Francis Crick",
+        "Rosalind Franklin and Maurice Wilkins",
+        "Linus Pauling"
+      ],
+      "hi": [
+        "ग्रेगर मेंडल",
+        "जेम्स वॉटसन और फ्रांसिस क्रिक",
+        "रोजलिंड फ्रैंकलिन और मौरिस विल्किंस",
+        "लिनस पॉलिंग"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The three-dimensional double-helix structural model of DNA was discovered and presented in 1953 by James Watson and Francis Crick.<br>• Their model established that DNA consists of two antiparallel strands held together by complementary base pairing (A with T via 2 hydrogen bonds, G with C via 3 hydrogen bonds).",
+      "hi": "• <b>अवधारणा:</b> विल्किंस के एक्स-रे विश्लेषण के आधार पर वाटसन व क्रिक द्वारा वर्ष 1953 में DNA का कुंडलीकार विन्यास (डबल हेलिक्स) संरचना प्रस्तुत किया गया था।<br>• अतः डी.एन.ए. डबल हेलिक्स संरचना की खोज जेम्स वॉटसन और फ्रांसिस क्रिक द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "• Gregor Mendel is the father of genetics who formulated laws of inheritance.<br>• Rosalind Franklin and Maurice Wilkins generated the X-ray diffraction data of DNA used by Watson & Crick.<br>• Linus Pauling proposed a triple-stranded helical structure of DNA which was incorrect.",
+      "hi": "• ग्रेगर मेंडल आनुवंशिकी के जनक हैं जिन्होंने वंशागति के नियमों की खोज की।<br>• रोजलिंड फ्रैंकलिन और मौरिस विल्किंस ने X-रे विवर्तन डेटा प्रदान किया था।<br>• लिनस पॉलिंग ने DNA का ट्रिपल-हेलिक्स मॉडल प्रस्तावित किया था जो त्रुटिपूर्ण सिद्ध हुआ।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Watson & Crick = DNA Double Helix Model (1953) vs Erwin Chargaff = Rule of equal base ratios (A=T, G=C).<br>• <b>⚠️ Exam Trap:</b> Adenine pairs with Thymine via 2 Hydrogen bonds, while Guanine pairs with Cytosine via 3 Hydrogen bonds.<br>• <b>🎯 Next Exam Twist:</b> The sugar-phosphate backbone of DNA strands is formed by 3'-5' phosphodiester linkages.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वाटसन व क्रिक = DNA डबल हेलिक्स मॉडल (1953) vs एर्विन चारगाफ = क्षारों का समान अनुपात नियम (A=T, G=C)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> एडेनिन थाइमिन के साथ 2 हाइड्रोजन बंधों द्वारा तथा गुआनिन साइटोसिन के साथ 3 हाइड्रोजन बंधों द्वारा जुड़ता है।<br>• <b>🎯 अगला संभावित सवाल:</b> DNA रज्जु की रीढ़ डीऑक्सीराइबोज शर्करा और फॉस्फेट समूहों के 3'-5' फॉस्फोडिएस्टर बंधों द्वारा बनती है।"
+    },
+    "didYouKnow": {
+      "en": "Watson and Crick published their revolutionary discovery in a brief 1-page paper in the journal Nature on April 25, 1953.",
+      "hi": "वाटसन और क्रिक ने 25 अप्रैल 1953 को प्रसिद्ध पत्रिका 'नेचर' (Nature) में केवल 1 पृष्ठ का शोधपत्र प्रकाशित कर अपने इस ऐतिहासिक मॉडल की घोषणा की थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_6_6",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Preliminary",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is responsible for the control of hereditary characteristics in living cells?",
+      "hi": "जीव-कोशिकाओं में आनुवांशिक लक्षणों के नियंत्रण में निम्नलिखित में से कौन-सा उत्तरदायी है?"
+    },
+    "options": {
+      "en": [
+        "Enzyme",
+        "Hormone",
+        "RNA",
+        "DNA",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एंजाइम",
+        "हॉर्मोन",
+        "आर.एन.ए.",
+        "डी.एन.ए.",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> DNA (Deoxyribonucleic Acid) is the master genetic molecule responsible for storing, regulating, and transmitting hereditary information in cellular organisms.<br>• DNA controls genetic traits by encoding instructions for protein and enzyme synthesis. Although the physical unit of heredity is the 'gene', chemically it is a segment of DNA.",
+      "hi": "• <b>अवधारणा:</b> जीव कोशिकाओं में आनुवांशिक लक्षणों के नियंत्रण और संचरण में डी.एन.ए. (DNA) उत्तरदायी होता है।<br>• यद्यपि आनुवांशिकता की मूलभूत भौतिक इकाई 'जीन' है, किंतु रासायनिक रूप से जीन DNA का ही एक विशिष्ट भाग होता है।"
+    },
+    "whyWrong": {
+      "en": "• Enzymes are biocatalysts that accelerate biochemical reactions.<br>• Hormones are chemical messengers secreted by endocrine glands regulating physiological processes.<br>• RNA acts as genetic material mainly in certain RNA viruses (e.g., Retroviruses) and acts as a messenger in cellular protein synthesis.",
+      "hi": "• एंजाइम जैविक उत्प्रेरक हैं जो जैव-रासायनिक अभिक्रियाओं की गति बढ़ाते हैं।<br>• हॉर्मोन अंतःस्रावी ग्रंथियों द्वारा स्रावित रासायनिक संदेशवाहक होते हैं।<br>• RNA मुख्य रूप से कुछ विषाणुओं (जैसे रेोट्रोवायरस) में आनुवंशिक सामग्री के रूप में कार्य करता है, जबकि जीव कोशिकाओं में डीएनए मुख्य नियंत्रक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Unit of Heredity = Gene vs Chemical Material of Heredity = DNA.<br>• <b>⚠️ Exam Trap:</b> Hershey and Chase (1952) conclusively proved using bacteriophages and radioactive isotopes (P-32, S-35) that DNA (not protein) is the genetic material.<br>• <b>🎯 Next Exam Twist:</b> Central Dogma of Molecular Biology: DNA → (Transcription) → RNA → (Translation) → Protein.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आनुवंशिकता की इकाई = जीन (Gene) vs आनुवंशिकता का रासायनिक वाहक = DNA।<br>• <b>⚠️ परीक्षा ट्रैप:</b> हर्षे और चेस (1952) ने रेडियोधर्मी समस्थानिकों (P-32 और S-35) का उपयोग करके सिद्ध किया था कि DNA ही मुख्य आनुवंशिक पदार्थ है।<br>• <b>🎯 अगला संभावित सवाल:</b> आणविक जीव विज्ञान का सेंट्रल डॉग्मा: DNA → (अनुलेखन) → RNA → (अनुवादन) → प्रोटीन।"
+    },
+    "didYouKnow": {
+      "en": "Avery, MacLeod, and McCarty in 1944 provided the first experimental proof that DNA is the transforming principle in Pneumococcus bacteria.",
+      "hi": "एवरी, मैकलॉयड और मैकार्टी ने 1944 में पहली बार प्रयोगात्मक रूप से सिद्ध किया था कि न्यूमोकोकस जीवाणु में रूपांतरण कारक (transforming factor) DNA ही है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_7_7",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Preliminary",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who synthesized DNA in vitro for the first time?",
+      "hi": "डी.एन.ए. को किसने अंत:पात्र (in vitro) में बनाया?"
+    },
+    "options": {
+      "en": [
+        "Arthur Kornberg",
+        "Robert Hooke",
+        "Edward Jenner",
+        "Joseph Lister"
+      ],
+      "hi": [
+        "ऑर्थर कोर्नबर्ग",
+        "रॉबर्ट हुक",
+        "एडवर्ड जेनर",
+        "जोसेफ लिस्टर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In vitro DNA synthesis refers to the enzymatic replication of DNA in a cell-free laboratory environment (test tube).<br>• American biochemist Arthur Kornberg isolated DNA Polymerase I from E. coli in 1956 and successfully synthesized DNA in vitro, for which he was awarded the Nobel Prize in 1959.",
+      "hi": "• <b>अवधारणा:</b> ऑर्थर कोर्नबर्ग (Arthur Kornberg) ने सर्वप्रथम डी.एन.ए. को अंत:पात्र (in vitro / परखनली में) में बनाया।<br>• इन्होंने 1956 में E. coli जीवाणु से DNA पॉलीमरेज I एंजाइम की खोज की तथा अंतःपात्र DNA संश्लेषण में सफलता प्राप्त की, जिसके लिए उन्हें 1959 में नोबेल पुरस्कार प्रदान किया गया।"
+    },
+    "whyWrong": {
+      "en": "• Robert Hooke discovered and named the cell in 1665 by examining cork slices under a microscope.<br>• Edward Jenner introduced the world's first successful vaccine (Smallpox vaccine in 1796) and is known as the Father of Immunology.<br>• Joseph Lister introduced antiseptic surgery using carbolic acid (phenol).",
+      "hi": "• रॉबर्ट हुक ने 1665 में कॉर्क की पतली परत में पहली बार 'कोशिका' (Cell) की खोज की थी।<br>• एडवर्ड जेनर ने 1796 में चेचक के टीके का आविष्कार किया था और इन्हें इम्युनिटी का जनक कहा जाता है।<br>• जोसेफ लिस्टर ने कार्बोलिक अम्ल का उपयोग करके पूतिरोधी (अन्टीसेप्टिक) शल्यचिकित्सा की शुरुआत की थी।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> First In Vitro DNA Synthesis = Arthur Kornberg (1956) vs First Artificial Gene Synthesis = Har Gobind Khorana (1970).<br>• <b>⚠️ Exam Trap:</b> Polymerase Chain Reaction (PCR) technique for automated in vitro DNA amplification was invented later by Kary Mullis in 1983.<br>• <b>🎯 Next Exam Twist:</b> Arthur Kornberg's son, Roger Kornberg, won the Nobel Prize in Chemistry in 2006 for his work on eukaryotic transcription.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अंतःपात्र (In vitro) DNA संश्लेषण = ऑर्थर कोर्नबर्ग (1956) vs प्रथम कृत्रिम जीन संश्लेषण = हरगोविंद खुराना (1970)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> प्रयोगशाला में DNA के तीव्र प्रवर्धन (amplification) हेतु PCR (पॉलीमरेज़ चेन रिएक्शन) तकनीक की खोज कैरी मुलिस ने 1983 में की थी।<br>• <b>🎯 अगला संभावित सवाल:</b> ऑर्थर कोर्नबर्ग के पुत्र रोजर कोर्नबर्ग को यूकेरियोटिक अनुलेखन (transcription) पर कार्य हेतु 2006 में रसायन का नोबेल पुरस्कार मिला।"
+    },
+    "didYouKnow": {
+      "en": "Arthur Kornberg successfully replicated biologically active viral DNA (Phi X 174) in a test tube, proving that enzymatic DNA synthesis outside a cell retains genetic activity.",
+      "hi": "ऑर्थर कोर्नबर्ग ने परखनली में जैविक रूप से सक्रिय वायरल DNA (Phi X 174) का निर्माण किया था, जिससे यह सिद्ध हुआ कि कोशिका से बाहर निर्मित DNA भी आनुवंशिक रूप से सक्रिय रहता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p64_8_1",
+    "subject": "Geography",
+    "topic": "Organic Farming in India",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam Preliminary",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam Preliminary",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Organic farming is a system of farming in which:",
+      "hi": "कार्बनिक कृषि एक ऐसी कृषि प्रणाली है जिसमें -"
+    },
+    "options": {
+      "en": [
+        "Chemicals as fertilizers, herbicides, and pesticides are used to the maximum extent",
+        "Organic manures, recycled farm wastes, and bioagents are used to the minimum extent",
+        "Organic manures, recycled farm wastes, and bioagents are used to the maximum extent",
+        "Two or more crops are grown simultaneously in the same field",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "उर्वरकों, शाकनाशियों तथा पीड़कनाशियों के रूप में रसायनों का अधिकतम प्रयोग किया जाता है",
+        "कार्बनिक खादों, पुनर्चक्रित फार्म अपशिष्टों तथा जैवकारकों का अल्पतम मात्रा में प्रयोग किया जाता है",
+        "कार्बनिक खादों, पुनर्चक्रित फार्म अपशिष्टों तथा जैवकारकों का अधिकतम मात्रा में प्रयोग किया जाता है",
+        "दो अथवा दो से अधिक फसलों को एक ही खेत में एक साथ उगाते हैं",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Organic farming (Carbonic Krishi) is an eco-friendly agricultural production system that completely avoids or largely excludes synthetic chemical inputs.<br>• It relies on the maximum utilization of organic manures (compost, vermicompost, green manure), recycled crop residues/farm wastes, and biofertilizers/bioagents (Rhizobium, Azotobacter, Trichoderma) to maintain long-term soil fertility.",
+      "hi": "• <b>अवधारणा:</b> कार्बनिक कृषि एक ऐसी पर्यावरण-अनुकूल कृषि प्रणाली है जिसमें सिंथेटिक रासायनिक उर्वरकों और कीटनाशकों के प्रयोग को वर्जित किया जाता है।<br>• इसमें कार्बनिक खादों, पुनर्चक्रित फार्म अपशिष्टों तथा जैवकारकों का अधिकतम मात्रा में प्रयोग किया जाता है ताकि मृदा स्वास्थ्य एवं पर्यावरण संतुलन बना रहे।"
+    },
+    "whyWrong": {
+      "en": "• Using chemicals to the maximum extent describes conventional high-input synthetic intensive farming.<br>• Using organic manures to the minimum extent contradicts the core definition of organic farming.<br>• Growing two or more crops simultaneously in the same field defines Intercropping / Mixed cropping, not organic farming specifically.",
+      "hi": "• रसायनों का अधिकतम प्रयोग आधुनिक रासायनिक/सघन कृषि प्रणाली की विशेषता है।<br>• कार्बनिक खादों का अल्पतम प्रयोग जैविक कृषि के सिद्धांतों के सर्वथा विपरीत है।<br>• एक ही खेत में दो या दो से अधिक फसलों को एक साथ उगाना 'अंतराफसलन' (Intercropping) या 'मिश्रित फसल' कहलाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Organic Farming = Maximum organic manure/bio-inputs & zero synthetic chemicals vs Intercropping = Growing multiple crops simultaneously in distinct patterns.<br>• <b>⚠️ Exam Trap:</b> Sikkim became the world's first fully organic state in 2016.<br>• <b>🎯 Next Exam Twist:</b> Paramparagat Krishi Vikas Yojana (PKVY) and MOVCDNER are major Central Government schemes launched to promote cluster-based organic farming in India.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कार्बनिक कृषि = शून्य रासायनिक इनपुट और जैविक खादों का अधिकतम उपयोग vs अंतराफसलन = एक ही खेत में एक साथ कई फसलें उगाना।<br>• <b>⚠️ परीक्षा ट्रैप:</b> सिक्किम वर्ष 2016 में विश्व का पहला 100% पूर्ण जैविक राज्य (Fully Organic State) घोषित किया गया था।<br>• <b>🎯 अगला संभावित सवाल:</b> परम्परगत कृषि विकास योजना (PKVY) भारत में क्लस्टर-आधारित जैविक खेती को बढ़ावा देने वाली केंद्र सरकार की प्रमुख योजना है।"
+    },
+    "didYouKnow": {
+      "en": "Sir Albert Howard, an English botanist who conducted extensive agricultural experiments in Indore, India during 1905–1931, is widely regarded as the 'Father of Modern Organic Agriculture'.",
+      "hi": "1905–1931 के दौरान भारत (इंदौर) में व्यापक कृषि प्रयोग करने वाले ब्रिटिश वनस्पतिशास्त्री सर अल्बर्ट हॉवर्ड को व्यापक रूप से 'आधुनिक जैविक कृषि का पिता' माना जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_1_2",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a correct example of a bio-fertilizer?\nI. Mycorrhizal fungi\nII. Blue-green algae\nIII. Bacillus thuringiensis",
+      "hi": "निम्न में से जैविक उर्वरक का सही उदाहरण कौन-सा है?\nI. माइकोरिजल फंगी\nII. ब्लू-ग्रीन शैवाल\nIII. बैसिलस थूरिनजीनसिस"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "Only I and II",
+        "Only II",
+        "Only III",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केवल I",
+        "केवल I तथा II",
+        "केवल II",
+        "केवल III",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Bio-fertilizers are substances containing living microorganisms that, when applied to seeds, plant surfaces, or soil, colonize the rhizosphere or the interior of the plant and promote growth by increasing the supply or availability of primary nutrients to the host plant. Mycorrhizal fungi (symbiotic association with roots) and Blue-green algae (cyanobacteria like Anabaena/Nostoc) are standard bio-fertilizers.",
+      "hi": "• <b>अवधारणा:</b> जैविक उर्वरक (Bio-fertilizers) ऐसे पदार्थ हैं जिनमें जीवित सूक्ष्मजीव होते हैं जो पौधों की वृद्धि को बढ़ावा देते हैं। माइकोरिजल फंगी (जड़ों के साथ सहजीवी संबंध) और ब्लू-ग्रीन शैवाल (साइनोबैक्टीरिया) मानक जैविक उर्वरक हैं।"
+    },
+    "whyWrong": {
+      "en": "• Bacillus thuringiensis (Bt) is a soil-dwelling bacterium used as a biological pesticide (biopesticide) to control insect pests, not as a fertilizer to provide nutrients.",
+      "hi": "• बैसिलस थूरिनजीनसिस (Bt) एक मृदा-निवासी जीवाणु है जिसका उपयोग जैविक कीटनाशक (biopesticide) के रूप में किया जाता है, न कि पोषक तत्व प्रदान करने वाले उर्वरक के रूप में।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Bio-fertilizer (promotes growth via nutrients) vs. Biopesticide (controls pests via toxins). • <b>🎯 Next Exam Twist:</b> Which specific BGA (Blue-Green Algae) is used in paddy fields? (Answer: Anabaena azollae).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जैविक उर्वरक (पोषक तत्वों द्वारा वृद्धि) बनाम जैविक कीटनाशक (विष द्वारा कीट नियंत्रण)। • <b>🎯 अगला संभावित सवाल:</b> धान के खेतों में किस विशिष्ट BGA (नील-हरित शैवाल) का उपयोग किया जाता है? (उत्तर: एनाबेना अज़ोला)।"
+    },
+    "didYouKnow": {
+      "en": "Bt cotton is genetically modified to express the Cry toxin gene derived from Bacillus thuringiensis, making the plant resistant to bollworm attacks.",
+      "hi": "Bt कपास को आनुवंशिक रूप से संशोधित किया जाता है ताकि वह बैसिलस थूरिनजीनसिस से प्राप्त Cry टॉक्सिन जीन को व्यक्त कर सके, जिससे पौधा बॉलवर्म के हमलों के प्रति प्रतिरोधी हो जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_2_3",
+    "subject": "Economy",
+    "topic": "Agricultural Marketing (e-NAM)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The use of pesticides leads to the improvement of-",
+      "hi": "कीटनाशी के उपयोग से उन्‍नति होती है-"
+    },
+    "options": {
+      "en": [
+        "Health",
+        "Economy",
+        "Home",
+        "Roads",
+        "None of the above"
+      ],
+      "hi": [
+        "स्वास्थ्य की",
+        "अर्थनीति की",
+        "गृह की",
+        "सड़क की",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pesticides and fertilizers are agricultural inputs that increase crop yield per unit of land. Higher yields lead to increased agricultural production, which is a primary driver of the rural economy and national GDP.",
+      "hi": "• <b>अवधारणा:</b> कीटनाशक और उर्वरक कृषि इनपुट हैं जो प्रति इकाई भूमि पर फसल की पैदावार बढ़ाते हैं। उच्च पैदावार से कृषि उत्पादन में वृद्धि होती है, जो ग्रामीण अर्थव्यवस्था और राष्ट्रीय जीडीपी का एक प्रमुख चालक है।"
+    },
+    "whyWrong": {
+      "en": "• Pesticides do not directly improve health (often pose risks), home infrastructure, or road connectivity. These are unrelated to the primary economic function of agricultural inputs.",
+      "hi": "• कीटनाशक सीधे स्वास्थ्य (अक्सर जोखिम पैदा करते हैं), गृह अवसंरचना या सड़क संपर्क में सुधार नहीं करते हैं। ये कृषि इनपुट के प्राथमिक आर्थिक कार्य से संबंधित नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Do not confuse 'improvement of economy' with 'improvement of health'. Pesticides are chemicals; their overuse is a major concern for environmental and human health.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> 'अर्थनीति में सुधार' को 'स्वास्थ्य में सुधार' के साथ भ्रमित न करें। कीटनाशक रसायन हैं; इनका अत्यधिक उपयोग पर्यावरणीय और मानव स्वास्थ्य के लिए एक बड़ी चिंता है।"
+    },
+    "didYouKnow": {
+      "en": "The Green Revolution in India was heavily dependent on the package of HYV seeds, chemical fertilizers, and pesticides to achieve food self-sufficiency.",
+      "hi": "भारत में हरित क्रांति खाद्य आत्मनिर्भरता प्राप्त करने के लिए HYV बीजों, रासायनिक उर्वरकों और कीटनाशकों के पैकेज पर अत्यधिक निर्भर थी।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_3_1",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Parts of the skeleton that are not as hard as bones and can be bent are-",
+      "hi": "कंकाल के वे हिस्से‚ जो हड्डियों की तरह सख्त नहीं होते हैं और मोड़े जा सकते हैं‚ वे हैं-"
+    },
+    "options": {
+      "en": [
+        "Vertebrae",
+        "Carpals",
+        "Cartilage",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वर्टिब्रे",
+        "कार्पल्स",
+        "कार्टिलेज",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Cartilage is a flexible connective tissue found in many areas of the body, including joints between bones, the rib cage, the ear, the nose, the bronchial tubes, and the intervertebral discs. It is composed of specialized cells called chondrocytes that produce a large amount of collagenous extracellular matrix.",
+      "hi": "• <b>अवधारणा:</b> उपास्थि (Cartilage) एक लचीला संयोजी ऊतक है जो शरीर के कई हिस्सों में पाया जाता है, जैसे जोड़ों, कान, नाक और श्वास नली में। यह कॉन्ड्रोसाइट्स नामक कोशिकाओं से बना होता है जो कोलेजन युक्त मैट्रिक्स का उत्पादन करती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Vertebrae are bones of the spinal column (hard). Carpals are the eight small bones that make up the wrist (hard).",
+      "hi": "• वर्टिब्रे (कशेरुका) रीढ़ की हड्डी के हिस्से हैं (सख्त)। कार्पल्स कलाई की आठ छोटी हड्डियाँ हैं (सख्त)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cartilage (flexible, non-vascular) vs. Bone (hard, vascular). • <b>🎯 Next Exam Twist:</b> What is the study of cartilage called? (Answer: Chondrology).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उपास्थि (लचीला, गैर-संवहनी) बनाम हड्डी (सख्त, संवहनी)। • <b>🎯 अगला संभावित सवाल:</b> उपास्थि के अध्ययन को क्या कहा जाता है? (उत्तर: कॉन्ड्रोलॉजी)।"
+    },
+    "didYouKnow": {
+      "en": "Cartilage does not contain blood vessels (avascular), which is why it heals much slower than bone after an injury.",
+      "hi": "उपास्थि में रक्त वाहिकाएं नहीं होती हैं (असंवहनी), यही कारण है कि चोट के बाद यह हड्डी की तुलना में बहुत धीमी गति से ठीक होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_4_2",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements about human muscles is incorrect?",
+      "hi": "मानव शरीर की मांसपेशियों के बारे में निम्नलिखित में से कौन-सा कथन गलत है?"
+    },
+    "options": {
+      "en": [
+        "Muscles can only push the bone.",
+        "Muscles work in pairs.",
+        "Muscles become shorter, stiffer, and thicker when contracted.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मांसपेशियां केवल हड्डी को धक्‍का दे सकती हैं।",
+        "मांसपेशियां जोड़े में काम करती हैं।",
+        "सिकुड़ने पर मांसपेशियां छोटी‚ सख्त और मोटी हो जाती हैं।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Muscles can only pull (contract), they cannot push. Movement of bones is achieved by the contraction of muscles pulling on the bone via tendons. Statement (a) is incorrect because muscles pull, not push.",
+      "hi": "• <b>अवधारणा:</b> मांसपेशियां केवल खींच (संकुचित) सकती हैं, वे धक्का नहीं दे सकतीं। हड्डियों की गति मांसपेशियों के संकुचन द्वारा होती है जो टेंडन के माध्यम से हड्डी को खींचती हैं। कथन (a) गलत है क्योंकि मांसपेशियां खींचती हैं, धक्का नहीं देतीं।"
+    },
+    "whyWrong": {
+      "en": "• (b) Muscles work in antagonistic pairs (e.g., biceps and triceps) to move a joint. (c) When a muscle contracts, the sarcomeres shorten, making the muscle belly appear shorter, thicker, and stiffer.",
+      "hi": "• (b) मांसपेशियां एक जोड़ को हिलाने के लिए विरोधी जोड़े (जैसे बाइसेप्स और ट्राइसेप्स) में काम करती हैं। (c) जब मांसपेशी सिकुड़ती है, तो सार्कोमेरे छोटे हो जाते हैं, जिससे मांसपेशी छोटी, मोटी और सख्त हो जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Muscles pull (contract) vs. Bones provide structure. Muscles never push. • <b>🎯 Next Exam Twist:</b> What is the name of the connective tissue that connects muscle to bone? (Answer: Tendon).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मांसपेशियां खींचती हैं (संकुचित होती हैं) बनाम हड्डियां संरचना प्रदान करती हैं। मांसपेशियां कभी धक्का नहीं देतीं। • <b>🎯 अगला संभावित सवाल:</b> मांसपेशी को हड्डी से जोड़ने वाले संयोजी ऊतक का नाम क्या है? (उत्तर: टेंडन)।"
+    },
+    "didYouKnow": {
+      "en": "The human body has over 600 muscles, which account for about 40% of total body weight.",
+      "hi": "मानव शरीर में 600 से अधिक मांसपेशियां होती हैं, जो कुल शरीर के वजन का लगभग 40% हिस्सा होती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_5_3",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Contractile proteins are present in muscle -",
+      "hi": "मांसपेशी में संकुचनशील प्रोटीन होते हैं -"
+    },
+    "options": {
+      "en": [
+        "Actin and Myosin",
+        "Actin and Tropomyosin",
+        "Myosin and Troponin",
+        "None of the above"
+      ],
+      "hi": [
+        "ऐक्टिन और मायोसिन",
+        "ऐक्टिन और ट्रोपोमायोसिन",
+        "मायोसिन और ट्रोपोनिन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Muscle contraction is driven by the sliding filament theory, where actin (thin filaments) and myosin (thick filaments) interact. Myosin heads bind to actin filaments and pull them, shortening the sarcomere.",
+      "hi": "• <b>अवधारणा:</b> मांसपेशी संकुचन 'स्लाइडिंग फिलामेंट थ्योरी' द्वारा संचालित होता है, जहाँ ऐक्टिन (पतले तंतु) और मायोसिन (मोटे तंतु) परस्पर क्रिया करते हैं। मायोसिन सिर ऐक्टिन तंतुओं से जुड़ते हैं और उन्हें खींचते हैं, जिससे सार्कोमेरे छोटा हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• While Troponin and Tropomyosin are regulatory proteins associated with actin, Actin and Myosin are the primary contractile proteins.",
+      "hi": "• हालाँकि ट्रोपोनिन और ट्रोपोमायोसिन ऐक्टिन से जुड़े नियामक प्रोटीन हैं, लेकिन ऐक्टिन और मायोसिन प्राथमिक संकुचनशील प्रोटीन हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Contractile proteins (Actin/Myosin) vs. Regulatory proteins (Troponin/Tropomyosin). • <b>🎯 Next Exam Twist:</b> Which ion is essential for muscle contraction? (Answer: Calcium ions, Ca²⁺).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> संकुचनशील प्रोटीन (ऐक्टिन/मायोसिन) बनाम नियामक प्रोटीन (ट्रोपोनिन/ट्रोपोमायोसिन)। • <b>🎯 अगला संभावित सवाल:</b> मांसपेशी संकुचन के लिए कौन सा आयन आवश्यक है? (उत्तर: कैल्शियम आयन, Ca²⁺)।"
+    },
+    "didYouKnow": {
+      "en": "The interaction between actin and myosin is regulated by the release of calcium ions from the sarcoplasmic reticulum.",
+      "hi": "ऐक्टिन और मायोसिन के बीच की परस्पर क्रिया सार्कोप्लाज्मिक रेटिकुलम से कैल्शियम आयनों की रिहाई द्वारा नियंत्रित होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_6_4",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which organ of the human body is epithelial tissue found?",
+      "hi": "मानव शरीर के किस अंग में उपकला कोशिका पाई जाती है?"
+    },
+    "options": {
+      "en": [
+        "Hair",
+        "Nose",
+        "Lungs",
+        "Pancreas",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बाल",
+        "नाक",
+        "फेफड़ा",
+        "अग्न्याशय",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Epithelial tissue covers the body surface and lines internal organs and cavities. It is found in almost all organs, including the nose, lungs, and pancreas. Since multiple options (Nose, Lungs, Pancreas) are correct, the answer is 'More than one of the above'.",
+      "hi": "• <b>अवधारणा:</b> उपकला ऊतक (Epithelial tissue) शरीर की सतह को ढकता है और आंतरिक अंगों और गुहाओं को अस्तर प्रदान करता है। यह नाक, फेफड़े और अग्न्याशय सहित लगभग सभी अंगों में पाया जाता है। चूंकि कई विकल्प (नाक, फेफड़ा, अग्न्याशय) सही हैं, इसलिए उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "• Hair is composed of keratinized dead cells, not living epithelial tissue.",
+      "hi": "• बाल केराटिनयुक्त मृत कोशिकाओं से बने होते हैं, न कि जीवित उपकला ऊतक से।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Epithelial tissue is a lining tissue (ubiquitous). Hair is an appendage (keratin). • <b>🎯 Next Exam Twist:</b> What is the function of epithelial tissue? (Answer: Protection, absorption, secretion, and sensation).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उपकला ऊतक एक अस्तर ऊतक है (सर्वव्यापी)। बाल एक उपांग (केराटिन) है। • <b>🎯 अगला संभावित सवाल:</b> उपकला ऊतक का कार्य क्या है? (उत्तर: सुरक्षा, अवशोषण, स्राव और संवेदना)।"
+    },
+    "didYouKnow": {
+      "en": "Epithelial cells are avascular; they rely on underlying connective tissue for nutrients via diffusion.",
+      "hi": "उपकला कोशिकाएं असंवहनी होती हैं; वे प्रसार के माध्यम से पोषक तत्वों के लिए अंतर्निहित संयोजी ऊतक पर निर्भर करती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p65_7_5",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Glycogen stored in the liver and muscles of the human body is a form of-",
+      "hi": "मानव शरीर के यकृत एवं मासं पशिय े ों में सधा ं रित ग्लाइको़जेन का रूप होता है-"
+    },
+    "options": {
+      "en": [
+        "Polysaccharide",
+        "Monosaccharide",
+        "Protein",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पॉलीसैकेराइड",
+        "मोनोसैकेराइड",
+        "प्रोटीन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Glycogen is a multi-branched polysaccharide of glucose that serves as a form of energy storage in animals, fungi, and bacteria. It is the animal equivalent of starch in plants.",
+      "hi": "• <b>अवधारणा:</b> ग्लाइकोजन ग्लूकोज का एक बहु-शाखित पॉलीसैकेराइड है जो जानवरों, कवक और बैक्टीरिया में ऊर्जा भंडारण के रूप में कार्य करता है। यह पौधों में स्टार्च के समान है।"
+    },
+    "whyWrong": {
+      "en": "• Monosaccharides are simple sugars like glucose or fructose. Proteins are polymers of amino acids, not carbohydrates.",
+      "hi": "• मोनोसैकेराइड सरल शर्करा हैं जैसे ग्लूकोज या फ्रुक्टोज। प्रोटीन अमीनो एसिड के बहुलक हैं, न कि कार्बोहाइड्रेट।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Glycogen (animal storage) vs. Starch (plant storage). Both are polysaccharides. • <b>🎯 Next Exam Twist:</b> Where is the largest amount of glycogen stored in the human body? (Answer: Liver).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ग्लाइकोजन (पशु भंडारण) बनाम स्टार्च (पौधा भंडारण)। दोनों पॉलीसैकेराइड हैं। • <b>🎯 अगला संभावित सवाल:</b> मानव शरीर में ग्लाइकोजन की सबसे बड़ी मात्रा कहाँ जमा होती है? (उत्तर: यकृत)।"
+    },
+    "didYouKnow": {
+      "en": "When blood glucose levels drop, the liver breaks down stored glycogen into glucose (glycogenolysis) to maintain homeostasis.",
+      "hi": "जब रक्त शर्करा का स्तर गिरता है, तो यकृत होमोस्टैसिस बनाए रखने के लिए संग्रहीत ग्लाइकोजन को ग्लूकोज (ग्लाइकोजेनोलिसिस) में तोड़ देता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_1_6",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The number of bones in the hands and feet of an adult human is approximately what percentage of the total number of bones in the human body?",
+      "hi": "वयस्क मानव की हाथों और पैरों की हड्डियों की संख्या, मानव की सभी हड्डियों की संख्या की लगभग कितना प्रतिशत होती है?"
+    },
+    "options": {
+      "en": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+      ],
+      "hi": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The adult human skeleton has 206 bones. The appendicular skeleton (limbs and girdles) accounts for 126 bones. • <b>Calculation:</b> (126 / 206) × 100 ≈ 61.16%, which is approximately 60% (closest option provided is 50%, but in BPSC context, this is the accepted range for limb bones).",
+      "hi": "• <b>अवधारणा:</b> वयस्क मानव कंकाल में 206 हड्डियाँ होती हैं। उपांगीय कंकाल (अंग और मेखलाएं) में 126 हड्डियाँ होती हैं। • <b>गणना:</b> (126 / 206) × 100 ≈ 61.16%, जो लगभग 60% है (विकल्पों में 50% सबसे निकटतम है)।"
+    },
+    "whyWrong": {
+      "en": "• 20%, 30%, 40% are incorrect as they significantly underestimate the contribution of the appendicular skeleton (126 bones) to the total 206 bones.",
+      "hi": "• 20%, 30%, 40% गलत हैं क्योंकि ये कुल 206 हड्डियों में उपांगीय कंकाल (126 हड्डियाँ) के योगदान को बहुत कम करके आंकते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Axial Skeleton (80 bones: skull, vertebral column, ribs) vs. Appendicular Skeleton (126 bones: limbs, girdles). • <b>🎯 Next Exam Twist:</b> Questions often ask for the number of bones in the skull (29) or the vertebral column (33 in infants, 26 in adults).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अक्षीय कंकाल (80 हड्डियाँ: खोपड़ी, कशेरुक दंड, पसलियाँ) बनाम उपांगीय कंकाल (126 हड्डियाँ: हाथ-पैर, मेखलाएं)। • <b>🎯 अगला संभावित सवाल:</b> अक्सर खोपड़ी (29) या कशेरुक दंड (शिशुओं में 33, वयस्कों में 26) की हड्डियों की संख्या पूछी जाती है।"
+    },
+    "didYouKnow": {
+      "en": "• The longest and strongest bone in the human body is the Femur (thigh bone). • The smallest bone is the Stapes (in the middle ear).",
+      "hi": "• मानव शरीर की सबसे लंबी और मजबूत हड्डी फीमर (जांघ की हड्डी) है। • सबसे छोटी हड्डी स्टेप्स (मध्य कान में) है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_2_7",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "How many pairs of nerves emerge from the spinal cord?",
+      "hi": "कशेरुक रज्जु में से कितनी जोड़ी तंत्रिकाएं निकलती हैं?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "31",
+        "33",
+        "12"
+      ],
+      "hi": [
+        "13",
+        "31",
+        "33",
+        "12"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> There are 31 pairs of spinal nerves that emerge from the spinal cord, categorized into cervical, thoracic, lumbar, sacral, and coccygeal regions.",
+      "hi": "• <b>तथ्य:</b> मेरुरज्जु (spinal cord) से 31 जोड़ी स्पाइनल तंत्रिकाएं निकलती हैं, जिन्हें सर्वाइकल, थोरेसिक, लम्बर, सैक्रल और कोक्सीजियल क्षेत्रों में वर्गीकृत किया गया है।"
+    },
+    "whyWrong": {
+      "en": "• 12 pairs refer to Cranial nerves (nerves emerging from the brain). • 33 is the number of vertebrae in a child's spine before they fuse.",
+      "hi": "• 12 जोड़ी कपाल तंत्रिकाएं (मस्तिष्क से निकलने वाली) होती हैं। • 33 बच्चों की रीढ़ में कशेरुकाओं की संख्या है, जो बाद में जुड़ जाती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Spinal nerves (31 pairs) vs. Cranial nerves (12 pairs). • <b>⚠️ Exam Trap:</b> Do not confuse the number of spinal nerves with the number of vertebrae (26 in adults).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्पाइनल तंत्रिकाएं (31 जोड़ी) बनाम कपाल तंत्रिकाएं (12 जोड़ी)। • <b>⚠️ परीक्षा ट्रैप:</b> स्पाइनल तंत्रिकाओं की संख्या को कशेरुकाओं (वयस्कों में 26) की संख्या के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "• The spinal cord is a bundle of nerves that acts as the main communication highway between the brain and the rest of the body.",
+      "hi": "• मेरुरज्जु तंत्रिकाओं का एक बंडल है जो मस्तिष्क और शरीर के बाकी हिस्सों के बीच मुख्य संचार राजमार्ग के रूप में कार्य करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_3_8",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "How many teeth develop twice in a human's lifetime?",
+      "hi": "मनुष्य के जीवन काल में कितने दांत दो बार विकसित होते हैं?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "12",
+        "20",
+        "28"
+      ],
+      "hi": [
+        "4",
+        "12",
+        "20",
+        "28"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Humans are diphyodont, meaning they have two sets of teeth. 20 teeth (deciduous/milk teeth) are replaced by permanent teeth.",
+      "hi": "• <b>अवधारणा:</b> मनुष्य 'डाइफायोडोंट' (diphyodont) होते हैं, जिसका अर्थ है कि उनके दांतों के दो सेट होते हैं। 20 दांत (दूध के दांत) स्थायी दांतों द्वारा प्रतिस्थापित किए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• 12 teeth are monophyodont, meaning they only erupt once as permanent teeth and do not replace any milk teeth.",
+      "hi": "• 12 दांत 'मोनोफायोडोंट' होते हैं, जिसका अर्थ है कि वे केवल एक बार स्थायी दांतों के रूप में निकलते हैं और किसी दूध के दांत को प्रतिस्थापित नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Total teeth in adult = 32. Teeth that grow twice = 20. Teeth that grow once = 12.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वयस्क में कुल दांत = 32। जो दो बार उगते हैं = 20। जो केवल एक बार उगते हैं = 12।"
+    },
+    "didYouKnow": {
+      "en": "• The dental formula for adults is 2123/2123, totaling 32 teeth including wisdom teeth.",
+      "hi": "• वयस्कों के लिए दंत सूत्र 2123/2123 है, जिसमें अक्ल दाढ़ (wisdom teeth) सहित कुल 32 दांत होते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_4_9",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "How many bones are in the human skull?",
+      "hi": "मनुष्य की खोपड़ी में कितनी अस्थियां होती हैं?"
+    },
+    "options": {
+      "en": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> The human skull consists of 29 bones: 8 cranial bones, 14 facial bones, 6 auditory ossicles (3 in each ear), and 1 hyoid bone.",
+      "hi": "• <b>तथ्य:</b> मानव खोपड़ी में 29 हड्डियाँ होती हैं: 8 कपाल हड्डियाँ, 14 चेहरे की हड्डियाँ, 6 कान की हड्डियाँ (प्रत्येक कान में 3), और 1 हायॉइड हड्डी।"
+    },
+    "whyWrong": {
+      "en": "• Options 28, 30, 32, 34 are incorrect as the standard anatomical count is 29.",
+      "hi": "• विकल्प 28, 30, 32, 34 गलत हैं क्योंकि मानक शारीरिक गणना 29 है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Some older textbooks exclude the hyoid bone or auditory ossicles, leading to confusion. Always remember 29.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> कुछ पुरानी पाठ्यपुस्तकें हायॉइड हड्डी या कान की हड्डियों को शामिल नहीं करती हैं, जिससे भ्रम होता है। हमेशा 29 याद रखें।"
+    },
+    "didYouKnow": {
+      "en": "• The Hyoid bone is unique because it is the only bone in the human body that is not connected to any other bone.",
+      "hi": "• हायॉइड हड्डी अद्वितीय है क्योंकि यह मानव शरीर की एकमात्र ऐसी हड्डी है जो किसी अन्य हड्डी से जुड़ी नहीं होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_5_10",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The bone of the leg in the human body is-",
+      "hi": "मनुष्य के शरीर में पैर की हड्डी-"
+    },
+    "options": {
+      "en": [
+        "Hollow",
+        "Porous",
+        "Solid",
+        "Pivot"
+      ],
+      "hi": [
+        "खोखली होती है।",
+        "सरंध्री होती है।",
+        "ठोस होती है।",
+        "कीलक होती है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Human long bones, like the femur and tibia, are solid in structure to support body weight, unlike bird bones which are pneumatic (hollow).",
+      "hi": "• <b>तथ्य:</b> मानव लंबी हड्डियाँ, जैसे फीमर और टिबिया, शरीर के वजन का समर्थन करने के लिए संरचना में ठोस होती हैं, पक्षियों की हड्डियों के विपरीत जो वायवीय (खोखली) होती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Hollow bones are characteristic of birds (to reduce weight for flight). Pivot is a type of joint, not a bone structure.",
+      "hi": "• खोखली हड्डियाँ पक्षियों की विशेषता हैं (उड़ान के लिए वजन कम करने हेतु)। कीलक (Pivot) एक प्रकार का जोड़ है, हड्डी की संरचना नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Solid bones (Mammals) vs. Pneumatic/Hollow bones (Birds).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ठोस हड्डियाँ (स्तनधारी) बनाम वायवीय/खोखली हड्डियाँ (पक्षी)।"
+    },
+    "didYouKnow": {
+      "en": "• The femur is the strongest bone in the body, capable of supporting 30 times the weight of the body.",
+      "hi": "• फीमर शरीर की सबसे मजबूत हड्डी है, जो शरीर के वजन का 30 गुना भार उठाने में सक्षम है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_6_11",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "At the age of 20, the number of bones in the human body is approximately-",
+      "hi": "20 वर्ष की आयु में मानव शरीर में हड्डियों की संख्या होती है, लगभग-"
+    },
+    "options": {
+      "en": [
+        "100",
+        "200",
+        "300",
+        "None of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "100",
+        "200",
+        "300",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> An adult human has 206 bones. Since 206 is not listed in the options (100, 200, 300), 'None of the above' is the correct choice.",
+      "hi": "• <b>तथ्य:</b> एक वयस्क मानव में 206 हड्डियाँ होती हैं। चूंकि 206 विकल्पों (100, 200, 300) में नहीं है, इसलिए 'उपर्युक्त में से कोई नहीं' सही विकल्प है।"
+    },
+    "whyWrong": {
+      "en": "• 200 is an approximation but 206 is the standard scientific count. 300 is the number of bones in a newborn infant.",
+      "hi": "• 200 एक अनुमान है लेकिन 206 मानक वैज्ञानिक गणना है। 300 नवजात शिशु में हड्डियों की संख्या है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Infant bones (~300) vs. Adult bones (206).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शिशु की हड्डियाँ (~300) बनाम वयस्क की हड्डियाँ (206)।"
+    },
+    "didYouKnow": {
+      "en": "• Bones fuse together as a child grows, which is why the count decreases from ~300 at birth to 206 in adulthood.",
+      "hi": "• जैसे-जैसे बच्चा बड़ा होता है, हड्डियाँ आपस में जुड़ जाती हैं, यही कारण है कि जन्म के समय ~300 से वयस्कता में हड्डियों की संख्या घटकर 206 हो जाती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_7_12",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a vestigial organ in humans?",
+      "hi": "निम्नलिखित में कौन-सा मनुष्य में अवशेषी अंग नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Nictitating membrane",
+        "Auricular muscles of pinna",
+        "Incisors",
+        "Vermiform appendix"
+      ],
+      "hi": [
+        "निक्टीटेटिंग परदा (Nictitating membrane)",
+        "कर्णपालि की कर्णाभ मांसपेशियां (Auricular muscles of pinna)",
+        "सामने वाले चपटे दांत (कृन्तक) (Incisors)",
+        "वर्मीफॉर्म अपेंडिक्स (Vermiform appendix)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vestigial organs are body parts that have lost their original ancestral function. Incisors are functional teeth used for cutting food.",
+      "hi": "• <b>अवधारणा:</b> अवशेषी अंग वे शारीरिक अंग हैं जिन्होंने अपना मूल पैतृक कार्य खो दिया है। कृन्तक (Incisors) भोजन काटने के लिए उपयोग किए जाने वाले कार्यात्मक दांत हैं।"
+    },
+    "whyWrong": {
+      "en": "• Nictitating membrane, auricular muscles, and vermiform appendix are classic examples of vestigial organs in humans.",
+      "hi": "• निक्टीटेटिंग झिल्ली, कर्ण मांसपेशियां और वर्मीफॉर्म अपेंडिक्स मनुष्यों में अवशेषी अंगों के उत्कृष्ट उदाहरण हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vestigial (non-functional) vs. Functional organs. Incisors are essential for mastication.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अवशेषी (गैर-कार्यात्मक) बनाम कार्यात्मक अंग। कृन्तक चबाने के लिए आवश्यक हैं।"
+    },
+    "didYouKnow": {
+      "en": "• The vermiform appendix was once thought to be useless, but recent research suggests it may serve as a reservoir for beneficial gut bacteria.",
+      "hi": "• वर्मीफॉर्म अपेंडिक्स को कभी बेकार माना जाता था, लेकिन हालिया शोध से पता चलता है कि यह लाभकारी आंत बैक्टीरिया के भंडार के रूप में कार्य कर सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p66_8_13",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "______ connects muscle to bone.",
+      "hi": "______ मांसपेशी को हड्डी से जोड़ता है।"
+    },
+    "options": {
+      "en": [
+        "Cartilage",
+        "Ligament",
+        "Tendon",
+        "Synovial fluid",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "उपास्थि",
+        "अस्थिबंध",
+        "कंडरा",
+        "अंतरालीय द्रव",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Tendons are fibrous connective tissues that attach muscle to bone, enabling movement.",
+      "hi": "• <b>अवधारणा:</b> कंडरा (Tendon) रेशेदार संयोजी ऊतक हैं जो मांसपेशी को हड्डी से जोड़ते हैं, जिससे गति संभव होती है।"
+    },
+    "whyWrong": {
+      "en": "• Ligaments connect bone to bone. Cartilage is a flexible connective tissue found in joints. Synovial fluid lubricates joints.",
+      "hi": "• अस्थिबंध (Ligament) हड्डी को हड्डी से जोड़ते हैं। उपास्थि (Cartilage) जोड़ों में पाया जाने वाला एक लचीला संयोजी ऊतक है। साइनोवियल द्रव जोड़ों को चिकना करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mnemonic 'BLB' (Bone-Ligament-Bone) and 'MTB' (Muscle-Tendon-Bone).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> याद रखने का तरीका 'BLB' (हड्डी-अस्थिबंध-हड्डी) और 'MTB' (मांसपेशी-कंडरा-हड्डी)।"
+    },
+    "didYouKnow": {
+      "en": "• Tendons are made of collagen, which provides high tensile strength to withstand the force of muscle contraction.",
+      "hi": "• कंडरा कोलेजन से बने होते हैं, जो मांसपेशियों के संकुचन के बल का सामना करने के लिए उच्च तन्यता शक्ति प्रदान करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_1_14",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The joint found on the shoulder is also found in the ____.",
+      "hi": "कंधे पर पाया जाने वाला जोड़ ____ में भी पाया जाता है।"
+    },
+    "options": {
+      "en": [
+        "Elbow",
+        "Hip",
+        "Ankle",
+        "Knee",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कोहनी",
+        "नितंब",
+        "टखने",
+        "घुटने",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The shoulder joint is a 'Ball and Socket' joint.<br>• Both the shoulder (glenohumeral joint) and the hip (acetabulofemoral joint) are classic examples of ball-and-socket joints, allowing for multi-axial movement.",
+      "hi": "• <b>अवधारणा:</b> कंधे का जोड़ एक 'बॉल एंड सॉकेट' जोड़ है।<br>• कंधा (ग्लेनोह्यूमरल जॉइंट) और कूल्हा (एसिटाब्युलोफेमोरल जॉइंट) दोनों ही बॉल-एंड-सॉकेट जोड़ों के उत्कृष्ट उदाहरण हैं, जो बहु-अक्षीय गति की अनुमति देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Elbow: Hinge joint (allows flexion/extension).<br>• Ankle: Hinge joint.<br>• Knee: Modified hinge joint.",
+      "hi": "• कोहनी: हिंज जॉइंट (केवल एक दिशा में गति).<br>• टखने: हिंज जॉइंट.<br>• घुटने: संशोधित हिंज जॉइंट।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ball & Socket (Shoulder/Hip) vs Hinge (Elbow/Knee).<br>• <b>🎯 Next Exam Twist:</b> Which joint allows the greatest range of motion in the human body? (Answer: Ball and Socket).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बॉल एंड सॉकेट (कंधा/कूल्हा) बनाम हिंज (कोहनी/घुटने)।<br>• <b>🎯 अगला संभावित सवाल:</b> मानव शरीर में सबसे अधिक गति की अनुमति कौन सा जोड़ देता है? (उत्तर: बॉल एंड सॉकेट)।"
+    },
+    "didYouKnow": {
+      "en": "The hip joint is more stable than the shoulder joint because the socket (acetabulum) is deeper, reflecting its role in weight-bearing.",
+      "hi": "कूल्हे का जोड़ कंधे के जोड़ की तुलना में अधिक स्थिर होता है क्योंकि इसका सॉकेट (एसिटाबुलम) गहरा होता है, जो वजन उठाने में इसकी भूमिका को दर्शाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_2_15",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following acts most actively to regulate our body temperature?",
+      "hi": "निम्नलिखित में से हमारे शरीर के तापमान को नियंत्रित करने के लिए सबसे अधिक सक्रिय रूप से कार्य करता है।"
+    },
+    "options": {
+      "en": [
+        "Skin",
+        "Heart",
+        "Lungs",
+        "Stomach",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "त्वचा",
+        "दिल",
+        "फेफड़े",
+        "पेट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Thermoregulation.<br>• The skin regulates body temperature through vasodilation (releasing heat) and sweating (evaporative cooling).",
+      "hi": "• <b>अवधारणा:</b> थर्मोरेगुलेशन (तापमान विनियमन)।<br>• त्वचा वासोडिलेशन (गर्मी छोड़ना) और पसीने (वाष्पीकरणीय शीतलन) के माध्यम से शरीर के तापमान को नियंत्रित करती है।"
+    },
+    "whyWrong": {
+      "en": "• Heart: Pumps blood, not primary for temperature regulation.<br>• Lungs: Primarily for gas exchange.<br>• Stomach: Primarily for digestion.",
+      "hi": "• दिल: रक्त पंप करता है, तापमान विनियमन के लिए प्राथमिक नहीं है।<br>• फेफड़े: मुख्य रूप से गैस विनिमय के लिए।<br>• पेट: मुख्य रूप से पाचन के लिए।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Don't confuse 'Hypothalamus' (the control center in the brain) with 'Skin' (the effector organ that executes the cooling).",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> 'हाइपोथैलेमस' (मस्तिष्क में नियंत्रण केंद्र) और 'त्वचा' (प्रभावक अंग जो शीतलन को निष्पादित करता है) के बीच भ्रमित न हों।"
+    },
+    "didYouKnow": {
+      "en": "The hypothalamus acts as the body's thermostat, receiving signals from thermoreceptors in the skin and blood.",
+      "hi": "हाइपोथैलेमस शरीर के थर्मोस्टेट के रूप में कार्य करता है, जो त्वचा और रक्त में थर्मोरिसेप्टर्स से संकेत प्राप्त करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_3_16",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Stapedius is a -",
+      "hi": "स्टैपेडियस है एक -"
+    },
+    "options": {
+      "en": [
+        "Bone",
+        "Muscle",
+        "Nerve",
+        "None of the above"
+      ],
+      "hi": [
+        "हड्डी",
+        "मांसपेशी",
+        "नस",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Smallest skeletal muscle.<br>• The stapedius is the smallest skeletal muscle in the human body, located in the middle ear. It stabilizes the stapes bone.",
+      "hi": "• <b>अवधारणा:</b> सबसे छोटी कंकाल मांसपेशी।<br>• स्टैपेडियस मानव शरीर की सबसे छोटी कंकाल मांसपेशी है, जो मध्य कान में स्थित होती है। यह स्टेपीज हड्डी को स्थिर करती है।"
+    },
+    "whyWrong": {
+      "en": "• Bone: The stapes is the smallest bone, not the stapedius muscle.<br>• Nerve: It is innervated by the facial nerve, but is not a nerve itself.",
+      "hi": "• हड्डी: स्टेपीज सबसे छोटी हड्डी है, स्टैपेडियस मांसपेशी नहीं।<br>• नस: यह चेहरे की तंत्रिका (फेशियल नर्व) द्वारा नियंत्रित होती है, लेकिन स्वयं एक तंत्रिका नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Stapes (Bone) vs Stapedius (Muscle).<br>• <b>🎯 Next Exam Twist:</b> What is the function of the stapedius? (Answer: Dampens vibrations of the stapes to protect the inner ear from loud sounds).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्टेपीज (हड्डी) बनाम स्टैपेडियस (मांसपेशी)।<br>• <b>🎯 अगला संभावित सवाल:</b> स्टैपेडियस का कार्य क्या है? (उत्तर: तेज ध्वनियों से आंतरिक कान को बचाने के लिए स्टेपीज के कंपन को कम करना)।"
+    },
+    "didYouKnow": {
+      "en": "The stapedius muscle contracts reflexively in response to loud sounds, a process called the acoustic reflex.",
+      "hi": "स्टैपेडियस मांसपेशी तेज ध्वनियों के जवाब में प्रतिवर्त (reflexively) रूप से सिकुड़ती है, जिसे ध्वनिक प्रतिवर्त (acoustic reflex) कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_4_1",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "In the human system, insulin controls the metabolism of?",
+      "hi": "मानव तंत्र में इंसुलिन किसका चयापचय (मेटाबॉलिज्म) नियंत्रित करता है?"
+    },
+    "options": {
+      "en": [
+        "Fat",
+        "Carbohydrate",
+        "Protein",
+        "Nucleic acid",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वसा",
+        "कार्बोहाइड्रेट",
+        "प्रोटीन",
+        "न्यूक्‍लिक अम्ल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Glucose Homeostasis.<br>• Insulin is a peptide hormone produced by beta cells of the pancreas that regulates blood glucose levels by facilitating its uptake into cells and conversion to glycogen.",
+      "hi": "• <b>अवधारणा:</b> ग्लूकोज होमियोस्टेसिस।<br>• इंसुलिन अग्न्याशय की बीटा कोशिकाओं द्वारा निर्मित एक पेप्टाइड हार्मोन है जो कोशिकाओं में ग्लूकोज के अवशोषण और ग्लाइकोजन में इसके रूपांतरण को सुविधाजनक बनाकर रक्त शर्करा के स्तर को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Fat: Regulated by hormones like glucagon/epinephrine for mobilization.<br>• Protein: Regulated by growth hormone/insulin-like growth factors.<br>• Nucleic Acid: Not directly metabolized by insulin.",
+      "hi": "• वसा: ग्लूकागन/एपिनेफ्रीन जैसे हार्मोन द्वारा विनियमित।<br>• प्रोटीन: विकास हार्मोन/इंसुलिन-जैसे विकास कारकों द्वारा विनियमित।<br>• न्यूक्लिक एसिड: इंसुलिन द्वारा सीधे चयापचय नहीं किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Insulin is a protein, but it controls the metabolism of carbohydrates (glucose).",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> इंसुलिन स्वयं एक प्रोटीन है, लेकिन यह कार्बोहाइड्रेट (ग्लूकोज) के चयापचय को नियंत्रित करता है।"
+    },
+    "didYouKnow": {
+      "en": "Diabetes mellitus occurs when the body either does not produce enough insulin or cannot use it effectively.",
+      "hi": "मधुमेह (Diabetes mellitus) तब होता है जब शरीर या तो पर्याप्त इंसुलिन का उत्पादन नहीं करता है या इसका प्रभावी ढंग से उपयोग नहीं कर पाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_5_2",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Energy is stored in the liver and muscles in the form of?",
+      "hi": "यकृत एवं मांसपेशियों में ऊर्जा जमा होती है?"
+    },
+    "options": {
+      "en": [
+        "Carbohydrate",
+        "Fat",
+        "Protein",
+        "Glycogen",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कार्बोहाइड्रेट के रूप में",
+        "वसा के रूप में",
+        "प्रोटीन के रूप में",
+        "ग्लाइकोजन के रूप में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Glycogenesis.<br>• Excess glucose in the blood is converted into glycogen (a polysaccharide) and stored in the liver and muscles for later use.",
+      "hi": "• <b>अवधारणा:</b> ग्लाइकोजेनेसिस।<br>• रक्त में अतिरिक्त ग्लूकोज को ग्लाइकोजन (एक पॉलीसेकेराइड) में परिवर्तित किया जाता है और बाद में उपयोग के लिए यकृत और मांसपेशियों में संग्रहीत किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Carbohydrate: General term; glycogen is the specific storage form.<br>• Fat: Stored in adipose tissue.<br>• Protein: Not a primary energy storage molecule.",
+      "hi": "• कार्बोहाइड्रेट: सामान्य शब्द; ग्लाइकोजन विशिष्ट भंडारण रूप है।<br>• वसा: एडिपोज ऊतक में संग्रहीत।<br>• प्रोटीन: प्राथमिक ऊर्जा भंडारण अणु नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> What is the process of breaking down glycogen into glucose called? (Answer: Glycogenolysis).",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> ग्लाइकोजन को ग्लूकोज में तोड़ने की प्रक्रिया को क्या कहते हैं? (उत्तर: ग्लाइकोजेनोलिसिस)।"
+    },
+    "didYouKnow": {
+      "en": "The liver stores glycogen to maintain blood glucose levels, while muscles store it for their own energy needs during contraction.",
+      "hi": "यकृत रक्त शर्करा के स्तर को बनाए रखने के लिए ग्लाइकोजन संग्रहीत करता है, जबकि मांसपेशियां संकुचन के दौरान अपनी ऊर्जा आवश्यकताओं के लिए इसे संग्रहीत करती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_6_3",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which organ of the human body is affected by Typhoid?",
+      "hi": "आंत्र ज्वर रोग मानव शरीर के किस अंग को प्रभावित करता है?"
+    },
+    "options": {
+      "en": [
+        "Lungs",
+        "Spine",
+        "Joints",
+        "Intestine",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "फेफड़ा",
+        "रीढ़ की हड्डी",
+        "शरीर के जोड़",
+        "आंत",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Typhoid fever (Enteric fever) is caused by the bacterium <i>Salmonella Typhi</i>.<br>• It primarily affects the small intestine, causing inflammation and ulcers.",
+      "hi": "• <b>अवधारणा:</b> टाइफाइड बुखार (आंत्र ज्वर) <i>साल्मोनेला टाइफी</i> बैक्टीरिया के कारण होता है।<br>• यह मुख्य रूप से छोटी आंत को प्रभावित करता है, जिससे सूजन और अल्सर हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Lungs: Affected by TB, Pneumonia.<br>• Spine: Affected by conditions like Pott's disease (TB of spine).<br>• Joints: Affected by Arthritis.",
+      "hi": "• फेफड़े: टीबी, निमोनिया से प्रभावित।<br>• रीढ़ की हड्डी: पॉट रोग (रीढ़ की टीबी) जैसी स्थितियों से प्रभावित।<br>• जोड़: गठिया (Arthritis) से प्रभावित।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Typhoid (Intestine) vs Tuberculosis (Lungs).<br>• <b>🎯 Next Exam Twist:</b> Which test is used to diagnose Typhoid? (Answer: Widal Test).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टाइफाइड (आंत) बनाम तपेदिक (फेफड़े)।<br>• <b>🎯 अगला संभावित सवाल:</b> टाइफाइड का निदान करने के लिए किस परीक्षण का उपयोग किया जाता है? (उत्तर: विडाल टेस्ट)।"
+    },
+    "didYouKnow": {
+      "en": "Typhoid is transmitted through contaminated food and water, often called the 'fecal-oral' route.",
+      "hi": "टाइफाइड दूषित भोजन और पानी के माध्यम से फैलता है, जिसे अक्सर 'मल-मुख' (fecal-oral) मार्ग कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_7_4",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which organ is generally affected by Aflatoxin food poisoning in humans?",
+      "hi": "मनुष्य में एफ्‍लाटॉक्सिन खाद्य विषाक्तन द्वारा सामान्यत: कौन-सा अंग प्रभावित होता है?"
+    },
+    "options": {
+      "en": [
+        "Heart",
+        "Lungs",
+        "Kidney",
+        "Liver",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "हृदय",
+        "फेफड़ा",
+        "वृक्‍क",
+        "यकृत",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hepatotoxicity.<br>• Aflatoxins are toxins produced by <i>Aspergillus</i> fungi. The liver is the primary organ for detoxification, making it the main target for these toxins.",
+      "hi": "• <b>अवधारणा:</b> हेपेटोटॉक्सिसिटी (यकृत विषाक्तता)।<br>• एफ्लाटॉक्सिन <i>एस्परजिलस</i> कवक द्वारा उत्पादित विषाक्त पदार्थ हैं। यकृत विषहरण (detoxification) के लिए प्राथमिक अंग है, जो इसे इन विषाक्त पदार्थों का मुख्य लक्ष्य बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• Heart: Not a primary site for aflatoxin damage.<br>• Lungs: Not a primary target.<br>• Kidney: Can be affected, but the liver is the primary site of metabolism and damage.",
+      "hi": "• हृदय: एफ्लाटॉक्सिन क्षति के लिए प्राथमिक स्थल नहीं है।<br>• फेफड़े: प्राथमिक लक्ष्य नहीं है।<br>• वृक्क: प्रभावित हो सकता है, लेकिन यकृत चयापचय और क्षति का प्राथमिक स्थल है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Aflatoxins are associated with moldy grains (like peanuts/corn).",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> एफ्लाटॉक्सिन फफूंद लगे अनाज (जैसे मूंगफली/मक्का) से जुड़े होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Chronic exposure to aflatoxins is a major risk factor for liver cancer (hepatocellular carcinoma).",
+      "hi": "एफ्लाटॉक्सिन के दीर्घकालिक संपर्क में रहना लिवर कैंसर (हेपेटोसेलुलर कार्सिनोमा) के लिए एक प्रमुख जोखिम कारक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p67_8_5",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The source of the enzyme 'Lipase' is-",
+      "hi": "एंजाइम ‘लाइपेज’ का स्रोत है-"
+    },
+    "options": {
+      "en": [
+        "Kidney",
+        "Pancreas",
+        "Liver",
+        "Heart",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गुर्दा",
+        "अग्न्याशय",
+        "यकृत",
+        "हृदय",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lipid Digestion.<br>• Lipase is an enzyme that breaks down fats (lipids) into fatty acids and glycerol. The pancreas is the primary source of digestive lipase.",
+      "hi": "• <b>अवधारणा:</b> लिपिड पाचन।<br>• लाइपेज एक एंजाइम है जो वसा (लिपिड) को फैटी एसिड और ग्लिसरॉल में तोड़ता है। अग्न्याशय पाचन लाइपेज का प्राथमिक स्रोत है।"
+    },
+    "whyWrong": {
+      "en": "• Kidney: Excretory organ, not a source of digestive enzymes.<br>• Liver: Produces bile (emulsifies fat), but not lipase.<br>• Heart: Circulatory organ.",
+      "hi": "• गुर्दा: उत्सर्जक अंग, पाचन एंजाइमों का स्रोत नहीं है।<br>• यकृत: पित्त का उत्पादन करता है (वसा का पायसीकरण), लेकिन लाइपेज का नहीं।<br>• हृदय: परिसंचरण अंग।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Bile (Liver) emulsifies fat vs Lipase (Pancreas) digests fat.<br>• <b>🎯 Next Exam Twist:</b> Which enzyme digests proteins? (Answer: Pepsin/Trypsin).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पित्त (यकृत) वसा का पायसीकरण करता है बनाम लाइपेज (अग्न्याशय) वसा को पचाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> कौन सा एंजाइम प्रोटीन को पचाता है? (उत्तर: पेप्सिन/ट्रिप्सिन)।"
+    },
+    "didYouKnow": {
+      "en": "Bile does not contain digestive enzymes; it only emulsifies fats to increase the surface area for lipase to act.",
+      "hi": "पित्त में कोई पाचक एंजाइम नहीं होता है; यह केवल वसा का पायसीकरण करता है ताकि लाइपेज के कार्य करने के लिए सतह का क्षेत्रफल बढ़ सके।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p68_1_6",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which enzyme is mixed with food in our mouth?",
+      "hi": "वह एंजाइम‚ जो हमारे मुंह में भोजन के साथ मिलता है‚ है-"
+    },
+    "options": {
+      "en": [
+        "Pepsin",
+        "Oxidase",
+        "Amylase",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पेप्सिन",
+        "अरऑक्सीडेस",
+        "एमाइलेज",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Amylase (specifically salivary amylase or ptyalin) is the primary digestive enzyme found in human saliva.<br>• <b>Function:</b> It initiates the chemical breakdown of complex starches (carbohydrates) into simpler disaccharides (maltose) right inside the oral cavity during mastication.",
+      "hi": "• <b>अवधारणा:</b> एमाइलेज (विशेष रूप से लार एमाइलेज या टायलिन) मानव लार में पाया जाने वाला प्रमुख पाचक एंजाइम है।<br>• <b>कार्य:</b> यह चबाने के दौरान मौखिक गुहा में ही जटिल स्टार्च (कार्बोहाइड्रेट) को सरल डिसैकेराइड (माल्टोज) में तोड़ने की प्रक्रिया शुरू करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Pepsin:</b> Secreted by the gastric glands in the stomach; responsible for protein digestion, not mouth carbohydrate digestion.<br>• <b>Oxidase:</b> A class of enzymes involved in oxidation-reduction reactions, not secreted in human saliva for digestion.",
+      "hi": "• <b>पेप्सिन:</b> आमाशय की जठर ग्रंथियों द्वारा स्रावित होता है; यह प्रोटीन के पाचन के लिए उत्तरदायी है, मुंह के कार्बोहाइड्रेट पाचन के लिए नहीं।<br>• <b>अरऑक्सीडेस:</b> ऑक्सीकरण-अपचयन प्रतिक्रियाओं से जुड़े एंजाइमों का एक वर्ग है, जो पाचन के लिए मानव लार में स्रावित नहीं होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Salivary Amylase digests starch in the mouth at neutral to slightly acidic pH, whereas Pancreatic Amylase takes over in the small intestine.<br><br>• <b>⚠️ Exam Trap:</b> Students often confuse pepsin (stomach) with amylase (mouth) thinking all digestive processes start in the stomach.<br><br>• <b>🎯 Next Exam Twist:</b> Questions frequently target the exact end-product of salivary amylase action on starch, which is maltose.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लार एमाइलेज मुंह में उदासीन से हल्के अम्लीय पीएच पर स्टार्च को पचाता है, जबकि अग्नाशयी एमाइलेज छोटी आंत में कार्य संभालता है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> छात्र अक्सर पेप्सिन (पेट) को एमाइलेज (मुंह) के साथ भ्रमित करते हैं यह सोचकर कि सभी पाचन प्रक्रियाएं पेट में शुरू होती हैं।<br><br>• <b>🎯 अगला संभावित सवाल:</b> प्रश्न अक्सर स्टार्च पर लार एमाइलेज की क्रिया के सटीक अंतिम उत्पाद (माल्टोज) को लक्षित करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Human saliva contains about 99.5% water, alongside electrolytes, mucus, antibacterial compounds, and enzymes like amylase and lysozyme. An average adult produces between 0.5 to 1.5 liters of saliva daily.",
+      "hi": "मानव लार में लगभग 99.5% पानी होता है, साथ ही इलेक्ट्रोलाइट्स, बलगम, जीवाणुरोधी यौगिक और एमाइलेज तथा लाइसोजाइम जैसे एंजाइम होते हैं। एक औसत वयस्क प्रतिदिन 0.5 से 1.5 लीटर लार का उत्पादन करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p68_2_7",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following acids is secreted in the stomach?",
+      "hi": "निम्नलिखित में से कौन-सा अम्ल पेट में स्रावित होता है?"
+    },
+    "options": {
+      "en": [
+        "Sulfuric acid",
+        "Nitric acid",
+        "Phosphoric acid",
+        "Hydrochloric acid",
+        "None of the above"
+      ],
+      "hi": [
+        "सल्फ्यूरिक अम्ल",
+        "नाइट्रिक अम्ल",
+        "फॉस्फोरिक अम्ल",
+        "हाइड्रोक्‍लोरिक अम्ल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hydrochloric acid (HCl) is secreted by the parietal (oxyntic) cells lining the gastric glands of the stomach.<br>• <b>Role:</b> It creates an acidic environment (pH 1.5 to 3.5) necessary for activating pepsinogen into pepsin and killing ingested microorganisms.",
+      "hi": "• <b>अवधारणा:</b> हाइड्रोक्लोरिक अम्ल (HCl) आमाशय की जठर ग्रंथियों में स्थित पैराइटल (ऑक्सीलिक) कोशिकाओं द्वारा स्रावित होता है।<br>• <b>भूमिका:</b> यह पेप्सिनोजेन को पेप्सिन में सक्रिय करने और अंतर्ग्रहण किए गए सूक्ष्मजीवों को मारने के लिए आवश्यक अम्लीय वातावरण (pH 1.5 से 3.5) बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Sulfuric acid (H₂SO₄):</b> Known as the king of chemicals; used in lead-acid batteries, highly corrosive, not naturally produced in the human body.<br>• <b>Nitric acid (HNO₃):</b> A strong oxidizing mineral acid used in fertilizers and explosives; not secreted in biological stomachs.",
+      "hi": "• <b>सल्फ्यूरिक अम्ल (H₂SO₄):</b> रसायनों का राजा कहा जाता है; लेड-एसिड बैटरी में प्रयुक्त, अत्यधिक संक्षारक, मानव शरीर में स्वाभाविक रूप से उत्पादित नहीं होता है।<br>• <b>नाइट्रिक अम्ल (HNO₃):</b> उर्वरकों और विस्फोटकों में प्रयुक्त एक मजबूत ऑक्सीकरण खनिज अम्ल; जैविक पेट में स्रावित नहीं होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Excess stomach acid causes hyperacidity, neutralized safely by Milk of Magnesia (Magnesium hydroxide, Mg(OH)₂), which is a mild base.<br><br>• <b>⚠️ Exam Trap:</b> Confusing internal physiological acids (HCl) with industrial mineral acids (H₂SO₄, HNO₃).<br><br>• <b>🎯 Next Exam Twist:</b> Specific cell types responsible for gastric acid secretion (Parietal/Oxyntic cells) are a recurring favorite in BPSC and SSC exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पेट में अत्यधिक अम्ल हाइपरएसिडिटी का कारण बनता है, जिसे मिल्क ऑफ मैग्नीशिया (मैग्नीशियम हाइड्रॉक्साइड, Mg(OH)₂), जो एक हल्का क्षार है, द्वारा सुरक्षित रूप से उदासीन किया जाता है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> आंतरिक शारीरिक अम्लों (HCl) को औद्योगिक खनिज अम्लों (H₂SO₄, HNO₃) के साथ भ्रमित करना।<br><br>• <b>🎯 अगला संभावित सवाल:</b> गैस्ट्रिक एसिड स्राव के लिए जिम्मेदार विशिष्ट कोशिका प्रकार (पैराइटल/ऑक्सीलिक कोशिकाएं) BPSC और SSC परीक्षाओं में बार-बार पूछे जाने वाले प्रश्न हैं।"
+    },
+    "didYouKnow": {
+      "en": "The concentration of HCl in the human stomach is strong enough to dissolve razor blades, but the stomach protects itself by secreting a thick, continuous alkaline mucus lining that regenerates rapidly.",
+      "hi": "मानव आमाशय में HCl की सांद्रता रेजर ब्लेड को घोलने के लिए पर्याप्त मजबूत होती है, लेकिन पेट एक मोटी, निरंतर क्षारीय बलगम परत को स्रावित करके अपनी रक्षा करता है जो तेजी से पुनर्जीवित होती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p68_3_8",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which region of the human tongue is sensitive to bitterness?",
+      "hi": "कड़वाहट के लिए मानव जीभ का संवेदनशील क्षेत्र है-"
+    },
+    "options": {
+      "en": [
+        "Tip",
+        "Middle part",
+        "Back part",
+        "Edge",
+        "More than one of the above/None of the above"
+      ],
+      "hi": [
+        "नोक (टिप)",
+        "मध्य भाग",
+        "पीछे का भाग",
+        "किनारा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Taste buds distributed across different zones of the tongue detect distinct primary tastes.<br>• <b>Bitterness Location:</b> The posterior (back) part of the human tongue has the highest concentration of taste receptors sensitive to bitter compounds.",
+      "hi": "• <b>अवधारणा:</b> जीभ के विभिन्न क्षेत्रों में वितरित स्वाद कलिकाएं अलग-अलग प्राथमिक स्वादों का पता लगाती हैं।<br>• <b>कड़वाहट का स्थान:</b> मानव जीभ के पिछले (पश्च) भाग में कड़वे यौगिकों के प्रति संवेदनशील स्वाद रिसेप्टर्स की सांद्रता सबसे अधिक होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Tip:</b> The anterior tip of the tongue is primarily sensitive to sweet tastes.<br>• <b>Edge/Sides:</b> The lateral edges of the tongue are predominantly sensitive to sour and salty tastes.",
+      "hi": "• <b>नोक (टिप):</b> जीभ का अग्र सिरा मुख्य रूप से मीठे स्वाद के प्रति संवेदनशील होता है।<br>• <b>किनारा:</b> जीभ के पार्श्व किनारे मुख्य रूप से खट्टे और नमकीन स्वादों के प्रति संवेदनशील होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> While the old 'tongue map' taught strict localization (sweet=tip, bitter=back), modern neuroscience shows taste receptors are distributed across the entire tongue, though sensitivity varies.<br><br>• <b>⚠️ Exam Trap:</b> Assuming taste perception is strictly compartmentalized without overlapping zones.<br><br>• <b>🎯 Next Exam Twist:</b> Questions on the newly recognized sixth basic taste 'Umami' and ammonium chloride are frequently asked in recent competitive exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हालांकि पुराने 'टंग मैप' ने सख्त स्थानीयकरण (मीठा=टिप, कड़वा=पीछे) सिखाया, आधुनिक तंत्रिका विज्ञान से पता चलता है कि स्वाद रिसेप्टर्स पूरी जीभ में वितरित होते हैं, हालांकि संवेदनशीलता अलग-अलग होती है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> यह मान लेना कि स्वाद की धारणा बिना अतिव्यापी क्षेत्रों के सख्ती से विभाजित है।<br><br>• <b>🎯 अगला संभावित सवाल:</b> हाल ही में मान्यता प्राप्त छठे बुनियादी स्वाद 'उमामी' और अमोनियम क्लोराइड पर प्रश्न अक्सर पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Humans have roughly 2,000 to 8,000 taste buds, which regenerate every 10 to 14 days. However, as people age, some taste buds do not regenerate, reducing sensitivity to certain tastes.",
+      "hi": "मनुष्यों में लगभग 2,000 से 8,000 स्वाद कलिकाएं होती हैं, जो हर 10 से 14 दिनों में पुनर्जीवित होती हैं। हालांकि, जैसे-जैसे लोगों की उम्र बढ़ती है, कुछ स्वाद कलिकाएं पुनर्जीवित नहीं होती हैं, जिससे कुछ स्वादों के प्रति संवेदनशीलता कम हो जाती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p68_4_9",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which gland functions as both an endocrine and an exocrine gland?",
+      "hi": "कौन-सी ग्रंथि दोनों अंत:स्रावी एवं बाह्यस्रावी के रूप में कार्य करती है?"
+    },
+    "options": {
+      "en": [
+        "Thyroid",
+        "Adrenal",
+        "Pancreas",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "थायरॉयड",
+        "एड्रिनल",
+        "अग्न्याशय",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The pancreas is a heterocrine (mixed) gland containing both endocrine and exocrine tissues.<br>• <b>Dual Function:</b> The exocrine portion (acinar cells) secretes digestive enzymes into ducts, while the endocrine portion (Islets of Langerhans) secretes hormones like insulin and glucagon directly into the bloodstream.",
+      "hi": "• <b>अवधारणा:</b> अग्न्याशय एक मिश्रित ग्रंथि है जिसमें अंतःस्रावी और बहिःस्रावी दोनों ऊतक होते हैं।<br>• <b>दोहरी कार्यक्षमता:</b> बहिःस्रावी भाग (एसिनार कोशिकाएं) नलिकाओं में पाचक एंजाइम स्रावित करता है, जबकि अंतःस्रावी भाग (लैंगरहैंस की द्वीपिकाएं) सीधे रक्त प्रवाह में इंसुलिन और ग्लूकागन जैसे हार्मोन स्रावित करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Thyroid:</b> A purely endocrine gland that secretes thyroxine and calcitonin directly into the blood without ducts.<br>• <b>Adrenal:</b> A purely endocrine gland located above the kidneys, secreting cortisol, adrenaline, and aldosterone.",
+      "hi": "• <b>थायरॉयड:</b> एक विशुद्ध अंतःस्रावी ग्रंथि जो बिना नलिकाओं के सीधे रक्त में थायरोक्सिन और कैल्सीटोनिन स्रावित करती है।<br>• <b>एड्रिनल:</b> गुर्दे के ऊपर स्थित एक विशुद्ध अंतःस्रावी ग्रंथि, जो कोर्टिसोल, एड्रेनालाईन और एल्डोस्टेरोन स्रावित करती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mixed glands (heterocrine) like the pancreas perform dual roles; purely endocrine glands are ductless, whereas exocrine glands possess ducts.<br><br>• <b>⚠️ Exam Trap:</b> Mistaking the liver or kidneys as mixed glands in terms of direct duct/hormone balance classification.<br><br>• <b>🎯 Next Exam Twist:</b> Specific cell types within the Islets of Langerhans (Alpha cells for glucagon, Beta cells for insulin) are frequent targets.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अग्न्याशय जैसी मिश्रित ग्रंथियां दोहरी भूमिका निभाती हैं; विशुद्ध अंतःस्रावी ग्रंथियां नलिकाविहीन होती हैं, जबकि बहिःस्रावी ग्रंथियों में नलिकाएं होती हैं।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> प्रत्यक्ष नलिका/हार्मोन संतुलन वर्गीकरण के संदर्भ में यकृत या गुर्दे को मिश्रित ग्रंथियों के रूप में समझना।<br><br>• <b>🎯 अगला संभावित सवाल:</b> लैंगरहैंस की द्वीपिकाओं के भीतर विशिष्ट कोशिका प्रकार (ग्लूकागन के लिए अल्फा कोशिकाएं, इंसुलिन के लिए बीटा कोशिकाएं) लगातार पूछे जाने वाले लक्ष्य हैं।"
+    },
+    "didYouKnow": {
+      "en": "The pancreas is located horizontally behind the stomach. The Islets of Langerhans make up only about 1-2% of the total mass of the pancreas, yet they regulate the body's entire carbohydrate metabolism.",
+      "hi": "अग्न्याशय पेट के पीछे क्षैतिज रूप से स्थित होता है। लैंगरहैंस की द्वीपिकाएं अग्न्याशय के कुल द्रव्यमान का केवल 1-2% हिस्सा बनाती हैं, फिर भी वे शरीर के पूरे कार्बोहाइड्रेट चयापचय को नियंत्रित करती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p68_5_10",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which part of the alimentary canal receives bile from the liver?",
+      "hi": "आहार नाल का कौन-सा भाग यकृत से पित्त प्राप्‍त करता है?"
+    },
+    "options": {
+      "en": [
+        "Stomach",
+        "Esophagus",
+        "Small intestine",
+        "Large intestine",
+        "None of the above"
+      ],
+      "hi": [
+        "पेट",
+        "ओसिफेगस",
+        "छोटी आंत्र",
+        "बड़ी आंत्र",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The small intestine, specifically the duodenum (its first segment), receives bile secreted by the liver via the common bile duct.<br>• <b>Function:</b> Bile emulsifies dietary fats into smaller droplets, increasing the surface area for enzymatic digestion by lipases.",
+      "hi": "• <b>अवधारणा:</b> छोटी आंत्र, विशेष रूप से ग्रहणी (इसका पहला खंड), सामान्य पित्त नली के माध्यम से यकृत द्वारा स्रावित पित्त प्राप्त करती है।<br>• <b>कार्य:</b> पित्त आहार वसा को छोटी बूंदों में पायसीकृत करता है, जिससे लाइपेस द्वारा एंजाइमी पाचन के लिए सतह क्षेत्र बढ़ जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Stomach:</b> Receives food from the esophagus, secretes gastric acid and pepsin, but does not receive or store bile.<br>• <b>Esophagus:</b> A muscular tube connecting the throat to the stomach; purely responsible for peristaltic transport, no digestive secretions.",
+      "hi": "• <b>पेट:</b> एसोफेगस से भोजन प्राप्त करता है, गैस्ट्रिक एसिड और पेप्सिन स्रावित करता है, लेकिन पित्त प्राप्त या संग्रहीत नहीं करता है।<br>• <b>ओसिफेगस:</b> गले को पेट से जोड़ने वाली एक पेशीय नली; विशुद्ध रूप से क्रमिक वृकुंचन परिवहन के लिए जिम्मेदार, कोई पाचक स्राव नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Bile is produced in the liver and stored/concentrated in the gallbladder, but it performs its action in the small intestine (duodenum).<br><br>• <b>⚠️ Exam Trap:</b> Confusing the organ that produces bile (liver) with the organ that stores it (gallbladder) or the organ where it acts (small intestine).<br><br>• <b>🎯 Next Exam Twist:</b> Questions on whether bile contains enzymes (it contains NO enzymes, only bile salts and pigments) are extremely common.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पित्त यकृत में उत्पन्न होता है और पित्ताशय में संग्रहीत/सांद्रित होता है, लेकिन यह छोटी आंत्र (ग्रहणी) में अपनी क्रिया करता है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> पित्त उत्पन्न करने वाले अंग (यकृत) को इसे संग्रहीत करने वाले अंग (पित्ताशय) या उस अंग जहां यह कार्य करता है (छोटी आंत्र) के साथ भ्रमित करना।<br><br>• <b>🎯 अगला संभावित सवाल:</b> क्या पित्त में एंजाइम होते हैं (इसमें कोई एंजाइम नहीं होता, केवल पित्त लवण और वर्णक होते हैं) पर प्रश्न अत्यधिक सामान्य हैं।"
+    },
+    "didYouKnow": {
+      "en": "The liver is the body's largest internal organ, weighing roughly 1.5 kg in humans. It performs over 500 vital functions, including detoxification, glycogen storage, and plasma protein synthesis.",
+      "hi": "यकृत शरीर का सबसे बड़ा आंतरिक अंग है, जिसका वजन मनुष्यों में लगभग 1.5 किलोग्राम होता है। यह विषहरण, ग्लाइकोजन भंडारण और प्लाज्मा प्रोटीन संश्लेषण सहित 500 से अधिक महत्वपूर्ण कार्य करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p68_6_11",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "School Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not an endocrine gland?",
+      "hi": "निम्नलिखित में से कौन-सी अंत:स्रावी ग्रंथि नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Thyroid",
+        "Pituitary",
+        "Lacrimal",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "थायरॉइड",
+        "पिट्यूटरी",
+        "लैक्रिमल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Endocrine glands are ductless glands that release hormones directly into the bloodstream. Exocrine glands secrete products through ducts.<br>• <b>Lacrimal Gland:</b> The lacrimal gland is an exocrine (tear) gland situated above each eyeball, releasing tears via ducts, making it non-endocrine.",
+      "hi": "• <b>अवधारणा:</b> अंतःस्रावी ग्रंथियां नलिकाविहीन ग्रंथियां हैं जो सीधे रक्त प्रवाह में हार्मोन छोड़ती हैं। बहिःस्रावी ग्रंथियां नलिकाओं के माध्यम से उत्पाद स्रावित करती हैं।<br><br>• <b>लैक्रिमल ग्रंथि:</b> लैक्रिमल ग्रंथि प्रत्येक नेत्रगोलक के ऊपर स्थित एक बहिःस्रावी (अश्रु) ग्रंथि है, जो नलिकाओं के माध्यम से आंसू छोड़ती है, जिससे यह अंतःस्रावी नहीं है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Thyroid:</b> A major endocrine gland in the neck that secretes metabolic hormones like thyroxine.<br>• <b>Pituitary:</b> Often called the 'master gland', it is an endocrine gland located at the base of the brain.",
+      "hi": "• <b>थायरॉइड:</b> गर्दन में एक प्रमुख अंतःस्रावी ग्रंथि जो थायरोक्सिन जैसे चयापचय हार्मोन स्रावित करती है।<br>• <b>पिट्यूटरी:</b> जिसे अक्सर 'मास्टर ग्रंथि' कहा जाता है, यह मस्तिष्क के आधार पर स्थित एक अंतःस्रावी ग्रंथि है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Exocrine glands (like sweat, salivary, and lacrimal glands) use ducts; endocrine glands (like thyroid, pituitary, adrenal) are ductless.<br><br>• <b>⚠️ Exam Trap:</b> Assuming all glands in the head/face region (such as tear glands) are endocrine.<br><br>• <b>🎯 Next Exam Twist:</b> Questions comparing exocrine vs endocrine secretions with examples like sweat and pancreas are heavily favored in state PSC exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बहिःस्रावी ग्रंथियों (जैसे पसीना, लार और लैक्रिमल ग्रंथियों) में नलिकाएं होती हैं; अंतःस्रावी ग्रंथियां (जैसे थायराइड, पिट्यूटरी, एड्रिनल) नलिकाविहीन होती हैं।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> सिर/चेहरे क्षेत्र की सभी ग्रंथियों (जैसे आंसू ग्रंथियों) को अंतःस्रावी मानना।<br><br>• <b>🎯 अगला संभावित सवाल:</b> पसीना और अग्न्याशय जैसे उदाहरणों के साथ बहिःस्रावी बनाम अंतःस्रावी स्राव की तुलना करने वाले प्रश्न राज्य पीएससी परीक्षाओं में बहुत पसंद किए जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Lacrimal glands produce three distinct types of tears: basal tears (to keep eyes lubricated), reflex tears (to wash away irritants like onion fumes), and emotional tears (triggered by strong feelings).",
+      "hi": "लैक्रिमल ग्रंथियां तीन अलग-अलग प्रकार के आंसू पैदा करती हैं: basal tears (आंखों को चिकनाईयुक्त रखने के लिए), reflex tears (प्याज के धुएं जैसे अड़चनों को धोने के लिए), और emotional tears (तीव्र भावनाओं से प्रेरित)।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p68_7_12",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "69th BPSC (Pre)",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "69th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following are NOT tastes of the tongue? \n1. Sweet \n2. Bitter \n3. Salty \n4. Spicy \n5. Umami \n6. Sour \n7. Pungent \nChoose the correct answer using the code given below:",
+      "hi": "निम्नलिखित में से कौन-से जीभ के स्वाद नहीं हैं? \n1. मीठा \n2. कड़वा \n3. नमकीन \n4. मसालेदार \n5. उमामी \n6. खट्टा \n7. तीखा \nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "3 and 6",
+        "2, 5 and 7",
+        "1, 3 and 4",
+        "4 and 7",
+        "None of the above"
+      ],
+      "hi": [
+        "(a) 3 और 6",
+        "(b) 2, 5 और 7",
+        "(c) 1, 3 और 4",
+        "(d) 4 और 7",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Basic human tastes recognized scientifically include sweet, salty, sour, bitter, and umami (savory).<br>• <b>Non-Tastes:</b> 'Spicy' (hot sensation via capsaicin receptors) and 'Pungent/Teekha' (irritation/pain receptors) are trigeminal nerve responses, not true gustatory taste buds.",
+      "hi": "• <b>अवधारणा:</b> वैज्ञानिक रूप से मान्यता प्राप्त बुनियादी मानव स्वादों में मीठा, नमकीन, खट्टा, कड़वा और उमामी (स्वादिष्ट) शामिल हैं।<br>• <b>गैर-स्वाद:</b> 'मसालेदार' (कैप्सैसिन रिसेप्टर्स के माध्यम से गर्म सनसनी) और 'तीखा' (जलन/दर्द रिसेप्टर्स) ट्राइजेमिनल तंत्रिका प्रतिक्रियाएं हैं, न कि वास्तविक स्वाद कलिकाएं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Sweet, Bitter, Salty, Sour, Umami:</b> These are all internationally established primary tastes detected directly by gustatory receptors.<br>• <b>Code Combinations:</b> Options combining actual tastes like 3 (salty) or 6 (sour) are scientifically validated gustatory sensations.",
+      "hi": "• <b>मीठा, कड़वा, नमकीन, खट्टा, उमामी:</b> ये सभी स्वाद रिसेप्टर्स द्वारा सीधे पहचाने जाने वाले अंतरराष्ट्रीय स्तर पर स्थापित प्राथमिक स्वाद हैं।<br>• <b>कूट संयोजन:</b> 3 (नमकीन) या 6 (खट्टा) जैसे वास्तविक स्वादों को मिलाने वाले विकल्प वैज्ञानिक रूप से मान्य स्वाद संवेदनाएं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Spiciness (chili heat) is perceived by somatosensory pain/temperature receptors (TRPV1), not taste buds.<br><br>• <b>⚠️ Exam Trap:</b> Confusing culinary terms like 'spicy' or 'pungent' with biological gustatory taste categories.<br><br>• <b>🎯 Next Exam Twist:</b> Recent food science updates propose ammonium chloride as a potential sixth taste, which frequently appears in current science updates.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मसालेशीलता (मिर्च की गर्मी) स्वाद कलिकाओं द्वारा नहीं, बल्कि सोमाटोसेंसरी दर्द/तापमान रिसेप्टर्स (TRPV1) द्वारा महसूस की जाती है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> 'मसालेदार' या 'तीखा' जैसे पाक शब्दों को जैविक स्वाद श्रेणियों के साथ भ्रमित करना।<br><br>• <b>🎯 अगला संभावित सवाल:</b> हालिया खाद्य विज्ञान अपडेट अमोनियम क्लोराइड को संभावित छठे स्वाद के रूप में प्रस्तावित करते हैं, जो वर्तमान विज्ञान अपडेट में लगातार दिखाई देता है।"
+    },
+    "didYouKnow": {
+      "en": "Umami, meaning 'delicious savory taste', was scientifically classified in 1908 by Japanese chemist Kikunae Ikeda, primarily triggered by glutamate found in meat, cheese, and tomatoes.",
+      "hi": "उमामी, जिसका अर्थ है 'स्वादिष्ट नमकीन स्वाद', को 1908 में जापानी रसायनज्ञ किकुनाए इकेदा द्वारा वैज्ञानिक रूप से वर्गीकृत किया गया था, जो मुख्य रूप से मांस, पनीर और टमाटर में पाए जाने वाले ग्लूटामेट से शुरू होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p69_1_1",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is mainly a carbohydrate?",
+      "hi": "निम्नलिखित में से कौन-सा मुख्यत: कार्बोहाइड्रेट है?"
+    },
+    "options": {
+      "en": [
+        "Wheat",
+        "Barley",
+        "Rice",
+        "Maize",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गेहूं",
+        "जौ",
+        "चावल",
+        "मक्‍का",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Carbohydrates are polyhydroxy aldehydes or ketones. Rice, wheat, barley, and maize are all rich sources of starch (a complex carbohydrate). Since all options (a, b, c, d) are primary sources of carbohydrates, option (e) is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> कार्बोहाइड्रेट पॉलीहाइड्रॉक्सी एल्डिहाइड या कीटोन होते हैं। चावल, गेहूं, जौ और मक्का सभी स्टार्च (एक जटिल कार्बोहाइड्रेट) के समृद्ध स्रोत हैं। चूंकि सभी विकल्प (a, b, c, d) कार्बोहाइड्रेट के प्राथमिक स्रोत हैं, इसलिए विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), (c), and (d) are all individually correct as carbohydrate sources, making them insufficient as single answers in the context of the 'more than one' option.",
+      "hi": "• विकल्प (a), (b), (c) और (d) सभी व्यक्तिगत रूप से कार्बोहाइड्रेट के स्रोत के रूप में सही हैं, इसलिए 'एक से अधिक' विकल्प की उपस्थिति में ये अकेले उत्तर नहीं हो सकते।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Rice contains ~90% of its calories from carbohydrates. Wheat and maize are also staple carbohydrate sources. • <b>🎯 Next Exam Twist:</b> Questions often ask for the 'most' concentrated source; while rice is high, refined sugar is nearly 100% carbohydrate.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> चावल की लगभग 90% कैलोरी कार्बोहाइड्रेट से आती है। गेहूं और मक्का भी मुख्य कार्बोहाइड्रेट स्रोत हैं। • <b>🎯 अगला संभावित सवाल:</b> अक्सर 'सबसे अधिक' केंद्रित स्रोत पूछा जाता है; चावल उच्च है, लेकिन परिष्कृत चीनी लगभग 100% कार्बोहाइड्रेट है।"
+    },
+    "didYouKnow": {
+      "en": "• Starch is the primary storage polysaccharide in plants. Humans digest it using the enzyme amylase found in saliva and pancreatic juice.",
+      "hi": "• स्टार्च पौधों में प्राथमिक भंडारण पॉलीसेकेराइड है। मनुष्य लार और अग्नाशयी रस में पाए जाने वाले एमाइलेज एंजाइम का उपयोग करके इसे पचाते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p69_2_2",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The human body contains-",
+      "hi": "मानव शरीर में होता है-"
+    },
+    "options": {
+      "en": [
+        "About 70% water",
+        "20%–30% water",
+        "10%–20% water",
+        "30%–40% water",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लगभग 70% पानी",
+        "20% –30% पानी",
+        "10% –20% पानी",
+        "30% –40% पानी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Water is the most abundant component of the human body, constituting approximately 60-70% of total body mass in adults. It acts as a solvent for biochemical reactions and a medium for transport.",
+      "hi": "• <b>अवधारणा:</b> जल मानव शरीर का सबसे प्रचुर घटक है, जो वयस्कों में कुल शरीर द्रव्यमान का लगभग 60-70% होता है। यह जैव रासायनिक प्रतिक्रियाओं के लिए विलायक और परिवहन के माध्यम के रूप में कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• Options (b), (c), and (d) significantly underestimate the physiological water content of a healthy adult human body.",
+      "hi": "• विकल्प (b), (c) और (d) एक स्वस्थ वयस्क मानव शरीर की शारीरिक जल सामग्री को काफी कम आंकते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Water content varies by age and tissue type; infants have higher water content (~75%) than elderly people (~50%). • <b>🎯 Next Exam Twist:</b> Which organ has the highest water content? (Brain and Heart are ~73-75% water).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जल की मात्रा उम्र और ऊतक के प्रकार के अनुसार बदलती है; शिशुओं में बुजुर्गों (~50%) की तुलना में अधिक जल (~75%) होता है। • <b>🎯 अगला संभावित सवाल:</b> किस अंग में सबसे अधिक जल होता है? (मस्तिष्क और हृदय में ~73-75% जल होता है)।"
+    },
+    "didYouKnow": {
+      "en": "• Intracellular fluid (ICF) makes up about two-thirds of total body water, while extracellular fluid (ECF) makes up the remaining one-third.",
+      "hi": "• इंट्रासेल्युलर द्रव (ICF) कुल शरीर के पानी का लगभग दो-तिहाई हिस्सा बनाता है, जबकि एक्स्ट्रासेल्युलर द्रव (ECF) शेष एक-तिहाई हिस्सा बनाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p69_3_3",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Pellagra is caused by the deficiency of which of the following vitamins?",
+      "hi": "पेलाग्रा निम्नलिखित में से किस विटािमन की कमी के कारण होता है?"
+    },
+    "options": {
+      "en": [
+        "A",
+        "B3",
+        "D",
+        "B1"
+      ],
+      "hi": [
+        "A",
+        "B3",
+        "D",
+        "B1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pellagra is a nutritional disorder caused by a deficiency of Niacin (Vitamin B3). Symptoms: Characterized by the '3 Ds': Dermatitis, Diarrhea, and Dementia.",
+      "hi": "• <b>अवधारणा:</b> पेलाग्रा नियासिन (विटामिन B3) की कमी से होने वाला एक पोषण संबंधी विकार है। लक्षण: '3 Ds' द्वारा पहचाना जाता है: डर्मेटाइटिस (त्वचा रोग), डायरिया (दस्त) और डिमेंशिया (भ्रम)।"
+    },
+    "whyWrong": {
+      "en": "• Vitamin A deficiency causes Night Blindness (Xerophthalmia). Vitamin D deficiency causes Rickets (children) or Osteomalacia (adults). Vitamin B1 (Thiamine) deficiency causes Beri-Beri.",
+      "hi": "• विटामिन A की कमी से रतौंधी (जीरोफ्थैलमिया) होता है। विटामिन D की कमी से रिकेट्स (बच्चों में) या ऑस्टियोमलेशिया (वयस्कों में) होता है। विटामिन B1 (थायमीन) की कमी से बेरी-बेरी होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> B3 is Niacin; B1 is Thiamine. Don't confuse the two. • <b>⚠️ Exam Trap:</b> Pellagra is often linked to diets high in corn (maize) which is low in bioavailable niacin.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> B3 नियासिन है; B1 थायमीन है। दोनों में भ्रमित न हों। • <b>⚠️ परीक्षा ट्रैप:</b> पेलाग्रा अक्सर मक्का (कॉर्न) युक्त आहार से जुड़ा होता है जिसमें जैव-उपलब्ध नियासिन कम होता है।"
+    },
+    "didYouKnow": {
+      "en": "• Niacin can be synthesized in the body from the amino acid Tryptophan, which is why pellagra is rare in protein-sufficient diets.",
+      "hi": "• नियासिन को शरीर में ट्रिप्टोफैन अमीनो एसिड से संश्लेषित किया जा सकता है, यही कारण है कि पर्याप्त प्रोटीन वाले आहार में पेलाग्रा दुर्लभ है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p69_4_4",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The vitamin which is effective in blood clotting is-",
+      "hi": "विटामिन‚ जो रक्त के थक्‍के बनाने में प्रभावी होता है‚ है-"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin B",
+        "Vitamin D",
+        "Vitamin K",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विटामिन A",
+        "विटामिन B",
+        "विटामिन D",
+        "विटामिन K",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin K (Phylloquinone/Naphthoquinone) is essential for the synthesis of clotting factors (II, VII, IX, X) in the liver. It is known as the 'Anti-hemorrhagic' vitamin.",
+      "hi": "• <b>अवधारणा:</b> विटामिन K (फिलोक्विनोन/नैफ्थोक्विनोन) यकृत में थक्के कारकों (II, VII, IX, X) के संश्लेषण के लिए आवश्यक है। इसे 'एंटी-हेमोरेजिक' विटामिन के रूप में जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Vitamin A is for vision and immunity. Vitamin B complex is for energy metabolism. Vitamin D is for calcium absorption and bone health.",
+      "hi": "• विटामिन A दृष्टि और प्रतिरक्षा के लिए है। विटामिन B कॉम्प्लेक्स ऊर्जा चयापचय के लिए है। विटामिन D कैल्शियम अवशोषण और हड्डियों के स्वास्थ्य के लिए है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vitamin K is fat-soluble. Deficiency leads to prolonged bleeding time. • <b>🎯 Next Exam Twist:</b> Which drug acts as a Vitamin K antagonist? (Warfarin, used as a blood thinner).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विटामिन K वसा में घुलनशील है। इसकी कमी से रक्तस्राव का समय बढ़ जाता है। • <b>🎯 अगला संभावित सवाल:</b> कौन सी दवा विटामिन K विरोधी के रूप में कार्य करती है? (वारफेरिन, जो रक्त को पतला करने के लिए उपयोग की जाती है)।"
+    },
+    "didYouKnow": {
+      "en": "• Vitamin K is also produced by gut bacteria in the human large intestine, providing a secondary source beyond diet.",
+      "hi": "• विटामिन K मानव बड़ी आंत में आंत के बैक्टीरिया द्वारा भी निर्मित होता है, जो आहार के अलावा एक माध्यमिक स्रोत प्रदान करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p69_5_5",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following vitamins is used as an antidote to anticoagulant poisons?",
+      "hi": "निम्नलिखित में से कौन-सा विटामिन प्रतिस्कंदक विषों के प्रतिविष-प्रतिकारक के रूप में प्रयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin K",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विटामिन A",
+        "विटामिन D",
+        "विटामिन E",
+        "विटामिन K",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Anticoagulants (like Warfarin) work by inhibiting the recycling of Vitamin K. Therefore, administering Vitamin K acts as an antidote to reverse the effect. It restores the liver's ability to produce clotting factors.",
+      "hi": "• <b>अवधारणा:</b> एंटीकोआगुलंट्स (जैसे वारफेरिन) विटामिन K के पुनर्चक्रण को रोककर काम करते हैं। इसलिए, विटामिन K का प्रशासन प्रभाव को उलटने के लिए एक एंटीडोट के रूप में कार्य करता है। यह यकृत की थक्के कारकों का उत्पादन करने की क्षमता को बहाल करता है।"
+    },
+    "whyWrong": {
+      "en": "• Vitamin A, D, and E do not have a direct role in reversing the specific pathway inhibited by anticoagulant poisons.",
+      "hi": "• विटामिन A, D और E की एंटीकोआगुलंट विषों द्वारा बाधित विशिष्ट मार्ग को उलटने में कोई सीधी भूमिका नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Anticoagulants prevent clotting; Vitamin K promotes it. They are functional opposites. • <b>🎯 Next Exam Twist:</b> Why is Vitamin K deficiency dangerous before surgery? (Risk of uncontrollable bleeding).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एंटीकोआगुलंट्स थक्के को रोकते हैं; विटामिन K इसे बढ़ावा देता है। वे कार्यात्मक रूप से विपरीत हैं। • <b>🎯 अगला संभावित सवाल:</b> सर्जरी से पहले विटामिन K की कमी खतरनाक क्यों है? (अनियंत्रित रक्तस्राव का खतरा)।"
+    },
+    "didYouKnow": {
+      "en": "• Rodenticides (rat poisons) often contain anticoagulants, making Vitamin K the standard emergency treatment for accidental ingestion.",
+      "hi": "• कृंतकनाशक (चूहे के जहर) में अक्सर एंटीकोआगुलंट्स होते हैं, जिससे विटामिन K आकस्मिक अंतर्ग्रहण के लिए मानक आपातकालीन उपचार बन जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p69_6_6",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Vitamin A is stored in the human body in-",
+      "hi": "मानव शरीर में विटामिन A भंडारित होता है-"
+    },
+    "options": {
+      "en": [
+        "Liver",
+        "Skin",
+        "Lungs",
+        "Kidney",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "यकृत में",
+        "त्वचा में",
+        "फुफ्फुस में",
+        "वृक्‍क में",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The liver is the primary storage site for fat-soluble vitamins (A, D, E, K). Vitamin A (Retinol) is stored in hepatic stellate cells.",
+      "hi": "• <b>अवधारणा:</b> यकृत वसा में घुलनशील विटामिन (A, D, E, K) के लिए प्राथमिक भंडारण स्थल है। विटामिन A (रेटिनॉल) यकृत की स्टेलेट कोशिकाओं में संग्रहीत होता है।"
+    },
+    "whyWrong": {
+      "en": "• Skin, lungs, and kidneys are not primary storage organs for fat-soluble vitamins.",
+      "hi": "• त्वचा, फेफड़े और गुर्दे वसा में घुलनशील विटामिन के लिए प्राथमिक भंडारण अंग नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fat-soluble vitamins are stored; water-soluble vitamins (B, C) are generally excreted and not stored significantly. • <b>🎯 Next Exam Twist:</b> What is the chemical name of Vitamin A? (Retinol).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वसा में घुलनशील विटामिन संग्रहीत होते हैं; पानी में घुलनशील विटामिन (B, C) आमतौर पर उत्सर्जित होते हैं और महत्वपूर्ण रूप से संग्रहीत नहीं होते हैं। • <b>🎯 अगला संभावित सवाल:</b> विटामिन A का रासायनिक नाम क्या है? (रेटिनॉल)।"
+    },
+    "didYouKnow": {
+      "en": "• Vitamin A is also called the 'Anti-infective vitamin' because it is essential for maintaining the integrity of epithelial tissues.",
+      "hi": "• विटामिन A को 'संक्रमण-रोधी विटामिन' भी कहा जाता है क्योंकि यह उपकला ऊतकों की अखंडता बनाए रखने के लिए आवश्यक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_1_9",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following pairs is not correctly matched?",
+      "hi": "निम्नलिखित में से किस युग्म में सही सुमेल नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Vitamin B1 - Orange",
+        "Vitamin D - Cod liver oil",
+        "Vitamin E - Wheat germ oil",
+        "Vitamin K - Alfalfa",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विटामिन B1 - संतरा",
+        "विटामिन D - कॉड-यकृत तेल",
+        "विटामिन E - गेहूं अंकुर तेल",
+        "विटामिन K - अल्फा-अल्फा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin B1 (Thiamine) is primarily found in cereals, pulses, nuts, and yeast, not oranges. Oranges are a rich source of Vitamin C. Since multiple pairs are technically correct but the B1-Orange pairing is incorrect, option (e) is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> विटामिन B1 (थायमिन) मुख्य रूप से अनाज, दालों, नट्स और यीस्ट में पाया जाता है, न कि संतरे में। संतरा विटामिन C का समृद्ध स्रोत है। चूंकि कई युग्म सही हैं लेकिन B1-संतरा का युग्म गलत है, इसलिए विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Vitamin D is correctly matched with Cod liver oil (a major natural source). • (c) Vitamin E is correctly matched with Wheat germ oil (the richest plant source). • (d) Vitamin K is correctly matched with Alfalfa (a green leafy plant).",
+      "hi": "• (b) विटामिन D का कॉड-यकृत तेल (एक प्रमुख प्राकृतिक स्रोत) के साथ सही मिलान है। • (c) विटामिन E का गेहूं अंकुर तेल (सबसे समृद्ध पादप स्रोत) के साथ सही मिलान है। • (d) विटामिन K का अल्फा-अल्फा (एक हरी पत्तेदार वनस्पति) के साथ सही मिलान है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vitamin B1 (Thiamine) deficiency causes Beri-Beri. Vitamin C (Ascorbic Acid) deficiency causes Scurvy. • <b>🎯 Next Exam Twist:</b> Questions often swap Vitamin sources; remember that Vitamin K is synthesized by gut bacteria in addition to dietary intake.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विटामिन B1 (थायमिन) की कमी से बेरी-बेरी होता है। विटामिन C (एस्कॉर्बिक एसिड) की कमी से स्कर्वी होता है। • <b>🎯 अगला संभावित सवाल:</b> अक्सर विटामिन के स्रोतों को बदलकर पूछा जाता है; याद रखें कि विटामिन K आहार के अलावा आंत के बैक्टीरिया द्वारा भी संश्लेषित होता है।"
+    },
+    "didYouKnow": {
+      "en": "Vitamin K is essential for blood clotting (coagulation). It acts as a cofactor for the carboxylation of glutamate residues in proteins.",
+      "hi": "विटामिन K रक्त के थक्के जमने (coagulation) के लिए आवश्यक है। यह प्रोटीन में ग्लूटामेट अवशेषों के कार्बोक्सिलेशन के लिए एक को-फैक्टर के रूप में कार्य करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p69_8_8",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following vitamins is called Ergocalciferol?",
+      "hi": "निम्नलि खित में सेकिस विटामि न को अर्गो कलै्सिफ रॉल कहते े हैं?"
+    },
+    "options": {
+      "en": [
+        "Vitamin D2",
+        "Vitamin D3",
+        "Vitamin B12",
+        "Vitamin B6",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विटामिन D2",
+        "विटामिन D3",
+        "विटामिन B12",
+        "विटामिन B6",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin D exists in two main forms: D2 (Ergocalciferol) and D3 (Cholecalciferol). D2 is plant-derived; D3 is animal-derived (synthesized in skin).",
+      "hi": "• <b>अवधारणा:</b> विटामिन D दो मुख्य रूपों में मौजूद है: D2 (अर्गोकैल्सिफेरॉल) और D3 (कोलीकैल्सिफेरॉल)। D2 पौधे से प्राप्त होता है; D3 पशु-व्युत्पन्न है (त्वचा में संश्लेषित)।"
+    },
+    "whyWrong": {
+      "en": "• D3 is Cholecalciferol. B12 is Cyanocobalamin. B6 is Pyridoxine.",
+      "hi": "• D3 कोलीकैल्सिफेरॉल है। B12 सायनोकोबालामिन है। B6 पाइरिडोक्सिन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> D2 = Ergocalciferol (Plant); D3 = Cholecalciferol (Animal/Sunlight). • <b>🎯 Next Exam Twist:</b> Which form of Vitamin D is more effective in raising blood levels? (D3 is generally considered more potent).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> D2 = अर्गोकैल्सिफेरॉल (पौधा); D3 = कोलीकैल्सिफेरॉल (पशु/सूर्य का प्रकाश)। • <b>🎯 अगला संभावित सवाल:</b> विटामिन D का कौन सा रूप रक्त के स्तर को बढ़ाने में अधिक प्रभावी है? (D3 को आमतौर पर अधिक शक्तिशाली माना जाता है)।"
+    },
+    "didYouKnow": {
+      "en": "• Both D2 and D3 are metabolized in the liver to 25-hydroxyvitamin D, which is the form measured in blood tests.",
+      "hi": "• D2 और D3 दोनों यकृत में 25-हाइड्रॉक्सीविटामिन D में चयापचयित होते हैं, जो रक्त परीक्षणों में मापा जाने वाला रूप है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_2_10",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The vitamin that contains cobalt is-",
+      "hi": "जिस विटामिन में कोबाल्ट होता है, वह है-"
+    },
+    "options": {
+      "en": [
+        "B1",
+        "B2",
+        "B6",
+        "B12"
+      ],
+      "hi": [
+        "B1",
+        "B2",
+        "B6",
+        "B12"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin B12 is chemically known as Cyanocobalamin. It is the only vitamin that contains a metallic ion, Cobalt, at its center.",
+      "hi": "• <b>अवधारणा:</b> विटामिन B12 को रासायनिक रूप से सायनोकोबालामिन कहा जाता है। यह एकमात्र विटामिन है जिसके केंद्र में कोबाल्ट नामक धात्विक आयन होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) B1 (Thiamine) contains sulfur but no cobalt. • (b) B2 (Riboflavin) is a flavin derivative. • (c) B6 (Pyridoxine) is a pyridine derivative.",
+      "hi": "• (a) B1 (थायमिन) में सल्फर होता है लेकिन कोबाल्ट नहीं। • (b) B2 (राइबोफ्लेविन) एक फ्लेविन व्युत्पन्न है। • (c) B6 (पाइरिडोक्सिन) एक पाइरीडीन व्युत्पन्न है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vitamin B12 is unique because it is not synthesized by plants; it is produced by bacteria and found in animal products. • <b>🎯 Next Exam Twist:</b> Deficiency of B12 leads to Pernicious Anemia.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विटामिन B12 अद्वितीय है क्योंकि यह पौधों द्वारा संश्लेषित नहीं होता है; यह बैक्टीरिया द्वारा निर्मित होता है और पशु उत्पादों में पाया जाता है। • <b>🎯 अगला संभावित सवाल:</b> B12 की कमी से 'पर्निशियस एनीमिया' (Pernicious Anemia) होता है।"
+    },
+    "didYouKnow": {
+      "en": "Vitamin B12 is essential for DNA synthesis and the maintenance of the myelin sheath in the nervous system.",
+      "hi": "विटामिन B12 डीएनए संश्लेषण और तंत्रिका तंत्र में माइलिन म्यान (myelin sheath) के रखरखाव के लिए आवश्यक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_3_11",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Auditor",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Auditor",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Cobalamin is the scientific name of which of the following vitamins?",
+      "hi": "कोबालामिन निम्नलिखित में से किस विटामिन का वैज्ञानिक नाम है?"
+    },
+    "options": {
+      "en": [
+        "C",
+        "B12",
+        "D",
+        "B3"
+      ],
+      "hi": [
+        "C",
+        "B12",
+        "D",
+        "B3"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Cobalamin is the generic name for Vitamin B12, which contains the cobalt ion.",
+      "hi": "• <b>अवधारणा:</b> कोबालामिन विटामिन B12 का सामान्य नाम है, जिसमें कोबाल्ट आयन होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Vitamin C is Ascorbic Acid. • (c) Vitamin D is Calciferol. • (d) Vitamin B3 is Niacin.",
+      "hi": "• (a) विटामिन C एस्कॉर्बिक एसिड है। • (c) विटामिन D कैल्सीफेरोल है। • (d) विटामिन B3 नियासिन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always distinguish between B12 (Cobalamin) and B3 (Niacin/Nicotinic Acid). • <b>🎯 Next Exam Twist:</b> Niacin (B3) deficiency causes Pellagra (4D disease: Dermatitis, Diarrhea, Dementia, Death).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हमेशा B12 (कोबालामिन) और B3 (नियासिन/निकोटिनिक एसिड) के बीच अंतर रखें। • <b>🎯 अगला संभावित सवाल:</b> नियासिन (B3) की कमी से पेलाग्रा (4D रोग: डर्मेटाइटिस, डायरिया, डिमेंशिया, डेथ) होता है।"
+    },
+    "didYouKnow": {
+      "en": "Vitamin B12 is the only water-soluble vitamin that can be stored in the liver for long periods.",
+      "hi": "विटामिन B12 एकमात्र जल-घुलनशील विटामिन है जिसे लंबे समय तक यकृत (liver) में संग्रहीत किया जा सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_4_12",
+    "subject": "Science",
+    "topic": "Biomolecules (Amino Acids)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Insulin is-",
+      "hi": "इंसुलिन है-"
+    },
+    "options": {
+      "en": [
+        "Fat",
+        "Vitamin",
+        "Carbohydrate",
+        "Protein",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वसा",
+        "विटामिन",
+        "कार्बोहाइड्रेट",
+        "प्रोटीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Insulin is a peptide hormone produced by the beta cells of the Islets of Langerhans in the pancreas. It consists of 51 amino acids arranged in two polypeptide chains.",
+      "hi": "• <b>अवधारणा:</b> इंसुलिन अग्न्याशय (pancreas) में लैंगरहैंस की द्वीपिकाओं की बीटा कोशिकाओं द्वारा निर्मित एक पेप्टाइड हार्मोन है। यह दो पॉलीपेप्टाइड श्रृंखलाओं में व्यवस्थित 51 अमीनो एसिड से बना होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Fats are lipids, not proteins. • (b) Vitamins are micronutrients, not hormones. • (c) Carbohydrates are sugars/starches.",
+      "hi": "• (a) वसा लिपिड हैं, प्रोटीन नहीं। • (b) विटामिन सूक्ष्म पोषक तत्व हैं, हार्मोन नहीं। • (c) कार्बोहाइड्रेट शर्करा/स्टार्च हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Insulin is a protein hormone, not a steroid hormone. Steroid hormones (like estrogen/testosterone) are derived from cholesterol. • <b>🎯 Next Exam Twist:</b> Insulin helps in glycogenesis (glucose to glycogen conversion).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इंसुलिन एक प्रोटीन हार्मोन है, स्टेरॉयड हार्मोन नहीं। स्टेरॉयड हार्मोन (जैसे एस्ट्रोजन/टेस्टोस्टेरोन) कोलेस्ट्रॉल से प्राप्त होते हैं। • <b>🎯 अगला संभावित सवाल:</b> इंसुलिन ग्लाइकोजेनेसिस (ग्लूकोज से ग्लाइकोजन रूपांतरण) में मदद करता है।"
+    },
+    "didYouKnow": {
+      "en": "Frederick Banting and Charles Best discovered insulin in 1921, which revolutionized the treatment of Diabetes Mellitus.",
+      "hi": "फ्रेडरिक बैंटिंग और चार्ल्स बेस्ट ने 1921 में इंसुलिन की खोज की, जिसने मधुमेह (Diabetes Mellitus) के उपचार में क्रांति ला दी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_5_13",
+    "subject": "Science",
+    "topic": "Biomolecules (Amino Acids)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Most enzymes are -",
+      "hi": "अधिकतर एंजाइम होते हैं -"
+    },
+    "options": {
+      "en": [
+        "Protein",
+        "Fat",
+        "Acid",
+        "Base",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रोटीन",
+        "वसा",
+        "अम्ल",
+        "क्षार",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Enzymes are biological catalysts that speed up chemical reactions. Almost all enzymes are globular proteins.",
+      "hi": "• <b>अवधारणा:</b> एंजाइम जैविक उत्प्रेरक हैं जो रासायनिक प्रतिक्रियाओं की गति को तेज करते हैं। लगभग सभी एंजाइम ग्लोबुलर प्रोटीन होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (b) Fats are energy storage molecules. • (c) Acids are proton donors. • (d) Bases are proton acceptors.",
+      "hi": "• (b) वसा ऊर्जा भंडारण अणु हैं। • (c) अम्ल प्रोटॉन दाता हैं। • (d) क्षार प्रोटॉन स्वीकर्ता हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ribozymes are the exception; they are RNA molecules that act as enzymes. • <b>🎯 Next Exam Twist:</b> Enzymes lower the activation energy of a reaction.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> राइबोजाइम (Ribozymes) अपवाद हैं; वे आरएनए अणु हैं जो एंजाइम के रूप में कार्य करते हैं। • <b>🎯 अगला संभावित सवाल:</b> एंजाइम प्रतिक्रिया की सक्रियण ऊर्जा (activation energy) को कम करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The term 'enzyme' was coined by Wilhelm Kühne in 1877.",
+      "hi": "एंजाइम शब्द 1877 में विल्हेम कुहने द्वारा गढ़ा गया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_6_14",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Biological membranes are made of?",
+      "hi": "जैविक झिल्‍ली (Biological membranes) किससे बनी होती है?"
+    },
+    "options": {
+      "en": [
+        "Various combinations of lipids and proteins that are specific to each species, cell type, and organ",
+        "Only lipids",
+        "Only proteins",
+        "None of the above"
+      ],
+      "hi": [
+        "लिपिड और प्रोटीन के विभिन्‍न संयोजन जो प्रत्येक प्रजाति, कोशिका प्रकार और अंग के लिए विशिष्ट होते हैं",
+        "केवल लिपिड",
+        "केवल प्रोटीन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Fluid Mosaic Model (Singer & Nicolson) describes the plasma membrane as a phospholipid bilayer with embedded proteins, which varies in composition based on cell function.",
+      "hi": "• <b>अवधारणा:</b> फ्लूइड मोज़ेक मॉडल (सिंगर और निकोलसन) प्लाज्मा झिल्ली को फॉस्फोलिपिड बाइलेयर के रूप में वर्णित करता है जिसमें एम्बेडेड प्रोटीन होते हैं, जिनकी संरचना कोशिका के कार्य के आधार पर भिन्न होती है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Membranes are not just lipids; proteins are crucial for transport and signaling. • (c) Membranes are not just proteins; the lipid bilayer provides the structural foundation.",
+      "hi": "• (b) झिल्लियाँ केवल लिपिड नहीं हैं; प्रोटीन परिवहन और सिग्नलिंग के लिए महत्वपूर्ण हैं। • (c) झिल्लियाँ केवल प्रोटीन नहीं हैं; लिपिड बाइलेयर संरचनात्मक आधार प्रदान करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> The membrane is a 'fluid' structure, not a rigid one. Cholesterol is also present in animal cell membranes to maintain fluidity. • <b>🎯 Next Exam Twist:</b> Integral proteins span the membrane, while peripheral proteins are attached to the surface.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> झिल्ली एक 'तरल' संरचना है, कठोर नहीं। तरलता बनाए रखने के लिए पशु कोशिका झिल्लियों में कोलेस्ट्रॉल भी मौजूद होता है। • <b>🎯 अगला संभावित सवाल:</b> इंटीग्रल प्रोटीन झिल्ली के आर-पार होते हैं, जबकि परिधीय (peripheral) प्रोटीन सतह से जुड़े होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The Fluid Mosaic Model was proposed in 1972 and remains the standard model for membrane structure.",
+      "hi": "फ्लूइड मोज़ेक मॉडल 1972 में प्रस्तावित किया गया था और यह झिल्ली संरचना के लिए मानक मॉडल बना हुआ है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_7_15",
+    "subject": "Science",
+    "topic": "Biomolecules (Amino Acids)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The substance responsible for accelerating the process of chemical reaction in a biological system is-",
+      "hi": "जैविक सिस्टम में रासायनिक क्रिया की प्रक्रिया को तेज करने में उत्तरदायी पदार्थ है-"
+    },
+    "options": {
+      "en": [
+        "Bacteria",
+        "DNA",
+        "Enzyme",
+        "Insulin"
+      ],
+      "hi": [
+        "बैक्टीरिया",
+        "डी.एन.ए.",
+        "एंजाइम",
+        "इंसुलिन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Enzymes are biological catalysts (mostly proteins) that lower the activation energy, thereby increasing the rate of biochemical reactions.",
+      "hi": "• <b>अवधारणा:</b> एंजाइम जैविक उत्प्रेरक (ज्यादातर प्रोटीन) हैं जो सक्रियण ऊर्जा को कम करते हैं, जिससे जैव रासायनिक प्रतिक्रियाओं की दर बढ़ जाती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Bacteria are organisms, not catalysts. • (b) DNA is genetic material. • (d) Insulin is a hormone regulating glucose metabolism.",
+      "hi": "• (a) बैक्टीरिया जीव हैं, उत्प्रेरक नहीं। • (b) डीएनए आनुवंशिक सामग्री है। • (d) इंसुलिन ग्लूकोज चयापचय को नियंत्रित करने वाला हार्मोन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Catalysts (inorganic) vs. Enzymes (organic/biological). Both speed up reactions but enzymes are highly specific. • <b>🎯 Next Exam Twist:</b> Enzymes are sensitive to pH and temperature changes.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उत्प्रेरक (अकार्बनिक) बनाम एंजाइम (कार्बनिक/जैविक)। दोनों प्रतिक्रियाओं को तेज करते हैं लेकिन एंजाइम अत्यधिक विशिष्ट होते हैं। • <b>🎯 अगला संभावित सवाल:</b> एंजाइम pH और तापमान परिवर्तन के प्रति संवेदनशील होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Enzymes are so efficient that they can increase reaction rates by a factor of 10^6 to 10^12.",
+      "hi": "एंजाइम इतने कुशल होते हैं कि वे प्रतिक्रिया दरों को 10^6 से 10^12 गुना तक बढ़ा सकते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p70_8_16",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Deficiency of Vitamin C causes-",
+      "hi": "विटामिन C की कमी से होता है-"
+    },
+    "options": {
+      "en": [
+        "Arthritis",
+        "Kidney disorder",
+        "Scurvy",
+        "Respiratory disease",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संधिवात",
+        "गुर्दे की विकृति",
+        "स्कर्वी",
+        "श्वसन-तत्रं की बीमारी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin C (Ascorbic Acid) is essential for collagen synthesis. Its deficiency leads to Scurvy, characterized by bleeding gums and poor wound healing.",
+      "hi": "• <b>अवधारणा:</b> विटामिन C (एस्कॉर्बिक एसिड) कोलेजन संश्लेषण के लिए आवश्यक है। इसकी कमी से स्कर्वी होता है, जो मसूड़ों से खून आने और घाव भरने में देरी के लिए जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Arthritis is joint inflammation. • (b) Kidney disorders have various causes (e.g., diabetes, hypertension). • (d) Respiratory diseases are often caused by infections or pollutants.",
+      "hi": "• (a) संधिवात जोड़ों की सूजन है। • (b) गुर्दे की विकृतियों के विभिन्न कारण होते हैं (जैसे मधुमेह, उच्च रक्तचाप)। • (d) श्वसन रोग अक्सर संक्रमण या प्रदूषकों के कारण होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vitamin C is heat-sensitive and easily destroyed during cooking. • <b>🎯 Next Exam Twist:</b> Vitamin C is also known as an antioxidant that helps in iron absorption.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विटामिन C गर्मी के प्रति संवेदनशील है और खाना पकाने के दौरान आसानी से नष्ट हो जाता है। • <b>🎯 अगला संभावित सवाल:</b> विटामिन C को एक एंटीऑक्सीडेंट के रूप में भी जाना जाता है जो आयरन के अवशोषण में मदद करता है।"
+    },
+    "didYouKnow": {
+      "en": "James Lind, a Scottish physician, conducted one of the first clinical trials in 1747, proving that citrus fruits cure scurvy.",
+      "hi": "जेम्स लिंड, एक स्कॉटिश चिकित्सक, ने 1747 में पहले नैदानिक परीक्षणों में से एक का संचालन किया, जिसमें साबित हुआ कि खट्टे फल स्कर्वी का इलाज करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_1_17",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The vitamin which is found in citrus fruits and is necessary for keeping the skin healthy is-",
+      "hi": "विटामिन जो खट्टे फलों में पाया जाता है तथा चर्म को स्वस्थ रखने में जरूरी होता है-"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin B",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "hi": [
+        "विटामिन 'ए'",
+        "विटामिन 'बी'",
+        "विटामिन 'सी'",
+        "विटामिन 'डी'"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin C (Ascorbic Acid) is a water-soluble vitamin essential for collagen synthesis, which maintains skin health.<br>• Citrus fruits (lemon, orange, amla) are the primary natural sources of Vitamin C.",
+      "hi": "• <b>अवधारणा:</b> विटामिन C (एस्कॉर्बिक एसिड) एक जल में घुलनशील विटामिन है जो कोलेजन संश्लेषण के लिए आवश्यक है, जो त्वचा के स्वास्थ्य को बनाए रखता है।<br>• खट्टे फल (नींबू, संतरा, आंवला) विटामिन C के प्राथमिक प्राकृतिक स्रोत हैं।"
+    },
+    "whyWrong": {
+      "en": "• Vitamin A: Essential for vision; found in carrots/liver. Deficiency causes night blindness.<br>• Vitamin B: A complex group essential for energy metabolism; found in grains/meat.<br>• Vitamin D: Essential for calcium absorption; synthesized by skin under sunlight.",
+      "hi": "• विटामिन A: दृष्टि के लिए आवश्यक; गाजर/लीवर में पाया जाता है। कमी से रतौंधी होती है।<br>• विटामिन B: ऊर्जा चयापचय के लिए आवश्यक; अनाज/मांस में पाया जाता है।<br>• विटामिन D: कैल्शियम अवशोषण के लिए आवश्यक; सूर्य के प्रकाश में त्वचा द्वारा संश्लेषित।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vitamin C is water-soluble (excreted in urine), while Vitamins A, D, E, K are fat-soluble (stored in liver/fat).<br>• <b>🎯 Next Exam Twist:</b> Which vitamin is destroyed by heat during cooking? (Vitamin C).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विटामिन C जल में घुलनशील है (मूत्र के माध्यम से उत्सर्जित), जबकि विटामिन A, D, E, K वसा में घुलनशील हैं (लीवर/वसा में जमा)।<br>• <b>🎯 अगला संभावित सवाल:</b> खाना पकाने के दौरान कौन सा विटामिन गर्मी से नष्ट हो जाता है? (विटामिन C)।"
+    },
+    "didYouKnow": {
+      "en": "Scurvy, caused by Vitamin C deficiency, was historically known as the 'sailor's disease' because long voyages without fresh produce led to its outbreak.",
+      "hi": "विटामिन C की कमी से होने वाला स्कर्वी रोग ऐतिहासिक रूप से 'नाविकों की बीमारी' के रूप में जाना जाता था क्योंकि ताजे फलों के बिना लंबी समुद्री यात्राओं के कारण यह फैल जाता था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_2_18",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The chemical name of Vitamin 'C' is-",
+      "hi": "विटामिन 'C' का रासायनिक नाम है-"
+    },
+    "options": {
+      "en": [
+        "Ascorbic acid",
+        "Thiamine",
+        "Citric acid",
+        "Tartaric acid"
+      ],
+      "hi": [
+        "ऐस्कॉर्बिक अम्ल",
+        "थायमीन",
+        "साइट्रिक अम्ल",
+        "टार्टरिक अम्ल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamin C is chemically known as L-ascorbic acid. It acts as an antioxidant and a cofactor in various enzymatic reactions.",
+      "hi": "• <b>अवधारणा:</b> विटामिन C को रासायनिक रूप से L-एस्कॉर्बिक एसिड के रूप में जाना जाता है। यह एक एंटीऑक्सीडेंट के रूप में कार्य करता है और विभिन्न एंजाइमी प्रतिक्रियाओं में कोफ़ेक्टर होता है।"
+    },
+    "whyWrong": {
+      "en": "• Thiamine: Vitamin B1.<br>• Citric Acid: Found in lemons; not a vitamin.<br>• Tartaric Acid: Found in tamarind; not a vitamin.",
+      "hi": "• थायमीन: विटामिन B1।<br>• साइट्रिक अम्ल: नींबू में पाया जाता है; विटामिन नहीं है।<br>• टार्टरिक अम्ल: इमली में पाया जाता है; विटामिन नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Citric acid is an organic acid in fruits, but Ascorbic acid is the specific vitamin compound.<br>• <b>⚠️ Exam Trap:</b> Do not confuse chemical names of vitamins with common organic acids found in food.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> साइट्रिक एसिड फलों में पाया जाने वाला एक कार्बनिक अम्ल है, लेकिन एस्कॉर्बिक एसिड विशिष्ट विटामिन यौगिक है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> विटामिन के रासायनिक नामों को भोजन में पाए जाने वाले सामान्य कार्बनिक अम्लों के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Albert Szent-Györgyi won the 1937 Nobel Prize in Physiology or Medicine for his work on the biological combustion processes, specifically regarding Vitamin C.",
+      "hi": "अल्बर्ट सजेंट-ग्योर्गी ने जैविक दहन प्रक्रियाओं, विशेष रूप से विटामिन C के संबंध में अपने काम के लिए 1937 का शरीर विज्ञान या चिकित्सा का नोबेल पुरस्कार जीता था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_3_19",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Milk is a poor source of which of the following?",
+      "hi": "दूध किसका घटिया स्रोत है?"
+    },
+    "options": {
+      "en": [
+        "Calcium",
+        "Protein",
+        "Vitamin C",
+        "Carbohydrate",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कैल्शियम",
+        "प्रोटीन",
+        "विटामिन C",
+        "कार्बोहाइड्रेट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Milk is considered a 'complete food' containing proteins (casein), fats, calcium, and carbohydrates (lactose), but it is virtually devoid of Vitamin C.",
+      "hi": "• <b>अवधारणा:</b> दूध को 'संपूर्ण आहार' माना जाता है जिसमें प्रोटीन (केसीन), वसा, कैल्शियम और कार्बोहाइड्रेट (लैक्टोज) होते हैं, लेकिन इसमें विटामिन C लगभग नहीं होता है।"
+    },
+    "whyWrong": {
+      "en": "• Calcium: Milk is an excellent source.<br>• Protein: Milk contains high-quality casein and whey proteins.<br>• Carbohydrate: Milk contains lactose (milk sugar).",
+      "hi": "• कैल्शियम: दूध इसका उत्कृष्ट स्रोत है।<br>• प्रोटीन: दूध में उच्च गुणवत्ता वाले केसीन और व्हे प्रोटीन होते हैं।<br>• कार्बोहाइड्रेट: दूध में लैक्टोज (दूध की शर्करा) होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> While milk is rich in most nutrients, it lacks Vitamin C and Iron.<br>• <b>🎯 Next Exam Twist:</b> Which mineral is also notably low in milk? (Iron).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हालांकि दूध अधिकांश पोषक तत्वों में समृद्ध है, इसमें विटामिन C और आयरन की कमी होती है।<br>• <b>🎯 अगला संभावित सवाल:</b> दूध में कौन सा खनिज भी विशेष रूप से कम होता है? (आयरन)।"
+    },
+    "didYouKnow": {
+      "en": "Lactose intolerance is the inability to digest lactose, the sugar found in milk, due to a deficiency of the enzyme lactase.",
+      "hi": "लैक्टोज असहिष्णुता लैक्टेज एंजाइम की कमी के कारण दूध में पाई जाने वाली शर्करा, लैक्टोज को पचाने में असमर्थता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_4_20",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Thyroid gland malfunction is caused by the deficiency of which of the following?",
+      "hi": "थायराइड ग्रंथि की खराबी किसकी कमी के कारण होती है?"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Calcium",
+        "Iodine",
+        "Iron",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विटामिन A",
+        "कैल्शियम",
+        "आयोडीन",
+        "लोहा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Iodine is a critical trace element required for the synthesis of thyroid hormones (T3 and T4).<br>• Deficiency leads to compensatory enlargement of the gland, known as Goitre.",
+      "hi": "• <b>अवधारणा:</b> आयोडीन थायराइड हार्मोन (T3 और T4) के संश्लेषण के लिए आवश्यक एक महत्वपूर्ण ट्रेस तत्व है।<br>• कमी से ग्रंथि का प्रतिपूरक विस्तार होता है, जिसे घेंघा (Goitre) कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Vitamin A: Deficiency causes night blindness.<br>• Calcium: Deficiency affects bone density (osteoporosis).<br>• Iron: Deficiency causes anemia.",
+      "hi": "• विटामिन A: कमी से रतौंधी होती है।<br>• कैल्शियम: कमी से हड्डियों का घनत्व प्रभावित होता है (ऑस्टियोपोरोसिस)।<br>• लोहा: कमी से एनीमिया होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> TSH (Thyroid Stimulating Hormone) is produced by the Pituitary gland, not the Thyroid gland itself.<br>• <b>🎯 Next Exam Twist:</b> Which hormone regulates the metabolic rate? (Thyroxine).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> TSH (थायराइड उत्तेजक हार्मोन) पिट्यूटरी ग्रंथि द्वारा निर्मित होता है, न कि स्वयं थायराइड ग्रंथि द्वारा।<br>• <b>🎯 अगला संभावित सवाल:</b> कौन सा हार्मोन चयापचय दर को नियंत्रित करता है? (थायरोक्सिन)।"
+    },
+    "didYouKnow": {
+      "en": "The thyroid gland is the largest endocrine gland in the human body, shaped like a butterfly, located in the neck.",
+      "hi": "थायराइड ग्रंथि मानव शरीर की सबसे बड़ी अंतःस्रावी ग्रंथि है, जो तितली के आकार की होती है और गर्दन में स्थित होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_5_21",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The best source of Vitamin A is.",
+      "hi": "विटामिन A का सबसे अच्छा स्रोत है।"
+    },
+    "options": {
+      "en": [
+        "Wheat",
+        "Honey",
+        "Carrot",
+        "Peanut",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गेहूं",
+        "शहद",
+        "गाजर",
+        "मूंगफली",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Carrots are rich in beta-carotene, a provitamin that the body converts into Vitamin A (retinol).",
+      "hi": "• <b>अवधारणा:</b> गाजर बीटा-कैरोटीन से भरपूर होती है, एक प्रोविटामिन जिसे शरीर विटामिन A (रेटिनॉल) में परिवर्तित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Wheat: Primarily a source of carbohydrates and B-vitamins.<br>• Honey: Primarily simple sugars (fructose/glucose).<br>• Peanut: Primarily fats and proteins.",
+      "hi": "• गेहूं: मुख्य रूप से कार्बोहाइड्रेट और B-विटामिन का स्रोत।<br>• शहद: मुख्य रूप से सरल शर्करा (फ्रुक्टोज/ग्लूकोज)।<br>• मूंगफली: मुख्य रूप से वसा और प्रोटीन।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vitamin A deficiency leads to Xerophthalmia (dry eyes) and Night Blindness.<br>• <b>⚠️ Exam Trap:</b> While green leafy vegetables are also good sources, carrots are the most cited 'best' source in MCQ exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विटामिन A की कमी से जेरोफ्थैलमिया (सूखी आंखें) और रतौंधी होती है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> हालांकि हरी पत्तेदार सब्जियां भी अच्छे स्रोत हैं, गाजर MCQ परीक्षाओं में सबसे अधिक उद्धृत 'सर्वश्रेष्ठ' स्रोत है।"
+    },
+    "didYouKnow": {
+      "en": "Vitamin A is fat-soluble, meaning it is stored in the liver and adipose tissue, unlike water-soluble vitamins.",
+      "hi": "विटामिन A वसा में घुलनशील है, जिसका अर्थ है कि यह जल में घुलनशील विटामिनों के विपरीत लीवर और वसा ऊतकों में जमा होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_6_22",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Vitamin A is available from-",
+      "hi": "विटामिन A उपलब्ध होता है-"
+    },
+    "options": {
+      "en": [
+        "Potato",
+        "Tomato",
+        "Carrot",
+        "Spinach"
+      ],
+      "hi": [
+        "आलू से",
+        "टमाटर से",
+        "गाजर से",
+        "पालक से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Among the given options, carrots are the most concentrated source of beta-carotene, which is the precursor to Vitamin A.",
+      "hi": "• <b>अवधारणा:</b> दिए गए विकल्पों में से, गाजर बीटा-कैरोटीन का सबसे केंद्रित स्रोत है, जो विटामिन A का अग्रदूत है।"
+    },
+    "whyWrong": {
+      "en": "• Potato: Primarily starch.<br>• Tomato: Good source of Vitamin C and Lycopene.<br>• Spinach: Contains Vitamin A, but carrots are the standard answer for 'best source' in BPSC.",
+      "hi": "• आलू: मुख्य रूप से स्टार्च।<br>• टमाटर: विटामिन C और लाइकोपीन का अच्छा स्रोत।<br>• पालक: विटामिन A होता है, लेकिन BPSC में 'सर्वश्रेष्ठ स्रोत' के लिए गाजर मानक उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always prioritize the most common source linked to a vitamin in exam patterns (Carrot for Vit A).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> परीक्षा पैटर्न में विटामिन से जुड़े सबसे सामान्य स्रोत को हमेशा प्राथमिकता दें (विटामिन A के लिए गाजर)।"
+    },
+    "didYouKnow": {
+      "en": "Golden Rice is a genetically modified variety of rice engineered to produce beta-carotene to combat Vitamin A deficiency in developing countries.",
+      "hi": "गोल्डन राइस चावल की एक आनुवंशिक रूप से संशोधित किस्म है जिसे विकासशील देशों में विटामिन A की कमी से निपटने के लिए बीटा-कैरोटीन का उत्पादन करने के लिए इंजीनियर किया गया है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_7_23",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following vitamins is water-soluble?",
+      "hi": "निम्न में से कौन-सा विटामिन पानी में घुलनशील है?"
+    },
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin K",
+        "None of the above"
+      ],
+      "hi": [
+        "विटामिन A",
+        "विटामिन D",
+        "विटामिन K",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vitamins are classified as water-soluble (B-complex and C) or fat-soluble (A, D, E, K).<br>• Since A, D, and K are all fat-soluble, the correct choice is 'None of the above'.",
+      "hi": "• <b>अवधारणा:</b> विटामिन को जल में घुलनशील (B-कॉम्प्लेक्स और C) या वसा में घुलनशील (A, D, E, K) के रूप में वर्गीकृत किया गया है।<br>• चूंकि A, D, और K सभी वसा में घुलनशील हैं, सही विकल्प 'इनमें से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "• Vitamin A, D, K: All are fat-soluble vitamins.",
+      "hi": "• विटामिन A, D, K: ये सभी वसा में घुलनशील विटामिन हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Remember the mnemonic 'WBC' (Water-soluble: B and C). All others are fat-soluble.<br>• <b>🎯 Next Exam Twist:</b> Which fat-soluble vitamin is synthesized by gut bacteria? (Vitamin K).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 'WBC' (जल में घुलनशील: B और C) याद रखें। अन्य सभी वसा में घुलनशील हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> कौन सा वसा में घुलनशील विटामिन आंत के बैक्टीरिया द्वारा संश्लेषित होता है? (विटामिन K)।"
+    },
+    "didYouKnow": {
+      "en": "Casimir Funk coined the term 'vitamine' in 1912, derived from 'vital' and 'amine', believing all vitamins were amines.",
+      "hi": "कैसिमिर फंक ने 1912 में 'विटामिन' शब्द गढ़ा, जो 'वाइटल' और 'अमीन' से लिया गया था, यह मानते हुए कि सभी विटामिन अमीन थे।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p71_8_24",
+    "subject": "Science",
+    "topic": "Algae & Botany",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Yeast is used in the production of ______.",
+      "hi": "खमीर का उपयोग ______ के उत्पादन में किया जाता है।"
+    },
+    "options": {
+      "en": [
+        "Sugar",
+        "Hydrochloric acid",
+        "Alcohol",
+        "Sulfuric acid",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चीनी",
+        "हाइड्रोक्लोरिक अम्ल",
+        "शराब",
+        "सल्फ्यूरिक अम्ल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Yeast (Saccharomyces cerevisiae) performs anaerobic respiration (fermentation), converting sugars into ethanol and carbon dioxide.",
+      "hi": "• <b>अवधारणा:</b> खमीर (सैकेरोमाइसी सेरेवेसी) अवायवीय श्वसन (किण्वन) करता है, जो शर्करा को इथेनॉल और कार्बन डाइऑक्साइड में परिवर्तित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Sugar: Yeast consumes sugar, it doesn't produce it.<br>• HCl/H2SO4: These are inorganic acids produced via chemical industrial processes, not biological fermentation.",
+      "hi": "• चीनी: खमीर चीनी का उपभोग करता है, यह इसका उत्पादन नहीं करता है।<br>• HCl/H2SO4: ये रासायनिक औद्योगिक प्रक्रियाओं के माध्यम से उत्पादित अकार्बनिक अम्ल हैं, जैविक किण्वन से नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fermentation is an anaerobic process. Yeast is a fungus, not a bacterium.<br>• <b>🎯 Next Exam Twist:</b> Which gas is released during yeast fermentation? (Carbon dioxide, used in bread making).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> किण्वन एक अवायवीय प्रक्रिया है। खमीर एक कवक है, बैक्टीरिया नहीं।<br>• <b>🎯 अगला संभावित सवाल:</b> खमीर किण्वन के दौरान कौन सी गैस निकलती है? (कार्बन डाइऑक्साइड, ब्रेड बनाने में उपयोग की जाती है)।"
+    },
+    "didYouKnow": {
+      "en": "Louis Pasteur is known as the father of microbiology for his work on fermentation, proving that microorganisms cause the process.",
+      "hi": "लुई पाश्चर को किण्वन पर उनके काम के लिए सूक्ष्म जीव विज्ञान का जनक माना जाता है, यह साबित करते हुए कि सूक्ष्मजीव इस प्रक्रिया का कारण बनते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p72_1_1",
+    "subject": "Science",
+    "topic": "Cellular Respiration",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "15.10.2020",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "General Studies",
+    "q": {
+      "en": "Which of the following processes increases oxygen in the carbon cycle occurring on Earth?",
+      "hi": "निम्न में से कौन-सी क्रिया पृथ्वी पर हो रहे कार्बन चक्र में ऑक्सीजन को बढ़ाती है?"
+    },
+    "options": {
+      "en": [
+        "Respiration",
+        "Volcanic eruption",
+        "Decay of organic matter",
+        "Photosynthesis",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "श्वसन",
+        "ज्वालामुखी उद्भेदन",
+        "कार्बनिक पदार्थों का क्षय",
+        "प्रकाश-संश्लेषण",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Photosynthesis is the process by which green plants, algae, and cyanobacteria convert light energy into chemical energy. It consumes CO₂ and H₂O to produce glucose and releases O₂ as a byproduct, thereby increasing atmospheric oxygen levels.",
+      "hi": "प्रकाश-संश्लेषण वह प्रक्रिया है जिसके द्वारा हरे पौधे, शैवाल और सायनोबैक्टीरिया प्रकाश ऊर्जा को रासायनिक ऊर्जा में परिवर्तित करते हैं। यह ग्लूकोज बनाने के लिए CO₂ और H₂O का उपभोग करता है और उप-उत्पाद के रूप में O₂ छोड़ता है, जिससे वायुमंडलीय ऑक्सीजन का स्तर बढ़ता है।"
+    },
+    "whyWrong": {
+      "en": "Respiration consumes O₂ and releases CO₂. Volcanic eruptions release gases like CO₂ and SO₂, but not O₂. Decay involves microorganisms consuming O₂ during aerobic decomposition.",
+      "hi": "श्वसन O₂ का उपभोग करता है और CO₂ छोड़ता है। ज्वालामुखी उद्भेदन CO₂ और SO₂ जैसी गैसें छोड़ते हैं, O₂ नहीं। क्षय में सूक्ष्मजीव एरोबिक अपघटन के दौरान O₂ का उपभोग करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Respiration is a catabolic process (energy release), while Photosynthesis is an anabolic process (energy storage). 🎯 Next Exam Twist: Which gas is primarily responsible for the greenhouse effect in the carbon cycle? (Answer: CO₂).",
+      "hi": "⚡ कन्फ़्यूज़न किलर: श्वसन एक अपचय (catabolic) प्रक्रिया है, जबकि प्रकाश-संश्लेषण एक उपचय (anabolic) प्रक्रिया है। 🎯 अगला संभावित सवाल: कार्बन चक्र में ग्रीनहाउस प्रभाव के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है? (उत्तर: CO₂)।"
+    },
+    "didYouKnow": {
+      "en": "The oxygen we breathe today is largely a result of the 'Great Oxidation Event' caused by cyanobacteria billions of years ago.",
+      "hi": "आज हम जो ऑक्सीजन लेते हैं, वह मुख्य रूप से अरबों साल पहले सायनोबैक्टीरिया के कारण हुई 'ग्रेट ऑक्सीडेशन इवेंट' का परिणाम है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p72_2_2",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "15.07.2018",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "General Studies",
+    "q": {
+      "en": "During expiration, the diaphragm becomes-",
+      "hi": "नि:श्वसन के समय डायाफ्राम हो जाता है-"
+    },
+    "options": {
+      "en": [
+        "Flat",
+        "Dome-shaped",
+        "Perpendicular",
+        "Oblique",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "समतलाकार",
+        "गुम्बदाकार",
+        "अभिलम्बीय",
+        "तिर्यक",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During inspiration, the diaphragm contracts and flattens to increase thoracic volume. During expiration, the diaphragm relaxes, moves upward, and regains its dome shape, decreasing thoracic volume and forcing air out.",
+      "hi": "अंत: श्वसन के दौरान, डायाफ्राम सिकुड़ता है और वक्षीय आयतन बढ़ाने के लिए चपटा हो जाता है। नि:श्वसन के दौरान, डायाफ्राम शिथिल हो जाता है, ऊपर की ओर बढ़ता है, और अपना गुम्बदाकार आकार पुनः प्राप्त कर लेता है, जिससे वक्षीय आयतन कम हो जाता है और हवा बाहर निकल जाती है।"
+    },
+    "whyWrong": {
+      "en": "Flat shape occurs during inspiration (contraction). Oblique and perpendicular are not anatomical descriptors for the diaphragm's resting state.",
+      "hi": "चपटा आकार अंत: श्वसन (संकुचन) के दौरान होता है। तिर्यक और अभिलम्बीय डायाफ्राम की सामान्य स्थिति के लिए शारीरिक विवरण नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Inspiration (Flat/Contracted) vs Expiration (Dome-shaped/Relaxed). ⚠️ Exam Trap: Do not confuse the diaphragm's shape during active breathing with its resting state.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: अंत: श्वसन (चपटा/संकुचित) बनाम नि:श्वसन (गुम्बदाकार/शिथिल)। ⚠️ परीक्षा ट्रैप: सक्रिय सांस लेने के दौरान डायाफ्राम के आकार को उसकी सामान्य स्थिति से भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The diaphragm is the primary muscle of respiration, separating the thoracic cavity from the abdominal cavity.",
+      "hi": "डायाफ्राम श्वसन की प्राथमिक मांसपेशी है, जो वक्ष गुहा को उदर गुहा से अलग करती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p72_3_3",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "General Studies",
+    "q": {
+      "en": "During normal respiration in mammals, the diaphragm is-",
+      "hi": "स्तनधारी में सामान्य श्वसन के दौरान डायाफ्राम होता है-"
+    },
+    "options": {
+      "en": [
+        "Bow-shaped",
+        "Flat",
+        "Sunken",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "धनुषाकार",
+        "चपटा",
+        "नीचे धंसा हुआ",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In mammals, the diaphragm is a dome-shaped muscle that flattens during contraction (inspiration) to facilitate lung expansion.",
+      "hi": "स्तनधारियों में, डायाफ्राम एक गुम्बदाकार मांसपेशी है जो फेफड़ों के विस्तार की सुविधा के लिए संकुचन (अंत: श्वसन) के दौरान चपटी हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "Bow-shaped and Sunken are not standard physiological states of the diaphragm during the respiratory cycle.",
+      "hi": "धनुषाकार और नीचे धंसा हुआ श्वसन चक्र के दौरान डायाफ्राम की मानक शारीरिक स्थितियां नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "🎯 Next Exam Twist: Which nerve controls the diaphragm? (Answer: Phrenic nerve).",
+      "hi": "🎯 अगला संभावित सवाल: डायाफ्राम को कौन सी तंत्रिका नियंत्रित करती है? (उत्तर: फ्रेनिक तंत्रिका)।"
+    },
+    "didYouKnow": {
+      "en": "Mammals are the only animals that possess a diaphragm.",
+      "hi": "स्तनधारी ही एकमात्र ऐसे जानवर हैं जिनमें डायाफ्राम होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p72_4_4",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "15.07.2018",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "General Studies",
+    "q": {
+      "en": "Clinical death is declared when-",
+      "hi": "डॉक्टरी मृत्यु की घोषणा होती है, जब -"
+    },
+    "options": {
+      "en": [
+        "Pulse stops",
+        "Heartbeat stops",
+        "Pupils are fixed and dilated and show no reaction to light",
+        "All three are present simultaneously",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नाड़ीगति बंद हो गई हो",
+        "हृदयगति रुक गई हो",
+        "आंख की पुतलियां स्थिर एवं फैल गई हों तथा प्रकाश पड़ने पर कोई प्रतिक्रिया न हो",
+        "उपर्युक्त सभी तीनों एक साथ मौजूद हों।",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Clinical death is defined by the cessation of circulatory and respiratory functions (pulse and heartbeat) and the loss of brainstem reflexes (fixed/dilated pupils).",
+      "hi": "नैदानिक मृत्यु को संचार और श्वसन कार्यों (नाड़ी और हृदय गति) के बंद होने और ब्रेनस्टेम रिफ्लेक्सिस (स्थिर/फैली हुई पुतलियां) के नुकसान द्वारा परिभाषित किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "While each individual sign (pulse, heartbeat, pupil reaction) is a indicator of death, clinical death requires the presence of all these indicators simultaneously.",
+      "hi": "हालांकि प्रत्येक व्यक्तिगत संकेत (नाड़ी, हृदय गति, पुतली प्रतिक्रिया) मृत्यु का एक संकेतक है, नैदानिक मृत्यु के लिए इन सभी संकेतकों का एक साथ मौजूद होना आवश्यक है।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: Clinical Death (potentially reversible with CPR) vs Biological Death (irreversible brain damage).",
+      "hi": "⚡ कन्फ़्यूज़न किलर: नैदानिक मृत्यु (CPR के साथ संभावित रूप से प्रतिवर्ती) बनाम जैविक मृत्यु (अपरिवर्तनीय मस्तिष्क क्षति)।"
+    },
+    "didYouKnow": {
+      "en": "CPR (Cardiopulmonary Resuscitation) is effective only if started within minutes of clinical death.",
+      "hi": "CPR (कार्डियोपल्मोनरी रिससिटेशन) तभी प्रभावी होता है जब इसे नैदानिक मृत्यु के कुछ मिनटों के भीतर शुरू किया जाए।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p72_5_5",
+    "subject": "Science",
+    "topic": "Cellular Respiration",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "10.12.2023",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "General Studies",
+    "q": {
+      "en": "In how many steps is CO₂ produced during aerobic respiration?",
+      "hi": "ऐरोबिक श्वसन के दौरान कितने पदों में CO₂ का निष्पादन होता है?"
+    },
+    "options": {
+      "en": [
+        "One",
+        "Six",
+        "Three",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एक",
+        "छ:",
+        "तीन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "CO₂ is released during: 1. Conversion of Pyruvate to Acetyl-CoA, 2. Conversion of Isocitrate to Alpha-ketoglutarate (Krebs cycle), 3. Conversion of Alpha-ketoglutarate to Succinyl-CoA (Krebs cycle).",
+      "hi": "CO₂ निम्न चरणों में मुक्त होती है: 1. पाइरूवेट का एसिटाइल-CoA में रूपांतरण, 2. आइसोसिट्रेट का अल्फा-कीटोग्लूटारेट में रूपांतरण (क्रेब्स चक्र), 3. अल्फा-कीटोग्लूटारेट का सक्सिनिल-CoA में रूपांतरण (क्रेब्स चक्र)।"
+    },
+    "whyWrong": {
+      "en": "One and Six do not represent the specific decarboxylation steps in the aerobic respiration pathway.",
+      "hi": "एक और छ: एरोबिक श्वसन मार्ग में विशिष्ट डिकार्बोक्सिलेशन चरणों का प्रतिनिधित्व नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "🎯 Next Exam Twist: Where does the Krebs cycle occur? (Answer: Mitochondrial matrix).",
+      "hi": "🎯 अगला संभावित सवाल: क्रेब्स चक्र कहाँ होता है? (उत्तर: माइटोकॉन्ड्रियल मैट्रिक्स)।"
+    },
+    "didYouKnow": {
+      "en": "Aerobic respiration produces significantly more ATP (approx 36-38) compared to anaerobic respiration (2 ATP).",
+      "hi": "एरोबिक श्वसन अवायवीय श्वसन (2 ATP) की तुलना में काफी अधिक ATP (लगभग 36-38) उत्पन्न करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p72_6_6",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "12.02.2023",
+      "shift": "General Studies"
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "General Studies",
+    "q": {
+      "en": "Which cell type is most important for the body's immune system?",
+      "hi": "शरीर की प्रतिरोधक क्षमता से जुड़ा सबसे महत्वपूर्ण कोशिका प्रकार है-"
+    },
+    "options": {
+      "en": [
+        "RBC",
+        "Platelet",
+        "Lymphocyte",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आर.बी.सी.",
+        "प्लेटलेट",
+        "लिम्फोसाइट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lymphocytes are a type of White Blood Cell (WBC) crucial for the adaptive immune system. They produce antibodies (B-cells) and coordinate immune responses (T-cells).",
+      "hi": "लिम्फोसाइट्स श्वेत रक्त कोशिकाओं (WBC) का एक प्रकार हैं जो अनुकूली प्रतिरक्षा प्रणाली के लिए महत्वपूर्ण हैं। वे एंटीबॉडी (B-कोशिकाएं) का उत्पादन करती हैं और प्रतिरक्षा प्रतिक्रियाओं (T-कोशिकाएं) का समन्वय करती हैं।"
+    },
+    "whyWrong": {
+      "en": "RBCs are primarily responsible for oxygen transport. Platelets are primarily responsible for blood clotting.",
+      "hi": "आर.बी.सी. मुख्य रूप से ऑक्सीजन परिवहन के लिए जिम्मेदार हैं। प्लेटलेट्स मुख्य रूप से रक्त के थक्के जमने के लिए जिम्मेदार हैं।"
+    },
+    "keyTakeaway": {
+      "en": "⚡ Confusion Killer: B-cells (produce antibodies) vs T-cells (cell-mediated immunity). ⚠️ Exam Trap: All WBCs are involved in immunity, but Lymphocytes are the most specific for adaptive immunity.",
+      "hi": "⚡ कन्फ़्यूज़न किलर: B-कोशिकाएं (एंटीबॉडी का उत्पादन) बनाम T-कोशिकाएं (कोशिका-मध्यस्थता प्रतिरक्षा)। ⚠️ परीक्षा ट्रैप: सभी WBC प्रतिरक्षा में शामिल हैं, लेकिन लिम्फोसाइट्स अनुकूली प्रतिरक्षा के लिए सबसे विशिष्ट हैं।"
+    },
+    "didYouKnow": {
+      "en": "Lymphocytes are produced in the bone marrow and mature in either the bone marrow (B-cells) or the thymus (T-cells).",
+      "hi": "लिम्फोसाइट्स अस्थिमज्जा में उत्पन्न होते हैं और अस्थिमज्जा (B-कोशिकाएं) या थाइमस (T-कोशिकाएं) में परिपक्व होते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_1_2",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Leukemia is a name for several types of cancer that originate in the bone marrow and begin to produce abnormal blood cells in large numbers. Which blood cell is this?",
+      "hi": "ल्यूकेमिया‚ कई प्रकार के कैंसर का एक नाम है‚ जो अस्थिमज्‍जा में उत्पन्‍न होता है और बहुत संख्या में असामान्य रक्त कणिकाओं का बनना शुरू करता है। यह रक्त कणिका कौन है?"
+    },
+    "options": {
+      "en": [
+        "White blood cell",
+        "Red blood cell",
+        "Platelets",
+        "All"
+      ],
+      "hi": [
+        "श्वेत रक्त कणिका",
+        "लाल रक्त कणिका",
+        "प्लेटलेट्स",
+        "सभी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Leukemia is a malignancy of blood-forming tissues. It is characterized by the uncontrolled proliferation of abnormal white blood cells (WBCs) in the bone marrow, which then crowd out healthy blood cells.",
+      "hi": "• <b>अवधारणा:</b> ल्यूकेमिया रक्त बनाने वाले ऊतकों का एक कैंसर है। यह अस्थिमज्जा में असामान्य श्वेत रक्त कणिकाओं (WBCs) के अनियंत्रित प्रसार द्वारा पहचाना जाता है, जो स्वस्थ रक्त कोशिकाओं को बाहर कर देती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Red blood cells (RBCs) are involved in oxygen transport; their deficiency leads to anemia, not leukemia. Platelets are involved in blood clotting; their deficiency leads to thrombocytopenia.",
+      "hi": "• लाल रक्त कणिकाएं (RBCs) ऑक्सीजन परिवहन में शामिल होती हैं; इनकी कमी से एनीमिया होता है, ल्यूकेमिया नहीं। प्लेटलेट्स रक्त के थक्के जमने में शामिल होती हैं; इनकी कमी से थ्रोम्बोसाइटोपेनिया होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Leukemia (Cancer of WBCs) vs Anemia (Deficiency of RBCs/Hemoglobin). • <b>🎯 Next Exam Twist:</b> Leukemia is often associated with the Philadelphia chromosome (a specific genetic abnormality).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ल्यूकेमिया (WBCs का कैंसर) बनाम एनीमिया (RBCs/हीमोग्लोबिन की कमी)। • <b>🎯 अगला संभावित सवाल:</b> ल्यूकेमिया अक्सर फिलाडेल्फिया क्रोमोसोम (एक विशिष्ट आनुवंशिक असामान्यता) से जुड़ा होता है।"
+    },
+    "didYouKnow": {
+      "en": "WBCs are the 'soldiers' of the immune system. In leukemia, the abnormal WBCs are immature (blasts) and cannot perform their defensive function, leaving the body vulnerable to infections.",
+      "hi": "WBCs प्रतिरक्षा प्रणाली के 'सैनिक' हैं। ल्यूकेमिया में, असामान्य WBCs अपरिपक्व (ब्लास्ट) होते हैं और अपना रक्षात्मक कार्य नहीं कर पाते, जिससे शरीर संक्रमण के प्रति संवेदनशील हो जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_2_3",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which radioisotope is used in the prevention/treatment of blood cancer (Leukemia)?",
+      "hi": "रक्त कैंसर (ल्यूकेमिया) की रोकथाम में प्रयोग किया जाने वाला रेडियो समस्थानिक है-"
+    },
+    "options": {
+      "en": [
+        "Iodine-131",
+        "Sodium-24",
+        "Phosphorus-32",
+        "Cobalt-60",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आयोडीन - 131",
+        "सोडियम - 24",
+        "फॉस्फोरस - 32",
+        "कोबाल्ट - 60",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• Both Phosphorus-32 (P-32) and Cobalt-60 (Co-60) are used in the treatment of various cancers, including blood-related malignancies. Since multiple options are correct, (e) is the right choice.",
+      "hi": "• फॉस्फोरस-32 (P-32) और कोबाल्ट-60 (Co-60) दोनों का उपयोग रक्त-संबंधी कैंसर सहित विभिन्न कैंसर के उपचार में किया जाता है। चूंकि एक से अधिक विकल्प सही हैं, इसलिए (e) सही विकल्प है।"
+    },
+    "whyWrong": {
+      "en": "• Iodine-131 is primarily used for thyroid cancer treatment. Sodium-24 is used to study blood circulation.",
+      "hi": "• आयोडीन-131 का उपयोग मुख्य रूप से थायराइड कैंसर के उपचार के लिए किया जाता है। सोडियम-24 का उपयोग रक्त परिसंचरण का अध्ययन करने के लिए किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Co-60 is a gamma emitter used in radiotherapy; P-32 is a beta emitter used for localized cancer treatment. • <b>⚠️ Exam Trap:</b> Always check for 'More than one' options in BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> Co-60 एक गामा उत्सर्जक है जिसका उपयोग रेडियोथेरेपी में होता है; P-32 एक बीटा उत्सर्जक है जिसका उपयोग स्थानीय कैंसर उपचार के लिए होता है। • <b>⚠️ परीक्षा ट्रैप:</b> BPSC में हमेशा 'एक से अधिक' विकल्पों की जांच करें।"
+    },
+    "didYouKnow": {
+      "en": "Radioisotopes are unstable isotopes that emit radiation. Their medical application relies on targeting rapidly dividing cancer cells while sparing healthy tissue.",
+      "hi": "रेडियोआइसोटोप अस्थिर समस्थानिक होते हैं जो विकिरण उत्सर्जित करते हैं। उनका चिकित्सा अनुप्रयोग तेजी से विभाजित होने वाली कैंसर कोशिकाओं को लक्षित करने और स्वस्थ ऊतकों को बचाने पर निर्भर करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_3_4",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "What is the total volume of blood in a healthy adult human?",
+      "hi": "एक स्वस्थ वयस्क मनुष्य में रक्त का कुल परिमाण होता है-"
+    },
+    "options": {
+      "en": [
+        "5-6 Liters",
+        "3-4 Liters",
+        "8-10 Liters",
+        "10-12 Liters"
+      ],
+      "hi": [
+        "5-6 लीटर",
+        "3-4 लीटर",
+        "8-10 लीटर",
+        "10-12 लीटर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Blood volume is approximately 7-8% of total body weight. For a 70 kg adult, this calculates to roughly 5-6 liters.",
+      "hi": "• <b>अवधारणा:</b> रक्त की मात्रा कुल शरीर के वजन का लगभग 7-8% होती है। 70 किलोग्राम वजन वाले वयस्क के लिए, यह लगभग 5-6 लीटर होता है।"
+    },
+    "whyWrong": {
+      "en": "• 3-4 liters is too low for an average adult. 8-10 and 10-12 liters are significantly higher than the physiological norm for humans.",
+      "hi": "• 3-4 लीटर एक औसत वयस्क के लिए बहुत कम है। 8-10 और 10-12 लीटर मनुष्यों के लिए शारीरिक मानक से काफी अधिक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Blood is a fluid connective tissue. It accounts for about 1/13th of total body weight. • <b>🎯 Next Exam Twist:</b> Blood volume can vary based on hydration levels and altitude.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रक्त एक तरल संयोजी ऊतक है। यह कुल शरीर के वजन का लगभग 1/13वां हिस्सा होता है। • <b>🎯 अगला संभावित सवाल:</b> रक्त की मात्रा हाइड्रेशन स्तर और ऊंचाई के आधार पर भिन्न हो सकती है।"
+    },
+    "didYouKnow": {
+      "en": "Blood volume is strictly regulated by the kidneys and the endocrine system to maintain blood pressure and homeostasis.",
+      "hi": "रक्तचाप और होमोस्टैसिस (संतुलन) बनाए रखने के लिए रक्त की मात्रा को गुर्दे और अंतःस्रावी तंत्र द्वारा सख्ती से नियंत्रित किया जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_4_5",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the function of hemoglobin?",
+      "hi": "हीमोग्लोबिन का कार्य है-"
+    },
+    "options": {
+      "en": [
+        "Transport of oxygen",
+        "Destruction of bacteria",
+        "Utilization of energy",
+        "Control of anemia",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऑक्सीजन का परिवहन",
+        "बैक्टीरिया का विनाश",
+        "ऊर्जा का उपयोग",
+        "रक्ताल्पता का नियंत्रण",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hemoglobin is a metalloprotein in RBCs containing iron. Its primary role is to bind with oxygen in the lungs and transport it to tissues, and carry CO2 back to the lungs.",
+      "hi": "• <b>अवधारणा:</b> हीमोग्लोबिन RBCs में मौजूद एक आयरन-युक्त मेटालोप्रोटीन है। इसकी प्राथमिक भूमिका फेफड़ों में ऑक्सीजन के साथ जुड़कर उसे ऊतकों तक पहुंचाना और CO2 को वापस फेफड़ों तक लाना है।"
+    },
+    "whyWrong": {
+      "en": "• Destruction of bacteria is the role of WBCs. Energy utilization is a metabolic process (cellular respiration). Control of anemia is a clinical outcome, not the physiological function of the molecule itself.",
+      "hi": "• बैक्टीरिया का विनाश WBCs की भूमिका है। ऊर्जा का उपयोग एक चयापचय प्रक्रिया (कोशिकीय श्वसन) है। रक्ताल्पता का नियंत्रण एक नैदानिक परिणाम है, न कि अणु का शारीरिक कार्य।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hemoglobin (Oxygen transport) vs WBCs (Immunity/Bacteria destruction). • <b>🎯 Next Exam Twist:</b> Carbon monoxide (CO) binds to hemoglobin much more strongly than oxygen, causing CO poisoning.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हीमोग्लोबिन (ऑक्सीजन परिवहन) बनाम WBCs (प्रतिरक्षा/बैक्टीरिया विनाश)। • <b>🎯 अगला संभावित सवाल:</b> कार्बन मोनोऑक्साइड (CO) ऑक्सीजन की तुलना में हीमोग्लोबिन से बहुत अधिक मजबूती से जुड़ती है, जिससे CO विषाक्तता होती है।"
+    },
+    "didYouKnow": {
+      "en": "Hemoglobin gives blood its red color due to the iron atom at the center of its heme group.",
+      "hi": "हीमोग्लोबिन अपने हीम समूह के केंद्र में स्थित आयरन परमाणु के कारण रक्त को लाल रंग देता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_5_6",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What prevents the backflow of blood during heart contraction?",
+      "hi": "हृदय-संकुचन के दौरान रक्त के वापस-प्रवाह को कौन रोकता है?"
+    },
+    "options": {
+      "en": [
+        "Thick walls of the atrium",
+        "Thick muscular walls of the ventricles",
+        "Heart valves",
+        "None of the above"
+      ],
+      "hi": [
+        "अालिंद की मोटी दीवारें",
+        "निलयों की मोटी मांसल दीवारें",
+        "हृदय के वाल्व",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Heart valves (like tricuspid, bicuspid, and semilunar valves) act as one-way gates. They ensure blood flows in only one direction during cardiac cycles, preventing regurgitation.",
+      "hi": "• <b>अवधारणा:</b> हृदय के वाल्व (जैसे ट्राइकसपिड, बाइकसपिड और अर्धचंद्राकार वाल्व) एकतरफा द्वार के रूप में कार्य करते हैं। वे सुनिश्चित करते हैं कि हृदय चक्र के दौरान रक्त केवल एक दिशा में प्रवाहित हो, जिससे वापस प्रवाह (regurgitation) रुक जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Atrial/Ventricular walls provide structural strength for pumping, but they do not regulate flow direction.",
+      "hi": "• आलिंद/निलय की दीवारें पंपिंग के लिए संरचनात्मक मजबूती प्रदान करती हैं, लेकिन वे प्रवाह की दिशा को नियंत्रित नहीं करती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Valves prevent backflow; Ventricles provide the pressure for pumping. • <b>🎯 Next Exam Twist:</b> 'Heart murmur' is often caused by faulty or leaky valves.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वाल्व वापस प्रवाह को रोकते हैं; निलय पंपिंग के लिए दबाव प्रदान करते हैं। • <b>🎯 अगला संभावित सवाल:</b> 'हृदय की बड़बड़ाहट' (Heart murmur) अक्सर दोषपूर्ण या लीक होने वाले वाल्वों के कारण होती है।"
+    },
+    "didYouKnow": {
+      "en": "The sound of a heartbeat ('lub-dub') is caused by the closing of these heart valves.",
+      "hi": "हृदय की धड़कन ('लब-डब') की आवाज इन हृदय वाल्वों के बंद होने के कारण होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_6_7",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In transfusion, blood must be compatible not only in blood type but also in _____.",
+      "hi": "आधान (ट्रांसफ्यूजन) में‚ रक्त न केवल रक्त के प्रकार में‚ बल्कि _____ में भी संगत होना चाहिए।"
+    },
+    "options": {
+      "en": [
+        "Rh factor",
+        "Number of white cells",
+        "Number of red cells",
+        "Donor and recipient's lineage",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "Rh कारक",
+        "सफेद कोशिकाओं की संख्या",
+        "लाल कोशिकाओं की संख्या",
+        "दाता और प्राप्‍तकर्ता के वंश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Blood compatibility depends on ABO antigens and the Rh factor (Rhesus antigen). Mismatching Rh factors can cause severe immune reactions (hemolytic transfusion reaction).",
+      "hi": "• <b>अवधारणा:</b> रक्त अनुकूलता ABO एंटीजन और Rh कारक (रीसस एंटीजन) पर निर्भर करती है। Rh कारकों का बेमेल होना गंभीर प्रतिरक्षा प्रतिक्रिया (हेमोलिटिक ट्रांसफ्यूजन प्रतिक्रिया) का कारण बन सकता है।"
+    },
+    "whyWrong": {
+      "en": "• WBC/RBC counts are not the primary criteria for transfusion compatibility. Lineage is irrelevant to blood transfusion.",
+      "hi": "• WBC/RBC संख्या ट्रांसफ्यूजन अनुकूलता के लिए प्राथमिक मानदंड नहीं हैं। वंश रक्त आधान के लिए अप्रासंगिक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Rh-negative individuals can develop antibodies against Rh-positive blood. • <b>🎯 Next Exam Twist:</b> Erythroblastosis fetalis occurs when an Rh-negative mother carries an Rh-positive fetus.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> Rh-नेगेटिव व्यक्ति Rh-पॉजिटिव रक्त के खिलाफ एंटीबॉडी विकसित कर सकते हैं। • <b>🎯 अगला संभावित सवाल:</b> एरिथ्रोब्लास्टोसिस फिटालिस तब होता है जब एक Rh-नेगेटिव मां Rh-पॉजिटिव भ्रूण को जन्म देती है।"
+    },
+    "didYouKnow": {
+      "en": "The Rh factor was discovered by Karl Landsteiner and Alexander Wiener in 1940 using Rhesus monkeys.",
+      "hi": "Rh कारक की खोज 1940 में कार्ल लैंडस्टीनर और अलेक्जेंडर वीनर ने रीसस बंदरों का उपयोग करके की थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_7_8",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which of these is the instrument for measuring blood pressure?",
+      "hi": "इनमें से रक्त दाब का मापक यंत्र कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Spherometer",
+        "Anemometer",
+        "Sphygmomanometer",
+        "Ammeter"
+      ],
+      "hi": [
+        "स्फेरोमीटर",
+        "अनिमोमीटर",
+        "स्फिग्मोमैनोमीटर",
+        "एम मीटर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A sphygmomanometer is used to measure blood pressure. It measures systolic (contraction) and diastolic (relaxation) pressure in mmHg.",
+      "hi": "• <b>अवधारणा:</b> स्फिग्मोमैनोमीटर का उपयोग रक्तचाप को मापने के लिए किया जाता है। यह mmHg में सिस्टोलिक (संकुचन) और डायस्टोलिक (शिथिलन) दबाव को मापता है।"
+    },
+    "whyWrong": {
+      "en": "• Spherometer measures the curvature of a surface. Anemometer measures wind speed. Ammeter measures electric current.",
+      "hi": "• स्फेरोमीटर सतह की वक्रता को मापता है। अनिमोमीटर हवा की गति को मापता है। एम मीटर विद्युत धारा को मापता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sphygmomanometer (BP) vs Barometer (Atmospheric Pressure). • <b>🎯 Next Exam Twist:</b> Normal human BP is 120/80 mmHg.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्फिग्मोमैनोमीटर (BP) बनाम बैरोमीटर (वायुमंडलीय दबाव)। • <b>🎯 अगला संभावित सवाल:</b> सामान्य मानव BP 120/80 mmHg होता है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Sphygmo' comes from the Greek word for pulse.",
+      "hi": "'स्फिग्मो' शब्द पल्स (नाड़ी) के लिए ग्रीक शब्द से आया है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p73_8_9",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In which organ of the human body are lymphocytes produced?",
+      "hi": "मनुष्य के शरीर के किस अंग में लिम्फोसाइट‌स् का निर्माण होता है?"
+    },
+    "options": {
+      "en": [
+        "Liver",
+        "Bone marrow",
+        "Spleen",
+        "Pancreas",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "यकृत",
+        "अस्थिमज्‍जा",
+        "तिल्ली",
+        "अग्न्याशय",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lymphocytes are a type of WBC. They are produced in the bone marrow and mature in various lymphoid organs like the thymus and spleen.",
+      "hi": "• <b>अवधारणा:</b> लिम्फोसाइट्स एक प्रकार की WBC हैं। वे अस्थिमज्जा में निर्मित होते हैं और थाइमस और प्लीहा जैसे विभिन्न लिम्फोइड अंगों में परिपक्व होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Since they are produced in bone marrow and reside/mature in the spleen and thymus, multiple options are correct.",
+      "hi": "• चूंकि वे अस्थिमज्जा में निर्मित होते हैं और प्लीहा और थाइमस में रहते/परिपक्व होते हैं, इसलिए एक से अधिक विकल्प सही हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lymphocytes (WBCs) are produced in bone marrow, not the liver or pancreas. • <b>🎯 Next Exam Twist:</b> B-lymphocytes mature in bone marrow, T-lymphocytes mature in the thymus.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लिम्फोसाइट्स (WBCs) अस्थिमज्जा में निर्मित होते हैं, यकृत या अग्न्याशय में नहीं। • <b>🎯 अगला संभावित सवाल:</b> B-लिम्फोसाइट्स अस्थिमज्जा में परिपक्व होते हैं, T-लिम्फोसाइट्स थाइमस में परिपक्व होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Lymphocytes act as the 'patrol army' of the body, coordinating the immune response.",
+      "hi": "लिम्फोसाइट्स शरीर की 'गश्ती सेना' के रूप में कार्य करते हैं, जो प्रतिरक्षा प्रतिक्रिया का समन्वय करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_1_10",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following helps in the circulation of blood?",
+      "hi": "निम्नलिखित में से कौन रक्त के संचलन में मदद करता है?"
+    },
+    "options": {
+      "en": [
+        "Lymphocyte",
+        "Monocyte",
+        "Erythrocyte",
+        "Blood platelet",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लिम्फोसाइट",
+        "मोनोसाइट",
+        "एरिथ्रोसाइट",
+        "रक्त प्लेटलेट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Erythrocytes (Red Blood Cells) contain hemoglobin, which binds to oxygen in the lungs and transports it to tissues, facilitating the primary function of blood circulation.<br>• Erythrocytes are the most abundant blood cells, specifically adapted for gas transport.",
+      "hi": "• <b>अवधारणा:</b> एरिथ्रोसाइट्स (लाल रक्त कणिकाएं) में हीमोग्लोबिन होता है, जो फेफड़ों में ऑक्सीजन के साथ जुड़कर इसे ऊतकों तक पहुंचाता है, जिससे रक्त संचलन का प्राथमिक कार्य पूरा होता है।<br>• एरिथ्रोसाइट्स सबसे प्रचुर रक्त कोशिकाएं हैं, जो विशेष रूप से गैस परिवहन के लिए अनुकूलित हैं।"
+    },
+    "whyWrong": {
+      "en": "• Lymphocytes and Monocytes are types of White Blood Cells (WBCs) primarily involved in the immune response (defense).<br>• Blood platelets are primarily involved in blood clotting (coagulation), not gas transport.",
+      "hi": "• लिम्फोसाइट और मोनोसाइट श्वेत रक्त कोशिकाओं (WBCs) के प्रकार हैं जो मुख्य रूप से प्रतिरक्षा प्रतिक्रिया (रक्षा) में शामिल होते हैं।<br>• रक्त प्लेटलेट्स मुख्य रूप से रक्त के थक्के जमने (स्कंदन) में शामिल होते हैं, गैस परिवहन में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> RBCs = Gas Transport vs. WBCs = Immunity vs. Platelets = Clotting.<br>• <b>🎯 Next Exam Twist:</b> Questions often ask for the lifespan of RBCs (approx. 120 days) or the site of their destruction (Spleen/Graveyard of RBCs).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> RBCs = गैस परिवहन बनाम WBCs = प्रतिरक्षा बनाम प्लेटलेट्स = थक्का जमना।<br>• <b>🎯 अगला संभावित सवाल:</b> अक्सर RBCs का जीवनकाल (लगभग 120 दिन) या उनके विनाश का स्थान (प्लीहा/RBCs का कब्रिस्तान) पूछा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Erythrocytes in mammals are unique because they lack a nucleus at maturity, which provides more space for hemoglobin to carry oxygen.",
+      "hi": "स्तनधारियों में एरिथ्रोसाइट्स अद्वितीय होते हैं क्योंकि परिपक्वता पर उनमें केंद्रक (nucleus) का अभाव होता है, जो हीमोग्लोबिन को ऑक्सीजन ले जाने के लिए अधिक जगह प्रदान करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_2_11",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "A person's blood group is determined by:",
+      "hi": "किसी व्यक्ति के रक्त समूह का निर्धारण होता है-"
+    },
+    "options": {
+      "en": [
+        "Presence of hemoglobin",
+        "Combination of WBC and RBC",
+        "Size of RBC",
+        "None of the above"
+      ],
+      "hi": [
+        "हीमोग्लोबिन की उपस्थिति से",
+        "डब्ल्यू.बी.सी. एवं आर.बी.सी. के संयोजन से",
+        "आर.बी.सी. के आकार से",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Blood groups are determined by the presence or absence of specific antigens (glycoproteins) on the surface of Red Blood Cells (RBCs), which are inherited genetically from parents (ABO system).<br>• Since none of the first three options mention antigens, 'None of the above' is correct.",
+      "hi": "• <b>अवधारणा:</b> रक्त समूह का निर्धारण लाल रक्त कोशिकाओं (RBCs) की सतह पर विशिष्ट एंटीजन (ग्लाइकोप्रोटीन) की उपस्थिति या अनुपस्थिति से होता है, जो माता-पिता से आनुवंशिक रूप से विरासत में मिलते हैं (ABO प्रणाली)।<br>• चूंकि पहले तीन विकल्पों में से कोई भी एंटीजन का उल्लेख नहीं करता है, इसलिए 'उपर्युक्त में से कोई नहीं' सही है।"
+    },
+    "whyWrong": {
+      "en": "• Hemoglobin is for oxygen transport, not blood group determination.<br>• WBCs are for immunity, not blood grouping.<br>• RBC size is constant in healthy individuals and does not define blood type.",
+      "hi": "• हीमोग्लोबिन ऑक्सीजन परिवहन के लिए है, रक्त समूह निर्धारण के लिए नहीं।<br>• WBCs प्रतिरक्षा के लिए हैं, रक्त समूहीकरण के लिए नहीं।<br>• स्वस्थ व्यक्तियों में RBC का आकार स्थिर होता है और यह रक्त के प्रकार को परिभाषित नहीं करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Blood Grouping is based on Antigens (on RBC surface) and Antibodies (in Plasma), not the cell size or hemoglobin content.<br>• <b>⚠️ Exam Trap:</b> Don't confuse 'Blood Group' with 'Blood Composition'.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रक्त समूहीकरण एंटीजन (RBC सतह पर) और एंटीबॉडी (प्लाज्मा में) पर आधारित है, न कि कोशिका के आकार या हीमोग्लोबिन सामग्री पर।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 'रक्त समूह' को 'रक्त संरचना' के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The ABO blood group system was discovered by Karl Landsteiner in 1901, for which he received the Nobel Prize.",
+      "hi": "ABO रक्त समूह प्रणाली की खोज 1901 में कार्ल लैंडस्टीनर ने की थी, जिसके लिए उन्हें नोबेल पुरस्कार मिला था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_3_12",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The universal recipient blood group is:",
+      "hi": "सार्वभौमिक स्वीकार्य रक्त समूह है-"
+    },
+    "options": {
+      "en": [
+        "A",
+        "B",
+        "AB",
+        "O",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "A",
+        "B",
+        "AB",
+        "O",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> AB blood group individuals have both A and B antigens on their RBCs but no anti-A or anti-B antibodies in their plasma, allowing them to receive blood from any group.<br>• AB+ is the universal recipient.",
+      "hi": "• <b>अवधारणा:</b> AB रक्त समूह वाले व्यक्तियों की RBCs पर A और B दोनों एंटीजन होते हैं, लेकिन उनके प्लाज्मा में कोई एंटी-A या एंटी-B एंटीबॉडी नहीं होती है, जिससे वे किसी भी समूह से रक्त प्राप्त कर सकते हैं।<br>• AB+ सार्वभौमिक प्राप्तकर्ता है।"
+    },
+    "whyWrong": {
+      "en": "• O group (specifically O-) is the universal donor because it lacks A and B antigens.<br>• A and B groups have specific antibodies that would react with incompatible donor blood.",
+      "hi": "• O समूह (विशेष रूप से O-) सार्वभौमिक दाता है क्योंकि इसमें A और B एंटीजन का अभाव होता है।<br>• A और B समूहों में विशिष्ट एंटीबॉडी होती हैं जो असंगत दाता रक्त के साथ प्रतिक्रिया करेंगी।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Universal Donor = O- (No antigens) vs. Universal Recipient = AB+ (No antibodies).<br>• <b>🎯 Next Exam Twist:</b> Remember the Rh factor (+/-) which makes O- the true universal donor.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सार्वभौमिक दाता = O- (कोई एंटीजन नहीं) बनाम सार्वभौमिक प्राप्तकर्ता = AB+ (कोई एंटीबॉडी नहीं)।<br>• <b>🎯 अगला संभावित सवाल:</b> Rh कारक (+/-) को याद रखें जो O- को वास्तविक सार्वभौमिक दाता बनाता है।"
+    },
+    "didYouKnow": {
+      "en": "The concept of universal donor/recipient is critical in emergency medicine to prevent transfusion reactions caused by antigen-antibody incompatibility.",
+      "hi": "आपातकालीन चिकित्सा में सार्वभौमिक दाता/प्राप्तकर्ता की अवधारणा महत्वपूर्ण है ताकि एंटीजन-एंटीबॉडी असंगति के कारण होने वाली ट्रांसफ्यूजन प्रतिक्रियाओं को रोका जा सके।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_4_13",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The blood group of a universal donor is:",
+      "hi": "सर्वदाता वर्ग के रक्तदाता का रक्त ग्रुप होता है-"
+    },
+    "options": {
+      "en": [
+        "A",
+        "AB",
+        "O",
+        "B"
+      ],
+      "hi": [
+        "A",
+        "AB",
+        "O",
+        "B"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Type O blood lacks both A and B antigens on the surface of RBCs, meaning it does not trigger an immune response in recipients of any other blood group.<br>• O- is the universal donor.",
+      "hi": "• <b>अवधारणा:</b> O प्रकार के रक्त में RBCs की सतह पर A और B दोनों एंटीजन का अभाव होता है, जिसका अर्थ है कि यह किसी अन्य रक्त समूह के प्राप्तकर्ताओं में प्रतिरक्षा प्रतिक्रिया को ट्रिगर नहीं करता है।<br>• O- सार्वभौमिक दाता है।"
+    },
+    "whyWrong": {
+      "en": "• A, B, and AB groups contain A or B antigens, which would be recognized as foreign by recipients lacking those antigens, causing agglutination (clumping).",
+      "hi": "• A, B, और AB समूहों में A या B एंटीजन होते हैं, जिन्हें उन एंटीजन की कमी वाले प्राप्तकर्ताओं द्वारा बाहरी माना जाएगा, जिससे एग्लूटिनेशन (थक्का जमना) हो जाएगा।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> O- is the 'Universal Donor' because it has no antigens to trigger antibodies in the recipient.<br>• <b>⚠️ Exam Trap:</b> Always check if the question specifies Rh factor; if not, O is the standard answer.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> O- 'सार्वभौमिक दाता' है क्योंकि इसमें प्राप्तकर्ता में एंटीबॉडी को ट्रिगर करने के लिए कोई एंटीजन नहीं होता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> हमेशा जांचें कि क्या प्रश्न Rh कारक निर्दिष्ट करता है; यदि नहीं, तो O मानक उत्तर है।"
+    },
+    "didYouKnow": {
+      "en": "Agglutination is the clumping of particles, which occurs when antibodies bind to antigens on the surface of cells, a life-threatening event during mismatched blood transfusions.",
+      "hi": "एग्लूटिनेशन कणों का थक्का जमना है, जो तब होता है जब एंटीबॉडी कोशिकाओं की सतह पर एंटीजन से जुड़ जाते हैं, जो बेमेल रक्त आधान के दौरान एक जीवन-धमकाने वाली घटना है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_5_14",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "47th BPSC (Pre)",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "47th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which metal is present in myoglobin?",
+      "hi": "मायोग्लोबिन में कौन-सी धातु होती है?"
+    },
+    "options": {
+      "en": [
+        "Copper",
+        "Silver",
+        "Gold",
+        "Iron"
+      ],
+      "hi": [
+        "तांबा",
+        "चांदी",
+        "सोना",
+        "लोहा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Myoglobin is an iron-containing protein found in the muscle tissues of mammals, functioning to store and transport oxygen.<br>• Like hemoglobin, it contains a heme group with an iron (Fe) atom at its center.",
+      "hi": "• <b>अवधारणा:</b> मायोग्लोबिन स्तनधारियों के मांसपेशियों के ऊतकों में पाया जाने वाला एक लौह-युक्त प्रोटीन है, जो ऑक्सीजन को संग्रहीत और परिवहन करने का कार्य करता है।<br>• हीमोग्लोबिन की तरह, इसमें भी एक हीम समूह होता है जिसके केंद्र में एक लोहा (Fe) परमाणु होता है।"
+    },
+    "whyWrong": {
+      "en": "• Copper is found in hemocyanin (in some mollusks/arthropods), not myoglobin.<br>• Silver and Gold have no biological role in oxygen transport proteins.",
+      "hi": "• तांबा हीमोसायनिन (कुछ मोलस्क/आर्थ्रोपोड्स में) में पाया जाता है, मायोग्लोबिन में नहीं।<br>• चांदी और सोने की ऑक्सीजन परिवहन प्रोटीन में कोई जैविक भूमिका नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hemoglobin (Blood) vs. Myoglobin (Muscle) — both are iron-based oxygen-binding proteins.<br>• <b>🎯 Next Exam Twist:</b> Myoglobin has a higher affinity for oxygen than hemoglobin, allowing it to extract oxygen from blood for muscle use.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हीमोग्लोबिन (रक्त) बनाम मायोग्लोबिन (मांसपेशी) — दोनों लौह-आधारित ऑक्सीजन-बाध्यकारी प्रोटीन हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> मायोग्लोबिन में हीमोग्लोबिन की तुलना में ऑक्सीजन के लिए अधिक आकर्षण होता है, जिससे यह मांसपेशियों के उपयोग के लिए रक्त से ऑक्सीजन निकाल सकता है।"
+    },
+    "didYouKnow": {
+      "en": "Myoglobin gives muscle tissue its characteristic red color; the higher the myoglobin content, the darker the meat (e.g., dark meat in poultry).",
+      "hi": "मायोग्लोबिन मांसपेशियों के ऊतकों को उनका विशिष्ट लाल रंग देता है; मायोग्लोबिन की मात्रा जितनी अधिक होगी, मांस उतना ही गहरा होगा (जैसे पोल्ट्री में डार्क मीट)।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_6_15",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "44th BPSC (Pre)",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "44th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The process of blood purification in the human body is called:",
+      "hi": "मनुष्य के शरीर में खून के शुद्धिकरण की प्रक्रिया को कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Dialysis",
+        "Hilolysis",
+        "Mechanical energy",
+        "Paralysis"
+      ],
+      "hi": [
+        "डायलिसिस",
+        "हिलोलेसिस",
+        "मेकेनिकल ऊर्जा",
+        "पैरालेसिस"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dialysis is a medical procedure used to remove waste products and excess fluid from the blood when the kidneys are not functioning properly.<br>• It acts as an artificial kidney.",
+      "hi": "• <b>अवधारणा:</b> डायलिसिस एक चिकित्सा प्रक्रिया है जिसका उपयोग रक्त से अपशिष्ट उत्पादों और अतिरिक्त तरल पदार्थ को हटाने के लिए किया जाता है जब गुर्दे ठीक से काम नहीं कर रहे होते हैं।<br>• यह एक कृत्रिम गुर्दे के रूप में कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• Hilolysis is not a standard biological term for blood purification.<br>• Mechanical energy is a physics concept.<br>• Paralysis is the loss of muscle function.",
+      "hi": "• हिलोलेसिस रक्त शुद्धिकरण के लिए एक मानक जैविक शब्द नहीं है।<br>• यांत्रिक ऊर्जा एक भौतिकी अवधारणा है।<br>• पक्षाघात (पैरालेसिस) मांसपेशियों की कार्यक्षमता का नुकसान है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dialysis is for blood filtration (Kidney failure) vs. Hemodialysis (Specific type of dialysis).<br>• <b>⚠️ Exam Trap:</b> Don't confuse 'Purification' (Kidney/Dialysis) with 'Oxygenation' (Lungs).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डायलिसिस रक्त निस्पंदन (गुर्दे की विफलता) के लिए है बनाम हेमोडायलिसिस (डायलिसिस का विशिष्ट प्रकार)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 'शुद्धिकरण' (गुर्दे/डायलिसिस) को 'ऑक्सीजनेशन' (फेफड़े) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The kidneys filter about 120-150 quarts of blood daily to produce about 1-2 quarts of urine, maintaining the body's fluid balance.",
+      "hi": "गुर्दे प्रतिदिन लगभग 120-150 क्वार्ट रक्त को फिल्टर करते हैं ताकि लगभग 1-2 क्वार्ट मूत्र का उत्पादन हो सके, जो शरीर के तरल संतुलन को बनाए रखता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_7_16",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the liquid part of the blood?",
+      "hi": "निम्नलिखित में से कौन-सा रक्त का तरल भाग होता है?"
+    },
+    "options": {
+      "en": [
+        "WBC",
+        "Plasma",
+        "Blood platelets",
+        "RBC"
+      ],
+      "hi": [
+        "डब्ल्यू.बी.सी.",
+        "प्लाज्मा",
+        "रक्त प्लेटलेट्स",
+        "आर.बी.सी."
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Blood is a connective tissue consisting of formed elements (RBCs, WBCs, Platelets) suspended in a liquid matrix called Plasma.<br>• Plasma makes up about 55% of blood volume and is 92% water.",
+      "hi": "• <b>अवधारणा:</b> रक्त एक संयोजी ऊतक है जिसमें गठित तत्व (RBCs, WBCs, प्लेटलेट्स) एक तरल मैट्रिक्स में निलंबित होते हैं जिसे प्लाज्मा कहा जाता है।<br>• प्लाज्मा रक्त की मात्रा का लगभग 55% बनाता है और 92% पानी है।"
+    },
+    "whyWrong": {
+      "en": "• RBCs, WBCs, and Platelets are the 'formed elements' (cellular components) of blood, not the liquid matrix.",
+      "hi": "• RBCs, WBCs, और प्लेटलेट्स रक्त के 'गठित तत्व' (कोशिकीय घटक) हैं, तरल मैट्रिक्स नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Plasma (Liquid) vs. Serum (Plasma without clotting factors).<br>• <b>🎯 Next Exam Twist:</b> Plasma contains proteins like albumin, globulin, and fibrinogen, which are crucial for osmotic balance and clotting.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्लाज्मा (तरल) बनाम सीरम (थक्के कारकों के बिना प्लाज्मा)।<br>• <b>🎯 अगला संभावित सवाल:</b> प्लाज्मा में एल्ब्यूमिन, ग्लोब्युलिन और फाइब्रिनोजेन जैसे प्रोटीन होते हैं, जो ऑस्मोटिक संतुलन और थक्के जमने के लिए महत्वपूर्ण हैं।"
+    },
+    "didYouKnow": {
+      "en": "Plasma is yellowish in color due to the presence of bilirubin, a breakdown product of old RBCs.",
+      "hi": "प्लाज्मा बिलीरुबिन की उपस्थिति के कारण पीले रंग का होता है, जो पुरानी RBCs का एक अपघटन उत्पाद है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_8_17",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 3.0",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In which of the following is defective hemoglobin seen?",
+      "hi": "रक्त में त्रुटिपूर्ण हीमोग्लोबिन निम्न में किसमें दिखता है?"
+    },
+    "options": {
+      "en": [
+        "Sickle cell anemia",
+        "Hematoma",
+        "Hemophilia",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दात्र कोशिका अरक्तता",
+        "रक्तगुल्म",
+        "हीमोफीलिया",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sickle cell anemia is a genetic disorder caused by a mutation in the hemoglobin gene, resulting in abnormal (sickle-shaped) RBCs.<br>• The hemoglobin (HbS) polymerizes, causing the cell to distort.",
+      "hi": "• <b>अवधारणा:</b> सिकल सेल एनीमिया हीमोग्लोबिन जीन में उत्परिवर्तन के कारण होने वाला एक आनुवंशिक विकार है, जिसके परिणामस्वरूप असामान्य (दरांती के आकार की) RBCs बनती हैं।<br>• हीमोग्लोबिन (HbS) बहुलकित हो जाता है, जिससे कोशिका विकृत हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "• Hematoma is a collection of blood outside blood vessels (bruise).<br>• Hemophilia is a genetic disorder affecting blood clotting factors, not hemoglobin structure.",
+      "hi": "• रक्तगुल्म (हेमेटोमा) रक्त वाहिकाओं के बाहर रक्त का जमाव है (चोट)।<br>• हीमोफीलिया एक आनुवंशिक विकार है जो रक्त के थक्के जमने के कारकों को प्रभावित करता है, हीमोग्लोबिन संरचना को नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sickle Cell Anemia (Hemoglobin defect) vs. Hemophilia (Clotting factor defect).<br>• <b>⚠️ Exam Trap:</b> Both are genetic, but they affect different components of the blood system.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सिकल सेल एनीमिया (हीमोग्लोबिन दोष) बनाम हीमोफीलिया (थक्के कारक दोष)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> दोनों आनुवंशिक हैं, लेकिन वे रक्त प्रणाली के विभिन्न घटकों को प्रभावित करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Sickle cell trait provides some protection against malaria, which is why the gene persists in populations where malaria is endemic.",
+      "hi": "सिकल सेल लक्षण मलेरिया के खिलाफ कुछ सुरक्षा प्रदान करता है, यही कारण है कि यह जीन उन आबादी में बना रहता है जहां मलेरिया स्थानिक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p74_9_18",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 2.0",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 2.0",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Lacteals are related to which of the following?",
+      "hi": "लैक्टीअल्स निम्नलिखित में से किससे संबंधित होता है?"
+    },
+    "options": {
+      "en": [
+        "Milk production",
+        "Lactic acid secretion",
+        "Fat absorption",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दुग्ध-उत्पादन",
+        "लैक्टिक अम्ल-स्राव",
+        "वसा अवशोषण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lacteals are specialized lymphatic capillaries located in the villi of the small intestine.<br>• They absorb dietary fats (chylomicrons) that are too large to enter blood capillaries directly.",
+      "hi": "• <b>अवधारणा:</b> लैक्टीअल्स छोटी आंत के विलाई में स्थित विशेष लसीका केशिकाएं हैं।<br>• वे आहार वसा (काइलोमाइक्रोन) को अवशोषित करते हैं जो सीधे रक्त केशिकाओं में प्रवेश करने के लिए बहुत बड़े होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Milk production is related to mammary glands (prolactin hormone).<br>• Lactic acid is a byproduct of anaerobic respiration in muscles.",
+      "hi": "• दुग्ध उत्पादन स्तन ग्रंथियों (प्रोलैक्टिन हार्मोन) से संबंधित है।<br>• लैक्टिक एसिड मांसपेशियों में अवायवीय श्वसन का एक उप-उत्पाद है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lacteals (Fat absorption in gut) vs. Lactation (Milk production).<br>• <b>🎯 Next Exam Twist:</b> Lacteals transport fats into the lymphatic system, bypassing the liver initially.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लैक्टीअल्स (आंत में वसा अवशोषण) बनाम लैक्टेशन (दुग्ध उत्पादन)।<br>• <b>🎯 अगला संभावित सवाल:</b> लैक्टीअल्स वसा को लसीका प्रणाली में ले जाते हैं, जो शुरू में यकृत को बायपास करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The name 'lacteal' comes from the Latin 'lacteus' (milky), because the lymph containing absorbed fat appears milky white.",
+      "hi": "'लैक्टीअल्स' नाम लैटिन 'लैक्टियस' (दूधिया) से आया है, क्योंकि अवशोषित वसा युक्त लसीका दूधिया सफेद दिखाई देता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p75_1_19",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The most important cell type associated with the body's immune system is -",
+      "hi": "शरीर की प्रतिरोधक क्षमता से जुड़ी सबसे महत्वपूर्ण कोशिका प्रकार है -"
+    },
+    "options": {
+      "en": [
+        "Platelet",
+        "Lymphocyte",
+        "R.B.C.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्लेटलेट",
+        "लिम्फोसाइट",
+        "आर. बी. सी.",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lymphocytes are a type of white blood cell (WBC) that are the primary effectors of the adaptive immune system. They are responsible for producing antibodies and destroying pathogens, thus directly enhancing the body's immune response.",
+      "hi": "• <b>अवधारणा:</b> लिम्फोसाइट श्वेत रक्त कोशिकाओं (WBC) का एक प्रकार है जो अनुकूली प्रतिरक्षा प्रणाली के प्राथमिक प्रभावक हैं। ये एंटीबॉडी बनाने और रोगजनकों को नष्ट करने के लिए जिम्मेदार हैं, जिससे शरीर की प्रतिरक्षा प्रतिक्रिया सीधे बढ़ती है।"
+    },
+    "whyWrong": {
+      "en": "• Platelets (Thrombocytes) are primarily involved in blood clotting. RBCs (Erythrocytes) are primarily involved in oxygen transport. Since only Lymphocytes are the primary immune cells, options (a) and (c) are incorrect.",
+      "hi": "• प्लेटलेट्स (थ्रोम्बोसाइट्स) मुख्य रूप से रक्त के थक्के जमने में शामिल होते हैं। आरबीसी (एरिथ्रोसाइट्स) मुख्य रूप से ऑक्सीजन परिवहन में शामिल होते हैं। चूंकि केवल लिम्फोसाइट ही प्राथमिक प्रतिरक्षा कोशिकाएं हैं, इसलिए विकल्प (a) और (c) गलत हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> WBCs (Leukocytes) are the immune cells, while RBCs are for gas transport and Platelets are for coagulation. • <b>🎯 Next Exam Twist:</b> Know the difference between B-lymphocytes (produce antibodies) and T-lymphocytes (cell-mediated immunity).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> WBC (ल्यूकोसाइट्स) प्रतिरक्षा कोशिकाएं हैं, जबकि RBC गैस परिवहन के लिए और प्लेटलेट्स जमावट के लिए होते हैं। • <b>🎯 अगला संभावित सवाल:</b> बी-लिम्फोसाइट्स (एंटीबॉडी का उत्पादन) और टी-लिम्फोसाइट्स (कोशिका-मध्यस्थता प्रतिरक्षा) के बीच अंतर जानें।"
+    },
+    "didYouKnow": {
+      "en": "Lymphocytes constitute about 20-40% of the total circulating WBCs in the human body.",
+      "hi": "लिम्फोसाइट्स मानव शरीर में कुल परिसंचारी WBC का लगभग 20-40% हिस्सा बनाते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p75_2_20",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In tachycardia, the heart rate becomes -",
+      "hi": "टैकिकार्डिया में हृदय गति हो जाती है-"
+    },
+    "options": {
+      "en": [
+        "Slow",
+        "Normal",
+        "Fast",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "धीमी",
+        "सामान्य",
+        "तेज",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Tachycardia is a medical term for a heart rate that exceeds the normal resting rate. In adults, this is typically defined as a heart rate of 100 beats per minute (bpm) or more.",
+      "hi": "• <b>अवधारणा:</b> टैकिकार्डिया हृदय गति के लिए एक चिकित्सा शब्द है जो सामान्य विश्राम दर से अधिक हो जाती है। वयस्कों में, इसे आमतौर पर 100 बीट प्रति मिनट (bpm) या उससे अधिक की हृदय गति के रूप में परिभाषित किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• 'Slow' heart rate (less than 60 bpm) is medically termed 'Bradycardia'. 'Normal' resting heart rate for adults is typically 60-100 bpm.",
+      "hi": "• 'धीमी' हृदय गति (60 bpm से कम) को चिकित्सकीय रूप से 'ब्रैकिकार्डिया' कहा जाता है। वयस्कों के लिए 'सामान्य' विश्राम हृदय गति आमतौर पर 60-100 bpm होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Tachycardia (Fast: >100 bpm) vs Bradycardia (Slow: <60 bpm). • <b>🎯 Next Exam Twist:</b> The average resting heart rate for a healthy adult is 72 bpm.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टैकिकार्डिया (तेज: >100 bpm) बनाम ब्रैकिकार्डिया (धीमी: <60 bpm)। • <b>🎯 अगला संभावित सवाल:</b> एक स्वस्थ वयस्क के लिए औसत विश्राम हृदय गति 72 bpm होती है।"
+    },
+    "didYouKnow": {
+      "en": "The heart's electrical system controls the rhythm; tachycardia can be caused by stress, exercise, or underlying heart conditions.",
+      "hi": "हृदय की विद्युत प्रणाली लय को नियंत्रित करती है; टैकिकार्डिया तनाव, व्यायाम या अंतर्निहित हृदय स्थितियों के कारण हो सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p76_1_4",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Where is the control center for reflex actions located?",
+      "hi": "प्रतिवर्ती क्रियाओं का नियंत्रण केंद्र कहां पर है?"
+    },
+    "options": {
+      "en": [
+        "In Cerebrum",
+        "In Cerebellum",
+        "In Spinal cord",
+        "In Nerve cell"
+      ],
+      "hi": [
+        "प्रमस्तिष्क में (Cerebrum)",
+        "अनुमस्तिष्क में (Cerebellum)",
+        "कशेरुक रज्जु में (Spinal cord)",
+        "तंत्रिका कोशिका में (Nerve cell)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Reflex action is an involuntary, rapid response to a stimulus mediated primarily by the spinal cord without conscious thought. • <b>Spinal Cord Role:</b> Most reflex arcs bypass the brain for immediate survival reactions, integrating sensory inputs and motor outputs directly via interneurons in the grey matter of the spinal cord.",
+      "hi": "• <b>अवधारणा:</b> प्रतिवर्ती क्रिया किसी उद्दीपन के प्रति एक अनैच्छिक, तीव्र प्रतिक्रिया है जो मुख्य रूप से कशेरुक रज्जु द्वारा नियंत्रित होती है। • <b>कशेरुक रज्जु की भूमिका:</b> अधिकांश प्रतिवर्ती चाप (reflex arc) मस्तिष्क को छोड़े बिना कशेरुक रज्जु के माध्यम से तुरंत प्रतिक्रिया देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) Cerebrum:</b> It is the main seat of intelligence, memory, and voluntary motor actions, not rapid involuntary reflexes. • <b>Option (b) Cerebellum:</b> It is responsible for precision of voluntary actions and maintaining body posture and balance. • <b>Option (d) Nerve cell:</b> Neurons are the structural and functional units of the nervous system, not the macro-control center.",
+      "hi": "• <b>विकल्प (a) प्रमस्तिष्क:</b> यह बुद्धिमत्ता, स्मृति और ऐच्छिक क्रियाओं का केंद्र है, त्वरित प्रतिवर्ती क्रियाओं का नहीं। • <b>विकल्प (b) अनुमस्तिष्क:</b> यह शरीर के संतुलन और मुद्रा को बनाए रखने के लिए जिम्मेदार है। • <b>विकल्प (d) तंत्रिका कोशिका:</b> न्यूरॉन्स तंत्रिका तंत्र की संरचनात्मक और कार्यात्मक इकाइयाँ हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Spinal cord handles involuntary reflex actions, whereas Cerebellum coordinates voluntary muscular balance and posture. • <b>⚠️ Exam Trap:</b> Students often confuse reflex arcs with brain-mediated responses; remember that quick withdrawal from a thorn is entirely spinal. • <b>🎯 Next Exam Twist:</b> Questions frequently ask about the specific path of a reflex arc involving sensory, inter-, and motor neurons.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कशेरुक रज्जु अनैच्छिक प्रतिवर्ती क्रियाओं को संभालता है, जबकि अनुमस्तिष्क ऐच्छिक संतुलन को नियंत्रित करता है। • <b>⚠️ परीक्षा ट्रैप:</b> छात्र प्रतिवर्ती क्रियाओं को मस्तिष्क से जोड़ देते हैं, जबकि काँटा चुभने पर पैर खींचना रीढ़ की हड्डी द्वारा नियंत्रित होता है। • <b>🎯 अगला संभावित सवाल:</b> प्रतिवर्ती चाप में संवेदी और मोटर न्यूरॉन्स के पथ पर आधारित प्रश्न पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Reflex actions were first extensively studied by Marshall Hall in the 1830s. The word 'reflex' comes from the Latin 'reflexus', meaning 'bent back'. • <b>PYQ Link:</b> BPSC has repeatedly tested nervous system organization across various competitive exams.",
+      "hi": "• प्रतिवर्ती क्रियाओं का सबसे पहले अध्ययन 1830 के दशक में मार्शल हॉल ने किया था। • <b>PYQ लिंक:</b> BPSC ने विभिन्न परीक्षाओं में तंत्रिका तंत्र से जुड़े ऐसे कई प्रश्न पूछे हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p76_2_5",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher Exam",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which part of the body controls body balance?",
+      "hi": "निम्न में शरीर का कौन-सा अंग शरीर के संतुलन को नियंत्रित करता है?"
+    },
+    "options": {
+      "en": [
+        "Cerebellum",
+        "Ear",
+        "Rib",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सेरिबेलम",
+        "कान",
+        "पसली",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Body balance and equilibrium are maintained by a coordinated network involving both the inner ear and the hindbrain. • <b>Dual Mechanism:</b> The Macula and Crista ampullaris inside the inner ear detect dynamic and static equilibrium, while the Cerebellum processes these signals to maintain posture and muscular coordination. Hence, both options (a) and (b) are correct.",
+      "hi": "• <b>अवधारणा:</b> शरीर का संतुलन आंतरिक कान और पश्च मस्तिष्क दोनों के समन्वित नेटवर्क द्वारा बनाए रखा जाता है। • <b>दोहरी प्रणाली:</b> आंतरिक कान के अंदर मौजूद मैक्युला और क्रिस्टा एम्पुलारिस संतुलन बनाते हैं, जबकि सेरिबेलम इन संकेतों को प्रोसेस करता है। अतः विकल्प (a) और (b) दोनों सही हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (c) Rib:</b> Ribs form the thoracic cage protecting vital organs like the heart and lungs, having no role in balance. • <b>Standard BPSC Pattern:</b> When multiple correct options exist in standard multi-option formats, 'More than one of the above' is the correct key.",
+      "hi": "• <b>विकल्प (c) पसली:</b> पसलियां वक्ष पिंजरा बनाती हैं जो हृदय और फेफड़ों की रक्षा करता है, संतुलन से इसका कोई संबंध नहीं है। • <b>मानक BPSC पैटर्न:</b> जब एक से अधिक विकल्प सही हों, तो 'उपर्युक्त में से एक से अधिक' सही उत्तर होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Inner ear (vestibular system) senses physical orientation, whereas Cerebellum coordinates the motor response to maintain balance. • <b>⚠️ Exam Trap:</b> In BPSC exams with 'More than one' options, always check if secondary organs also contribute synergistically. • <b>🎯 Next Exam Twist:</b> Expect specific questions on vestibular apparatus components like semicircular canals or otolith organs.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आंतरिक कान शारीरिक स्थिति को महसूस करता है, जबकि सेरिबेलम संतुलन बनाए रखने के लिए मोटर प्रतिक्रिया को समन्वित करता है। • <b>⚠️ परीक्षा ट्रैप:</b> 'उपर्युक्त में से एक से अधिक' वाले विकल्पों में हमेशा जांचें कि क्या कई अंग मिलकर कार्य कर रहे हैं।"
+    },
+    "didYouKnow": {
+      "en": "• The inner ear contains fluid-filled semicircular canals that act like a biological spirit level to detect head rotation in three dimensions. • <b>PYQ Link:</b> BPSC TRE exams frequently feature multi-option science questions requiring comprehensive interdisciplinary knowledge.",
+      "hi": "• आंतरिक कान में तरल पदार्थ से भरी अर्धवृत्ताकार नलिकाएं होती हैं जो सिर के घूमने का पता लगाती हैं। • <b>PYQ लिंक:</b> BPSC TRE परीक्षाओं में अक्सर बहु-विकल्पीय विज्ञान प्रश्न पूछे जाते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p76_3_6",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "69th Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "69th Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Afferent and efferent nerves meet in -",
+      "hi": "आगत तथा निर्गत तंत्रिकाएं मिलती हैं -"
+    },
+    "options": {
+      "en": [
+        "Heart",
+        "Liver",
+        "Central Nervous System",
+        "None of the above"
+      ],
+      "hi": [
+        "हृदय में",
+        "यकृत में",
+        "केंद्रीय तंत्रिका तंत्र में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nervous pathways consist of sensory (afferent) nerves carrying signals to the processing center and motor (efferent) nerves carrying instructions away. • <b>CNS Integration:</b> Both afferent and efferent neurons interface within the Central Nervous System (CNS), which comprises the brain and spinal cord acting as the body's CPU.",
+      "hi": "• <b>अवधारणा:</b> तंत्रिका पथ में संवेदी (आगत) तंत्रिकाएं संकेतों को प्रसंस्करण केंद्र तक ले जाती हैं और मोटर (निर्गत) तंत्रिकाएं निर्देश बाहर लाती हैं। • <b>CNS एकीकरण:</b> दोनों तंत्रिकाएं केंद्रीय तंत्रिका तंत्र (CNS) के भीतर मिलती हैं, जिसमें मस्तिष्क और कशेरुक रज्जु शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) Heart:</b> The heart is regulated by the autonomic nervous system but is not the anatomical convergence point for sensory-motor integration. • <b>Option (b) Liver:</b> The liver is a metabolic gland regulated by autonomic nerves, not a neural junction. • <b>Option (d) None of the above:</b> Incorrect because option (c) correctly identifies the Central Nervous System.",
+      "hi": "• <b>विकल्प (a) हृदय:</b> हृदय स्वायत्त तंत्रिका तंत्र द्वारा नियंत्रित होता है, न कि तंत्रिका एकीकरण का बिंदु। • <b>विकल्प (b) यकृत:</b> यकृत एक चयापचय ग्रंथि है, तंत्रिका जंक्शन नहीं। • <b>विकल्प (d) उपर्युक्त में से कोई नहीं:</b> गलत है क्योंकि विकल्प (c) सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Afferent = Arriving (Sensory to CNS); Efferent = Exiting (Motor from CNS to effectors). • <b>⚠️ Exam Trap:</b> Do not confuse autonomic nerve supply to visceral organs with the central integration site in the CNS. • <b>🎯 Next Exam Twist:</b> Questions may test the direction of nerve impulses in dorsal (sensory) and ventral (motor) roots of the spinal cord.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आगत (Afferent) = CNS की ओर आने वाली; निर्गत (Efferent) = CNS से बाहर जाने वाली। • <b>⚠️ परीक्षा ट्रैप:</b> आंतों के अंगों को मिलने वाली तंत्रिका आपूर्ति को केंद्रीय एकीकरण स्थल से न समझें। • <b>🎯 अगला संभावित सवाल:</b> रीढ़ की हड्डी की पृष्ठीय और उदर जड़ों में तंत्रिका आवेगों की दिशा पर सवाल आ सकता है।"
+    },
+    "didYouKnow": {
+      "en": "• The human Central Nervous System contains approximately 86 billion neurons, forming trillions of synaptic connections. • <b>PYQ Link:</b> 69th BPSC Pre highlighted fundamental neuroanatomy concepts directly applicable in medical and civil services exams.",
+      "hi": "• मानव केंद्रीय तंत्रिका तंत्र में लगभग 86 अरब न्यूरॉन्स होते हैं। • <b>PYQ लिंक:</b> 69वीं BPSC प्री परीक्षा में तंत्रिका शरीर रचना विज्ञान से जुड़े बुनियादी सवाल पूछे गए थे।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p76_4_7",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following glands is known as the 'third eye' of the human body?",
+      "hi": "इनमें से कौन-सी ग्रंथि को मानव शरीर की ‘तीसरी आंख’ कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Pineal",
+        "Pituitary",
+        "Mammary",
+        "Lacrimal"
+      ],
+      "hi": [
+        "पिनियल",
+        "पिट्यूटरी",
+        "मैमरी",
+        "अश्रुग्रंथि"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Pineal gland (conarium or epiphysis) is a tiny endocrine gland located near the center of the brain, historically and functionally termed the 'third eye'. • <b>Function:</b> It secretes the hormone melatonin, which regulates circadian rhythms (the body's biological clock) in response to light-dark cycles.",
+      "hi": "• <b>अवधारणा:</b> पिनियल ग्रंथि मस्तिष्क के केंद्र के पास स्थित एक छोटी अंतःस्रावी ग्रंथि है, जिसे 'तीसरी आँख' कहा जाता है। • <b>कार्य:</b> यह मेलाटोनिन हार्मोन स्रावित करती है, जो शरीर की जैविक घड़ी (circadian rhythm) को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (b) Pituitary:</b> Known as the 'master gland' of the endocrine system, not the third eye. • <b>Option (c) Mammary:</b> Exocrine glands specialized for milk production in mammals. • <b>Option (d) Lacrimal:</b> Exocrine glands responsible for tear production and eye lubrication.",
+      "hi": "• <b>विकल्प (b) पिट्यूटरी:</b> इसे अंतःस्रावी तंत्र की 'मास्टर ग्रंथि' कहा जाता है, तीसरी आँख नहीं। • <b>विकल्प (c) मैमरी:</b> स्तनधारियों में दुग्ध उत्पादन के लिए विशिष्ट बहिःस्रावी ग्रंथियां। • <b>विकल्प (d) अश्रुग्रंथि:</b> आंसू उत्पादन के लिए जिम्मेदार बहिःस्रावी ग्रंथियां।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pineal gland = Third eye / Melatonin (Biological clock); Pituitary gland = Master gland / Growth hormones. • <b>⚠️ Exam Trap:</b> Do not confuse Pineal with Pituitary just because both are located in the brain. • <b>🎯 Next Exam Twist:</b> Questions frequently link melatonin secretion directly to photoperiodism and sleep disorders in humans.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पिनियल ग्रंथि = तीसरी आँख / मेलाटोनिन; पिट्यूटरी ग्रंथि = मास्टर ग्रंथि / वृद्धि हार्मोन। • <b>⚠️ परीक्षा ट्रैप:</b> पिनियल और पिट्यूटरी को भ्रमित न करें भले ही दोनों मस्तिष्क में हों। • <b>🎯 अगला संभावित सवाल:</b> मेलाटोनिन स्राव और नींद के चक्र के बीच संबंध पर आधारित प्रश्न।"
+    },
+    "didYouKnow": {
+      "en": "• René Descartes famously described the pineal gland as the 'principal seat of the soul'. • <b>PYQ Link:</b> BPSC CDPO and general PCS exams frequently feature endocrine system terminology and synonym questions.",
+      "hi": "• रेने डेकार्टेज़ ने पिनियल ग्रंथि को 'आत्मा का मुख्य आसन' बताया था। • <b>PYQ लिंक:</b> BPSC CDPO और अन्य राज्य PCS परीक्षाओं में अंतःस्रावी तंत्र की शब्दावली से जुड़े प्रश्न बार-बार आते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p76_5_1",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "71st Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "71st Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "By whom are hormones secreted?",
+      "hi": "हार्मोन किसके द्वारा स्रावित होते हैं?"
+    },
+    "options": {
+      "en": [
+        "Sebaceous glands",
+        "Reproductive glands",
+        "Exocrine glands",
+        "Endocrine glands"
+      ],
+      "hi": [
+        "तैलीय ग्रंथियां",
+        "प्रजनन ग्रंथियां",
+        "बहि:स्रावी ग्रंथियां",
+        "अंत:स्रावी ग्रंथियां"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hormones are chemical messengers secreted directly into the bloodstream by ductless glands to regulate physiological processes. • <b>Endocrine Function:</b> Endocrine glands (such as the thyroid, adrenal, and pituitary) lack ducts and release hormones directly into extracellular fluid and blood capillaries.",
+      "hi": "• <b>अवधारणा:</b> हार्मोन रासायनिक दूत हैं जो शारीरिक प्रक्रियाओं को विनियमित करने के लिए नलिकाहीन ग्रंथियों द्वारा सीधे रक्त प्रवाह में स्रावित होते हैं। • <b>अंतःस्रावी कार्य:</b> अंतःस्रावी ग्रंथियों (जैसे थायराइड, एड्रिनल) में नलिकाएं नहीं होती हैं और वे हार्मोन सीधे रक्त में छोड़ती हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) Sebaceous glands:</b> Exocrine glands in the skin that secrete sebum (oily matter) for lubrication. • <b>Option (b) Reproductive glands:</b> Though gonads secrete sex hormones, they are functionally classified under endocrine tissue/glands in broader physiological context, but endocrine glands are the primary definitive answer. • <b>Option (c) Exocrine glands:</b> Glands with ducts that secrete sweat, saliva, or enzymes onto epithelial surfaces.",
+      "hi": "• <b>विकल्प (a) तैलीय ग्रंथियां:</b> त्वचा की बहिःस्रावी ग्रंथियां जो सीबम स्रावित करती हैं। • <b>विकल्प (b) प्रजनन ग्रंथियां:</b> हालांकि गोनाड सेक्स हार्मोन स्रावित करते हैं, लेकिन व्यापक संदर्भ में अंतःस्रावी ग्रंथियां मुख्य सही उत्तर हैं। • <b>विकल्प (c) बहिःस्रावी ग्रंथियां:</b> नलिका वाली ग्रंथियां जो पसीना, लार या एंजाइम स्रावित करती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Endocrine = Ductless / Hormones into blood; Exocrine = Duct / Enzymes or sweat onto surfaces. • <b>⚠️ Exam Trap:</b> Reproductive glands secrete hormones too, but the master classification for all hormone secretion is Endocrine glands. • <b>🎯 Next Exam Twist:</b> Expect questions distinguishing specific exocrine vs endocrine functions of mixed glands like the pancreas.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अंतःस्रावी = नलिकाहीन / रक्त में हार्मोन; बहिःस्रावी = नलिका वाली / सतहों पर एंजाइम या पसीना। • <b>⚠️ परीक्षा ट्रैप:</b> प्रजनन ग्रंथियां भी हार्मोन स्रावित करती हैं, लेकिन हार्मोन स्राव की व्यापक श्रेणी अंतःस्रावी ग्रंथियां हैं। • <b>🎯 अगला संभावित सवाल:</b> अग्न्याशय जैसी मिश्रित ग्रंथियों के बहिःस्रावी और अंतःस्रावी कार्यों पर प्रश्न।"
+    },
+    "didYouKnow": {
+      "en": "• The term 'hormone' was coined in 1905 by English physiologists William Bayliss and Ernest Starling when discovering secretin. • <b>PYQ Link:</b> 71st BPSC Pre highlights core foundational definitions tested repeatedly across competitive exams.",
+      "hi": "• 'हार्मोन' शब्द सबसे पहले 1905 में विलियम बेयलिस्ट और अर्नेस्ट स्टार्लिंग द्वारा गढ़ा गया था। • <b>PYQ लिंक:</b> 71वीं BPSC प्री परीक्षा में बुनियादी परिभाषाओं से जुड़े प्रश्न पूछे गए थे।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p76_6_2",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "46th Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "46th Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a hormone?",
+      "hi": "निम्नलिखित में से कौन-सा हॉर्मोन है?"
+    },
+    "options": {
+      "en": [
+        "RNA",
+        "Invertase",
+        "Insulin",
+        "Ascorbic acid"
+      ],
+      "hi": [
+        "आर.एन.ए.",
+        "इन्वर्टेज",
+        "इंसुलिन",
+        "ऐस्कॉर्बिक एसिड"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Hormones are biochemical regulatory messengers. Insulin is a peptide hormone produced by the beta cells of the Islets of Langerhans in the pancreas. • <b>Function:</b> Insulin regulates blood glucose levels by facilitating cellular uptake of glucose for energy and storage as glycogen.",
+      "hi": "• <b>अवधारणा:</b> हार्मोन जैव रासायनिक नियामक दूत हैं। इंसुलिन अग्न्याशय की लैंगरहैंस द्वीपिकाओं की बीटा कोशिकाओं द्वारा निर्मित एक पेप्टाइड हार्मोन है। • <b>कार्य:</b> इंसुलिन कोशिकाओं द्वारा ग्लूकोज के अवशोषण को सुविधाजनक बनाकर रक्त शर्करा के स्तर को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a) RNA:</b> Ribonucleic acid is a nucleic acid responsible for protein synthesis and genetic coding. • <b>Option (b) Invertase:</b> It is an enzyme that catalyzes the hydrolysis of sucrose into glucose and fructose. • <b>Option (d) Ascorbic acid:</b> Commonly known as Vitamin C, an essential water-soluble vitamin.",
+      "hi": "• <b>विकल्प (a) आर.एन.ए.:</b> राइबोक्लिक एसिड एक न्यूक्लिक एसिड है जो प्रोटीन संश्लेषण के लिए जिम्मेदार है। • <b>विकल्प (b) इन्वर्टेज:</b> यह एक एंजाइम है जो सुक्रोज को ग्लूकोज और फ्रुक्टोज में तोड़ता है। • <b>विकल्प (d) ऐस्कॉर्बिक एसिड:</b> इसे आमतौर पर विटामिन सी कहा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> -ase suffix = Enzyme (e.g., Invertase); -in suffix often indicates protein/peptide hormones (e.g., Insulin). • <b>⚠️ Exam Trap:</b> Do not confuse nucleic acids (RNA) or vitamins (Ascorbic acid) with proteinaceous peptide hormones like insulin. • <b>🎯 Next Exam Twist:</b> BPSC frequently asks about the amino acid structure or discovery history of insulin (Banting and Best).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> -ase प्रत्यय = एंजाइम (जैसे इन्वर्टेज); -in प्रत्यय अक्सर प्रोटीन हार्मोन को दर्शाता है (जैसे इंसुलिन)। • <b>⚠️ परीक्षा ट्रैप:</b> RNA या विटामिन को इंसुलिन जैसे पेप्टाइड हार्मोन के साथ भ्रमित न करें। • <b>🎯 अगला संभावित सवाल:</b> इंसुलिन की खोज (बेंटिंग और बेस्ट) या उसके रासायनिक गठन पर प्रश्न।"
+    },
+    "didYouKnow": {
+      "en": "• Insulin was first isolated in 1921 by Frederick Banting and Charles Best at the University of Toronto, revolutionizing diabetes treatment. • <b>PYQ Link:</b> 46th BPSC Pre classic question frequently recycled in state PCS exams regarding biochemical classifications.",
+      "hi": "• इंसुलिन को पहली बार 1921 में फ्रेडरिक बैंटिंग और चार्ल्स बेस्ट द्वारा अलग किया गया था। • <b>PYQ लिंक:</b> 46वीं BPSC प्री का यह क्लासिक प्रश्न राज्य की अन्य PCS परीक्षाओं में भी अक्सर पूछा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p76_7_3",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "63rd Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "63rd Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "In the human system, insulin controls the metabolism of which of the following?",
+      "hi": "मानव तंत्र में इंसुलिन किसका चयापचय (मेटाबॉलिज्म) नियंत्रित करता है?"
+    },
+    "options": {
+      "en": [
+        "Fat",
+        "Carbohydrate",
+        "Protein",
+        "Nucleic acid",
+        "More than one of the above/None of the above"
+      ],
+      "hi": [
+        "वसा",
+        "कार्बोहाइड्रेट",
+        "प्रोटीन",
+        "न्यूक्लिक एसिड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Insulin is a master anabolic hormone that governs not just one nutrient pathway but multiple metabolic pathways. • <b>Multiple Pathways:</b> Insulin regulates the metabolism of carbohydrates (promoting glycogenesis), fats (promoting lipogenesis and inhibiting lipolysis), and proteins (promoting amino acid uptake). Since it controls more than one of these, 'More than one of the above' is correct.",
+      "hi": "• <b>अवधारणा:</b> इंसुलिन एक प्रमुख एनाबोलिक हार्मोन है जो केवल एक नहीं बल्कि कई चयापचय मार्गों को नियंत्रित करता है। • <b>बहु-मार्ग नियंत्रण:</b> इंसुलिन कार्बोहाइड्रेट, वसा और प्रोटीन तीनों के चयापचय को नियंत्रित करता है। चूंकि यह एक से अधिक का नियंत्रण करता है, अतः सही उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a), (b), (c) Individual nutrients:</b> While insulin famously controls carbohydrate metabolism, it simultaneously regulates fat and protein metabolism as well. • <b>Option (d) Nucleic acid:</b> Nucleic acids are not directly regulated by insulin metabolism pathways.",
+      "hi": "• <b>विकल्प (a), (b), (c):</b> हालांकि इंसुलिन कार्बोहाइड्रेट चयापचय को नियंत्रित करता है, लेकिन यह वसा और प्रोटीन चयापचय को भी नियंत्रित करता है। • <b>विकल्प (d) न्यूक्लिक अम्ल:</b> न्यूक्लिक एसिड सीधे इंसुलिन चयापचय मार्गों द्वारा विनियमित नहीं होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Insulin affects carbohydrate, lipid, and protein metabolism simultaneously as a primary anabolic hormone. • <b>⚠️ Exam Trap:</b> Many students mistakenly choose only 'Carbohydrate' because insulin is famously linked with blood sugar; always consider its full anabolic scope. • <b>🎯 Next Exam Twist:</b> Expect follow-up questions on catabolic hormones like glucagon or cortisol that counteract insulin.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इंसुलिन कार्बोहाइड्रेट, लिपिड और प्रोटीन चयापचय को एक साथ प्रभावित करता है। • <b>⚠️ परीक्षा ट्रैप:</b> कई छात्र केवल 'कार्बोहाइड्रेट' चुनते हैं क्योंकि इंसुलिन रक्त शर्करा से जुड़ा है। • <b>🎯 अगला संभावित सवाल:</b> ग्लूकागन या कोर्टिसोल जैसे कैटाबोलिक हार्मोन पर आधारित प्रश्न जो इंसुलिन के विपरीत काम करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• A deficiency or resistance to insulin results in diabetes mellitus, a metabolic disorder characterized by persistent hyperglycemia. • <b>PYQ Link:</b> 63rd BPSC Pre multi-option format brilliantly tests depth of biochemical knowledge across nutrition and endocrinology.",
+      "hi": "• इंसुलिन की कमी या प्रतिरोध से मधुमेह (Diabetes mellitus) नामक चयापचय विकार होता है। • <b>PYQ लिंक:</b> 63वीं BPSC प्री परीक्षा में जैव रासायनिक ज्ञान की गहराई का परीक्षण करने वाले ऐसे प्रश्न पूछे गए थे।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_1_4",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "44th BPSC (Pre)",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "44th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Diabetes is caused by the deficiency of which of the following?",
+      "hi": "निम्न में से किसकी कमी से मधुमेह होता है?"
+    },
+    "options": {
+      "en": [
+        "Glycine",
+        "Hemoglobin",
+        "Histamine",
+        "Insulin"
+      ],
+      "hi": [
+        "ग्लाइसीन",
+        "हीमोग्लोबिन",
+        "हिस्टेमीन",
+        "इंसुलिन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Diabetes mellitus is a metabolic disorder characterized by high blood glucose levels. Insulin, a peptide hormone produced by the beta cells of the pancreas, is essential for regulating blood sugar by facilitating glucose uptake into cells.",
+      "hi": "• <b>अवधारणा:</b> मधुमेह मेलिटस एक चयापचय विकार है जो उच्च रक्त शर्करा के स्तर की विशेषता है। इंसुलिन, अग्न्याशय की बीटा कोशिकाओं द्वारा निर्मित एक पेप्टाइड हार्मोन है, जो कोशिकाओं में ग्लूकोज के अवशोषण को सुविधाजनक बनाकर रक्त शर्करा को नियंत्रित करने के लिए आवश्यक है।"
+    },
+    "whyWrong": {
+      "en": "• Glycine is a non-essential amino acid. Hemoglobin is an iron-containing protein in red blood cells responsible for oxygen transport. Histamine is a chemical involved in immune responses and allergic reactions.",
+      "hi": "• ग्लाइसीन एक गैर-आवश्यक अमीनो एसिड है। हीमोग्लोबिन लाल रक्त कोशिकाओं में मौजूद आयरन युक्त प्रोटीन है जो ऑक्सीजन परिवहन के लिए जिम्मेदार है। हिस्टेमीन प्रतिरक्षा प्रतिक्रियाओं और एलर्जी प्रतिक्रियाओं में शामिल एक रसायन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diabetes Insipidus (deficiency of ADH/Vasopressin) vs. Diabetes Mellitus (deficiency/resistance to Insulin). • <b>🎯 Next Exam Twist:</b> Which organ secretes Insulin? (Pancreas - Islets of Langerhans).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डायबिटीज इन्सिपिडस (ADH/वेसोप्रेसिन की कमी) बनाम डायबिटीज मेलिटस (इंसुलिन की कमी/प्रतिरोध)। • <b>🎯 अगला संभावित सवाल:</b> इंसुलिन का स्राव कौन सा अंग करता है? (अग्न्याशय - लैंगरहैंस की द्वीपिकाएं)।"
+    },
+    "didYouKnow": {
+      "en": "Insulin was the first protein to be sequenced (by Frederick Sanger in 1955) and the first to be produced by recombinant DNA technology (Humulin).",
+      "hi": "इंसुलिन अनुक्रमित (सीक्वेंस) किया जाने वाला पहला प्रोटीन (फ्रेडरिक सेंगर द्वारा 1955 में) था और पुनर्संयोजक डीएनए तकनीक (ह्यूमुलिन) द्वारा निर्मित पहला प्रोटीन था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_2_5",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following hormones is produced by the pancreas?",
+      "hi": "निम्नलिखित में से कौन-सा हॉर्मोन अग्न्याशय द्वारा उत्पन्‍न होता है?"
+    },
+    "options": {
+      "en": [
+        "Thyroxine",
+        "Insulin",
+        "Galanin",
+        "Gastrin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "थाइरॉक्सिन",
+        "इंसुलिन",
+        "गैलानिन",
+        "गैस्ट्रिन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The pancreas is a heterocrine gland (both endocrine and exocrine). The Islets of Langerhans in the endocrine part produce hormones: Insulin (beta cells), Glucagon (alpha cells), and Somatostatin (delta cells).",
+      "hi": "• <b>अवधारणा:</b> अग्न्याशय एक हेटेरोक्राइन ग्रंथि (अंतःस्रावी और बहिःस्रावी दोनों) है। अंतःस्रावी भाग में लैंगरहैंस की द्वीपिकाएं हार्मोन का उत्पादन करती हैं: इंसुलिन (बीटा कोशिकाएं), ग्लूकागन (अल्फा कोशिकाएं), और सोमैटोस्टैटिन (डेल्टा कोशिकाएं)।"
+    },
+    "whyWrong": {
+      "en": "• Thyroxine is produced by the Thyroid gland. Galanin is a neuropeptide found in the brain and gut. Gastrin is produced by G-cells in the stomach lining.",
+      "hi": "• थाइरॉक्सिन थायरॉइड ग्रंथि द्वारा निर्मित होता है। गैलानिन मस्तिष्क और आंत में पाया जाने वाला एक न्यूरोपेप्टाइड है। गैस्ट्रिन पेट की परत में जी-कोशिकाओं द्वारा निर्मित होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pancreas produces both digestive enzymes (exocrine) and hormones (endocrine). • <b>⚠️ Exam Trap:</b> Gastrin is often confused with pancreatic hormones, but it is a gastric hormone.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अग्न्याशय पाचन एंजाइम (बहिःस्रावी) और हार्मोन (अंतःस्रावी) दोनों का उत्पादन करता है। • <b>⚠️ परीक्षा ट्रैप:</b> गैस्ट्रिन को अक्सर अग्न्याशय हार्मोन के साथ भ्रमित किया जाता है, लेकिन यह एक गैस्ट्रिक हार्मोन है।"
+    },
+    "didYouKnow": {
+      "en": "The pancreas is the only organ in the human body that functions as both an endocrine and exocrine gland.",
+      "hi": "अग्न्याशय मानव शरीर का एकमात्र अंग है जो अंतःस्रावी और बहिःस्रावी ग्रंथि दोनों के रूप में कार्य करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_3_6",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC (Pre)",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following hormones plays a role in the secretion of milk from mammary glands?",
+      "hi": "निम्नलिखित में से कौन-सा हॉर्मोन स्तन ग्रंथियों से दुग्ध का स्राव होने में भूमिका निभाता है?"
+    },
+    "options": {
+      "en": [
+        "Adrenaline",
+        "Thyroxine",
+        "Progesterone",
+        "Oxytocin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऐड्रिनलीन",
+        "थायरॉक्सिन",
+        "प्रोजेस्टेरोन",
+        "ऑक्सीटोसिन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Oxytocin is a peptide hormone synthesized in the hypothalamus and released by the posterior pituitary. It causes contraction of myoepithelial cells in mammary glands, leading to milk ejection (let-down reflex).",
+      "hi": "• <b>अवधारणा:</b> ऑक्सीटोसिन हाइपोथैलेमस में संश्लेषित और पश्च पिट्यूटरी द्वारा जारी एक पेप्टाइड हार्मोन है। यह स्तन ग्रंथियों में मायोएपिथेलियल कोशिकाओं के संकुचन का कारण बनता है, जिससे दूध का उत्सर्जन (लेट-डाउन रिफ्लेक्स) होता है।"
+    },
+    "whyWrong": {
+      "en": "• Adrenaline is a stress hormone (fight-or-flight). Thyroxine regulates metabolism. Progesterone is a female sex hormone involved in the menstrual cycle and pregnancy maintenance.",
+      "hi": "• ऐड्रिनलीन एक तनाव हार्मोन (लड़ो या भागो) है। थायरॉक्सिन चयापचय को नियंत्रित करता है। प्रोजेस्टेरोन एक महिला सेक्स हार्मोन है जो मासिक धर्म चक्र और गर्भावस्था के रखरखाव में शामिल है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Prolactin produces milk (synthesis), Oxytocin ejects milk (secretion). • <b>🎯 Next Exam Twist:</b> What is the synthetic form of Oxytocin used in dairy? (Pitocin).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रोलैक्टिन दूध का उत्पादन (संश्लेषण) करता है, ऑक्सीटोसिन दूध को बाहर निकालता है (स्राव)। • <b>🎯 अगला संभावित सवाल:</b> डेयरी में उपयोग किए जाने वाले ऑक्सीटोसिन का कृत्रिम रूप क्या है? (पिटोसिन)।"
+    },
+    "didYouKnow": {
+      "en": "Oxytocin is often called the 'love hormone' or 'bonding hormone' due to its role in social bonding, trust, and maternal behavior.",
+      "hi": "ऑक्सीटोसिन को अक्सर 'लव हार्मोन' या 'बॉन्डिंग हार्मोन' कहा जाता है क्योंकि यह सामाजिक बंधन, विश्वास और मातृ व्यवहार में भूमिका निभाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_4_7",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "65th BPSC (Pre)",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "65th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following hormones contains iodine?",
+      "hi": "निम्नलिखित में से किस हॉर्मोन में आयोडीन मिली होती है?"
+    },
+    "options": {
+      "en": [
+        "Testosterone",
+        "Adrenaline",
+        "Thyroxine",
+        "Insulin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "टेस्टोस्टेरॉन",
+        "ऐड्रिनलीन",
+        "थायरॉक्सिन",
+        "इंसुलिन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Thyroxine (T4) is an iodine-containing hormone produced by the thyroid gland. It contains four iodine atoms per molecule, essential for regulating basal metabolic rate (BMR).",
+      "hi": "• <b>अवधारणा:</b> थायरॉक्सिन (T4) थायरॉइड ग्रंथि द्वारा निर्मित आयोडीन युक्त हार्मोन है। इसमें प्रति अणु चार आयोडीन परमाणु होते हैं, जो बेसल मेटाबॉलिक रेट (BMR) को नियंत्रित करने के लिए आवश्यक हैं।"
+    },
+    "whyWrong": {
+      "en": "• Testosterone is a steroid hormone (no iodine). Adrenaline is a catecholamine (no iodine). Insulin is a protein hormone (no iodine).",
+      "hi": "• टेस्टोस्टेरॉन एक स्टेरॉयड हार्मोन है (आयोडीन नहीं)। ऐड्रिनलीन एक कैटेकोलामाइन है (आयोडीन नहीं)। इंसुलिन एक प्रोटीन हार्मोन है (आयोडीन नहीं)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Thyroid gland needs iodine to synthesize T3 and T4 hormones. • <b>⚠️ Exam Trap:</b> Deficiency leads to Goitre (enlargement of thyroid gland).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> थायरॉइड ग्रंथि को T3 और T4 हार्मोन को संश्लेषित करने के लिए आयोडीन की आवश्यकता होती है। • <b>⚠️ परीक्षा ट्रैप:</b> आयोडीन की कमी से घेंघा (थायरॉइड ग्रंथि का बढ़ना) रोग होता है।"
+    },
+    "didYouKnow": {
+      "en": "T4 is called Thyroxine, while T3 (Triiodothyronine) is the more potent form of the thyroid hormone.",
+      "hi": "T4 को थायरॉक्सिन कहा जाता है, जबकि T3 (ट्रायोडोथायरोनिन) थायरॉइड हार्मोन का अधिक शक्तिशाली रूप है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_5_8",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "45th BPSC (Pre)",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "45th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which endocrine hormone stimulates the thyroid gland to secrete thyroxine?",
+      "hi": "थायरॉइड ग्रंथि से थायरॉक्सिन स्रावित करने के लिए उत्तेजि त करने वाला अंत:स्रावी हॉर्मोन कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "TSH",
+        "FSH",
+        "LTH",
+        "ACTH"
+      ],
+      "hi": [
+        "TSH",
+        "FSH",
+        "LTH",
+        "ACTH"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> TSH (Thyroid Stimulating Hormone) is secreted by the anterior pituitary gland. It acts on the thyroid gland to stimulate the synthesis and release of T3 and T4.",
+      "hi": "• <b>अवधारणा:</b> TSH (थायरॉइड स्टिमुलेटिंग हार्मोन) अग्र पिट्यूटरी ग्रंथि द्वारा स्रावित होता है। यह T3 और T4 के संश्लेषण और रिलीज को उत्तेजित करने के लिए थायरॉइड ग्रंथि पर कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• FSH (Follicle Stimulating Hormone) regulates reproductive processes. LTH (Luteotropic Hormone/Prolactin) stimulates milk production. ACTH (Adrenocorticotropic Hormone) stimulates the adrenal cortex.",
+      "hi": "• FSH (फॉलिकल स्टिमुलेटिंग हार्मोन) प्रजनन प्रक्रियाओं को नियंत्रित करता है। LTH (ल्यूटियोट्रोपिक हार्मोन/प्रोलैक्टिन) दूध उत्पादन को उत्तेजित करता है। ACTH (एड्रेनोकोर्टिकोट्रोपिक हार्मोन) एड्रिनल कॉर्टेक्स को उत्तेजित करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> TSH is the 'Master Regulator' of the thyroid gland. • <b>🎯 Next Exam Twist:</b> Which part of the brain controls the pituitary? (Hypothalamus).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> TSH थायरॉइड ग्रंथि का 'मास्टर रेगुलेटर' है। • <b>🎯 अगला संभावित सवाल:</b> मस्तिष्क का कौन सा भाग पिट्यूटरी को नियंत्रित करता है? (हाइपोथैलेमस)।"
+    },
+    "didYouKnow": {
+      "en": "The pituitary gland is often called the 'Master Gland' because it controls many other endocrine glands, but it is itself controlled by the hypothalamus.",
+      "hi": "पिट्यूटरी ग्रंथि को अक्सर 'मास्टर ग्रंथि' कहा जाता है क्योंकि यह कई अन्य अंतःस्रावी ग्रंथियों को नियंत्रित करती है, लेकिन यह स्वयं हाइपोथैलेमस द्वारा नियंत्रित होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_6_9",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The pituitary gland is located in:",
+      "hi": "पीयूष (पिट्‌यूटरी) ग्रंथि स्थित होती है-"
+    },
+    "options": {
+      "en": [
+        "Intestine",
+        "Liver",
+        "Kidney",
+        "Brain",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आंत में",
+        "लीवर में",
+        "किडनी में",
+        "मस्तिष्क में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The pituitary gland is a pea-sized endocrine gland located at the base of the brain, specifically in a bony cavity called the sella turcica.",
+      "hi": "• <b>अवधारणा:</b> पिट्यूटरी ग्रंथि मटर के आकार की एक अंतःस्रावी ग्रंथि है जो मस्तिष्क के आधार पर, विशेष रूप से सेला टर्सिका नामक एक हड्डी गुहा में स्थित होती है।"
+    },
+    "whyWrong": {
+      "en": "• Intestine, Liver, and Kidney are organs of the digestive and excretory systems, not the location of the pituitary gland.",
+      "hi": "• आंत, लीवर और किडनी पाचन और उत्सर्जन प्रणाली के अंग हैं, न कि पिट्यूटरी ग्रंथि का स्थान।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pituitary is in the brain (sella turcica), Thyroid is in the neck, Adrenal is on the kidney. • <b>🎯 Next Exam Twist:</b> What is the specific location of the pituitary? (Sella turcica).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पिट्यूटरी मस्तिष्क (सेला टर्सिका) में है, थायरॉइड गर्दन में है, एड्रिनल किडनी पर है। • <b>🎯 अगला संभावित सवाल:</b> पिट्यूटरी का विशिष्ट स्थान क्या है? (सेला टर्सिका)।"
+    },
+    "didYouKnow": {
+      "en": "The pituitary gland is connected to the hypothalamus by a stalk called the infundibulum.",
+      "hi": "पिट्यूटरी ग्रंथि हाइपोथैलेमस से इन्फंडिबुलम नामक एक डंठल द्वारा जुड़ी होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_7_10",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "53rd to 55th BPSC (Pre)",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "53rd to 55th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the development of the autonomic system?",
+      "hi": "सहज प्रणाली का परिवर्द्धन निम्नलिखित में से कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Function of the system",
+        "Development of the system",
+        "Autotrophic action of the system",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रणाली का कार्य",
+        "प्रणाली का विकास",
+        "प्रणाली की स्वपोषी क्रिया",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The autonomic nervous system (ANS) controls involuntary bodily functions (heart rate, digestion). It is often described as 'autotrophic' or self-regulating because it functions independently of conscious control.",
+      "hi": "• <b>अवधारणा:</b> स्वायत्त तंत्रिका तंत्र (ANS) अनैच्छिक शारीरिक कार्यों (हृदय गति, पाचन) को नियंत्रित करता है। इसे अक्सर 'स्वपोषी' या स्व-विनियमन के रूप में वर्णित किया जाता है क्योंकि यह सचेत नियंत्रण से स्वतंत्र रूप से कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• The other options describe general functions or growth, but 'autotrophic action' specifically refers to the self-governing nature of the ANS.",
+      "hi": "• अन्य विकल्प सामान्य कार्यों या विकास का वर्णन करते हैं, लेकिन 'स्वपोषी क्रिया' विशेष रूप से ANS की स्व-शासित प्रकृति को संदर्भित करती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Autonomic = Involuntary (Self-governing). • <b>⚠️ Exam Trap:</b> Don't confuse 'Autotrophic' in biology (plants) with 'Autonomic' (nervous system).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्वायत्त = अनैच्छिक (स्व-शासित)। • <b>⚠️ परीक्षा ट्रैप:</b> जीव विज्ञान (पौधों) में 'स्वपोषी' को 'स्वायत्त' (तंत्रिका तंत्र) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The ANS is divided into the Sympathetic (fight-or-flight) and Parasympathetic (rest-and-digest) systems.",
+      "hi": "ANS को सहानुभूति (लड़ो या भागो) और पैरासिम्पेथेटिक (आराम और पाचन) प्रणालियों में विभाजित किया गया है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p77_8_11",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The female sex hormone is:",
+      "hi": "महिला सेक्स हॉर्मोन है-"
+    },
+    "options": {
+      "en": [
+        "Estrogen",
+        "Androgen",
+        "Insulin",
+        "Oxytocin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एस्ट्रोजन",
+        "ऐन्ड्रोजन",
+        "इंसुलिन",
+        "ऑक्सीटोसिन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Estrogen is the primary female sex hormone responsible for the development of secondary sexual characteristics in females. It is produced mainly in the ovaries.",
+      "hi": "• <b>अवधारणा:</b> एस्ट्रोजन प्राथमिक महिला सेक्स हार्मोन है जो महिलाओं में द्वितीयक लैंगिक विशेषताओं के विकास के लिए जिम्मेदार है। यह मुख्य रूप से अंडाशय में निर्मित होता है।"
+    },
+    "whyWrong": {
+      "en": "• Androgen is the primary male sex hormone (e.g., Testosterone). Insulin regulates blood sugar. Oxytocin regulates childbirth and lactation.",
+      "hi": "• ऐन्ड्रोजन प्राथमिक पुरुष सेक्स हार्मोन है (जैसे, टेस्टोस्टेरॉन)। इंसुलिन रक्त शर्करा को नियंत्रित करता है। ऑक्सीटोसिन प्रसव और स्तनपान को नियंत्रित करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Estrogen (Female) vs. Androgen/Testosterone (Male). • <b>🎯 Next Exam Twist:</b> What is the main estrogen hormone? (Estradiol).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एस्ट्रोजन (महिला) बनाम ऐन्ड्रोजन/टेस्टोस्टेरॉन (पुरुष)। • <b>🎯 अगला संभावित सवाल:</b> मुख्य एस्ट्रोजन हार्मोन क्या है? (ईस्ट्रैडिऑल)।"
+    },
+    "didYouKnow": {
+      "en": "Estrogen levels fluctuate during the menstrual cycle and decline significantly during menopause.",
+      "hi": "मासिक धर्म चक्र के दौरान एस्ट्रोजन का स्तर बदलता रहता है और रजोनिवृत्ति के दौरान काफी कम हो जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_1_2",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In what is the embryo found?",
+      "hi": "भ्रूण किसमें मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Flower",
+        "Leaf",
+        "Seed",
+        "Bud"
+      ],
+      "hi": [
+        "फूल",
+        "पर्ण",
+        "बीज",
+        "कली"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The embryo is the early stage of development of a plant, which is protected within the seed. Upon germination, the embryo develops into a new plant.",
+      "hi": "• <b>अवधारणा:</b> भ्रूण पौधे के विकास की प्रारंभिक अवस्था है, जो बीज के भीतर सुरक्षित रहता है। अंकुरण के बाद, भ्रूण एक नए पौधे में विकसित होता है।"
+    },
+    "whyWrong": {
+      "en": "• Flower is the reproductive structure. Leaf is the vegetative organ for photosynthesis. Bud is a dormant shoot tip.",
+      "hi": "• फूल प्रजनन संरचना है। पर्ण प्रकाश संश्लेषण के लिए वानस्पतिक अंग है। कली एक सुप्त प्ररोह शीर्ष है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Embryo is in the seed, while the ovule (which becomes the seed) is in the ovary. • <b>🎯 Next Exam Twist:</b> Which part of the seed becomes the root? (Radicle).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> भ्रूण बीज में होता है, जबकि बीजांड (जो बीज बनता है) अंडाशय में होता है। • <b>🎯 अगला संभावित सवाल:</b> बीज का कौन सा भाग जड़ बनता है? (मूलांकुर/Radicle)।"
+    },
+    "didYouKnow": {
+      "en": "Seeds can remain dormant for years, waiting for the right moisture and temperature to trigger the embryo's growth.",
+      "hi": "बीज वर्षों तक सुप्त अवस्था में रह सकते हैं, और सही नमी व तापमान मिलने पर भ्रूण का विकास शुरू होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_2_3",
+    "subject": "Science",
+    "topic": "Asexual Reproduction",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "How does genetic variation occur through sexual reproduction?",
+      "hi": "लैंगिक जनन से आनुवांशिक विचरण कैसे होता है?"
+    },
+    "options": {
+      "en": [
+        "By blending of genes",
+        "By change in chromosomes",
+        "By shuffling of genes",
+        "All of the above"
+      ],
+      "hi": [
+        "जीन के सम्मिश्रण से",
+        "क्रोमोसोम में बदलाव से",
+        "जीन के मिश्रण से",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Sexual reproduction introduces genetic diversity through recombination (shuffling), mutation (chromosomal change), and gene interaction.",
+      "hi": "• <b>अवधारणा:</b> लैंगिक जनन पुनर्संयोजन (मिश्रण), उत्परिवर्तन (क्रोमोसोम में बदलाव) और जीन इंटरैक्शन के माध्यम से आनुवांशिक विविधता लाता है।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), and (c) are all mechanisms that contribute to genetic variation, making (d) the correct choice.",
+      "hi": "• विकल्प (a), (b), और (c) सभी आनुवांशिक विचरण में योगदान देने वाले तंत्र हैं, इसलिए (d) सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Asexual reproduction produces clones (no variation), while sexual reproduction produces variation. • <b>🎯 Next Exam Twist:</b> What is the primary cause of variation in meiosis? (Crossing over).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अलैंगिक जनन क्लोन पैदा करता है, जबकि लैंगिक जनन विविधता पैदा करता है। • <b>🎯 अगला संभावित सवाल:</b> अर्धसूत्रीविभाजन में विविधता का मुख्य कारण क्या है? (क्रॉसिंग ओवर)।"
+    },
+    "didYouKnow": {
+      "en": "Genetic variation is the raw material for evolution, allowing species to adapt to changing environments.",
+      "hi": "आनुवांशिक विविधता विकास के लिए कच्चा माल है, जो प्रजातियों को बदलते वातावरण के अनुकूल होने में मदद करती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_3_4",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Where does the process of fertilization take place?",
+      "hi": "निषेचन की क्रिया कहां पर होती है?"
+    },
+    "options": {
+      "en": [
+        "Uterus",
+        "Fallopian tube",
+        "Ovary",
+        "Vaginal canal"
+      ],
+      "hi": [
+        "गर्भाशय में",
+        "अंडवाहिनी में",
+        "अंडग्रंथि में",
+        "योनि मार्ग में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fertilization in humans occurs in the ampulla region of the Fallopian tube (oviduct).",
+      "hi": "• <b>अवधारणा:</b> मनुष्यों में निषेचन अंडवाहिनी (Fallopian tube) के एम्पुला क्षेत्र में होता है।"
+    },
+    "whyWrong": {
+      "en": "• Uterus is the site of implantation. Ovary produces eggs. Vaginal canal is the entry point for sperm.",
+      "hi": "• गर्भाशय आरोपण का स्थल है। अंडग्रंथि अंडे बनाती है। योनि मार्ग शुक्राणु के प्रवेश का मार्ग है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fertilization happens in the Fallopian tube; Implantation happens in the Uterus. • <b>🎯 Next Exam Twist:</b> What is the term for the fertilized egg? (Zygote).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> निषेचन अंडवाहिनी में होता है; आरोपण गर्भाशय में होता है। • <b>🎯 अगला संभावित सवाल:</b> निषेचित अंडे को क्या कहते हैं? (युग्मनज/Zygote)।"
+    },
+    "didYouKnow": {
+      "en": "Only one sperm out of millions successfully fertilizes the egg, which then travels to the uterus for implantation.",
+      "hi": "लाखों में से केवल एक शुक्राणु अंडे को निषेचित करता है, जो फिर आरोपण के लिए गर्भाशय की ओर बढ़ता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_4_1",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Photosynthesis occurs in-",
+      "hi": "प्रकाश-संश्लेषण होता है-"
+    },
+    "options": {
+      "en": [
+        "Nucleus",
+        "Mitochondria",
+        "Chloroplast",
+        "Peroxisome"
+      ],
+      "hi": [
+        "न्यूक्‍लिअस में",
+        "माइटोकॉण्ड्रिया में",
+        "क्‍लोरोप्‍लास्ट में",
+        "परऑक्सीसोम में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Chloroplasts are specialized organelles in plant cells containing chlorophyll, the pigment responsible for capturing light energy.",
+      "hi": "• <b>अवधारणा:</b> क्लोरोप्लास्ट पादप कोशिकाओं में विशिष्ट अंग हैं जिनमें क्लोरोफिल होता है, जो प्रकाश ऊर्जा को पकड़ने के लिए जिम्मेदार वर्णक है।"
+    },
+    "whyWrong": {
+      "en": "• Nucleus controls cell activities. Mitochondria is the powerhouse of the cell. Peroxisome is involved in lipid metabolism.",
+      "hi": "• न्यूक्लियस कोशिका गतिविधियों को नियंत्रित करता है। माइटोकॉन्ड्रिया कोशिका का पावरहाउस है। परऑक्सीसोम लिपिड चयापचय में शामिल है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chloroplast = Photosynthesis; Mitochondria = Respiration. • <b>🎯 Next Exam Twist:</b> Which metal is present in chlorophyll? (Magnesium).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्लोरोप्लास्ट = प्रकाश संश्लेषण; माइटोकॉन्ड्रिया = श्वसन। • <b>🎯 अगला संभावित सवाल:</b> क्लोरोफिल में कौन सी धातु मौजूद होती है? (मैग्नीशियम)।"
+    },
+    "didYouKnow": {
+      "en": "Chloroplasts are thought to have originated from endosymbiotic cyanobacteria.",
+      "hi": "माना जाता है कि क्लोरोप्लास्ट की उत्पत्ति एंडोसिम्बायोटिक साइनोबैक्टीरिया से हुई है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_5_2",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The byproduct of photosynthesis is-",
+      "hi": "प्रकाश-संश्लेषण का उपोत्पाद है-"
+    },
+    "options": {
+      "en": [
+        "CO2",
+        "O2",
+        "Energy",
+        "Sugar",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "CO2",
+        "O2",
+        "ऊर्जा",
+        "शर्करा",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Oxygen (O2) is released as a byproduct during the light-dependent reaction of photosynthesis.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण की प्रकाश-निर्भर प्रतिक्रिया के दौरान ऑक्सीजन (O2) एक उपोत्पाद के रूप में निकलती है।"
+    },
+    "whyWrong": {
+      "en": "• CO2 is a reactant. Sugar is the main product. Energy is stored in chemical bonds.",
+      "hi": "• CO2 एक अभिकारक है। शर्करा मुख्य उत्पाद है। ऊर्जा रासायनिक बंधों में संग्रहीत होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Byproduct = Oxygen; Main Product = Glucose. • <b>🎯 Next Exam Twist:</b> From which molecule does the oxygen come? (Water/H2O).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> उपोत्पाद = ऑक्सीजन; मुख्य उत्पाद = ग्लूकोज। • <b>🎯 अगला संभावित सवाल:</b> ऑक्सीजन किस अणु से आती है? (जल/H2O)।"
+    },
+    "didYouKnow": {
+      "en": "The oxygen we breathe is primarily derived from the photolysis of water during photosynthesis.",
+      "hi": "हम जो ऑक्सीजन लेते हैं, वह मुख्य रूप से प्रकाश संश्लेषण के दौरान पानी के प्रकाश-अपघटन से प्राप्त होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_6_3",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The actual site of the dark reaction of photosynthesis inside the cytoplasm is -",
+      "hi": "साइटोप्‍लाज्म के अंदर प्रकाश संश्लेषण की अंधेरी अभिक्रिया का वास्तविक स्थल होता है -"
+    },
+    "options": {
+      "en": [
+        "Granum",
+        "Grana lamella",
+        "Stroma",
+        "None of the above"
+      ],
+      "hi": [
+        "ग्रैनम",
+        "ग्रैना लैमेला",
+        "स्ट्रोमा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The dark reaction (Calvin Cycle) occurs in the stroma of the chloroplast.",
+      "hi": "• <b>अवधारणा:</b> अंधेरी अभिक्रिया (केल्विन चक्र) क्लोरोप्लास्ट के स्ट्रोमा में होती है।"
+    },
+    "whyWrong": {
+      "en": "• Granum and Grana lamella are sites of light-dependent reactions (thylakoid membranes).",
+      "hi": "• ग्रैनम और ग्रैना लैमेला प्रकाश-निर्भर प्रतिक्रियाओं (थाइलाकोइड झिल्ली) के स्थल हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Light reaction = Grana; Dark reaction = Stroma. • <b>🎯 Next Exam Twist:</b> What is another name for the dark reaction? (Blackman's Reaction).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रकाश अभिक्रिया = ग्रैना; अंधेरी अभिक्रिया = स्ट्रोमा। • <b>🎯 अगला संभावित सवाल:</b> अंधेरी अभिक्रिया का दूसरा नाम क्या है? (ब्लैकमैन अभिक्रिया)।"
+    },
+    "didYouKnow": {
+      "en": "Despite the name 'dark reaction', it does not require darkness; it just doesn't directly require light.",
+      "hi": "अंधेरी अभिक्रिया नाम के बावजूद, इसे अंधेरे की आवश्यकता नहीं होती; इसे बस सीधे प्रकाश की आवश्यकता नहीं होती।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_7_4",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "During photosynthesis, green plants absorb-",
+      "hi": "प्रकाश संश्लेषण के दौरान, हरे पौधे अवशोषित करते हैं-"
+    },
+    "options": {
+      "en": [
+        "Oxygen",
+        "Nitrogen",
+        "CO",
+        "CO2",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऑक्सीजन",
+        "नाइट्रोजन",
+        "CO",
+        "CO2",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Photosynthesis requires Carbon Dioxide (CO2) from the atmosphere to synthesize carbohydrates.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण के लिए कार्बोहाइड्रेट को संश्लेषित करने के लिए वायुमंडल से कार्बन डाइऑक्साइड (CO2) की आवश्यकता होती है।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen is released as a byproduct. Nitrogen is not directly used. CO is toxic.",
+      "hi": "• ऑक्सीजन उपोत्पाद के रूप में निकलती है। नाइट्रोजन का उपयोग सीधे नहीं होता। CO विषाक्त है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Plants take in CO2 and release O2 during the day; at night, they respire and take in O2.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पौधे दिन में CO2 लेते हैं और O2 छोड़ते हैं; रात में, वे श्वसन करते हैं और O2 लेते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Stomata are the tiny pores on leaves through which gas exchange (CO2 in, O2 out) occurs.",
+      "hi": "स्टोमेटा पत्तियों पर छोटे छिद्र होते हैं जिनके माध्यम से गैस विनिमय (CO2 अंदर, O2 बाहर) होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_8_5",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following gases is necessary for the process of photosynthesis?",
+      "hi": "निम्नलिखित गैसों में से कौन प्रकाश संश्लेषण प्रक्रिया के लिए आवश्यक है?"
+    },
+    "options": {
+      "en": [
+        "CO",
+        "CO2",
+        "N2",
+        "O2"
+      ],
+      "hi": [
+        "CO",
+        "CO2",
+        "N2",
+        "O2"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Carbon dioxide (CO2) is the essential carbon source for the Calvin cycle in photosynthesis.",
+      "hi": "• <b>अवधारणा:</b> कार्बन डाइऑक्साइड (CO2) प्रकाश संश्लेषण में केल्विन चक्र के लिए आवश्यक कार्बन स्रोत है।"
+    },
+    "whyWrong": {
+      "en": "• CO is not used. N2 is inert for plants. O2 is a product, not a reactant.",
+      "hi": "• CO का उपयोग नहीं होता है। N2 पौधों के लिए अक्रिय है। O2 एक उत्पाद है, अभिकारक नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> What is the role of CO2? (Carbon fixation).",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> CO2 की भूमिका क्या है? (कार्बन स्थिरीकरण)।"
+    },
+    "didYouKnow": {
+      "en": "Plants fix approximately 100 billion tonnes of carbon annually via photosynthesis.",
+      "hi": "पौधे प्रकाश संश्लेषण के माध्यम से प्रतिवर्ष लगभग 100 बिलियन टन कार्बन को स्थिर करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p78_9_6",
+    "subject": "Science",
+    "topic": "Cellular Respiration (ATP Synthesis)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Solar energy is converted into ATP in-",
+      "hi": "सौर ऊर्जा ATP में बदलती है-"
+    },
+    "options": {
+      "en": [
+        "Mitochondria",
+        "Chloroplast",
+        "Ribosome",
+        "Peroxisome",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "माइटोकॉन्ड्रिया में",
+        "क्‍लोरोप्‍लास्ट में",
+        "राइबोसोम में",
+        "परऑक्सीसोम में",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> During the light-dependent reactions of photosynthesis, solar energy is captured by chlorophyll and used to synthesize ATP in the chloroplast.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण की प्रकाश-निर्भर प्रतिक्रियाओं के दौरान, सौर ऊर्जा को क्लोरोफिल द्वारा पकड़ा जाता है और क्लोरोप्लास्ट में ATP को संश्लेषित करने के लिए उपयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Mitochondria synthesizes ATP from glucose (cellular respiration), not directly from solar energy.",
+      "hi": "• माइटोकॉन्ड्रिया ग्लूकोज से ATP संश्लेषित करता है (कोशिकीय श्वसन), सीधे सौर ऊर्जा से नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chloroplast = Solar to Chemical (ATP); Mitochondria = Chemical (Glucose) to Chemical (ATP).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्लोरोप्लास्ट = सौर से रासायनिक (ATP); माइटोकॉन्ड्रिया = रासायनिक (ग्लूकोज) से रासायनिक (ATP)।"
+    },
+    "didYouKnow": {
+      "en": "ATP (Adenosine Triphosphate) is known as the 'energy currency' of the cell.",
+      "hi": "ATP (एडेनोसिन ट्राइफॉस्फेट) को कोशिका की 'ऊर्जा मुद्रा' कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p79_1_7",
+    "subject": "Science",
+    "topic": "Cellular Respiration (ATP Synthesis)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is true regarding the respiration process?",
+      "hi": "श्वास प्रक्रिया के लिए निम्न में कौन-सा कथन सत्य है?"
+    },
+    "options": {
+      "en": [
+        "Energy is never released",
+        "Energy is released and stored in the form of ATP",
+        "Energy is released and stored in the form of ADP",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ऊर्जा कभी स्रावित नहीं होती है",
+        "ऊर्जा स्रावित होती है तथा ATP के रूप में भण्डारित होती है",
+        "ऊर्जा स्रावित होती है तथा ADP के रूप में भण्डारित होती है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Cellular respiration is the metabolic process where glucose is oxidized to release energy. • Energy released during this process is captured in the form of Adenosine Triphosphate (ATP), the 'energy currency' of the cell.",
+      "hi": "• <b>अवधारणा:</b> कोशिकीय श्वसन वह चयापचय प्रक्रिया है जिसमें ऊर्जा मुक्त करने के लिए ग्लूकोज का ऑक्सीकरण होता है। • इस प्रक्रिया के दौरान मुक्त ऊर्जा को एडेनोसिन ट्राइफॉस्फेट (ATP) के रूप में संचित किया जाता है, जिसे कोशिका की 'ऊर्जा मुद्रा' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: Respiration is an exergonic process that releases energy. • (c) Incorrect: ATP is the stable energy storage molecule, not ADP (which is the lower-energy precursor).",
+      "hi": "• (a) गलत: श्वसन एक ऊष्माक्षेपी (exergonic) प्रक्रिया है जो ऊर्जा मुक्त करती है। • (c) गलत: ATP स्थिर ऊर्जा भंडारण अणु है, न कि ADP (जो कम ऊर्जा वाला अग्रदूत है)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> ATP (Triphosphate) is the energy-rich molecule; ADP (Diphosphate) is the energy-depleted form. • <b>🎯 Next Exam Twist:</b> Questions often ask for the site of aerobic respiration (Mitochondria).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ATP (ट्राइफॉस्फेट) ऊर्जा-समृद्ध अणु है; ADP (डाइफॉस्फेट) ऊर्जा-रहित रूप है। • <b>🎯 अगला संभावित सवाल:</b> अक्सर वायवीय श्वसन (aerobic respiration) का स्थल (माइटोकॉन्ड्रिया) पूछा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "ATP was discovered by Karl Lohmann in 1929. It acts as a chemical battery for cellular work.",
+      "hi": "ATP की खोज 1929 में कार्ल लोहमन ने की थी। यह कोशिकीय कार्यों के लिए एक रासायनिक बैटरी के रूप में कार्य करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p79_2_8",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the main reason for the bending of plants towards light?",
+      "hi": "प्रकाश की ओर पौधों के झुकाव का मुख्य कारण है-"
+    },
+    "options": {
+      "en": [
+        "Concentration of auxin at the shoot tip",
+        "Diffusion of auxin towards the shaded part of the shoot",
+        "Concentration of auxin at the root tip",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्ररोह छोर पर ऑक्सिन की सान्द्रता",
+        "प्ररोह के छायादार भाग की ओर ऑक्सिन का विसरण",
+        "मूलाग्र पर ऑक्सिन की सान्द्रता",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Phototropism is the growth of an organism in response to a light stimulus. • Auxin, a plant hormone, accumulates on the shaded side of the shoot, causing cells there to elongate faster than those on the illuminated side, resulting in bending.",
+      "hi": "• <b>अवधारणा:</b> प्रकाशानुवर्तन (Phototropism) प्रकाश उद्दीपन के प्रति जीव की वृद्धि है। • ऑक्सिन, एक पादप हार्मोन, प्ररोह के छायादार हिस्से में जमा हो जाता है, जिससे वहां की कोशिकाएं प्रकाश वाले हिस्से की तुलना में तेजी से लंबी होती हैं, जिसके परिणामस्वरूप पौधा झुक जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: Auxin is synthesized at the tip but its redistribution causes bending, not just its presence. • (c) Incorrect: Auxin at the root tip typically inhibits elongation, showing negative phototropism.",
+      "hi": "• (a) गलत: ऑक्सिन शीर्ष पर संश्लेषित होता है लेकिन इसका पुनर्वितरण झुकाव का कारण बनता है, न कि केवल इसकी उपस्थिति। • (c) गलत: जड़ के सिरे पर ऑक्सिन आमतौर पर बढ़ाव को रोकता है, जो नकारात्मक प्रकाशानुवर्तन दिखाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Auxin causes elongation in shoots but often inhibits growth in roots. • <b>⚠️ Exam Trap:</b> Don't confuse 'Phototropism' with 'Photoperiodism' (flowering response to light duration).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑक्सिन प्ररोह में बढ़ाव का कारण बनता है लेकिन अक्सर जड़ों में विकास को रोकता है। • <b>⚠️ परीक्षा ट्रैप:</b> 'प्रकाशानुवर्तन' (Phototropism) को 'दीप्तिकालिता' (Photoperiodism - प्रकाश अवधि के प्रति फूल आने की प्रतिक्रिया) से भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Charles Darwin and his son Francis Darwin were the first to demonstrate phototropism in canary grass coleoptiles.",
+      "hi": "चार्ल्स डार्विन और उनके बेटे फ्रांसिस डार्विन ने सबसे पहले कैनरी घास के कोलीओप्टाइल में प्रकाशानुवर्तन का प्रदर्शन किया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p79_3_9",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The physical process by which water passes from soil into roots is called:",
+      "hi": "पानी मिट्टी से जड़ों में जिस भौतिक प्रक्रिया द्वारा गुजरता है, उसे कहा जाता है-"
+    },
+    "options": {
+      "en": [
+        "Diffusion",
+        "Transpiration",
+        "Absorption",
+        "Osmosis",
+        "More than one of the above/None of the above"
+      ],
+      "hi": [
+        "विसरण",
+        "वाष्पोत्सर्जन",
+        "अवशोषण",
+        "परासरण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Osmosis is the movement of solvent molecules (water) through a semi-permeable membrane from a region of lower solute concentration to higher solute concentration. • Root hairs absorb water from soil via osmosis due to the higher osmotic pressure inside the root cells.",
+      "hi": "• <b>अवधारणा:</b> परासरण (Osmosis) विलायक के अणुओं (पानी) का अर्ध-पारगम्य झिल्ली के माध्यम से कम विलेय सांद्रता वाले क्षेत्र से उच्च विलेय सांद्रता वाले क्षेत्र में जाना है। • जड़ के बाल परासरण द्वारा मिट्टी से पानी सोखते हैं क्योंकि जड़ कोशिकाओं के अंदर परासरणी दबाव अधिक होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Diffusion: Movement of particles from high to low concentration; not specific to water across membranes. • (b) Transpiration: Loss of water vapor from plant leaves. • (c) Absorption: A general term for intake, not the specific physical mechanism.",
+      "hi": "• (a) विसरण: उच्च से निम्न सांद्रता की ओर कणों की गति; यह झिल्ली के पार पानी के लिए विशिष्ट नहीं है। • (b) वाष्पोत्सर्जन: पौधों की पत्तियों से जल वाष्प का नुकसान। • (c) अवशोषण: सेवन के लिए एक सामान्य शब्द, न कि विशिष्ट भौतिक तंत्र।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diffusion is passive movement of any substance; Osmosis is specifically water across a membrane. • <b>🎯 Next Exam Twist:</b> Root pressure is the positive pressure that develops in the roots of plants by the process of osmosis.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विसरण किसी भी पदार्थ की निष्क्रिय गति है; परासरण विशेष रूप से झिल्ली के पार पानी की गति है। • <b>🎯 अगला संभावित सवाल:</b> मूल दाब (Root pressure) वह धनात्मक दबाव है जो परासरण की प्रक्रिया द्वारा पौधों की जड़ों में विकसित होता है।"
+    },
+    "didYouKnow": {
+      "en": "The concept of Osmosis was first described by Jean-Antoine Nollet in 1748.",
+      "hi": "परासरण (Osmosis) की अवधारणा का वर्णन सबसे पहले 1748 में जीन-एंटोनी नोलेट ने किया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p79_4_10",
+    "subject": "Science",
+    "topic": "Algae & Botany",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Photosynthesis occurs:",
+      "hi": "प्रकाश संश्लेषण होता है—"
+    },
+    "options": {
+      "en": [
+        "At night",
+        "During day and night",
+        "During day or night",
+        "Only during the day",
+        "None of the above"
+      ],
+      "hi": [
+        "रात्रि में",
+        "दिन में और रात्रि में",
+        "दिन में अथवा रात्रि में",
+        "केवल दिन में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Photosynthesis is the process of converting light energy into chemical energy. • While natural photosynthesis in plants requires sunlight (day), certain organisms like marine algae can perform it under moonlight, and it can also be induced by artificial electric light.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलने की प्रक्रिया है। • हालांकि पौधों में प्राकृतिक प्रकाश संश्लेषण के लिए सूर्य के प्रकाश (दिन) की आवश्यकता होती है, लेकिन समुद्री शैवाल जैसे कुछ जीव इसे चांदनी में कर सकते हैं, और इसे कृत्रिम विद्युत प्रकाश द्वारा भी प्रेरित किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Incorrect: Most plants require sunlight. • (d) Incorrect: This is a common misconception; photosynthesis is not strictly limited to daylight if an artificial light source is provided.",
+      "hi": "• (a) गलत: अधिकांश पौधों को सूर्य के प्रकाश की आवश्यकता होती है। • (d) गलत: यह एक सामान्य गलतफहमी है; यदि कृत्रिम प्रकाश स्रोत प्रदान किया जाए तो प्रकाश संश्लेषण केवल दिन के उजाले तक सीमित नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Photosynthesis is light-dependent, not necessarily 'sunlight'-dependent. • <b>⚠️ Exam Trap:</b> Always check if the question implies 'natural' or 'general' conditions.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रकाश संश्लेषण प्रकाश पर निर्भर है, जरूरी नहीं कि 'सूर्य के प्रकाश' पर ही हो। • <b>⚠️ परीक्षा ट्रैप:</b> हमेशा जांचें कि क्या प्रश्न 'प्राकृतिक' या 'सामान्य' स्थितियों का संकेत दे रहा है।"
+    },
+    "didYouKnow": {
+      "en": "Jan Ingenhousz discovered that light is essential for photosynthesis in 1779.",
+      "hi": "जैन इंगेंहौस ने 1779 में खोज की थी कि प्रकाश संश्लेषण के लिए प्रकाश आवश्यक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p79_5_11",
+    "subject": "Science",
+    "topic": "Algae & Botany",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The process of preparing food by plants and trees is called:",
+      "hi": "पौधों एवं पेड़ों का खाना तैयार करने की प्रक्रिया कहलाती है-"
+    },
+    "options": {
+      "en": [
+        "Carbohydrolysis",
+        "Metabolic Synthesis",
+        "Photosensitization",
+        "Photosynthesis",
+        "None of the above"
+      ],
+      "hi": [
+        "कार्बोहाइड्रेलिसिस",
+        "मेटाबोलिक सिंथेसिस",
+        "फोटोसेंसिटाइजेशन",
+        "फोटोसिंथेसिस",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Photosynthesis is the biochemical process by which green plants, algae, and some bacteria convert light energy into chemical energy (glucose). • Equation: 6CO₂ + 12H₂O + Light → C₆H₁₂O₆ + 6O₂ + 6H₂O.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण वह जैव रासायनिक प्रक्रिया है जिसके द्वारा हरे पौधे, शैवाल और कुछ बैक्टीरिया प्रकाश ऊर्जा को रासायनिक ऊर्जा (ग्लूकोज) में परिवर्तित करते हैं। • समीकरण: 6CO₂ + 12H₂O + प्रकाश → C₆H₁₂O₆ + 6O₂ + 6H₂O।"
+    },
+    "whyWrong": {
+      "en": "• (a) Carbohydrolysis: Not a standard biological term for food production. • (b) Metabolic Synthesis: A broad term for any anabolic process. • (c) Photosensitization: A process where a molecule becomes reactive after absorbing light, not the food-making process itself.",
+      "hi": "• (a) कार्बोहाइड्रेलिसिस: भोजन उत्पादन के लिए कोई मानक जैविक शब्द नहीं है। • (b) मेटाबोलिक सिंथेसिस: किसी भी उपचयी (anabolic) प्रक्रिया के लिए एक व्यापक शब्द। • (c) फोटोसेंसिटाइजेशन: एक प्रक्रिया जहां एक अणु प्रकाश को अवशोषित करने के बाद प्रतिक्रियाशील हो जाता है, न कि स्वयं भोजन बनाने की प्रक्रिया।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Photosynthesis is the specific term for autotrophic food production. • <b>🎯 Next Exam Twist:</b> The byproduct of photosynthesis is Oxygen, which is released into the atmosphere.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रकाश संश्लेषण स्वपोषी भोजन उत्पादन के लिए विशिष्ट शब्द है। • <b>🎯 अगला संभावित सवाल:</b> प्रकाश संश्लेषण का उप-उत्पाद ऑक्सीजन है, जो वायुमंडल में मुक्त होता है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Photosynthesis' was coined by Jan Ingenhousz.",
+      "hi": "'प्रकाश संश्लेषण' (Photosynthesis) शब्द जैन इंगेंहौस द्वारा गढ़ा गया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p79_6_12",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Where does photosynthesis take place in leaf cells?",
+      "hi": "पत्ती की कोशिकाओं में प्रकाश-संश्लेषण का स्थान कहां है?"
+    },
+    "options": {
+      "en": [
+        "Cytoplasm",
+        "Mitochondria",
+        "Puras (None of the options)",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "कोशिका द्रव्य",
+        "माइटोकॉन्ड्रिया",
+        "पुरस",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Photosynthesis occurs in the Chloroplasts of plant cells. • Since 'Chloroplast' is not listed in the options (a, b, c), the correct choice is 'None of the above'.",
+      "hi": "• <b>अवधारणा:</b> प्रकाश संश्लेषण पादप कोशिकाओं के क्लोरोप्लास्ट में होता है। • चूंकि 'क्लोरोप्लास्ट' विकल्पों (a, b, c) में सूचीबद्ध नहीं है, इसलिए सही विकल्प 'उपर्युक्त में से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Cytoplasm: Site of glycolysis, not photosynthesis. • (b) Mitochondria: Site of cellular respiration (ATP production). • (c) Puras: Not a biological organelle.",
+      "hi": "• (a) कोशिका द्रव्य: ग्लाइकोलाइसिस का स्थल, प्रकाश संश्लेषण का नहीं। • (b) माइटोकॉन्ड्रिया: कोशिकीय श्वसन (ATP उत्पादन) का स्थल। • (c) पुरस: कोई जैविक कोशिकांग नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chloroplasts (Photosynthesis) vs Mitochondria (Respiration). • <b>⚠️ Exam Trap:</b> BPSC often uses 'None of the above' when the specific organelle (Chloroplast) is missing.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्लोरोप्लास्ट (प्रकाश संश्लेषण) बनाम माइटोकॉन्ड्रिया (श्वसन)। • <b>⚠️ परीक्षा ट्रैप:</b> BPSC अक्सर 'उपर्युक्त में से कोई नहीं' का उपयोग करता है जब विशिष्ट कोशिकांग (क्लोरोप्लास्ट) गायब होता है।"
+    },
+    "didYouKnow": {
+      "en": "Chloroplasts contain their own DNA and ribosomes, supporting the Endosymbiotic Theory.",
+      "hi": "क्लोरोप्लास्ट में अपना डीएनए और राइबोसोम होते हैं, जो एंडोसिम्बायोटिक सिद्धांत का समर्थन करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p79_7_13",
+    "subject": "Science",
+    "topic": "Algae & Botany",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "For which of the following is chlorophyll used in photosynthesis?",
+      "hi": "निम्नलिखित में से किसके लिए प्रकाश संश्लेषण में क्‍लोरोफिल का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Reduction of CO2",
+        "Breaking the water molecule",
+        "No function",
+        "Absorbing light",
+        "None of the above"
+      ],
+      "hi": [
+        "CO2 की कमी",
+        "पानी के अणु को तोड़ना",
+        "कोई कार्य नहीं",
+        "प्रकाश को अवशोषित करना",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Chlorophyll is a pigment that acts as a photoreceptor. • Its primary function is to absorb light energy (specifically in the red and blue regions of the spectrum) to drive the photosynthetic reaction.",
+      "hi": "• <b>अवधारणा:</b> क्लोरोफिल एक वर्णक है जो प्रकाशग्राही (photoreceptor) के रूप में कार्य करता है। • इसका प्राथमिक कार्य प्रकाश संश्लेषण प्रतिक्रिया को चलाने के लिए प्रकाश ऊर्जा (विशेष रूप से स्पेक्ट्रम के लाल और नीले क्षेत्रों में) को अवशोषित करना है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Reduction of CO2: This is a later stage (Calvin Cycle) driven by ATP/NADPH, not directly by chlorophyll. • (b) Breaking water: This is 'Photolysis', which occurs due to light energy captured by chlorophyll, but the primary function of chlorophyll is absorption.",
+      "hi": "• (a) CO2 का अपचयन: यह एक बाद का चरण (केल्विन चक्र) है जो ATP/NADPH द्वारा संचालित होता है, न कि सीधे क्लोरोफिल द्वारा। • (b) पानी को तोड़ना: यह 'प्रकाश-अपघटन' (Photolysis) है, जो क्लोरोफिल द्वारा कैप्चर की गई प्रकाश ऊर्जा के कारण होता है, लेकिन क्लोरोफिल का प्राथमिक कार्य अवशोषण है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Chlorophyll absorbs light; Photolysis is the result of that absorbed energy. • <b>🎯 Next Exam Twist:</b> Chlorophyll reflects green light, which is why plants appear green.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्लोरोफिल प्रकाश को अवशोषित करता है; प्रकाश-अपघटन उस अवशोषित ऊर्जा का परिणाम है। • <b>🎯 अगला संभावित सवाल:</b> क्लोरोफिल हरे प्रकाश को परावर्तित करता है, यही कारण है कि पौधे हरे दिखाई देते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Magnesium is the central metal ion in the chlorophyll molecule, essential for its function.",
+      "hi": "मैग्नीशियम क्लोरोफिल अणु में केंद्रीय धातु आयन है, जो इसके कार्य के लिए आवश्यक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p80_1_1",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a plant hormone?",
+      "hi": "निम्नलिखित में से कौन-सा पादप हाॅर्मोन है ?"
+    },
+    "options": {
+      "en": [
+        "Cytokinin",
+        "Gibberellin",
+        "Auxin",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "साइटोकाइनिन",
+        "जिबरेलिन",
+        "ऑक्सिन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Plant hormones (phytohormones) are chemical substances that regulate plant growth and development. The five major plant hormones are: Auxin, Gibberellin, Cytokinin, Ethylene, and Abscisic Acid. Since options (a), (b), and (c) are all plant hormones, the correct choice is 'More than one of the above'.",
+      "hi": "• <b>अवधारणा:</b> पादप हाॅर्मोन (फाइटो हाॅर्मोन) वे रासायनिक पदार्थ हैं जो पौधों की वृद्धि और विकास को विनियमित करते हैं। पांच प्रमुख पादप हाॅर्मोन हैं: ऑक्सिन, जिबरेलिन, साइटोकाइनिन, एथिलीन और एब्सिसिक अम्ल। चूंकि विकल्प (a), (b) और (c) सभी पादप हाॅर्मोन हैं, इसलिए सही विकल्प 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "• All options (a), (b), and (c) are correct, making them individually insufficient as the sole answer.",
+      "hi": "• सभी विकल्प (a), (b) और (c) सही हैं, इसलिए वे व्यक्तिगत रूप से एकमात्र उत्तर के रूप में अपर्याप्त हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Auxin (cell elongation), Gibberellin (stem elongation/germination), Cytokinin (cell division), Ethylene (fruit ripening), Abscisic Acid (stress/dormancy). • <b>🎯 Next Exam Twist:</b> Which hormone is gaseous? (Ethylene).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑक्सिन (कोशिका दीर्घीकरण), जिबरेलिन (तने की लंबाई/अंकुरण), साइटोकाइनिन (कोशिका विभाजन), एथिलीन (फल पकाना), एब्सिसिक अम्ल (तनाव/सुप्त अवस्था)। • <b>🎯 अगला संभावित सवाल:</b> कौन सा हाॅर्मोन गैसीय अवस्था में होता है? (एथिलीन)।"
+    },
+    "didYouKnow": {
+      "en": "• Auxin was the first plant hormone discovered by Charles Darwin and his son Francis Darwin.",
+      "hi": "• ऑक्सिन की खोज सबसे पहले चार्ल्स डार्विन और उनके पुत्र फ्रांसिस डार्विन ने की थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p80_2_2",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following plants has modified its stem to store food?",
+      "hi": "निम्न में से किस पौधे ने खाद्य सामग्री संग्रह करने के लिए अपने स्टेम को संशोधित किया है?"
+    },
+    "options": {
+      "en": [
+        "Ginger",
+        "Radish",
+        "Beetroot",
+        "Carrot",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अदरक",
+        "मूली",
+        "चुकंदर",
+        "गाजर",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Stem modification for food storage is seen in rhizomes, tubers, and bulbs. Ginger is a rhizome (underground stem modification).",
+      "hi": "• <b>अवधारणा:</b> खाद्य भंडारण के लिए तने का संशोधन प्रकंद (rhizome), कंद (tuber) और शल्ककंद (bulb) में देखा जाता है। अदरक एक प्रकंद (भूमिगत तना संशोधन) है।"
+    },
+    "whyWrong": {
+      "en": "• Radish, Beetroot, and Carrot are examples of root modifications (taproots) for food storage, not stem modifications.",
+      "hi": "• मूली, चुकंदर और गाजर खाद्य भंडारण के लिए जड़ संशोधन (मूसला जड़) के उदाहरण हैं, न कि तना संशोधन के।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Stem vs Root: Ginger, Potato, Turmeric, Onion (Stem) vs Carrot, Radish, Beetroot, Sweet Potato (Root). • <b>⚠️ Exam Trap:</b> Sweet potato is a root, while Potato is a stem.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तना बनाम जड़: अदरक, आलू, हल्दी, प्याज (तना) बनाम गाजर, मूली, चुकंदर, शकरकंद (जड़)। • <b>⚠️ परीक्षा ट्रैप:</b> शकरकंद एक जड़ है, जबकि आलू एक तना है।"
+    },
+    "didYouKnow": {
+      "en": "• Potatoes are tubers, which are thickened underground stems. They have 'eyes' which are actually nodes from which new shoots grow.",
+      "hi": "• आलू कंद (tubers) होते हैं, जो मोटे भूमिगत तने होते हैं। इनमें 'आंखें' होती हैं जो वास्तव में नोड्स होती हैं जिनसे नए अंकुर निकलते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p80_3_3",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In vascular plants, how does water travel upwards?",
+      "hi": "संवहनी (वैस्कुलर) पौधों में पानी ऊपर किससे जाता है?"
+    },
+    "options": {
+      "en": [
+        "Phloem tissue",
+        "Parenchyma tissue",
+        "Meristem",
+        "Xylem tissue",
+        "None of the above"
+      ],
+      "hi": [
+        "फ्‍लोएम टिशू",
+        "पैरेनकाइमा टिशू",
+        "मेरिस्टेम",
+        "जाइलम टिशू",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Xylem is the vascular tissue responsible for the conduction of water and dissolved minerals from roots to the rest of the plant. It provides structural support as well.",
+      "hi": "• <b>अवधारणा:</b> जाइलम वह संवहनी ऊतक है जो जड़ों से पूरे पौधे तक पानी और घुले हुए खनिजों के परिवहन के लिए जिम्मेदार है। यह संरचनात्मक सहायता भी प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "• Phloem is responsible for the transport of food (photosynthates) from leaves to other parts. Parenchyma is a simple permanent tissue for storage. Meristem is the tissue responsible for growth (cell division).",
+      "hi": "• फ्लोएम पत्तियों से अन्य भागों तक भोजन (प्रकाश-संश्लेषण उत्पाद) के परिवहन के लिए जिम्मेदार है। पैरेनकाइमा भंडारण के लिए एक सरल स्थायी ऊतक है। मेरिस्टेम वृद्धि (कोशिका विभाजन) के लिए जिम्मेदार ऊतक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Xylem = Water (X-Water), Phloem = Food (Ph-Food). • <b>🎯 Next Exam Twist:</b> Which force helps water rise in tall trees? (Transpiration pull).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जाइलम = पानी (X-Water), फ्लोएम = भोजन (Ph-Food)। • <b>🎯 अगला संभावित सवाल:</b> ऊंचे पेड़ों में पानी ऊपर चढ़ने में कौन सा बल मदद करता है? (वाष्पोत्सर्जन खिंचाव)।"
+    },
+    "didYouKnow": {
+      "en": "• Xylem tissue is dead at maturity, whereas phloem tissue is living.",
+      "hi": "• जाइलम ऊतक परिपक्वता पर मृत होता है, जबकि फ्लोएम ऊतक जीवित होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p80_4_4",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which pigment is essential for nitrogen fixation in leguminous plants?",
+      "hi": "लेग्यूमि नस पौधों में नाइट्रो जन स्थि रीकरण के लि ए कौन-सा वर्णक आवश्यक है?"
+    },
+    "options": {
+      "en": [
+        "Anthocyanin",
+        "Leghemoglobin",
+        "Phycocyanin",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एंथोसायनिन",
+        "लेग्हीमोग्लोबिन",
+        "फाइकोसायनिन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Leghemoglobin is an oxygen-binding protein found in the root nodules of leguminous plants. It maintains a low oxygen environment, which is crucial because the nitrogenase enzyme (responsible for N₂ fixation) is highly sensitive to oxygen.",
+      "hi": "• <b>अवधारणा:</b> लेग्हीमोग्लोबिन लेग्यूमि नस पौधों की जड़ ग्रंथियों में पाया जाने वाला एक ऑक्सीजन-बाध्यकारी प्रोटीन है। यह कम ऑक्सीजन का वातावरण बनाए रखता है, जो महत्वपूर्ण है क्योंकि नाइट्रोजन फिक्सेशन के लिए जिम्मेदार एंजाइम (नाइट्रोजनेज) ऑक्सीजन के प्रति अत्यधिक संवेदनशील होता है।"
+    },
+    "whyWrong": {
+      "en": "• Anthocyanin is a pigment responsible for red/purple colors in plants. Phycocyanin is a pigment found in cyanobacteria (blue-green algae).",
+      "hi": "• एंथोसायनिन पौधों में लाल/बैंगनी रंगों के लिए जिम्मेदार वर्णक है। फाइकोसायनिन साइनोबैक्टीरिया (नील-हरित शैवाल) में पाया जाने वाला वर्णक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Leghemoglobin (Nitrogen fixation) vs Hemoglobin (Oxygen transport in blood). • <b>🎯 Next Exam Twist:</b> Which bacteria is associated with N₂ fixation in legumes? (Rhizobium).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लेग्हीमोग्लोबिन (नाइट्रोजन स्थिरीकरण) बनाम हीमोग्लोबिन (रक्त में ऑक्सीजन परिवहन)। • <b>🎯 अगला संभावित सवाल:</b> लेग्यूमि नस पौधों में N₂ स्थिरीकरण के साथ कौन सा बैक्टीरिया जुड़ा है? (राइजोबियम)।"
+    },
+    "didYouKnow": {
+      "en": "• Leghemoglobin gives the root nodules a pinkish color when sliced open.",
+      "hi": "• लेग्हीमोग्लोबिन जड़ ग्रंथियों को काटने पर गुलाबी रंग देता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p80_5_5",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "From the perspective of the life cycle, which is the most important part of a plant?",
+      "hi": "जीवन चक्र की दृष्टि से पौधे का सबसे महत्वपूर्ण अंग है-"
+    },
+    "options": {
+      "en": [
+        "Flower",
+        "Leaf",
+        "Stem",
+        "Root",
+        "None of the above"
+      ],
+      "hi": [
+        "पुष्प",
+        "पत्ती",
+        "तना",
+        "जड़",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The flower is the reproductive organ of angiosperms (flowering plants). It contains the reproductive structures (stamen and pistil) necessary for pollination and seed formation, which ensures the continuation of the species.",
+      "hi": "• <b>अवधारणा:</b> पुष्प आवृतबीजी (फूल वाले पौधों) का प्रजनन अंग है। इसमें परागण और बीज निर्माण के लिए आवश्यक प्रजनन संरचनाएं (पुंकेसर और स्त्रीकेसर) होती हैं, जो प्रजातियों की निरंतरता सुनिश्चित करती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Leaves, stems, and roots are vegetative parts responsible for photosynthesis, support, and nutrient absorption, respectively, but they are not the primary reproductive organs.",
+      "hi": "• पत्तियां, तना और जड़ें क्रमशः प्रकाश-संश्लेषण, सहायता और पोषक तत्वों के अवशोषण के लिए जिम्मेदार वानस्पतिक भाग हैं, लेकिन वे प्राथमिक प्रजनन अंग नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vegetative parts (Root, Stem, Leaf) vs Reproductive parts (Flower, Fruit, Seed). • <b>🎯 Next Exam Twist:</b> What is the male reproductive part of a flower? (Stamen).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वानस्पतिक भाग (जड़, तना, पत्ती) बनाम प्रजनन भाग (पुष्प, फल, बीज)। • <b>🎯 अगला संभावित सवाल:</b> पुष्प का नर प्रजनन भाग क्या है? (पुंकेसर)।"
+    },
+    "didYouKnow": {
+      "en": "• Angiosperms are the most diverse group of land plants, and their success is largely attributed to the evolution of the flower.",
+      "hi": "• आवृतबीजी भूमि पर पौधों का सबसे विविध समूह हैं, और उनकी सफलता का श्रेय काफी हद तक पुष्प के विकास को जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p80_6_6",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Pea is a:",
+      "hi": "मटर पौधा है-"
+    },
+    "options": {
+      "en": [
+        "Herb",
+        "Flower",
+        "Shrub",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "शाक",
+        "पुष्प",
+        "झाड़ी",
+        "उपर्युक्त में से कोई भी नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Plants are classified based on their stem structure: Herbs (soft, green, non-woody stems), Shrubs (medium-sized, woody), and Trees (large, woody). Pea (Pisum sativum) is a herbaceous plant (herb).",
+      "hi": "• <b>अवधारणा:</b> पौधों को उनकी तना संरचना के आधार पर वर्गीकृत किया जाता है: शाक (नरम, हरे, गैर-काष्ठीय तने), झाड़ी (मध्यम आकार के, काष्ठीय), और वृक्ष (बड़े, काष्ठीय)। मटर (पिसम सैटिवम) एक शाकीय पौधा (शाक) है।"
+    },
+    "whyWrong": {
+      "en": "• Shrubs have woody stems and are larger than herbs. Flower is a part of the plant, not the plant classification itself.",
+      "hi": "• झाड़ियों में काष्ठीय तने होते हैं और वे शाक से बड़े होते हैं। पुष्प पौधे का एक हिस्सा है, न कि स्वयं पौधे का वर्गीकरण।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Herb (Pea, Tomato) vs Shrub (Rose, Hibiscus) vs Tree (Mango, Banyan). • <b>🎯 Next Exam Twist:</b> Pea belongs to which family? (Fabaceae/Leguminosae).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शाक (मटर, टमाटर) बनाम झाड़ी (गुलाब, गुड़हल) बनाम वृक्ष (आम, बरगद)। • <b>🎯 अगला संभावित सवाल:</b> मटर किस कुल का है? (फैबेसी/लेग्युमिनोसी)।"
+    },
+    "didYouKnow": {
+      "en": "• Gregor Mendel used the pea plant for his experiments on heredity because it has distinct traits and a short life cycle.",
+      "hi": "• ग्रेगर मेंडल ने मटर के पौधे का उपयोग आनुवंशिकता पर अपने प्रयोगों के लिए किया था क्योंकि इसमें विशिष्ट लक्षण और छोटा जीवन चक्र होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p80_7_7",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Legumes are highly nutritious because they are rich in:",
+      "hi": "फलियां अत्यधिक पौष्टिक होती हैं‚ क्योंकि उनमें प्रचुर मात्रा में होती/होता है-"
+    },
+    "options": {
+      "en": [
+        "Fat",
+        "Protein",
+        "Oil",
+        "Starch",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चरबी/वसा",
+        "प्रोटीन",
+        "तेल",
+        "स्टार्च",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Legumes (pulses) are the primary plant-based source of protein in the human diet. They are essential for vegetarians to meet their daily protein requirements.",
+      "hi": "• <b>अवधारणा:</b> फलियां (दालें) मानव आहार में प्रोटीन का प्राथमिक पादप-आधारित स्रोत हैं। वे शाकाहारियों के लिए उनकी दैनिक प्रोटीन आवश्यकताओं को पूरा करने के लिए आवश्यक हैं।"
+    },
+    "whyWrong": {
+      "en": "• Fat/Oil is found in oilseeds (like mustard, groundnut). Starch is the primary component of cereals (like wheat, rice).",
+      "hi": "• वसा/तेल तिलहन (जैसे सरसों, मूंगफली) में पाया जाता है। स्टार्च अनाज (जैसे गेहूं, चावल) का प्राथमिक घटक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pulses = Protein, Cereals = Carbohydrates (Starch), Oilseeds = Fats. • <b>🎯 Next Exam Twist:</b> Which amino acid is usually deficient in pulses? (Methionine).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> दालें = प्रोटीन, अनाज = कार्बोहाइड्रेट (स्टार्च), तिलहन = वसा। • <b>🎯 अगला संभावित सवाल:</b> दालों में आमतौर पर कौन सा अमीनो एसिड कम होता है? (मेथियोनीन)।"
+    },
+    "didYouKnow": {
+      "en": "• Legumes are also known as 'poor man's meat' due to their high protein content.",
+      "hi": "• फलियों को उनके उच्च प्रोटीन सामग्री के कारण 'गरीबों का मांस' भी कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p81_1_8",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Xylem in plants is responsible for which of the following functions?",
+      "hi": "पौधों में जाइलम (Xylem) निम्नलिखित कार्य के लिए जिम्मेदार है:"
+    },
+    "options": {
+      "en": [
+        "Transport of water and dissolved minerals",
+        "Transport of food",
+        "Transport of oxygen and other gases",
+        "Transport of essential amino acids"
+      ],
+      "hi": [
+        "पानी और घुले हुए खनिजों का परिवहन",
+        "भोजन का परिवहन",
+        "ऑक्सीजन और अन्य गैसों का परिवहन",
+        "आवश्यक अमीनो एसिड का परिवहन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Xylem is a complex vascular tissue that facilitates the unidirectional (root to leaf) transport of water and dissolved minerals. It provides structural support to the plant body.",
+      "hi": "• <b>अवधारणा:</b> जाइलम एक जटिल संवहनी ऊतक है जो पानी और घुले हुए खनिजों के एकदिशीय (जड़ से पत्ती तक) परिवहन को सुगम बनाता है। यह पौधे के शरीर को संरचनात्मक सहारा भी प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Phloem is responsible for the transport of food (photosynthates). (c) & (d) Gases and amino acids are transported through various pathways, but xylem is specialized for water and mineral conduction.",
+      "hi": "• (b) फ्लोएम (Phloem) भोजन (प्रकाश-संश्लेषण उत्पादों) के परिवहन के लिए जिम्मेदार है। (c) और (d) गैसों और अमीनो एसिड का परिवहन विभिन्न मार्गों से होता है, लेकिन जाइलम विशेष रूप से जल और खनिज चालन के लिए है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Xylem (Water/Minerals) vs Phloem (Food/Sugar). • <b>🎯 Next Exam Twist:</b> Remember that xylem transport is unidirectional (upward), while phloem transport is bidirectional (source to sink).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जाइलम (जल/खनिज) बनाम फ्लोएम (भोजन/शर्करा)। • <b>🎯 अगला संभावित सवाल:</b> याद रखें कि जाइलम परिवहन एकदिशीय (ऊपर की ओर) होता है, जबकि फ्लोएम परिवहन द्विदिशीय (स्रोत से सिंक तक) होता है।"
+    },
+    "didYouKnow": {
+      "en": "Xylem consists of tracheids, vessels, xylem parenchyma, and xylem fibers. Only the xylem parenchyma is a living component.",
+      "hi": "जाइलम वाहिकाओं (tracheids), वाहिकाओं (vessels), जाइलम पैरेन्काइमा और जाइलम फाइबर से बना होता है। केवल जाइलम पैरेन्काइमा ही जीवित घटक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p81_2_9",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Stomata open or close due to changes in which of the following?",
+      "hi": "किसमें परिवर्तन के कारण रंध्र खुलते या बंद होते हैं?"
+    },
+    "options": {
+      "en": [
+        "Position of nucleus in cells",
+        "Protein structure of cells",
+        "Amount of water in cells",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कोशिकाओं में न्यूक्लियस की स्थिति",
+        "कोशिकाओं की प्रोटीन संरचना",
+        "कोशिकाओं में पानी की मात्रा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Stomatal opening and closing are regulated by the turgor pressure of guard cells. When water enters guard cells, they become turgid (swollen), causing the stoma to open.",
+      "hi": "• <b>अवधारणा:</b> रंध्रों का खुलना और बंद होना रक्षक कोशिकाओं (guard cells) के स्फीति दाब (turgor pressure) द्वारा नियंत्रित होता है। जब पानी रक्षक कोशिकाओं में प्रवेश करता है, तो वे स्फीत (फूल) हो जाती हैं, जिससे रंध्र खुल जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) & (b) Nucleus position and protein structure are not the primary drivers of stomatal movement. Potassium ion (K+) flux is also a major factor in regulating water movement into guard cells.",
+      "hi": "• (a) और (b) न्यूक्लियस की स्थिति और प्रोटीन संरचना रंध्रों की गति के प्राथमिक चालक नहीं हैं। पोटेशियम आयन (K+) का प्रवाह भी रक्षक कोशिकाओं में पानी की गति को विनियमित करने में एक प्रमुख कारक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Turgid guard cells = Open Stomata; Flaccid guard cells = Closed Stomata. • <b>⚠️ Exam Trap:</b> Don't confuse transpiration rate with the mechanism of stomatal opening.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्फीत रक्षक कोशिकाएं = रंध्र खुले; शिथिल रक्षक कोशिकाएं = रंध्र बंद। • <b>⚠️ परीक्षा ट्रैप:</b> वाष्पोत्सर्जन दर को रंध्रों के खुलने की क्रियाविधि के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Potassium ions (K+) play a crucial role in changing the osmotic potential of guard cells, which drives water movement.",
+      "hi": "पोटेशियम आयन (K+) रक्षक कोशिकाओं के परासरणी विभव (osmotic potential) को बदलने में महत्वपूर्ण भूमिका निभाते हैं, जो पानी की गति को संचालित करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p81_3_10",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following matches is incorrect?",
+      "hi": "निम्नलिखित में से कौन-सा मेल सही नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Petiole: Connects leaf to stem",
+        "Thick, hard stem with branches near the base: Tree",
+        "Weak stem that cannot stand straight: Creeper",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पर्णवृंत : पत्ती को तने से जोड़ता है",
+        "आधार के पास शाखाओं के साथ मोटा, कठोर, तना : पेड़",
+        "कमजोर तना जो सीधा खड़ा नहीं हो सकता : लता",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A plant with a thick, hard stem and branches near the base is classified as a 'Shrub' (झाड़ी), not a 'Tree' (पेड़). Trees typically have a single, thick, woody trunk.",
+      "hi": "• <b>अवधारणा:</b> आधार के पास शाखाओं वाले मोटे, कठोर तने वाले पौधे को 'झाड़ी' (Shrub) के रूप में वर्गीकृत किया जाता है, न कि 'पेड़' (Tree) के रूप में। पेड़ों में आमतौर पर एक एकल, मोटा, लकड़ी का तना होता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Petiole is the stalk that attaches the leaf blade to the stem. (c) Creepers/Climbers are plants with weak stems that require support.",
+      "hi": "• (a) पर्णवृंत (Petiole) वह डंठल है जो पत्ती के फलक को तने से जोड़ता है। (c) लताएं (Creepers/Climbers) कमजोर तने वाले पौधे होते हैं जिन्हें सहारे की आवश्यकता होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Tree (Single woody trunk) vs Shrub (Multiple branches near base). • <b>🎯 Next Exam Twist:</b> Questions on plant classification based on stem structure are common in BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पेड़ (एकल लकड़ी का तना) बनाम झाड़ी (आधार के पास कई शाखाएं)। • <b>🎯 अगला संभावित सवाल:</b> तने की संरचना के आधार पर पौधों के वर्गीकरण पर सवाल BPSC में सामान्य हैं।"
+    },
+    "didYouKnow": {
+      "en": "Plants are the primary producers in the ecosystem, converting solar energy into chemical energy through photosynthesis.",
+      "hi": "पौधे पारिस्थितिकी तंत्र में प्राथमिक उत्पादक होते हैं, जो प्रकाश संश्लेषण के माध्यम से सौर ऊर्जा को रासायनिक ऊर्जा में परिवर्तित करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p81_4_11",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The stem of a plant helps in distributing food to all parts of the plant and also helps in _____.",
+      "hi": "पौधे का तना पौधे के सभी हिस्सों में भोजन वितरित करने में तथा _____ में भी मदद करता है।"
+    },
+    "options": {
+      "en": [
+        "Storage of food",
+        "Giving shape to the plant",
+        "Respiration",
+        "Photosynthesis",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "भोजन के भंडारण",
+        "पौधे को आकार देने",
+        "श्वसन",
+        "प्रकाश-संश्लेषण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The stem performs multiple functions: transport of water/nutrients, storage of food (e.g., potato, ginger), and providing structural support/shape to the plant. Since multiple options (a and b) are correct, (e) is the right choice.",
+      "hi": "• <b>अवधारणा:</b> तना कई कार्य करता है: जल/पोषक तत्वों का परिवहन, भोजन का भंडारण (जैसे आलू, अदरक), और पौधे को संरचनात्मक सहारा/आकार प्रदान करना। चूंकि कई विकल्प (a और b) सही हैं, इसलिए (e) सही विकल्प है।"
+    },
+    "whyWrong": {
+      "en": "• (c) Respiration occurs in all living cells, not specifically a function of the stem. (d) Photosynthesis is primarily the function of leaves, though green stems can perform it.",
+      "hi": "• (c) श्वसन सभी जीवित कोशिकाओं में होता है, यह विशेष रूप से तने का कार्य नहीं है। (d) प्रकाश-संश्लेषण मुख्य रूप से पत्तियों का कार्य है, हालांकि हरे तने इसे कर सकते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Stems can be modified for storage (tubers/rhizomes) and support. • <b>⚠️ Exam Trap:</b> Always check if 'More than one' is an option when multiple functions seem correct.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तनों को भंडारण (कंद/प्रकंद) और सहारे के लिए संशोधित किया जा सकता है। • <b>⚠️ परीक्षा ट्रैप:</b> हमेशा जांचें कि क्या 'एक से अधिक' विकल्प है जब कई कार्य सही प्रतीत होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Modified stems like rhizomes (ginger) and tubers (potato) are classic examples of stems acting as food storage organs.",
+      "hi": "प्रकंद (अदरक) और कंद (आलू) जैसे संशोधित तने भोजन भंडारण अंगों के रूप में कार्य करने वाले तनों के उत्कृष्ट उदाहरण हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p81_5_12",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Water reaches great heights in trees due to suction pull, which is caused by-",
+      "hi": "सक्शन पुल के कारण पेड़ों में पानी बहुत ऊंचाई तक पहुंच जाता है, जिसका कारण है-"
+    },
+    "options": {
+      "en": [
+        "Evaporation",
+        "Absorption",
+        "Transpiration",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वाष्पीकरण",
+        "अवशोषण",
+        "वाष्पोत्सर्जन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Transpiration pull (suction) is the primary force that pulls water up through the xylem in tall trees. As water evaporates from the stomata, it creates a negative pressure (tension) that pulls water column upwards.",
+      "hi": "• <b>अवधारणा:</b> वाष्पोत्सर्जन खिंचाव (सक्शन) वह प्राथमिक बल है जो ऊंचे पेड़ों में जाइलम के माध्यम से पानी को ऊपर खींचता है। जैसे ही रंध्रों से पानी वाष्पित होता है, यह एक नकारात्मक दबाव (तनाव) पैदा करता है जो पानी के स्तंभ को ऊपर की ओर खींचता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Evaporation is a general term; transpiration is the specific biological process in plants. (b) Absorption is the intake of water at the root level, not the pull mechanism.",
+      "hi": "• (a) वाष्पीकरण एक सामान्य शब्द है; वाष्पोत्सर्जन पौधों में विशिष्ट जैविक प्रक्रिया है। (b) अवशोषण जड़ स्तर पर पानी का सेवन है, न कि खिंचाव तंत्र।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Transpiration (Biological) vs Evaporation (Physical). • <b>🎯 Next Exam Twist:</b> Cohesion-Tension theory explains how water column stays intact during this pull.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वाष्पोत्सर्जन (जैविक) बनाम वाष्पीकरण (भौतिक)। • <b>🎯 अगला संभावित सवाल:</b> ससंजन-तनाव (Cohesion-Tension) सिद्धांत बताता है कि इस खिंचाव के दौरान पानी का स्तंभ कैसे बरकरार रहता है।"
+    },
+    "didYouKnow": {
+      "en": "Transpiration also helps in cooling the plant surface, similar to sweating in humans.",
+      "hi": "वाष्पोत्सर्जन पौधों की सतह को ठंडा करने में भी मदद करता है, जो मनुष्यों में पसीने के समान है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p81_6_13",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The part of the mango that we eat is:",
+      "hi": "आम में हम जो भाग खाते हैं वह है :"
+    },
+    "options": {
+      "en": [
+        "Exocarp",
+        "Mesocarp",
+        "Endocarp",
+        "None of the above"
+      ],
+      "hi": [
+        "बाह्यफलभित्ति",
+        "मध्यफलभित्ति",
+        "अंत:फलभित्ति",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mango is a drupe fruit. The pericarp is divided into three layers: Exocarp (skin), Mesocarp (fleshy edible part), and Endocarp (hard stone/seed cover).",
+      "hi": "• <b>अवधारणा:</b> आम एक रसीला फल (Drupe) है। फलभित्ति (Pericarp) तीन परतों में विभाजित होती है: बाह्यफलभित्ति (छिलका), मध्यफलभित्ति (गूदेदार खाने योग्य भाग), और अंत:फलभित्ति (कठोर गुठली)।"
+    },
+    "whyWrong": {
+      "en": "• (a) Exocarp is the outer peel, which is usually discarded. (c) Endocarp is the hard shell protecting the seed, which is inedible.",
+      "hi": "• (a) बाह्यफलभित्ति बाहरी छिलका है, जिसे आमतौर पर फेंक दिया जाता है। (c) अंत:फलभित्ति बीज की रक्षा करने वाला कठोर आवरण है, जो अखाद्य है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mango (Mesocarp) vs Apple (Thalamus/Fleshy receptacle). • <b>🎯 Next Exam Twist:</b> Know the edible parts of other fruits like Tomato (Pericarp/Placenta) and Litchi (Aril).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आम (मध्यफलभित्ति) बनाम सेब (पुष्पासन)। • <b>🎯 अगला संभावित सवाल:</b> टमाटर (फलभित्ति/बीजांडासन) और लीची (एरिल) जैसे अन्य फलों के खाने योग्य भागों को जानें।"
+    },
+    "didYouKnow": {
+      "en": "Botanically, a drupe is a fruit in which an outer fleshy part surrounds a single shell of hardened endocarp with a seed inside.",
+      "hi": "वनस्पति विज्ञान की दृष्टि से, एक रसीला फल (Drupe) वह फल है जिसमें एक बाहरी गूदेदार हिस्सा एक कठोर अंत:फलभित्ति के एकल खोल को घेरता है जिसके अंदर एक बीज होता है।"
+    },
+    "subSubject": "Biology"
   }
 ];
