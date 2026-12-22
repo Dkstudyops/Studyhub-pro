@@ -51735,5 +51735,2769 @@ window.MASTER_QUESTIONS = [
       "hi": "लैक्टोज असहिष्णुता शरीर द्वारा लैक्टोज को तोड़ने के लिए पर्याप्त लैक्टेज एंजाइम का उत्पादन करने में असमर्थता के कारण होती है।"
     },
     "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p56_1_12",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Prelims",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Match List-I with List-II and select the correct answer using the codes given below the lists:<br><b>List-I</b><br>A. Skin cancer<br>B. Noise pollution<br>C. Global warming<br>D. Ozone hole<br><b>List-II</b><br>1. Chlorofluorocarbons<br>2. Ultraviolet light<br>3. Decibel<br>4. Carbon dioxide",
+      "hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा सूचियों के नीचे दिए गए कूटों का प्रयोग कर सही उत्तर चुनिए:<br><b>सूची-I</b><br>A. त्वचा कैंसर<br>B. ध्वनि प्रदूषण<br>C. वैश्विक तापन<br>D. ओजोन छिद्र<br><b>सूची-II</b><br>1. क्‍लोरोफ्‍लोरोकार्बन<br>2. पराबैंगनी प्रकाश<br>3. डेसीबल<br>4. कार्बन डाइऑक्साइड"
+    },
+    "options": {
+      "en": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-3, C-4, D-1",
+        "A-2, B-3, C-1, D-4",
+        "A-4, B-3, C-2, D-1",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-3, C-4, D-1",
+        "A-2, B-3, C-1, D-4",
+        "A-4, B-3, C-2, D-1",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Environmental phenomena are directly mapped to specific physical agents and chemical pollutants.<br>• <b>Skin cancer:</b> Triggered by prolonged exposure to high-energy <b>Ultraviolet (UV-B) radiation</b> which mutates cellular DNA.<br>• <b>Noise pollution:</b> Measured in logarithmic <b>Decibels (dB)</b>.<br>• <b>Global warming:</b> Primarily driven by greenhouse gases like <b>Carbon dioxide (CO₂)</b>.<br>• <b>Ozone hole:</b> Caused by catalytic destruction of stratospheric ozone by chlorine radicals released from <b>Chlorofluorocarbons (CFCs)</b>. Hence, the correct combination is 2-3-4-1.",
+      "hi": "• <b>अवधारणा:</b> पर्यावरणीय परिघटनाएं सीधे विशिष्ट भौतिक कारकों और रासायनिक प्रदूषकों से जुड़ी होती हैं।<br>• <b>त्वचा कैंसर:</b> पराबैंगनी (UV-B) विकिरण के अत्यधिक संपर्क से डीएनए क्षति के कारण होता है।<br>• <b>ध्वनि प्रदूषण:</b> ध्वनि की तीव्रता का मापन <b>डेसीबल (dB)</b> में किया जाता है।<br>• <b>वैश्विक तापन:</b> मुख्य रूप से <b>कार्बन डाइऑक्साइड (CO₂)</b> जैसी ग्रीनहाउस गैसों के ऊष्मा-अवरोधन प्रभाव से होता है।<br>• <b>ओजोन छिद्र:</b> समताप मंडल में <b>क्लोरोफ्लोरोकार्बन (CFCs)</b> से मुक्त क्लोरीन मूलकों द्वारा ओजोन परत के क्षरण से उत्पन्न होता है। अतः सही कूट 2-3-4-1 है।"
+    },
+    "whyWrong": {
+      "en": "• Option (a), (c), and (d) are incorrect pairings that mismatch units of measurement and chemical drivers of atmospheric phenomena.",
+      "hi": "• विकल्प (a), (c), और (d) गलत कूट हैं क्योंकि इनमें भौतिक मापन इकाइयों और वायुमंडलीय रासायनिक कारकों का गलत मिलान किया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> UV radiation is absorbed by the ozone layer (Dobson units), whereas CFCs deplete that layer. Noise is measured in Decibels (dB), where sound above 80 dB is classified as harmful noise pollution.<br>• <b>🎯 Next Exam Twist:</b> The Montreal Protocol (1987) specifically targets substances that deplete the ozone layer (CFCs, Halons), while the Kyoto Protocol (1997) targets greenhouse gases (CO₂, CH₄, N₂O, HFCs, PFCs, SF₆).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पराबैंगनी किरणों से सुरक्षा समतापमंडलीय ओजोन परत (मापन: डॉबसन इकाई) करती है, जबकि CFCs इस परत का क्षरण करते हैं। 80 dB से अधिक की ध्वनि को हानिकारक ध्वनि प्रदूषण माना जाता है।<br>• <b>🎯 अगला संभावित सवाल:</b> मॉन्ट्रियल प्रोटोकॉल (1987) ओजोन क्षयकारी पदार्थों (CFCs) से संबंधित है, जबकि क्योटो प्रोटोकॉल (1997) ग्रीनहाउस गैसों (CO₂, CH₄ आदि) से संबंधित है।"
+    },
+    "didYouKnow": {
+      "en": "The ozone layer thickness is expressed in Dobson Units (DU), where 1 DU equals a layer of pure ozone 0.01 mm thick at standard temperature and pressure. Ozone depletion is officially defined as a drop below 220 DU.",
+      "hi": "ओजोन परत की मोटाई को डॉबसन यूनिट (DU) में मापा जाता है, जहां 1 DU मानक ताप और दाब पर 0.01 मिमी शुद्ध ओजोन परत के बराबर होती है। 220 DU से नीचे के स्तर को 'ओजोन छिद्र' कहा जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p56_2_13",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an example of an antibiotic drug?",
+      "hi": "एंटीबायोटिक औषधि का एक उदाहरण है -"
+    },
+    "options": {
+      "en": [
+        "Aspirin",
+        "Paracetamol",
+        "Chloroquine",
+        "Penicillin",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ऐस्पिरिन",
+        "पैरासीटामोल",
+        "क्‍लोरोक्‍विन",
+        "पेनिसिलिन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Antibiotics are substances produced wholly or partly by chemical synthesis in low concentrations that inhibit the growth of or destroy microorganisms.<br>• <b>Penicillin</b> was the world's first natural antibiotic, discovered by Alexander Fleming in 1928 from the fungus <i>Penicillium notatum</i>.",
+      "hi": "• <b>अवधारणा:</b> एंटीबायोटिक (प्रतिजैविक) वे रासायनिक पदार्थ हैं जो सूक्ष्मजीवों (जीवाणुओं) की वृद्धि को रोकते हैं या उन्हें नष्ट करते हैं।<br>• <b>पेनिसिलिन</b> विश्व का पहला एंटीबायोटिक था, जिसकी खोज अलेक्जेंडर फ्लेमिंग ने 1928 में कवक <i>पेनिसिलियम नोटेटम</i> से की थी।"
+    },
+    "whyWrong": {
+      "en": "• <b>Aspirin (Acetylsalicylic acid):</b> It is an analgesic (pain reliever) and antipyretic (fever reducer) with anti-inflammatory properties.<br>• <b>Paracetamol:</b> An analgesic and antipyretic drug, not an antibiotic.<br>• <b>Chloroquine:</b> A synthetic antimalarial drug used to treat infection caused by <i>Plasmodium</i> parasites.",
+      "hi": "• <b>ऐस्पिरिन (एसिटाइलसैलिसिलिक एसिड):</b> यह एक दर्द निवारक (एनाल्जेसिक) और ज्वरनाशक (एंटीपायरेटिक) दवा है।<br>• <b>पैरासीटामोल:</b> यह एक एनाल्जेसिक और एंटीपायरेटिक दवा है, एंटीबायोटिक नहीं।<br>• <b>क्लोरोक्वीन:</b> यह <i>प्लास्मोडियम</i> जनित मलेरिया के उपचार में प्रयुक्त होने वाली मलेरियारोधी (एंटीमलेरियल) औषधि है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Antibacterials target bacteria (e.g., Penicillin, Streptomycin), antipyretics lower fever (e.g., Paracetamol), analgesics alleviate pain (e.g., Aspirin, Morphine), and antimalarials kill protozoa (e.g., Chloroquine, Quinine).<br>• <b>🎯 Next Exam Twist:</b> Alexander Fleming, Howard Florey, and Ernst Chain were jointly awarded the Nobel Prize in 1945 for isolating and developing penicillin for mass clinical use.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एंटीबायोटिक बैक्टीरिया को मारते हैं (उदा. पेनिसिलिन), एंटीपायरेटिक बुखार कम करते हैं (उदा. पैरासीटामोल), एनाल्जेसिक दर्द दूर करते हैं (उदा. ऐस्पिरिन), और एंटीमलेरियल प्रोटोजोआ को मारते हैं (उदा. क्लोरोक्वीन, कुनैन)।<br>• <b>🎯 अगला संभावित सवाल:</b> पेनिसिलिन के चिकित्सीय उपयोग और विकास के लिए अलेक्जेंडर फ्लेमिंग, हॉवर्ड फ्लोरे और अर्न्स्ट चेन को संयुक्त रूप से 1945 का नोबेल पुरस्कार दिया गया था।"
+    },
+    "didYouKnow": {
+      "en": "Aspirin also inhibits platelet aggregation, which is why low-dose aspirin is prescribed to prevent heart attacks and arterial blood clots.",
+      "hi": "ऐस्पिरिन रक्त के थक्के जमने (प्लेटलेट एकत्रीकरण) को भी रोकती है, इसीलिए दिल के दौरे की रोकथाम के लिए कम खुराक वाली ऐस्पिरिन दी जाती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p56_3_14",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Prelims",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "On which basis is the classification of drugs most useful in medicinal chemistry?",
+      "hi": "मेडिकल केमिस्ट्री में दवाओं का वर्गीकरण किस आधार पर सबसे अधिक उपयोगी है?"
+    },
+    "options": {
+      "en": [
+        "Chemical structure",
+        "Pharmacological effect",
+        "Molecular targets",
+        "None of the above"
+      ],
+      "hi": [
+        "रासायनिक संरचना",
+        "औषधीय प्रभाव",
+        "आण्विक लक्ष्य",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In NCERT Medicinal Chemistry, drugs are classified on four bases: pharmacological effect, drug action, chemical structure, and molecular targets.<br>• <b>Classification based on molecular targets:</b> Drugs usually interact with biological macromolecules such as enzymes, receptors, lipids, and nucleic acids (termed target molecules). Classification based on molecular targets is the <b>most useful for medicinal chemists</b> because drugs possessing common structural features often have similar mechanisms of action on their target molecules.",
+      "hi": "• <b>अवधारणा:</b> एनसीईआरटी औषधीय रसायन विज्ञान के अनुसार दवाओं को चार आधारों पर वर्गीकृत किया जाता है: औषधीय प्रभाव, दवा की क्रिया, रासायनिक संरचना और आण्विक लक्ष्य।<br>• <b>आण्विक लक्ष्यों पर आधारित वर्गीकरण:</b> दवाएं आमतौर पर जैविक वृहद्-अणुओं (एंजाइम, रिसेप्टर्स, न्यूक्लिक एसिड) से क्रिया करती हैं जिन्हें लक्ष्य अणु कहते हैं। यह वर्गीकरण <b>औषधीय रसायनज्ञों (मेडिसिनल केमिस्ट) के लिए सबसे अधिक उपयोगी</b> है क्योंकि समान संरचना वाली दवाएं आण्विक स्तर पर समान क्रियाविधि दर्शाती हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Chemical structure:</b> Useful to chemists for general synthesis grouping, but does not provide specific mechanistic insight into biological pathways.<br>• <b>Pharmacological effect:</b> Most useful for practicing doctors and healthcare providers because it groups drugs by clinical outcome (e.g., analgesics, antiseptics), not for medicinal chemists designing new molecules.<br>• <b>None of the above:</b> Incorrect because 'Molecular targets' is the textbook correct classification.",
+      "hi": "• <b>रासायनिक संरचना:</b> यह कार्बनिक संश्लेषण के लिए उपयोगी है, परंतु जैविक क्रियाविधि का प्रत्यक्ष ज्ञान नहीं देती।<br>• <b>औषधीय प्रभाव:</b> यह वर्गीकरण डॉक्टरों/चिकित्सकों के लिए सबसे उपयोगी होता है क्योंकि यह क्लीनिकल प्रभाव (जैसे ज्वरनाशक, दर्दनाशक) पर आधारित होता है, दवा डिजाइन करने वाले रसायनज्ञों के लिए नहीं।<br>• <b>उपर्युक्त में से कोई नहीं:</b> गलत है क्योंकि 'आण्विक लक्ष्य' सटीक और प्रामाणिक उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Classification for Doctors = <b>Pharmacological effect</b>; Classification for Medicinal Chemists = <b>Molecular targets</b>.<br>• <b>⚠️ Exam Trap:</b> Students often pick 'Chemical structure' assuming chemistry focuses solely on formulas, but medicinal chemistry specifically targets drug-receptor macromolecular interactions.<br>• <b>🎯 Next Exam Twist:</b> Target molecules in the human body are predominantly proteins (acting as enzymes or receptors) and nucleic acids.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डॉक्टरों के लिए सबसे उपयोगी वर्गीकरण = <b>औषधीय प्रभाव</b>; औषध रसायनज्ञों के लिए सबसे उपयोगी वर्गीकरण = <b>आण्विक लक्ष्य</b>।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 'रसायन' शब्द देखकर छात्र 'रासायनिक संरचना' चुन लेते हैं, जबकि आधुनिक दवा अनुसंधान बायो-मैक्रोमोलेक्यूलर लक्ष्यों (रिसेप्टर्स/एंजाइम्स) पर आधारित होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> शरीर में मुख्य आण्विक लक्ष्य एंजाइम (जैव उत्प्रेरक) और रिसेप्टर (संचार वाहक प्रोटीन) होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Receptor proteins embedded in cell membranes change their conformation when a drug binds, acting either as 'agonists' (mimicking natural messengers) or 'antagonists' (blocking messages).",
+      "hi": "कोशिका झिल्ली में मौजूद रिसेप्टर प्रोटीन संदेशवाहक अणुओं से जुड़ते हैं; इन्हें ब्लॉक करने वाली दवाओं को 'एंटागोनिस्ट' और प्राकृतिक संदेश की नकल करने वाली दवाओं को 'एगोनिस्ट' कहा जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p56_4_15",
+    "subject": "Science",
+    "topic": "Alcohols (Physical Properties)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "100% pure ethanol is called ____.",
+      "hi": "100% शुद्ध इथेनॉल को ____ कहा जाता है।"
+    },
+    "options": {
+      "en": [
+        "Absolute alcohol",
+        "Poisonous liquor",
+        "Ethanoic acid",
+        "None of the above"
+      ],
+      "hi": [
+        "पूर्ण शराब (Absolute alcohol)",
+        "जहरीली शराब",
+        "इथेनोइक एसिड",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> 100% pure ethyl alcohol (C₂H₅OH) containing no water (or less than 1% water) is commercially and chemically termed <b>Absolute Alcohol</b>.<br>• Rectified spirit contains about 95.6% ethanol and 4.4% water (an azeotropic mixture). Fractional distillation cannot remove this remaining water, so special drying processes (such as azeotropic distillation with benzene or using calcium oxide) are used to obtain 100% absolute alcohol.",
+      "hi": "• <b>अवधारणा:</b> 100% शुद्ध एथिल अल्कोहल (C₂H₅OH), जिसमें जल की मात्रा नगण्य या शून्य होती है, को <b>पूर्ण शराब (एब्सोल्यूट अल्कोहल)</b> कहा जाता है।<br>• रेक्टिफाइड स्पिरिट (परिशोधित स्पिरिट) में लगभग 95.6% एथेनॉल और 4.4% जल होता है (स्थिरक्वाथी मिश्रण)। इसे कैल्शियम ऑक्साइड या बेंजीन द्वारा निर्जलीकृत करके 100% शुद्ध एब्सोल्यूट अल्कोहल प्राप्त किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Poisonous liquor:</b> Refers to denatured alcohol or methanol (CH₃OH), which causes blindness and death when ingested.<br>• <b>Ethanoic acid:</b> The chemical name for acetic acid (CH₃COOH), the primary constituent of vinegar.<br>• <b>None of the above:</b> Incorrect because 'Absolute alcohol' is the direct and correct term.",
+      "hi": "• <b>जहरीली शराब:</b> यह आमतौर पर मेथनॉल (CH₃OH) मिश्रित या विकृत अल्कोहल (डिनाचर्ड स्पिरिट) होती है, जिसके सेवन से अंधापन या मृत्यु हो जाती है।<br>• <b>इथेनोइक एसिड:</b> यह सिरके का मुख्य घटक यानी एसिटिक एसिड (CH₃COOH) है।<br>• <b>उपर्युक्त में से कोई नहीं:</b> गलत है क्योंकि 'एब्सोल्यूट अल्कोहल' सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Rectified Spirit = 95.6% Ethanol + 4.4% Water; Absolute Alcohol = 100% Ethanol; Power Alcohol = 80% Petrol + 20% Absolute Alcohol.<br>• <b>🎯 Next Exam Twist:</b> Ethanol cannot be concentrated beyond 95.6% by simple fractional distillation because ethanol and water form a minimum-boiling azeotrope at this concentration.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रेक्टिफाइड स्पिरिट = 95.6% एथेनॉल + 4.4% जल; एब्सोल्यूट अल्कोहल = 100% शुद्ध एथेनॉल; पावर अल्कोहल = 80% पेट्रोल + 20% एथेनॉल।<br>• <b>🎯 अगला संभावित सवाल:</b> साधारण प्रभाजी आसवन द्वारा एथेनॉल को 95.6% से अधिक सांद्रित नहीं किया जा सकता क्योंकि यह जल के साथ एक स्थिरक्वाथी (Azeotropic) मिश्रण बना लेता है।"
+    },
+    "didYouKnow": {
+      "en": "To prevent misuse of industrial ethanol for beverage purposes, it is rendered unfit for drinking by adding toxic methanol and copper sulphate/pyridine (for foul smell and blue color); this is known as 'Denatured Alcohol'.",
+      "hi": "औद्योगिक अल्कोहल को पीने योग्य बनने से रोकने के लिए उसमें मेथनॉल, पिरीडीन और कॉपर सल्फेट मिला दिया जाता है, जिसे 'विकृत अल्कोहल' (मेथिलेटेड स्पिरिट) कहते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p56_5_16",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Prelims",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is meant by the term 'Green Chemistry'?",
+      "hi": "‘हरित रासायनिकी’ (green chemistry) शब्द से क्या तात्पर्य है?"
+    },
+    "options": {
+      "en": [
+        "A process of synthesizing chemical compounds by reducing the use of hazardous chemicals",
+        "Novel scientific solutions to real-world environmental problems",
+        "A process that reduces the negative impact of chemical reactions on human health and the environment",
+        "More than one of the above"
+      ],
+      "hi": [
+        "खतरनाक रसायनों के उपयोग को कम करके रासायनिक यौगिकों को संश्लेषित करने की एक प्रक्रिया",
+        "वास्तविक विश्व की पर्यावरण समस्याओं के नवीन वैज्ञानिक समाधान",
+        "वह प्रक्रिया, जो मानव स्वास्थ्य और पर्यावरण पर रासायनिक प्रतिक्रियाओं के नकारात्मक प्रभाव को कम करती है",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Green chemistry (sustainable chemistry) is the design of chemical products and processes that reduce or eliminate the use and generation of hazardous substances.<br>• Statements (a), (b), and (c) all accurately define the core goals of green chemistry: reducing hazardous chemicals, offering innovative scientific solutions to pollution, and protecting human health and ecology. Therefore, <b>More than one of the above</b> is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> हरित रसायन (ग्रीन केमिस्ट्री) रासायनिक उत्पादों और प्रक्रियाओं का ऐसा डिजाइन है जो खतरनाक पदार्थों के उपयोग और उत्पादन को न्यूनतम या समाप्त करता है।<br>• कथन (a), (b), और (c) तीनों हरित रसायन के अनिवार्य घटकों को व्यक्त करते हैं: हानिकारक रसायनों के उपयोग में कमी, पर्यावरणीय समस्याओं का वैज्ञानिक समाधान, तथा मानव स्वास्थ्य और पारिस्थितिकी की सुरक्षा। अतः <b>उपर्युक्त में से एक से अधिक</b> सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), and (c) are individually correct, which makes option (d) 'More than one of the above' the single required answer according to BPSC exam scheme.",
+      "hi": "• कथन (a), (b) और (c) तीनों व्यक्तिगत रूप से सत्य हैं, इसलिए BPSC परीक्षा प्रारूप के तहत विकल्प (d) 'उपर्युक्त में से एक से अधिक' सही उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Environmental Chemistry studies the effects of polluting chemicals on natural systems, whereas Green Chemistry actively designs chemical routes to prevent pollution at its source.<br>• <b>🎯 Next Exam Twist:</b> Paul Anastas is universally regarded as the 'Father of Green Chemistry' for formulating the 12 Principles of Green Chemistry.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पर्यावरणीय रसायन प्रकृति में प्रदूषण के प्रभावों का अध्ययन करता है, जबकि हरित रसायन (ग्रीन केमिस्ट्री) स्रोत पर ही प्रदूषण को रोकने वाले रासायनिक विकल्प विकसित करता है।<br>• <b>🎯 अगला संभावित सवाल:</b> पॉल अनास्तास को हरित रसायन के 12 सिद्धांतों को तैयार करने के लिए 'हरित रसायन का जनक' माना जाता है।"
+    },
+    "didYouKnow": {
+      "en": "One key metric in green chemistry is 'Atom Economy', which measures how much of the starting reactants end up incorporated into the final desired product rather than waste.",
+      "hi": "हरित रसायन में 'परमाणु मितव्ययिता' (Atom Economy) एक मुख्य पैमाना है, जो यह मापता है कि प्रारंभिक अभिकारकों का कितना प्रतिशत अपशिष्ट बनने के बजाय अंतिम उपयोगी उत्पाद में परिवर्तित हुआ।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p56_6_1",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Prelims",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Detergents used for cleaning clothes are:",
+      "hi": "कपड़े साफ करने में प्रयोग होने वाले डिटर्जेंट हैं -"
+    },
+    "options": {
+      "en": [
+        "Carbonates",
+        "Bicarbonates",
+        "Bismuth",
+        "Sulphonates",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कार्बोनेट",
+        "बाइकार्बोनेट",
+        "बिस्मथ",
+        "सल्फोनेट",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Synthetic detergents are sodium salts of long-chain alkyl hydrogen sulphates or sodium salts of long-chain <b>alkyl benzene sulphonic acids</b>.<br>• The sulphonate group (-SO₃⁻Na⁺) does not form insoluble precipitates (scum) with calcium (Ca²⁺) and magnesium (Mg²⁺) ions present in hard water, allowing detergents to clean effectively in both hard and soft water.",
+      "hi": "• <b>अवधारणा:</b> सिंथेटिक डिटर्जेंट (अपमार्जक) लंबी श्रृंखला वाले एल्काइल हाइड्रोजन सल्फेट्स के सोडियम लवण या <b>एल्काइल बेंजीन सल्फोनिक एसिड</b> के सोडियम लवण होते हैं।<br>• डिटर्जेंट का सल्फोनेट समूह (-SO₃⁻Na⁺) कठोर जल में उपस्थित कैल्शियम (Ca²⁺) और मैग्नीशियम (Mg²⁺) आयनों के साथ अघुलनशील अवक्षेप (मैल/स्कम) नहीं बनाता, जिससे वे कठोर जल में भी आसानी से झाग देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Carbonates:</b> Sodium carbonate (Washing Soda, Na₂CO₃·10H₂O) is a builder used to soften water, but synthetic detergents themselves are sulphonate compounds.<br>• <b>Bicarbonates:</b> Sodium bicarbonate (NaHCO₃) is baking soda, primarily used in cooking and antacids.<br>• <b>Bismuth:</b> A post-transition heavy metal, not a surfactant.",
+      "hi": "• <b>कार्बोनेट:</b> सोडियम कार्बोनेट (धावन सोडा) जल की कठोरता दूर करने वाला सहायक पदार्थ है, परंतु डिटर्जेंट स्वयं सल्फोनेट्स होते हैं।<br>• <b>बाइकार्बोनेट:</b> बेकिंग सोडा (NaHCO₃) है, जो खाद्य पदार्थों और एंटासिड में प्रयोग होता है।<br>• <b>बिस्मथ:</b> यह एक भारी धात्विक तत्व है, इसका सफाई डिटर्जेंट से कोई संबंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Soap = Sodium/Potassium salts of long-chain <b>fatty acids</b> (carboxylates, -COONa); Detergent = Sodium salts of <b>alkyl benzene sulphonates</b> (-SO₃Na).<br>• <b>⚠️ Exam Trap:</b> Soaps fail in hard water because they form insoluble calcium/magnesium stearate scum, but synthetic detergents lather easily in hard water.<br>• <b>🎯 Next Exam Twist:</b> Detergents with branched hydrocarbon chains are non-biodegradable and cause environmental foaming; hence linear alkylbenzene sulphonates (LAS) are preferred.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> साबुन = उच्च वसीय अम्लों के सोडियम/पोटेशियम लवण (कार्बोक्सिलेट, -COONa); डिटर्जेंट = <b>एल्काइल बेंजीन सल्फोनेट</b> (-SO₃Na) लवण।<br>• <b>⚠️ परीक्षा ट्रैप:</b> साबुन कठोर जल में अघुलनशील अवक्षेप (स्कम) बनाकर व्यर्थ हो जाते हैं, जबकि डिटर्जेंट कठोर जल में भी झाग उत्पन्न कर कार्य करते हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> शाखित हाइड्रोकार्बन श्रृंखला वाले अपमार्जक जैव-अनिम्नीकरणीय (non-biodegradable) होते हैं, इसलिए आजकल रेखीय एल्काइल बेंजीन सल्फोनेट (LAS) का उपयोग किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Cationic detergents, such as cetyltrimethylammonium bromide, have germicidal properties and are used in hair conditioners and hospital disinfectants.",
+      "hi": "धनायनिक डिटर्जेंट (जैसे सेटिलट्राइमेथिलअमोनियम ब्रोमाइड) में कीटाणुनाशक गुण होते हैं और इनका उपयोग हेयर कंडीशनर तथा अस्पतालों के कीटाणुनाशकों में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p56_7_2",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Prelims",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Soap removes grease by:",
+      "hi": "साबुन, ग्रीज को हटाता है-"
+    },
+    "options": {
+      "en": [
+        "Coagulation",
+        "Adsorption",
+        "Emulsification",
+        "Osmosis",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "स्कंदन द्वारा",
+        "अधिशोषण द्वारा",
+        "पायसीकरण द्वारा",
+        "परासरण द्वारा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Soap molecules have an amphiphilic structure: a hydrophobic hydrocarbon tail and a hydrophilic ionic head (-COO⁻Na⁺).<br>• During washing, the hydrophobic tails trap grease/oil drops while the ionic heads interact with water, forming spherical clusters called <b>micelles</b>.<br>• This forms a stable dispersion of oil droplets suspended in water, a process known as <b>emulsification</b>, allowing the grease to be easily rinsed away.",
+      "hi": "• <b>अवधारणा:</b> साबुन के अणु उभयधर्मी (amphiphilic) होते हैं: एक जल-विरोधी (हाइड्रोफोबिक) हाइड्रोकार्बन पूंछ और एक जल-स्नेही (हाइड्रोफिलिक) आयनिक सिरा (-COO⁻Na⁺)।<br>• सफाई के दौरान, जल-विरोधी सिरा तेल/ग्रीज की बूंदों से जुड़कर 'मिसेल' बनाता है, जबकि जल-स्नेही सिरा जल के संपर्क में रहता है।<br>• यह जल में तेल का एक स्थिर पायस बनाता है; इस परिघटना को <b>पायसीकरण (Emulsification)</b> कहते हैं, जिससे ग्रीज जल के साथ बहकर अलग हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Coagulation:</b> Aggregation and precipitation of colloidal particles by adding an electrolyte (e.g., alum purifying muddy water).<br>• <b>Adsorption:</b> Accumulation of molecular species at a solid or liquid surface (e.g., charcoal adsorbing toxic gases).<br>• <b>Osmosis:</b> Movement of solvent molecules across a semipermeable membrane from low to high solute concentration.",
+      "hi": "• <b>स्कंदन (Coagulation):</b> कोलॉइडी कणों का अवक्षेपण या जमना (जैसे फिटकरी द्वारा गंदे पानी को साफ करना)।<br>• <b>अधिशोषण (Adsorption):</b> किसी ठोस या द्रव की सतह पर अणुओं का जमाव (जैसे चारकोल द्वारा गैसों का अवशोषण)।<br>• <b>परासरण (Osmosis):</b> अर्धपारगम्य झिल्ली के माध्यम से विलायक के अणुओं का कम सांद्रता से अधिक सांद्रता की ओर गमन।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Emulsification = dispersing one liquid into another immiscible liquid (oil in water); Saponification = alkaline hydrolysis of fats/oils to manufacture soap.<br>• <b>🎯 Next Exam Twist:</b> The critical micelle concentration (CMC) is the minimum concentration of surfactant above which micelle formation spontaneously takes place.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पायसीकरण (Emulsification) = दो अमिश्रणीय द्रवों (जैसे तेल और पानी) का मिश्रण बनाना; साबुनीकरण (Saponification) = वसा/तेल का क्षारीय जल-अपघटन करके साबुन बनाना।<br>• <b>🎯 अगला संभावित सवाल:</b> क्रांतिक मिसेल सांद्रता (CMC) वह न्यूनतम सांद्रता है जिसके ऊपर मिसेल का निर्माण स्वतः शुरू होता है।"
+    },
+    "didYouKnow": {
+      "en": "Soap solutions exhibit the Tyndall effect because soap micelles are large enough (within the colloidal range of 1 nm to 1000 nm) to scatter visible light.",
+      "hi": "साबुन का घोल टिंडल प्रभाव दर्शाता है क्योंकि साबुन के मिसेल कोलॉइडी आकार (1 से 1000 nm) के होते हैं, जो दृश्य प्रकाश की किरणों का प्रकीर्णन कर देते हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p57_1_3",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is a detergent?",
+      "hi": "अपमार्जक (Detergent) क्या है?"
+    },
+    "options": {
+      "en": [
+        "Soap",
+        "Medicine",
+        "Catalyst",
+        "Cleaning agent"
+      ],
+      "hi": [
+        "साबुन",
+        "ओषधि",
+        "उत्प्रेरक",
+        "शोधन अभिकर्त्ता"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Detergents are synthetic surfactants or cleaning agents that emulsify oils and grease in water, allowing them to be washed away easily.<br>• <b>Cleaning Action:</b> Unlike traditional soaps, modern synthetic detergents do not form insoluble precipitates (scum) in hard water containing calcium and magnesium ions.",
+      "hi": "• <b>अवधारणा:</b> अपमार्जक ऐसे सिंथेटिक सर्फेक्टेंट या शोधन अभिकर्त्ता हैं जो पानी में तेल और ग्रीस का पायसीकरण करते हैं, जिससे वे आसानी से धुल जाते हैं।<br>• <b>सफाई प्रक्रिया:</b> पारंपरिक साबुन के विपरीत, आधुनिक सिंथेटिक डिटर्जेंट कठोर पानी में कैल्शियम और मैग्नीशियम आयनों के साथ अघुलनशील तलछट (स्कum) नहीं बनाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Soap is a specific metallic salt of long-chain fatty acids, whereas detergents encompass a broader category of synthetic cleaning compounds.<br>• <b>Option (b):</b> Medicines are chemical substances used for treating diseases, not for cleaning surfaces.<br>• <b>Option (c):</b> Catalysts are substances that alter the rate of a chemical reaction without being consumed.",
+      "hi": "• <b>विकल्प (a):</b> साबुन लंबी श्रृंखला वाले वसीय अम्लों का एक विशिष्ट धात्विक लवण है, जबकि अपमार्जक सिंथेटिक सफाई यौगिकों की एक व्यापक श्रेणी है।<br>• <b>विकल्प (b):</b> ओषधियाँ बीमारियों के इलाज के लिए प्रयुक्त रासायनिक पदार्थ हैं, न कि सतहों को साफ करने के लिए।<br>• <b>विकल्प (c):</b> उत्प्रेरक वे पदार्थ हैं जो बिना उपभोग किए रासायनिक प्रतिक्रिया की दर को बदलते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Soap = Sodium/Potassium salts of fatty acids (precipitates in hard water) vs Detergent = Sodium alkyl sulphates/sulphonates (effective in hard water).<br><br>• <b>⚠️ Exam Trap:</b> Do not confuse detergents with catalysts or medicines merely because they are chemical formulations.<br><br>• <b>🎯 Next Exam Twist:</b> Questions frequently test why synthetic detergents work in hard water while soaps fail.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> साबुन = वसीय अम्लों के सोडियम/पोटैशियम लवण (कठोर जल में अवक्षेप बनाते हैं) बनाम अपमार्जक = सोडियम एल्किल सल्फेट/सल्फोनेट्स (कठोर जल में प्रभावी)।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> केवल रासायनिक यौगिक होने के कारण अपमार्जकों को उत्प्रेरक या ओषधि न समझें।<br><br>• <b>🎯 अगला संभावित सवाल:</b> अक्सर यह पूछा जाता है कि कठोर जल में साबुन क्यों असफल होते हैं जबकि सिंथेटिक डिटर्जेंट काम करते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Historical Context:</b> Synthetic detergents were developed primarily during World War I and II due to shortages of animal and vegetable fats used in soap making.<br>• <b>PYQ Link:</b> BPSC frequently asks about cleansing agents and water hardness in chemistry sections.",
+      "hi": "• <b>ऐतिहासिक संदर्भ:</b> साबुन बनाने में प्रयुक्त होने वसा की कमी के कारण प्रथम और द्वितीय विश्व युद्ध के दौरान सिंथेटिक डिटर्जेंट विकसित किए गए थे।<br>• <b>PYQ लिंक:</b> BPSC रसायन विज्ञान खंड में सफाई एजेंटों और पानी की कठोरता के बारे में अक्सर पूछता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p57_2_4",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following substances is used in making soap?",
+      "hi": "निम्न में से कौन-सा पदार्थ साबुन बनाने में प्रयुक्त होता है?"
+    },
+    "options": {
+      "en": [
+        "Vegetable oil",
+        "Mobile oil",
+        "Kerosene oil",
+        "Cutting oil"
+      ],
+      "hi": [
+        "वनस्पति तेल",
+        "मोबिल तेल",
+        "केरोसिन तेल",
+        "कटिंग तेल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Saponification is the alkaline hydrolysis of triglycerides (fats or vegetable oils) using sodium hydroxide to yield soap (sodium salts of fatty acids) and glycerol.<br>• <b>Selection:</b> Vegetable oils contain triglycerides with long hydrocarbon chains essential for soap formation.",
+      "hi": "• <b>अवधारणा:</b> साबुनीकरण सोडियम हाइड्रॉक्साइड का उपयोग करके ट्राइग्लिसराइड्स (वसा या वनस्पति तेल) का क्षारीय जलअपघटन है जिससे साबुन (वसीय अम्लों के सोडियम लवण) और ग्लिसरॉल प्राप्त होते हैं।<br>• <b>चयन:</b> वनस्पति तेलों में लंबी हाइड्रोकार्बन श्रृंखला वाले ट्राइग्लिसराइड्स होते हैं जो साबुन के निर्माण के लिए आवश्यक हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (b):</b> Mobile oil is a petroleum-derived lubricant composed of hydrocarbons, lacking the ester bonds needed for saponification.<br>• <b>Option (c):</b> Kerosene oil is a combustible hydrocarbon mixture obtained from petroleum, unsuitable for soap production.<br>• <b>Option (d):</b> Cutting oil is used as a coolant and lubricant in machining operations, not for manufacturing soaps.",
+      "hi": "• <b>विकल्प (b):</b> मोबिल तेल हाइड्रोकार्बन से बना पेट्रोलियम-व्युत्पन्न स्नेहक है, जिसमें साबुनीकरण के लिए आवश्यक एस्टर बांड नहीं होते हैं।<br>• <b>विकल्प (c):</b> केरोसिन तेल पेट्रोलियम से प्राप्त ज्वलनशील हाइड्रोकार्बन मिश्रण है, जो साबुन उत्पादन के लिए अनुपयुक्त है।<br>• <b>विकल्प (d):</b> कटिंग तेल का उपयोग मशीनी कार्यों में शीतलक और स्नेहक के रूप में किया जाता है, साबुन निर्माण के लिए नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Vegetable/Animal fats (Esters) undergo saponification vs Petroleum oils (Hydrocarbons) do not.<br><br>• <b>⚠️ Exam Trap:</b> Students often confuse industrial lubricants (mobile/cutting oil) with biological fats/oils.<br><br>• <b>🎯 Next Exam Twist:</b> Expect questions on the byproduct of saponification (Glycerol).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वनस्पति/पशु वसा (एस्टर) साबुनीकरण से गुजरते हैं बनाम पेट्रोलियम तेल (हाइड्रोकार्बन) नहीं।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> छात्र अक्सर औद्योगिक स्नेहक (मोबिल/कटिंग ऑयल) को जैविक वसा/तेल के साथ भ्रमित कर देते हैं।<br><br>• <b>🎯 अगला संभावित सवाल:</b> साबुनीकरण के उपोत्पाद (ग्लिसरॉल) पर प्रश्न पूछे जाने की उम्मीद रखें।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Process Fact:</b> Glycerol (glycerin) is recovered as a valuable byproduct during the commercial manufacture of soap.<br>• <b>PYQ Link:</b> BPSC frequently tests basic organic reactions like saponification.",
+      "hi": "• <b>प्रक्रिया तथ्य:</b> साबुन के व्यावसायिक निर्माण के दौरान ग्लिसरॉल (ग्लिसरीन) को एक मूल्यवान उपोत्पाद के रूप में पुनर्प्राप्त किया जाता है।<br>• <b>PYQ लिंक:</b> BPSC अक्सर साबुनीकरण जैसी बुनियादी कार्बनिक प्रतिक्रियाओं का परीक्षण करता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p57_3_5",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The cause of permanent hardness of water is:",
+      "hi": "जल की स्थायी कठोरता का कारण है-"
+    },
+    "options": {
+      "en": [
+        "Calcium carbonate",
+        "Chlorides and sulphates of calcium and magnesium",
+        "Chlorides and sulphates of sodium and potassium",
+        "None of the above"
+      ],
+      "hi": [
+        "कैल्शियम कार्बोनेट",
+        "कैल्शियम तथा मैग्‍नीशियम के क्‍लोराइड और सल्फेट",
+        "सोडियम तथा पोटैशियम के क्‍लोराइड और सल्फेट",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Permanent water hardness is caused by the presence of soluble dissolved salts of calcium and magnesium, specifically chlorides (CaCl₂, MgCl₂) and sulphates (CaSO₄, MgSO₄).<br>• <b>Mechanism:</b> Unlike temporary hardness caused by bicarbonates, permanent hardness cannot be removed by boiling.",
+      "hi": "• <b>अवधारणा:</b> जल की स्थायी कठोरता कैल्शियम और मैग्नीशियम के घुलनशील घुले हुए लवणों, विशेष रूप से क्लोराइड (CaCl₂, MgCl₂) और सल्फेट्स (CaSO₄, MgSO₄) की उपस्थिति के कारण होती है।<br>• <b>क्रियाविधि:</b> बाइकार्बोनेट के कारण होने वाली अस्थायी कठोरता के विपरीत, स्थायी कठोरता को उबालकर दूर नहीं किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Calcium carbonate is virtually insoluble in pure water and does not contribute to dissolved water hardness.<br>• <b>Option (c):</b> Chlorides and sulphates of sodium and potassium do not cause water hardness.<br>• <b>Option (d):</b> Incorrect since option (b) correctly states the exact cause.",
+      "hi": "• <b>विकल्प (a):</b> कैल्शियम कार्बोनेट शुद्ध पानी में लगभग अघुलनशील है और घुली हुई पानी की कठोरता में योगदान नहीं देता है।<br>• <b>विकल्प (c):</b> सोडियम और पोटैशियम के क्लोराइड और सल्फेट पानी की कठोरता का कारण नहीं बनते हैं।<br>• <b>विकल्प (d):</b> गलत है क्योंकि विकल्प (b) सही कारण बताता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Temporary Hardness = Bicarbonates of Ca & Mg (removed by boiling) vs Permanent Hardness = Chlorides & Sulphates of Ca & Mg (removed by washing soda/ion-exchange).<br><br>• <b>⚠️ Exam Trap:</b> Carbonates are insoluble, whereas chlorides and sulphates remain dissolved and cause hardness.<br><br>• <b>🎯 Next Exam Twist:</b> Chemical softening methods like Clark's process or Permutit process are frequently targeted in competitive exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अस्थायी कठोरता = Ca और Mg के बाइकार्बोनेट (उबालकर दूर किया जाता है) बनाम स्थायी कठोरता = Ca और Mg के क्लोराइड और सल्फेट (वाशिंग सोडा/आयन-एक्सचेंज द्वारा दूर किया जाता है)।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> कार्बोनेट अघुलनशील होते हैं, जबकि क्लोराइड और सल्फेट घुले रहते हैं और कठोरता पैदा करते हैं।<br><br>• <b>🎯 अगला संभावित सवाल:</b> क्लार्क की प्रक्रिया या पर्म्यूटिट प्रक्रिया जैसी रासायनिक नरमी विधियों को प्रतियोगी परीक्षाओं में अक्सर लक्षित किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Real-World Application:</b> Hard water wastes soap because soap molecules react with Ca²⁺ and Mg²⁺ ions to form an insoluble grey precipitate (scum) before lathering can begin.<br>• <b>PYQ Link:</b> Water hardness is a perennial favorite across BPSC, SSC, and Railway exams.",
+      "hi": "• <b>वास्तविक दुनिया का अनुप्रयोग:</b> कठोर पानी साबुन की बर्बादी करता है क्योंकि झाग बनने से पहले साबुन के अणु Ca²⁺ और Mg²⁺ आयनों के साथ प्रतिक्रिया करके एक अघुलनशील भूरा तलछट बनाते हैं।<br>• <b>PYQ लिंक:</b> पानी की कठोरता BPSC, SSC और रेलवे परीक्षाओं में एक सदाबहार पसंदीदा विषय है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p57_4_1",
+    "subject": "Science",
+    "topic": "Agriculture & Fertilizers (Urea Gold)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Elements present in urea are:",
+      "hi": "यूरिया में उपस्थित होने वाले तत्व हैं-"
+    },
+    "options": {
+      "en": [
+        "C, H, O",
+        "C, N, O",
+        "C, H, N",
+        "C, H, N, O",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "C, H, O",
+        "C, N, O",
+        "C, H, N",
+        "C, H, N, O",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Urea (carbamide) is an organic compound with the chemical formula CO(NH₂)₂ or NH₂CONH₂.<br>• <b>Composition:</b> Analyzing its molecular structure reveals it contains Carbon (C), Hydrogen (H), Nitrogen (N), and Oxygen (O). It contains approximately 46.67% nitrogen.",
+      "hi": "• <b>अवधारणा:</b> यूरिया (कार्बामाइड) रासायनिक सूत्र CO(NH₂)₂ या NH₂CONH₂ वाला एक कार्बनिक यौगिक है।<br>• <b>संरचना:</b> इसकी आणविक संरचना का विश्लेषण करने पर पता चलता है कि इसमें कार्बन (C), हाइड्रोजन (H), नाइट्रोजन (N) और ऑक्सीजन (O) होते हैं। इसमें लगभग 46.67% नाइट्रोजन होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a), (b), (c):</b> Each of these options omits at least one essential elemental constituent (Carbon, Hydrogen, Nitrogen, or Oxygen) present in urea's molecular formula.",
+      "hi": "• <b>विकल्प (a), (b), (c):</b> इनमें से प्रत्येक विकल्प यूरिया के आणविक सूत्र में मौजूद कम से कम एक आवश्यक तार्किक घटक (कार्बन, हाइड्रोजन, नाइट्रोजन, या ऑक्सीजन) को छोड़ देता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Formula recall: CO(NH₂)₂ → C (Carbon), O (Oxygen), N (Nitrogen - 2 atoms), H (Hydrogen - 4 atoms). All four elements are present.<br><br>• <b>⚠️ Exam Trap:</b> BPSC's 5-option format often uses option (d) for comprehensive combinations or option (e) for multiple correct choices.<br><br>• <b>🎯 Next Exam Twist:</b> Questions on nitrogen percentage in urea (46.67%) are standard across state PCS exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सूत्र स्मरण: CO(NH₂)₂ → C (कार्बन), O (ऑक्सीजन), N (नाइट्रोजन - 2 परमाणु), H (हाइड्रोजन - 4 परमाणु)। चारों तत्व मौजूद हैं।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> BPSC का 5-विकल्प प्रारूप अक्सर व्यापक संयोजनों के लिए विकल्प (d) या कई सही विकल्पों के लिए विकल्प (e) का उपयोग करता है।<br><br>• <b>🎯 अगला संभावित सवाल:</b> यूरिया में नाइट्रोजन प्रतिशत (46.67%) पर प्रश्न राज्य पीसीएस परीक्षाओं में मानक हैं।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Historical Fact:</b> Urea was the first organic compound to be synthesized from inorganic starting materials (ammonium cyanate) by Friedrich Wöhler in 1828, striking a blow against vitalism.<br>• <b>PYQ Link:</b> Essential fertilizer chemistry is a staple topic in BPSC Prelims.",
+      "hi": "• <b>ऐतिहासिक तथ्य:</b> यूरिया 1828 में फ्रेडरिक वोहलर द्वारा अकार्बनिक शुरुआती सामग्रियों (अमोनियम साइनेट) से संश्लेषित किया जाने वाला पहला कार्बनिक यौगिक था।<br>• <b>PYQ लिंक:</b> आवश्यक उर्वरक रसायन विज्ञान BPSC प्रीलिम्स में एक प्रमुख विषय है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p57_5_2",
+    "subject": "Science",
+    "topic": "Agriculture & Fertilizers (Urea Gold)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which component of fertilizer is used to encourage rapid growth?",
+      "hi": "उर्वरक के किस घटक का उपयोग शीघ्र विकास को प्रोत्साहित करने के लिए किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Potassium",
+        "Nitrogen",
+        "Oxygen",
+        "Phosphorus"
+      ],
+      "hi": [
+        "पोटैशियम",
+        "नाइट्रोजन",
+        "ऑक्सीजन",
+        "फॉस्फोरस"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Phosphorus is a primary macronutrient essential for stimulating early root and plant growth (Stimulating Early Growth), transferring solar energy to plants via ATP, and accelerating plant maturity.<br>• <b>Role:</b> It plays a vital role in cell division and the development of root systems.",
+      "hi": "• <b>अवधारणा:</b> फॉस्फोरस एक प्राथमिक मैक्रोन्यूट्रिएंट है जो प्रारंभिक जड़ और पौधों की वृद्धि को प्रोत्साहित करने (Stimulating Early Growth), ATP के माध्यम से पौधों को सौर ऊर्जा स्थानांतरित करने और पौधों की परिपक्वता में तेजी लाने के लिए आवश्यक है।<br>• <b>भूमिका:</b> यह कोशिका विभाजन और जड़ प्रणाली के विकास में महत्वपूर्ण भूमिका निभाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (a):</b> Potassium (K) primarily regulates water balance, disease resistance, and enzyme activation in plants.<br>• <b>Option (b):</b> Nitrogen (N) promotes lush vegetative leaf growth and green color, but phosphorus is specifically noted for stimulating early root/growth and maturity.<br>• <b>Option (c):</b> Oxygen is taken up from air/water but is not applied as a primary fertilizer component for growth stimulation.",
+      "hi": "• <b>विकल्प (a):</b> पोटैशियम (K) मुख्य रूप से पौधों में जल संतुलन, रोग प्रतिरोधक क्षमता और एंजाइम सक्रियण को नियंत्रित करता है।<br>• <b>विकल्प (b):</b> नाइट्रोजन (N) हरी पत्तियों की वृद्धि को बढ़ावा देता है, लेकिन फॉस्फोरस विशेष रूप से प्रारंभिक जड़/वृद्धि और परिपक्वता को उत्तेजित करने के लिए जाना जाता है।<br>• <b>विकल्प (c):</b> ऑक्सीजन हवा/पानी से ली जाती है लेकिन विकास उत्तेजना के लिए प्राथमिक उर्वरक घटक के रूप में लागू नहीं की जाती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> N = Vegetative Leaf Growth vs P = Early Root Growth & Maturity vs K = Disease Resistance & Hardiness.<br><br>• <b>⚠️ Exam Trap:</b> Don't confuse Nitrogen's general vegetative growth role with Phosphorus's specific role in early growth stimulation and energy transfer.<br><br>• <b>🎯 Next Exam Twist:</b> NPK fertilizer ratio questions are highly common in agricultural science segments.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> N = वानस्पतिक पत्ते की वृद्धि बनाम P = प्रारंभिक जड़ की वृद्धि और परिपक्वता बनाम K = रोग प्रतिरोधक क्षमता और मजबूती।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> प्रारंभिक विकास उत्तेजना और ऊर्जा हस्तांतरण में फॉस्फोरस की विशिष्ट भूमिका के साथ नाइट्रोजन की सामान्य वानस्पतिक वृद्धि भूमिका को भ्रमित न करें।<br><br>• <b>🎯 अगला संभावित सवाल:</b> NPK उर्वरक अनुपात प्रश्न कृषि विज्ञान खंडों में बहुत आम हैं।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Agronomy Fact:</b> Phosphorus is often immobile in soil, which is why placement close to the root zone during sowing is critical for early crop establishment.<br>• <b>PYQ Link:</b> BPSC 70th Pre featured this updated question testing fundamental agronomic chemistry.",
+      "hi": "• <b>कृषि विज्ञान तथ्य:</b> फॉस्फोरस अक्सर मिट्टी में अचल होता है, यही कारण है कि बुवाई के दौरान जड़ क्षेत्र के करीब रखना शुरुआती फसल स्थापना के लिए महत्वपूर्ण है।<br>• <b>PYQ लिंक:</b> BPSC 70वीं प्री में बुनियादी कृषि रसायन विज्ञान का परीक्षण करने वाला यह अद्यतन प्रश्न शामिल था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p57_6_1",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following compounds is known as a night-glowing pigment?",
+      "hi": "नीचे से रात में चमकने वाले वर्णक के रूप में कौन-सा यौगिक जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Europium doped strontium aluminate",
+        "Copper sulphide doped zinc oxide",
+        "Barium sulphate doped copper carbonate",
+        "Boron oxide doped copper sulphate"
+      ],
+      "hi": [
+        "यूरोपियम डोप्ड स्ट्रोंटियम एलुमिनेट",
+        "कॉपर सल्फाइड डोप्ड जिंक ऑक्साइड",
+        "बेरियम सल्फेट डोप्ड कॉपर कार्बोनेट",
+        "बोरॉन ऑक्साइड डोप्ड कॉपर सल्फेट"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Night-glowing pigments (phosphorescent materials) absorb light energy and slowly release it over extended periods in the dark.<br>• <b>Application:</b> Europium-doped strontium aluminate (SrAl₂O₄:Eu²⁺,Dy³⁺) is widely recognized as a highly efficient photoluminescent pigment used for night-glowing applications.",
+      "hi": "• <b>अवधारणा:</b> रात में चमकने वाले वर्णक (फॉस्फोरसेंट सामग्री) प्रकाश ऊर्जा को अवशोषित करते हैं और अंधेरे में लंबे समय तक इसे धीरे-धीरे छोड़ते हैं।<br>• <b>अनुप्रयोग:</b> यूरोपियम-डोप्ड स्ट्रोंटियम एलुमिनेट (SrAl₂O₄:Eu²⁺,Dy³⁺) व्यापक रूप से रात में चमकने वाले अनुप्रयोगों के लिए उपयोग किए जाने वाले अत्यधिक कुशल फोटोлюмиinescent वर्णक के रूप में मान्यता प्राप्त है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (b), (c), (d):</b> These alternate chemical combinations lack the exceptional phosphorescent quantum yield and long persistence time characteristic of europium-doped strontium aluminate in commercial glowing applications.",
+      "hi": "• <b>विकल्प (b), (c), (d):</b> इन वैकल्पिक रासायनिक संयोजनों में वाणिज्यिक चमकते अनुप्रयोगों में यूरोपियम-डोप्ड स्ट्रोंटियम एलुमिनेट की असाधारण फॉस्फोरसेंट क्वांटम उपज और लंबी दृढ़ता समय की कमी होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Phosphorescence (glow-in-the-dark, slow release) vs Fluorescence (immediate emission upon excitation). Europium-doped strontium aluminate is the premier phosphorescent pigment.<br><br>• <b>⚠️ Exam Trap:</b> Watch out for similar-sounding metal oxide/sulphide dopants designed to distract candidates.<br><br>• <b>🎯 Next Exam Twist:</b> Advanced materials science questions featuring rare-earth dopants (like Europium) are increasingly featured in 71st BPSC pattern exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> फॉस्फोरसेंस (अंधेरे में चमक, धीमी रिलीज़) बनाम फ़्लोरोसेंस (उत्तेजना पर तत्काल उत्सर्जन)। यूरोपियम-डोप्ड स्ट्रोंटियम एलुमिनेट प्रमुख फॉस्फोरसेंट वर्णक है।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> उम्मीदवारों को विचलित करने के लिए डिज़ाइन किए गए समान लगने वाले धातु ऑक्साइड/सल्फाइड डोपेंट से सावधान रहें।<br><br>• <b>🎯 अगला संभावित सवाल:</b> दुर्लभ-पृथ्वी डोपेंट (जैसे यूरोपियम) की विशेषता वाले उन्नत सामग्री विज्ञान प्रश्न 71वें BPSC पैटर्न परीक्षाओं में तेजी से प्रदर्शित हो रहे हैं।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Advanced Tech:</b> Europium-doped strontium aluminate glows roughly 10 times brighter and longer than older zinc sulfide-based phosphorescent materials.<br>• <b>PYQ Link:</b> 71st BPSC Prelims introduced cutting-edge materials and pigment technology questions.",
+      "hi": "• <b>उन्नत तकनीक:</b> यूरोपियम-डोप्ड स्ट्रोंटियम एलुमिनेट पुराने जिंक सल्फाइड-आधारित फॉस्फोरसेंट सामग्रियों की तुलना में लगभग 10 गुना अधिक उज्ज्वल और लंबे समय तक चमकता है।<br>• <b>PYQ लिंक:</b> 71वें BPSC प्रीलिम्स ने अत्याधुनिक सामग्री और वर्णक प्रौद्योगिकी के प्रश्न पेश किए।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p57_7_2",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which material is used for smart films?",
+      "hi": "स्मार्ट फिल्म के लिए किस सामग्री का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Indium tin oxide",
+        "Calcium carbonate",
+        "Zinc chloride",
+        "Silica"
+      ],
+      "hi": [
+        "इंडियम टिन ऑक्साइड",
+        "कैल्शियम कार्बोनेट",
+        "जिंक क्‍लोराइड",
+        "सिलिका"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Indium Tin Oxide (ITO) is a transparent and electrically conductive ternary composition of indium, tin, and oxygen.<br>• <b>Application:</b> Because of its high electrical conductivity and optical transparency, ITO is widely used as a transparent conductive coating in smart films, liquid crystal displays (LCDs), touch screens, and smart glass.",
+      "hi": "• <b>अवधारणा:</b> इंडियम टिन ऑक्साइड (ITO) इंडियम, टिन और ऑक्सीजन की एक पारदर्शी और विद्युत रूप से प्रवाहकीय ternary संरचना है।<br>• <b>अनुप्रयोग:</b> इसकी उच्च विद्युत चालकता और ऑप्टिकल पारदर्शिता के कारण, ITO का व्यापक रूप से स्मार्ट फिल्मों, लिक्विड क्रिस्टल डिस्प्ले (LCDs), टच स्क्रीन और स्मार्ट ग्लास में पारदर्शी प्रवाहकीय कोटिंग के रूप में उपयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option (b):</b> Calcium carbonate is an opaque mineral filler used in paints, plastics, and paper, lacking electrical conductivity.<br>• <b>Option (c):</b> Zinc chloride is a chemical reagent used as a flux and in textile processing, not for transparent electronic films.<br>• <b>Option (d):</b> Silica is an electrical insulator used in glassmaking and electronics substrates, not as a transparent conducting electrode film.",
+      "hi": "• <b>विकल्प (b):</b> कैल्शियम कार्बोनेट पेंट, प्लास्टिक और कागज में प्रयुक्त अपारदर्शी खनिज फिलर है, जिसमें विद्युत चालकता का अभाव होता है।<br>• <b>विकल्प (c):</b> जिंक क्लोराइड फ्लक्स के रूप में और कपड़ा प्रसंस्करण में प्रयुक्त रासायनिक अभिकर्मक है, पारदर्शी इलेक्ट्रॉनिक फिल्मों के लिए नहीं।<br>• <b>विकल्प (d):</b> सिलिका कांच बनाने और इलेक्ट्रॉनिक्स सबस्ट्रेट्स में प्रयुक्त विद्युत इंसुलेटर है, पारदर्शी प्रवाहकीय इलेक्ट्रोड फिल्म के रूप में नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> ITO (Indium Tin Oxide) = Transparent conductor for smart films/touchscreens vs Silica/CaCO₃ = Insulators/fillers.<br><br>• <b>⚠️ Exam Trap:</b> Don't confuse common minerals like silica or calcium carbonate with advanced semiconductor/transparent conductor oxides.<br><br>• <b>🎯 Next Exam Twist:</b> Questions on transparent electronics and conductive polymers/oxides are high-yield areas in modern state PCS and UPSC exams.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ITO (इंडियम टिन ऑक्साइड) = स्मार्ट फिल्मों/टचस्क्रीन के लिए पारदर्शी कंडक्टर बनाम सिलिका/CaCO₃ = इंसुलेटर/फिलर।<br><br>• <b>⚠️ परीक्षा ट्रैप:</b> सिलिका या कैल्शियम कार्बोनेट जैसे सामान्य खनिजों को उन्नत सेमीकंडक्टर/पारदर्शी कंडक्टर ऑक्साइड के साथ भ्रमित न करें।<br><br>• <b>🎯 अगला संभावित सवाल:</b> पारदर्शी इलेक्ट्रॉनिक्स और प्रवाहकीय पॉलिमर/ऑक्साइड पर प्रश्न आधुनिक राज्य पीसीएस और UPSC परीक्षाओं में उच्च-उपज वाले क्षेत्र हैं।"
+    },
+    "didYouKnow": {
+      "en": "• <b>Modern Tech:</b> Smart films switch from opaque to transparent upon applying an electrical voltage, a phenomenon made possible entirely by transparent conducting oxide layers like ITO.<br>• <b>PYQ Link:</b> Emerging technology and advanced materials chemistry questions are now regular features in contemporary BPSC exams.",
+      "hi": "• <b>आधुनिक तकनीक:</b> स्मार्ट फिल्में विद्युत वोल्टेज लागू होने पर अपारदर्शी से पारदर्शी हो जाती हैं, यह घटना पूरी तरह से ITO जैसी पारदर्शी प्रवाहकीय ऑक्साइड परतों द्वारा संभव बनाई गई है।<br>• <b>PYQ लिंक:</b> उभरती हुई तकनीक और उन्नत सामग्री रसायन विज्ञान के प्रश्न समकालीन BPSC परीक्षाओं में नियमित विशेषताएं हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p58_1_3",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a radioactive element?",
+      "hi": "निम्नलिखित में से कौन-सा रेडियोधर्मी तत्व नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Uranium",
+        "Radium",
+        "Thorium",
+        "Cadmium",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "यूरेनियम",
+        "रेडियम",
+        "थोरियम",
+        "कैडमियम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Radioactive elements are those with unstable nuclei that decay over time, emitting radiation. Cadmium (Cd) is a stable transition metal (Atomic Number 48). • Cadmium is non-radioactive and is primarily used in nickel-cadmium (Ni-Cd) rechargeable batteries.",
+      "hi": "• <b>अवधारणा:</b> रेडियोधर्मी तत्व वे होते हैं जिनके नाभिक अस्थिर होते हैं और समय के साथ क्षय होकर विकिरण उत्सर्जित करते हैं। कैडमियम (Cd) एक स्थिर संक्रमण धातु है (परमाणु क्रमांक 48)। • कैडमियम रेडियोधर्मी नहीं है और इसका मुख्य उपयोग निकेल-कैडमियम (Ni-Cd) रिचार्जेबल बैटरी में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Uranium (U), Radium (Ra), and Thorium (Th) are naturally occurring radioactive elements. Uranium-238 and Thorium-232 are key isotopes used in nuclear reactors.",
+      "hi": "• यूरेनियम (U), रेडियम (Ra) और थोरियम (Th) प्राकृतिक रूप से पाए जाने वाले रेडियोधर्मी तत्व हैं। यूरेनियम-238 और थोरियम-232 परमाणु रिएक्टरों में उपयोग किए जाने वाले प्रमुख समस्थानिक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cadmium (Cd) is a toxic heavy metal, not a radioactive one. Don't confuse it with radioactive isotopes like Radium or Uranium. • <b>🎯 Next Exam Twist:</b> Questions on 'Transition Metals' often feature Cadmium due to its toxicity and battery application.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कैडमियम (Cd) एक विषैली भारी धातु है, रेडियोधर्मी नहीं। इसे रेडियम या यूरेनियम जैसे रेडियोधर्मी समस्थानिकों के साथ भ्रमित न करें। • <b>🎯 अगला संभावित सवाल:</b> 'संक्रमण धातुओं' (Transition Metals) पर पूछे जाने वाले प्रश्नों में कैडमियम की विषाक्तता और बैटरी अनुप्रयोग पर अक्सर सवाल आते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Cadmium was discovered in 1817 by Friedrich Stromeyer. It is often found as an impurity in zinc ores.",
+      "hi": "कैडमियम की खोज 1817 में फ्रेडरिक स्ट्रोमेयर ने की थी। यह अक्सर जस्ता (जिंक) अयस्कों में अशुद्धि के रूप में पाया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p58_2_4",
+    "subject": "Science",
+    "topic": "Chemistry (Greenhouse Gases)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "65th BPSC Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "65th BPSC Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the best fire extinguisher?",
+      "hi": "निम्न में से सबसे अच्छा अग्निशामक कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Soil",
+        "Water",
+        "Oxygen",
+        "Carbon dioxide",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मिट्टी",
+        "जल",
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fire requires oxygen to sustain combustion. Carbon dioxide (CO₂) is heavier than air and displaces oxygen around the fire, effectively smothering it. • It is preferred because it does not leave residue and is non-conductive, making it safe for electrical fires.",
+      "hi": "• <b>अवधारणा:</b> आग को जलने के लिए ऑक्सीजन की आवश्यकता होती है। कार्बन डाइऑक्साइड (CO₂) हवा से भारी होती है और आग के चारों ओर से ऑक्सीजन को हटा देती है, जिससे आग बुझ जाती है। • इसे प्राथमिकता दी जाती है क्योंकि यह कोई अवशेष नहीं छोड़ती और विद्युत का कुचालक है, जिससे यह बिजली की आग के लिए सुरक्षित है।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen supports combustion and would fuel the fire. Water is effective for wood/paper fires but dangerous for electrical or oil fires (as it can spread oil or conduct electricity).",
+      "hi": "• ऑक्सीजन दहन का समर्थन करती है और आग को और भड़काएगी। जल लकड़ी/कागज की आग के लिए प्रभावी है, लेकिन विद्युत या तेल की आग के लिए खतरनाक है (क्योंकि यह तेल को फैला सकता है या विद्युत का संचालन कर सकता है)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> CO₂ is the standard for electrical fires; Water is for Class A (solid) fires. • <b>🎯 Next Exam Twist:</b> Why is CO₂ used in fire extinguishers? Because it is non-combustible and heavier than oxygen.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> CO₂ विद्युत आग के लिए मानक है; जल क्लास A (ठोस) आग के लिए है। • <b>🎯 अगला संभावित सवाल:</b> अग्निशामक यंत्रों में CO₂ का उपयोग क्यों किया जाता है? क्योंकि यह अज्वलनशील है और ऑक्सीजन से भारी है।"
+    },
+    "didYouKnow": {
+      "en": "CO₂ fire extinguishers are also known as 'dry ice' extinguishers because the rapid expansion of the gas can cause it to form solid CO₂ flakes.",
+      "hi": "CO₂ अग्निशामक यंत्रों को 'ड्राई आइस' अग्निशामक भी कहा जाता है क्योंकि गैस के तेजी से फैलने के कारण यह ठोस CO₂ के टुकड़े बना सकती है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p58_3_5",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th BPSC (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What is on the filter paper used by police to test the breath of a person driving under the influence of alcohol?",
+      "hi": "पुलिस द्वारा नशे में गाड़ी चलाने वाले की सांस की जांच के लिए फिल्टर पेपर पर क्या होता है?"
+    },
+    "options": {
+      "en": [
+        "Potassium dichromate-sulphuric acid",
+        "Potassium permanganate-sulphuric acid",
+        "Silver nitrate coated silica gel",
+        "Turmeric",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पोटैशियम डाइक्रोमेट-सल्फ्यूरिक अम्ल",
+        "पोटैशियम परमैंगनेट-सल्फ्यूरिक अम्ल",
+        "सिल्वर नाइट्रेट लेपित सिलिका जेल",
+        "हल्दी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Breathalyzers use an oxidation-reduction reaction. Potassium dichromate (K₂Cr₂O₇) in acidic medium (H₂SO₄) reacts with ethanol in the breath. • The orange-red solution turns green as Cr(VI) is reduced to Cr(III), indicating alcohol presence.",
+      "hi": "• <b>अवधारणा:</b> ब्रेथलाइजर ऑक्सीकरण-अपचयन (रेडॉक्स) अभिक्रिया का उपयोग करते हैं। अम्लीय माध्यम (H₂SO₄) में पोटैशियम डाइक्रोमेट (K₂Cr₂O₇) सांस में मौजूद इथेनॉल के साथ अभिक्रिया करता है। • नारंगी-लाल घोल हरा हो जाता है क्योंकि Cr(VI) का अपचयन Cr(III) में हो जाता है, जो अल्कोहल की उपस्थिति को दर्शाता है।"
+    },
+    "whyWrong": {
+      "en": "• Potassium permanganate is a strong oxidizer but not the standard reagent for breathalyzers. Silver nitrate is used in other chemical tests (e.g., halides). Turmeric is a natural pH indicator.",
+      "hi": "• पोटैशियम परमैंगनेट एक शक्तिशाली ऑक्सीकारक है लेकिन ब्रेथलाइजर के लिए मानक अभिकर्मक नहीं है। सिल्वर नाइट्रेट का उपयोग अन्य रासायनिक परीक्षणों (जैसे हैलाइड्स) में किया जाता है। हल्दी एक प्राकृतिक pH संकेतक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Remember the color change: Orange-Red (K₂Cr₂O₇) → Green (Cr³⁺). • <b>🎯 Next Exam Twist:</b> The reaction is a classic example of a Redox reaction used in forensic science.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रंग परिवर्तन याद रखें: नारंगी-लाल (K₂Cr₂O₇) → हरा (Cr³⁺)। • <b>🎯 अगला संभावित सवाल:</b> यह अभिक्रिया फोरेंसिक विज्ञान में उपयोग की जाने वाली रेडॉक्स अभिक्रिया का एक उत्कृष्ट उदाहरण है।"
+    },
+    "didYouKnow": {
+      "en": "Modern breathalyzers use infrared spectroscopy, but the chemical test with potassium dichromate was the historical standard for roadside testing.",
+      "hi": "आधुनिक ब्रेथलाइजर इन्फ्रारेड स्पेक्ट्रोस्कोपी का उपयोग करते हैं, लेकिन पोटैशियम डाइक्रोमेट के साथ रासायनिक परीक्षण सड़क किनारे परीक्षण के लिए ऐतिहासिक मानक था।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p58_4_6",
+    "subject": "Science",
+    "topic": "Chemistry (X-Rays)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In X-ray, the letter 'X' stands for ________ ray.",
+      "hi": "एक्स-रे में वर्णाक्षर एक्स (X) का मतलब ________ किरण है।"
+    },
+    "options": {
+      "en": [
+        "Express",
+        "Unknown (Anjaan)",
+        "Infrared",
+        "Xenon",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एक्सप्रेस",
+        "अननोन (अज्ञात)",
+        "इन्फ्रारेड",
+        "जीनॉन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Wilhelm Röntgen discovered these rays in 1895. Since their nature was unknown at the time, he named them 'X-rays' using 'X' as the mathematical symbol for an unknown quantity.",
+      "hi": "• <b>अवधारणा:</b> विल्हेम रॉन्टगन ने 1895 में इन किरणों की खोज की थी। चूंकि उस समय उनकी प्रकृति अज्ञात थी, इसलिए उन्होंने उन्हें 'X-किरणें' नाम दिया, जहाँ 'X' का उपयोग अज्ञात मात्रा के लिए गणितीय प्रतीक के रूप में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• 'Express' is a misinterpretation. 'Infrared' is a different part of the electromagnetic spectrum. 'Xenon' is a noble gas, not related to the naming of X-rays.",
+      "hi": "• 'एक्सप्रेस' एक गलत व्याख्या है। 'इन्फ्रारेड' विद्युत चुंबकीय स्पेक्ट्रम का एक अलग हिस्सा है। 'जीनॉन' एक उत्कृष्ट गैस है, जिसका एक्स-रे के नामकरण से कोई संबंध नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> X-rays are electromagnetic radiation with high energy and short wavelength (0.01 to 10 nanometers). • <b>🎯 Next Exam Twist:</b> X-rays are produced when high-speed electrons strike a metal target (like Tungsten).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एक्स-रे उच्च ऊर्जा और कम तरंग दैर्ध्य (0.01 से 10 नैनोमीटर) वाली विद्युत चुंबकीय विकिरण हैं। • <b>🎯 अगला संभावित सवाल:</b> एक्स-रे तब उत्पन्न होते हैं जब उच्च गति वाले इलेक्ट्रॉन धातु के लक्ष्य (जैसे टंगस्टन) से टकराते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Wilhelm Röntgen received the first-ever Nobel Prize in Physics in 1901 for his discovery of X-rays.",
+      "hi": "विल्हेम रॉन्टगन को एक्स-रे की खोज के लिए 1901 में भौतिकी का पहला नोबेल पुरस्कार मिला था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_1_1",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Genetics is the study of which of the following?",
+      "hi": "जेनेटिक्स निम्न में से किसका अध्ययन है?"
+    },
+    "options": {
+      "en": [
+        "Mendel's Law",
+        "Organic Evolution",
+        "DNA Structure",
+        "Heredity and Variation"
+      ],
+      "hi": [
+        "मेंडल का नियम",
+        "जैव विकास",
+        "डी.एन.ए. संरचना",
+        "आनुवांशिकता और विविधता"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Genetics is the branch of biology that deals with the study of genes, genetic variation, and heredity in organisms. It focuses on the mechanisms of inheritance and how traits are passed from parents to offspring.",
+      "hi": "• <b>अवधारणा:</b> जेनेटिक्स जीव विज्ञान की वह शाखा है जो जीवों में जीनों, आनुवांशिक विविधता और आनुवंशिकता के अध्ययन से संबंधित है। यह वंशागति के तंत्र और इस बात पर केंद्रित है कि लक्षण माता-पिता से संतानों में कैसे स्थानांतरित होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Mendel's Law (A) is a subset of genetics, not the definition. Organic Evolution (B) is studied under Evolutionary Biology. DNA Structure (C) is a component of Molecular Biology.",
+      "hi": "• मेंडल का नियम (A) जेनेटिक्स का एक उप-भाग है, परिभाषा नहीं। जैव विकास (B) का अध्ययन 'इवोल्यूशनरी बायोलॉजी' के अंतर्गत किया जाता है। डी.एन.ए. संरचना (C) आणविक जीव विज्ञान (Molecular Biology) का एक घटक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Genetics (Heredity & Variation) vs. Genomics (Study of entire genome/DNA sequence). • <b>🎯 Next Exam Twist:</b> Who is known as the 'Father of Genetics'? (Answer: Gregor Johann Mendel).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जेनेटिक्स (आनुवंशिकता और विविधता) बनाम जीनोमिक्स (संपूर्ण जीनोम/डीएनए अनुक्रम का अध्ययन)। • <b>🎯 अगला संभावित सवाल:</b> 'आनुवंशिकी का जनक' किसे कहा जाता है? (उत्तर: ग्रेगर जोहान मेंडल)।"
+    },
+    "didYouKnow": {
+      "en": "Gregor Mendel, an Augustinian friar, conducted his famous pea plant experiments in the 1850s, establishing the fundamental laws of inheritance long before the structure of DNA was discovered.",
+      "hi": "ग्रेगर मेंडल, एक ऑगस्टीनियन भिक्षु, ने 1850 के दशक में मटर के पौधों पर अपने प्रसिद्ध प्रयोग किए, और डीएनए की संरचना की खोज से बहुत पहले वंशागति के मौलिक नियम स्थापित किए।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_2_2",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The term 'Heredity' mainly refers to which of the following?",
+      "hi": "‘आनुवांशिकता’ शब्द मुख्य रूप से किसे संदर्भित करता है?"
+    },
+    "options": {
+      "en": [
+        "Anatomy",
+        "Meiosis",
+        "Genetics",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शरीर-रचना",
+        "अर्धसूत्री विभाजन",
+        "आनुवांशिकी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Heredity is the biological process by which traits are passed from parents to offspring. The scientific study of this process is called Genetics.",
+      "hi": "• <b>अवधारणा:</b> आनुवंशिकता वह जैविक प्रक्रिया है जिसके द्वारा लक्षण माता-पिता से संतानों में स्थानांतरित होते हैं। इस प्रक्रिया के वैज्ञानिक अध्ययन को आनुवंशिकी (Genetics) कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Anatomy (A) is the study of body structure. Meiosis (B) is a type of cell division involved in reproduction, not the study of heredity itself.",
+      "hi": "• शरीर-रचना (A) शरीर की संरचना का अध्ययन है। अर्धसूत्री विभाजन (B) प्रजनन में शामिल कोशिका विभाजन का एक प्रकार है, न कि स्वयं आनुवंशिकता का अध्ययन।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Heredity (the process) vs. Genetics (the scientific field of study). • <b>⚠️ Exam Trap:</b> Do not confuse Meiosis with Heredity; Meiosis is the mechanism, Heredity is the outcome.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आनुवंशिकता (प्रक्रिया) बनाम आनुवंशिकी (अध्ययन का वैज्ञानिक क्षेत्र)। • <b>⚠️ परीक्षा ट्रैप:</b> अर्धसूत्री विभाजन को आनुवंशिकता के साथ भ्रमित न करें; अर्धसूत्री विभाजन एक तंत्र है, आनुवंशिकता परिणाम है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Genetics' was coined by William Bateson in 1905, while the term 'Heredity' comes from the Latin word 'hereditas', meaning heirship.",
+      "hi": "'जेनेटिक्स' शब्द 1905 में विलियम बेटसन द्वारा गढ़ा गया था, जबकि 'आनुवंशिकता' (Heredity) शब्द लैटिन शब्द 'हेरेडिटास' से आया है, जिसका अर्थ है उत्तराधिकार।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_3_3",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The study of the inheritance of traits in humans is called:",
+      "hi": "मनुष्य में लक्षणों की वंशागति के अध्ययन को कहा जाता है"
+    },
+    "options": {
+      "en": [
+        "Paleontology",
+        "Herpetology",
+        "Inheritance",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जीवाश्म विज्ञान",
+        "सरीसृप विज्ञान",
+        "वंशागति",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Inheritance (or Heredity) is the process by which genetic information is passed from parents to offspring. It forms the basis of genetics.",
+      "hi": "• <b>अवधारणा:</b> वंशागति (Inheritance) वह प्रक्रिया है जिसके द्वारा आनुवंशिक जानकारी माता-पिता से संतानों में स्थानांतरित होती है। यह आनुवंशिकी का आधार बनाती है।"
+    },
+    "whyWrong": {
+      "en": "• Paleontology (A) is the study of fossils. Herpetology (B) is the study of reptiles and amphibians.",
+      "hi": "• जीवाश्म विज्ञान (A) जीवाश्मों का अध्ययन है। सरीसृप विज्ञान (B) सरीसृपों और उभयचरों का अध्ययन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Inheritance (the phenomenon) vs. Genetics (the field of study). • <b>🎯 Next Exam Twist:</b> What is the study of fossils called? (Answer: Paleontology).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वंशागति (घटना) बनाम आनुवंशिकी (अध्ययन का क्षेत्र)। • <b>🎯 अगला संभावित सवाल:</b> जीवाश्मों के अध्ययन को क्या कहा जाता है? (उत्तर: जीवाश्म विज्ञान/पेलियोन्टोलॉजी)।"
+    },
+    "didYouKnow": {
+      "en": "Inheritance is governed by genes located on chromosomes. Humans have 23 pairs of chromosomes, one set inherited from each parent.",
+      "hi": "वंशागति गुणसूत्रों पर स्थित जीनों द्वारा नियंत्रित होती है। मनुष्यों में 23 जोड़े गुणसूत्र होते हैं, जिसमें से एक सेट प्रत्येक माता-पिता से विरासत में मिलता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_4_4",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher/Headmaster",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The study of inheritance from one generation to another is called:",
+      "hi": "एक पीढ़ी से दूसरी पीढ़ी में वंशागति के अध्ययन को कहते हैं"
+    },
+    "options": {
+      "en": [
+        "Genetics",
+        "Microbiology",
+        "Cytology",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आनुवांशिकी",
+        "सूक्ष्म-जैविक",
+        "कोशिका-विज्ञान",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Genetics is the branch of biology specifically dedicated to the study of heredity and variation across generations.",
+      "hi": "• <b>अवधारणा:</b> आनुवंशिकी (Genetics) जीव विज्ञान की वह शाखा है जो विशेष रूप से पीढ़ियों के बीच वंशागति और विविधता के अध्ययन के लिए समर्पित है।"
+    },
+    "whyWrong": {
+      "en": "• Microbiology (B) is the study of microscopic organisms. Cytology (C) is the study of cell structure and function.",
+      "hi": "• सूक्ष्म-जैविक (B) सूक्ष्म जीवों का अध्ययन है। कोशिका-विज्ञान (C) कोशिका की संरचना और कार्य का अध्ययन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cytology (Cell) vs. Genetics (Inheritance). • <b>🎯 Next Exam Twist:</b> Who is the father of Cytology? (Answer: Robert Hooke).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कोशिका-विज्ञान (कोशिका) बनाम आनुवंशिकी (वंशागति)। • <b>🎯 अगला संभावित सवाल:</b> कोशिका-विज्ञान का जनक किसे कहा जाता है? (उत्तर: रॉबर्ट हुक)।"
+    },
+    "didYouKnow": {
+      "en": "Cytology is now often referred to as Cell Biology, which integrates molecular and biochemical studies with traditional microscopic observations.",
+      "hi": "कोशिका-विज्ञान को अब अक्सर कोशिका जीव विज्ञान (Cell Biology) कहा जाता है, जो पारंपरिक सूक्ष्मदर्शी अवलोकनों के साथ आणविक और जैव रासायनिक अध्ययनों को एकीकृत करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_5_5",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "'Ornithology' is the study of-",
+      "hi": "‘ऑर्निथोलॉजी’ अध्ययन है-"
+    },
+    "options": {
+      "en": [
+        "Leaves",
+        "Bones",
+        "Birds",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पत्तियों का",
+        "हड्डियों का",
+        "पक्षियों का",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ornithology is a branch of zoology that focuses on the scientific study of birds.",
+      "hi": "• <b>अवधारणा:</b> ऑर्निथोलॉजी प्राणीशास्त्र की एक शाखा है जो पक्षियों के वैज्ञानिक अध्ययन पर केंद्रित है।"
+    },
+    "whyWrong": {
+      "en": "• Leaves study is part of Botany. Bones study is called Osteology.",
+      "hi": "• पत्तियों का अध्ययन वनस्पति विज्ञान का हिस्सा है। हड्डियों के अध्ययन को ऑस्टियोलॉजी कहा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ornithology (Birds) vs. Aviculture (Bird rearing/husbandry). • <b>🎯 Next Exam Twist:</b> Who is known as the 'Birdman of India'? (Answer: Dr. Salim Ali).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑर्निथोलॉजी (पक्षियों का अध्ययन) बनाम एवीकल्चर (पक्षी पालन)। • <b>🎯 अगला संभावित सवाल:</b> 'भारत का बर्डमैन' किसे कहा जाता है? (उत्तर: डॉ. सलीम अली)।"
+    },
+    "didYouKnow": {
+      "en": "Dr. Salim Ali, a renowned Indian ornithologist, conducted systematic bird surveys across India and wrote 'The Book of Indian Birds'.",
+      "hi": "डॉ. सलीम अली, एक प्रसिद्ध भारतीय पक्षी विज्ञानी, ने पूरे भारत में व्यवस्थित पक्षी सर्वेक्षण किए और 'द बुक ऑफ इंडियन बर्ड्स' लिखी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_6_6",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Pomology is the study of which of the following?",
+      "hi": "पोमोलॉजी निम्नलिखित में से किसका अध्ययन है?"
+    },
+    "options": {
+      "en": [
+        "Leaves",
+        "Fruits",
+        "Flowers",
+        "None of the above"
+      ],
+      "hi": [
+        "पत्तियों का",
+        "फलों का",
+        "फूलों का",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pomology is a branch of botany that deals with the study and cultivation of fruits.",
+      "hi": "• <b>अवधारणा:</b> पोमोलॉजी वनस्पति विज्ञान की एक शाखा है जो फलों के अध्ययन और उनकी खेती से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "• Leaves study is part of Botany. Flowers study is called Floriculture or Anthology.",
+      "hi": "• पत्तियों का अध्ययन वनस्पति विज्ञान का हिस्सा है। फूलों के अध्ययन को फ्लोरीकल्चर या एंथोलॉजी कहा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pomology (Fruits) vs. Anthology (Flowers). • <b>🎯 Next Exam Twist:</b> What is the study of flowers called? (Answer: Anthology).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पोमोलॉजी (फल) बनाम एंथोलॉजी (फूल)। • <b>🎯 अगला संभावित सवाल:</b> फूलों के अध्ययन को क्या कहा जाता है? (उत्तर: एंथोलॉजी)।"
+    },
+    "didYouKnow": {
+      "en": "Pomology is vital for agricultural science, focusing on improving fruit yield, quality, and resistance to diseases.",
+      "hi": "पोमोलॉजी कृषि विज्ञान के लिए महत्वपूर्ण है, जो फलों की उपज, गुणवत्ता और रोगों के प्रति प्रतिरोधक क्षमता में सुधार पर केंद्रित है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_7_7",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The branch of botany related to the study of photosynthesis is-",
+      "hi": "प्रकाश-संश्लेषण के अध्ययन से संबंधित वनस्पति-विज्ञान की शाखा है-"
+    },
+    "options": {
+      "en": [
+        "Plant Taxonomy",
+        "Ecology",
+        "Plant Physiology",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पादप वर्गिकी",
+        "पारिस्थितिकी",
+        "पादप कार्यिकी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Plant Physiology is the study of plant functions, including photosynthesis, respiration, and nutrient uptake.",
+      "hi": "• <b>अवधारणा:</b> पादप कार्यिकी (Plant Physiology) पौधों के कार्यों का अध्ययन है, जिसमें प्रकाश-संश्लेषण, श्वसन और पोषक तत्वों का अवशोषण शामिल है।"
+    },
+    "whyWrong": {
+      "en": "• Plant Taxonomy (A) is the classification of plants. Ecology (B) is the study of interactions between organisms and their environment.",
+      "hi": "• पादप वर्गिकी (A) पौधों का वर्गीकरण है। पारिस्थितिकी (B) जीवों और उनके पर्यावरण के बीच अंतःक्रियाओं का अध्ययन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Plant Physiology (Function) vs. Plant Taxonomy (Classification). • <b>🎯 Next Exam Twist:</b> Which pigment is essential for photosynthesis? (Answer: Chlorophyll).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पादप कार्यिकी (कार्य) बनाम पादप वर्गिकी (वर्गीकरण)। • <b>🎯 अगला संभावित सवाल:</b> प्रकाश-संश्लेषण के लिए कौन सा वर्णक आवश्यक है? (उत्तर: क्लोरोफिल)।"
+    },
+    "didYouKnow": {
+      "en": "Photosynthesis converts light energy into chemical energy (glucose), which is the primary source of energy for almost all life on Earth.",
+      "hi": "प्रकाश-संश्लेषण प्रकाश ऊर्जा को रासायनिक ऊर्जा (ग्लूकोज) में परिवर्तित करता है, जो पृथ्वी पर लगभग सभी जीवन के लिए ऊर्जा का प्राथमिक स्रोत है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p59_8_8",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The study of bones is under which branch of science?",
+      "hi": "हड्डियों की पढ़ाई‚ विज्ञान की किस शाखा के अंतर्गत होती है?"
+    },
+    "options": {
+      "en": [
+        "Geology",
+        "Serology",
+        "Orology",
+        "Osteology",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जियोलॉजी",
+        "सेरोलॉजी",
+        "ओरोलॉजी",
+        "ऑस्टियोलॉजी",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Osteology is the scientific study of bones, including their structure, development, and pathology.",
+      "hi": "• <b>अवधारणा:</b> ऑस्टियोलॉजी हड्डियों का वैज्ञानिक अध्ययन है, जिसमें उनकी संरचना, विकास और विकृति विज्ञान शामिल है।"
+    },
+    "whyWrong": {
+      "en": "• Geology (A) is the study of the Earth. Serology (B) is the study of blood serum. Orology (C) is the study of mountains.",
+      "hi": "• जियोलॉजी (A) पृथ्वी का अध्ययन है। सेरोलॉजी (B) रक्त सीरम का अध्ययन है। ओरोलॉजी (C) पर्वतों का अध्ययन है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Osteology (Bones) vs. Orthrology (Bone Joints). • <b>⚠️ Exam Trap:</b> Do not confuse Orology (Mountains) with Osteology (Bones).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑस्टियोलॉजी (हड्डियाँ) बनाम ऑर्थोलॉजी (अस्थि संधियाँ)। • <b>⚠️ परीक्षा ट्रैप:</b> ओरोलॉजी (पर्वत) को ऑस्टियोलॉजी (हड्डियाँ) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The human adult skeleton consists of 206 bones, while infants are born with approximately 270 bones, some of which fuse during growth.",
+      "hi": "वयस्क मानव कंकाल में 206 हड्डियाँ होती हैं, जबकि शिशुओं का जन्म लगभग 270 हड्डियों के साथ होता है, जिनमें से कुछ विकास के दौरान आपस में जुड़ जाती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p60_1_1",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Who was the first person to use the characteristics of vascular tissues in plant classification?",
+      "hi": "पौधों के वर्गीकरण में संवहनी ऊतकों (vascular tissues) की विशेषताओं का उपयोग करने वाले पहले व्यक्ति कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Engler and Prantl",
+        "Bentham and Hooker",
+        "A.P. de Candolle",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "एंगलर और प्रांतल",
+        "बेंथम और हुकर",
+        "ए.पी.डी. कांडोल",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A.P. de Candolle was the first to emphasize the importance of vascular tissues (xylem and phloem) in his classification system, distinguishing between vascular (Vasculares) and non-vascular (Cellulares) plants. He introduced the term 'Taxonomy' in his work 'Théorie élémentaire de la botanique' (1813).",
+      "hi": "• <b>अवधारणा:</b> ए.पी.डी. कांडोल पहले व्यक्ति थे जिन्होंने अपनी वर्गीकरण प्रणाली में संवहनी ऊतकों (जाइलम और फ्लोएम) के महत्व पर जोर दिया और संवहनी (Vasculares) तथा गैर-संवहनी (Cellulares) पौधों के बीच अंतर स्पष्ट किया। उन्होंने अपनी पुस्तक 'Théorie élémentaire de la botanique' (1813) में 'टैक्सोनॉमी' शब्द का प्रयोग किया था।"
+    },
+    "whyWrong": {
+      "en": "• <b>Engler and Prantl:</b> Known for their phylogenetic system of classification based on evolutionary relationships. • <b>Bentham and Hooker:</b> Famous for their 'Genera Plantarum', a natural system of classification for seed plants, but not the first to use vascular tissue as the primary basis.",
+      "hi": "• <b>एंगलर और प्रांतल:</b> ये विकासवादी संबंधों पर आधारित वर्गीकरण की फाइलोजेनेटिक प्रणाली के लिए जाने जाते हैं। • <b>बेंथम और हुकर:</b> ये अपनी पुस्तक 'जेनेरा प्लांटेरम' के लिए प्रसिद्ध हैं, जो बीज वाले पौधों के लिए एक प्राकृतिक वर्गीकरण प्रणाली है, लेकिन ये संवहनी ऊतकों को प्राथमिक आधार बनाने वाले पहले व्यक्ति नहीं थे।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> De Candolle (Vascular tissues) vs. Bentham/Hooker (Natural system) vs. Engler/Prantl (Phylogenetic system). • <b>🎯 Next Exam Twist:</b> Questions on the 'father of taxonomy' (Linnaeus) vs. 'father of modern taxonomy' (De Candolle/Linnaeus context) are frequent in BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डी कैंडोल (संवहनी ऊतक) बनाम बेंथम/हुकर (प्राकृतिक प्रणाली) बनाम एंगलर/प्रांतल (फाइलोजेनेटिक प्रणाली)। • <b>🎯 अगला संभावित सवाल:</b> 'टैक्सोनॉमी के जनक' (लिनियस) बनाम 'आधुनिक टैक्सोनॉमी के जनक' (डी कैंडोल/लिनियस संदर्भ) पर आधारित प्रश्न BPSC में बार-बार पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "A.P. de Candolle's classification system was highly influential in the 19th century and laid the groundwork for modern botanical nomenclature. He was the first to propose that plants compete for resources, a concept later adapted by Darwin.",
+      "hi": "ए.पी.डी. कांडोल की वर्गीकरण प्रणाली 19वीं सदी में अत्यधिक प्रभावशाली थी और इसने आधुनिक वनस्पति नामकरण की नींव रखी। वे पहले व्यक्ति थे जिन्होंने यह प्रस्तावित किया कि पौधे संसाधनों के लिए प्रतिस्पर्धा करते हैं, एक ऐसी अवधारणा जिसे बाद में डार्विन ने अपनाया।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_1_2",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In lichen, a chlorophyll-containing partner lives together with-",
+      "hi": "लाइकेन में, एक क्लोरोफिल-युक्त पार्टनर, एक साथ रहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Algae and Fungi",
+        "Fungi and Bacteria",
+        "Algae and Virus",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शैवाल और कवक",
+        "कवक और बैक्टीरिया",
+        "शैवाल और वायरस",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Lichen is a symbiotic association between an alga (phycobiont) and a fungus (mycobiont). The alga provides food via photosynthesis, while the fungus provides protection, water, and minerals.",
+      "hi": "• <b>अवधारणा:</b> लाइकेन एक शैवाल (फाइकोबाएंट) और एक कवक (माइकोबाएंट) के बीच का सहजीवी संबंध है। शैवाल प्रकाश संश्लेषण द्वारा भोजन प्रदान करता है, जबकि कवक आश्रय, जल और खनिज प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Fungi and Bacteria: Not the definition of lichen. (c) Algae and Virus: Viruses are not part of this symbiotic structure. (d) More than one: Incorrect as only (a) is the standard definition.",
+      "hi": "• (b) कवक और बैक्टीरिया: यह लाइकेन की परिभाषा नहीं है। (c) शैवाल और वायरस: वायरस इस सहजीवी संरचना का हिस्सा नहीं हैं। (d) एक से अधिक: गलत क्योंकि केवल (a) ही मानक परिभाषा है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Lichen = Algae + Fungi (Symbiosis). Mycorrhiza = Fungi + Plant Roots (Symbiosis). • <b>🎯 Next Exam Twist:</b> Lichens are sensitive indicators of air pollution, specifically Sulfur Dioxide (SO₂).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लाइकेन = शैवाल + कवक (सहजीवन)। माइकोराइजा = कवक + पौधों की जड़ें (सहजीवन)। • <b>🎯 अगला संभावित सवाल:</b> लाइकेन वायु प्रदूषण, विशेष रूप से सल्फर डाइऑक्साइड (SO₂) के संवेदनशील संकेतक हैं।"
+    },
+    "didYouKnow": {
+      "en": "Lichens are pioneer species in ecological succession, capable of colonizing bare rock surfaces.",
+      "hi": "लाइकेन पारिस्थितिक अनुक्रमण में अग्रणी प्रजातियां हैं, जो नंगी चट्टानों की सतहों पर पनपने में सक्षम हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_2_3",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The combination of algae and fungi forms lichen, which is called-",
+      "hi": "शैवाल और कवक के मिलने से लाइकेन बनता है, जिसे कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Parasitism",
+        "Mutualism",
+        "Commensalism",
+        "Conversion",
+        "None of the above/More than one"
+      ],
+      "hi": [
+        "पैरासाइटिज्म",
+        "म्युचुअलिज्म",
+        "कॉमेन्सलिज्म",
+        "कॉन्वर्शन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mutualism is a symbiotic relationship where both organisms benefit from each other. In lichen, the fungus gets food and the alga gets protection/minerals.",
+      "hi": "• <b>अवधारणा:</b> म्युचुअलिज्म (सहजीविता) एक ऐसा संबंध है जिसमें दोनों जीवों को एक-दूसरे से लाभ होता है। लाइकेन में, कवक को भोजन मिलता है और शैवाल को सुरक्षा/खनिज मिलते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a) Parasitism: One organism benefits at the expense of another. (c) Commensalism: One benefits, the other is unaffected. (d) Conversion: Not a biological relationship term.",
+      "hi": "• (a) पैरासाइटिज्म (परजीविता): एक जीव दूसरे की कीमत पर लाभ उठाता है। (c) कॉमेन्सलिज्म (सहभोजिता): एक को लाभ होता है, दूसरा अप्रभावित रहता है। (d) कॉन्वर्शन: यह जैविक संबंध का शब्द नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mutualism (+/+) vs Commensalism (+/0) vs Parasitism (+/-). • <b>⚠️ Exam Trap:</b> Lichen is not a single organism but a composite organism.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> म्युचुअलिज्म (+/+) बनाम कॉमेन्सलिज्म (+/0) बनाम पैरासाइटिज्म (+/-)। • <b>⚠️ परीक्षा ट्रैप:</b> लाइकेन एक एकल जीव नहीं बल्कि एक मिश्रित जीव है।"
+    },
+    "didYouKnow": {
+      "en": "Lichen species can live for hundreds of years and are used in lichenometry to date geological surfaces.",
+      "hi": "लाइकेन प्रजातियां सैकड़ों वर्षों तक जीवित रह सकती हैं और भूवैज्ञानिक सतहों की आयु निर्धारित करने के लिए लाइकेनोमेट्री में उपयोग की जाती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_3_4",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Select the vascular plant from the following-",
+      "hi": "निम्न में से संवहनी पौधे को चुनिए-"
+    },
+    "options": {
+      "en": [
+        "Moss",
+        "Liverwort",
+        "Hornwort",
+        "Fern",
+        "None of the above/More than one"
+      ],
+      "hi": [
+        "काई",
+        "लिवरवर्ट",
+        "हॉर्नवर्ट",
+        "फर्न",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vascular plants (Tracheophytes) possess specialized tissues (xylem and phloem) for transporting water and nutrients. Ferns are Pteridophytes, which are the first group of plants to evolve vascular tissues.",
+      "hi": "• <b>अवधारणा:</b> संवहनी पौधों (ट्रैकोफाइट्स) में जल और पोषक तत्वों के परिवहन के लिए विशेष ऊतक (जाइलम और फ्लोएम) होते हैं। फर्न टेरिडोफाइट्स हैं, जो संवहनी ऊतकों को विकसित करने वाले पौधों का पहला समूह हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (c) Moss, Liverwort, and Hornwort are Bryophytes, which are non-vascular plants lacking xylem and phloem.",
+      "hi": "• (a), (b), (c) काई, लिवरवर्ट और हॉर्नवर्ट ब्रायोफाइट्स हैं, जो गैर-संवहनी पौधे हैं जिनमें जाइलम और फ्लोएम का अभाव होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Bryophytes (Non-vascular) vs Pteridophytes (Vascular). • <b>🎯 Next Exam Twist:</b> Which plant group is known as 'Amphibians of the Plant Kingdom'? Answer: Bryophytes.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ब्रायोफाइट्स (गैर-संवहनी) बनाम टेरिडोफाइट्स (संवहनी)। • <b>🎯 अगला संभावित सवाल:</b> किस पादप समूह को 'पादप जगत का उभयचर' कहा जाता है? उत्तर: ब्रायोफाइट्स।"
+    },
+    "didYouKnow": {
+      "en": "Ferns reproduce via spores and do not produce seeds or flowers.",
+      "hi": "फर्न बीजाणुओं (spores) के माध्यम से प्रजनन करते हैं और बीज या फूल उत्पन्न नहीं करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_4_5",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "In Mycorrhiza association, the benefit to the plant is:",
+      "hi": "माइकोराइजा संबंध में, पौधे का लाभ है:"
+    },
+    "options": {
+      "en": [
+        "Protection",
+        "Food",
+        "Both (a) and (b)",
+        "Increased absorption of minerals and protection from diseases",
+        "None of the above"
+      ],
+      "hi": [
+        "सुरक्षा",
+        "भोजन",
+        "(a) और (b) दोनों",
+        "खनिजों का बढ़ा हुआ अवशोषण और रोगों से सुरक्षा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mycorrhiza is a symbiotic association between fungi and plant roots. The fungus increases the surface area for nutrient absorption (especially Phosphorus) and protects the plant from soil-borne pathogens.",
+      "hi": "• <b>अवधारणा:</b> माइकोराइजा कवक और पौधों की जड़ों के बीच एक सहजीवी संबंध है। कवक पोषक तत्वों (विशेष रूप से फास्फोरस) के अवशोषण के लिए सतह क्षेत्र को बढ़ाता है और पौधे को मृदा-जनित रोगजनकों से बचाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) & (b) are partial benefits. (d) is the comprehensive answer covering both nutritional and protective aspects.",
+      "hi": "• (a) और (b) आंशिक लाभ हैं। (d) व्यापक उत्तर है जो पोषण और सुरक्षा दोनों पहलुओं को कवर करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mycorrhiza (Fungi + Root) vs Rhizobium (Bacteria + Root nodules). • <b>🎯 Next Exam Twist:</b> Which element is most efficiently absorbed by plants due to Mycorrhiza? Answer: Phosphorus.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> माइकोराइजा (कवक + जड़) बनाम राइजोबियम (बैक्टीरिया + जड़ ग्रंथियां)। • <b>🎯 अगला संभावित सवाल:</b> माइकोराइजा के कारण पौधों द्वारा कौन सा तत्व सबसे कुशलता से अवशोषित किया जाता है? उत्तर: फास्फोरस।"
+    },
+    "didYouKnow": {
+      "en": "Most vascular plants on Earth rely on mycorrhizal fungi for optimal growth.",
+      "hi": "पृथ्वी पर अधिकांश संवहनी पौधे इष्टतम विकास के लिए माइकोराइजा कवक पर निर्भर करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_5_6",
+    "subject": "Science",
+    "topic": "Algae & Botany",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Spirogyra is an example of which of the following algae?",
+      "hi": "स्पाइरोगाइरा निम्नलिखित शैवाल में से किसका एक उदाहरण है?"
+    },
+    "options": {
+      "en": [
+        "Brown algae",
+        "Red algae",
+        "Green algae",
+        "White algae",
+        "None of the above"
+      ],
+      "hi": [
+        "भूरा शैवाल",
+        "लाल शैवाल",
+        "हरा शैवाल",
+        "सफेद शैवाल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Spirogyra belongs to the class Chlorophyceae (Green algae). It contains chlorophyll, allowing it to perform photosynthesis.",
+      "hi": "• <b>अवधारणा:</b> स्पाइरोगाइरा क्लोरोफाइसी (हरा शैवाल) वर्ग से संबंधित है। इसमें क्लोरोफिल होता है, जिससे यह प्रकाश संश्लेषण कर सकता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Brown algae: Phaeophyceae (e.g., Kelp). (b) Red algae: Rhodophyceae (e.g., Polysiphonia). (d) White algae: Not a standard biological classification.",
+      "hi": "• (a) भूरा शैवाल: फियोफाइसी (जैसे, केल्प)। (b) लाल शैवाल: रोडोफाइसी (जैसे, पॉलीसिफोनिया)। (d) सफेद शैवाल: यह मानक जैविक वर्गीकरण नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Spirogyra is also known as 'Water Silk' due to its filamentous, slippery texture. • <b>🎯 Next Exam Twist:</b> Which pigment gives green algae their color? Answer: Chlorophyll a and b.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> स्पाइरोगाइरा को इसके तंतुमय, फिसलन भरे बनावट के कारण 'वॉटर सिल्क' भी कहा जाता है। • <b>🎯 अगला संभावित सवाल:</b> कौन सा वर्णक हरे शैवाल को उनका रंग देता है? उत्तर: क्लोरोफिल a और b।"
+    },
+    "didYouKnow": {
+      "en": "Spirogyra is commonly found in freshwater habitats like ponds and slow-moving streams.",
+      "hi": "स्पाइरोगाइरा आमतौर पर तालाबों और धीमी गति से बहने वाली धाराओं जैसे मीठे पानी के आवासों में पाया जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_6_7",
+    "subject": "Science",
+    "topic": "Algae & Botany",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Diatom is an example of which of the following?",
+      "hi": "निम्नलिखित में से, शैवाल का उदाहरण _____ है।"
+    },
+    "options": {
+      "en": [
+        "Diatom",
+        "Rhizopus",
+        "Funaria",
+        "Amoeba",
+        "None of the above"
+      ],
+      "hi": [
+        "डायटम",
+        "राइजोपस",
+        "फ्यूनेरिया",
+        "अमीबा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Diatoms are unicellular algae belonging to the group Chrysophyta (Protista). They are unique for their cell walls made of silica (frustules).",
+      "hi": "• <b>अवधारणा:</b> डायटम क्राइसोफाइटा (प्रोटिस्टा) समूह से संबंधित एककोशिकीय शैवाल हैं। वे सिलिका (फ्रस्ट्यूल) से बनी अपनी कोशिका भित्तियों के लिए अद्वितीय हैं।"
+    },
+    "whyWrong": {
+      "en": "• (b) Rhizopus: A type of bread mold (Fungi). (c) Funaria: A type of moss (Bryophyte). (d) Amoeba: A protozoan (Protista).",
+      "hi": "• (b) राइजोपस: ब्रेड मोल्ड का एक प्रकार (कवक)। (c) फ्यूनेरिया: काई का एक प्रकार (ब्रायोफाइट)। (d) अमीबा: एक प्रोटोजोआ (प्रोटिस्टा)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Diatoms are photosynthetic, unlike most other Protists. • <b>⚠️ Exam Trap:</b> Diatoms are the primary producers in aquatic food chains.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अधिकांश अन्य प्रोटिस्टों के विपरीत, डायटम प्रकाश संश्लेषक होते हैं। • <b>⚠️ परीक्षा ट्रैप:</b> डायटम जलीय खाद्य श्रृंखलाओं में प्राथमिक उत्पादक होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Diatomaceous earth, formed from fossilized diatoms, is used in filtration and as an abrasive.",
+      "hi": "जीवाश्म डायटम से बनी डायटोमेसियस अर्थ का उपयोग निस्पंदन (filtration) और अपघर्षक (abrasive) के रूप में किया जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_7_8",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the largest phylum in the animal kingdom?",
+      "hi": "निम्नलिखित में से कौन-सा प्राणी जगत का सबसे बड़ा संघ है?"
+    },
+    "options": {
+      "en": [
+        "Arthropoda",
+        "Mollusca",
+        "Ctenophora",
+        "Platyhelminthes",
+        "None of the above"
+      ],
+      "hi": [
+        "आर्थ्रोपोडा",
+        "मोलस्का",
+        "टेनोफोरा",
+        "प्लैटीहेल्मिन्थेस",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Phylum Arthropoda is the largest phylum, containing over two-thirds of all named animal species. Key features: Jointed appendages and chitinous exoskeleton.",
+      "hi": "• <b>अवधारणा:</b> संघ आर्थ्रोपोडा सबसे बड़ा संघ है, जिसमें सभी ज्ञात पशु प्रजातियों का दो-तिहाई से अधिक हिस्सा शामिल है। मुख्य विशेषताएं: संयुक्त उपांग और काइटिनस एक्सोस्केलेटन।"
+    },
+    "whyWrong": {
+      "en": "• (b) Mollusca: Second largest phylum. (c) Ctenophora: Comb jellies, a small phylum. (d) Platyhelminthes: Flatworms, a distinct phylum.",
+      "hi": "• (b) मोलस्का: दूसरा सबसे बड़ा संघ। (c) टेनोफोरा: कॉम्ब जेली, एक छोटा संघ। (d) प्लैटीहेल्मिन्थेस: फ्लैटवर्म, एक अलग संघ।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Arthropoda (Largest) vs Mollusca (Second Largest). • <b>🎯 Next Exam Twist:</b> Which phylum includes insects, spiders, and crustaceans? Answer: Arthropoda.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आर्थ्रोपोडा (सबसे बड़ा) बनाम मोलस्का (दूसरा सबसे बड़ा)। • <b>🎯 अगला संभावित सवाल:</b> किस संघ में कीड़े, मकड़ियाँ और क्रस्टेशियंस शामिल हैं? उत्तर: आर्थ्रोपोडा।"
+    },
+    "didYouKnow": {
+      "en": "Arthropods have successfully colonized almost every habitat on Earth, from deep oceans to high mountains.",
+      "hi": "आर्थ्रोपोड्स ने गहरे महासागरों से लेकर ऊंचे पहाड़ों तक, पृथ्वी पर लगभग हर आवास को सफलतापूर्वक उपनिवेशित किया है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p61_8_9",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is true for Phylum Echinodermata?",
+      "hi": "संघ इकाइनोडर्मेटा के लिए क्या सत्य है?"
+    },
+    "options": {
+      "en": [
+        "They are triploblastic and have a coelomic cavity.",
+        "They have a specialized water vascular system.",
+        "They are exclusively free-living marine animals.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "यह त्रिस्तरीय हैं और इनमें सीलोमिक गुहा होती है।",
+        "इनमें विशिष्ट जल संवहन नाल तंत्र होता है।",
+        "यह विशेष रूप से मुक्त जीवी समुद्री जंतु हैं।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Echinoderms are triploblastic, coelomate animals. They possess a unique water vascular system for locomotion and feeding. They are strictly marine.",
+      "hi": "• <b>अवधारणा:</b> इकाइनोडर्म्स त्रिस्तरीय (triploblastic), सीलोमेट (coelomate) जानवर हैं। उनमें गति और भोजन के लिए एक अद्वितीय जल संवहन तंत्र होता है। वे विशेष रूप से समुद्री हैं।"
+    },
+    "whyWrong": {
+      "en": "• All options (a), (b), and (c) are correct characteristics of Echinodermata, hence (d) is the correct choice.",
+      "hi": "• सभी विकल्प (a), (b), और (c) इकाइनोडर्मेटा की सही विशेषताएं हैं, इसलिए (d) सही विकल्प है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Echinoderms are the only phylum with a water vascular system. • <b>⚠️ Exam Trap:</b> Adults show radial symmetry, but larvae show bilateral symmetry.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इकाइनोडर्म्स एकमात्र संघ है जिसमें जल संवहन तंत्र होता है। • <b>⚠️ परीक्षा ट्रैप:</b> वयस्क अरीय सममिति (radial symmetry) दिखाते हैं, लेकिन लार्वा द्विपार्श्व सममिति (bilateral symmetry) दिखाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Echinoderms have the remarkable ability to regenerate lost body parts.",
+      "hi": "इकाइनोडर्म्स में खोए हुए शरीर के अंगों को पुनर्जीवित करने की अद्भुत क्षमता होती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_1_10",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which animal lacks red blood cells?",
+      "hi": "लाल रक्त कणिकाविहीन जंतु है-"
+    },
+    "options": {
+      "en": [
+        "Frog",
+        "Earthworm",
+        "Snake",
+        "Peacock",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मेंढक",
+        "केंचुआ",
+        "सर्प",
+        "मोर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Earthworms (Annelids) lack red blood cells (erythrocytes).<br>• Instead, their hemoglobin is dissolved directly in the blood plasma, which gives their blood a red color.",
+      "hi": "• <b>अवधारणा:</b> केंचुओं (एनेलिडा) में लाल रक्त कणिकाएं (एरिथ्रोसाइट्स) नहीं होती हैं।<br>• इसके बजाय, इनका हीमोग्लोबिन सीधे रक्त प्लाज्मा में घुला होता है, जिससे इनका रक्त लाल रंग का दिखाई देता है।"
+    },
+    "whyWrong": {
+      "en": "• Frog, Snake, and Peacock are vertebrates (Chordates) that possess red blood cells containing hemoglobin within the cells.",
+      "hi": "• मेंढक, सर्प और मोर कशेरुकी (कोर्डेटा) हैं जिनमें लाल रक्त कणिकाएं होती हैं, जिनमें हीमोग्लोबिन कोशिकाओं के भीतर स्थित होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hemoglobin in humans is inside RBCs; in earthworms, it is dissolved in plasma.<br>• <b>🎯 Next Exam Twist:</b> Which phylum do earthworms belong to? (Annelida).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मनुष्यों में हीमोग्लोबिन RBC के अंदर होता है; केंचुओं में यह प्लाज्मा में घुला होता है।<br>• <b>🎯 अगला संभावित सवाल:</b> केंचुआ किस संघ (Phylum) से संबंधित है? (एनेलिडा)।"
+    },
+    "didYouKnow": {
+      "en": "Earthworms are often called 'farmers' friends' because they improve soil aeration and fertility by burrowing and decomposing organic matter.",
+      "hi": "केंचुओं को अक्सर 'किसानों का मित्र' कहा जाता है क्योंकि वे मिट्टी में बिल बनाकर और कार्बनिक पदार्थों को विघटित करके मिट्टी की वायु संचार और उर्वरता में सुधार करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_2_11",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "56th to 59th BPSC (Pre)",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "56th to 59th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "The smallest organism capable of self-growth and reproduction is:",
+      "hi": "सबसे छोटा जीव, जो स्वयं विकास एवं प्रजनन करने में समर्थ है, है -"
+    },
+    "options": {
+      "en": [
+        "Virus",
+        "Bacteria",
+        "Mycoplasma",
+        "Bacteriophage"
+      ],
+      "hi": [
+        "विषाणु",
+        "जीवाणु",
+        "माइकोप्लाज़्मा",
+        "बैक्टीरियोफेज"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mycoplasma are the smallest known free-living prokaryotic organisms.<br>• They lack a cell wall, which makes them pleomorphic (variable in shape).",
+      "hi": "• <b>अवधारणा:</b> माइकोप्लाज्मा सबसे छोटे ज्ञात मुक्त-जीवित प्रोकैरियोटिक जीव हैं।<br>• इनमें कोशिका भित्ति का अभाव होता है, जो इन्हें बहुरूपी (pleomorphic) बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• Virus/Bacteriophage: Require a host cell to replicate; they are not independent.<br>• Bacteria: Generally larger than Mycoplasma and possess a rigid cell wall.",
+      "hi": "• विषाणु/बैक्टीरियोफेज: प्रजनन के लिए मेजबान कोशिका की आवश्यकता होती है; वे स्वतंत्र नहीं हैं।<br>• जीवाणु: सामान्यतः माइकोप्लाज्मा से बड़े होते हैं और इनमें कठोर कोशिका भित्ति होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Virus vs Mycoplasma: Virus is non-living outside a host; Mycoplasma is a living, self-replicating cell.<br>• <b>⚠️ Exam Trap:</b> Mycoplasma is often confused with bacteria, but it lacks a cell wall.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विषाणु बनाम माइकोप्लाज्मा: विषाणु मेजबान के बाहर निर्जीव है; माइकोप्लाज्मा एक जीवित, स्वयं-प्रजनन करने वाली कोशिका है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> माइकोप्लाज्मा को अक्सर जीवाणु समझ लिया जाता है, लेकिन इसमें कोशिका भित्ति नहीं होती।"
+    },
+    "didYouKnow": {
+      "en": "Mycoplasma are resistant to antibiotics like penicillin because penicillin targets cell wall synthesis, which Mycoplasma lacks.",
+      "hi": "माइकोप्लाज्मा पेनिसिलिन जैसे एंटीबायोटिक दवाओं के प्रति प्रतिरोधी होते हैं क्योंकि पेनिसिलिन कोशिका भित्ति संश्लेषण को लक्षित करता है, जो माइकोप्लाज्मा में नहीं होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_3_12",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not found in fungi?",
+      "hi": "कवक पौधों में नहीं पाया जाता है-"
+    },
+    "options": {
+      "en": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Chlorophyll",
+        "Sunlight",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "पर्णहरित",
+        "सूर्य का प्रकाश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fungi are heterotrophic organisms; they lack chlorophyll and cannot perform photosynthesis.<br>• They obtain nutrients by absorbing dissolved molecules from their environment.",
+      "hi": "• <b>अवधारणा:</b> कवक परपोषी जीव हैं; इनमें पर्णहरित (क्लोरोफिल) का अभाव होता है और ये प्रकाश संश्लेषण नहीं कर सकते।<br>• ये अपने पर्यावरण से घुलित अणुओं को अवशोषित करके पोषक तत्व प्राप्त करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen and Carbon dioxide are gases involved in respiration/metabolism.<br>• Sunlight is an external energy source, not a biological component found inside an organism.",
+      "hi": "• ऑक्सीजन और कार्बन डाइऑक्साइड श्वसन/चयापचय में शामिल गैसें हैं।<br>• सूर्य का प्रकाश एक बाहरी ऊर्जा स्रोत है, न कि जीव के अंदर पाया जाने वाला जैविक घटक।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Plants are autotrophs (have chlorophyll); Fungi are heterotrophs (lack chlorophyll).<br>• <b>🎯 Next Exam Twist:</b> What is the cell wall of fungi made of? (Chitin).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पौधे स्वपोषी होते हैं (क्लोरोफिल होता है); कवक परपोषी होते हैं (क्लोरोफिल नहीं होता)।<br>• <b>🎯 अगला संभावित सवाल:</b> कवकों की कोशिका भित्ति किसकी बनी होती है? (काइटिन)।"
+    },
+    "didYouKnow": {
+      "en": "Fungi were historically classified as plants, but they are now placed in their own separate kingdom, Kingdom Fungi, due to their distinct biological characteristics.",
+      "hi": "ऐतिहासिक रूप से कवकों को पौधों के रूप में वर्गीकृत किया गया था, लेकिन अब उन्हें उनकी विशिष्ट जैविक विशेषताओं के कारण अपने स्वयं के अलग जगत, 'कवक जगत' (Kingdom Fungi) में रखा गया है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_4_13",
+    "subject": "Science",
+    "topic": "Cellular Respiration",
+    "source": {
+      "exam": "BPSC",
+      "stage": "39th BPSC (Pre)",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "39th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Fish die when taken out of water because:",
+      "hi": "जल से बाहर निकाले जाने पर मछलियां मर जाती हैं‚ क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "They get too much oxygen",
+        "Their body temperature increases",
+        "They cannot breathe",
+        "They cannot walk in water"
+      ],
+      "hi": [
+        "उन्हें ऑक्सीजन अधिक मात्रा में प्राप्‍त होती है।",
+        "उनका शारीरिक ताप बढ़ जाता है।",
+        "वे श्वास नहीं ले पाती हैं।",
+        "वे जल में नहीं चल पाती हैं।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fish use gills to extract dissolved oxygen from water.<br>• When removed from water, the gill filaments collapse and dry out, preventing gas exchange.",
+      "hi": "• <b>अवधारणा:</b> मछलियां पानी से घुली हुई ऑक्सीजन निकालने के लिए गलफड़ों (Gills) का उपयोग करती हैं।<br>• पानी से बाहर निकाले जाने पर, गलफड़े के तंतु आपस में चिपक जाते हैं और सूख जाते हैं, जिससे गैसों का आदान-प्रदान रुक जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Oxygen is abundant in air, but fish gills are adapted only for dissolved oxygen, not atmospheric oxygen.<br>• Temperature and locomotion are not the primary reasons for immediate death.",
+      "hi": "• हवा में ऑक्सीजन प्रचुर मात्रा में होती है, लेकिन मछलियों के गलफड़े केवल घुली हुई ऑक्सीजन के लिए अनुकूलित होते हैं, न कि वायुमंडलीय ऑक्सीजन के लिए।<br>• तापमान और गतिशीलता तत्काल मृत्यु के प्राथमिक कारण नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Fish don't die from 'lack of oxygen' in the air, but from the 'inability to extract' it.<br>• <b>⚠️ Exam Trap:</b> Students often think fish die because they 'suffocate' like humans, but the mechanism is specific to gill surface area.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मछलियां हवा में 'ऑक्सीजन की कमी' से नहीं मरतीं, बल्कि उसे 'निकालने में असमर्थता' के कारण मरती हैं।<br>• <b>⚠️ परीक्षा ट्रैप:</b> छात्र अक्सर सोचते हैं कि मछलियां मनुष्यों की तरह 'दम घुटने' से मरती हैं, लेकिन यह तंत्र गलफड़ों के सतह क्षेत्र के लिए विशिष्ट है।"
+    },
+    "didYouKnow": {
+      "en": "Some fish like the Mudskipper can survive on land for short periods because they can keep their gills moist and store water in their gill chambers.",
+      "hi": "मडस्किपर (Mudskipper) जैसी कुछ मछलियां थोड़े समय के लिए जमीन पर जीवित रह सकती हैं क्योंकि वे अपने गलफड़ों को नम रख सकती हैं और अपने गलफड़ों के कक्षों में पानी जमा कर सकती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_5_14",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "39th BPSC (Pre)",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "39th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "How do members of a honeybee colony recognize each other?",
+      "hi": "मधुमक्खी कॉलोनी के सदस्य एक-दूसरे को किस प्रकार पहचानते हैं?"
+    },
+    "options": {
+      "en": [
+        "By smell",
+        "By sight",
+        "By dance",
+        "By touch"
+      ],
+      "hi": [
+        "गंध से",
+        "दृष्टि से",
+        "नर्तन से",
+        "स्पर्श से"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Honeybees use chemical signals called pheromones to recognize colony members.<br>• Pheromones are secreted by glands and act as a 'scent signature' for the colony.",
+      "hi": "• <b>अवधारणा:</b> मधुमक्खियां कॉलोनी के सदस्यों को पहचानने के लिए फेरोमोन्स नामक रासायनिक संकेतों का उपयोग करती हैं।<br>• फेरोमोन्स ग्रंथियों द्वारा स्रावित होते हैं और कॉलोनी के लिए 'गंध हस्ताक्षर' के रूप में कार्य करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Dance (Waggle dance): Used to communicate the direction and distance of food sources, not for individual recognition.<br>• Sight/Touch: Used for navigation and interaction, but not the primary identification method.",
+      "hi": "• नर्तन (वैगल डांस): भोजन के स्रोतों की दिशा और दूरी बताने के लिए उपयोग किया जाता है, न कि व्यक्तिगत पहचान के लिए।<br>• दृष्टि/स्पर्श: नेविगेशन और बातचीत के लिए उपयोग किया जाता है, लेकिन यह प्राथमिक पहचान विधि नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Dance = Food location; Smell (Pheromones) = Colony recognition.<br>• <b>🎯 Next Exam Twist:</b> What is the 'Waggle dance' in bees? (Communication of food source distance/direction).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नर्तन = भोजन का स्थान; गंध (फेरोमोन्स) = कॉलोनी की पहचान।<br>• <b>🎯 अगला संभावित सवाल:</b> मधुमक्खियों में 'वैगल डांस' क्या है? (भोजन स्रोत की दूरी/दिशा का संचार)।"
+    },
+    "didYouKnow": {
+      "en": "Honeybees have a complex social structure where the queen, workers, and drones all rely on pheromones to maintain colony order.",
+      "hi": "मधुमक्खियों की एक जटिल सामाजिक संरचना होती है जहाँ रानी, श्रमिक और ड्रोन सभी कॉलोनी की व्यवस्था बनाए रखने के लिए फेरोमोन्स पर निर्भर करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_6_15",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Dolphins are classified as:",
+      "hi": "डॉल्फिन वर्गीकृत किए जाते हैं-"
+    },
+    "options": {
+      "en": [
+        "Fish",
+        "Amphibian",
+        "Reptile",
+        "Mammal"
+      ],
+      "hi": [
+        "मत्स्य में",
+        "उभयचर में",
+        "सरीसृप में",
+        "स्तनी में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dolphins are aquatic mammals (Class: Mammalia).<br>• They breathe air through lungs, give birth to live young, and nurse them with milk.",
+      "hi": "• <b>अवधारणा:</b> डॉल्फिन जलीय स्तनधारी हैं (वर्ग: मैमेलिया)।<br>• वे फेफड़ों के माध्यम से हवा में सांस लेते हैं, जीवित बच्चों को जन्म देते हैं और उन्हें दूध पिलाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Fish: Breathe through gills and are cold-blooded.<br>• Amphibian: Live both on land and water, usually have a larval stage (tadpole).<br>• Reptile: Cold-blooded, scaly skin, lay eggs.",
+      "hi": "• मत्स्य: गलफड़ों से सांस लेते हैं और ठंडे खून वाले होते हैं।<br>• उभयचर: जमीन और पानी दोनों पर रहते हैं, आमतौर पर लार्वा अवस्था (टैडपोल) होती है।<br>• सरीसृप: ठंडे खून वाले, शल्की त्वचा, अंडे देते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Aquatic habitat does not make an animal a fish (e.g., Whale, Dolphin are mammals).<br>• <b>🎯 Next Exam Twist:</b> What is the national aquatic animal of India? (Ganges River Dolphin).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जलीय आवास किसी जानवर को मछली नहीं बनाता (जैसे, व्हेल, डॉल्फिन स्तनधारी हैं)।<br>• <b>🎯 अगला संभावित सवाल:</b> भारत का राष्ट्रीय जलीय जीव कौन सा है? (गंगा नदी डॉल्फिन)।"
+    },
+    "didYouKnow": {
+      "en": "The Ganges River Dolphin (Platanista gangetica) is an endangered species and is the national aquatic animal of India.",
+      "hi": "गंगा नदी डॉल्फिन (प्लैटानिस्ता गैंगेटिका) एक लुप्तप्राय प्रजाति है और भारत का राष्ट्रीय जलीय जीव है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_7_16",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC BAO",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC BAO",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Frogs and toads are examples of which of the following amphibians?",
+      "hi": "मेंढक और टोड निम्नलिखित में से किस उभयचर के उदाहरण हैं?"
+    },
+    "options": {
+      "en": [
+        "Apoda",
+        "Urodela",
+        "Anura",
+        "None of the above"
+      ],
+      "hi": [
+        "एपोडा",
+        "यूरोडेला",
+        "अनुरा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Amphibians are classified into three orders: Anura (frogs/toads), Urodela (salamanders/newts), and Apoda (caecilians).<br>• Anura are characterized by having four limbs, with hind limbs longer than forelimbs for jumping.",
+      "hi": "• <b>अवधारणा:</b> उभयचरों को तीन वर्गों में वर्गीकृत किया गया है: अनुरा (मेंढक/टोड), यूरोडेला (सैलामैंडर/न्यूट्स), और एपोडा (सीसिलियन)।<br>• अनुरा की विशेषता चार अंगों का होना है, जिसमें कूदने के लिए पिछले पैर अगले पैरों की तुलना में लंबे होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Apoda: Legless amphibians (Caecilians).<br>• Urodela: Amphibians with tails (Salamanders).",
+      "hi": "• एपोडा: पैर रहित उभयचर (सीसिलियन)।<br>• यूरोडेला: पूंछ वाले उभयचर (सैलामैंडर)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Anura = No tail (Frogs); Urodela = Tail (Salamanders).<br>• <b>⚠️ Exam Trap:</b> Don't confuse 'Apoda' (no feet) with 'Anura' (no tail).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अनुरा = पूंछ नहीं (मेंढक); यूरोडेला = पूंछ (सैलामैंडर)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 'एपोडा' (पैर नहीं) को 'अनुरा' (पूंछ नहीं) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "Amphibians are often called 'biological indicators' because their permeable skin makes them highly sensitive to environmental pollution.",
+      "hi": "उभयचरों को अक्सर 'जैविक संकेतक' कहा जाता है क्योंकि उनकी पारगम्य त्वचा उन्हें पर्यावरणीय प्रदूषण के प्रति अत्यधिक संवेदनशील बनाती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_8_17",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC TRE 1.0",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC TRE 1.0",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The spore mother cell in Bryophytes is:",
+      "hi": "ब्रायोफाइट में बीजाणु मातृ कोशिका होती है?"
+    },
+    "options": {
+      "en": [
+        "Haploid",
+        "Diploid",
+        "Triploid",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अगुणित",
+        "द्विगुणित",
+        "त्रिगुणित",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In Bryophytes, the sporophyte generation is diploid (2n).<br>• The spore mother cell undergoes meiosis to produce haploid spores (n).",
+      "hi": "• <b>अवधारणा:</b> ब्रायोफाइट्स में, बीजाणुद्भिद (sporophyte) पीढ़ी द्विगुणित (2n) होती है।<br>• बीजाणु मातृ कोशिका अर्धसूत्रीविभाजन (meiosis) से गुजरती है और अगुणित (n) बीजाणु उत्पन्न करती है।"
+    },
+    "whyWrong": {
+      "en": "• Haploid: The gametophyte stage is haploid, not the spore mother cell.<br>• Triploid: Not a standard stage in the Bryophyte life cycle.",
+      "hi": "• अगुणित: युग्मकोद्भिद (gametophyte) अवस्था अगुणित होती है, न कि बीजाणु मातृ कोशिका।<br>• त्रिगुणित: ब्रायोफाइट जीवन चक्र में यह मानक अवस्था नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Spore mother cell = Diploid (2n); Spore = Haploid (n).<br>• <b>🎯 Next Exam Twist:</b> What are Bryophytes called? (Amphibians of the plant kingdom).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बीजाणु मातृ कोशिका = द्विगुणित (2n); बीजाणु = अगुणित (n)।<br>• <b>🎯 अगला संभावित सवाल:</b> ब्रायोफाइट्स को क्या कहा जाता है? (पादप जगत के उभयचर)।"
+    },
+    "didYouKnow": {
+      "en": "Bryophytes lack true vascular tissue (xylem/phloem), which is why they are usually small and found in moist, shaded areas.",
+      "hi": "ब्रायोफाइट्स में वास्तविक संवहनी ऊतक (जाइलम/फ्लोएम) का अभाव होता है, यही कारण है कि वे आमतौर पर छोटे होते हैं और नम, छायादार क्षेत्रों में पाए जाते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p62_9_1",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the structural and functional unit of life?",
+      "hi": "जीवन की संरचनात्मक एवं कार्यात्मक इकाई क्या है?"
+    },
+    "options": {
+      "en": [
+        "Cell",
+        "Organ",
+        "Tissue",
+        "Organism"
+      ],
+      "hi": [
+        "कोशिका",
+        "अंग",
+        "ऊतक",
+        "जीव"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The cell is the basic building block of all living organisms.<br>• It performs all essential life processes like respiration, metabolism, and reproduction.",
+      "hi": "• <b>अवधारणा:</b> कोशिका सभी जीवित जीवों की बुनियादी निर्माण इकाई है।<br>• यह श्वसन, चयापचय और प्रजनन जैसी सभी आवश्यक जीवन प्रक्रियाओं को करती है।"
+    },
+    "whyWrong": {
+      "en": "• Tissue: A group of similar cells performing a specific function.<br>• Organ: A group of tissues working together.<br>• Organism: The complete living entity.",
+      "hi": "• ऊतक: एक विशिष्ट कार्य करने वाली समान कोशिकाओं का समूह।<br>• अंग: एक साथ काम करने वाले ऊतकों का समूह।<br>• जीव: पूर्ण जीवित इकाई।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cell is the unit; Organism is the whole.<br>• <b>🎯 Next Exam Twist:</b> Who discovered the cell? (Robert Hooke, 1665).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कोशिका इकाई है; जीव संपूर्ण है।<br>• <b>🎯 अगला संभावित सवाल:</b> कोशिका की खोज किसने की? (रॉबर्ट हुक, 1665)।"
+    },
+    "didYouKnow": {
+      "en": "The Cell Theory, proposed by Schleiden and Schwann, states that all living things are composed of cells and that cells arise from pre-existing cells.",
+      "hi": "श्लीडेन और श्वान द्वारा प्रस्तावित कोशिका सिद्धांत बताता है कि सभी जीवित चीजें कोशिकाओं से बनी हैं और कोशिकाएं पहले से मौजूद कोशिकाओं से उत्पन्न होती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p63_1_2",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The power source of the cell is-",
+      "hi": "कोशिका का शक्ति-स्रोत होता है-"
+    },
+    "options": {
+      "en": [
+        "Cell wall",
+        "Mitochondria",
+        "Ribosome",
+        "Nucleus",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कोशिकाभित्ति",
+        "माइटोकॉन्ड्रिया",
+        "राइबोसोम",
+        "न्यूक्लियस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mitochondria are double-membrane organelles where cellular respiration occurs. They produce ATP (Adenosine Triphosphate) via glucose oxidation, hence called the 'Powerhouse of the cell'.",
+      "hi": "• <b>अवधारणा:</b> माइटोकॉन्ड्रिया दोहरी झिल्ली वाले कोशिकांग हैं जहाँ कोशिकीय श्वसन होता है। ये ग्लूकोज के ऑक्सीकरण के माध्यम से एटीपी (ATP) का उत्पादन करते हैं, इसलिए इन्हें 'कोशिका का पावर हाउस' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Cell wall: Provides structural support and protection, mainly in plants. Ribosome: Known as the 'protein factory' of the cell. Nucleus: Acts as the 'control center' or 'brain' of the cell, containing genetic material.",
+      "hi": "• कोशिकाभित्ति: मुख्य रूप से पौधों में संरचनात्मक सहायता और सुरक्षा प्रदान करती है। राइबोसोम: इसे कोशिका की 'प्रोटीन फैक्ट्री' कहा जाता है। न्यूक्लियस: यह कोशिका के 'नियंत्रण केंद्र' या 'मस्तिष्क' के रूप में कार्य करता है, जिसमें आनुवंशिक सामग्री होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Powerhouse = Mitochondria vs Protein Factory = Ribosome. <b>🎯 Next Exam Twist:</b> Mitochondria are absent in bacteria and blue-green algae.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पावर हाउस = माइटोकॉन्ड्रिया बनाम प्रोटीन फैक्ट्री = राइबोसोम। <b>🎯 अगला संभावित सवाल:</b> माइटोकॉन्ड्रिया जीवाणु और नील-हरित शैवाल में अनुपस्थित होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Mitochondria contain their own DNA, which is circular, similar to bacterial DNA, supporting the Endosymbiotic Theory.",
+      "hi": "माइटोकॉन्ड्रिया में अपना स्वयं का डीएनए होता है, जो गोलाकार होता है, जो जीवाणु डीएनए के समान है, जो एंडोसिम्बायोटिक सिद्धांत का समर्थन करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p63_2_3",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following cells does not contain any enzyme?",
+      "hi": "निम्नलिखित में से किसकी कोशिका में कोई एंजाइम नहीं होता है?"
+    },
+    "options": {
+      "en": [
+        "Lichen",
+        "Virus",
+        "Bacteria",
+        "Algae",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लाइकेन",
+        "विषाणु (वायरस)",
+        "जीवाणु (बैक्टीरिया)",
+        "शैवाल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Viruses are acellular entities that lack their own metabolic machinery (enzymes) to replicate outside a host. While some viruses carry specific enzymes, the general biological definition classifies them as lacking independent metabolic enzymes.",
+      "hi": "• <b>अवधारणा:</b> विषाणु अकोशिकीय इकाइयाँ हैं जिनमें पोषक (host) के बाहर प्रतिकृति बनाने के लिए अपनी स्वयं की चयापचय मशीनरी (एंजाइम) की कमी होती है। हालाँकि कुछ विषाणुओं में विशिष्ट एंजाइम होते हैं, लेकिन सामान्य जैविक परिभाषा में उन्हें स्वतंत्र चयापचय एंजाइमों से रहित माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Lichen, Bacteria, and Algae are cellular organisms that possess complete metabolic pathways and enzymes for survival and reproduction.",
+      "hi": "• लाइकेन, जीवाणु और शैवाल कोशिकीय जीव हैं जिनमें जीवित रहने और प्रजनन के लिए पूर्ण चयापचय मार्ग और एंजाइम होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Viruses are 'obligate parasites'—they are inert outside the host cell. <b>⚠️ Exam Trap:</b> Do not confuse 'lack of enzymes' with 'lack of genetic material'; viruses contain DNA or RNA.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विषाणु 'विकल्पी परजीवी' हैं—वे पोषक कोशिका के बाहर निष्क्रिय होते हैं। <b>⚠️ परीक्षा ट्रैप:</b> 'एंजाइम की कमी' को 'आनुवंशिक सामग्री की कमी' के साथ भ्रमित न करें; विषाणुओं में डीएनए या आरएनए होता है।"
+    },
+    "didYouKnow": {
+      "en": "The word 'Virus' is derived from the Latin word for 'poison' or 'slimy liquid'.",
+      "hi": "'वायरस' शब्द की उत्पत्ति लैटिन शब्द से हुई है जिसका अर्थ 'विष' या 'चिपचिपा तरल' है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p63_3_4",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The substance found in more than 80% of the cell is-",
+      "hi": "80% से अधिक सेल में पाया जाने वाला पदार्थ है-"
+    },
+    "options": {
+      "en": [
+        "Protein",
+        "Fat",
+        "Mineral",
+        "Water"
+      ],
+      "hi": [
+        "प्रोटीन",
+        "चर्बी",
+        "खनिज",
+        "जल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Water is the universal solvent and the primary component of the cytoplasm. It constitutes approximately 70-80% of the total mass of a living cell.",
+      "hi": "• <b>अवधारणा:</b> जल एक सार्वभौमिक विलायक है और कोशिका द्रव्य का प्राथमिक घटक है। यह एक जीवित कोशिका के कुल द्रव्यमान का लगभग 70-80% बनाता है।"
+    },
+    "whyWrong": {
+      "en": "• Protein, Fat, and Minerals are essential components but exist in significantly lower percentages compared to water in a typical cell.",
+      "hi": "• प्रोटीन, वसा और खनिज आवश्यक घटक हैं, लेकिन एक सामान्य कोशिका में जल की तुलना में इनका प्रतिशत काफी कम होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Water provides the medium for all biochemical reactions within the cell.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> जल कोशिका के भीतर सभी जैव रासायनिक प्रतिक्रियाओं के लिए माध्यम प्रदान करता है।"
+    },
+    "didYouKnow": {
+      "en": "Water's high specific heat capacity helps cells maintain a stable internal temperature despite external fluctuations.",
+      "hi": "जल की उच्च विशिष्ट ऊष्मा क्षमता कोशिकाओं को बाहरी उतार-चढ़ाव के बावजूद स्थिर आंतरिक तापमान बनाए रखने में मदद करती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p63_4_5",
+    "subject": "Science",
+    "topic": "Cell Biology (Cell Organelles)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is found in the cells of both mango plants and monkeys?",
+      "hi": "निम्नलिखित में से ______ आम के पौधे और बंदर दोनों की कोशिकाओं में पाया जाता है।"
+    },
+    "options": {
+      "en": [
+        "Chloroplast",
+        "Centriole",
+        "Cell wall",
+        "Cell membrane",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "क्‍लोरोप्‍लास्ट",
+        "सेंट्रीओल",
+        "कोशिका-भित्ति",
+        "कोशिका-झिल्‍ली",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The cell membrane (plasma membrane) is a universal feature of all living cells, whether plant or animal. It is a semi-permeable membrane that regulates the entry and exit of substances.",
+      "hi": "• <b>अवधारणा:</b> कोशिका झिल्ली (प्लाज्मा झिल्ली) सभी जीवित कोशिकाओं की एक सार्वभौमिक विशेषता है, चाहे वह पादप हो या जंतु। यह एक अर्ध-पारगम्य झिल्ली है जो पदार्थों के प्रवेश और निकास को नियंत्रित करती है।"
+    },
+    "whyWrong": {
+      "en": "• Chloroplast and Cell wall are specific to plant cells (like mango). Centrioles are typically found in animal cells (like monkeys) and are absent in higher plants.",
+      "hi": "• क्लोरोप्लास्ट और कोशिका भित्ति पादप कोशिकाओं (जैसे आम) के लिए विशिष्ट हैं। सेंट्रीओल आमतौर पर जंतु कोशिकाओं (जैसे बंदर) में पाए जाते हैं और उच्च पौधों में अनुपस्थित होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cell Wall (Plants only) vs Cell Membrane (Both). <b>🎯 Next Exam Twist:</b> Cell membrane is composed of a lipid bilayer and proteins.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कोशिका भित्ति (केवल पौधे) बनाम कोशिका झिल्ली (दोनों)। <b>🎯 अगला संभावित सवाल:</b> कोशिका झिल्ली लिपिड बाइलेयर और प्रोटीन से बनी होती है।"
+    },
+    "didYouKnow": {
+      "en": "The Fluid Mosaic Model, proposed by Singer and Nicolson (1972), is the most accepted model for the structure of the cell membrane.",
+      "hi": "सिंगर और निकोलसन (1972) द्वारा प्रस्तावित 'फ्लुइड मोज़ेक मॉडल', कोशिका झिल्ली की संरचना के लिए सबसे अधिक स्वीकृत मॉडल है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p63_5_6",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is correct about permanent tissues?",
+      "hi": "स्थायी ऊतकों के बारे में निम्नलिखित में से कौन-सा कथन सही है?"
+    },
+    "options": {
+      "en": [
+        "They are capable of rapid cell division",
+        "They are found only in young plants",
+        "They lose the ability to divide",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वे तेजी से कोशिका विभाजन करने में सक्षम हैं",
+        "वे केवल युवा पौधों में पाए जाते हैं",
+        "वे विभाजित करने की क्षमता खो देते हैं",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Permanent tissues are derived from meristematic tissues. Once they reach maturity, they lose the ability to divide and become specialized for specific functions like support, protection, or transport.",
+      "hi": "• <b>अवधारणा:</b> स्थायी ऊतक विभज्योतक (meristematic) ऊतकों से प्राप्त होते हैं। एक बार जब वे परिपक्वता तक पहुँच जाते हैं, तो वे विभाजित होने की क्षमता खो देते हैं और सहायता, सुरक्षा या परिवहन जैसे विशिष्ट कार्यों के लिए विशेषीकृत हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Rapid cell division is a characteristic of meristematic tissues, not permanent tissues.",
+      "hi": "• तेजी से कोशिका विभाजन विभज्योतक ऊतकों की विशेषता है, स्थायी ऊतकों की नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Meristematic (Dividing) vs Permanent (Non-dividing). <b>🎯 Next Exam Twist:</b> Permanent tissues are classified as simple (parenchyma, collenchyma, sclerenchyma) and complex (xylem, phloem).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> विभज्योतक (विभाजनशील) बनाम स्थायी (विभाजनहीन)। <b>🎯 अगला संभावित सवाल:</b> स्थायी ऊतकों को सरल (पैरेन्काइमा, कोलेनकाइमा, स्क्लेरेन्काइमा) और जटिल (जाइलम, फ्लोएम) के रूप में वर्गीकृत किया गया है।"
+    },
+    "didYouKnow": {
+      "en": "Sclerenchyma is a type of permanent tissue that provides mechanical strength to plants and is dead at maturity.",
+      "hi": "स्क्लेरेन्काइमा एक प्रकार का स्थायी ऊतक है जो पौधों को यांत्रिक शक्ति प्रदान करता है और परिपक्वता पर मृत होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p63_6_7",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The difference between plant and animal cells is clear from which of the following structures?",
+      "hi": "पौधों एवं पशु कोशिकाओं में अंतर निम्न में किस संरचना से स्पष्ट होता है?"
+    },
+    "options": {
+      "en": [
+        "Nucleus",
+        "Enzyme",
+        "Cell wall",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "नाभिक",
+        "एंजाइम",
+        "कोशिका भित्ति",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The cell wall is a rigid outer layer present in plant cells but absent in animal cells. It provides structural support and shape to plant cells.",
+      "hi": "• <b>अवधारणा:</b> कोशिका भित्ति एक कठोर बाहरी परत है जो पादप कोशिकाओं में मौजूद होती है लेकिन जंतु कोशिकाओं में अनुपस्थित होती है। यह पादप कोशिकाओं को संरचनात्मक सहायता और आकार प्रदान करती है।"
+    },
+    "whyWrong": {
+      "en": "• Nucleus is present in both plant and animal cells (Eukaryotes). Enzymes are present in both types of cells for metabolic processes.",
+      "hi": "• नाभिक पादप और जंतु दोनों कोशिकाओं (यूकेरियोट्स) में मौजूद होता है। चयापचय प्रक्रियाओं के लिए दोनों प्रकार की कोशिकाओं में एंजाइम मौजूद होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cell Wall (Plants) vs Cell Membrane (Both). <b>🎯 Next Exam Twist:</b> Plant cell walls are primarily made of cellulose.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कोशिका भित्ति (पौधे) बनाम कोशिका झिल्ली (दोनों)। <b>🎯 अगला संभावित सवाल:</b> पादप कोशिका भित्तियाँ मुख्य रूप से सेलुलोज से बनी होती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Animal cells lack a cell wall, which allows them to be more flexible and capable of movement compared to plant cells.",
+      "hi": "जंतु कोशिकाओं में कोशिका भित्ति नहीं होती है, जो उन्हें पादप कोशिकाओं की तुलना में अधिक लचीला और गति करने में सक्षम बनाती है।"
+    },
+    "subSubject": "Biology"
   }
 ];
