@@ -51793,25 +51793,25 @@ window.MASTER_QUESTIONS = [
     "subSubject": "Chemistry"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p56_2_13",
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_1_14",
     "subject": "Science",
     "topic": "Acids, Bases & Everyday Chemistry",
     "source": {
-      "exam": "66th BPSC",
-      "stage": "Prelims",
+      "exam": "BPSC",
+      "stage": "Pre",
       "date": "2020",
       "shift": ""
     },
     "exams": [
-      "66th BPSC"
+      "BPSC"
     ],
-    "stage": "Prelims",
+    "stage": "Pre",
     "difficulty": "Easy",
     "year": "2020",
     "shift": "",
     "q": {
       "en": "Which of the following is an example of an antibiotic drug?",
-      "hi": "एंटीबायोटिक औषधि का एक उदाहरण है -"
+      "hi": "एंटीबायोटिक दवा का उदाहरण है -"
     },
     "options": {
       "en": [
@@ -51819,32 +51819,32 @@ window.MASTER_QUESTIONS = [
         "Paracetamol",
         "Chloroquine",
         "Penicillin",
-        "None of the above / More than one of the above"
+        "None of the above/More than one of the above"
       ],
       "hi": [
         "ऐस्पिरिन",
-        "पैरासीटामोल",
+        "पैरासीटामॉल",
         "क्‍लोरोक्‍विन",
         "पेनिसिलिन",
-        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
       ]
     },
     "correct": 3,
     "whyCorrect": {
-      "en": "• <b>Concept:</b> Antibiotics are substances produced wholly or partly by chemical synthesis in low concentrations that inhibit the growth of or destroy microorganisms.<br>• <b>Penicillin</b> was the world's first natural antibiotic, discovered by Alexander Fleming in 1928 from the fungus <i>Penicillium notatum</i>.",
-      "hi": "• <b>अवधारणा:</b> एंटीबायोटिक (प्रतिजैविक) वे रासायनिक पदार्थ हैं जो सूक्ष्मजीवों (जीवाणुओं) की वृद्धि को रोकते हैं या उन्हें नष्ट करते हैं।<br>• <b>पेनिसिलिन</b> विश्व का पहला एंटीबायोटिक था, जिसकी खोज अलेक्जेंडर फ्लेमिंग ने 1928 में कवक <i>पेनिसिलियम नोटेटम</i> से की थी।"
+      "en": "• <b>Concept:</b> Antibiotics are antimicrobial substances active against bacteria. Penicillin, discovered by Alexander Fleming, is the first true antibiotic. • Penicillin inhibits bacterial cell wall synthesis, leading to bacterial death.",
+      "hi": "• <b>अवधारणा:</b> एंटीबायोटिक वे रोगाणुरोधी पदार्थ हैं जो बैक्टीरिया के खिलाफ सक्रिय होते हैं। अलेक्जेंडर फ्लेमिंग द्वारा खोजी गई पेनिसिलिन पहली वास्तविक एंटीबायोटिक है। • पेनिसिलिन बैक्टीरिया की कोशिका भित्ति के संश्लेषण को रोकता है, जिससे बैक्टीरिया की मृत्यु हो जाती है।"
     },
     "whyWrong": {
-      "en": "• <b>Aspirin (Acetylsalicylic acid):</b> It is an analgesic (pain reliever) and antipyretic (fever reducer) with anti-inflammatory properties.<br>• <b>Paracetamol:</b> An analgesic and antipyretic drug, not an antibiotic.<br>• <b>Chloroquine:</b> A synthetic antimalarial drug used to treat infection caused by <i>Plasmodium</i> parasites.",
-      "hi": "• <b>ऐस्पिरिन (एसिटाइलसैलिसिलिक एसिड):</b> यह एक दर्द निवारक (एनाल्जेसिक) और ज्वरनाशक (एंटीपायरेटिक) दवा है।<br>• <b>पैरासीटामोल:</b> यह एक एनाल्जेसिक और एंटीपायरेटिक दवा है, एंटीबायोटिक नहीं।<br>• <b>क्लोरोक्वीन:</b> यह <i>प्लास्मोडियम</i> जनित मलेरिया के उपचार में प्रयुक्त होने वाली मलेरियारोधी (एंटीमलेरियल) औषधि है।"
+      "en": "• Aspirin is an analgesic and antipyretic (NSAID). • Paracetamol is an analgesic and antipyretic. • Chloroquine is an antimalarial drug.",
+      "hi": "• ऐस्पिरिन एक एनाल्जेसिक और एंटीपायरेटिक (NSAID) है। • पैरासीटामॉल एक एनाल्जेसिक और एंटीपायरेटिक है। • क्‍लोरोक्‍विन एक मलेरिया-रोधी दवा है।"
     },
     "keyTakeaway": {
-      "en": "• <b>⚡ Confusion Killer:</b> Antibacterials target bacteria (e.g., Penicillin, Streptomycin), antipyretics lower fever (e.g., Paracetamol), analgesics alleviate pain (e.g., Aspirin, Morphine), and antimalarials kill protozoa (e.g., Chloroquine, Quinine).<br>• <b>🎯 Next Exam Twist:</b> Alexander Fleming, Howard Florey, and Ernst Chain were jointly awarded the Nobel Prize in 1945 for isolating and developing penicillin for mass clinical use.",
-      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एंटीबायोटिक बैक्टीरिया को मारते हैं (उदा. पेनिसिलिन), एंटीपायरेटिक बुखार कम करते हैं (उदा. पैरासीटामोल), एनाल्जेसिक दर्द दूर करते हैं (उदा. ऐस्पिरिन), और एंटीमलेरियल प्रोटोजोआ को मारते हैं (उदा. क्लोरोक्वीन, कुनैन)।<br>• <b>🎯 अगला संभावित सवाल:</b> पेनिसिलिन के चिकित्सीय उपयोग और विकास के लिए अलेक्जेंडर फ्लेमिंग, हॉवर्ड फ्लोरे और अर्न्स्ट चेन को संयुक्त रूप से 1945 का नोबेल पुरस्कार दिया गया था।"
+      "en": "• <b>⚡ Confusion Killer:</b> Antibiotics (Penicillin) vs. Analgesics (Aspirin/Paracetamol). • <b>🎯 Next Exam Twist:</b> Questions on the source of Penicillin (Penicillium notatum fungus) are frequently asked.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एंटीबायोटिक्स (पेनिसिलिन) बनाम एनाल्जेसिक (ऐस्पिरिन/पैरासीटामॉल)। • <b>🎯 अगला संभावित सवाल:</b> पेनिसिलिन के स्रोत (पेनिसिलियम नोटेटम कवक) पर अक्सर सवाल पूछे जाते हैं।"
     },
     "didYouKnow": {
-      "en": "Aspirin also inhibits platelet aggregation, which is why low-dose aspirin is prescribed to prevent heart attacks and arterial blood clots.",
-      "hi": "ऐस्पिरिन रक्त के थक्के जमने (प्लेटलेट एकत्रीकरण) को भी रोकती है, इसीलिए दिल के दौरे की रोकथाम के लिए कम खुराक वाली ऐस्पिरिन दी जाती है।"
+      "en": "Alexander Fleming won the Nobel Prize in 1945 for the discovery of Penicillin, which revolutionized the treatment of bacterial infections.",
+      "hi": "अलेक्जेंडर फ्लेमिंग ने पेनिसिलिन की खोज के लिए 1945 में नोबेल पुरस्कार जीता, जिसने जीवाणु संक्रमण के उपचार में क्रांति ला दी।"
     },
     "subSubject": "Chemistry"
   },
@@ -60963,58 +60963,58 @@ window.MASTER_QUESTIONS = [
     "subSubject": "Biology"
   },
   {
-    "id": "bpsc_ghatnachakra_science_p06_98_p80_1_1",
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_7_20",
     "subject": "Science",
     "topic": "Botany (Plant Hormones)",
     "source": {
       "exam": "BPSC TRE 3.0",
-      "stage": "Pre",
+      "stage": "",
       "date": "July 2024",
       "shift": ""
     },
     "exams": [
       "BPSC TRE 3.0"
     ],
-    "stage": "Pre",
+    "stage": "",
     "difficulty": "Easy",
     "year": "2024",
     "shift": "",
     "q": {
       "en": "Which of the following is a plant hormone?",
-      "hi": "निम्नलिखित में से कौन-सा पादप हाॅर्मोन है ?"
+      "hi": "निम्नलिखित में से कौन-सा एक वानस्पतिक हॉर्मोन है?"
     },
     "options": {
       "en": [
         "Cytokinin",
-        "Gibberellin",
-        "Auxin",
+        "Insulin",
+        "Estrogen",
         "More than one of the above",
         "None of the above"
       ],
       "hi": [
         "साइटोकाइनिन",
-        "जिबरेलिन",
-        "ऑक्सिन",
+        "इन्सुलिन",
+        "एस्ट्रोजन",
         "उपर्युक्त में से एक से अधिक",
         "उपर्युक्त में से कोई नहीं"
       ]
     },
-    "correct": 3,
+    "correct": 0,
     "whyCorrect": {
-      "en": "• <b>Concept:</b> Plant hormones (phytohormones) are chemical substances that regulate plant growth and development. The five major plant hormones are: Auxin, Gibberellin, Cytokinin, Ethylene, and Abscisic Acid. Since options (a), (b), and (c) are all plant hormones, the correct choice is 'More than one of the above'.",
-      "hi": "• <b>अवधारणा:</b> पादप हाॅर्मोन (फाइटो हाॅर्मोन) वे रासायनिक पदार्थ हैं जो पौधों की वृद्धि और विकास को विनियमित करते हैं। पांच प्रमुख पादप हाॅर्मोन हैं: ऑक्सिन, जिबरेलिन, साइटोकाइनिन, एथिलीन और एब्सिसिक अम्ल। चूंकि विकल्प (a), (b) और (c) सभी पादप हाॅर्मोन हैं, इसलिए सही विकल्प 'उपर्युक्त में से एक से अधिक' है।"
+      "en": "• <b>Concept:</b> Plant hormones (Phytohormones) are organic substances synthesized in low concentrations that regulate growth, development, and differentiation.<br>• <b>Cytokinin</b> is a major plant hormone that promotes cell division (cytokinesis), shoot initiation, and delays leaf senescence.",
+      "hi": "• <b>अवधारणा:</b> पादप हॉर्मोन (Phytohormones) कम सांद्रता में संश्लेषित कार्बनिक पदार्थ हैं जो पौधों की वृद्धि, विकास और विभेदन को नियंत्रित करते हैं।<br>• <b>साइटोकाइनिन (Cytokinin)</b> एक प्रमुख पादप हॉर्मोन है जो कोशिका विभाजन (cytokinesis) को बढ़ावा देता है और पत्तियों के बुढ़ापे (जीर्णता) को रोकता है।"
     },
     "whyWrong": {
-      "en": "• All options (a), (b), and (c) are correct, making them individually insufficient as the sole answer.",
-      "hi": "• सभी विकल्प (a), (b) और (c) सही हैं, इसलिए वे व्यक्तिगत रूप से एकमात्र उत्तर के रूप में अपर्याप्त हैं।"
+      "en": "• <b>Insulin:</b> A peptide hormone produced by beta cells of the pancreas in animals to lower blood glucose levels.<br>• <b>Estrogen:</b> A primary female sex hormone in animals responsible for female reproductive and sexual development.",
+      "hi": "• <b>इन्सुलिन:</b> जंतुओं में अग्न्याशय की बीटा कोशिकाओं द्वारा स्रावित एक पेप्टाइड हॉर्मोन है जो रक्त शर्करा के स्तर को नियंत्रित करता है।<br>• <b>एस्ट्रोजन:</b> जंतुओं (महिलाओं) का मुख्य लैंगिक हॉर्मोन है जो जनन अंग विकास और द्वितीयक लैंगिक लक्षणों को नियंत्रित करता है।"
     },
     "keyTakeaway": {
-      "en": "• <b>⚡ Confusion Killer:</b> Auxin (cell elongation), Gibberellin (stem elongation/germination), Cytokinin (cell division), Ethylene (fruit ripening), Abscisic Acid (stress/dormancy). • <b>🎯 Next Exam Twist:</b> Which hormone is gaseous? (Ethylene).",
-      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ऑक्सिन (कोशिका दीर्घीकरण), जिबरेलिन (तने की लंबाई/अंकुरण), साइटोकाइनिन (कोशिका विभाजन), एथिलीन (फल पकाना), एब्सिसिक अम्ल (तनाव/सुप्त अवस्था)। • <b>🎯 अगला संभावित सवाल:</b> कौन सा हाॅर्मोन गैसीय अवस्था में होता है? (एथिलीन)।"
+      "en": "• <b>⚡ Confusion Killer:</b> 5 Primary Phytohormones = Auxin, Gibberellin, Cytokinin, Abscisic Acid (ABA), and Ethylene (gaseous hormone).<br>• <b>🎯 Next Exam Twist:</b> Ethylene is the ONLY natural gaseous plant hormone responsible for fruit ripening.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 5 मुख्य पादप हॉर्मोन = ऑक्सिन, जिबरेलिन, साइटोकाइनिन, एब्सिसिक एसिड (ABA), और इथलीन (गैसीय हॉर्मोन)।<br>• <b>🎯 अगला संभावित सवाल:</b> इथलीन एकमात्र प्राकृतिक गैसीय पादप हॉर्मोन है, जो फलों को पकाने में सहायक होता है।"
     },
     "didYouKnow": {
-      "en": "• Auxin was the first plant hormone discovered by Charles Darwin and his son Francis Darwin.",
-      "hi": "• ऑक्सिन की खोज सबसे पहले चार्ल्स डार्विन और उनके पुत्र फ्रांसिस डार्विन ने की थी।"
+      "en": "Skoog and Miller discovered that Cytokinin together with Auxin regulates tissue differentiation in plant culture: high cytokinin-to-auxin ratio promotes shoots, while high auxin ratio promotes roots.",
+      "hi": "स्कूग और मिलर ने पाया कि साइटोकाइनिन और ऑक्सिन का अनुपात पौधे में अंग विकास तय करता है: साइटोकाइनिन अधिक होने पर तना बनता है और ऑक्सिन अधिक होने पर जड़ें बनती हैं।"
     },
     "subSubject": "Biology"
   },
@@ -61683,6 +61683,5017 @@ window.MASTER_QUESTIONS = [
     "didYouKnow": {
       "en": "Botanically, a drupe is a fruit in which an outer fleshy part surrounds a single shell of hardened endocarp with a seed inside.",
       "hi": "वनस्पति विज्ञान की दृष्टि से, एक रसीला फल (Drupe) वह फल है जिसमें एक बाहरी गूदेदार हिस्सा एक कठोर अंत:फलभित्ति के एकल खोल को घेरता है जिसके अंदर एक बीज होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_1_14",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Class 9th-10th",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Class 9th-10th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The edible part of Litchi is:",
+      "hi": "लीची का खाद्य भाग है -"
+    },
+    "options": {
+      "en": [
+        "Aril",
+        "Thalamus",
+        "Seed coat",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एरिल",
+        "थैलेमस",
+        "बीज कोट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Aril is the fleshy, juicy outgrowths surrounding the seed of certain fruits.<br>• In Litchi (<i>Litchi chinensis</i>), which belongs to the Sapindaceae family, the edible portion is the fleshy aril developing from the funicle. Bihar is the largest producer of litchi in India.",
+      "hi": "• <b>अवधारणा:</b> एरिल कुछ फलों के बीज के चारों ओर का मांसल, रसदार बाहरी आवरण होता है।<br>• लीची (<i>लीची चिनेंसिस</i>), जो सैपिन्डेसी कुल का पौधा है, का खाद्य भाग बीजांडवृंत से विकसित होने वाला मांसल एरिल (Aril) है। भारत में लीची का सर्वाधिक उत्पादन बिहार में होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Thalamus:</b> Edible part of Apple and Pear (pome fruits).<br>• <b>Seed coat:</b> Outer protective covering of seeds (e.g., Pomegranate edible seed coat/testa).",
+      "hi": "• <b>थैलेमस:</b> सेब और नाशपाती का खाद्य भाग थैलेमस (पुष्पासन) होता है।<br>• <b>बीज कोट:</b> बीज का बाहरी सुरक्षात्मक आवरण (जैसे अनार में रसदार टेस्टा/बीजचोल खाया जाता है)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Litchi = Aril | Apple/Pear = Thalamus | Mango/Peach = Mesocarp | Coconut = Endosperm.<br>• <b>🎯 Next Exam Twist:</b> Bihar's Shahi Litchi holds a GI (Geographical Indication) Tag from Muzaffarpur.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लीची = एरिल | सेब/नाशपाती = थैलेमस (पुष्पासन) | आम = मध्यफलभित्ति (Mesocarp) | नारियल = भ्रूणपोष (Endosperm)।<br>• <b>🎯 अगला संभावित सवाल:</b> बिहार की 'शाही लीची' (मुजफ्फरपुर) को भौगोलिक संकेत (GI Tag) प्राप्त है।"
+    },
+    "didYouKnow": {
+      "en": "Muzaffarpur, Bihar accounts for over 70% of India's total litchi production, earning it the title 'Litchi Kingdom of India'.",
+      "hi": "बिहार का मुजफ्फरपुर जिला भारत के कुल लीची उत्पादन का 70% से अधिक हिस्सा पैदा करता है, जिस कारण इसे 'भारत का लीची साम्राज्य' कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_2_15",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Class 9th-10th",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Class 9th-10th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Ginger is an underground stem and not a root, because:",
+      "hi": "अदरक एक भूमिगत तना है एवं जड़ नहीं है, क्योंकि -"
+    },
+    "options": {
+      "en": [
+        "It stores food material",
+        "It has nodes and internodes",
+        "It lacks chlorophyll",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "यह खाद्य-सामग्री का भण्डारण करता है",
+        "इसमें गांठ एवं पर्व होते हैं",
+        "इसमें क्लोरोफिल की कमी होती है",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The fundamental morphological difference between a stem and a root is the presence of nodes and internodes in stems.<br>• Ginger (<i>Zingiber officinale</i>) is a modified underground stem called a <b>Rhizome</b>. It grows horizontally under the soil and bears nodes and internodes with scale leaves and axillary buds.",
+      "hi": "• <b>अवधारणा:</b> तने और जड़ के बीच मुख्य बाह्य-आकारकीय (morphological) अंतर तने पर नोड्स (गांठों) और इंटरनोड्स (पर्वों) की उपस्थिति है।<br>• अदरक (<i>जिंजबर आफिसिनेल</i>) एक रूपांतरित भूमिगत तना है जिसे <b>प्रकंद (Rhizome)</b> कहते हैं। यह मिट्टी के नीचे क्षैतिज रूप से बढ़ता है और इसमें नोड एवं इंटरनोड पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>It stores food material:</b> Roots like Carrot, Radish, and Sweet Potato also store food material, so food storage does not distinguish a stem from a root.<br>• <b>It lacks chlorophyll:</b> Most underground plant structures (both roots and underground stems) lack chlorophyll.",
+      "hi": "• <b>यह खाद्य-सामग्री का भण्डारण करता है:</b> गाजर, मूली और शकरकंद जैसी जड़ें भी भोजन का भंडारण करती हैं, अतः यह गुण तने और जड़ का अंतर नहीं बताता।<br>• <b>इसमें क्लोरोफिल की कमी होती है:</b> अधिकांश भूमिगत पादप अंग (चाहे जड़ हों या भूमिगत तना) प्रकाश के अभाव में क्लोरोफिल रहित होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Rhizome (Ginger, Turmeric) = Horizontal stem with nodes/internodes | Tuber (Potato) = Swollen stem tip | Bulb (Onion, Garlic) = Condensed shoot with fleshy scale leaves.<br>• <b>🎯 Next Exam Twist:</b> Sweet potato is a modified root (tuberous root), whereas Potato is a modified stem (tuber).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रकंद/Rhizome (अदरक, हल्दी) = नोड/इंटरनोड युक्त क्षैतिज तना | कंद/Tuber (आलू) = फूले हुए तने का सिरा | शल्ककंद/Bulb (प्याज, लहसुन) = सघन तना जिस पर मांसल पत्तियां होती हैं।<br>• <b>🎯 अगला संभावित सवाल:</b> शकरकंद एक रूपांतरित जड़ (रूपांतरित अपस्थानिक जड़) है, जबकि आलू एक रूपांतरित भूमिगत तना है।"
+    },
+    "didYouKnow": {
+      "en": "Rhizomes can withstand harsh winter or drought conditions underground and sprout new shoots when favorable weather arrives—a process called perennation.",
+      "hi": "प्रकंद (Rhizomes) प्रतिकूल मौसम या सूखे में मिट्टी के नीचे सुप्त रहते हैं और अनुकूल मौसम आने पर पुनः नए पौधे उगाते हैं—इसे चिरकालिकता (Perennation) कहते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_3_16",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Ginger is a stem and not a root, because:",
+      "hi": "अदरक तना है जड़ नहीं, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "It stores food material",
+        "It has nodes and internodes",
+        "It grows horizontally in the soil",
+        "It lacks chlorophyll",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "यह खाद्य सामग्री को संगृहीत करता है",
+        "इसमें नोड और इंटरनोड होते हैं",
+        "यह मिट्टी में क्षैतिज रूप से बढ़ता है",
+        "इसमें क्लोरोफिल की कमी है",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Stems are characterized by the presence of nodes and internodes, terminal/axillary buds, and scale leaves.<br>• Roots never possess nodes and internodes. Thus, the presence of nodes and internodes proves Ginger is a modified stem (Rhizome).",
+      "hi": "• <b>अवधारणा:</b> तनों की मुख्य पहचान नोड, इंटरनोड, कलिकाएं (buds) तथा शल्क पत्र होते हैं।<br>• जड़ों में कभी भी नोड और इंटरनोड नहीं होते। इसलिए, नोड और इंटरनोड की उपस्थिति यह साबित करती है कि अदरक एक रूपांतरित तना (प्रकंद) है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A:</b> Storage of food occurs in roots (Carrot, Turnip) as well.<br>• <b>Option C:</b> Horizontal growth under soil is a trait of rhizomes, but not the defining structural difference separating stems from roots.<br>• <b>Option D:</b> Absence of chlorophyll is common to almost all subterranean plant organs.",
+      "hi": "• <b>विकल्प A:</b> खाद्य सामग्री का भंडारण जड़ों (गाजर, शलजम) में भी होता है।<br>• <b>विकल्प C:</b> मिट्टी में क्षैतिज वृद्धि प्रकंद का लक्षण है, लेकिन यह तने और जड़ की मूलभूत संरचनात्मक पहचान नहीं है।<br>• <b>विकल्प D:</b> मिट्टी के नीचे रहने वाले लगभग सभी अंगों में क्लोरोफिल का अभाव होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nodes = points where leaves/buds originate | Internodes = space between two consecutive nodes.<br>• <b>🎯 Next Exam Twist:</b> Turmeric (<i>Curcuma longa</i>) is also a Rhizome, exactly like Ginger.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नोड (गांठ) = वह स्थान जहाँ से पत्तियां/कलिकाएं निकलती हैं | इंटरनोड (पर्व) = दो लगातार नोड्स के बीच का स्थान।<br>• <b>🎯 अगला संभावित सवाल:</b> हल्दी (<i>कुर्कुमा लोंगा</i>) भी अदरक की भांति ही एक प्रकंद (Rhizome) है।"
+    },
+    "didYouKnow": {
+      "en": "Curcumin, the bioactive compound in turmeric (a sister rhizome to ginger), has potent anti-inflammatory and antioxidant properties frequently tested in modern pharmaceutical science.",
+      "hi": "हल्दी (अदरक का ही एक भाई प्रकंद) में पाया जाने वाला 'करक्यूमिन' (Curcumin) यौगिक एक शक्तिशाली सूजन-रोधी और एंटी-ऑक्सीडेंट कारक है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_4_17",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Pollen grains in water-pollinated flowers are:",
+      "hi": "जल परागित पुष्पों में परागकण होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Light and smooth",
+        "Sticky",
+        "Dry",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "हल्के एवं चिकने",
+        "चिपचिपे",
+        "सूखे",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Water-pollinated plants (Hydrophilous plants like <i>Vallisneria</i> and <i>Zostera</i>) adapt their pollen grains to prevent wetting and clumping in water.<br>• The pollen grains are unwettable, lightweight, and often covered with a protective mucilaginous coating that keeps them <b>dry</b> and floating inside or on top of water currents.",
+      "hi": "• <b>अवधारणा:</b> जल परागित पौधों (Hydrophilous plants जैसे <i>वेलिसनेरिया</i> और <i>जोस्टेरा</i>) के परागकण जल में भीगने और आपस में चिपकने से बचने के लिए विशेष रूप से अनुकूलित होते हैं।<br>• ये परागकण अनावृत/जल-विरोधी, शुष्क (सूखे) तथा श्लेष्मीय (mucilaginous) आवरण से ढके होते हैं जो उन्हें जलधाराओं में बहते समय <b>सूखा</b> रखते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Light and smooth:</b> Typical of wind-pollinated (Anemophilous) flowers like grasses and maize.<br>• <b>Sticky:</b> Characteristic of insect-pollinated (Entomophilous) flowers where sticky pollen grains adhere to insect bodies.",
+      "hi": "• <b>हल्के एवं चिकने:</b> यह वायु परागित (Anemophilous) पुष्पों (जैसे घास और मक्का) के परागकणों की विशेषता है।<br>• <b>चिपचिपे:</b> यह कीट परागित (Entomophilous) पुष्पों की विशेषता है ताकि परागकण कीटों के शरीर पर चिपक सकें।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hydrophily = Water-pollinated (dry/mucilage covered pollen) | Anemophily = Wind-pollinated (light/smooth) | Entomophily = Insect-pollinated (sticky/rough).<br>• <b>🎯 Next Exam Twist:</b> <i>Vallisneria</i> shows epihydrophily (pollination occurs on the water surface), whereas <i>Zostera</i> shows hypohydrophily (underwater).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जल परागण (Hydrophily) = जल द्वारा परागण (सूखे/श्लेष्म युक्त) | वायु परागण (Anemophily) = हवा द्वारा परागण (हल्के/चिकने) | कीट परागण (Entomophily) = कीटों द्वारा परागण (चिपचिपे)।<br>• <b>🎯 अगला संभावित सवाल:</b> <i>वेलिसनेरिया</i> में जल की सतह पर (एपिफ़्लोटिंग) परागण होता है, जबकि <i>जोस्टेरा</i> (समुद्री घास) में जल के भीतर परागण होता है।"
+    },
+    "didYouKnow": {
+      "en": "Hydrophily is quite rare in flowering plants, occurring in only about 30 genera, mostly monocotyledons.",
+      "hi": "जल परागण (Hydrophily) आवृतबीजी (flowering) पौधों में अत्यंत दुर्लभ है और यह केवल लगभग 30 वंशों (जनरा) में पाया जाता है, जिनमें अधिकांश एकबीजपत्री (monocots) हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_5_18",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The factor responsible for the entry of water into plant roots from the soil is:",
+      "hi": "पौधों की जड़ों में मृदा से जल प्रवेश का कारक है-"
+    },
+    "options": {
+      "en": [
+        "Atmospheric pressure",
+        "Capillarity",
+        "Osmotic pressure",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वायुदाब",
+        "केशिकत्व",
+        "ऑस्मोटिक दाब",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Osmotic Pressure (परासरणी दाब) drives water movement across a semi-permeable membrane from a region of lower solute concentration (soil water) to higher solute concentration (cell sap of root hair cells).<br>• Root hair cells contain concentrated cell sap in their vacuoles, creating a hypertonic environment inside. This concentration gradient generates <b>osmotic pressure</b>, drawing soil water inward.",
+      "hi": "• <b>अवधारणा:</b> ऑस्मोटिक दाब (परासरणी दाब) अर्धपारगम्य झिल्ली के माध्यम से कम सांद्रता वाले घोल (मृदा जल) से उच्च सांद्रता वाले घोल (मूल रोम कोशिका रस) की ओर जल के प्रवाह को संचालित करता है।<br>• मूल रोमों (root hairs) की कोशिकाओं की रिक्तिका में उच्च सांद्रता वाला कोशिका रस होता है, जिससे ऑस्मोटिक दबाव उत्पन्न होता है और मृदा से जल का अवशोषण होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Atmospheric pressure:</b> External air pressure does not drive active cell-level water absorption across root membranes.<br>• <b>Capillarity:</b> Capillary action helps water rise through narrow xylem vessels, but the initial entry across root epidermal cell membranes is driven by osmotic potential gradient.",
+      "hi": "• <b>वायुदाब:</b> बाहरी वायुमंडलीय दबाव मूल झिल्लियों के माध्यम से कोशिकीय स्तर पर जल अवशोषण का मुख्य कारक नहीं है।<br>• <b>केशिकत्व:</b> केशिकत्व प्रभाव जाइलम की सूक्ष्म नलिकाओं में जल के ऊपर चढ़ने में सहायक होता है, किंतु मूल रोमों में जल का प्राथमिक प्रवेश परासरणी दाब द्वारा होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Root Absorption = Osmotic Pressure / Diffusion | Rise of Water in Xylem = Cohesion-Tension & Transpiration Pull.<br>• <b>🎯 Next Exam Twist:</b> Root Pressure (positive hydro-pressure) causes Guttation (exudation of water droplets from hydathodes in early morning).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जड़ों द्वारा जल अवशोषण = ऑस्मोटिक दाब / परासरण | जाइलम में जल का ऊपर चढ़ना = वाष्पोत्सर्जन खिंचाव एवं संसंजन बल।<br>• <b>🎯 अगला संभावित सवाल:</b> मूल दाब (Root Pressure) के कारण 'बिंदुस्राव' (Guttation) की क्रिया होती है, जिसमें जल की बूंदें हाइडाथोड्स (जल रंध्रों) से बाहर निकलती हैं।"
+    },
+    "didYouKnow": {
+      "en": "Root hair cells increase the surface area of roots by over 100 times, providing a massive contact area with soil water particles.",
+      "hi": "मूल रोम (Root hairs) जड़ों के पृष्ठीय क्षेत्रफल को 100 गुना से भी अधिक बढ़ा देते हैं, जिससे मृदा जल के संपर्क में विशाल अवशोषण क्षेत्र बनता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_6_19",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The movement of leaves of sensitive plant Mimosa pudica is called:",
+      "hi": "संवेदनशील पौधे मिमोसा पुडिका की पत्तियों की गति को कहा जाता है-"
+    },
+    "options": {
+      "en": [
+        "Chemonasty",
+        "Hydrotropism",
+        "Thermonasty",
+        "None of the above"
+      ],
+      "hi": [
+        "केमोनैस्टी",
+        "हाइड्रोट्रोपिज्म",
+        "थर्मोनैस्टी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The folding/drooping of leaves of <i>Mimosa pudica</i> ('Touch-Me-Not' / लाजवंती) in response to touch or mechanical shaking is called <b>Seismonasty</b> (or Thigmonasty).<br>• Since 'Seismonasty' is not present among options (A), (B), or (C), Option (D) \"None of the above\" is the correct response.<br>• This non-directional movement occurs due to a rapid loss of turgor pressure in the pulvinus cells at the leaf base.",
+      "hi": "• <b>अवधारणा:</b> मिमोसा पुडिका (छुई-मुई/छुईमुई) के पौधे को छूने या हिलाने पर पत्तियों का सिकुड़ना/झुकना <b>सिस्मोनेस्टी (Seismonasty / कंजनशील अनुक्रिया)</b> कहलाता है।<br>• चूंकि 'सिस्मोनेस्टी' दिए गए विकल्पों (A), (B), या (C) में उपलब्ध नहीं है, अतः उत्तर विकल्प (D) \"उपर्युक्त में से कोई नहीं\" सही है।<br>• यह अनुक्रिया पर्णाधार (pulvinus) कोशिकाओं में स्फीति दाब (Turgor pressure) में तीव्र परिवर्तन के कारण होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Chemonasty:</b> Non-directional movement induced by chemical stimuli (e.g., response of insectivorous plants to proteins).<br>• <b>Hydrotropism:</b> Directional growth movement of plant parts (roots) toward water.<br>• <b>Thermonasty:</b> Nastic movement in response to temperature changes (e.g., opening of Tulip flowers in warm conditions).",
+      "hi": "• <b>केमोनैस्टी:</b> रासायनिक उद्दीपनों के कारण होने वाली गति (जैसे कीटभक्षी पौधों में कीटों के प्रति अनुक्रिया)।<br>• <b>हाइड्रोट्रोपिज्म:</b> जल की दिशा में पादप अंगों (जड़ों) की दिशीय वृद्धि।<br>• <b>थर्मोनैस्टी:</b> तापमान में परिवर्तन के कारण होने वाली अनुक्रिया (जैसे ट्यूलिप पुष्पों का गर्मी में खिलना)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nastic movements (Non-directional, rapid, reversible) vs Tropic movements (Directional, growth-dependent).<br>• <b>🎯 Next Exam Twist:</b> Touch response in <i>Mimosa pudica</i> involves potassium ion (K⁺) flux causing water loss from pulvinus cells.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नैस्टिक गति (अदिशीय, तीव्र, अनुत्क्रमणीय नहीं) vs ट्रॉपिक गति (दिशीय एवं वृद्धि पर निर्भर)।<br>• <b>🎯 अगला संभावित सवाल:</b> छुई-मुई की पत्तियों के मुरझाने में पोटेशियम आयनों (K⁺) के बाहर निकलने से पर्णाधार (Pulvinus) की कोशिकाओं में जल का ह्रास होता है।"
+    },
+    "didYouKnow": {
+      "en": "The response time of <i>Mimosa pudica</i> can be under 0.1 seconds, making it one of the fastest electrical-chemical signaling plants in botany!",
+      "hi": "छुई-मुई (<i>Mimosa pudica</i>) की पत्तियों में स्पर्श के प्रति अनुक्रिया का समय 0.1 सेकंड से भी कम हो सकता है, जो इसे पादप जगत का सबसे तेज सिग्नलिंग तंत्र बनाता है!"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p82_8_1",
+    "subject": "Science",
+    "topic": "Asexual Reproduction",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Prelims",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "A plant similar to the mother plant is obtained from:",
+      "hi": "मां पौधे की भांति पौधा मिलता है—"
+    },
+    "options": {
+      "en": [
+        "Seeds",
+        "Stem cutting",
+        "None of these",
+        "Both of these"
+      ],
+      "hi": [
+        "बीजों से",
+        "तना काट से",
+        "इनमें से किसी से भी नहीं",
+        "इन दोनों से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vegetative propagation (like stem cutting) is a form of <b>asexual reproduction</b> involving only somatic tissues.<br>• Offspring produced via asexual methods (stem cuttings, layering, grafting) are genetically and morphologically identical clones of the parent (mother) plant.<br>• Sexual reproduction via seeds introduces genetic recombination and variations.",
+      "hi": "• <b>अवधारणा:</b> कायिक प्रवर्धन (जैसे तना काट/Stem cutting) अलैंगिक जनन का एक रूप है जिसमें केवल कायिक (सॉमेटिक) कोशिकाएं भाग लेती हैं।<br>• अलैंगिक विधि द्वारा उत्पन्न संतति पौधे अपने जनक (मां पौधे) के आनुवंशिक और आकारिकीय रूप से 100% समरूप (Clones) होते हैं।<br>• बीजों द्वारा लैंगिक जनन में जीन पुनर्योजन के कारण विभिन्नताएं (variations) उत्पन्न होती हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Seeds:</b> Formed by sexual reproduction (fusion of male and female gametes), leading to genetic variation; offspring are not identical to mother plant.<br>• <b>Both of these:</b> Incorrect because seed-derived plants carry genetic variation.",
+      "hi": "• <b>बीजों से:</b> बीजों का निर्माण लैंगिक जनन (युग्मकों के संलयन) से होता है, जिससे भिन्नता आती है और नया पौधा मां पौधे का हूबहू क्लोन नहीं होता।<br>• <b>इन दोनों से:</b> गलत है क्योंकि बीजों से प्राप्त पौधों में विभिन्नताएं पाई जाती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Stem Cutting / Grafting = Asexual = Clones (Identical to parent) | Seeds = Sexual = Genetic Variation.<br>• <b>🎯 Next Exam Twist:</b> Micropropagation (tissue culture) produces thousands of genetically identical plant clones called somaclones.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तना काट / कलम बांधना = अलैंगिक जनन = आनुवंशिक क्लोन (मां पौधे के समान) | बीज = लैंगिक जनन = आनुवंशिक विविधता।<br>• <b>🎯 अगला संभावित सवाल:</b> ऊतक संवर्धन (Tissue Culture) द्वारा प्राप्त समरूप पौधों को 'सोमाक्लोन' (Somaclones) कहा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Sugar cane, Rose, and Potato are commercially propagated predominantly via vegetative methods (stem cuttings and tubers) to preserve superior commercial traits without genetic variation.",
+      "hi": "गन्ना, गुलाब और आलू की व्यावसायिक खेती में बीजों की बजाय मुख्य रूप से तना काट (कलाम) और कंद का उपयोग किया जाता है ताकि उनके उत्कृष्ट व्यावसायिक गुण बने रहें।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_1_2",
+    "subject": "Science",
+    "topic": "Asexual Reproduction",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Stem cutting is generally used for the propagation of which of the following?",
+      "hi": "तना काट आमतौर से किसके प्रवर्द्धन के लिए प्रयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Banana",
+        "Sugarcane",
+        "Mango",
+        "Cotton"
+      ],
+      "hi": [
+        "केला",
+        "गन्ना",
+        "आम",
+        "कपास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Vegetative propagation in sugarcane is achieved through stem cuttings (setts). Sugarcane is a monocot grass where stem nodes contain buds that sprout into new plants.",
+      "hi": "• <b>अवधारणा:</b> गन्ने में कायिक प्रवर्धन (Vegetative propagation) तने की कलम या पेड़ी द्वारा होता है। गन्ना एक एकबीजपत्री घास है जिसके तने की गांठों (nodes) में कलिकाएं होती हैं जो नए पौधे में विकसित हो जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "• Banana (a) is typically propagated via suckers or rhizomes. Mango (c) is usually propagated via grafting. Cotton (d) is primarily propagated through seeds.",
+      "hi": "• केला (a) का प्रवर्धन आमतौर पर सकर्स (suckers) या प्रकंद (rhizomes) द्वारा होता है। आम (c) का प्रवर्धन आमतौर पर ग्राफ्टिंग (कलम बांधना) द्वारा किया जाता है। कपास (d) का प्रवर्धन मुख्य रूप से बीजों द्वारा होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Stem cutting (Sugarcane) vs. Grafting (Mango) vs. Suckers (Banana). • <b>🎯 Next Exam Twist:</b> Why does ratoon crop yield decrease? Due to soil nutrient depletion and accumulation of pathogens in the root system over time.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> तना कलम (गन्ना) बनाम ग्राफ्टिंग (आम) बनाम सकर्स (केला)। • <b>🎯 अगला संभावित सवाल:</b> रैटून फसल की उपज क्यों घटती है? मिट्टी के पोषक तत्वों की कमी और समय के साथ जड़ प्रणाली में रोगजनकों के संचय के कारण।"
+    },
+    "didYouKnow": {
+      "en": "Sugarcane is a C4 plant, which makes it highly efficient in photosynthesis, contributing to its rapid biomass accumulation.",
+      "hi": "गन्ना एक C4 पौधा है, जो इसे प्रकाश संश्लेषण में अत्यधिक कुशल बनाता है, जिससे इसके बायोमास का तेजी से संचय होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_2_3",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a true fruit?",
+      "hi": "निम्न में कौन-सा एक सच्चा फल नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Apple",
+        "Grape",
+        "Date",
+        "Plum",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सेब",
+        "अंगूर",
+        "खजूर",
+        "आलूबुखारा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A 'True Fruit' develops only from the ovary. A 'False Fruit' (Pseudocarp) involves other floral parts like the thalamus. Apple is a classic example of a false fruit where the thalamus becomes fleshy and edible.",
+      "hi": "• <b>अवधारणा:</b> 'सच्चा फल' केवल अंडाशय (Ovary) से विकसित होता है। 'असत्य फल' (False Fruit) में पुष्प के अन्य भाग जैसे पुष्पासन (thalamus) भी शामिल होते हैं। सेब एक असत्य फल का प्रमुख उदाहरण है जिसमें पुष्पासन मांसल और खाने योग्य हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Grapes (b), Dates (c), and Plums (d) are true fruits because they develop exclusively from the ripened ovary.",
+      "hi": "• अंगूर (b), खजूर (c) और आलूबुखारा (d) सच्चे फल हैं क्योंकि ये केवल परिपक्व अंडाशय से विकसित होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> True Fruit (Ovary only) vs. False Fruit (Ovary + Thalamus/other parts). • <b>⚠️ Exam Trap:</b> Cashew nut, Pear, Pineapple, and Strawberry are also classified as false fruits.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सच्चा फल (केवल अंडाशय) बनाम असत्य फल (अंडाशय + पुष्पासन/अन्य भाग)। • <b>⚠️ परीक्षा ट्रैप:</b> काजू, नाशपाती, अनानास और स्ट्रॉबेरी को भी असत्य फल के रूप में वर्गीकृत किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "In botany, the fleshy part of an apple that we eat is actually the enlarged receptacle (thalamus) of the flower, not the ovary.",
+      "hi": "वनस्पति विज्ञान में, सेब का मांसल भाग जिसे हम खाते हैं, वह वास्तव में फूल का बढ़ा हुआ पुष्पासन (thalamus) है, न कि अंडाशय।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_3_4",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Buds are specifically found at:",
+      "hi": "कलियां विशिष्ट रूप से पाई जाती हैं -"
+    },
+    "options": {
+      "en": [
+        "At the base of both leaves and at the tips of branches",
+        "At the tips of branches",
+        "At the base of leaves",
+        "None of the above"
+      ],
+      "hi": [
+        "दोनों पत्तियों के आधार एवं शाखाओं के सिरे पर",
+        "शाखाओं के सिरे पर",
+        "पत्तियों के आधार पर",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Buds are embryonic shoots. Axillary buds are found at the leaf base (axil), and terminal/apical buds are found at branch tips. Both are essential for plant growth and branching.",
+      "hi": "• <b>अवधारणा:</b> कलियां अविकसित प्ररोह (embryonic shoots) होती हैं। कक्षीय कलियां (axillary buds) पत्ती के आधार (कक्ष) पर और शीर्ष कलियां (apical buds) शाखाओं के सिरों पर पाई जाती हैं। ये दोनों पौधों की वृद्धि और शाखाओं के विकास के लिए आवश्यक हैं।"
+    },
+    "whyWrong": {
+      "en": "• Options (b) and (c) are partially correct but incomplete, as buds exist in both locations.",
+      "hi": "• विकल्प (b) और (c) आंशिक रूप से सही हैं लेकिन अधूरे हैं, क्योंकि कलियां दोनों स्थानों पर मौजूद होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Apical bud (growth in length) vs. Axillary bud (growth in branching). • <b>🎯 Next Exam Twist:</b> Apical dominance is the phenomenon where the apical bud suppresses the growth of axillary buds.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शीर्ष कली (लंबाई में वृद्धि) बनाम कक्षीय कली (शाखाओं में वृद्धि)। • <b>🎯 अगला संभावित सवाल:</b> 'शीर्ष प्रभुत्व' (Apical dominance) वह घटना है जिसमें शीर्ष कली कक्षीय कलियों की वृद्धि को दबा देती है।"
+    },
+    "didYouKnow": {
+      "en": "Buds are essentially dormant plant organs that contain the blueprint for future leaves, stems, or flowers.",
+      "hi": "कलियां अनिवार्य रूप से सुप्त पौधे के अंग हैं जिनमें भविष्य की पत्तियों, तनों या फूलों का खाका होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_4_5",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The ______ of a flower forms the fruit.",
+      "hi": "फूल का ______ फल बनाता है।"
+    },
+    "options": {
+      "en": [
+        "Sepal",
+        "Petal",
+        "Ovary",
+        "Placenta",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बाह्यदल",
+        "पंखुड़ी",
+        "अंडाशय",
+        "अपरा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Post-fertilization, the ovary matures into the fruit, and the ovules inside mature into seeds. The ovary wall develops into the pericarp (fruit wall).",
+      "hi": "• <b>अवधारणा:</b> निषेचन के बाद, अंडाशय (Ovary) फल में परिपक्व हो जाता है और अंदर के बीजांड बीज में बदल जाते हैं। अंडाशय की दीवार पेरिकार्प (फल भित्ति) में विकसित होती है।"
+    },
+    "whyWrong": {
+      "en": "• Sepals (a) and Petals (b) wither away after fertilization. Placenta (d) is the tissue that attaches the ovule to the ovary wall.",
+      "hi": "• बाह्यदल (a) और पंखुड़ियां (b) निषेचन के बाद गिर जाते हैं। अपरा (d) वह ऊतक है जो बीजांड को अंडाशय की दीवार से जोड़ता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ovary → Fruit; Ovule → Seed. • <b>🎯 Next Exam Twist:</b> What is a parthenocarpic fruit? A fruit that develops without fertilization (e.g., Banana).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अंडाशय → फल; बीजांड → बीज। • <b>🎯 अगला संभावित सवाल:</b> अनिषेकफल (Parthenocarpic fruit) क्या है? वह फल जो निषेचन के बिना विकसित होता है (जैसे केला)।"
+    },
+    "didYouKnow": {
+      "en": "The pericarp (fruit wall) is often differentiated into three layers: exocarp, mesocarp, and endocarp.",
+      "hi": "पेरिकार्प (फल भित्ति) अक्सर तीन परतों में विभेदित होता है: बाह्यफलभित्ति (exocarp), मध्यफलभित्ति (mesocarp) और अंतःफलभित्ति (endocarp)।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_5_6",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The best definition of 'Pollination' is:",
+      "hi": "‘परागण’ की सुपरिभाषा है-"
+    },
+    "options": {
+      "en": [
+        "The process of transfer of pollen grains from anther to stigma",
+        "Germination of pollen grains",
+        "Reaching of pollen tube to the ovule",
+        "Reaching of insects to flowers",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पराग कण का पराग केशर से क्लोमछिद्र तक स्थानांतरित होने की क्रिया",
+        "पराग कण का अंकुरण",
+        "परागनली का बीजाणु तक पहुंचना",
+        "कीटों का फूलों तक पहुंचना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pollination is the transfer of pollen from the male reproductive organ (anther) to the receptive surface of the female reproductive organ (stigma). It is a prerequisite for fertilization.",
+      "hi": "• <b>अवधारणा:</b> परागण नर जननांग (परागकोष/anther) से मादा जननांग (वर्तिकाग्र/stigma) की ग्रहणशील सतह तक पराग कणों का स्थानांतरण है। यह निषेचन के लिए एक पूर्व-शर्त है।"
+    },
+    "whyWrong": {
+      "en": "• Germination (b) and pollen tube growth (c) occur *after* successful pollination. Insects (d) are merely agents of pollination, not the process itself.",
+      "hi": "• अंकुरण (b) और परागनली की वृद्धि (c) सफल परागण के *बाद* होती है। कीट (d) केवल परागण के वाहक हैं, न कि स्वयं प्रक्रिया।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pollination (Transfer) vs. Fertilization (Fusion of gametes). • <b>🎯 Next Exam Twist:</b> Self-pollination vs. Cross-pollination (Allogamy) and their agents (Anemophily-wind, Entomophily-insects).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> परागण (स्थानांतरण) बनाम निषेचन (युग्मकों का संलयन)। • <b>🎯 अगला संभावित सवाल:</b> स्व-परागण बनाम पर-परागण (Allogamy) और उनके वाहक (वायु-परागण, कीट-परागण)।"
+    },
+    "didYouKnow": {
+      "en": "Most flowering plants rely on biotic agents (insects, birds, bats) for pollination, while many trees rely on abiotic agents (wind, water).",
+      "hi": "अधिकांश फूल वाले पौधे परागण के लिए जैविक एजेंटों (कीट, पक्षी, चमगादड़) पर निर्भर करते हैं, जबकि कई पेड़ अजैविक एजेंटों (हवा, पानी) पर निर्भर होते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_6_1",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "A plant bud is:",
+      "hi": "पादप कली है -"
+    },
+    "options": {
+      "en": [
+        "An embryonic shoot",
+        "An embryonic leaf",
+        "An endosperm",
+        "A seed"
+      ],
+      "hi": [
+        "एक भ्रूणीय टहनी",
+        "एक भ्रूणीय पत्ती",
+        "एक भ्रूणपोष",
+        "एक बीज"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> In botany, a bud is an undeveloped or embryonic shoot, typically occurring in the axil of a leaf or at the tip of a stem.",
+      "hi": "• <b>अवधारणा:</b> वनस्पति विज्ञान में, कली एक अविकसित या भ्रूणीय प्ररोह (embryonic shoot) है, जो आमतौर पर पत्ती के कक्ष (axil) या तने के सिरे पर होती है।"
+    },
+    "whyWrong": {
+      "en": "• Embryonic leaf (b) is a primordium, not the whole bud. Endosperm (c) is the nutrient-rich tissue in seeds. Seed (d) is the mature ovule.",
+      "hi": "• भ्रूणीय पत्ती (b) एक आदिम संरचना (primordium) है, पूरी कली नहीं। भ्रूणपोष (c) बीजों में पोषक तत्वों से भरपूर ऊतक है। बीज (d) परिपक्व बीजांड है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Bud (Embryonic shoot) vs. Seed (Embryonic plant). • <b>🎯 Next Exam Twist:</b> What are 'Adventitious buds'? Buds that develop in unusual places like roots or leaves (e.g., Bryophyllum).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कली (भ्रूणीय प्ररोह) बनाम बीज (भ्रूणीय पौधा)। • <b>🎯 अगला संभावित सवाल:</b> 'अपस्थानिक कलियां' (Adventitious buds) क्या हैं? वे कलियां जो असामान्य स्थानों जैसे जड़ों या पत्तियों पर विकसित होती हैं (जैसे ब्रायोफिलम)।"
+    },
+    "didYouKnow": {
+      "en": "Buds are protected by modified leaves called bud scales in many perennial plants to survive winter.",
+      "hi": "कई बारहमासी पौधों में सर्दियों से बचने के लिए कलियां 'बड स्केल्स' नामक संशोधित पत्तियों द्वारा संरक्षित होती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_7_2",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Clove, a spice, is obtained from which part of the plant?",
+      "hi": "लौंग, एक मसाला, पौधे के किस भाग से प्राप्त होता है?"
+    },
+    "options": {
+      "en": [
+        "Fruit",
+        "Stem",
+        "Root",
+        "Flower bud",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "फल",
+        "तना",
+        "जड़",
+        "फूल की कली",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Cloves are the aromatic dried flower buds of the tree <i>Syzygium aromaticum</i> (Family: Myrtaceae).",
+      "hi": "• <b>अवधारणा:</b> लौंग <i>साइजीजियम एरोमैटिकम</i> (कुल: मिर्टेसी) पेड़ की सुगंधित सूखी फूल की कलियां हैं।"
+    },
+    "whyWrong": {
+      "en": "• Cloves are not fruits (a), stems (b), or roots (c). They are specifically harvested as unopened buds.",
+      "hi": "• लौंग फल (a), तना (b) या जड़ (c) नहीं हैं। इन्हें विशेष रूप से न खुली कलियों के रूप में काटा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Clove (Flower bud) vs. Cinnamon (Bark) vs. Black Pepper (Fruit/Seed). • <b>🎯 Next Exam Twist:</b> What is the active compound in clove? Eugenol, which has analgesic and antiseptic properties.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लौंग (फूल की कली) बनाम दालचीनी (छाल) बनाम काली मिर्च (फल/बीज)। • <b>🎯 अगला संभावित सवाल:</b> लौंग में सक्रिय यौगिक क्या है? यूजेनॉल, जिसमें दर्द निवारक और एंटीसेप्टिक गुण होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Indonesia is historically known as the 'Spice Islands' and is the native home of the clove tree.",
+      "hi": "इंडोनेशिया को ऐतिहासिक रूप से 'मसाला द्वीप' के रूप में जाना जाता है और यह लौंग के पेड़ का मूल स्थान है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_8_3",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "From which part of the plant is clove obtained?",
+      "hi": "लौंग पौधे के निम्नलिखित में से किस भाग से प्राप्त होते हैं?"
+    },
+    "options": {
+      "en": [
+        "Dried leaves",
+        "Dried stems",
+        "Dried seeds",
+        "Dried flower bud"
+      ],
+      "hi": [
+        "शुष्क पत्तियां",
+        "शुष्क तने",
+        "शुष्क बीज",
+        "शुष्क पुष्प कली"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Clove is the dried unopened flower bud of the evergreen tree <i>Syzygium aromaticum</i>.",
+      "hi": "• <b>अवधारणा:</b> लौंग सदाबहार पेड़ <i>साइजीजियम एरोमैटिकम</i> की सूखी न खुली फूल की कली है।"
+    },
+    "whyWrong": {
+      "en": "• Leaves (a), stems (b), and seeds (c) are not the parts used as the spice 'clove'.",
+      "hi": "• पत्तियां (a), तने (b) और बीज (c) वे भाग नहीं हैं जिनका उपयोग 'लौंग' मसाले के रूप में किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Always remember Clove = Flower Bud. It is a classic BPSC repeat question. • <b>🎯 Next Exam Twist:</b> Saffron (Kesar) is obtained from which part? Stigma and style of the flower.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हमेशा याद रखें लौंग = फूल की कली। यह एक क्लासिक BPSC रिपीट प्रश्न है। • <b>🎯 अगला संभावित सवाल:</b> केसर (Saffron) किस भाग से प्राप्त होता है? फूल के वर्तिकाग्र (stigma) और वर्तिका (style) से।"
+    },
+    "didYouKnow": {
+      "en": "Cloves are harvested when they turn from pale green to bright pink, just before they open.",
+      "hi": "लौंग की कटाई तब की जाती है जब वे हल्के हरे रंग से चमकीले गुलाबी रंग में बदल जाते हैं, ठीक उनके खुलने से पहले।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p83_9_4",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "From which part of the turmeric plant is turmeric powder obtained?",
+      "hi": "हल्दी पौधे के किस भाग से हल्दी पाउडर प्राप्त होता है?"
+    },
+    "options": {
+      "en": [
+        "Dried base",
+        "Dried root",
+        "Seed",
+        "None of the above"
+      ],
+      "hi": [
+        "सूखा आधार",
+        "सूखी जड़",
+        "बीज",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Turmeric powder is obtained from the <b>rhizome</b> (underground stem), not the root or seed. Since 'Rhizome' is not in the options, 'None of the above' is the correct choice.",
+      "hi": "• <b>अवधारणा:</b> हल्दी पाउडर <b>प्रकंद (Rhizome)</b> (भूमिगत तना) से प्राप्त होता है, न कि जड़ या बीज से। चूंकि 'प्रकंद' विकल्पों में नहीं है, इसलिए 'उपर्युक्त में से कोई नहीं' सही विकल्प है।"
+    },
+    "whyWrong": {
+      "en": "• Roots (b) are often confused with rhizomes, but they are botanically distinct. Turmeric is a modified stem.",
+      "hi": "• जड़ (b) को अक्सर प्रकंद के साथ भ्रमित किया जाता है, लेकिन वे वनस्पति रूप से अलग हैं। हल्दी एक संशोधित तना है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Turmeric/Ginger = Rhizome (Stem) vs. Carrot/Radish = Root. • <b>⚠️ Exam Trap:</b> Many students mark 'Dried root' because turmeric grows underground, but it is a stem modification.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हल्दी/अदरक = प्रकंद (तना) बनाम गाजर/मूली = जड़। • <b>⚠️ परीक्षा ट्रैप:</b> कई छात्र 'सूखी जड़' को चिह्नित करते हैं क्योंकि हल्दी जमीन के नीचे उगती है, लेकिन यह एक तना संशोधन है।"
+    },
+    "didYouKnow": {
+      "en": "Curcumin is the main active compound in turmeric, responsible for its yellow color and anti-inflammatory properties.",
+      "hi": "करक्यूमिन हल्दी में मुख्य सक्रिय यौगिक है, जो इसके पीले रंग और सूजन-रोधी गुणों के लिए जिम्मेदार है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_1_5",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which spice has the scientific name 'Curcuma longa'?",
+      "hi": "‘करकुमा लोंगा’ (Curcuma longa) कौन-से मसाले का वैज्ञानिक नाम है?"
+    },
+    "options": {
+      "en": [
+        "Cumin",
+        "Clove",
+        "Turmeric",
+        "Coriander"
+      ],
+      "hi": [
+        "जीरा",
+        "लौंग",
+        "हल्दी",
+        "धनिया"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Scientific nomenclature (Binomial nomenclature) follows the Genus-species format. Curcuma longa is the botanical name for Turmeric (Haldi), a rhizomatous herbaceous perennial plant of the ginger family, Zingiberaceae.",
+      "hi": "• <b>अवधारणा:</b> वैज्ञानिक नामकरण (द्वि-नाम पद्धति) वंश-प्रजाति प्रारूप का पालन करता है। 'करकुमा लोंगा' हल्दी का वानस्पतिक नाम है, जो अदरक परिवार (Zingiberaceae) का एक प्रकंदयुक्त शाकीय बारहमासी पौधा है।"
+    },
+    "whyWrong": {
+      "en": "• Cumin (Jeera) is Cuminum cyminum. • Clove (Laung) is Syzygium aromaticum. • Coriander (Dhaniya) is Coriandrum sativum.",
+      "hi": "• जीरा (Cumin) का वैज्ञानिक नाम 'क्यूमिनम साइमिनम' है। • लौंग (Clove) का वैज्ञानिक नाम 'साइजीजियम एरोमैटिकम' है। • धनिया (Coriander) का वैज्ञानिक नाम 'कोरिएंड्रम सटाइवम' है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Turmeric (Curcuma longa) vs. Ginger (Zingiber officinale). Both belong to the same family (Zingiberaceae). • <b>🎯 Next Exam Twist:</b> Memorize the names of black pepper (Piper nigrum) and cardamom (Elettaria cardamomum).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हल्दी (Curcuma longa) बनाम अदरक (Zingiber officinale)। दोनों एक ही परिवार (Zingiberaceae) के हैं। • <b>🎯 अगला संभावित सवाल:</b> काली मिर्च (Piper nigrum) और इलायची (Elettaria cardamomum) के नाम याद रखें।"
+    },
+    "didYouKnow": {
+      "en": "Turmeric contains the active compound 'Curcumin', which is responsible for its anti-inflammatory properties and bright yellow color.",
+      "hi": "हल्दी में सक्रिय यौगिक 'करक्यूमिन' होता है, जो इसके सूजन-रोधी गुणों और चमकीले पीले रंग के लिए जिम्मेदार है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_2_6",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Pine, fir, spruce, cedar, larch, and cypress are famous timber-producing plants, many of which are also found in the hilly regions of India. What are these all called?",
+      "hi": "पाइन, फर, स्प्रुस, सेडार, लार्च एवं साइप्रस आदि मशहूर लकड़ी उत्पादक पौधों में से, बहुत से भारत के पहाड़ी क्षेत्रों में भी पाए जाते हैं। ये सभी क्या कहलाते हैं?"
+    },
+    "options": {
+      "en": [
+        "Angiosperms",
+        "Gymnosperms",
+        "Monocots",
+        "Dicots",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आवृतबीजी",
+        "अनावृतबीजी",
+        "एकबीजपत्री",
+        "द्विबीजपत्री",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Gymnosperms (naked-seeded plants) are vascular plants that reproduce via exposed seeds rather than flowers/fruits. Conifers like Pine, Fir, and Spruce are classic examples.",
+      "hi": "• <b>अवधारणा:</b> अनावृतबीजी (नग्न-बीजी पौधे) संवहनी पौधे हैं जो फूलों/फलों के बजाय खुले बीजों के माध्यम से प्रजनन करते हैं। पाइन, फर और स्प्रुस जैसे शंकुधारी पेड़ अनावृतबीजी के उत्कृष्ट उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "• Angiosperms are flowering plants (seeds enclosed in fruit). Monocots and Dicots are sub-categories of Angiosperms.",
+      "hi": "• आवृतबीजी (Angiosperms) फूल वाले पौधे होते हैं (बीज फल के अंदर बंद होते हैं)। एकबीजपत्री और द्विबीजपत्री आवृतबीजी की उप-श्रेणियां हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Gymnosperms (Naked seeds) vs. Angiosperms (Seeds inside fruit). Gymnosperms do not produce flowers. • <b>⚠️ Exam Trap:</b> Many students confuse conifers with Angiosperms because they are trees.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अनावृतबीजी (नग्न बीज) बनाम आवृतबीजी (फल के अंदर बीज)। अनावृतबीजी फूल पैदा नहीं करते हैं। • <b>⚠️ परीक्षा ट्रैप:</b> कई छात्र शंकुधारी पेड़ों को आवृतबीजी समझ लेते हैं क्योंकि वे पेड़ हैं।"
+    },
+    "didYouKnow": {
+      "en": "Gymnosperms are the oldest group of seed plants, dating back to the Carboniferous period.",
+      "hi": "अनावृतबीजी बीज वाले पौधों का सबसे पुराना समूह है, जो कार्बोनिफेरस काल से मौजूद है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_3_7",
+    "subject": "Science",
+    "topic": "Biomolecules (Carbohydrates)",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Inulin is obtained from-",
+      "hi": "इनुलिन प्राप्त होता है-"
+    },
+    "options": {
+      "en": [
+        "Rhizome of ginger",
+        "Roots of Dahlia",
+        "Balsam flower",
+        "Tuber of potato"
+      ],
+      "hi": [
+        "अदरक के प्रकंद से",
+        "डहेलिया की जड़ों से",
+        "बालसम पुष्प से",
+        "आलू के कंद से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Inulin is a naturally occurring polysaccharide (fructan) used by many plants as a storage carbohydrate. It is found in the roots/tubers of plants like Dahlia, Onion, and Garlic.",
+      "hi": "• <b>अवधारणा:</b> इनुलिन एक प्राकृतिक पॉलीसैकेराइड (फ्रुक्टन) है जिसका उपयोग कई पौधे भंडारण कार्बोहाइड्रेट के रूप में करते हैं। यह डहेलिया, प्याज और लहसुन जैसे पौधों की जड़ों/कंदों में पाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Ginger and Potato store starch in their rhizomes/tubers, not inulin.",
+      "hi": "• अदरक और आलू अपने प्रकंद/कंद में स्टार्च जमा करते हैं, इनुलिन नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Inulin (Fructan) vs. Starch (Glucose polymer). Humans cannot digest inulin, making it a prebiotic fiber. • <b>🎯 Next Exam Twist:</b> Inulin is used to measure Glomerular Filtration Rate (GFR).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इनुलिन (फ्रुक्टन) बनाम स्टार्च (ग्लूकोज बहुलक)। मनुष्य इनुलिन को पचा नहीं सकते, इसलिए यह एक प्रीबायोटिक फाइबर है। • <b>🎯 अगला संभावित सवाल:</b> इनुलिन का उपयोग ग्लोमेरुलर निस्पंदन दर (GFR) को मापने के लिए किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Inulin is used in the food industry as a fat replacer and to improve the texture of low-fat dairy products.",
+      "hi": "इनुलिन का उपयोग खाद्य उद्योग में वसा प्रतिस्थापक के रूप में और कम वसा वाले डेयरी उत्पादों की बनावट में सुधार के लिए किया जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_4_8",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Quinine is a common medicine for malaria which is obtained from a plant. From which part of the plant is this medicine obtained?",
+      "hi": "मलेरिया के लिए कुनैन एक सामान्य दवा है जो एक पौधे से प्राप्त होती है। यह दवा पौधे के किस भाग से प्राप्त होती है?"
+    },
+    "options": {
+      "en": [
+        "Leaves",
+        "Root",
+        "Bark of the stem",
+        "None of the above"
+      ],
+      "hi": [
+        "पत्तियां",
+        "जड़",
+        "तने की छाल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Quinine is an alkaloid derived from the bark of the Cinchona tree. It was the first effective treatment for malaria.",
+      "hi": "• <b>अवधारणा:</b> कुनैन एक एल्कलॉइड है जो सिनकोना पेड़ की छाल से प्राप्त होता है। यह मलेरिया के लिए पहला प्रभावी उपचार था।"
+    },
+    "whyWrong": {
+      "en": "• Leaves and roots of Cinchona do not contain the therapeutic concentration of quinine found in the bark.",
+      "hi": "• सिनकोना की पत्तियों और जड़ों में छाल में पाई जाने वाली कुनैन की चिकित्सीय सांद्रता नहीं होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cinchona bark (Quinine) vs. Neem bark (Antiseptic). • <b>🎯 Next Exam Twist:</b> Quinine is also used to treat nocturnal leg cramps.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सिनकोना की छाल (कुनैन) बनाम नीम की छाल (एंटीसेप्टिक)। • <b>🎯 अगला संभावित सवाल:</b> कुनैन का उपयोग रात में पैर की ऐंठन के इलाज के लिए भी किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The discovery of Quinine allowed European exploration of tropical regions previously considered 'death traps' due to malaria.",
+      "hi": "कुनैन की खोज ने उन उष्णकटिबंधीय क्षेत्रों में यूरोपीय अन्वेषण को संभव बनाया जिन्हें पहले मलेरिया के कारण 'डेथ ट्रैप' माना जाता था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_5_9",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Where is aspirin obtained from?",
+      "hi": "एस्पिरिन कहां से मिलती है?"
+    },
+    "options": {
+      "en": [
+        "From petroleum",
+        "From earth",
+        "From a tree",
+        "From chemical reaction of acids"
+      ],
+      "hi": [
+        "पेट्रोलियम से",
+        "पृथ्वी से",
+        "एक पेड़ से",
+        "एसिडों की रासायनिक अभिक्रिया से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Aspirin (Acetylsalicylic acid) was originally derived from Salicin, found in the bark of the Willow tree (Salix).",
+      "hi": "• <b>अवधारणा:</b> एस्पिरिन (एसिटाइलसैलिसिलिक एसिड) मूल रूप से विलो (Willow) पेड़ की छाल में पाए जाने वाले सैलिसिन से प्राप्त किया गया था।"
+    },
+    "whyWrong": {
+      "en": "• Petroleum and Earth are not the source of the natural precursor (Salicin).",
+      "hi": "• पेट्रोलियम और पृथ्वी प्राकृतिक अग्रदूत (सैलिसिन) का स्रोत नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Natural source (Willow bark) vs. Modern production (Chemical synthesis). • <b>⚠️ Exam Trap:</b> Do not confuse Aspirin with antibiotics.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्राकृतिक स्रोत (विलो की छाल) बनाम आधुनिक उत्पादन (रासायनिक संश्लेषण)। • <b>⚠️ परीक्षा ट्रैप:</b> एस्पिरिन को एंटीबायोटिक न समझें।"
+    },
+    "didYouKnow": {
+      "en": "Hippocrates recommended chewing willow bark to reduce pain and fever as early as 400 BC.",
+      "hi": "हिप्पोक्रेट्स ने 400 ईसा पूर्व में ही दर्द और बुखार को कम करने के लिए विलो की छाल चबाने की सलाह दी थी।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_6_10",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Aspirin is-",
+      "hi": "एस्पिरिन है-"
+    },
+    "options": {
+      "en": [
+        "Antibiotic",
+        "Antipyretic",
+        "Sedative",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रतिजैविकी",
+        "एंटीपाइरेटिक",
+        "शामक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Antipyretics are substances that reduce fever. Aspirin (Acetylsalicylic acid) acts as an analgesic (painkiller) and antipyretic.",
+      "hi": "• <b>अवधारणा:</b> एंटीपाइरेटिक वे पदार्थ हैं जो बुखार को कम करते हैं। एस्पिरिन (एसिटाइलसैलिसिलिक एसिड) एक एनाल्जेसिक (दर्द निवारक) और एंटीपाइरेटिक के रूप में कार्य करता है।"
+    },
+    "whyWrong": {
+      "en": "• Antibiotics kill bacteria. Sedatives induce sleep or relaxation.",
+      "hi": "• एंटीबायोटिक बैक्टीरिया को मारते हैं। शामक नींद या विश्राम लाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Analgesic (Pain) vs. Antipyretic (Fever) vs. Antibiotic (Bacteria). • <b>🎯 Next Exam Twist:</b> Aspirin has anti-platelet properties.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एनाल्जेसिक (दर्द) बनाम एंटीपाइरेटिक (बुखार) बनाम एंटीबायोटिक (बैक्टीरिया)। • <b>🎯 अगला संभावित सवाल:</b> एस्पिरिन में एंटी-प्लेटलेट गुण होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Aspirin is one of the most widely used drugs in the world, with over 100 billion tablets consumed annually.",
+      "hi": "एस्पिरिन दुनिया में सबसे अधिक उपयोग की जाने वाली दवाओं में से एक है, जिसकी 100 अरब से अधिक गोलियां सालाना खाई जाती हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_7_11",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not an antibiotic?",
+      "hi": "निम्नलिखित में से कौन-सा एक एंटीबायोटिक नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Erythromycin",
+        "Oxytocin",
+        "Penicillin",
+        "Tetracycline",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एरिथ्रोमायसिन",
+        "ऑक्सीटोसिन",
+        "पेनिसिलिन",
+        "टेट्रासाइक्लीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Antibiotics inhibit bacterial growth. Oxytocin is a hormone produced in the hypothalamus that regulates childbirth and social bonding.",
+      "hi": "• <b>अवधारणा:</b> एंटीबायोटिक बैक्टीरिया के विकास को रोकते हैं। ऑक्सीटोसिन एक हार्मोन है जो हाइपोथैलेमस में निर्मित होता है और प्रसव को नियंत्रित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Erythromycin, Penicillin, and Tetracycline are all well-known antibiotics.",
+      "hi": "• एरिथ्रोमायसिन, पेनिसिलिन और टेट्रासाइक्लीन सभी प्रसिद्ध एंटीबायोटिक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hormone (Oxytocin) vs. Antibiotic (Penicillin). • <b>⚠️ Exam Trap:</b> Oxytocin is often called the 'Love Hormone'.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हार्मोन (ऑक्सीटोसिन) बनाम एंटीबायोटिक (पेनिसिलिन)। • <b>⚠️ परीक्षा ट्रैप:</b> ऑक्सीटोसिन को अक्सर 'लव हार्मोन' कहा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Penicillin, discovered by Alexander Fleming in 1928, was the first true antibiotic.",
+      "hi": "1928 में अलेक्जेंडर फ्लेमिंग द्वारा खोजी गई पेनिसिलिन पहली वास्तविक एंटीबायोटिक थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_8_12",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an antibiotic drug?",
+      "hi": "निम्नलिखित में से कौन प्रतिजैविक औषधि है?"
+    },
+    "options": {
+      "en": [
+        "Quinine",
+        "Sulfaguanidine",
+        "Chloramphenicol",
+        "Aspirin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "क्वीनीन",
+        "सल्फागुआनिडीन",
+        "क्लोरैम्फेनिकॉल",
+        "एस्प्रिन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Antibiotics are antibacterial agents. Both Chloramphenicol and Sulfaguanidine (a sulfonamide) act as antibiotics. Thus, 'More than one of the above' is correct.",
+      "hi": "• <b>अवधारणा:</b> एंटीबायोटिक जीवाणुरोधी एजेंट हैं। क्लोरैम्फेनिकॉल और सल्फागुआनिडीन (एक सल्फोनामाइड) दोनों एंटीबायोटिक के रूप में कार्य करते हैं। अतः 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "• Quinine is an antimalarial drug. Aspirin is an analgesic/antipyretic.",
+      "hi": "• क्वीनीन एक मलेरिया-रोधी दवा है। एस्पिरिन एक एनाल्जेसिक/एंटीपाइरेटिक है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sulfonamides (Sulfaguanidine) are synthetic antibiotics. • <b>🎯 Next Exam Twist:</b> Always check for 'More than one' options in BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सल्फोनामाइड्स (सल्फागुआनिडीन) सिंथेटिक एंटीबायोटिक हैं। • <b>🎯 अगला संभावित सवाल:</b> BPSC में हमेशा 'एक से अधिक' विकल्पों की जांच करें।"
+    },
+    "didYouKnow": {
+      "en": "Sulfonamides were the first broadly effective antibacterial drugs to be used systemically.",
+      "hi": "सल्फोनामाइड्स प्रणालीगत रूप से उपयोग की जाने वाली पहली व्यापक रूप से प्रभावी जीवाणुरोधी दवाएं थीं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p84_9_13",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an antibiotic?",
+      "hi": "निम्नलिखित में से एंटीबायोटिक है -"
+    },
+    "options": {
+      "en": [
+        "Penicillin",
+        "Aspirin",
+        "Paracetamol",
+        "Sulfadiazine",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पेनिसिलिन",
+        "ऐस्पिरिन",
+        "पैरासीटामोल",
+        "सल्फाडायाजीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Penicillin is a beta-lactam antibiotic. Sulfadiazine is a sulfonamide antibiotic. Both are antibiotics, hence 'More than one of the above' is correct.",
+      "hi": "• <b>अवधारणा:</b> पेनिसिलिन एक बीटा-लैक्टम एंटीबायोटिक है। सल्फाडायाजीन एक सल्फोनामाइड एंटीबायोटिक है। दोनों एंटीबायोटिक हैं, इसलिए 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "• Aspirin and Paracetamol are analgesics/antipyretics, not antibiotics.",
+      "hi": "• एस्पिरिन और पैरासीटामोल एनाल्जेसिक/एंटीपाइरेटिक हैं, एंटीबायोटिक नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Penicillin (Natural) vs. Sulfadiazine (Synthetic). Both are antibiotics. • <b>⚠️ Exam Trap:</b> Paracetamol has zero antibacterial activity.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> पेनिसिलिन (प्राकृतिक) बनाम सल्फाडायाजीन (सिंथेटिक)। दोनों एंटीबायोटिक हैं। • <b>⚠️ परीक्षा ट्रैप:</b> पैरासीटामोल में कोई जीवाणुरोधी गतिविधि नहीं होती है।"
+    },
+    "didYouKnow": {
+      "en": "Sulfadiazine is often used in combination with silver (Silver Sulfadiazine) to treat severe burns.",
+      "hi": "सल्फाडायाजीन का उपयोग अक्सर गंभीर जलन के इलाज के लिए चांदी (सिल्वर सल्फाडायाजीन) के साथ संयोजन में किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_2_15",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which is the tallest living tree?",
+      "hi": "सबसे लंबा जीवित वृक्ष है-"
+    },
+    "options": {
+      "en": [
+        "Eucalyptus",
+        "Sequoia",
+        "Deodar",
+        "Fern",
+        "None of the above"
+      ],
+      "hi": [
+        "यूकेलिप्टस",
+        "सिकोआ",
+        "देवदार",
+        "पर्णाग",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Coastal Redwood (Sequoia sempervirens) is the tallest tree species on Earth. • The specific specimen 'Hyperion' is currently recognized as the tallest living tree, exceeding 115 meters in height.",
+      "hi": "• <b>अवधारणा:</b> तटीय रेडवुड (सिकोआ सेम्परवीरेन्स) पृथ्वी पर सबसे लंबी वृक्ष प्रजाति है। • 'हाइपरियन' नामक विशिष्ट नमूना वर्तमान में सबसे लंबा जीवित वृक्ष माना जाता है, जिसकी ऊंचाई 115 मीटर से अधिक है।"
+    },
+    "whyWrong": {
+      "en": "• Eucalyptus was historically considered very tall but is not the tallest. • Deodar (Cedrus deodara) is a coniferous tree, not the tallest. • Ferns are generally small vascular plants.",
+      "hi": "• यूकेलिप्टस को ऐतिहासिक रूप से बहुत लंबा माना जाता था लेकिन यह सबसे लंबा नहीं है। • देवदार (सीड्रस देवदारा) एक शंकुधारी वृक्ष है, सबसे लंबा नहीं। • पर्णाग (फर्न) आमतौर पर छोटे संवहनी पौधे होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Sequoia (tallest) vs. Eucalyptus (fastest growing). • <b>⚠️ Exam Trap:</b> Do not confuse 'tallest' with 'oldest' (Bristlecone Pine).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सिकोआ (सबसे लंबा) बनाम यूकेलिप्टस (सबसे तेजी से बढ़ने वाला)। • <b>⚠️ परीक्षा ट्रैप:</b> 'सबसे लंबा' को 'सबसे पुराना' (ब्रिसलकोन पाइन) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The Sequoia sempervirens is native to the coastal regions of California, USA, and can live for over 2,000 years.",
+      "hi": "सिकोआ सेम्परवीरेन्स कैलिफोर्निया, यूएसए के तटीय क्षेत्रों का मूल निवासी है और 2,000 वर्षों से अधिक जीवित रह सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_3_16",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an example of a binomial scientific name?",
+      "hi": "द्विपद विज्ञान-संबंधी नाम का उदाहरण है-"
+    },
+    "options": {
+      "en": [
+        "Green Algae",
+        "Snow Leopard",
+        "Rana tigrina",
+        "China Rose",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ग्रीन ऐल्जी",
+        "स्नो लेपर्ड",
+        "राना टाइग्रिना",
+        "चाइना रोज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Binomial nomenclature, introduced by Carl Linnaeus, uses two parts: Genus and Species. • 'Rana tigrina' is the scientific name for the Indian Bullfrog, where 'Rana' is the genus and 'tigrina' is the species.",
+      "hi": "• <b>अवधारणा:</b> कार्ल लिनिअस द्वारा शुरू की गई द्विपद नामकरण पद्धति में दो भागों का उपयोग होता है: वंश (Genus) और जाति (Species)। • 'राना टाइग्रिना' भारतीय बुलफ्रॉग का वैज्ञानिक नाम है, जहाँ 'राना' वंश है और 'टाइग्रिना' जाति है।"
+    },
+    "whyWrong": {
+      "en": "• Green Algae, Snow Leopard, and China Rose are common names, not scientific binomial names.",
+      "hi": "• ग्रीन ऐल्जी, स्नो लेपर्ड और चाइना रोज सामान्य नाम हैं, वैज्ञानिक द्विपद नाम नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Common names (vernacular) vs. Scientific names (Latinized binomials). • <b>🎯 Next Exam Twist:</b> Know the scientific names of common animals like Human (Homo sapiens) and Mango (Mangifera indica).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सामान्य नाम (स्थानीय) बनाम वैज्ञानिक नाम (लैटिनकृत द्विपद)। • <b>🎯 अगला संभावित सवाल:</b> मानव (होमो सेपियन्स) और आम (मैंगिफेरा इंडिका) जैसे सामान्य जानवरों के वैज्ञानिक नाम जानें।"
+    },
+    "didYouKnow": {
+      "en": "Carl Linnaeus is known as the 'Father of Taxonomy' for establishing the system of binomial nomenclature.",
+      "hi": "कार्ल लिनिअस को द्विपद नामकरण की पद्धति स्थापित करने के लिए 'टैक्सोनॉमी का जनक' कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_4_17",
+    "subject": "Science",
+    "topic": "Biomolecules (Amino Acids)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which plant food has the maximum protein content?",
+      "hi": "किस वनस्पति खाद्य में अधिकतम प्रोटीन होता है?"
+    },
+    "options": {
+      "en": [
+        "Gram",
+        "Pea",
+        "Soybean",
+        "Arhar (Pigeon pea)",
+        "None of the above"
+      ],
+      "hi": [
+        "चना",
+        "मटर",
+        "सोयाबीन",
+        "अरहर",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Soybean is a legume with the highest protein content among common plant-based foods, typically 38-42%. • It is considered a 'complete protein' as it contains all essential amino acids.",
+      "hi": "• <b>अवधारणा:</b> सोयाबीन एक फली है जिसमें सामान्य वनस्पति-आधारित खाद्य पदार्थों में सबसे अधिक प्रोटीन होता है, आमतौर पर 38-42%। • इसे 'पूर्ण प्रोटीन' माना जाता है क्योंकि इसमें सभी आवश्यक अमीनो एसिड होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Gram, Pea, and Arhar are pulses but have lower protein percentages compared to Soybean.",
+      "hi": "• चना, मटर और अरहर दालें हैं लेकिन सोयाबीन की तुलना में इनमें प्रोटीन का प्रतिशत कम होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Soybean (highest protein) vs. other pulses. • <b>🎯 Next Exam Twist:</b> Questions on the oil content of Soybean are also common.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सोयाबीन (उच्चतम प्रोटीन) बनाम अन्य दालें। • <b>🎯 अगला संभावित सवाल:</b> सोयाबीन की तेल सामग्री पर भी सवाल अक्सर पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Soybean is often called 'Vegetable Meat' due to its high protein content and nutritional profile.",
+      "hi": "सोयाबीन को इसकी उच्च प्रोटीन सामग्री और पोषण प्रोफाइल के कारण अक्सर 'वनस्पति मांस' कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_5_18",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest flower in the world?",
+      "hi": "संसार का सबसे बड़ा पुष्प है-"
+    },
+    "options": {
+      "en": [
+        "Lotus",
+        "Rafflesia",
+        "Very large Cactus",
+        "None of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कमल",
+        "रैफ्‍लेशिया",
+        "बहुत बड़ा कैक्टस",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Rafflesia arnoldii is the world's largest individual flower. • It is a parasitic plant found in the rainforests of Indonesia and can weigh up to 11 kg.",
+      "hi": "• <b>अवधारणा:</b> रैफ्‍लेशिया अर्नोल्‍डी दुनिया का सबसे बड़ा एकल फूल है। • यह इंडोनेशिया के वर्षावनों में पाया जाने वाला एक परजीवी पौधा है और इसका वजन 11 किग्रा तक हो सकता है।"
+    },
+    "whyWrong": {
+      "en": "• Lotus is the national flower of India but not the largest. • Cacti are succulent plants, not known for having the largest individual flowers.",
+      "hi": "• कमल भारत का राष्ट्रीय फूल है लेकिन सबसे बड़ा नहीं है। • कैक्टस रसीले पौधे हैं, जो सबसे बड़े एकल फूलों के लिए नहीं जाने जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Rafflesia (largest flower) vs. Amorphophallus titanum (tallest unbranched inflorescence). • <b>🎯 Next Exam Twist:</b> Rafflesia is a root parasite.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> रैफ्‍लेशिया (सबसे बड़ा फूल) बनाम एमोर्फोफैलस टाइटैनम (सबसे लंबा अशाखित पुष्पक्रम)। • <b>🎯 अगला संभावित सवाल:</b> रैफ्‍लेशिया एक जड़ परजीवी है।"
+    },
+    "didYouKnow": {
+      "en": "Rafflesia is often called the 'corpse flower' because it emits a strong odor of decaying flesh to attract pollinators.",
+      "hi": "रैफ्‍लेशिया को अक्सर 'लाश का फूल' कहा जाता है क्योंकि यह परागणकों को आकर्षित करने के लिए सड़ते हुए मांस की तीव्र गंध उत्सर्जित करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_6_19",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match List-I with List-II and select the correct answer using the codes given below: List-I (Fabric) List-II (Origin) A. Linen 1. Coconut plant B. Coir 2. Flax plant C. Mohair 3. Duck and Goose feathers D. Down 4. Angora goat",
+      "hi": "सूची-I को सूची-II से सुमेलित कीजिए - सूची-I (कपड़ा) सूची-II (उत्पत्ति) A. लिनेन 1. नारियल का पौधा B. जटा (कॉयर) 2. सन का पौधा C. मोहायर 3. बत्तख और गीज के पंख D. डाउन 4. अंगोरा बकरी"
+    },
+    "options": {
+      "en": [
+        "A-4, B-1, C-3, D-2",
+        "A-1, B-3, C-2, D-4",
+        "A-4, B-3, C-1, D-2",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "hi": [
+        "A-4, B-1, C-3, D-2",
+        "A-1, B-3, C-2, D-4",
+        "A-4, B-3, C-1, D-2",
+        "A-2, B-1, C-4, D-3"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Matching natural fibers to their sources. • Linen comes from the Flax plant (Linum usitatissimum). • Coir comes from the husk of the Coconut. • Mohair comes from the Angora goat. • Down refers to the soft under-feathers of ducks and geese.",
+      "hi": "• <b>अवधारणा:</b> प्राकृतिक रेशों को उनके स्रोतों से मिलाना। • लिनेन सन के पौधे (लिनम उसीटाटिसिमम) से आता है। • कॉयर नारियल के छिलके से आता है। • मोहायर अंगोरा बकरी से आता है। • डाउन बत्तख और गीज के नरम पंखों को संदर्भित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Other combinations mismatch the biological/animal source of the fibers.",
+      "hi": "• अन्य संयोजन रेशों के जैविक/पशु स्रोत से मेल नहीं खाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Flax (Linen) vs. Hemp (Cannabis). • <b>🎯 Next Exam Twist:</b> Questions on animal-derived fibers (Wool, Silk, Mohair) are common in BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> सन (लिनेन) बनाम भांग (हेम्प)। • <b>🎯 अगला संभावित सवाल:</b> पशु-व्युत्पन्न रेशों (ऊन, रेशम, मोहायर) पर सवाल BPSC में आम हैं।"
+    },
+    "didYouKnow": {
+      "en": "Linen is one of the oldest textiles in the world, with evidence of its use dating back thousands of years to ancient Egypt.",
+      "hi": "लिनेन दुनिया के सबसे पुराने वस्त्रों में से एक है, जिसके उपयोग के प्रमाण हजारों साल पहले प्राचीन मिस्र के हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p85_7_1",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following terms describes the interaction between the Herpes Simplex virus and humans?",
+      "hi": "निम्नलिखित में से कौन-सा शब्द हर्पीस सिंप्‍लेक्स वायरस और मानव के बीच की बातचीत (Interaction) को दर्शाता है?"
+    },
+    "options": {
+      "en": [
+        "Parasitism",
+        "Symbiosis",
+        "Endosymbiosis",
+        "Endoparasitism",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "परजीविता",
+        "सहजीवन",
+        "एंडोसिम्बियोसिस",
+        "एंडोपारासाइटिज्म",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Parasitism is a relationship where one organism (parasite) benefits at the expense of the host. • Herpes Simplex virus relies on human host cells for replication, causing harm, which defines Parasitism.",
+      "hi": "• <b>अवधारणा:</b> परजीविता एक ऐसा संबंध है जहाँ एक जीव (परजीवी) मेजबान की कीमत पर लाभ उठाता है। • हर्पीस सिंप्लेक्स वायरस प्रतिकृति के लिए मानव मेजबान कोशिकाओं पर निर्भर करता है, जिससे नुकसान होता है, जो परजीविता को परिभाषित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Symbiosis is a mutually beneficial relationship. • Endosymbiosis is a specific type of symbiosis where one organism lives inside another, usually beneficially. • Endoparasitism is a sub-type of parasitism; however, Parasitism is the broader, more accurate term.",
+      "hi": "• सहजीवन एक पारस्परिक रूप से लाभकारी संबंध है। • एंडोसिम्बियोसिस सहजीवन का एक विशिष्ट प्रकार है जहाँ एक जीव दूसरे के अंदर रहता है, आमतौर पर लाभकारी रूप से। • एंडोपारासाइटिज्म परजीविता का एक उप-प्रकार है; हालाँकि, परजीविता व्यापक और अधिक सटीक शब्द है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Parasitism (harmful to host) vs. Symbiosis (beneficial/neutral). • <b>🎯 Next Exam Twist:</b> Viruses are obligate intracellular parasites.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> परजीविता (मेजबान के लिए हानिकारक) बनाम सहजीवन (लाभकारी/तटस्थ)। • <b>🎯 अगला संभावित सवाल:</b> वायरस अनिवार्य इंट्रासेल्युलर परजीवी होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Herpes Simplex virus (HSV) remains latent in nerve cells for the lifetime of the host, periodically reactivating.",
+      "hi": "हर्पीस सिंप्लेक्स वायरस (HSV) मेजबान के जीवन भर तंत्रिका कोशिकाओं में सुप्त रहता है, और समय-समय पर फिर से सक्रिय हो जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_1_2",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "AIDS is caused by which of the following?",
+      "hi": "एड्स निम्न कारणों में से किसके द्वारा होता है?"
+    },
+    "options": {
+      "en": [
+        "Water",
+        "Bacteria",
+        "Virus",
+        "Fungus",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पानी",
+        "जीवाणु",
+        "विषाणु",
+        "फफूंद",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> AIDS (Acquired Immunodeficiency Syndrome) is a viral disease caused by the Human Immunodeficiency Virus (HIV). • HIV specifically targets and destroys CD4+ T-cells, which are crucial for the human immune system.",
+      "hi": "• <b>अवधारणा:</b> एड्स (एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम) एक विषाणुजन्य रोग है जो ह्यूमन इम्यूनोडेफिशिएंसी वायरस (HIV) के कारण होता है। • HIV विशेष रूप से CD4+ T-कोशिकाओं को लक्षित और नष्ट करता है, जो मानव प्रतिरक्षा प्रणाली के लिए महत्वपूर्ण हैं।"
+    },
+    "whyWrong": {
+      "en": "• Water: Not a pathogen; water-borne diseases include cholera or typhoid. • Bacteria: Causes diseases like tuberculosis or leprosy, not AIDS. • Fungus: Causes infections like ringworm or candidiasis.",
+      "hi": "• पानी: यह रोगजनक नहीं है; जल-जनित रोगों में हैजा या टाइफाइड शामिल हैं। • जीवाणु: यह तपेदिक या कुष्ठ रोग जैसी बीमारियाँ पैदा करता है, एड्स नहीं। • फफूंद: यह दाद या कैंडिडिआसिस जैसे संक्रमण पैदा करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> HIV is the virus (pathogen), AIDS is the syndrome (disease state). • <b>🎯 Next Exam Twist:</b> Which specific cell type does HIV infect? Answer: CD4+ T-helper cells.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> HIV वायरस (रोगजनक) है, एड्स सिंड्रोम (रोग की स्थिति) है। • <b>🎯 अगला संभावित सवाल:</b> HIV किस विशिष्ट कोशिका प्रकार को संक्रमित करता है? उत्तर: CD4+ T-हेल्पर कोशिकाएं।"
+    },
+    "didYouKnow": {
+      "en": "HIV was first identified in 1981. It is a retrovirus, meaning it uses reverse transcriptase to convert its RNA into DNA within the host cell.",
+      "hi": "HIV की पहचान पहली बार 1981 में हुई थी। यह एक रेट्रोवायरस है, जिसका अर्थ है कि यह मेजबान कोशिका के भीतर अपने RNA को DNA में बदलने के लिए रिवर्स ट्रांसक्रिप्टेज का उपयोग करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_2_3",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Disease caused by HIV is-",
+      "hi": "एच.आई.वी. (HIV) द्वारा होने वाला रोग है-"
+    },
+    "options": {
+      "en": [
+        "Tuberculosis",
+        "Enteritis",
+        "Cancer",
+        "AIDS"
+      ],
+      "hi": [
+        "क्षय रोग",
+        "आन्त्रशोध",
+        "कैंसर",
+        "एड्स"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> HIV (Human Immunodeficiency Virus) is the causative agent of AIDS (Acquired Immunodeficiency Syndrome).",
+      "hi": "• <b>अवधारणा:</b> HIV (ह्यूमन इम्यूनोडेफिशिएंसी वायरस) एड्स (एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम) का कारक है।"
+    },
+    "whyWrong": {
+      "en": "• Tuberculosis: Caused by Mycobacterium tuberculosis (bacteria). • Enteritis: Inflammation of the small intestine, often caused by bacteria or viruses. • Cancer: Uncontrolled cell division, not directly caused by HIV, though HIV increases risk of certain cancers.",
+      "hi": "• क्षय रोग: माइकोबैक्टीरियम ट्यूबरकुलोसिस (जीवाणु) के कारण होता है। • आन्त्रशोध: छोटी आंत की सूजन, अक्सर जीवाणुओं या विषाणुओं के कारण। • कैंसर: अनियंत्रित कोशिका विभाजन, सीधे HIV के कारण नहीं, हालांकि HIV कुछ कैंसर के जोखिम को बढ़ाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> HIV is the virus; AIDS is the final stage of the infection. • <b>⚠️ Exam Trap:</b> Do not confuse HIV with other viral infections like Hepatitis B.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> HIV वायरस है; एड्स संक्रमण का अंतिम चरण है। • <b>⚠️ परीक्षा ट्रैप:</b> HIV को हेपेटाइटिस B जैसे अन्य वायरल संक्रमणों के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The first case of AIDS was reported in the US in 1981. It is primarily transmitted through blood, semen, and breast milk.",
+      "hi": "एड्स का पहला मामला 1981 में अमेरिका में दर्ज किया गया था। यह मुख्य रूप से रक्त, वीर्य और स्तन के दूध के माध्यम से फैलता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_3_4",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Ishihara test is related to?",
+      "hi": "इशिहारा टेस्ट किसके संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Bone density",
+        "IQ",
+        "Color blindness",
+        "Hemoglobin level"
+      ],
+      "hi": [
+        "अस्थि घनत्व",
+        "आई.क्यू.",
+        "रंग अंधता",
+        "हीमोग्लोबिन स्तर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Ishihara test is a color perception test for red-green color deficiencies. • It consists of a number of colored plates, called Ishihara plates, each containing a circle of dots appearing randomized in color and size.",
+      "hi": "• <b>अवधारणा:</b> इशिहारा टेस्ट लाल-हरे रंग की कमियों के लिए एक रंग धारणा परीक्षण है। • इसमें रंगीन प्लेटों की एक श्रृंखला होती है, जिन्हें इशिहारा प्लेट कहा जाता है, जिनमें से प्रत्येक में बिंदुओं का एक घेरा होता है जो रंग और आकार में यादृच्छिक दिखाई देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Bone density: Measured by DEXA scan. • IQ: Measured by standardized intelligence tests. • Hemoglobin level: Measured by a Complete Blood Count (CBC) test.",
+      "hi": "• अस्थि घनत्व: DEXA स्कैन द्वारा मापा जाता है। • आई.क्यू.: मानकीकृत बुद्धि परीक्षणों द्वारा मापा जाता है। • हीमोग्लोबिन स्तर: पूर्ण रक्त गणना (CBC) परीक्षण द्वारा मापा जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ishihara = Color Blindness; Snellen = Visual Acuity. • <b>🎯 Next Exam Twist:</b> Who developed it? Dr. Shinobu Ishihara (Japanese ophthalmologist).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इशिहारा = वर्णांधता; स्नेलेन = दृश्य तीक्ष्णता। • <b>🎯 अगला संभावित सवाल:</b> इसे किसने विकसित किया? डॉ. शिनोबू इशिहारा (जापानी नेत्र रोग विशेषज्ञ)।"
+    },
+    "didYouKnow": {
+      "en": "Color blindness is usually a genetic condition, most commonly X-linked recessive, affecting males more than females.",
+      "hi": "वर्णांधता आमतौर पर एक आनुवंशिक स्थिति है, जो सबसे अधिक X-लिंक्ड रिसेसिव होती है, जो महिलाओं की तुलना में पुरुषों को अधिक प्रभावित करती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_4_5",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Pneumonia is an infection of-",
+      "hi": "निमोनिया एक संक्रमण है–"
+    },
+    "options": {
+      "en": [
+        "Nerves",
+        "Blood",
+        "Skin",
+        "Lungs",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "तंत्रिका का",
+        "रक्त का",
+        "त्वचा का",
+        "फेफड़ों का",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Pneumonia is an inflammatory condition of the lung affecting primarily the small air sacs known as alveoli. • It causes the alveoli to fill with fluid or pus.",
+      "hi": "• <b>अवधारणा:</b> निमोनिया फेफड़ों की एक सूजन संबंधी स्थिति है जो मुख्य रूप से एल्वियोली नामक छोटी वायु थैलियों को प्रभावित करती है। • यह एल्वियोली को तरल या मवाद से भर देता है।"
+    },
+    "whyWrong": {
+      "en": "• Nerves: Infections like meningitis affect the nervous system. • Blood: Sepsis is a systemic infection of the blood. • Skin: Dermatitis or cellulitis are skin infections.",
+      "hi": "• तंत्रिका: मेनिनजाइटिस जैसे संक्रमण तंत्रिका तंत्र को प्रभावित करते हैं। • रक्त: सेप्सिस रक्त का एक प्रणालीगत संक्रमण है। • त्वचा: डर्मेटाइटिस या सेल्युलाइटिस त्वचा के संक्रमण हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Pneumonia (Lungs) vs. Pleurisy (Pleura/lining of lungs). • <b>🎯 Next Exam Twist:</b> Can pneumonia be viral? Yes, viral pneumonia is common alongside bacterial pneumonia.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> निमोनिया (फेफड़े) बनाम प्लुरिसी (फुफ्फुस/फेफड़ों की परत)। • <b>🎯 अगला संभावित सवाल:</b> क्या निमोनिया वायरल हो सकता है? हाँ, वायरल निमोनिया बैक्टीरियल निमोनिया के साथ आम है।"
+    },
+    "didYouKnow": {
+      "en": "Streptococcus pneumoniae is the most common bacterial cause of community-acquired pneumonia.",
+      "hi": "स्ट्रेप्टोकोकस निमोनिया सामुदायिक-अधिग्रहित निमोनिया का सबसे आम जीवाणु कारण है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_5_6",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The most common vector of infectious diseases is-",
+      "hi": "संक्रामक रोगों का सबसे सामान्य वाहक है-"
+    },
+    "options": {
+      "en": [
+        "Ant",
+        "House Fly",
+        "Dragonfly",
+        "Spider",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चींटी",
+        "मक्षी (House Fly)",
+        "ड्रैगनफ्‍लाई",
+        "मकड़ी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> A vector is an organism that transmits a pathogen from one host to another. • The House Fly (Musca domestica) is a mechanical vector, carrying pathogens on its legs and body from waste/feces to food.",
+      "hi": "• <b>अवधारणा:</b> वाहक वह जीव है जो एक मेजबान से दूसरे मेजबान में रोगजनक संचारित करता है। • घरेलू मक्खी (मस्का डोमेस्टिका) एक यांत्रिक वाहक है, जो कचरे/मल से भोजन तक अपने पैरों और शरीर पर रोगजनकों को ले जाती है।"
+    },
+    "whyWrong": {
+      "en": "• Ant: Generally not a primary vector for human infectious diseases. • Dragonfly: Predatory insect, not a disease vector. • Spider: Arachnid, not a disease vector.",
+      "hi": "• चींटी: आमतौर पर मानव संक्रामक रोगों के लिए प्राथमिक वाहक नहीं है। • ड्रैगनफ्‍लाई: शिकारी कीट, रोग वाहक नहीं है। • मकड़ी: अरचिन्ड, रोग वाहक नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Mechanical vector (House fly) vs. Biological vector (Mosquito, where pathogen multiplies). • <b>⚠️ Exam Trap:</b> Don't confuse 'vector' with 'pathogen'.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> यांत्रिक वाहक (घरेलू मक्खी) बनाम जैविक वाहक (मच्छर, जहाँ रोगजनक गुणा करता है)। • <b>⚠️ परीक्षा ट्रैप:</b> 'वाहक' को 'रोगजनक' के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "House flies can carry over 100 different pathogens, including those causing typhoid, cholera, and dysentery.",
+      "hi": "घरेलू मक्खियाँ टाइफाइड, हैजा और पेचिश पैदा करने वाले सहित 100 से अधिक विभिन्न रोगजनकों को ले जा सकती हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_6_1",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following bacterial diseases is called Splenic fever?",
+      "hi": "निम्नलिखित में से किस जीवाणु बीमारी को प्‍लीहा ज्वर कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Typhoid",
+        "Anthrax",
+        "Cholera",
+        "More than one of the above"
+      ],
+      "hi": [
+        "टाॅयफाॅइड",
+        "एंथ्रेक्स",
+        "कोलेरा",
+        "उपर्युक्त में एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Splenic fever is another name for Anthrax. • It is caused by the bacterium <i>Bacillus anthracis</i>, which primarily affects the spleen in animals, leading to its enlargement.",
+      "hi": "• <b>अवधारणा:</b> प्लीहा ज्वर (Splenic fever) एंथ्रेक्स का दूसरा नाम है। • यह <i>बैसिलस एंथ्रेसिस</i> जीवाणु के कारण होता है, जो मुख्य रूप से जानवरों में प्लीहा को प्रभावित करता है, जिससे यह बढ़ जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Typhoid: Caused by <i>Salmonella typhi</i>. • Cholera: Caused by <i>Vibrio cholerae</i>.",
+      "hi": "• टाॅयफाॅइड: <i>साल्मोनेला टाइफी</i> के कारण होता है। • कोलेरा: <i>विब्रियो कोलेरी</i> के कारण होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Anthrax is zoonotic (transmitted from animals to humans). • <b>🎯 Next Exam Twist:</b> What is the shape of <i>Bacillus anthracis</i>? Rod-shaped (Bacillus).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एंथ्रेक्स जूनोटिक है (जानवरों से मनुष्यों में फैलता है)। • <b>🎯 अगला संभावित सवाल:</b> <i>बैसिलस एंथ्रेसिस</i> का आकार क्या है? छड़ के आकार का (बैसिलस)।"
+    },
+    "didYouKnow": {
+      "en": "Anthrax spores can survive in the soil for decades, making it a significant concern for livestock management.",
+      "hi": "एंथ्रेक्स बीजाणु दशकों तक मिट्टी में जीवित रह सकते हैं, जिससे यह पशुधन प्रबंधन के लिए एक महत्वपूर्ण चिंता का विषय बन जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_7_2",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the incubation period of Hepatitis B virus?",
+      "hi": "हेपेटाइटिस B विषाणु का उद्‌भवन काल होता है-"
+    },
+    "options": {
+      "en": [
+        "42 – 56 days",
+        "30 – 180 days",
+        "15 – 20 days",
+        "One week",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "42 – 56 दिन",
+        "30 – 180 दिन",
+        "15 – 20 दिन",
+        "एक सप्‍ताह",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Incubation period is the time between exposure to a pathogen and the appearance of the first symptoms. • For Hepatitis B, the average incubation period is 75 days, with a range of 30 to 180 days.",
+      "hi": "• <b>अवधारणा:</b> उद्भवन काल रोगजनक के संपर्क में आने और पहले लक्षणों के प्रकट होने के बीच का समय है। • हेपेटाइटिस B के लिए, औसत उद्भवन काल 75 दिन है, जिसकी सीमा 30 से 180 दिनों तक होती है।"
+    },
+    "whyWrong": {
+      "en": "• 15-20 days: Typical for Hepatitis A (shorter incubation). • 42-56 days: Not standard for Hepatitis B. • One week: Too short for Hepatitis B.",
+      "hi": "• 15-20 दिन: हेपेटाइटिस A के लिए विशिष्ट (कम उद्भवन काल)। • 42-56 दिन: हेपेटाइटिस B के लिए मानक नहीं है। • एक सप्‍ताह: हेपेटाइटिस B के लिए बहुत कम है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Hep A (fecal-oral, short incubation) vs. Hep B (blood/body fluids, long incubation). • <b>🎯 Next Exam Twist:</b> Hepatitis B is a DNA virus, unlike Hepatitis A (RNA).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हेप A (मल-मौखिक, कम उद्भवन) बनाम हेप B (रक्त/शारीरिक तरल पदार्थ, लंबा उद्भवन)। • <b>🎯 अगला संभावित सवाल:</b> हेपेटाइटिस B एक DNA वायरस है, हेपेटाइटिस A (RNA) के विपरीत।"
+    },
+    "didYouKnow": {
+      "en": "Hepatitis B is a leading cause of liver cirrhosis and liver cancer worldwide.",
+      "hi": "हेपेटाइटिस B दुनिया भर में लिवर सिरोसिस और लिवर कैंसर का एक प्रमुख कारण है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_8_3",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Typhoid and Cholera are specific examples of-",
+      "hi": "टाइफॉइड तथा कॉलरा विशिष्ट उदाहरण हैं-"
+    },
+    "options": {
+      "en": [
+        "Infectious diseases",
+        "Air-borne diseases",
+        "Water-borne diseases",
+        "None of the above"
+      ],
+      "hi": [
+        "संक्रामक रोगों के",
+        "वायु-जन्य रोगों के",
+        "जल-जन्य रोगों के",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Water-borne diseases are caused by pathogenic microorganisms that most commonly are transmitted in contaminated fresh water. • Typhoid (Salmonella typhi) and Cholera (Vibrio cholerae) are classic examples.",
+      "hi": "• <b>अवधारणा:</b> जल-जनित रोग रोगजनक सूक्ष्मजीवों के कारण होते हैं जो आमतौर पर दूषित ताजे पानी में संचारित होते हैं। • टाइफाइड (साल्मोनेला टाइफी) और हैजा (विब्रियो कोलेरी) इसके उत्कृष्ट उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "• Infectious diseases: While they are infectious, 'Water-borne' is a more specific classification. • Air-borne: Diseases like TB or Influenza are air-borne.",
+      "hi": "• संक्रामक रोग: हालांकि वे संक्रामक हैं, 'जल-जनित' एक अधिक विशिष्ट वर्गीकरण है। • वायु-जन्य: टीबी या इन्फ्लूएंजा जैसी बीमारियाँ वायु-जन्य हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Water-borne (ingestion) vs. Water-washed (lack of hygiene). • <b>🎯 Next Exam Twist:</b> Which bacteria causes Cholera? Vibrio cholerae (comma-shaped).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जल-जनित (अंतर्ग्रहण) बनाम जल-धुलाई (स्वच्छता की कमी)। • <b>🎯 अगला संभावित सवाल:</b> कौन सा जीवाणु हैजा पैदा करता है? विब्रियो कोलेरी (कोमा के आकार का)।"
+    },
+    "didYouKnow": {
+      "en": "Proper sanitation and water treatment are the primary methods to prevent the spread of both typhoid and cholera.",
+      "hi": "उचित स्वच्छता और जल उपचार टाइफाइड और हैजा दोनों के प्रसार को रोकने के प्राथमिक तरीके हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p86_9_4",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "BCG vaccine is used for the prevention of?",
+      "hi": "बी. सी. जी. वैक्सीन का इस्तेमाल किसकी रोकथाम के लिए किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Smallpox",
+        "Typhoid",
+        "Tuberculosis",
+        "Plague",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "छोटी चेचक",
+        "टाइफॉइड",
+        "क्षयरोग",
+        "प्‍लेग",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> BCG (Bacillus Calmette-Guérin) is a vaccine primarily used against Tuberculosis (TB).",
+      "hi": "• <b>अवधारणा:</b> BCG (बैसिलस कैलमेट-गुएरिन) एक टीका है जिसका उपयोग मुख्य रूप से तपेदिक (TB) के खिलाफ किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Smallpox: Eradicated; vaccine was Vaccinia virus. • Typhoid: Typhoid vaccine exists (e.g., Ty21a). • Plague: No widely used vaccine; controlled by antibiotics.",
+      "hi": "• छोटी चेचक: उन्मूलन हो चुका है; टीका वैक्सिनिया वायरस था। • टाइफॉइड: टाइफाइड का टीका मौजूद है (जैसे Ty21a)। • प्‍लेग: कोई व्यापक रूप से उपयोग किया जाने वाला टीका नहीं है; एंटीबायोटिक दवाओं द्वारा नियंत्रित किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> BCG is for TB, not for viral diseases like Smallpox. • <b>🎯 Next Exam Twist:</b> BCG is a live attenuated vaccine.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> BCG TB के लिए है, छोटी चेचक जैसी वायरल बीमारियों के लिए नहीं। • <b>🎯 अगला संभावित सवाल:</b> BCG एक जीवित क्षीण टीका (live attenuated vaccine) है।"
+    },
+    "didYouKnow": {
+      "en": "BCG was developed by Albert Calmette and Camille Guérin in the early 20th century.",
+      "hi": "BCG को 20वीं सदी की शुरुआत में अल्बर्ट कैलमेट और कैमिल गुएरिन द्वारा विकसित किया गया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p87_1_5",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Biodegradable waste can usually be converted into useful substances with the help of:",
+      "hi": "बायोडिग्रेडेबल अपशिष्ट को आमतौर पर जिसकी मदद से उपयोगी पदार्थ में बदला जा सकता है, वह है-"
+    },
+    "options": {
+      "en": [
+        "Bacteria",
+        "Virus",
+        "Nuclear protein",
+        "Radioactive substance",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बैक्टीरिया",
+        "वायरस",
+        "परमाणु प्रोटीन",
+        "रेडियोधर्मी पदार्थ",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Biodegradable waste consists of organic matter that can be broken down by microorganisms like bacteria and fungi. • Bacteria act as decomposers, breaking down complex organic compounds into simpler, nutrient-rich substances (humus/compost).",
+      "hi": "• <b>अवधारणा:</b> बायोडिग्रेडेबल अपशिष्ट कार्बनिक पदार्थों से बना होता है जिसे बैक्टीरिया और कवक जैसे सूक्ष्मजीवों द्वारा तोड़ा जा सकता है। • बैक्टीरिया अपघटक (decomposers) के रूप में कार्य करते हैं, जो जटिल कार्बनिक यौगिकों को सरल, पोषक तत्वों से भरपूर पदार्थों (ह्यूमस/खाद) में तोड़ देते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Virus:</b> Viruses are obligate parasites and do not act as decomposers. • <b>Nuclear protein:</b> These are structural components of cells, not agents of decomposition. • <b>Radioactive substance:</b> These are hazardous materials that undergo decay over long periods, not biological decomposition.",
+      "hi": "• <b>वायरस:</b> वायरस अनिवार्य परजीवी होते हैं और अपघटक के रूप में कार्य नहीं करते हैं। • <b>परमाणु प्रोटीन:</b> ये कोशिकाओं के संरचनात्मक घटक हैं, अपघटन के कारक नहीं। • <b>रेडियोधर्मी पदार्थ:</b> ये खतरनाक पदार्थ हैं जो लंबी अवधि में क्षय होते हैं, न कि जैविक अपघटन।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Decomposers (Bacteria/Fungi) vs. Pathogens (Viruses). • <b>🎯 Next Exam Twist:</b> Questions on 'Composting' often link to the role of earthworms (Vermicomposting) as a secondary decomposer.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अपघटक (बैक्टीरिया/कवक) बनाम रोगजनक (वायरस)। • <b>🎯 अगला संभावित सवाल:</b> 'कंपोस्टिंग' पर सवाल अक्सर द्वितीयक अपघटक के रूप में केंचुओं (वर्मीकम्पोस्टिंग) की भूमिका से जुड़ते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Bacteria are essential for the nitrogen cycle, converting atmospheric nitrogen into forms plants can absorb.",
+      "hi": "बैक्टीरिया नाइट्रोजन चक्र के लिए आवश्यक हैं, जो वायुमंडलीय नाइट्रोजन को उन रूपों में परिवर्तित करते हैं जिन्हें पौधे अवशोषित कर सकते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p87_2_6",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Identify the disease that kills 5 lakh Indians every year:",
+      "hi": "प्रतिवर्ष 5 लाख भारतीय एक रोग से मरते हैं, इसकी पहचान करें-"
+    },
+    "options": {
+      "en": [
+        "Encephalitis",
+        "AIDS",
+        "Cancer",
+        "Tuberculosis",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एंसेफिलाइटिस",
+        "एड्स",
+        "कैंसर",
+        "क्षय रोग",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Tuberculosis (TB) is an infectious disease caused by <i>Mycobacterium tuberculosis</i>. • It primarily affects the lungs and remains a major public health challenge in India, historically causing high mortality.",
+      "hi": "• <b>अवधारणा:</b> तपेदिक (टीबी) एक संक्रामक रोग है जो <i>माइकोबैक्टीरियम ट्यूबरकुलोसिस</i> के कारण होता है। • यह मुख्य रूप से फेफड़ों को प्रभावित करता है और भारत में एक प्रमुख सार्वजनिक स्वास्थ्य चुनौती बना हुआ है, जो ऐतिहासिक रूप से उच्च मृत्यु दर का कारण रहा है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Encephalitis:</b> An inflammation of the brain, usually viral, causing localized outbreaks. • <b>AIDS:</b> Caused by HIV, it weakens the immune system but has different mortality statistics. • <b>Cancer:</b> A group of diseases involving abnormal cell growth; while a leading cause of death, the specific '5 lakh' figure in the historical context of the 1995 exam referred to TB.",
+      "hi": "• <b>एंसेफिलाइटिस:</b> मस्तिष्क की सूजन, आमतौर पर वायरल, जो स्थानीय प्रकोप का कारण बनती है। • <b>एड्स:</b> एचआईवी के कारण होता है, यह प्रतिरक्षा प्रणाली को कमजोर करता है लेकिन इसके मृत्यु दर के आंकड़े अलग हैं। • <b>कैंसर:</b> असामान्य कोशिका वृद्धि से जुड़ी बीमारियों का एक समूह; हालांकि यह मृत्यु का एक प्रमुख कारण है, 1995 की परीक्षा के ऐतिहासिक संदर्भ में '5 लाख' का आंकड़ा टीबी के लिए था।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> TB (Bacterial) vs. AIDS (Viral). • <b>⚠️ Exam Trap:</b> Always check the year of the PYQ; TB statistics have significantly improved since 1995 due to DOTS and national programs.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टीबी (बैक्टीरियल) बनाम एड्स (वायरल)। • <b>⚠️ परीक्षा ट्रैप:</b> हमेशा PYQ का वर्ष देखें; DOTS और राष्ट्रीय कार्यक्रमों के कारण 1995 के बाद से टीबी के आंकड़ों में काफी सुधार हुआ है।"
+    },
+    "didYouKnow": {
+      "en": "The WHO Global TB Report 2025 notes that India has seen a 21% reduction in new TB cases annually, with the incidence rate dropping from 237 (in 2015) to 187 (in 2024) per lakh population.",
+      "hi": "विश्व स्वास्थ्य संगठन की वैश्विक टीबी रिपोर्ट 2025 के अनुसार, भारत में प्रतिवर्ष नए टीबी मामलों में 21% की कमी आई है, और घटना दर प्रति लाख आबादी पर 237 (2015 में) से घटकर 187 (2024 में) हो गई है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p87_3_1",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "BPSC School Teacher",
+      "date": "7.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "BPSC School Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who are the decomposers of dead organisms?",
+      "hi": "मृत जीवों के अपघटक हैं-"
+    },
+    "options": {
+      "en": [
+        "Virus",
+        "Bacteria",
+        "Fungi",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वायरस",
+        "जीवाणु",
+        "कवक",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Decomposers are organisms that break down dead or decaying organic matter. • Both Bacteria and Fungi are primary decomposers in the ecosystem, recycling nutrients back into the soil.",
+      "hi": "• <b>अवधारणा:</b> अपघटक वे जीव हैं जो मृत या सड़ने वाले कार्बनिक पदार्थों को तोड़ते हैं। • बैक्टीरिया और कवक दोनों पारिस्थितिकी तंत्र में प्राथमिक अपघटक हैं, जो पोषक तत्वों को वापस मिट्टी में पुनर्चक्रित करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Virus:</b> Viruses are not considered decomposers as they require a living host to replicate and do not break down organic matter for energy in the same way.",
+      "hi": "• <b>वायरस:</b> वायरस को अपघटक नहीं माना जाता है क्योंकि उन्हें प्रतिकृति बनाने के लिए एक जीवित मेजबान की आवश्यकता होती है और वे ऊर्जा के लिए कार्बनिक पदार्थों को उसी तरह नहीं तोड़ते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Decomposers (Bacteria/Fungi) vs. Producers (Plants) vs. Consumers (Animals). • <b>🎯 Next Exam Twist:</b> Know the role of 'Detritivores' (like earthworms) which are distinct from microbial decomposers.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अपघटक (बैक्टीरिया/कवक) बनाम उत्पादक (पौधे) बनाम उपभोक्ता (जानवर)। • <b>🎯 अगला संभावित सवाल:</b> 'डेट्रिटिवोर्स' (जैसे केंचुए) की भूमिका जानें जो सूक्ष्मजीवी अपघटकों से अलग होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Decomposers are the 'cleaners' of the environment; without them, dead matter would accumulate indefinitely.",
+      "hi": "अपघटक पर्यावरण के 'सफाईकर्मी' हैं; उनके बिना, मृत पदार्थ अनिश्चित काल तक जमा होते रहेंगे।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p87_4_1",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "70th BPSC Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "70th BPSC Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Apart from spreading malaria, Anopheles mosquitoes are vectors of:",
+      "hi": "मलेरिया फैलाने के अतिरिक्त, एनोफिलीज मच्छर वाहक हैं -"
+    },
+    "options": {
+      "en": [
+        "Dengue and Filariasis",
+        "Dengue and Encephalitis",
+        "Encephalitis and Filariasis",
+        "None of the above"
+      ],
+      "hi": [
+        "डेंगू एवं फाइलेरियासिस",
+        "डेंगू एवं एंसेफेलाइटिस",
+        "एंसेफेलाइटिस एवं फाइलेरियासिस",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Anopheles mosquitoes are known vectors for Malaria, Encephalitis, and Filariasis. • They act as intermediate hosts for the parasites causing these diseases.",
+      "hi": "• <b>अवधारणा:</b> एनोफिलीज मच्छर मलेरिया, एंसेफेलाइटिस और फाइलेरियासिस के ज्ञात वाहक हैं। • वे इन बीमारियों का कारण बनने वाले परजीवियों के लिए मध्यवर्ती मेजबान के रूप में कार्य करते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Dengue:</b> Dengue is primarily transmitted by the <i>Aedes aegypti</i> mosquito, not Anopheles.",
+      "hi": "• <b>डेंगू:</b> डेंगू मुख्य रूप से <i>एडीज एजिप्टी</i> मच्छर द्वारा फैलता है, एनोफिलीज द्वारा नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Anopheles (Malaria/Encephalitis/Filariasis) vs. Aedes (Dengue/Chikungunya) vs. Culex (Japanese Encephalitis/Filariasis). • <b>⚠️ Exam Trap:</b> Don't confuse the vector with the pathogen (e.g., Plasmodium is the parasite, Anopheles is the vector).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एनोफिलीज (मलेरिया/एंसेफेलाइटिस/फाइलेरियासिस) बनाम एडीज (डेंगू/चिकनगुनिया) बनाम क्यूलेक्स (जापानी एंसेफेलाइटिस/फाइलेरियासिस)। • <b>⚠️ परीक्षा ट्रैप:</b> वाहक को रोगजनक के साथ भ्रमित न करें (जैसे प्लाज्मोडियम परजीवी है, एनोफिलीज वाहक है)।"
+    },
+    "didYouKnow": {
+      "en": "There are over 3500 species of mosquitoes globally, categorized into three main genera: Culex, Anopheles, and Aedes.",
+      "hi": "विश्व स्तर पर मच्छरों की 3500 से अधिक प्रजातियां हैं, जिन्हें तीन मुख्य जीनस में वर्गीकृत किया गया है: क्यूलेक्स, एनोफिलीज और एडीज।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p87_5_2",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "68th BPSC (Pre)",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "68th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Female Anopheles can be distinguished from female Culex because it sits:",
+      "hi": "मादा एनॉफिलीज को मादा क्यूलेक्स से अलग किया जा सकता है, क्योंकि यह बैठती है-"
+    },
+    "options": {
+      "en": [
+        "At a right angle to the surface",
+        "At an angle to the surface",
+        "Parallel to the surface",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अध:स्तर की सतह के समकोण पर",
+        "अध:स्तर के साथ एक कोण पर",
+        "अध:स्तर की सतह के समानांतर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Resting posture is a key morphological identifier for mosquitoes. • Female Anopheles rests at an angle to the surface, whereas Culex rests parallel to the surface.",
+      "hi": "• <b>अवधारणा:</b> आराम करने की मुद्रा मच्छरों के लिए एक प्रमुख रूपात्मक पहचानकर्ता है। • मादा एनोफिलीज सतह के साथ एक कोण पर बैठती है, जबकि क्यूलेक्स सतह के समानांतर बैठती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Right angle:</b> No common mosquito sits at a perfect 90-degree right angle. • <b>Parallel:</b> This is the characteristic resting posture of the Culex mosquito.",
+      "hi": "• <b>समकोण:</b> कोई भी सामान्य मच्छर पूर्ण 90-डिग्री समकोण पर नहीं बैठता है। • <b>समानांतर:</b> यह क्यूलेक्स मच्छर के बैठने की विशिष्ट मुद्रा है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Anopheles (Angle) vs. Culex (Parallel). • <b>🎯 Next Exam Twist:</b> Other differences include egg-laying patterns (Culex in rafts, Anopheles singly) and wing appearance (Anopheles spotted, Culex transparent).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एनोफिलीज (कोण) बनाम क्यूलेक्स (समानांतर)। • <b>🎯 अगला संभावित सवाल:</b> अन्य अंतरों में अंडे देने के पैटर्न (क्यूलेक्स गुच्छों में, एनोफिलीज अलग-अलग) और पंखों की उपस्थिति (एनोफिलीज धब्बेदार, क्यूलेक्स पारदर्शी) शामिल हैं।"
+    },
+    "didYouKnow": {
+      "en": "The resting posture is so distinct that entomologists can identify the genus of a mosquito just by observing it on a wall.",
+      "hi": "बैठने की मुद्रा इतनी विशिष्ट है कि कीटविज्ञानी केवल दीवार पर देखकर मच्छर के जीनस की पहचान कर सकते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p88_1_3",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is NOT true regarding malaria?",
+      "hi": "मलेरिया के संबंध में कौन-सा कथन सत्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "It is a disease caused by an insect parasite.",
+        "It is spread by mosquitoes.",
+        "It occurs mostly in marshy areas.",
+        "Chloroquine is used in its treatment."
+      ],
+      "hi": [
+        "यह परोपजीवी कीट (Insect parasite) द्वारा पैदा की जाने वाली बीमारी है।",
+        "यह मच्छरों द्वारा फैलाई जाती है।",
+        "यह दलदली क्षेत्रों में अधिकतर होती है।",
+        "इसके इलाज में क्लोरोक्विन का उपयोग होता है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Malaria is a protozoan disease, not caused by an insect parasite. The pathogen is <i>Plasmodium</i> (a protozoan), which is transmitted by the female <i>Anopheles</i> mosquito.<br>• The statement 'insect parasite' is scientifically incorrect as <i>Plasmodium</i> is a unicellular eukaryotic organism (Protista), not an insect.",
+      "hi": "• <b>अवधारणा:</b> मलेरिया एक प्रोटोजोआ जनित रोग है, न कि कीट परजीवी द्वारा। इसका रोगजनक <i>प्लाज्मोडियम</i> (एक प्रोटोजोआ) है, जो मादा <i>एनॉफिलीज</i> मच्छर द्वारा फैलता है।<br>• 'कीट परजीवी' कथन वैज्ञानिक रूप से गलत है क्योंकि <i>प्लाज्मोडियम</i> एक एककोशिकीय यूकेरियोटिक जीव (प्रोटिस्टा) है, कीट नहीं।"
+    },
+    "whyWrong": {
+      "en": "• (b) Malaria is indeed transmitted by the bite of infected female <i>Anopheles</i> mosquitoes.<br>• (c) Marshy areas provide breeding grounds for mosquitoes, hence malaria prevalence is higher there.<br>• (d) Chloroquine is a standard antimalarial drug derived from the bark of the Cinchona tree.",
+      "hi": "• (b) मलेरिया वास्तव में संक्रमित मादा <i>एनॉफिलीज</i> मच्छरों के काटने से फैलता है।<br>• (c) दलदली क्षेत्र मच्छरों के प्रजनन के लिए अनुकूल होते हैं, इसलिए वहाँ मलेरिया का प्रसार अधिक होता है।<br>• (d) क्लोरोक्विन एक मानक मलेरिया-रोधी दवा है जो सिनकोना पेड़ की छाल से प्राप्त होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Malaria is caused by a <i>Protozoan</i> (Plasmodium), not a virus, bacteria, or insect.<br>• <b>🎯 Next Exam Twist:</b> Know the difference between the <i>vector</i> (mosquito) and the <i>pathogen</i> (Plasmodium).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> मलेरिया <i>प्रोटोजोआ</i> (प्लाज्मोडियम) के कारण होता है, न कि वायरस, बैक्टीरिया या कीट के कारण।<br>• <b>🎯 अगला संभावित सवाल:</b> <i>वाहक</i> (मच्छर) और <i>रोगजनक</i> (प्लाज्मोडियम) के बीच का अंतर स्पष्ट रखें।"
+    },
+    "didYouKnow": {
+      "en": "The Cinchona bark, the source of quinine/chloroquine, was historically known as 'Jesuit's bark' and was the first effective treatment for malaria discovered in the 17th century.",
+      "hi": "सिनकोना की छाल, जो कुनैन/क्लोरोक्विन का स्रोत है, ऐतिहासिक रूप से 'जेसुइट्स बार्क' के रूप में जानी जाती थी और यह 17वीं शताब्दी में खोजी गई मलेरिया की पहली प्रभावी दवा थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p88_2_4",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the storage site of the malaria parasite in our body?",
+      "hi": "हमारे शरीर में मलेरिया परजीवी का भण्डारण स्थल है"
+    },
+    "options": {
+      "en": [
+        "Stomach",
+        "Liver",
+        "Spleen",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पेट",
+        "यकृत",
+        "प्लीहा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> After entering the human body via a mosquito bite, <i>Plasmodium</i> sporozoites first infect the liver cells (exo-erythrocytic cycle) and then the red blood cells. The spleen is also severely affected as it filters infected RBCs.<br>• Since both the liver and spleen are primary sites of infection and damage, option (d) is correct.",
+      "hi": "• <b>अवधारणा:</b> मच्छर के काटने से मानव शरीर में प्रवेश करने के बाद, <i>प्लाज्मोडियम</i> स्पोरोज़ोइट्स पहले यकृत कोशिकाओं (एक्सो-एरिथ्रोसाइटिक चक्र) को संक्रमित करते हैं और फिर लाल रक्त कोशिकाओं को। प्लीहा भी गंभीर रूप से प्रभावित होता है क्योंकि यह संक्रमित आरबीसी को फिल्टर करता है।<br>• चूंकि यकृत और प्लीहा दोनों संक्रमण और क्षति के प्राथमिक स्थल हैं, इसलिए विकल्प (d) सही है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Stomach is not the primary site for the parasite's development in humans; it is the site of development within the mosquito.<br>• (b) & (c) Both are correct, making (d) the only comprehensive choice.",
+      "hi": "• (a) पेट मनुष्यों में परजीवी के विकास का प्राथमिक स्थल नहीं है; यह मच्छर के भीतर विकास का स्थल है।<br>• (b) और (c) दोनों सही हैं, जिससे (d) एकमात्र व्यापक विकल्प बन जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> The parasite develops in the mosquito's <i>stomach</i>, but in humans, it targets the <i>liver</i> and <i>RBCs</i> (spleen).<br>• <b>⚠️ Exam Trap:</b> BPSC often uses 'More than one of the above' for multi-organ diseases.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> परजीवी मच्छर के <i>पेट</i> में विकसित होता है, लेकिन मनुष्यों में, यह <i>यकृत</i> और <i>आरबीसी</i> (प्लीहा) को लक्षित करता है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> BPSC अक्सर बहु-अंग रोगों के लिए 'उपर्युक्त में से एक से अधिक' विकल्प का उपयोग करता है।"
+    },
+    "didYouKnow": {
+      "en": "Plasmodium falciparum is the most dangerous species causing malaria, often leading to cerebral malaria, which affects the brain and can be fatal.",
+      "hi": "प्लाज्मोडियम फाल्सीपेरम मलेरिया पैदा करने वाली सबसे खतरनाक प्रजाति है, जो अक्सर सेरेब्रल मलेरिया का कारण बनती है, जो मस्तिष्क को प्रभावित करती है और घातक हो सकती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p88_3_5",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Malaria is caused by the bite of which mosquito?",
+      "hi": "मलेरिया कौन-से मच्छर के काटने से होता है?"
+    },
+    "options": {
+      "en": [
+        "Small mosquito",
+        "Black mosquito",
+        "Parasite-carrying mosquito",
+        "White mosquito"
+      ],
+      "hi": [
+        "छोटे मच्छर",
+        "काले मच्छर",
+        "पैरासाइट वाले मच्छर",
+        "सफेद मच्छर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Malaria is a vector-borne disease. The vector is the female <i>Anopheles</i> mosquito, which carries the <i>Plasmodium</i> parasite.<br>• The term 'parasite-carrying mosquito' accurately describes the biological mechanism of transmission.",
+      "hi": "• <b>अवधारणा:</b> मलेरिया एक वेक्टर-जनित रोग है। इसका वाहक मादा <i>एनॉफिलीज</i> मच्छर है, जो <i>प्लाज्मोडियम</i> परजीवी को ले जाती है।<br>• 'पैरासाइट वाले मच्छर' शब्द संचरण की जैविक प्रक्रिया का सटीक वर्णन करता है।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (d) These are descriptive physical characteristics of mosquitoes, but they do not define the disease transmission capability.",
+      "hi": "• (a), (b), (d) ये मच्छरों की वर्णनात्मक भौतिक विशेषताएं हैं, लेकिन ये रोग संचरण क्षमता को परिभाषित नहीं करती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Remember that only the <i>female</i> Anopheles mosquito transmits malaria, as they require blood meals for egg production.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> याद रखें कि केवल <i>मादा</i> एनॉफिलीज मच्छर ही मलेरिया फैलाती है, क्योंकि उन्हें अंडे देने के लिए रक्त की आवश्यकता होती है।"
+    },
+    "didYouKnow": {
+      "en": "Sir Ronald Ross, a British doctor working in India, discovered the transmission of malaria by mosquitoes in 1897, for which he received the Nobel Prize.",
+      "hi": "भारत में कार्यरत ब्रिटिश डॉक्टर सर रोनाल्ड रॉस ने 1897 में मच्छरों द्वारा मलेरिया के संचरण की खोज की थी, जिसके लिए उन्हें नोबेल पुरस्कार मिला था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p88_4_6",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements: 1. Taeniasis is an intestinal infection caused by three species of tapeworm - Taenia solium, Taenia saginata, and Taenia asiatica. 2. When cysts develop in the brain, this condition is called Neurocysticercosis (NCC). Which of the above statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए – 1. टेनियासिस (Taeniasis) एक आंतों का संक्रमण है, जो टेपवर्म की तीन प्रजातियों – टेनिया सोलियम, टेनिया सगीनाटा और टेनिया एशियाटिका के कारण होता है। 2. जब मस्तिष्क में सिस्ट विकसित हो जाते हैं, तो इस स्थिति को न्यूरोसिस्टिसर्कोसिस (एन.सी.सी.) कहा जाता है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 only",
+        "2 only",
+        "1 and 2 both",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Taeniasis is a parasitic infection caused by <i>Taenia</i> species. When the larvae of <i>Taenia solium</i> migrate to the brain and form cysts, it is known as Neurocysticercosis.<br>• Both statements are factually accurate regarding the pathology of tapeworm infections.",
+      "hi": "• <b>अवधारणा:</b> टेनियासिस <i>टेनिया</i> प्रजातियों के कारण होने वाला एक परजीवी संक्रमण है। जब <i>टेनिया सोलियम</i> के लार्वा मस्तिष्क में जाकर सिस्ट बनाते हैं, तो इसे न्यूरोसिस्टिसर्कोसिस कहा जाता है।<br>• टेपवर्म संक्रमण के रोग विज्ञान के संबंध में दोनों कथन तथ्यात्मक रूप से सटीक हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a) & (b) Both statements are correct, so selecting only one would be incomplete.",
+      "hi": "• (a) और (b) दोनों कथन सही हैं, इसलिए केवल एक का चयन करना अधूरा होगा।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Taeniasis is the intestinal form, while Neurocysticercosis is the neurological form of the same parasite infection.<br>• <b>🎯 Next Exam Twist:</b> NCC is a major cause of acquired epilepsy in developing countries.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> टेनियासिस आंतों का रूप है, जबकि न्यूरोसिस्टिसर्कोसिस उसी परजीवी संक्रमण का न्यूरोलॉजिकल रूप है।<br>• <b>🎯 अगला संभावित सवाल:</b> एनसीसी विकासशील देशों में अधिग्रहित मिर्गी (epilepsy) का एक प्रमुख कारण है।"
+    },
+    "didYouKnow": {
+      "en": "Taenia solium is commonly known as the pork tapeworm, while Taenia saginata is the beef tapeworm.",
+      "hi": "टेनिया सोलियम को आमतौर पर पोर्क टेपवर्म (सूअर का फीताकृमि) कहा जाता है, जबकि टेनिया सगीनाटा बीफ टेपवर्म है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p88_5_1",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What happens due to iron deficiency in the body?",
+      "hi": "शरीर में लौह की कमी होने से क्या होता है?"
+    },
+    "options": {
+      "en": [
+        "Anemia",
+        "Scurvy",
+        "Weakness in bones",
+        "Skin diseases",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "रक्ताल्पता",
+        "स्कर्वी",
+        "हड्डियों में दुर्बलता",
+        "त्वचा के रोग",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Iron is a vital component of hemoglobin, the protein in RBCs that carries oxygen. Deficiency leads to a decrease in hemoglobin, causing Anemia.<br>• Anemia is characterized by fatigue, weakness, and pale skin.",
+      "hi": "• <b>अवधारणा:</b> लोहा हीमोग्लोबिन का एक महत्वपूर्ण घटक है, जो आरबीसी में ऑक्सीजन ले जाने वाला प्रोटीन है। इसकी कमी से हीमोग्लोबिन में कमी आती है, जिससे रक्ताल्पता (एनीमिया) होता है।<br>• एनीमिया थकान, कमजोरी और पीली त्वचा द्वारा पहचाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Scurvy is caused by Vitamin C deficiency.<br>• (c) Weakness in bones is typically due to Calcium or Vitamin D deficiency.<br>• (d) Skin diseases can be caused by various factors like Vitamin B deficiency or infections.",
+      "hi": "• (b) स्कर्वी विटामिन C की कमी से होता है।<br>• (c) हड्डियों में दुर्बलता आमतौर पर कैल्शियम या विटामिन D की कमी के कारण होती है।<br>• (d) त्वचा के रोग विटामिन B की कमी या संक्रमण जैसे विभिन्न कारकों के कारण हो सकते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Iron deficiency = Anemia; Vitamin C deficiency = Scurvy; Vitamin D deficiency = Rickets/Osteomalacia.<br>• <b>🎯 Next Exam Twist:</b> Which food sources are rich in iron? (Spinach, Jaggery, Legumes).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> लौह की कमी = एनीमिया; विटामिन C की कमी = स्कर्वी; विटामिन D की कमी = रिकेट्स/ऑस्टियोमलेशिया।<br>• <b>🎯 अगला संभावित सवाल:</b> कौन से खाद्य स्रोत लोहे से भरपूर होते हैं? (पालक, गुड़, फलियां)।"
+    },
+    "didYouKnow": {
+      "en": "Hemoglobin contains iron in the form of a heme group, which binds to oxygen molecules.",
+      "hi": "हीमोग्लोबिन में लोहा 'हीम' समूह के रूप में होता है, जो ऑक्सीजन के अणुओं से जुड़ता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p88_6_2",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Oncogene is related to-",
+      "hi": "ओंकोजीन संबंधित है-"
+    },
+    "options": {
+      "en": [
+        "Tuberculosis",
+        "Jaundice",
+        "Cancer",
+        "Typhoid"
+      ],
+      "hi": [
+        "तपेदिक से",
+        "पीलिया से",
+        "कर्क रोग से",
+        "आंत्रज्वर से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> An oncogene is a mutated gene that has the potential to cause cancer. In their normal state, these genes are called proto-oncogenes and regulate cell growth.<br>• When mutated, they lead to uncontrolled cell division, the hallmark of cancer.",
+      "hi": "• <b>अवधारणा:</b> ओंकोजीन एक उत्परिवर्तित जीन है जिसमें कैंसर पैदा करने की क्षमता होती है। अपनी सामान्य स्थिति में, इन जीनों को प्रोटो-ओंकोजीन कहा जाता है और ये कोशिका वृद्धि को नियंत्रित करते हैं।<br>• उत्परिवर्तित होने पर, ये अनियंत्रित कोशिका विभाजन का कारण बनते हैं, जो कैंसर की पहचान है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Tuberculosis is caused by the bacterium <i>Mycobacterium tuberculosis</i>.<br>• (b) Jaundice is a liver condition caused by high bilirubin levels.<br>• (d) Typhoid is caused by the bacterium <i>Salmonella typhi</i>.",
+      "hi": "• (a) तपेदिक <i>माइकोबैक्टीरियम ट्यूबरकुलोसिस</i> बैक्टीरिया के कारण होता है।<br>• (b) पीलिया उच्च बिलीरुबिन स्तर के कारण होने वाली यकृत की स्थिति है।<br>• (d) आंत्रज्वर (टाइफाइड) <i>साल्मोनेला टाइफी</i> बैक्टीरिया के कारण होता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Oncogene = Cancer; Carcinogen = Cancer-causing agent (chemical/physical).<br>• <b>🎯 Next Exam Twist:</b> What is the role of p53 gene? (It is a tumor suppressor gene, often called the 'guardian of the genome').",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ओंकोजीन = कैंसर; कार्सिनोजेन = कैंसर पैदा करने वाला एजेंट (रासायनिक/भौतिक)।<br>• <b>🎯 अगला संभावित सवाल:</b> p53 जीन की भूमिका क्या है? (यह एक ट्यूमर सप्रेसर जीन है, जिसे अक्सर 'जीनोम का रक्षक' कहा जाता है)।"
+    },
+    "didYouKnow": {
+      "en": "The first oncogene discovered was v-Src in the Rous sarcoma virus, which infects chickens.",
+      "hi": "खोजा गया पहला ओंकोजीन रॉस सार्कोमा वायरस में v-Src था, जो मुर्गियों को संक्रमित करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p88_7_3",
+    "subject": "Science",
+    "topic": "Chemistry (X-Rays)",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Based on intensity and applicability, which of the following can cause cancer and also treat it?",
+      "hi": "तीव्रता एवं प्रयुक्तता के आधार पर निम्नलिखित में से कौन-सा कर्करोग उत्पन्न कर सकता है तथा उसका उपचार भी करता है?"
+    },
+    "options": {
+      "en": [
+        "Tobacco",
+        "Alcohol",
+        "Ionizing radiation",
+        "Ultraviolet rays"
+      ],
+      "hi": [
+        "तंबाकू",
+        "एल्कोहल",
+        "आयनीय विकिरण",
+        "पराबैंगनी किरणें"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ionizing radiation (like X-rays and Gamma rays) has enough energy to damage DNA, which can cause cancer. However, in controlled, high-intensity doses, it is used in radiotherapy to kill cancer cells.<br>• This is known as the 'dual nature' of ionizing radiation in oncology.",
+      "hi": "• <b>अवधारणा:</b> आयनीय विकिरण (जैसे एक्स-रे और गामा किरणें) में डीएनए को नुकसान पहुँचाने के लिए पर्याप्त ऊर्जा होती है, जो कैंसर का कारण बन सकती है। हालाँकि, नियंत्रित, उच्च-तीव्रता वाली खुराक में, इसका उपयोग रेडियोथेरेपी में कैंसर कोशिकाओं को मारने के लिए किया जाता है।<br>• इसे ऑन्कोलॉजी में आयनीय विकिरण की 'दोहरी प्रकृति' के रूप में जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Tobacco is a known carcinogen but has no therapeutic use in cancer treatment.<br>• (b) Alcohol is a carcinogen but not a treatment.<br>• (d) UV rays are carcinogenic (skin cancer) but are not used for internal cancer treatment.",
+      "hi": "• (a) तंबाकू एक ज्ञात कार्सिनोजेन है लेकिन कैंसर के उपचार में इसका कोई चिकित्सीय उपयोग नहीं है।<br>• (b) एल्कोहल एक कार्सिनोजेन है लेकिन उपचार नहीं।<br>• (d) यूवी किरणें कार्सिनोजेनिक (त्वचा कैंसर) हैं लेकिन आंतरिक कैंसर के उपचार के लिए उपयोग नहीं की जाती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ionizing radiation (X-rays/Gamma) is therapeutic; Non-ionizing radiation (UV) is generally only harmful.<br>• <b>⚠️ Exam Trap:</b> Don't confuse 'Ionizing' with 'Non-ionizing' radiation.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> आयनीय विकिरण (एक्स-रे/गामा) चिकित्सीय है; गैर-आयनीय विकिरण (यूवी) आम तौर पर केवल हानिकारक है।<br>• <b>⚠️ परीक्षा ट्रैप:</b> 'आयनीय' और 'गैर-आयनीय' विकिरण के बीच भ्रमित न हों।"
+    },
+    "didYouKnow": {
+      "en": "Radiotherapy uses high-energy beams to damage the DNA of cancer cells, preventing them from dividing and growing.",
+      "hi": "रेडियोथेरेपी कैंसर कोशिकाओं के डीएनए को नुकसान पहुँचाने के लिए उच्च-ऊर्जा बीम का उपयोग करती है, जिससे उन्हें विभाजित होने और बढ़ने से रोका जा सके।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p89_1_4",
+    "subject": "Science",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Men are more likely to suffer from color blindness than women, because-",
+      "hi": "स्त्रियों की तुलना में पुरुष अधिक वर्णांधता से पीड़ित हो सकते हैं, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "They undergo more mental stress.",
+        "They stay out of the house for longer.",
+        "They have only one X-chromosome.",
+        "They generally have less fat."
+      ],
+      "hi": [
+        "वे अधिक मानसिक तनाव से गुजरते हैं।",
+        "वे अधिक देर घर से बाहर रहते हैं।",
+        "उनमें केवल एक X- क्रोमोसोम होता है।",
+        "उनमें साधारणतया कम चर्बी होती है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Color blindness is an X-linked recessive disorder. Men have an XY chromosomal pair, meaning they have only one X chromosome. If that single X carries the defective gene, they express the disease. Women have XX chromosomes; a single defective gene on one X is usually masked by the normal gene on the other X.",
+      "hi": "• <b>अवधारणा:</b> वर्णांधता एक X-लिंक्ड अप्रभावी विकार है। पुरुषों में XY गुणसूत्र होते हैं, जिसका अर्थ है कि उनके पास केवल एक X गुणसूत्र होता है। यदि उस एकल X पर दोषपूर्ण जीन होता है, तो वे रोग से ग्रसित हो जाते हैं। महिलाओं में XX गुणसूत्र होते हैं; एक X पर मौजूद दोषपूर्ण जीन आमतौर पर दूसरे X के सामान्य जीन द्वारा संतुलित हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Options (a), (b), and (d) are lifestyle or physiological factors unrelated to the genetic inheritance of color blindness, which is strictly determined by sex-linked chromosomes.",
+      "hi": "• विकल्प (a), (b), और (d) जीवनशैली या शारीरिक कारक हैं जिनका वर्णांधता की आनुवंशिक विरासत से कोई संबंध नहीं है, जो पूरी तरह से लिंग-सहलग्न गुणसूत्रों द्वारा निर्धारित होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Color blindness is X-linked recessive, NOT Y-linked. • <b>⚠️ Exam Trap:</b> Do not confuse 'carrier' status with 'sufferer'. Women are often carriers of X-linked traits. • <b>🎯 Next Exam Twist:</b> Hemophilia is another classic X-linked recessive disorder frequently asked in BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वर्णांधता X-लिंक्ड अप्रभावी है, Y-लिंक्ड नहीं। • <b>⚠️ परीक्षा ट्रैप:</b> 'वाहक' (carrier) और 'पीड़ित' (sufferer) के बीच भ्रमित न हों। महिलाएं अक्सर X-लिंक्ड लक्षणों की वाहक होती हैं। • <b>🎯 अगला संभावित सवाल:</b> हीमोफिलिया एक और क्लासिक X-लिंक्ड अप्रभावी विकार है जो अक्सर BPSC में पूछा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Color blindness is often tested using Ishihara plates, which consist of numbers embedded in a field of colored dots. It was first described by John Dalton, hence the term 'Daltonism'.",
+      "hi": "वर्णांधता का परीक्षण अक्सर इशिहारा प्लेटों का उपयोग करके किया जाता है, जिसमें रंगीन बिंदुओं के क्षेत्र में संख्याएं छिपी होती हैं। इसका वर्णन सबसे पहले जॉन डाल्टन ने किया था, इसलिए इसे 'डाल्टोनिज्म' भी कहा जाता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p89_2_5",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The active chemical in mosquito repellent is-",
+      "hi": "मच्छर भगाने वाली दवाओं में सक्रिय रसायन है-"
+    },
+    "options": {
+      "en": [
+        "Allethrin",
+        "Atropine",
+        "2-Isopropoxyphenyl",
+        "Benzene hexachlorophen"
+      ],
+      "hi": [
+        "एलिथ्रिन",
+        "एट्रोपिन",
+        "2-आइसोप्रोपॉक्सीफिनाइल",
+        "बेन्जीन हेक्साक्‍लोरोफीन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Allethrin is a synthetic pyrethroid used as an insecticide in mosquito coils and mats. It acts as a neurotoxin to insects, disrupting their nervous system upon contact or inhalation.",
+      "hi": "• <b>अवधारणा:</b> एलिथ्रिन एक सिंथेटिक पाइरेथ्रोइड है जिसका उपयोग मच्छर कॉइल और मैट में कीटनाशक के रूप में किया जाता है। यह कीटों के लिए एक न्यूरोटॉक्सिन के रूप में कार्य करता है, जो संपर्क या साँस लेने पर उनके तंत्रिका तंत्र को बाधित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Atropine is a medication used to treat certain types of nerve agent and pesticide poisonings. Benzene hexachloride (BHC) is an organochlorine insecticide, but not the primary active ingredient in standard household mosquito repellents.",
+      "hi": "• एट्रोपिन एक दवा है जिसका उपयोग कुछ प्रकार के नर्व एजेंट और कीटनाशक विषाक्तता के इलाज के लिए किया जाता है। बेन्जीन हेक्साक्लोराइड (BHC) एक ऑर्गेनोक्लोरीन कीटनाशक है, लेकिन यह मानक घरेलू मच्छर भगाने वाली दवाओं में प्राथमिक सक्रिय घटक नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Allethrin (repellent) vs. DEET (topical repellent). • <b>⚠️ Exam Trap:</b> Don't confuse BHC (Lindane) with Allethrin. • <b>🎯 Next Exam Twist:</b> Questions on the chemical composition of 'Odomos' (N,N-Diethyl-meta-toluamide) are common.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एलिथ्रिन (कॉइल/मैट) बनाम DEET (त्वचा पर लगाने वाला)। • <b>⚠️ परीक्षा ट्रैप:</b> BHC (लिंडेन) को एलिथ्रिन के साथ भ्रमित न करें। • <b>🎯 अगला संभावित सवाल:</b> 'ओडोमोस' (N,N-Diethyl-meta-toluamide) की रासायनिक संरचना पर सवाल अक्सर पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Pyrethroids are derived from natural pyrethrins found in Chrysanthemum flowers, which have been used as natural insecticides for centuries.",
+      "hi": "पाइरेथ्रोइड्स गुलदाउदी (Chrysanthemum) के फूलों में पाए जाने वाले प्राकृतिक पाइरेथ्रिन्स से प्राप्त होते हैं, जिनका उपयोग सदियों से प्राकृतिक कीटनाशकों के रूप में किया जा रहा है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p89_3_6",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "30.09.2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following pairs is correctly matched?",
+      "hi": "निम्न जोड़ों में से कौन-सा जोड़ा सही सुमेलित है?"
+    },
+    "options": {
+      "en": [
+        "Scurvy - Thiamine",
+        "Tuberculosis - ATS",
+        "Tetanus - BCG",
+        "Malaria - Chloroquine",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "स्कर्वी - थायमीन",
+        "ट्यूबरकुलोसिस - ए.टी.एस.",
+        "टिटेनस - बी.सी.जी.",
+        "मलेरिया - क्‍लोरोक्‍विन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Chloroquine is an antimalarial drug used to treat and prevent malaria. Malaria is caused by Plasmodium parasites, and Chloroquine interferes with the parasite's ability to digest hemoglobin.",
+      "hi": "• <b>अवधारणा:</b> क्लोरोक्वीन एक मलेरिया-रोधी दवा है जिसका उपयोग मलेरिया के इलाज और रोकथाम के लिए किया जाता है। मलेरिया प्लाज्मोडियम परजीवी के कारण होता है, और क्लोरोक्वीन परजीवी की हीमोग्लोबिन को पचाने की क्षमता में हस्तक्षेप करती है।"
+    },
+    "whyWrong": {
+      "en": "• Scurvy is caused by Vitamin C deficiency (not Thiamine/B1). Tuberculosis is prevented by BCG vaccine (not ATS). Tetanus is prevented by TT (Tetanus Toxoid) vaccine (not BCG).",
+      "hi": "• स्कर्वी विटामिन C की कमी से होता है (थायमीन/B1 से नहीं)। ट्यूबरकुलोसिस (तपेदिक) से बचाव BCG टीके द्वारा होता है (ATS से नहीं)। टिटेनस से बचाव TT (टिटेनस टॉक्सोइड) टीके द्वारा होता है (BCG से नहीं)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> BCG is for TB, not Tetanus. • <b>⚠️ Exam Trap:</b> ATS (Anti-Tetanus Serum) is for Tetanus treatment, but BCG is for TB prevention. • <b>🎯 Next Exam Twist:</b> Know the specific vaccines for DPT (Diphtheria, Pertussis, Tetanus).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> BCG तपेदिक (TB) के लिए है, टिटेनस के लिए नहीं। • <b>⚠️ परीक्षा ट्रैप:</b> ATS (एंटी-टिटेनस सीरम) टिटेनस के उपचार के लिए है, लेकिन BCG तपेदिक की रोकथाम के लिए है। • <b>🎯 अगला संभावित सवाल:</b> DPT (डिप्थीरिया, पर्टुसिस, टिटेनस) के लिए विशिष्ट टीकों के बारे में जानें।"
+    },
+    "didYouKnow": {
+      "en": "Thiamine (Vitamin B1) deficiency causes Beriberi, characterized by nerve damage and heart failure.",
+      "hi": "थायमीन (विटामिन B1) की कमी से बेरी-बेरी रोग होता है, जो तंत्रिका क्षति और हृदय गति रुकने की विशेषता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p89_4_7",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Trachoma disease is related to-",
+      "hi": "ट्रैकोमा रोग का संबंध है-"
+    },
+    "options": {
+      "en": [
+        "Lungs",
+        "Ear",
+        "Eyes",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "फेफड़ों से",
+        "कान से",
+        "आखों से",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Trachoma is a bacterial eye infection caused by <i>Chlamydia trachomatis</i>. It causes inflammation of the inner eyelid, leading to scarring, corneal damage, and potential blindness.",
+      "hi": "• <b>अवधारणा:</b> ट्रैकोमा एक जीवाणुजनित नेत्र संक्रमण है जो <i>क्लैमाइडिया ट्रैकोमैटिस</i> के कारण होता है। यह आंतरिक पलक की सूजन का कारण बनता है, जिससे निशान पड़ना, कॉर्निया को नुकसान और संभावित अंधापन हो सकता है।"
+    },
+    "whyWrong": {
+      "en": "• Lungs are affected by diseases like Tuberculosis or Pneumonia. Ears are affected by Otitis media.",
+      "hi": "• फेफड़े तपेदिक (TB) या निमोनिया जैसी बीमारियों से प्रभावित होते हैं। कान ओटिटिस मीडिया (Otitis media) से प्रभावित होते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Trachoma is an eye disease, not a respiratory one. • <b>⚠️ Exam Trap:</b> The name 'Trachoma' sounds like 'Trachea' (respiratory), but it is strictly ocular. • <b>🎯 Next Exam Twist:</b> WHO's 'SAFE' strategy (Surgery, Antibiotics, Facial cleanliness, Environmental improvement) for Trachoma elimination.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ट्रैकोमा एक नेत्र रोग है, श्वसन संबंधी नहीं। • <b>⚠️ परीक्षा ट्रैप:</b> 'ट्रैकोमा' नाम 'ट्रैकिया' (श्वसन नली) जैसा लगता है, लेकिन यह पूरी तरह से नेत्र संबंधी है। • <b>🎯 अगला संभावित सवाल:</b> ट्रैकोमा उन्मूलन के लिए WHO की 'SAFE' रणनीति (सर्जरी, एंटीबायोटिक्स, चेहरे की स्वच्छता, पर्यावरणीय सुधार)।"
+    },
+    "didYouKnow": {
+      "en": "Trachoma is the world's leading infectious cause of blindness, primarily affecting impoverished communities in Africa and Asia.",
+      "hi": "ट्रैकोमा अंधापन का दुनिया का प्रमुख संक्रामक कारण है, जो मुख्य रूप से अफ्रीका और एशिया के गरीब समुदायों को प्रभावित करता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p89_5_8",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following pairs are correctly matched?\n1. Anorexia : Sleep disorder\n2. Insomnia : Eating disorder\n3. Dyspnea : Breathing difficulty\n4. Anosmia : Partial or total loss of smell",
+      "hi": "निम्नलिखित में से कौन-से जोड़े सही सुमेलित हैं?\n1. एनोरेक्सिया : नींद संबंधी विकार\n2. इनसोम्निया : खाने का विकार\n3. डिस्पनिया : सांस की तकलीफ\n4. एनोस्मिया : गंध की आंशिक या पूर्ण हानि"
+    },
+    "options": {
+      "en": [
+        "3 and 4 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "All of the above"
+      ],
+      "hi": [
+        "केवल 3 और 4",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Dyspnea is the medical term for shortness of breath. Anosmia is the loss of the sense of smell. Anorexia (nervosa) is an eating disorder, and Insomnia is a sleep disorder. Thus, 1 and 2 are swapped in the question.",
+      "hi": "• <b>अवधारणा:</b> डिस्पनिया सांस की तकलीफ के लिए चिकित्सा शब्द है। एनोस्मिया गंध की भावना का नुकसान है। एनोरेक्सिया (नर्वोसा) एक खाने का विकार है, और इनसोम्निया एक नींद का विकार है। अतः, प्रश्न में 1 और 2 आपस में बदले हुए हैं।"
+    },
+    "whyWrong": {
+      "en": "• Pair 1 is wrong because Anorexia is an eating disorder, not a sleep disorder. Pair 2 is wrong because Insomnia is a sleep disorder, not an eating disorder.",
+      "hi": "• युग्म 1 गलत है क्योंकि एनोरेक्सिया एक खाने का विकार है, नींद का नहीं। युग्म 2 गलत है क्योंकि इनसोम्निया एक नींद का विकार है, खाने का नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Anorexia (Eating) vs. Insomnia (Sleep). • <b>⚠️ Exam Trap:</b> Watch out for swapped definitions in matching questions. • <b>🎯 Next Exam Twist:</b> Definitions of other medical terms like 'Dysphagia' (difficulty swallowing) or 'Aphasia' (language disorder).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एनोरेक्सिया (खाना) बनाम इनसोम्निया (नींद)। • <b>⚠️ परीक्षा ट्रैप:</b> मिलान वाले प्रश्नों में आपस में बदली हुई परिभाषाओं से सावधान रहें। • <b>🎯 अगला संभावित सवाल:</b> अन्य चिकित्सा शब्दों की परिभाषाएं जैसे 'डिस्फेजिया' (निगलने में कठिनाई) या 'अफेजिया' (भाषा विकार)।"
+    },
+    "didYouKnow": {
+      "en": "Anosmia can be a temporary symptom of viral infections, including COVID-19, due to inflammation of the olfactory nerves.",
+      "hi": "एनोस्मिया घ्राण तंत्रिकाओं (olfactory nerves) की सूजन के कारण COVID-19 सहित वायरल संक्रमणों का एक अस्थायी लक्षण हो सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p89_6_1",
+    "subject": "Science",
+    "topic": "Chemistry (X-Rays)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "MRI technique is used to diagnose medical conditions. What is NOT used in MRI?",
+      "hi": "चिकित्सा स्थितियों का निदान करने के लिए एम.आर.आई. तकनीक का उपयोग किया जाता है। एम.आर.आई. में किसका उपयोग नहीं होता है?"
+    },
+    "options": {
+      "en": [
+        "Magnetic field",
+        "X-rays",
+        "Radio waves",
+        "Gamma rays",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चुंबकीय क्षेत्र",
+        "एक्स-किरण",
+        "रेडियो तरंग",
+        "गामा किरण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> MRI (Magnetic Resonance Imaging) uses strong magnetic fields and radio waves to generate images. It does NOT use ionizing radiation like X-rays or Gamma rays. Since both X-rays and Gamma rays are not used, the answer is 'More than one of the above'.",
+      "hi": "• <b>अवधारणा:</b> MRI (मैग्नेटिक रेजोनेंस इमेजिंग) चित्र बनाने के लिए मजबूत चुंबकीय क्षेत्रों और रेडियो तरंगों का उपयोग करती है। यह एक्स-रे या गामा किरणों जैसे आयनकारी विकिरण का उपयोग नहीं करती है। चूंकि एक्स-रे और गामा किरणें दोनों का उपयोग नहीं होता है, इसलिए सही उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "• Magnetic field and Radio waves are the core components of MRI technology.",
+      "hi": "• चुंबकीय क्षेत्र और रेडियो तरंगें MRI तकनीक के मुख्य घटक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> MRI (Magnetic) vs. CT Scan (X-ray). • <b>⚠️ Exam Trap:</b> Many students assume all medical imaging uses radiation; MRI is the exception. • <b>🎯 Next Exam Twist:</b> Principle of Nuclear Magnetic Resonance (NMR) in MRI.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> MRI (चुंबकीय) बनाम CT स्कैन (एक्स-रे)। • <b>⚠️ परीक्षा ट्रैप:</b> कई छात्र मानते हैं कि सभी मेडिकल इमेजिंग में विकिरण का उपयोग होता है; MRI इसका अपवाद है। • <b>🎯 अगला संभावित सवाल:</b> MRI में न्यूक्लियर मैग्नेटिक रेजोनेंस (NMR) का सिद्धांत।"
+    },
+    "didYouKnow": {
+      "en": "MRI was originally called NMRI (Nuclear Magnetic Resonance Imaging), but the word 'Nuclear' was dropped to avoid public fear of radiation.",
+      "hi": "MRI को मूल रूप से NMRI (न्यूक्लियर मैग्नेटिक रेजोनेंस इमेजिंग) कहा जाता था, लेकिन विकिरण के सार्वजनिक डर से बचने के लिए 'न्यूक्लियर' शब्द को हटा दिया गया था।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p90_1_1",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following terms describes the interaction between Herpes Simplex Virus and humans?",
+      "hi": "निम्नलिखित में से कौन-सा शब्द हर्पीस सिंप्लेक्स वायरस और मानव के बीच की बातचीत (Interaction) को दर्शाता है?"
+    },
+    "options": {
+      "en": [
+        "Parasitism",
+        "Symbiosis",
+        "Endosymbiosis",
+        "Endoparasitism",
+        "None of the above"
+      ],
+      "hi": [
+        "परजीविता",
+        "सहजीवन",
+        "एंडोसिम्बियोसिस",
+        "एंडोपारासाइटिज्म",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Parasitism is a relationship where one organism (parasite) benefits at the expense of the other (host). Viruses are obligate intracellular parasites.",
+      "hi": "• <b>अवधारणा:</b> परजीविता एक ऐसा संबंध है जहाँ एक जीव (परजीवी) दूसरे (मेजबान) की कीमत पर लाभ उठाता है। वायरस अनिवार्य इंट्रासेल्युलर परजीवी होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• Symbiosis: Mutually beneficial relationship. • Endosymbiosis: One organism lives inside another, both benefiting. • Endoparasitism: A specific type of parasitism where the parasite lives inside the host.",
+      "hi": "• सहजीवन: पारस्परिक रूप से लाभकारी संबंध। • एंडोसिम्बियोसिस: एक जीव दूसरे के अंदर रहता है, दोनों को लाभ होता है। • एंडोपारासाइटिज्म: परजीविता का एक विशिष्ट प्रकार जहाँ परजीवी मेजबान के अंदर रहता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> While viruses are endoparasites, 'Parasitism' is the broader, standard ecological term for this interaction. • <b>🎯 Next Exam Twist:</b> Are viruses considered living or non-living? (They are 'at the edge of life' as they need a host to replicate).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हालांकि वायरस एंडोपारासाइट्स हैं, 'परजीविता' इस बातचीत के लिए व्यापक, मानक पारिस्थितिक शब्द है। • <b>🎯 अगला संभावित सवाल:</b> क्या वायरस को जीवित या निर्जीव माना जाता है? (वे 'जीवन के किनारे' पर हैं क्योंकि उन्हें दोहराने के लिए एक मेजबान की आवश्यकता होती है)।"
+    },
+    "didYouKnow": {
+      "en": "Herpes Simplex Virus (HSV) remains latent in the nervous system for life, a classic example of viral persistence.",
+      "hi": "हर्पीस सिंप्लेक्स वायरस (HSV) जीवन भर तंत्रिका तंत्र में सुप्त रहता है, जो वायरल दृढ़ता का एक उत्कृष्ट उदाहरण है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p90_2_2",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which scientist/physician initiated vaccination for the first time?",
+      "hi": "किस वैज्ञानिक/चिकित्सक ने पहली बार टीकाकरण की शुरुआत की थी?"
+    },
+    "options": {
+      "en": [
+        "Joseph Lister",
+        "Robert Koch",
+        "Eli Metchnikoff",
+        "Edward Jenner",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जोसेफ लिस्टर",
+        "रॉबर्ट कोच",
+        "ऐली मेट्सनीकॉफ",
+        "एडवर्ड जेनर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Edward Jenner is known as the 'Father of Immunology'. In 1796, he successfully demonstrated that infection with cowpox virus provided immunity against smallpox.",
+      "hi": "• <b>अवधारणा:</b> एडवर्ड जेनर को 'इम्यूनोलॉजी का जनक' कहा जाता है। 1796 में, उन्होंने सफलतापूर्वक प्रदर्शित किया कि काउपॉक्स वायरस से संक्रमण चेचक (Smallpox) के खिलाफ प्रतिरक्षा प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "• Joseph Lister: Pioneer of antiseptic surgery. • Robert Koch: Known for germ theory of disease and discovering the bacteria for TB, cholera, and anthrax. • Eli Metchnikoff: Discovered phagocytosis (cellular immunity).",
+      "hi": "• जोसेफ लिस्टर: एंटीसेप्टिक सर्जरी के प्रणेता। • रॉबर्ट कोच: रोग के रोगाणु सिद्धांत और टीबी, हैजा और एंथ्रेक्स के बैक्टीरिया की खोज के लिए जाने जाते हैं। • ऐली मेट्सनीकॉफ: फैगोसाइटोसिस (कोशिकीय प्रतिरक्षा) की खोज की।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Smallpox eradication was declared by WHO in 1980 (first disease eradicated). • <b>🎯 Next Exam Twist:</b> Who discovered the first antibiotic? (Alexander Fleming - Penicillin).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> चेचक का उन्मूलन 1980 में WHO द्वारा घोषित किया गया था (उन्मूलन होने वाली पहली बीमारी)। • <b>🎯 अगला संभावित सवाल:</b> पहला एंटीबायोटिक किसने खोजा था? (अलेक्जेंडर फ्लेमिंग - पेनिसिलिन)।"
+    },
+    "didYouKnow": {
+      "en": "The term 'vaccine' is derived from the Latin word 'vacca', meaning cow, honoring Jenner's use of cowpox.",
+      "hi": "'वैक्सीन' शब्द लैटिन शब्द 'vacca' से लिया गया है, जिसका अर्थ है गाय, जो जेनर द्वारा काउपॉक्स के उपयोग के सम्मान में रखा गया है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p90_3_3",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Name the gas used for artificial ripening of raw fruits:",
+      "hi": "कच्चे फलों को कृत्रिम रूप से पकाने के लिए प्रयोग में लाई जाने वाली गैस का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Ammonia",
+        "Acetylene",
+        "Carbon Monoxide",
+        "Ethylene",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अमोनिया",
+        "एसीटिलीन",
+        "कार्बन मोनोऑक्साइड",
+        "एथिलीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ethylene (C₂H₄) is a natural plant hormone that triggers ripening. Acetylene (C₂H₂) is also used for artificial ripening but is banned in many regions due to health risks (calcium carbide residue).",
+      "hi": "• <b>अवधारणा:</b> एथिलीन (C₂H₄) एक प्राकृतिक पादप हार्मोन है जो फलों को पकाने की प्रक्रिया शुरू करता है। एसीटिलीन (C₂H₂) का उपयोग भी कृत्रिम रूप से पकाने के लिए किया जाता है, लेकिन स्वास्थ्य जोखिमों (कैल्शियम कार्बाइड अवशेष) के कारण कई क्षेत्रों में प्रतिबंधित है।"
+    },
+    "whyWrong": {
+      "en": "• Ammonia: Used in fertilizers and refrigeration. • Carbon Monoxide: A toxic byproduct of incomplete combustion.",
+      "hi": "• अमोनिया: उर्वरकों और प्रशीतन में उपयोग किया जाता है। • कार्बन मोनोऑक्साइड: अपूर्ण दहन का एक जहरीला उप-उत्पाद।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Natural ripening agent is Ethylene; Calcium Carbide (which produces Acetylene) is the banned artificial agent. • <b>🎯 Next Exam Twist:</b> Which plant hormone is responsible for fruit ripening? (Ethylene).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्राकृतिक रूप से पकाने वाला एजेंट एथिलीन है; कैल्शियम कार्बाइड (जो एसीटिलीन उत्पन्न करता है) प्रतिबंधित कृत्रिम एजेंट है। • <b>🎯 अगला संभावित सवाल:</b> कौन सा पादप हार्मोन फलों के पकने के लिए जिम्मेदार है? (एथिलीन)।"
+    },
+    "didYouKnow": {
+      "en": "Calcium carbide reacts with moisture to produce acetylene gas, which is why it is often used illegally to ripen mangoes.",
+      "hi": "कैल्शियम कार्बाइड नमी के साथ प्रतिक्रिया करके एसीटिलीन गैस पैदा करता है, यही कारण है कि इसका उपयोग अक्सर अवैध रूप से आम पकाने के लिए किया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p90_4_4",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "For which invention was Har Gobind Khorana honored?",
+      "hi": "हरगोविन्द खुराना को किस आविष्कार के लिए सम्मानित किया गया ?"
+    },
+    "options": {
+      "en": [
+        "Synthesis of proteins",
+        "Synthesis of genes",
+        "Synthesis of nitrogenous bases",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "प्रोटीन के संश्लेषण के लिए",
+        "जीन के संश्लेषण के लिए",
+        "नाइट्रोजनी क्षारों के संश्लेषण के लिए",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Har Gobind Khorana shared the 1968 Nobel Prize in Physiology or Medicine for his work on the interpretation of the genetic code and its function in protein synthesis.",
+      "hi": "• <b>अवधारणा:</b> हरगोविन्द खुराना को 1968 में आनुवंशिक कोड की व्याख्या और प्रोटीन संश्लेषण में इसके कार्य के लिए चिकित्सा विज्ञान में नोबेल पुरस्कार दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "• Synthesis of genes: Khorana was also the first to synthesize an artificial gene, but the Nobel was specifically for the genetic code and protein synthesis mechanism.",
+      "hi": "• जीन का संश्लेषण: खुराना कृत्रिम जीन को संश्लेषित करने वाले पहले व्यक्ति भी थे, लेकिन नोबेल पुरस्कार विशेष रूप से आनुवंशिक कोड और प्रोटीन संश्लेषण तंत्र के लिए था।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nobel was for 'Genetic Code & Protein Synthesis', not just 'Gene Synthesis'. • <b>🎯 Next Exam Twist:</b> Who else shared the 1968 Nobel with Khorana? (Robert W. Holley and Marshall W. Nirenberg).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नोबेल 'आनुवंशिक कोड और प्रोटीन संश्लेषण' के लिए था, न कि केवल 'जीन संश्लेषण' के लिए। • <b>🎯 अगला संभावित सवाल:</b> 1968 का नोबेल खुराना के साथ और किसने साझा किया था? (रॉबर्ट डब्ल्यू. होली और मार्शल डब्ल्यू. निरेनबर्ग)।"
+    },
+    "didYouKnow": {
+      "en": "Khorana's work was crucial in understanding how the four bases of DNA (A, T, C, G) code for the 20 amino acids in proteins.",
+      "hi": "खुराना का काम यह समझने में महत्वपूर्ण था कि डीएनए के चार आधार (A, T, C, G) प्रोटीन में 20 अमीनो एसिड के लिए कैसे कोड करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p90_5_5",
+    "subject": "Science",
+    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Animal clones are prepared by the practice of ____.",
+      "hi": "___ के अभ्यास से जानवरों के क्लोन तैयार किए जाते हैं।"
+    },
+    "options": {
+      "en": [
+        "Genetics",
+        "Ecology",
+        "Biotechnology",
+        "Embryology",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आनुवांशिकी",
+        "पारिस्थितिकी",
+        "जैव प्रौद्योगिकी",
+        "भ्रूणविज्ञान",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Biotechnology is the application of biological processes, organisms, or systems to manufacture products intended to improve the quality of human life.",
+      "hi": "• <b>अवधारणा:</b> जैव प्रौद्योगिकी जैविक प्रक्रियाओं, जीवों या प्रणालियों का अनुप्रयोग है ताकि मानव जीवन की गुणवत्ता में सुधार के लिए उत्पादों का निर्माण किया जा सके।"
+    },
+    "whyWrong": {
+      "en": "• Genetics: Study of heredity and variation. • Ecology: Study of organisms and their environment. • Embryology: Study of embryo development.",
+      "hi": "• आनुवांशिकी: आनुवंशिकता और भिन्नता का अध्ययन। • पारिस्थितिकी: जीवों और उनके पर्यावरण का अध्ययन। • भ्रूणविज्ञान: भ्रूण के विकास का अध्ययन।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Cloning is a subset of Biotechnology, not just Genetics. • <b>🎯 Next Exam Twist:</b> Who created the first cloned mammal? (Ian Wilmut - Dolly the sheep).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> क्लोनिंग जैव प्रौद्योगिकी का एक उपसमुच्चय है, न कि केवल आनुवंशिकी। • <b>🎯 अगला संभावित सवाल:</b> पहला क्लोन स्तनपायी किसने बनाया था? (इयान विल्मुट - डॉली भेड़)।"
+    },
+    "didYouKnow": {
+      "en": "Dolly the sheep (1996) was the first mammal to be cloned from an adult somatic cell.",
+      "hi": "डॉली भेड़ (1996) वयस्क दैहिक कोशिका से क्लोन की जाने वाली पहली स्तनपायी थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p90_6_6",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Pre",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The process of determining the relative position of genes on a chromosome is called -",
+      "hi": "किसी गुणसूत्र पर जीनों की आपेक्षिक स्थिति ज्ञात करने की प्रक्रिया कहलाती है -"
+    },
+    "options": {
+      "en": [
+        "Genome walking",
+        "Chromosome walking",
+        "Gene mapping",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जीनोम का चलना",
+        "गुणसूत्र का चलना",
+        "जीन मानचित्रण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Gene mapping (or linkage mapping) determines the location of genes on a chromosome and the relative distances between them.",
+      "hi": "• <b>अवधारणा:</b> जीन मानचित्रण (या लिंकेज मैपिंग) एक गुणसूत्र पर जीनों के स्थान और उनके बीच की सापेक्ष दूरी को निर्धारित करता है।"
+    },
+    "whyWrong": {
+      "en": "• Genome walking: A method used to clone unknown DNA fragments adjacent to a known sequence.",
+      "hi": "• जीनोम वॉकिंग: एक ज्ञात अनुक्रम के बगल में अज्ञात डीएनए टुकड़ों को क्लोन करने के लिए उपयोग की जाने वाली विधि।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Gene mapping is about relative positions; Genome sequencing is about the exact order of nucleotides. • <b>🎯 Next Exam Twist:</b> What is the unit of distance in gene mapping? (Centimorgan - cM).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> जीन मानचित्रण सापेक्ष स्थितियों के बारे में है; जीनोम अनुक्रमण न्यूक्लियोटाइड के सटीक क्रम के बारे में है। • <b>🎯 अगला संभावित सवाल:</b> जीन मानचित्रण में दूरी की इकाई क्या है? (सेंटिमॉर्गन - cM)।"
+    },
+    "didYouKnow": {
+      "en": "Alfred Sturtevant created the first genetic map in 1913 using fruit flies (Drosophila).",
+      "hi": "अल्फ्रेड स्टर्टेवेंट ने 1913 में फ्रूट फ्लाई (ड्रोसोफिला) का उपयोग करके पहला आनुवंशिक मानचित्र बनाया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p90_7_7",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the expanded form of the term mRNA, which has been widely discussed since the beginning of the pandemic?",
+      "hi": "एम.आर. एन.ए. (mRNA) पद का विस्तारित रूप क्या है, जो महामारी की शुरुआत से ही व्यापक रूप से चर्चा में रहा है?"
+    },
+    "options": {
+      "en": [
+        "Mnemonic Ribonucleic Acid",
+        "Messenger Ribonucleic Acid",
+        "Mutant Ribonucleic Acid",
+        "Modified Ribonucleic Acid",
+        "None of the above"
+      ],
+      "hi": [
+        "नेमोनिक राइबोन्यूक्लिक एसिड",
+        "मैसेंजर राइबोन्यूक्लिक एसिड",
+        "म्यूटेंट राइबोन्यूक्लिक एसिड",
+        "मॉडिफाइड राइबोन्यूक्लिक एसिड",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> mRNA (Messenger RNA) is a single-stranded RNA molecule that carries the genetic code from DNA in the nucleus to the ribosomes for protein synthesis.",
+      "hi": "• <b>अवधारणा:</b> mRNA (मैसेंजर आरएनए) एक एकल-स्ट्रैंडेड आरएनए अणु है जो प्रोटीन संश्लेषण के लिए नाभिक में डीएनए से राइबोसोम तक आनुवंशिक कोड ले जाता है।"
+    },
+    "whyWrong": {
+      "en": "• The other options (Mnemonic, Mutant, Modified) are incorrect terms and do not represent the biological function of mRNA.",
+      "hi": "• अन्य विकल्प (नेमोनिक, म्यूटेंट, मॉडिफाइड) गलत शब्द हैं और mRNA के जैविक कार्य का प्रतिनिधित्व नहीं करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> mRNA is the 'messenger' between DNA and protein synthesis machinery. • <b>🎯 Next Exam Twist:</b> Which enzyme synthesizes mRNA from DNA? (RNA Polymerase).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> mRNA डीएनए और प्रोटीन संश्लेषण मशीनरी के बीच 'संदेशवाहक' है। • <b>🎯 अगला संभावित सवाल:</b> कौन सा एंजाइम डीएनए से mRNA को संश्लेषित करता है? (आरएनए पोलीमरेज़)।"
+    },
+    "didYouKnow": {
+      "en": "COVID-19 vaccines by Pfizer-BioNTech and Moderna were the first widely used mRNA-based vaccines in humans.",
+      "hi": "फाइजर-बायोएनटेक और मॉडर्ना के कोविड-19 टीके मनुष्यों में व्यापक रूप से उपयोग किए जाने वाले पहले mRNA-आधारित टीके थे।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p91_1_2",
+    "subject": "Science",
+    "topic": "Biomolecules & Nucleic Acids",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'The Origin of Species'?",
+      "hi": "पुस्तक ‘दि ऑरिजिन ऑफ स्पीशीज’ किसने लिखी है?"
+    },
+    "options": {
+      "en": [
+        "Linnaeus",
+        "Lamarck",
+        "Mendel",
+        "Darwin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लिनिअस",
+        "लैमार्क",
+        "मेंडेल",
+        "डार्विन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Charles Darwin published 'On the Origin of Species' in 1859, introducing the theory of natural selection. • It is the foundational text of evolutionary biology.",
+      "hi": "• <b>अवधारणा:</b> चार्ल्स डार्विन ने 1859 में 'ऑन दि ऑरिजिन ऑफ स्पीशीज' प्रकाशित की, जिसमें प्राकृतिक वरणवाद (Natural Selection) का सिद्धांत प्रस्तुत किया गया। • यह विकासवादी जीवविज्ञान का आधारभूत ग्रंथ है।"
+    },
+    "whyWrong": {
+      "en": "• Linnaeus is known as the father of taxonomy. • Lamarck proposed the theory of inheritance of acquired characters. • Mendel is the father of genetics.",
+      "hi": "• लिनिअस को वर्गीकरण विज्ञान (Taxonomy) का जनक माना जाता है। • लैमार्क ने उपार्जित लक्षणों की वंशागति का सिद्धांत दिया था। • मेंडेल आनुवंशिकी (Genetics) के जनक हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Darwin (Natural Selection) vs Lamarck (Use and Disuse theory). • <b>🎯 Next Exam Twist:</b> Questions on the HMS Beagle ship voyage of Darwin are common in UPSC/BPSC.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> डार्विन (प्राकृतिक वरणवाद) बनाम लैमार्क (उपयोग और अनुपयोग का सिद्धांत)। • <b>🎯 अगला संभावित सवाल:</b> डार्विन की HMS बीगल जहाज की यात्रा से संबंधित प्रश्न अक्सर UPSC/BPSC में पूछे जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "Darwin's theory was independently conceived by Alfred Russel Wallace, leading to a joint presentation at the Linnean Society in 1858.",
+      "hi": "डार्विन का सिद्धांत अल्फ्रेड रसेल वालेस द्वारा स्वतंत्र रूप से प्रतिपादित किया गया था, जिसके बाद 1858 में लिनियन सोसाइटी में एक संयुक्त प्रस्तुति दी गई थी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p91_2_3",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "The first human heart transplant was performed in-",
+      "hi": "सर्वप्रथम मानव हृदय प्रत्यारोपण हुआ था-"
+    },
+    "options": {
+      "en": [
+        "America",
+        "England",
+        "South Africa",
+        "France"
+      ],
+      "hi": [
+        "अमेरिका में",
+        "इंग्लैंड में",
+        "दक्षिण अफ्रीका में",
+        "फ्रांस में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Dr. Christiaan Barnard performed the first successful human-to-human heart transplant on December 3, 1967, at Groote Schuur Hospital in Cape Town, South Africa.",
+      "hi": "• <b>तथ्य:</b> डॉ. क्रिश्चियन बर्नार्ड ने 3 दिसंबर, 1967 को दक्षिण अफ्रीका के केप टाउन स्थित ग्रूट शूर अस्पताल में पहला सफल मानव-से-मानव हृदय प्रत्यारोपण किया था।"
+    },
+    "whyWrong": {
+      "en": "• America, England, and France were centers of medical research but did not host the first successful human heart transplant.",
+      "hi": "• अमेरिका, इंग्लैंड और फ्रांस चिकित्सा अनुसंधान के केंद्र थे, लेकिन पहला सफल मानव हृदय प्रत्यारोपण वहां नहीं हुआ था।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Don't confuse the first heart transplant (South Africa, 1967) with the first artificial heart implantation (USA, 1982).",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> पहले हृदय प्रत्यारोपण (दक्षिण अफ्रीका, 1967) को पहले कृत्रिम हृदय प्रत्यारोपण (अमेरिका, 1982) के साथ भ्रमित न करें।"
+    },
+    "didYouKnow": {
+      "en": "The patient, Louis Washkansky, survived for 18 days after the surgery. This event revolutionized cardiac surgery globally.",
+      "hi": "रोगी, लुई वाशकांस्की, सर्जरी के बाद 18 दिनों तक जीवित रहे। इस घटना ने विश्व स्तर पर हृदय शल्य चिकित्सा में क्रांति ला दी।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p91_3_4",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rays/waves is used to know the development of a fetus in the womb?",
+      "hi": "गर्भ में भ्रूण के विकास को जानने के लिए निम्नलिखित किरणों/तरंगों में से किसका उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "X-rays",
+        "Micro-waves",
+        "Ultrasound waves",
+        "Ultraviolet rays",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एक्स-किरणें",
+        "सूक्ष्म-तरंगें",
+        "पराध्वनि तरंगें",
+        "पराबैंगनी किरणें",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Ultrasound uses high-frequency sound waves (ultrasonic waves) that reflect off internal structures to create images. • It is non-ionizing and safe for fetal imaging.",
+      "hi": "• <b>अवधारणा:</b> अल्ट्रासाउंड उच्च-आवृत्ति वाली ध्वनि तरंगों (पराध्वनि तरंगों) का उपयोग करता है जो आंतरिक संरचनाओं से टकराकर वापस आती हैं और चित्र बनाती हैं। • यह गैर-आयनीकरण है और भ्रूण इमेजिंग के लिए सुरक्षित है।"
+    },
+    "whyWrong": {
+      "en": "• X-rays are ionizing radiation and can damage fetal tissue. • Microwaves are used for heating. • Ultraviolet rays have low penetration power and are not used for internal imaging.",
+      "hi": "• एक्स-किरणें आयनकारी विकिरण हैं और भ्रूण के ऊतकों को नुकसान पहुंचा सकती हैं। • सूक्ष्म-तरंगों का उपयोग गर्म करने के लिए किया जाता है। • पराबैंगनी किरणों की भेदन क्षमता कम होती है और इनका उपयोग आंतरिक इमेजिंग के लिए नहीं किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Ultrasound (Sound waves) vs X-ray (Electromagnetic radiation). • <b>🎯 Next Exam Twist:</b> Frequency range of ultrasonic waves (>20,000 Hz) is a frequent question.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अल्ट्रासाउंड (ध्वनि तरंगें) बनाम एक्स-रे (विद्युत चुंबकीय विकिरण)। • <b>🎯 अगला संभावित सवाल:</b> पराध्वनि तरंगों की आवृत्ति सीमा (>20,000 हर्ट्ज) एक सामान्य प्रश्न है।"
+    },
+    "didYouKnow": {
+      "en": "Ultrasound imaging is based on the same principle as SONAR used by bats and dolphins for navigation.",
+      "hi": "अल्ट्रासाउंड इमेजिंग उसी सिद्धांत पर आधारित है जिसका उपयोग चमगादड़ और डॉल्फिन नेविगेशन के लिए सोनार (SONAR) के रूप में करते हैं।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p91_4_5",
+    "subject": "Science",
+    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Name the clinical trial in which blood is transfused from a recovered COVID-19 patient to a critically ill coronavirus patient.",
+      "hi": "उस क्लिनिकल परीक्षण का नाम बताइए जिसमें ठीक हो चुके COVID-19 रोगी से गंभीर स्थिति वाले कोरोनावायरस रोगी में रक्त चढ़ाया जाता है-"
+    },
+    "options": {
+      "en": [
+        "Plasma Therapy",
+        "Remdesivir",
+        "Solidarity",
+        "None of the above"
+      ],
+      "hi": [
+        "प्लाज्मा थेरेपी",
+        "रेमडेसिविर",
+        "एकजुटता",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Convalescent Plasma Therapy involves using antibodies from the blood of recovered patients to help critically ill patients fight the infection.",
+      "hi": "• <b>अवधारणा:</b> कॉन्वलेसेंट प्लाज्मा थेरेपी में ठीक हो चुके रोगियों के रक्त से एंटीबॉडी का उपयोग गंभीर रूप से बीमार रोगियों को संक्रमण से लड़ने में मदद करने के लिए किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Remdesivir is an antiviral drug. • Solidarity was a global clinical trial initiative by WHO for COVID-19 treatments.",
+      "hi": "• रेमडेसिविर एक एंटीवायरल दवा है। • एकजुटता (Solidarity) COVID-19 उपचारों के लिए WHO द्वारा शुरू की गई एक वैश्विक क्लिनिकल परीक्षण पहल थी।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Plasma therapy (Passive immunity) vs Vaccines (Active immunity). • <b>🎯 Next Exam Twist:</b> Difference between monoclonal antibodies and convalescent plasma.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्लाज्मा थेरेपी (निष्क्रिय प्रतिरक्षा) बनाम टीके (सक्रिय प्रतिरक्षा)। • <b>🎯 अगला संभावित सवाल:</b> मोनोक्लोनल एंटीबॉडी और कॉन्वलेसेंट प्लाज्मा के बीच अंतर।"
+    },
+    "didYouKnow": {
+      "en": "Plasma therapy was also used during the 1918 Spanish Flu and the 2009 H1N1 pandemic.",
+      "hi": "प्लाज्मा थेरेपी का उपयोग 1918 के स्पेनिश फ्लू और 2009 की H1N1 महामारी के दौरान भी किया गया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p91_5_6",
+    "subject": "Science",
+    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How do COVID vaccines stimulate the immune response?",
+      "hi": "कोविड टीकाएं, प्रतिरक्षी प्रतिक्रिया को कैसे उत्तेजित करते हैं?"
+    },
+    "options": {
+      "en": [
+        "By introducing antibodies against SARS-CoV-2",
+        "By introducing live attenuated SARS-CoV-2 virus",
+        "By introducing an actual SARS-CoV-2 virus",
+        "By introducing a harmless piece of the SARS-CoV-2 virus"
+      ],
+      "hi": [
+        "SARS-CoV-2 वायरस के खिलाफ एंटीबॉडी प्रवेश कराके",
+        "जीवित क्षीण SARS-CoV-2 वायरस प्रवेश कराके",
+        "एक वास्तविक वायरस SARS-CoV-2 प्रवेश कराके",
+        "SARS-CoV-2 वायरस का एक हानिरहित टुकड़ा प्रवेश कराके"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The question refers to the mechanism of specific COVID-19 vaccines (like mRNA or viral vector) that use genetic instructions to produce spike proteins, mimicking a viral infection to trigger immunity.",
+      "hi": "• <b>अवधारणा:</b> यह प्रश्न विशिष्ट COVID-19 टीकों (जैसे mRNA या वायरल वेक्टर) की क्रियाविधि को संदर्भित करता है जो स्पाइक प्रोटीन बनाने के लिए आनुवंशिक निर्देशों का उपयोग करते हैं, जिससे प्रतिरक्षा को उत्तेजित करने के लिए वायरल संक्रमण की नकल की जाती है।"
+    },
+    "whyWrong": {
+      "en": "• Vaccines do not introduce actual live viruses (except some specific types). • They trigger the body to produce its own antibodies rather than injecting them directly.",
+      "hi": "• टीके वास्तविक जीवित वायरस का परिचय नहीं देते हैं (कुछ विशिष्ट प्रकारों को छोड़कर)। • वे शरीर को सीधे एंटीबॉडी इंजेक्ट करने के बजाय अपने स्वयं के एंटीबॉडी बनाने के लिए प्रेरित करते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> mRNA vaccines (Pfizer/Moderna) vs Viral Vector vaccines (Covishield). • <b>🎯 Next Exam Twist:</b> Role of Spike Protein in SARS-CoV-2 entry into human cells.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> mRNA टीके (फाइजर/मॉडर्ना) बनाम वायरल वेक्टर टीके (कोविशील्ड)। • <b>🎯 अगला संभावित सवाल:</b> मानव कोशिकाओं में SARS-CoV-2 के प्रवेश में स्पाइक प्रोटीन की भूमिका।"
+    },
+    "didYouKnow": {
+      "en": "The 2023 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19.",
+      "hi": "शरीर विज्ञान या चिकित्सा में 2023 का नोबेल पुरस्कार न्यूक्लियोसाइड बेस संशोधनों से संबंधित खोजों के लिए दिया गया था, जिसने COVID-19 के खिलाफ प्रभावी mRNA टीकों के विकास को सक्षम बनाया।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p91_6_7",
+    "subject": "Science",
+    "topic": "Biotechnology (CRISPR Gene Editing)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How do vector vaccines work to provide immunity?",
+      "hi": "वेक्टर टीके प्रतिरोधक शक्ति प्रदान करने के लिए कैसे काम करते हैं?"
+    },
+    "options": {
+      "en": [
+        "By introducing a weak or inactive virus into the body",
+        "By attacking pathogens directly in the body and destroying them",
+        "By placing the virus in a modified version of a different virus",
+        "By entering cells directly and enabling them to make spike proteins"
+      ],
+      "hi": [
+        "किसी कमजोर या निष्क्रिय वायरस को शरीर में प्रवेश कराकर",
+        "शरीर में रोगजनकों पर सीधे हमला कर और उन्हें नष्ट कर",
+        "वायरस को किसी भिन्‍न वायरस के संशोधित संस्करण में रखकर",
+        "सीधे कोशिकाओं में प्रवेश कराकर और उन्हें स्पाइक प्रोटीन बनाने में सक्षम बनाकर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Viral vector vaccines use a modified, harmless virus (the vector) to deliver genetic code for the target pathogen's antigen (like the spike protein) into host cells.",
+      "hi": "• <b>अवधारणा:</b> वायरल वेक्टर टीके एक संशोधित, हानिरहित वायरस (वेक्टर) का उपयोग करते हैं ताकि लक्ष्य रोगजनक (जैसे स्पाइक प्रोटीन) के लिए आनुवंशिक कोड को मेजबान कोशिकाओं में पहुंचाया जा सके।"
+    },
+    "whyWrong": {
+      "en": "• Option (a) describes inactivated/attenuated vaccines. • Option (d) describes the mechanism of mRNA vaccines, not the vector delivery method itself.",
+      "hi": "• विकल्प (a) निष्क्रिय/क्षीण टीकों का वर्णन करता है। • विकल्प (d) mRNA टीकों की क्रियाविधि का वर्णन करता है, न कि स्वयं वेक्टर वितरण विधि का।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Viral Vector (e.g., Adenovirus) vs mRNA (Lipid nanoparticle). • <b>🎯 Next Exam Twist:</b> Examples of viral vector vaccines like AstraZeneca/Covishield or Sputnik V.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> वायरल वेक्टर (जैसे एडेनोवायरस) बनाम mRNA (लिपिड नैनोपार्टिकल)। • <b>🎯 अगला संभावित सवाल:</b> एस्ट्राजेनेका/कोविशील्ड या स्पुतनिक V जैसे वायरल वेक्टर टीकों के उदाहरण।"
+    },
+    "didYouKnow": {
+      "en": "Adenoviruses are commonly used as vectors because they are well-studied and can be engineered to be replication-deficient.",
+      "hi": "एडेनोवायरस का उपयोग आमतौर पर वेक्टर के रूप में किया जाता है क्योंकि वे अच्छी तरह से अध्ययन किए गए हैं और उन्हें प्रतिकृति-अक्षम (replication-deficient) होने के लिए इंजीनियर किया जा सकता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p91_7_8",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The normal temperature of the human body is-",
+      "hi": "मानव शरीर का सामान्य तापमान होता है-"
+    },
+    "options": {
+      "en": [
+        "99.6 °F",
+        "97.4°F",
+        "98.6°F",
+        "95.6°F",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "99.6 °F",
+        "97.4°F",
+        "98.6°F",
+        "95.6°F",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> The average normal human body temperature is widely accepted as 98.6°F (37°C).",
+      "hi": "• <b>तथ्य:</b> औसत सामान्य मानव शरीर का तापमान व्यापक रूप से 98.6°F (37°C) माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Other values represent hypothermia or fever conditions, not the standard baseline.",
+      "hi": "• अन्य मान हाइपोथर्मिया या बुखार की स्थितियों का प्रतिनिधित्व करते हैं, न कि मानक आधार रेखा का।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 98.6°F (Fahrenheit) vs 37°C (Celsius). • <b>🎯 Next Exam Twist:</b> Conversion formula: C = (F - 32) × 5/9.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 98.6°F (फारेनहाइट) बनाम 37°C (सेल्सियस)। • <b>🎯 अगला संभावित सवाल:</b> रूपांतरण सूत्र: C = (F - 32) × 5/9।"
+    },
+    "didYouKnow": {
+      "en": "Body temperature fluctuates throughout the day based on activity, age, and circadian rhythm.",
+      "hi": "शरीर का तापमान गतिविधि, उम्र और सर्कैडियन लय के आधार पर पूरे दिन उतार-चढ़ाव करता रहता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_1_9",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "What is the normal temperature of the human body on the Celsius scale?",
+      "hi": "सेल्सियस स्केल पर मानव शरीर का सामान्य तापमान होगा-"
+    },
+    "options": {
+      "en": [
+        "31°C",
+        "98.4°C",
+        "36.9°C",
+        "31.5°C"
+      ],
+      "hi": [
+        "31°C",
+        "98.4°C",
+        "36.9°C",
+        "31.5°C"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The normal human body temperature is approximately 98.6°F or 36.9°C (often rounded to 37°C).<br>• <b>Conversion:</b> C = (F - 32) × 5/9. Substituting 98.6°F gives 37°C.",
+      "hi": "• <b>अवधारणा:</b> मानव शरीर का सामान्य तापमान लगभग 98.6°F या 36.9°C (अक्सर 37°C माना जाता है) होता है।<br>• <b>रूपांतरण:</b> C = (F - 32) × 5/9. 98.6°F रखने पर 37°C प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "• 31°C and 31.5°C are far below the normal physiological range for humans.<br>• 98.4°C is a common confusion trap as it is the Fahrenheit value (98.6°F) incorrectly labeled as Celsius.",
+      "hi": "• 31°C और 31.5°C मानव शरीर के लिए सामान्य शारीरिक सीमा से बहुत नीचे हैं।<br>• 98.4°C एक सामान्य भ्रम है क्योंकि यह फारेनहाइट मान (98.6°F) है जिसे गलत तरीके से सेल्सियस के रूप में लिखा गया है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> 37°C (Celsius) vs 98.6°F (Fahrenheit).<br>• <b>⚠️ Exam Trap:</b> Never confuse the numerical value of Fahrenheit (98.6) with Celsius (37).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> 37°C (सेल्सियस) बनाम 98.6°F (फारेनहाइट)।<br>• <b>⚠️ परीक्षा ट्रैप:</b> फारेनहाइट (98.6) के संख्यात्मक मान को सेल्सियस (37) के साथ कभी न मिलाएं।"
+    },
+    "didYouKnow": {
+      "en": "Fever is clinically defined as a body temperature above the normal range, typically exceeding 38°C (100.4°F).",
+      "hi": "ज्वर (बुखार) को चिकित्सकीय रूप से सामान्य सीमा से ऊपर के शरीर के तापमान के रूप में परिभाषित किया गया है, जो आमतौर पर 38°C (100.4°F) से अधिक होता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_2_10",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following can be used for biological control of mosquitoes?",
+      "hi": "निम्नलिखित में से किसका प्रयोग मच्छरों के जैविक नियंत्रण के लिए किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Oil",
+        "Ointment",
+        "DDT",
+        "Gambusia",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "तेल",
+        "मरहम",
+        "डी.डी.टी.",
+        "गैम्बूसिया",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Biological control involves using natural predators to manage pest populations.<br>• <b>Gambusia:</b> It is a larvivorous fish that feeds on mosquito larvae, effectively reducing their population in stagnant water.",
+      "hi": "• <b>अवधारणा:</b> जैविक नियंत्रण में कीट आबादी को प्रबंधित करने के लिए प्राकृतिक शिकारियों का उपयोग शामिल है।<br>• <b>गैम्बूसिया:</b> यह एक लार्वाभक्षी मछली है जो मच्छरों के लार्वा को खाती है, जिससे स्थिर पानी में उनकी आबादी प्रभावी रूप से कम हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "• Oil and Ointment are not biological control agents.<br>• DDT is a chemical insecticide, not a biological control method.",
+      "hi": "• तेल और मरहम जैविक नियंत्रण एजेंट नहीं हैं।<br>• डी.डी.टी. एक रासायनिक कीटनाशक है, जैविक नियंत्रण विधि नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Gambusia is specifically known as 'Mosquito fish'.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> गैम्बूसिया को विशेष रूप से 'मच्छर मछली' (Mosquito fish) के रूप में जाना जाता है।"
+    },
+    "didYouKnow": {
+      "en": "Biological control is an eco-friendly alternative to chemical pesticides, which often cause environmental pollution and resistance in pests.",
+      "hi": "जैविक नियंत्रण रासायनिक कीटनाशकों का एक पर्यावरण-अनुकूल विकल्प है, जो अक्सर पर्यावरण प्रदूषण और कीटों में प्रतिरोध का कारण बनते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_3_11",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "From which is Angora wool obtained?",
+      "hi": "अंगोरा ऊन किससे निकाला जाता है?"
+    },
+    "options": {
+      "en": [
+        "Rabbit",
+        "Fox",
+        "Goat",
+        "Sheep",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "खरगोश",
+        "लोमड़ी",
+        "बकरी",
+        "भेड़",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Angora wool is produced by the Angora rabbit.<br>• <b>Distinction:</b> Mohair fiber is produced by the Angora goat.",
+      "hi": "• <b>तथ्य:</b> अंगोरा ऊन अंगोरा खरगोश द्वारा उत्पादित की जाती है।<br>• <b>अंतर:</b> मोहेयर (Mohair) रेशा अंगोरा बकरी द्वारा उत्पादित होता है।"
+    },
+    "whyWrong": {
+      "en": "• Fox is not a source of wool.<br>• Goat (Angora) produces Mohair, not Angora wool.<br>• Sheep produces standard wool.",
+      "hi": "• लोमड़ी ऊन का स्रोत नहीं है।<br>• बकरी (अंगोरा) मोहेयर उत्पादित करती है, अंगोरा ऊन नहीं।<br>• भेड़ सामान्य ऊन उत्पादित करती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Angora Rabbit = Angora Wool; Angora Goat = Mohair.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> अंगोरा खरगोश = अंगोरा ऊन; अंगोरा बकरी = मोहेयर।"
+    },
+    "didYouKnow": {
+      "en": "Angora wool is known for its extreme softness, thin fibers, and high thermal insulation properties.",
+      "hi": "अंगोरा ऊन अपनी अत्यधिक कोमलता, पतले रेशों और उच्च तापीय इन्सुलेशन गुणों के लिए जानी जाती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_4_12",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "A nail is driven into the trunk of a tree at a distance of 1 meter from the soil surface. After two years, the nail will -",
+      "hi": "एक पेड़ के तने में मृदा सतह से 1 मी. दूरी पर एक कांटी ठोंकी जाती है। दो वर्ष बाद वह कांटी -"
+    },
+    "options": {
+      "en": [
+        "Remain at the same place",
+        "Move sideways",
+        "Move upwards",
+        "None of the above"
+      ],
+      "hi": [
+        "उसी जगह पर रहेगी",
+        "अगल बगल जाएगी",
+        "ऊपर जाएगी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Plant growth in height occurs due to apical meristems located at the tips of roots and shoots.<br>• <b>Mechanism:</b> The trunk increases in girth (secondary growth), but the vertical position of tissues already formed remains fixed relative to the ground.",
+      "hi": "• <b>अवधारणा:</b> पौधों की लंबाई में वृद्धि जड़ों और टहनियों के सिरों पर स्थित शीर्षस्थ विभज्योतक (apical meristems) के कारण होती है।<br>• <b>तंत्र:</b> तने की मोटाई (द्वितीयक वृद्धि) बढ़ती है, लेकिन पहले से बने ऊतकों की ऊर्ध्वाधर स्थिति जमीन के सापेक्ष स्थिर रहती है।"
+    },
+    "whyWrong": {
+      "en": "• The nail does not move upwards because the trunk does not 'stretch' vertically from the base; growth is localized at the tips.",
+      "hi": "• कांटी ऊपर नहीं जाती क्योंकि तना आधार से लंबवत रूप से 'खिंचता' नहीं है; वृद्धि सिरों पर स्थानीयकृत होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Primary growth (apical) vs Secondary growth (lateral/girth).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्राथमिक वृद्धि (शीर्षस्थ) बनाम द्वितीयक वृद्धि (पार्श्व/मोटाई)।"
+    },
+    "didYouKnow": {
+      "en": "Apical meristems are responsible for primary growth, while lateral meristems (like vascular cambium) are responsible for secondary growth (thickening of the stem).",
+      "hi": "शीर्षस्थ विभज्योतक प्राथमिक वृद्धि के लिए जिम्मेदार होते हैं, जबकि पार्श्व विभज्योतक (जैसे संवहनी कैम्बियम) द्वितीयक वृद्धि (तने का मोटा होना) के लिए जिम्मेदार होते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_5_13",
+    "subject": "Science",
+    "topic": "Nobel Prize & Science",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who was awarded the Nobel Prize for the development of treatment for Parkinson's disease?",
+      "hi": "पार्किंसन बीमारी के उपचार के विकास के लिए किसको नोबेल पुरस्कार दिया गया?"
+    },
+    "options": {
+      "en": [
+        "Arvid Carlsson",
+        "John F. Enders",
+        "Robert B. Laughlin",
+        "Walter Kohn",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आर्वीड कार्लसन",
+        "जॉन एफ. एंडर्स",
+        "रॉबर्ट बी. लफलीन",
+        "वाल्टर कोहन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> Arvid Carlsson received the 2000 Nobel Prize in Physiology or Medicine for his discoveries concerning signal transduction in the nervous system, specifically dopamine's role in Parkinson's.",
+      "hi": "• <b>तथ्य:</b> आर्वीड कार्लसन को तंत्रिका तंत्र में सिग्नल ट्रांसडक्शन, विशेष रूप से पार्किंसन में डोपामाइन की भूमिका के बारे में उनकी खोजों के लिए 2000 का फिजियोलॉजी या मेडिसिन का नोबेल पुरस्कार मिला।"
+    },
+    "whyWrong": {
+      "en": "• John F. Enders (1954 Nobel) worked on polio virus cultivation.<br>• Robert B. Laughlin (1998 Nobel) worked on Physics (Fractional Quantum Hall Effect).<br>• Walter Kohn (1998 Nobel) worked on Chemistry (Density Functional Theory).",
+      "hi": "• जॉन एफ. एंडर्स (1954 नोबेल) ने पोलियो वायरस संवर्धन पर काम किया।<br>• रॉबर्ट बी. लफलीन (1998 नोबेल) ने भौतिकी (फ्रैक्शनल क्वांटम हॉल इफेक्ट) पर काम किया।<br>• वाल्टर कोहन (1998 नोबेल) ने रसायन विज्ञान (डेंसिटी फंक्शनल थ्योरी) पर काम किया।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> Parkinson's is caused by the loss of dopamine-producing neurons in the basal ganglia.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> पार्किंसन रोग बेसल गैन्ग्लिया में डोपामाइन-उत्पादक न्यूरॉन्स के नुकसान के कारण होता है।"
+    },
+    "didYouKnow": {
+      "en": "L-dopa (Levodopa) is the gold standard medication for Parkinson's, which replenishes dopamine levels in the brain.",
+      "hi": "एल-डोपा (लेवोडोपा) पार्किंसन के लिए स्वर्ण मानक दवा है, जो मस्तिष्क में डोपामाइन के स्तर को फिर से भर देती है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_6_14",
+    "subject": "Current Affairs",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The 'AVAHAN' program established by the Bill and Melinda Gates Foundation in India is working for the prevention of which of the following?",
+      "hi": "‘बिल तथा मेलिंडा गेट्‌स फाउंडेशन’ द्वारा स्थापित भारत के लिए कार्यक्रम 'AVAHAN' किसके प्रतिरोध के लिए कार्यरत है?"
+    },
+    "options": {
+      "en": [
+        "Dengue",
+        "Polio",
+        "HIV/AIDS",
+        "Filariasis"
+      ],
+      "hi": [
+        "डेंगू",
+        "पोलियो",
+        "एच.आई.वी./एड्स",
+        "फाइलेरिया"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Fact:</b> AVAHAN was a major HIV/AIDS prevention initiative launched in India in 2003 by the Bill & Melinda Gates Foundation.",
+      "hi": "• <b>तथ्य:</b> AVAHAN भारत में 2003 में बिल एंड मेलिंडा गेट्स फाउंडेशन द्वारा शुरू की गई एक प्रमुख एच.आई.वी./एड्स रोकथाम पहल थी।"
+    },
+    "whyWrong": {
+      "en": "• Polio prevention in India is primarily associated with the Pulse Polio Campaign.<br>• Dengue and Filariasis are vector-borne diseases managed by National Health Missions, not the AVAHAN program.",
+      "hi": "• भारत में पोलियो की रोकथाम मुख्य रूप से पल्स पोलियो अभियान से जुड़ी है।<br>• डेंगू और फाइलेरिया वेक्टर-जनित रोग हैं जिनका प्रबंधन राष्ट्रीय स्वास्थ्य मिशन द्वारा किया जाता है, न कि AVAHAN कार्यक्रम द्वारा।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>🎯 Next Exam Twist:</b> AVAHAN focused on high-risk groups to curb the spread of HIV in India.",
+      "hi": "• <b>🎯 अगला संभावित सवाल:</b> AVAHAN ने भारत में एच.आई.वी. के प्रसार को रोकने के लिए उच्च जोखिम वाले समूहों पर ध्यान केंद्रित किया।"
+    },
+    "didYouKnow": {
+      "en": "The Bill & Melinda Gates Foundation has been a significant partner in India's public health initiatives, including immunization and sanitation.",
+      "hi": "बिल एंड मेलिंडा गेट्स फाउंडेशन भारत की सार्वजनिक स्वास्थ्य पहलों, जिसमें टीकाकरण और स्वच्छता शामिल है, में एक महत्वपूर्ण भागीदार रहा है।"
+    }
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_7_15",
+    "subject": "Science",
+    "topic": "Chemistry",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The laughing gas used by doctors as anesthesia is -",
+      "hi": "डॉक्टरों द्वारा एनस्थीसिया (Anesthesia) के रूप में प्रयोग होने वाली हास्य गैस है-"
+    },
+    "options": {
+      "en": [
+        "Nitrogen",
+        "Nitrogen Oxide",
+        "Nitrous Oxide",
+        "Nitrogen Dioxide"
+      ],
+      "hi": [
+        "नाइट्रोजन",
+        "नाइट्रोजन ऑक्साइड",
+        "नाइट्रस ऑक्साइड",
+        "नाइट्रोजन डाइऑक्साइड"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Nitrous Oxide (N₂O) is a colorless, odorless gas used as a mild anesthetic and analgesic in medicine and dentistry.",
+      "hi": "• <b>अवधारणा:</b> नाइट्रस ऑक्साइड (N₂O) एक रंगहीन, गंधहीन गैस है जिसका उपयोग चिकित्सा और दंत चिकित्सा में हल्के एनेस्थेटिक और एनाल्जेसिक के रूप में किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• Nitrogen (N₂) is an inert gas making up 78% of air.<br>• Nitrogen Dioxide (NO₂) is a toxic, reddish-brown gas.<br>• Nitrogen Oxide (NO) is a free radical gas involved in atmospheric pollution.",
+      "hi": "• नाइट्रोजन (N₂) एक अक्रिय गैस है जो हवा का 78% हिस्सा बनाती है।<br>• नाइट्रोजन डाइऑक्साइड (NO₂) एक जहरीली, लाल-भूरे रंग की गैस है।<br>• नाइट्रोजन ऑक्साइड (NO) एक मुक्त मूलक गैस है जो वायुमंडलीय प्रदूषण में शामिल है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Nitrous Oxide (N₂O) vs Nitrogen Dioxide (NO₂).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> नाइट्रस ऑक्साइड (N₂O) बनाम नाइट्रोजन डाइऑक्साइड (NO₂)।"
+    },
+    "didYouKnow": {
+      "en": "Nitrous oxide is also known as 'laughing gas' because of its euphoric effects when inhaled.",
+      "hi": "नाइट्रस ऑक्साइड को 'हास्य गैस' (laughing gas) के रूप में भी जाना जाता है क्योंकि इसे सूंघने पर उत्साहजनक प्रभाव पड़ता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p92_8_16",
+    "subject": "Science",
+    "topic": "Cell Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "When an antigen enters the body through a vaccine, antibodies are produced to fight the infection by -",
+      "hi": "जब टीके के द्वारा शरीर में एंटीजन प्रवेश करता है तब संक्रमण से लड़ने के लिए एंटीबाॅडी की उत्पत्ति होती है।"
+    },
+    "options": {
+      "en": [
+        "By both B and T cells",
+        "By B cells only",
+        "By T cells only",
+        "None of the above"
+      ],
+      "hi": [
+        "बी एवं टी दोनों कोशिकाओं द्वारा",
+        "केवल बी कोशिकाओं द्वारा",
+        "केवल टी कोशिकाओं द्वारा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> B-lymphocytes (B cells) are responsible for producing antibodies (humoral immunity).<br>• <b>Mechanism:</b> When B cells encounter an antigen, they divide and differentiate into plasma cells that secrete antibodies.",
+      "hi": "• <b>अवधारणा:</b> बी-लिम्फोसाइट्स (बी कोशिकाएं) एंटीबॉडी (ह्यूमरल इम्युनिटी) के उत्पादन के लिए जिम्मेदार होती हैं।<br>• <b>तंत्र:</b> जब बी कोशिकाएं एंटीजन के संपर्क में आती हैं, तो वे विभाजित होकर प्लाज्मा कोशिकाओं में विभेदित हो जाती हैं जो एंटीबॉडी का स्राव करती हैं।"
+    },
+    "whyWrong": {
+      "en": "• T cells are primarily involved in cell-mediated immunity (killing infected cells directly) rather than secreting antibodies.",
+      "hi": "• टी कोशिकाएं मुख्य रूप से कोशिका-मध्यस्थ प्रतिरक्षा (संक्रमित कोशिकाओं को सीधे मारना) में शामिल होती हैं, न कि एंटीबॉडी स्रावित करने में।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> B cells = Antibody production; T cells = Cell-mediated immunity.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> बी कोशिकाएं = एंटीबॉडी उत्पादन; टी कोशिकाएं = कोशिका-मध्यस्थ प्रतिरक्षा।"
+    },
+    "didYouKnow": {
+      "en": "Vaccines work by mimicking an infection, training the immune system to recognize and fight pathogens without causing the disease.",
+      "hi": "टीके संक्रमण की नकल करके काम करते हैं, जो प्रतिरक्षा प्रणाली को बीमारी पैदा किए बिना रोगजनकों को पहचानने और उनसे लड़ने के लिए प्रशिक्षित करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_1_17",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "When we eat goat or sheep meat, we are-",
+      "hi": "जब हम बकरी या भेड़ का मांस खाते हैं तब हम-"
+    },
+    "options": {
+      "en": [
+        "Primary consumers",
+        "Secondary consumers",
+        "Tertiary consumers",
+        "None of the above"
+      ],
+      "hi": [
+        "प्राथमिक उपभोक्ता हैं",
+        "द्वितीयक उपभोक्ता हैं",
+        "तृतीयक उपभोक्ता हैं",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Trophic levels define the position of an organism in a food chain. Primary consumers (herbivores) eat plants. Secondary consumers (carnivores) eat primary consumers. Since goat/sheep are primary consumers, eating them makes us secondary consumers.",
+      "hi": "• <b>अवधारणा:</b> पोषी स्तर खाद्य श्रृंखला में जीव की स्थिति को परिभाषित करते हैं। प्राथमिक उपभोक्ता (शाकाहारी) पौधे खाते हैं। द्वितीयक उपभोक्ता (मांसाहारी) प्राथमिक उपभोक्ताओं को खाते हैं। चूंकि बकरी/भेड़ प्राथमिक उपभोक्ता हैं, इसलिए उन्हें खाने से हम द्वितीयक उपभोक्ता बन जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a) Primary consumers eat producers (plants). (c) Tertiary consumers eat secondary consumers (e.g., eagles eating snakes).",
+      "hi": "• (a) प्राथमिक उपभोक्ता उत्पादकों (पौधों) को खाते हैं। (c) तृतीयक उपभोक्ता द्वितीयक उपभोक्ताओं को खाते हैं (जैसे सांप को खाने वाले बाज)।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Herbivore = Primary Consumer (1st Trophic Level) vs Carnivore = Secondary/Tertiary Consumer. <b>🎯 Next Exam Twist:</b> Humans are omnivores; their trophic level changes based on whether they eat plants (primary) or meat (secondary).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> शाकाहारी = प्राथमिक उपभोक्ता (प्रथम पोषी स्तर) बनाम मांसाहारी = द्वितीयक/तृतीयक उपभोक्ता। <b>🎯 अगला संभावित सवाल:</b> मनुष्य सर्वाहारी हैं; उनका पोषी स्तर इस आधार पर बदलता है कि वे पौधे (प्राथमिक) खाते हैं या मांस (द्वितीयक)।"
+    },
+    "didYouKnow": {
+      "en": "• Energy transfer between trophic levels follows the 10% Law (Lindeman, 1942), meaning only 10% of energy is passed to the next level.",
+      "hi": "• पोषी स्तरों के बीच ऊर्जा का स्थानांतरण 10% नियम (लिंडेमैन, 1942) का पालन करता है, जिसका अर्थ है कि ऊर्जा का केवल 10% ही अगले स्तर तक पहुँचता है।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_2_18",
+    "subject": "Science",
+    "topic": "Biomolecules (Vitamins)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "At what age can polio drops be given?",
+      "hi": "पोलियो की बूंद किस उम्र में दे सकते हैं?"
+    },
+    "options": {
+      "en": [
+        "1 year",
+        "10 years",
+        "50 years",
+        "70 years"
+      ],
+      "hi": [
+        "1 साल",
+        "10 साल",
+        "50 साल",
+        "70 साल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Oral Polio Vaccine (OPV) is administered to infants to prevent poliomyelitis. The primary immunization schedule for polio starts at birth (zero dose) and continues through infancy (6, 10, 14 weeks).",
+      "hi": "• <b>अवधारणा:</b> ओरल पोलियो वैक्सीन (OPV) शिशुओं को पोलियोमाइलाइटिस से बचाने के लिए दी जाती है। पोलियो के लिए प्राथमिक टीकाकरण अनुसूची जन्म (शून्य खुराक) से शुरू होती है और शैशवावस्था (6, 10, 14 सप्ताह) तक जारी रहती है।"
+    },
+    "whyWrong": {
+      "en": "• (b), (c), (d) Polio vaccination is a childhood immunization program; it is not standard for adults unless traveling to endemic regions.",
+      "hi": "• (b), (c), (d) पोलियो टीकाकरण एक बचपन का टीकाकरण कार्यक्रम है; यह वयस्कों के लिए मानक नहीं है जब तक कि वे स्थानिक क्षेत्रों की यात्रा न कर रहे हों।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚠️ Exam Trap:</b> Distinguish between OPV (drops) and IPV (Inactivated Polio Vaccine - injection). <b>🎯 Next Exam Twist:</b> India was declared polio-free by WHO in 2014.",
+      "hi": "• <b>⚠️ परीक्षा ट्रैप:</b> OPV (बूंदें) और IPV (इनएक्टिवेटेड पोलियो वैक्सीन - इंजेक्शन) के बीच अंतर करें। <b>🎯 अगला संभावित सवाल:</b> भारत को 2014 में WHO द्वारा पोलियो मुक्त घोषित किया गया था।"
+    },
+    "didYouKnow": {
+      "en": "• Jonas Salk developed the first successful polio vaccine (IPV) in 1955, while Albert Sabin developed the oral vaccine (OPV) in 1961.",
+      "hi": "• जोनास साल्क ने 1955 में पहला सफल पोलियो वैक्सीन (IPV) विकसित किया, जबकि अल्बर्ट साबिन ने 1961 में मौखिक वैक्सीन (OPV) विकसित की।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_3_19",
+    "subject": "Science",
+    "topic": "Acids, Bases & Everyday Chemistry",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Substances added to fat and oil-containing food are called ____.",
+      "hi": "वसा और तेल युक्त भोजन में मिलाए जाने वाले पदार्थ को ____ कहा जाता है।"
+    },
+    "options": {
+      "en": [
+        "Oxidant",
+        "Rancid",
+        "Antioxidant",
+        "None of the above"
+      ],
+      "hi": [
+        "ऑक्सिडेंट",
+        "बासी",
+        "एंटीऑक्सिडेंट",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Rancidity is the oxidation of fats/oils, causing bad smell/taste. Antioxidants are chemical substances that prevent or slow down the oxidation process, thus preserving food quality.",
+      "hi": "• <b>अवधारणा:</b> विकृतगंधिता (Rancidity) वसा/तेल का ऑक्सीकरण है, जिससे खराब गंध/स्वाद आता है। एंटीऑक्सिडेंट वे रासायनिक पदार्थ हैं जो ऑक्सीकरण प्रक्रिया को रोकते या धीमा करते हैं, जिससे भोजन की गुणवत्ता बनी रहती है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Oxidants promote oxidation, which causes rancidity. (b) 'Rancid' is the state of the food, not the substance added.",
+      "hi": "• (a) ऑक्सीडेंट ऑक्सीकरण को बढ़ावा देते हैं, जिससे विकृतगंधिता होती है। (b) 'बासी' भोजन की स्थिति है, न कि मिलाया जाने वाला पदार्थ।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Antioxidant (prevents oxidation) vs Oxidant (promotes oxidation). <b>🎯 Next Exam Twist:</b> Nitrogen gas is often flushed into chip packets to act as an inert atmosphere and prevent rancidity.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> एंटीऑक्सिडेंट (ऑक्सीकरण रोकता है) बनाम ऑक्सीडेंट (ऑक्सीकरण को बढ़ावा देता है)। <b>🎯 अगला संभावित सवाल:</b> चिप्स के पैकेट में अक्सर नाइट्रोजन गैस भरी जाती है ताकि वह अक्रिय वातावरण के रूप में कार्य करे और विकृतगंधिता को रोके।"
+    },
+    "didYouKnow": {
+      "en": "• Common natural antioxidants include Vitamin C (ascorbic acid) and Vitamin E (tocopherol).",
+      "hi": "• सामान्य प्राकृतिक एंटीऑक्सिडेंट में विटामिन सी (एस्कॉर्बिक एसिड) और विटामिन ई (टोकोफेरोल) शामिल हैं।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_4_20",
+    "subject": "Science",
+    "topic": "Acids, Bases & Salts",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Tomato is a natural source of which acid?",
+      "hi": "टमाटर किस अम्ल का प्राकृतिक स्रोत है?"
+    },
+    "options": {
+      "en": [
+        "Acetic acid",
+        "Tartaric acid",
+        "Oxalic acid",
+        "None of the above"
+      ],
+      "hi": [
+        "एसीटिक अम्ल",
+        "टार्टरिक अम्ल",
+        "ऑक्सैलिक अम्ल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Organic acids are naturally occurring in plants/animals. Tomato contains oxalic acid. Its chemical formula is (COOH)₂.",
+      "hi": "• <b>अवधारणा:</b> कार्बनिक अम्ल पौधों/जंतुओं में प्राकृतिक रूप से पाए जाते हैं। टमाटर में ऑक्सैलिक अम्ल होता है। इसका रासायनिक सूत्र (COOH)₂ है।"
+    },
+    "whyWrong": {
+      "en": "• (a) Acetic acid is found in vinegar. (b) Tartaric acid is found in tamarind and grapes.",
+      "hi": "• (a) एसीटिक अम्ल सिरके में पाया जाता है। (b) टार्टरिक अम्ल इमली और अंगूर में पाया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Citric acid (Citrus fruits) vs Oxalic acid (Tomato/Spinach) vs Tartaric acid (Tamarind). <b>🎯 Next Exam Twist:</b> Oxalic acid is also used to remove rust stains from clothes.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> साइट्रिक एसिड (खट्टे फल) बनाम ऑक्सैलिक एसिड (टमाटर/पालक) बनाम टार्टरिक एसिड (इमली)। <b>🎯 अगला संभावित सवाल:</b> ऑक्सैलिक एसिड का उपयोग कपड़ों से जंग के दाग हटाने के लिए भी किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• Oxalic acid is also found in spinach in significant amounts.",
+      "hi": "• ऑक्सैलिक एसिड पालक में भी काफी मात्रा में पाया जाता है।"
+    },
+    "subSubject": "Chemistry"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_5_21",
+    "subject": "Science",
+    "topic": "Biological Classification",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following are included in the Protista group?",
+      "hi": "प्रोटिस्टा समूह में निम्नलिखित में से कौन शामिल हैं?"
+    },
+    "options": {
+      "en": [
+        "Unicellular eukaryotic organisms",
+        "Heterotrophic eukaryotic organisms",
+        "All green plants",
+        "None of the above"
+      ],
+      "hi": [
+        "एककोशिकीय यूकैरियोटिक जीव",
+        "हेटेरोट्रॉफिक यूकैरियोटिक जीव",
+        "सभी हरे पौधे",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Whittaker's Five Kingdom Classification places all unicellular eukaryotes in Kingdom Protista. Protists are a diverse group including algae, protozoa, and slime molds.",
+      "hi": "• <b>अवधारणा:</b> व्हिटेकर के पांच जगत वर्गीकरण में सभी एककोशिकीय यूकेरियोट्स को प्रोटिस्टा जगत में रखा गया है। प्रोटिस्ट एक विविध समूह है जिसमें शैवाल, प्रोटोजोआ और स्लाइम मोल्ड शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "• (b) While some protists are heterotrophic, the definition is broader (unicellular eukaryotes). (c) Green plants belong to Kingdom Plantae.",
+      "hi": "• (b) हालांकि कुछ प्रोटिस्ट हेटेरोट्रॉफिक होते हैं, लेकिन परिभाषा व्यापक है (एककोशिकीय यूकेरियोट्स)। (c) हरे पौधे पादप जगत (Plantae) के अंतर्गत आते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Protista (Unicellular Eukaryotes) vs Monera (Unicellular Prokaryotes). <b>🎯 Next Exam Twist:</b> Euglena is a classic example of a protist that shows both plant-like (photosynthetic) and animal-like (heterotrophic) characteristics.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रोटिस्टा (एककोशिकीय यूकेरियोट्स) बनाम मोनेरा (एककोशिकीय प्रोकैरियोट्स)। <b>🎯 अगला संभावित सवाल:</b> यूग्लीना एक प्रोटिस्ट का उत्कृष्ट उदाहरण है जो पौधे-जैसे (प्रकाश संश्लेषक) और जंतु-जैसे (हेटेरोट्रॉफिक) दोनों लक्षण दिखाता है।"
+    },
+    "didYouKnow": {
+      "en": "• The Kingdom Protista was first proposed by Ernst Haeckel in 1866.",
+      "hi": "• प्रोटिस्टा जगत का प्रस्ताव सबसे पहले अर्न्स्ट हेकेल ने 1866 में दिया था।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_6_22",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Insectivorous plants grow in soil deficient in what?",
+      "hi": "कीटभक्षी पौधे मिट्टी में किसकी कमी से उगते हैं?"
+    },
+    "options": {
+      "en": [
+        "Water",
+        "Magnesium",
+        "Nitrogen",
+        "Calcium",
+        "None of the above/More than one"
+      ],
+      "hi": [
+        "पानी",
+        "मैग्‍नीशियम",
+        "नाइट्रोजन",
+        "कैल्शियम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Insectivorous plants (e.g., Pitcher plant, Venus flytrap) are autotrophic but live in nitrogen-poor soil. They trap insects to supplement their nitrogen intake.",
+      "hi": "• <b>अवधारणा:</b> कीटभक्षी पौधे (जैसे पिचर प्लांट, वीनस फ्लाईट्रैप) स्वपोषी होते हैं लेकिन नाइट्रोजन की कमी वाली मिट्टी में रहते हैं। वे अपने नाइट्रोजन सेवन को पूरा करने के लिए कीड़ों को पकड़ते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a), (b), (d) These are essential nutrients, but nitrogen is the specific limiting factor that drives the insectivorous adaptation.",
+      "hi": "• (a), (b), (d) ये आवश्यक पोषक तत्व हैं, लेकिन नाइट्रोजन वह विशिष्ट सीमित कारक है जो कीटभक्षी अनुकूलन को प्रेरित करता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Insectivorous plants are NOT heterotrophs; they perform photosynthesis but need insects for nitrogen. <b>🎯 Next Exam Twist:</b> Pitcher plant (Nepenthes) is a famous example found in India (Meghalaya).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> कीटभक्षी पौधे हेटेरोट्रॉफ़ नहीं होते; वे प्रकाश संश्लेषण करते हैं लेकिन नाइट्रोजन के लिए कीड़ों की आवश्यकता होती है। <b>🎯 अगला संभावित सवाल:</b> पिचर प्लांट (नेपेंथेस) भारत (मेघालय) में पाया जाने वाला एक प्रसिद्ध उदाहरण है।"
+    },
+    "didYouKnow": {
+      "en": "• The Venus flytrap (Dionaea muscipula) has sensitive hairs that trigger the trap mechanism within milliseconds.",
+      "hi": "• वीनस फ्लाईट्रैप (डायोनिया मस्क्युपुला) में संवेदनशील बाल होते हैं जो मिलीसेकंड के भीतर जाल तंत्र को सक्रिय कर देते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_7_23",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The radiation used in the treatment of muscle pain is-",
+      "hi": "मांसपेशियों में दर्द के उपचार में उपयोग किया जाने वाला विकिरण है-"
+    },
+    "options": {
+      "en": [
+        "Infrared",
+        "Microwave",
+        "UV",
+        "X-ray",
+        "None of the above/More than one"
+      ],
+      "hi": [
+        "इन्फ्रारेड",
+        "माइक्रोवेव",
+        "यू.वी.",
+        "एक्स-रे",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Infrared (IR) radiation has a longer wavelength than visible light and produces heat. IR lamps are used in physiotherapy to increase blood flow and relax muscles.",
+      "hi": "• <b>अवधारणा:</b> इन्फ्रारेड (IR) विकिरण की तरंग दैर्ध्य दृश्य प्रकाश से अधिक होती है और यह गर्मी पैदा करती है। IR लैंप का उपयोग फिजियोथेरेपी में रक्त प्रवाह बढ़ाने और मांसपेशियों को आराम देने के लिए किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• (b) Microwaves are used for communication/cooking. (c) UV rays cause skin damage/tanning. (d) X-rays are used for imaging bones.",
+      "hi": "• (b) माइक्रोवेव का उपयोग संचार/खाना पकाने के लिए किया जाता है। (c) यूवी किरणें त्वचा को नुकसान/टैनिंग का कारण बनती हैं। (d) एक्स-रे का उपयोग हड्डियों की इमेजिंग के लिए किया जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> IR (Heat/Pain relief) vs UV (Sterilization/Vitamin D synthesis). <b>🎯 Next Exam Twist:</b> Infrared radiation is also known as 'heat radiation'.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> IR (गर्मी/दर्द से राहत) बनाम UV (नसबंदी/विटामिन डी संश्लेषण)। <b>🎯 अगला संभावित सवाल:</b> इन्फ्रारेड विकिरण को 'ऊष्मीय विकिरण' (heat radiation) भी कहा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• William Herschel discovered infrared radiation in 1800 by using a prism and a thermometer.",
+      "hi": "• विलियम हर्शेल ने 1800 में प्रिज्म और थर्मामीटर का उपयोग करके इन्फ्रारेड विकिरण की खोज की थी।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_8_24",
+    "subject": "Science",
+    "topic": "Chemistry (Sound)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following radiations is used to get relief from body pain?",
+      "hi": "निम्नलिखित में से कौन-सी विकिरणें शरीर के दर्द से राहत पाने के लिए उपयोग की जाती है?"
+    },
+    "options": {
+      "en": [
+        "Infrared radiation",
+        "UV radiation",
+        "Visible radiation",
+        "None of the above"
+      ],
+      "hi": [
+        "इंफ्रारेड विकिरण",
+        "यूवी विकिरण",
+        "दृश्य विकिरण",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Infrared radiation provides deep-tissue heating, which helps in alleviating muscle pain and stiffness.",
+      "hi": "• <b>अवधारणा:</b> इन्फ्रारेड विकिरण गहरे ऊतकों को गर्मी प्रदान करती है, जो मांसपेशियों के दर्द और जकड़न को कम करने में मदद करती है।"
+    },
+    "whyWrong": {
+      "en": "• (b) UV radiation is harmful to tissues. (c) Visible light does not have the thermal penetration required for deep muscle relief.",
+      "hi": "• (b) यूवी विकिरण ऊतकों के लिए हानिकारक है। (c) दृश्य प्रकाश में गहरे मांसपेशियों के दर्द से राहत के लिए आवश्यक थर्मल पैठ नहीं होती है।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Infrared is the standard medical choice for thermal therapy. <b>🎯 Next Exam Twist:</b> Infrared is used in night-vision goggles and remote controls.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> इन्फ्रारेड थर्मल थेरेपी के लिए मानक चिकित्सा विकल्प है। <b>🎯 अगला संभावित सवाल:</b> इन्फ्रारेड का उपयोग नाइट-विज़न गॉगल्स और रिमोट कंट्रोल में किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• Infrared radiation is part of the electromagnetic spectrum between visible light and microwaves.",
+      "hi": "• इन्फ्रारेड विकिरण दृश्य प्रकाश और माइक्रोवेव के बीच विद्युत चुम्बकीय स्पेक्ट्रम का हिस्सा है।"
+    },
+    "subSubject": "Physics"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_9_25",
+    "subject": "Science",
+    "topic": "Botany",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What are plants that love saline environments called?",
+      "hi": "लवणतायुक्त वातावरण-प्रेमी पौधों को क्या कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Xerophytes",
+        "Mesophytes",
+        "Glycophytes",
+        "Halophytes",
+        "None of the above/More than one"
+      ],
+      "hi": [
+        "मरुदोद्‌भिद्",
+        "समोद्‌भिद्",
+        "ग्लाइकोफाइट",
+        "लवणमृदोद्‌भिद",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Halophytes are plants adapted to grow in high-salinity environments (e.g., mangroves).",
+      "hi": "• <b>अवधारणा:</b> हेलोफाइट्स (लवणमृदोद्‌भिद) वे पौधे हैं जो उच्च-लवणता वाले वातावरण (जैसे मैंग्रोव) में उगने के लिए अनुकूलित होते हैं।"
+    },
+    "whyWrong": {
+      "en": "• (a) Xerophytes grow in dry/desert conditions. (b) Mesophytes grow in moderate water conditions. (c) Glycophytes are plants that cannot tolerate high salinity.",
+      "hi": "• (a) मरुदोद्‌भिद् शुष्क/रेगिस्तानी परिस्थितियों में उगते हैं। (b) समोद्‌भिद् मध्यम जल स्थितियों में उगते हैं। (c) ग्लाइकोफाइट्स वे पौधे हैं जो उच्च लवणता को सहन नहीं कर सकते।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Halophytes (Salt-loving) vs Xerophytes (Drought-loving). <b>🎯 Next Exam Twist:</b> Mangroves are the most common example of halophytes in India (Sundarbans).",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> हेलोफाइट्स (लवण-प्रेमी) बनाम ज़ेरोफाइट्स (सूखा-प्रेमी)। <b>🎯 अगला संभावित सवाल:</b> मैंग्रोव भारत (सुंदरबन) में हेलोफाइट्स का सबसे आम उदाहरण हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Some halophytes excrete salt through special glands on their leaves.",
+      "hi": "• कुछ हेलोफाइट्स अपनी पत्तियों पर विशेष ग्रंथियों के माध्यम से नमक उत्सर्जित करते हैं।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_10_26",
+    "subject": "Science",
+    "topic": "Branches of Biology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who discovered bacteria?",
+      "hi": "जीवाणु की खोज किसने की?"
+    },
+    "options": {
+      "en": [
+        "Fleming",
+        "Lemble",
+        "Temin",
+        "Leeuwenhoek"
+      ],
+      "hi": [
+        "फ्‍लेमिंग",
+        "लेम्बल",
+        "टेमिन",
+        "ल्यूवेनहुक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Antonie van Leeuwenhoek is known as the 'Father of Microbiology'. In 1676, he used his self-designed single-lens microscope to observe bacteria (which he called 'animalcules').",
+      "hi": "• <b>अवधारणा:</b> एंटोनी वैन ल्यूवेनहुक को 'सूक्ष्म जीव विज्ञान का जनक' कहा जाता है। 1676 में, उन्होंने जीवाणुओं (जिन्हें उन्होंने 'एनिमलक्यूल्स' कहा) का निरीक्षण करने के लिए अपने स्वयं के डिज़ाइन किए गए एकल-लेंस माइक्रोस्कोप का उपयोग किया।"
+    },
+    "whyWrong": {
+      "en": "• (a) Alexander Fleming discovered Penicillin. (b) & (c) Not associated with the discovery of bacteria.",
+      "hi": "• (a) अलेक्जेंडर फ्लेमिंग ने पेनिसिलिन की खोज की। (b) और (c) जीवाणु की खोज से संबंधित नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Leeuwenhoek (Bacteria/Microbiology) vs Pasteur (Germ Theory/Pasteurization). <b>🎯 Next Exam Twist:</b> Robert Koch is known for identifying the bacteria causing TB and Cholera.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> ल्यूवेनहुक (जीवाणु/सूक्ष्म जीव विज्ञान) बनाम पाश्चर (जर्म थ्योरी/पाश्चुरीकरण)। <b>🎯 अगला संभावित सवाल:</b> रॉबर्ट कोच टीबी और हैजा पैदा करने वाले जीवाणुओं की पहचान करने के लिए जाने जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "• Leeuwenhoek was a Dutch tradesman who made his own high-quality lenses.",
+      "hi": "• ल्यूवेनहुक एक डच व्यापारी थे जिन्होंने अपने स्वयं के उच्च गुणवत्ता वाले लेंस बनाए थे।"
+    },
+    "subSubject": "Biology"
+  },
+  {
+    "id": "bpsc_ghatnachakra_science_p06_98_p93_11_27",
+    "subject": "Science",
+    "topic": "Botany (Plant Hormones)",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who discovered photoperiodism in plants?",
+      "hi": "पौधों में प्रदीप्‍तिकालिता की खोज करने वाले हैं -"
+    },
+    "options": {
+      "en": [
+        "Garner and Allard",
+        "Steward and Salisbury",
+        "Thimann and Skoog",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गार्नर और एलार्ड",
+        "स्टीवर्ड और सैलिसबरी",
+        "थीमैन और स्कूग",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Photoperiodism is the physiological reaction of organisms to the length of night or a dark period. Garner and Allard (1920) first described this phenomenon in tobacco plants.",
+      "hi": "• <b>अवधारणा:</b> प्रदीप्‍तिकालिता (Photoperiodism) जीवों की रात या अंधेरे की अवधि की लंबाई के प्रति शारीरिक प्रतिक्रिया है। गार्नर और एलार्ड (1920) ने सबसे पहले तंबाकू के पौधों में इस घटना का वर्णन किया था।"
+    },
+    "whyWrong": {
+      "en": "• (b) & (c) These scientists are associated with other plant growth regulators (e.g., Auxins, Cytokinins).",
+      "hi": "• (b) और (c) ये वैज्ञानिक अन्य पादप वृद्धि नियामकों (जैसे ऑक्सिन, साइटोकिनिन) से जुड़े हैं।"
+    },
+    "keyTakeaway": {
+      "en": "• <b>⚡ Confusion Killer:</b> Photoperiodism (Garner & Allard) vs Phototropism (Darwin). <b>🎯 Next Exam Twist:</b> Plants are classified as Short-Day, Long-Day, or Day-Neutral based on their photoperiodic response.",
+      "hi": "• <b>⚡ कन्फ़्यूज़न किलर:</b> प्रदीप्‍तिकालिता (गार्नर और एलार्ड) बनाम प्रकाशानुवर्तन (डार्विन)। <b>🎯 अगला संभावित सवाल:</b> पौधों को उनकी प्रदीप्‍तिकालिता प्रतिक्रिया के आधार पर शॉर्ट-डे, लॉन्ग-डे या डे-न्यूट्रल के रूप में वर्गीकृत किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "• Phytochrome is the pigment in plants that senses the light/dark periods for photoperiodism.",
+      "hi": "• फाइटोक्रोम पौधों में वह वर्णक है जो प्रदीप्‍तिकालिता के लिए प्रकाश/अंधेरे की अवधि को महसूस करता है।"
     },
     "subSubject": "Biology"
   }
