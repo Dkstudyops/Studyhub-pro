@@ -3,10 +3,18 @@ name: StudyHub 360° Auto-Enricher
 on:
   workflow_dispatch:
     inputs:
-      max_batches:
-        description: "Batches to process (1 batch = 4 Qs). Use 2 for 8-Q test, 25 for ~100 Qs"
+      mode:
+        description: "Model Mode: lite_micro (1 Q/Call, 1000/day) or full_power (6 Qs/Call)"
         required: true
-        default: "25"
+        type: choice
+        default: "lite_micro"
+        options:
+          - lite_micro
+          - full_power
+      max_questions:
+        description: "How many questions to upgrade in this run? (Use 6 for test, 120 for full run)"
+        required: true
+        default: "120"
       order:
         description: "Which questions to upgrade first?"
         required: true
@@ -39,7 +47,8 @@ jobs:
       - name: Run 360° Deep Mentor Auto-Enricher
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX_BATCHES: ${{ github.event.inputs.max_batches }}
+          ENRICH_MODE: ${{ github.event.inputs.mode }}
+          MAX_QUESTIONS: ${{ github.event.inputs.max_questions }}
           ENRICH_ORDER: ${{ github.event.inputs.order }}
         run: python scripts/enrich.py
 
@@ -47,12 +56,11 @@ jobs:
         run: |
           git config user.name "StudyHub Auto-Enricher"
           git config user.email "actions@github.com"
-                    git add data/questions.js
+          git add data/questions.js
           if [ -f scripts/enrich_progress.json ]; then git add scripts/enrich_progress.json; fi
-
           if git diff --staged --quiet; then
             echo "No new changes to commit."
           else
-            git commit -m "Auto-Enricher: Upgraded explanations to 360° Deep Mentor"
+            git commit -m "Auto-Enricher (${{ github.event.inputs.mode }}): Upgraded explanations to 360° Deep Mentor"
             git push
           fi
