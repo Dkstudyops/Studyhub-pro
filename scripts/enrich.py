@@ -13,7 +13,7 @@ QUESTIONS_FILE = ROOT / "data" / "questions.js"
 PROGRESS_FILE = ROOT / "scripts" / "enrich_progress.json"
 
 SKIP_SUBJECTS = {"english language", "hindi language"}
-BATCH_SIZE = 4
+BATCH_SIZE = 6           # Sweet spot: 6 Qs/call = up to ~480 Qs/day across 4 full-power buckets
 MAX_BATCHES_PER_RUN = max(1, int(os.environ.get("MAX_BATCHES", "25")))
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
 MAX_RUN_SECONDS = 1320   # 22-min safety guard for GitHub's 30-min job limit
@@ -34,7 +34,7 @@ class EnrichedItem(BaseModel):
     didYouKnow: BilingualText
 
 
-# ================= FULL-POWER MODEL SWITCHER (NO LITE) =================
+# ================= FULL-POWER MODEL SWITCHER (NO LITE / NO DEAD 2.5) =================
 class FullPowerModelSwitcher:
     def __init__(self, api_key: str):
         key = api_key.strip()
@@ -53,7 +53,7 @@ class FullPowerModelSwitcher:
     def _discover_models(self) -> list[str]:
         discovered = []
         skip_keywords = (
-            "lite", "embedding", "tts", "audio", "image", "veo", "robotics",
+            "lite", "gemini-2.5-", "embedding", "tts", "audio", "image", "veo", "robotics",
             "computer-use", "live", "native", "banana", "omni",
             "argon", "carbon", "hydrogen", "neon", "helium", "gemma", "learnlm",
         )
@@ -92,8 +92,6 @@ class FullPowerModelSwitcher:
             "gemini-3.7-flash",
             "gemini-3.6-flash",
             "gemini-3.5-flash",
-            "gemini-2.5-flash",
-            "gemini-2.5-pro",
         ]
         pool = []
         for m in discovered + fallback_models:
@@ -121,19 +119,25 @@ class FullPowerModelSwitcher:
         wait_sec = max(1, int(self.cooldown_until.get(soonest, now) - now) + 1)
         return soonest, wait_sec
 
-    def generate_enriched(self, prompt: str) -> list:
+    def generate_enriched(self, prompt: str, deadline_ts: float) -> list:
         attempts = 0
-        max_attempts = max(12, len(self.models) * 2)
+        busy_streak = 0
+        max_attempts = max(20, len(self.models) * 5)
 
         while attempts < max_attempts:
+            if time.time() >= deadline_ts:
+                raise TimeoutError("TIME_GUARD_REACHED")
+
             model_name, wait_sec = self._pick_next_model()
             if not model_name:
                 raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
 
             if wait_sec > 0:
-                if wait_sec > 75:
+                if time.time() + wait_sec >= deadline_ts:
+                    raise TimeoutError("TIME_GUARD_REACHED")
+                if wait_sec > 90:
                     raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
-                print(f"⏳ All full-power models cooling down. Waiting {wait_sec}s for {model_name}...")
+                print(f"⏳ Models cooling down. Waiting {wait_sec}s for {model_name}...")
                 time.sleep(wait_sec)
 
             if model_name != self.active_model:
@@ -153,6 +157,7 @@ class FullPowerModelSwitcher:
                     ),
                 )
                 self.quota_hits[model_name] = 0
+                busy_streak = 0
                 if resp.parsed:
                     return [item.model_dump() for item in resp.parsed]
                 return parse_json_array(resp.text or "")
@@ -174,15 +179,19 @@ class FullPowerModelSwitcher:
                         print(f"⏳ Rate limit (429) on {model_name}; cooling 65s & switching...")
                         self.cooldown_until[model_name] = time.time() + 65
                 elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline")):
-                    print(f"⚠️ Server busy ({model_name}): {short_err} — switching model...")
-                    self.cooldown_until[model_name] = time.time() + 45
+                    busy_streak += 1
+                    cool = 25 if busy_streak < 8 else 45
+                    print(f"⚠️ Server busy ({model_name}) [503 #{busy_streak}]; cooling {cool}s & switching...")
+                    self.cooldown_until[model_name] = time.time() + cool
+                    if busy_streak >= 16:
+                        raise TimeoutError("SERVER_OVERLOADED_503")
                 else:
                     print(f"⚠️ Unexpected error on {model_name}: {short_err}")
                     self.cooldown_until[model_name] = time.time() + 30
-                    if attempts >= 4:
+                    if attempts >= 6:
                         raise
 
-        raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
+        raise TimeoutError("SERVER_OVERLOADED_503" if busy_streak > 0 else "ALL_MODELS_QUOTA_REACHED")
 
 
 # ================= HELPERS =================
@@ -243,7 +252,6 @@ def format_rich_html(text: str) -> str:
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
-    # Break any glued inline bullets, option markers, or micro-cards onto separate lines
     s = re.sub(r"\s+•\s+", "\n• ", s)
     s = re.sub(r"([.।])\s+(\([a-eA-E]\)\s+|Options?\s+[A-E]|विकल्प\s*\(?[a-eA-Eक-ङ])", r"\1\n• \2", s)
     s = re.sub(r"([^\n•>])\s+((?:<b>\s*)?(?:⚡|⚠️|🎯))", r"\1\n• \2", s)
@@ -315,11 +323,11 @@ def is_sufficiently_deep(item: dict) -> bool:
 
 
 # ================= 360° DEEP MENTOR ENRICHER PROMPT =================
-def enrich_batch(switcher: FullPowerModelSwitcher, batch_questions: list) -> list:
+def enrich_batch(switcher: FullPowerModelSwitcher, batch_questions: list, deadline_ts: float) -> list:
     payload = build_batch_payload(batch_questions)
 
     prompt = f"""You are a Senior Indian Competitive Exam Mentor (BPSC, SSC, RRB, CDS, NDA, UPSC Prelims & State PCS).
-Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for the {len(payload)} existing questions below into **360° Deep Mentor** quality.
+Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for ALL {len(payload)} existing questions below into **360° Deep Mentor** quality. Maintain equal top depth from Question 1 all the way to Question {len(payload)} — NEVER shorten later items in the batch!
 
 CRITICAL LOCK RULES:
 1. NEVER change the `id` and NEVER contradict `lockedCorrectAnswer`. If `existingNoteReference` mentions a BPSC Starred (*) flawed option or official commission answer key dispute, preserve and clearly explain that exact fact!
@@ -347,7 +355,7 @@ Use ONLY clean HTML `<b>...</b>` and `<br>` (NEVER markdown `**`, NEVER LaTeX `$
    - If an option is "More than one" / "None of the above", briefly explain why it does not apply here and focus extra PYQ depth on the substantive options.
 
 3. `keyTakeaway` (360° Master Revision Capsule — PUT EACH ITEM ON ITS OWN `<br>` LINE so UI badges render separately!):
-   - Line 1: `• <b>360° Revision Capsule:</b> ...` (Hindi: `• <b>360° रिवीज़न कैप्सूल:</b> ...`) — 2-3 high-yield connected PYQ facts, sister examples, or a compact comparison from this mini-topic (e.g., for Lichen: SO₂ bio-indicator, Litmus from Roccella, Pioneer species, plus Rhizobium & Mycorrhiza).
+   - Line 1: `• <b>360° Revision Capsule:</b> ...` (Hindi: `• <b>360° रिवीज़न कैप्सूल:</b> ...`) — 2-3 high-yield connected PYQ facts, sister examples, or a compact comparison from this mini-topic.
    - Line 2: `<br>• <b>⚡ Confusion Killer:</b> ...` (Hindi: `<br>• <b>⚡ कन्फ़्यूज़न किलर:</b> ...`) — sharp `A vs B` side-by-side contrast of closely confused exam terms, formulas, articles, or treaties.
    - Line 3 (ONLY when a genuine PYQ examiner trap exists — NEVER invent fake traps!): `<br>• <b>⚠️ Exam Trap:</b> ...` (Hindi: `<br>• <b>⚠️ परीक्षा ट्रैप:</b> ...`) — real mistake aspirants make in BPSC/SSC/RRB/CDS PYQs.
    - Line 4: `<br>• <b>🎯 Next Exam Twist:</b> ...` (Hindi: `<br>• <b>🎯 अगला संभावित सवाल:</b> ...`) — exact sister-question or twisted angle frequently asked next in competitive exams.
@@ -360,18 +368,19 @@ Return ONLY a valid JSON array with exact matching `id` values for all {len(payl
 QUESTIONS TO ENRICH:
 {json.dumps(payload, ensure_ascii=False)}"""
 
-    return switcher.generate_enriched(prompt)
+    return switcher.generate_enriched(prompt, deadline_ts)
 
 
 # ================= MAIN PIPELINE =================
 def main():
     run_start = time.time()
+    deadline_ts = run_start + MAX_RUN_SECONDS
+
     master = load_master_questions()
     done_ids = load_enrich_progress()
 
     id_to_idx = {str(q.get("id")): i for i, q in enumerate(master) if q.get("id")}
 
-    # Collect eligible non-language questions not yet enriched
     pending_indices = []
     skipped_lang = 0
     for i, q in enumerate(master):
@@ -416,7 +425,7 @@ def main():
         print(f"\n✨ Batch {batches_done + 1}/{MAX_BATCHES_PER_RUN} | Enriching {len(batch_qs)} Qs [{switcher.active_model}] | IDs: {batch_ids}")
 
         try:
-            results = enrich_batch(switcher, batch_qs)
+            results = enrich_batch(switcher, batch_qs, deadline_ts)
             res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
 
             batch_updated = 0
@@ -446,8 +455,14 @@ def main():
             batches_done += 1
             time.sleep(SLEEP_BETWEEN_CALLS)
 
-        except TimeoutError:
-            print("🛑 All full-power model buckets hit quota limit. Progress safely saved for Auto-Resume!")
+        except TimeoutError as te:
+            code = str(te)
+            if code == "TIME_GUARD_REACHED":
+                print("⏸️ Reached 22-minute safety guard. Completed batches safely saved for Auto-Resume!")
+            elif code == "SERVER_OVERLOADED_503":
+                print("⚠️ Google servers are temporarily busy (503). Completed batches safely saved — retry after 15-20 mins!")
+            else:
+                print("🛑 All full-power model buckets hit daily quota. Completed batches safely saved for tomorrow!")
             break
         except Exception as e:
             print(f"❌ Error on batch {batches_done + 1}: {e}")
