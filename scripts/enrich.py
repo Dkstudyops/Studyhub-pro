@@ -13,11 +13,21 @@ QUESTIONS_FILE = ROOT / "data" / "questions.js"
 PROGRESS_FILE = ROOT / "scripts" / "enrich_progress.json"
 
 SKIP_SUBJECTS = {"english language", "hindi language"}
-BATCH_SIZE = 6           # Sweet spot: 6 Qs/call = up to ~480 Qs/day across 4 full-power buckets
+BATCH_SIZE = 6
 MAX_BATCHES_PER_RUN = max(1, int(os.environ.get("MAX_BATCHES", "25")))
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
 MAX_RUN_SECONDS = 1320   # 22-min safety guard for GitHub's 30-min job limit
 SLEEP_BETWEEN_CALLS = 5
+
+# Clean, fixed Full-Power priority order (NO Lite models)
+FULL_POWER_MODELS = [
+    "gemini-4-hydrogen",
+    "gemini-helium",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.5-flash",
+]
 
 
 # ================= STRICT OUTPUT SCHEMA =================
@@ -34,7 +44,7 @@ class EnrichedItem(BaseModel):
     didYouKnow: BilingualText
 
 
-# ================= FULL-POWER MODEL SWITCHER (NO LITE / NO DEAD 2.5) =================
+# ================= CLEAN FULL-POWER MODEL SWITCHER =================
 class FullPowerModelSwitcher:
     def __init__(self, api_key: str):
         key = api_key.strip()
@@ -42,62 +52,13 @@ class FullPowerModelSwitcher:
             raise ValueError("GEMINI_API_KEY secret is empty!")
 
         self.client = genai.Client(api_key=key)
-        self.models = self._discover_models()
+        self.models = list(FULL_POWER_MODELS)
         self.dead_models = set()
         self.exhausted_models = set()
         self.cooldown_until = {}
         self.quota_hits = {}
         self.active_model = self.models[0]
-        print(f"🚀 Full-Power Model Pool ({len(self.models)} models, NO lite): {self.models}")
-
-    def _discover_models(self) -> list[str]:
-        discovered = []
-        skip_keywords = (
-            "lite", "gemini-2.5-", "embedding", "tts", "audio", "image", "veo", "robotics",
-            "computer-use", "live", "native", "banana", "omni",
-            "argon", "carbon", "hydrogen", "neon", "helium", "gemma", "learnlm",
-        )
-        try:
-            for m in self.client.models.list():
-                name = (getattr(m, "name", "") or "").replace("models/", "").strip()
-                actions = [str(a).lower() for a in (getattr(m, "supported_actions", None) or [])]
-                if actions and not any("generatecontent" in a for a in actions):
-                    continue
-                low = name.lower()
-                if not low.startswith("gemini-"):
-                    continue
-                if any(bad in low for bad in skip_keywords):
-                    continue
-                discovered.append(name)
-        except Exception as e:
-            print(f"⚠️ Could not list models dynamically: {str(e)[:160]}")
-
-        def model_rank(m_name: str):
-            low = m_name.lower()
-            ver_match = re.search(r"gemini-(\d+(?:\.\d+)?)", low)
-            ver = float(ver_match.group(1)) if ver_match else 0.0
-            is_preview = 1 if ("preview" in low or "exp" in low) else 0
-            if "flash" in low:
-                tier = 0
-            elif "pro" in low:
-                tier = 1
-            else:
-                tier = 2
-            return (tier, is_preview, -ver)
-
-        discovered.sort(key=model_rank)
-
-        fallback_models = [
-            "gemini-3.8-flash",
-            "gemini-3.7-flash",
-            "gemini-3.6-flash",
-            "gemini-3.5-flash",
-        ]
-        pool = []
-        for m in discovered + fallback_models:
-            if m not in pool:
-                pool.append(m)
-        return pool
+        print(f"🚀 Active Full-Power Model Order (NO Lite): {self.models}")
 
     def _pick_next_model(self):
         now = time.time()
@@ -119,10 +80,10 @@ class FullPowerModelSwitcher:
         wait_sec = max(1, int(self.cooldown_until.get(soonest, now) - now) + 1)
         return soonest, wait_sec
 
-    def generate_enriched(self, prompt: str, deadline_ts: float) -> list:
+    def generate_enriched(self, prompt: str, deadline_ts: float) -> tuple[list, str]:
         attempts = 0
         busy_streak = 0
-        max_attempts = max(20, len(self.models) * 5)
+        max_attempts = max(24, len(self.models) * 5)
 
         while attempts < max_attempts:
             if time.time() >= deadline_ts:
@@ -158,9 +119,8 @@ class FullPowerModelSwitcher:
                 )
                 self.quota_hits[model_name] = 0
                 busy_streak = 0
-                if resp.parsed:
-                    return [item.model_dump() for item in resp.parsed]
-                return parse_json_array(resp.text or "")
+                items = [item.model_dump() for item in resp.parsed] if resp.parsed else parse_json_array(resp.text or "")
+                return items, model_name
 
             except Exception as e:
                 msg = str(e).lower()
@@ -173,7 +133,7 @@ class FullPowerModelSwitcher:
                     hits = self.quota_hits.get(model_name, 0) + 1
                     self.quota_hits[model_name] = hits
                     if hits >= 2 or "per day" in msg or "daily" in msg:
-                        print(f"🛑 Daily quota exhausted on {model_name}; switching bucket.")
+                        print(f"🛑 Daily quota exhausted on {model_name}; switching to next model.")
                         self.exhausted_models.add(model_name)
                     else:
                         print(f"⏳ Rate limit (429) on {model_name}; cooling 65s & switching...")
@@ -323,7 +283,7 @@ def is_sufficiently_deep(item: dict) -> bool:
 
 
 # ================= 360° DEEP MENTOR ENRICHER PROMPT =================
-def enrich_batch(switcher: FullPowerModelSwitcher, batch_questions: list, deadline_ts: float) -> list:
+def enrich_batch(switcher: FullPowerModelSwitcher, batch_questions: list, deadline_ts: float) -> tuple[list, str]:
     payload = build_batch_payload(batch_questions)
 
     prompt = f"""You are a Senior Indian Competitive Exam Mentor (BPSC, SSC, RRB, CDS, NDA, UPSC Prelims & State PCS).
@@ -410,6 +370,7 @@ def main():
 
     batches_done = 0
     enriched_this_run = 0
+    upgraded_log = []
 
     for start in range(0, len(pending_indices), BATCH_SIZE):
         elapsed = time.time() - run_start
@@ -422,10 +383,10 @@ def main():
         batch_qs = [master[i] for i in idx_slice]
         batch_ids = [str(q.get("id")) for q in batch_qs]
 
-        print(f"\n✨ Batch {batches_done + 1}/{MAX_BATCHES_PER_RUN} | Enriching {len(batch_qs)} Qs [{switcher.active_model}] | IDs: {batch_ids}")
+        print(f"\n✨ Batch {batches_done + 1}/{MAX_BATCHES_PER_RUN} | Enriching {len(batch_qs)} Qs [{switcher.active_model}]...")
 
         try:
-            results = enrich_batch(switcher, batch_qs, deadline_ts)
+            results, used_model = enrich_batch(switcher, batch_qs, deadline_ts)
             res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
 
             batch_updated = 0
@@ -447,10 +408,23 @@ def main():
                 batch_updated += 1
                 enriched_this_run += 1
 
+                src = target.get("source") if isinstance(target.get("source"), dict) else {}
+                q_pair = extract_text_pair(target.get("q"))
+                upgraded_log.append({
+                    "model": used_model,
+                    "id": qid,
+                    "exam": f"{src.get('exam', '')} {target.get('year', '')}".strip(),
+                    "subject": target.get("subject", ""),
+                    "subSubject": target.get("subSubject", ""),
+                    "topic": target.get("topic", "General"),
+                    "q_hi": q_pair["hi"][:90],
+                    "q_en": q_pair["en"][:90],
+                })
+
             if batch_updated > 0:
                 save_master_questions(master)
                 save_enrich_progress(done_ids)
-                print(f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} Qs | Total Enriched: {len(done_ids)}/{total_eligible}")
+                print(f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} Qs via [{used_model}] | Total Enriched: {len(done_ids)}/{total_eligible}")
 
             batches_done += 1
             time.sleep(SLEEP_BETWEEN_CALLS)
@@ -467,6 +441,17 @@ def main():
         except Exception as e:
             print(f"❌ Error on batch {batches_done + 1}: {e}")
             break
+
+    if upgraded_log:
+        print("\n" + "=" * 68)
+        print(f"📋 UPGRADED QUESTIONS LIST ({len(upgraded_log)} Qs) — Open in App → Topics:")
+        print("=" * 68)
+        for idx, row in enumerate(upgraded_log, start=1):
+            path_lbl = " › ".join(x for x in (row["subject"], row["subSubject"], row["topic"]) if x)
+            print(f"{idx}. [{row['model']}] {path_lbl} | {row['exam']} (ID: {row['id']})")
+            print(f"   HI: {row['q_hi']}")
+            print(f"   EN: {row['q_en']}")
+        print("=" * 68)
 
     remaining = max(0, len(pending_indices) - enriched_this_run)
     print(f"\n✅ Enricher Run Summary: +{enriched_this_run} Upgraded | Total Done: {len(done_ids)} | Remaining: {remaining} | Elapsed: {int(time.time() - run_start)}s")
