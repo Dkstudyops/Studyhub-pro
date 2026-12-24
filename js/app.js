@@ -36,7 +36,44 @@ function getDualHtml(v) {
   return v[appLang] || v.en || v.hi || '';
 }
 
+function ensureSolutionStyles() {
+  if (document.getElementById('sh-sol-editorial-styles')) return;
+  const style = document.createElement('style');
+  style.id = 'sh-sol-editorial-styles';
+  style.textContent = `
+    .sol-bullet-row { display:flex; gap:7px; align-items:flex-start; margin-bottom:6px; line-height:1.62; }
+    .sol-bullet-dot { color:var(--muted); font-weight:700; flex-shrink:0; }
+    .sol-sub { margin-top:9px; padding:9px 11px; border-radius:7px; background:rgba(148,163,184,0.06); border-left:2px solid rgba(148,163,184,0.38); line-height:1.62; }
+    .sol-sub-label { font-size:0.72em; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:5px; }
+    .sol-sub-cap { background:rgba(148,163,184,0.06); border-left-color:rgba(148,163,184,0.52); }
+    .sol-lbl-cap { color:#cbd5e1; }
+    body.light .sol-lbl-cap { color:#334155; }
+    .sol-sub-conf { background:rgba(14,165,233,0.045); border-left-color:rgba(56,189,248,0.45); }
+    .sol-lbl-conf { color:#7dd3fc; }
+    body.light .sol-lbl-conf { color:#0369a1; }
+    .sol-sub-trap { background:rgba(217,119,6,0.04); border:1px solid rgba(148,163,184,0.16); border-left:2px solid rgba(217,119,6,0.52); }
+    .sol-lbl-trap { color:#e2b46b; }
+    body.light .sol-lbl-trap { color:#92400e; }
+    .sol-sub-legacy-trap { background:rgba(217,119,6,0.035); border-left-color:rgba(217,119,6,0.38); }
+    .sol-lbl-legacy-trap { color:#d6a354; }
+    body.light .sol-lbl-legacy-trap { color:#92400e; }
+    .sol-sub-legacy-twist { background:rgba(148,163,184,0.05); border-left-color:rgba(148,163,184,0.40); }
+    .sol-lbl-legacy-twist { color:#a8b4d0; }
+    body.light .sol-lbl-legacy-twist { color:#475569; }
+    .sol-trap-head { display:flex; gap:6px; align-items:flex-start; margin-top:9px; font-size:0.96em; color:var(--text); line-height:1.52; }
+    .sol-trap-head:first-of-type { margin-top:2px; }
+    .sol-trap-dot, .sol-trap-subdot { color:var(--muted); flex-shrink:0; font-size:0.95em; }
+    .sol-trap-tag-row { padding-left:14px; margin-top:2px; }
+    .sol-trap-tag { display:inline-block; margin-left:6px; padding:1px 6px; border-radius:4px; background:rgba(148,163,184,0.14); color:var(--muted); font-size:0.78em; font-weight:500; vertical-align:middle; }
+    .sol-trap-tag-row .sol-trap-tag { margin-left:0; }
+    .sol-trap-item { display:flex; gap:7px; align-items:flex-start; margin-top:4px; padding-left:14px; font-size:0.93em; line-height:1.62; color:var(--text); opacity:0.94; }
+    .sol-hi-sep { margin-top:12px; padding-top:12px; border-top:1px solid rgba(148,163,184,0.18); }
+  `;
+  document.head.appendChild(style);
+}
+
 function beautifySolutionText(raw) {
+  ensureSolutionStyles();
   if (!raw) return '';
   let s = String(raw).trim();
   if (!s) return '';
@@ -47,6 +84,12 @@ function beautifySolutionText(raw) {
   // 2. Normalize newlines and <br> tags
   s = s.replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n');
 
+  // Ensure any glued section headers split cleanly onto their own line
+  s = s.replace(
+    /([^\n•>])\s+((?:<b>\s*)?(?:360°?\s*(?:Revision|रिवीज़न|रिवीजन)|Confusion\s*Killer|कन्फ़्यूज़न\s*किलर|कन्फ्यूजन\s*किलर|Examiner(?:'s|’s)?\s*Trap\s*Zone|एग्ज़ामिनर(?:'स| का)?\s*ट्रैप\s*ज़ोन|एग्जामिनर\s*ट्रैप\s*जोन|Exam\s*Trap|परीक्षा\s*ट्रैप|Next\s*Exam\s*Twist|अगला\s*संभावित\s*सवाल|Trap\s+\d+\s*:|ट्रैप\s+\d+\s*:))/gi,
+    '$1\n$2'
+  );
+
   const hasRichStructure = s.includes('\n') || s.includes('•');
 
   // 3. Auto-format legacy plain paragraphs into crisp bullets
@@ -55,7 +98,6 @@ function beautifySolutionText(raw) {
       /\s*(?:;\s*|\|\s*|\s+)(?=(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[A-Eक-ङa-e]|Statement\s+\d|कथन\s+\d|Note:|नोट:|Exception:|अपवाद:|Formula:|सूत्र:|⚡|⚠️|🎯))/gi,
       '\n• '
     );
-
     if (!s.includes('\n') && s.length > 150) {
       s = s.replace(/([a-z]{3,}|\)|%)\.\s+(?=[A-Z])/g, '$1.\n');
       s = s.replace(/।\s+(?=[^\s])/g, '।\n');
@@ -64,59 +106,165 @@ function beautifySolutionText(raw) {
 
   const lines = s.split('\n').map(l => l.trim()).filter(Boolean);
 
-  return lines.map(line => {
-    let txt = line.replace(/^[•\-\*▪▸]\s*/, '');
+  const capRegex = /^(?:<(?:b|strong)>\s*)?📌?\s*(?:<(?:b|strong)>\s*)?(?:360°?\s*(?:Revision\s*Capsule|Master\s*Capsule|रिवीज़न\s*कैप्सूल|रिवीजन\s*कैप्सूल))\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+  const confRegex = /^(?:<(?:b|strong)>\s*)?⚡?\s*(?:<(?:b|strong)>\s*)?(?:Confusion\s*Killer|कन्फ़्यूज़न\s*किलर|कन्फ्यूजन\s*किलर)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+  const trapZoneRegex = /^(?:<(?:b|strong)>\s*)?(?:\d+\.\s*)?[⚠🎯🧠🔥]*\s*(?:<(?:b|strong)>\s*)?(?:Examiner(?:'s|’s)?\s*Trap\s*Zone|एग्ज़ामिनर(?:'स| का)?\s*ट्रैप\s*ज़ोन|एग्जामिनर\s*ट्रैप\s*जोन)(?:\s*\([^)]*\))?\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+  const legacyTrapRegex = /^(?:<(?:b|strong)>\s*)?⚠️?\s*(?:<(?:b|strong)>\s*)?(?:Exam\s*Trap|परीक्षा\s*ट्रैप|एग्जाम\s*ट्रैप)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+  const legacyTwistRegex = /^(?:<(?:b|strong)>\s*)?🎯?\s*(?:<(?:b|strong)>\s*)?(?:Next\s*Exam\s*Twist|अगला\s*संभावित\s*सवाल|एग्जाम\s*ट्विस्ट)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
+  const trapHeadRegex = /^(?:<(?:b|strong)>\s*)?(?:Trap|ट्रैप)\s*\d*\s*:/i;
+  const examTagOnlyRegex = /^\[[^\]]*(?:BPSC|SSC|RRB|CDS|NDA|UPSC|PCS|TRE|BSSC|NTPC|ALP|Group\s*D|NCERT|PYQ)[^\]]*\]$/i;
+  const trapSubLabelRegex = /^((?:Myth|Common\s*Mistake|Pitfall|Reality|Truth|Correct\s*Rule|भ्रम|सबसे\s*आम\s*गलती|आम\s*गलती|सत्य|सही\s*नियम)\s*:)/i;
 
-    // Micro-Card 1: Confusion Killer (Cyan/Blue)
-    const confRegex = /^(?:<(?:b|strong)>\s*)?⚡?\s*(?:<(?:b|strong)>\s*)?(?:Confusion\s*Killer|कन्फ़्यूज़न\s*किलर|कन्फ्यूजन\s*किलर)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
-    if (confRegex.test(txt)) {
-      txt = txt.replace(
-        confRegex,
-        '<span style="display:inline-block;padding:1px 7px;margin-right:6px;border-radius:6px;background:rgba(6,182,212,0.16);border:1px solid rgba(6,182,212,0.42);color:#06b6d4;font-weight:700;font-size:0.84em;">⚡ Confusion Killer</span>'
-      );
-      return `<div style="margin-top:6px;padding:7px 9px;border-radius:8px;background:rgba(6,182,212,0.08);border-left:3px solid #06b6d4;line-height:1.58;">${txt}</div>`;
-    }
+  const out = [];
+  let activeBox = null; // { cls, lblCls, title, items: [] }
 
-    // Micro-Card 2: Exam Trap (Amber)
-    const trapRegex = /^(?:<(?:b|strong)>\s*)?⚠️?\s*(?:<(?:b|strong)>\s*)?(?:Exam\s*Trap|परीक्षा\s*ट्रैप|एग्जाम\s*ट्रैप)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
-    if (trapRegex.test(txt)) {
-      txt = txt.replace(
-        trapRegex,
-        '<span style="display:inline-block;padding:1px 7px;margin-right:6px;border-radius:6px;background:rgba(245,158,11,0.18);border:1px solid rgba(245,158,11,0.45);color:#f59e0b;font-weight:700;font-size:0.84em;">⚠️ Exam Trap</span>'
-      );
-      return `<div style="margin-top:6px;padding:7px 9px;border-radius:8px;background:rgba(245,158,11,0.08);border-left:3px solid #f59e0b;line-height:1.58;">${txt}</div>`;
-    }
+  const flushBox = () => {
+    if (!activeBox) return;
+    out.push(
+      `<div class="sol-sub ${activeBox.cls}"><div class="sol-sub-label ${activeBox.lblCls}">${activeBox.title}</div>${activeBox.items.join('')}</div>`
+    );
+    activeBox = null;
+  };
 
-    // Micro-Card 3: Next Exam Twist (Purple)
-    const twistRegex = /^(?:<(?:b|strong)>\s*)?🎯?\s*(?:<(?:b|strong)>\s*)?(?:Next\s*Exam\s*Twist|अगला\s*संभावित\s*सवाल|एग्जाम\s*ट्विस्ट)\s*:?\s*(?:<\/(?:b|strong)>)?\s*:?\s*/i;
-    if (twistRegex.test(txt)) {
-      txt = txt.replace(
-        twistRegex,
-        '<span style="display:inline-block;padding:1px 7px;margin-right:6px;border-radius:6px;background:rgba(139,92,246,0.18);border:1px solid rgba(139,92,246,0.45);color:#a78bfa;font-weight:700;font-size:0.84em;">🎯 Next Exam Twist</span>'
-      );
-      return `<div style="margin-top:6px;padding:7px 9px;border-radius:8px;background:rgba(139,92,246,0.08);border-left:3px solid #8b5cf6;line-height:1.58;">${txt}</div>`;
-    }
-
-    // Auto-bold leading labels on legacy & new entries
-    if (!/^<(?:b|strong)>/i.test(txt)) {
-      txt = txt.replace(
-        /^((?:Options?\s+\(?[A-E](?:\s*(?:&|and)\s*\(?[A-E]\)?)?\)?(?:\s*\([^)]+\))?|विकल्प\s*\(?[A-Eक-ङa-e](?:\s*(?:एवं|व|&)\s*\(?[A-Eक-ङa-e]\)?)?\)?(?:\s*\([^)]+\))?|Statement\s+\d+|कथन\s+\d+|Concept|अवधारणा|Definition|परिभाषा|Revision|रिवीज़न|Formula|सूत्र|Note|नोट|Exception|अपवाद|Memory\s*Hook|मेमोरी\s*हुक|Bonus\s*PYQ|बोनस\s*PYQ)\s*:)/i,
+  const renderInlineBullet = (txt, forceBullet) => {
+    let body = txt;
+    if (!/^<(?:b|strong)>/i.test(body)) {
+      body = body.replace(
+        /^((?:Options?\s+\(?[A-E](?:\s*(?:&|and)\s*\(?[A-E]\)?)?\)?(?:\s*\([^)]+\))?|विकल्प\s*\(?[A-Eक-ङa-e](?:\s*(?:एवं|व|&)\s*\(?[A-Eक-ङa-e]\)?)?\)?(?:\s*\([^)]+\))?|Statement\s+\d+|कथन\s+\d+|Concept|अवधारणा|Mechanism\s*\/\s*Key\s*Facts|प्रक्रिया\s*\/\s*मुख्य\s*तथ्य|Definition|परिभाषा|Revision|रिवीज़न|Formula|सूत्र|Note|नोट|Exception|अपवाद|Memory\s*Hook|मेमोरी\s*हुक|Bonus\s*PYQ|बोनस\s*PYQ)\s*:)/i,
         '<b>$1</b>'
       );
     }
+    if (!/<[a-z]/i.test(body)) {
+      body = body.replace(/\b(Article\s+\d+[A-Z]?|Schedule\s+\d+|Section\s+\d+|Part\s+[IVX]+|\d+(?:st|nd|rd|th)\s+Amendment)\b/gi, '<b>$1</b>');
+      body = body.replace(/(अनुच्छेद\s+\d+[क-घ]?|अनुसूची\s+\d+|\d+वाँ\s+संशोधन)/g, '<b>$1</b>');
+    }
+    if (forceBullet) {
+      return `<div class="sol-bullet-row"><span class="sol-bullet-dot">•</span><span>${body}</span></div>`;
+    }
+    return `<div style="margin-bottom:4px;line-height:1.62;">${body}</div>`;
+  };
 
-    // Auto-bold key exam references in plain legacy lines
-    if (!/<[a-z]/i.test(txt)) {
-      txt = txt.replace(/\b(Article\s+\d+[A-Z]?|Schedule\s+\d+|Section\s+\d+|Part\s+[IVX]+|\d+(?:st|nd|rd|th)\s+Amendment)\b/gi, '<b>$1</b>');
-      txt = txt.replace(/(अनुच्छेद\s+\d+[क-घ]?|अनुसूची\s+\d+|\d+वाँ\s+संशोधन)/g, '<b>$1</b>');
+  lines.forEach(line => {
+    const hadBullet = /^[•\-\*▪▸◦]\s*/.test(line);
+    let txt = line.replace(/^[•\-\*▪▸◦]\s*/, '').trim();
+    if (!txt) return;
+
+    // 1. 360° Revision Capsule (calm editorial box)
+    if (capRegex.test(txt)) {
+      flushBox();
+      const isHi = /रिवीज़न|रिवीजन/.test(txt);
+      const rest = txt.replace(capRegex, '').trim();
+      activeBox = {
+        cls: 'sol-sub-cap',
+        lblCls: 'sol-lbl-cap',
+        title: isHi ? '360° रिवीज़न कैप्सूल' : '360° Revision Capsule',
+        type: 'standard',
+        items: rest ? [renderInlineBullet(rest, hadBullet)] : []
+      };
+      return;
     }
 
-    const hadBullet = /^[•\-\*▪▸]\s*/.test(line);
-    if (hadBullet || lines.length > 1) {
-      return `<div style="display:flex;gap:7px;align-items:flex-start;margin-bottom:5px;line-height:1.58;"><span style="color:#10b981;font-weight:700;flex-shrink:0;">•</span><span>${txt}</span></div>`;
+    // 2. Confusion Killer (calm editorial box)
+    if (confRegex.test(txt)) {
+      flushBox();
+      const isHi = /कन्फ़्यूज़न|कन्फ्यूजन/.test(txt);
+      const rest = txt.replace(confRegex, '').trim();
+      activeBox = {
+        cls: 'sol-sub-conf',
+        lblCls: 'sol-lbl-conf',
+        title: isHi ? 'कन्फ़्यूज़न किलर' : 'Confusion Killer',
+        type: 'standard',
+        items: rest ? [renderInlineBullet(rest, hadBullet)] : []
+      };
+      return;
     }
-    return `<div style="margin-bottom:4px;line-height:1.58;">${txt}</div>`;
-  }).join('');
+
+    // 3. New Examiner's Trap Zone (clean topic-level PYQ trap card)
+    if (trapZoneRegex.test(txt)) {
+      flushBox();
+      const isHi = /[\u0900-\u097F]/.test(txt);
+      const rest = txt.replace(trapZoneRegex, '').trim();
+      activeBox = {
+        cls: 'sol-sub-trap',
+        lblCls: 'sol-lbl-trap',
+        title: isHi ? 'एग्ज़ामिनर ट्रैप ज़ोन' : "Examiner's Trap Zone",
+        type: 'trap',
+        items: rest ? [`<div class="sol-trap-item"><span class="sol-trap-subdot">◦</span><div>${rest}</div></div>`] : []
+      };
+      return;
+    }
+
+    // 4. Legacy Exam Trap (kept intact for already-enriched ~170-180 Qs, calm look)
+    if (legacyTrapRegex.test(txt)) {
+      flushBox();
+      const isHi = /परीक्षा|एग्जाम/.test(txt);
+      const rest = txt.replace(legacyTrapRegex, '').trim();
+      activeBox = {
+        cls: 'sol-sub-legacy-trap',
+        lblCls: 'sol-lbl-legacy-trap',
+        title: isHi ? 'परीक्षा ट्रैप' : 'Exam Trap',
+        type: 'standard',
+        items: rest ? [renderInlineBullet(rest, false)] : []
+      };
+      return;
+    }
+
+    // 5. Legacy Next Exam Twist (kept intact for already-enriched ~170-180 Qs, calm look)
+    if (legacyTwistRegex.test(txt)) {
+      flushBox();
+      const isHi = /अगला|ट्विस्ट/.test(txt);
+      const rest = txt.replace(legacyTwistRegex, '').trim();
+      activeBox = {
+        cls: 'sol-sub-legacy-twist',
+        lblCls: 'sol-lbl-legacy-twist',
+        title: isHi ? 'अगला संभावित सवाल' : 'Next Exam Twist',
+        type: 'standard',
+        items: rest ? [renderInlineBullet(rest, false)] : []
+      };
+      return;
+    }
+
+    // Collect nested lines inside active editorial section box
+    if (activeBox) {
+      if (activeBox.type === 'trap') {
+        const plainCheck = txt.replace(/<\/?(?:b|strong)>/gi, '').trim();
+        if (trapHeadRegex.test(plainCheck)) {
+          const tagMatch = plainCheck.match(/\s*(\[[^\[\]]*(?:BPSC|SSC|RRB|CDS|NDA|UPSC|PCS|TRE|BSSC|NTPC|ALP|Group\s*D|NCERT|PYQ|vs)[^\[\]]*\])\s*$/i);
+          let trapTitle = plainCheck;
+          let trapTagHtml = '';
+          if (tagMatch) {
+            trapTitle = plainCheck.slice(0, tagMatch.index).trim();
+            trapTagHtml = `<span class="sol-trap-tag">${tagMatch[1]}</span>`;
+          }
+          activeBox.items.push(
+            `<div class="sol-trap-head"><span class="sol-trap-dot">◦</span><div><strong>${trapTitle}</strong>${trapTagHtml}</div></div>`
+          );
+          return;
+        }
+        if (examTagOnlyRegex.test(plainCheck)) {
+          activeBox.items.push(`<div class="sol-trap-tag-row"><span class="sol-trap-tag">${plainCheck}</span></div>`);
+          return;
+        }
+        let body = txt;
+        if (!/^<(?:b|strong)>/i.test(body)) {
+          body = body.replace(trapSubLabelRegex, '<b>$1</b>');
+        }
+        activeBox.items.push(
+          `<div class="sol-trap-item"><span class="sol-trap-subdot">◦</span><div>${body}</div></div>`
+        );
+        return;
+      }
+
+      activeBox.items.push(renderInlineBullet(txt, hadBullet || activeBox.items.length > 0 || activeBox.cls === 'sol-sub-cap'));
+      return;
+    }
+
+    // Standalone normal bullet/paragraph (whyCorrect, whyWrong, didYouKnow, legacy plain text)
+    out.push(renderInlineBullet(txt, hadBullet || lines.length > 1));
+  });
+
+  flushBox();
+  return out.join('');
 }
 
 function getDualBlockHtml(v) {
@@ -124,7 +272,7 @@ function getDualBlockHtml(v) {
   if (typeof v === 'string') return `<div class="sol-rich">${beautifySolutionText(v)}</div>`;
   if (appLang === 'both') {
     if (v.en && v.hi) {
-      return `<div class="sol-rich">${beautifySolutionText(v.en)}</div><div class="sol-hi-sub sol-rich" style="margin-top:8px;padding-top:8px;border-top:1px dashed rgba(148,163,184,0.28);">${beautifySolutionText(v.hi)}</div>`;
+      return `<div class="sol-rich">${beautifySolutionText(v.en)}</div><div class="sol-hi-sub sol-rich sol-hi-sep">${beautifySolutionText(v.hi)}</div>`;
     }
     return `<div class="sol-rich">${beautifySolutionText(v.en || v.hi || '')}</div>`;
   }
@@ -252,6 +400,7 @@ function closeSourceModal() {
 }
 
 function initApp() {
+  ensureSolutionStyles();
   document.getElementById('app-version').textContent = CFG.version || 'v5.5 • Strict Exam & Subject Filter';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Strict Exam Isolation`;
