@@ -4,17 +4,18 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Model Mode: lite_micro (1 Q/Call, 1000/day) or full_power (6 Qs/Call)"
+        description: "Mode: auto_hybrid (High 4/call -> Lite 1/call only after daily quota), full_power, or lite_micro"
         required: true
         type: choice
-        default: "lite_micro"
+        default: "auto_hybrid"
         options:
-          - lite_micro
+          - auto_hybrid
           - full_power
+          - lite_micro
       max_questions:
-        description: "How many questions to upgrade in this run? (60 safe default, max ~80 per run)"
+        description: "Target questions for this run (100 recommended on High/Hybrid; 60 on Lite-only)"
         required: true
-        default: "60"
+        default: "100"
       order:
         description: "Which questions to upgrade first?"
         required: true
