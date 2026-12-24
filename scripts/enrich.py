@@ -47,6 +47,9 @@ else:
 
 MAX_RUN_SECONDS = 1320   # 22-min safety guard for GitHub's 30-min job limit
 
+OPT_TAGS = ["A", "B", "C", "D", "E"]
+HI_TAGS = ["क", "ख", "ग", "घ", "ङ"]
+
 
 # ================= STRICT OUTPUT SCHEMA =================
 class BilingualText(BaseModel):
@@ -227,7 +230,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v1",
+        "schema_version": "360_deep_mentor_v3_strict_options",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -238,16 +241,31 @@ def format_rich_html(text: str) -> str:
     if not text:
         return ""
     s = str(text).strip()
-    # Convert accidental Markdown bold to clean HTML <b>
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
-    # Strip stray LaTeX $ wrappers if any slip in
     s = s.replace("$$", "").replace("$", "")
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
-    # Break glued bullets, option labels, and micro-cards onto separate lines
     s = re.sub(r"\s+•\s+", "\n• ", s)
-    s = re.sub(r"([.।])\s+(\([a-eA-E]\)\s+|Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङ])", r"\1\n• \2", s)
-    s = re.sub(r"([^\n•>])\s+((?:<b>\s*)?(?:⚡|⚠️|🎯))", r"\1\n• \2", s)
+    s = re.sub(r"([.।;])\s+(\([a-eA-E]\)\s+|Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङ])", r"\1\n• \2", s)
+    s = re.sub(
+        r"([^\n•>])\s+(<b>\s*(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङ]))",
+        r"\1\n• \2",
+        s,
+        flags=re.IGNORECASE,
+    )
+    # Break any glued section headers, Trap headings, or Myth/Reality labels onto separate lines
+    s = re.sub(
+        r"([^\n•>])\s+((?:<b>\s*)?(?:360°?\s*(?:Revision|रिवीज़न|रिवीजन)|Confusion\s*Killer|कन्फ़्यूज़न\s*किलर|कन्फ्यूजन\s*किलर|Examiner'?s?\s*Trap\s*Zone|एग्ज़ामिनर(?:'स| का)?\s*ट्रैप\s*ज़ोन|एग्जामिनर\s*ट्रैप\s*जोन|Trap\s+\d+\s*:|ट्रैप\s+\d+\s*:))",
+        r"\1\n\2",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(
+        r"([^\n•>])\s+(<b>\s*(?:Myth|Common\s*Mistake|Reality|Truth|भ्रम|सबसे\s*आम\s*गलती|आम\s*गलती|सत्य)\s*:)",
+        r"\1\n\2",
+        s,
+        flags=re.IGNORECASE,
+    )
     lines = [ln.strip() for ln in s.split("\n") if ln.strip()]
     return "<br>".join(lines)
 
@@ -269,8 +287,63 @@ def extract_text_pair(val) -> dict:
     return {"en": s, "hi": s}
 
 
+def _plain_text(html_s: str) -> str:
+    return re.sub(r"<[^>]+>", " ", str(html_s or "")).strip()
+
+
+def _find_first(low: str, keys: tuple[str, ...]) -> int:
+    hits = [low.find(k) for k in keys if low.find(k) != -1]
+    return min(hits) if hits else -1
+
+
+def _is_meta_option(opt_text: str) -> bool:
+    low = str(opt_text or "").lower()
+    meta_phrases = (
+        "more than one of the above",
+        "none of the above",
+        "all of the above",
+        "both a and b",
+        "both (a) and (b)",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त सभी",
+        "इनमें से कोई नहीं",
+        "एक से अधिक",
+        "उपर्युक्त दोनों",
+    )
+    return any(p in low for p in meta_phrases)
+
+
+def _find_missing_option_bullets(html_block: str, wrong_indices: list[int], is_hindi: bool) -> list[str]:
+    lines = []
+    for raw_ln in re.split(r"<br\s*/?>", html_block, flags=re.IGNORECASE):
+        clean_ln = re.sub(r"<[^>]+>", "", raw_ln).strip()
+        clean_ln = re.sub(r"^[•\-\*▪▸◦]\s*", "", clean_ln).strip()
+        if clean_ln:
+            lines.append(clean_ln)
+
+    missing = []
+    for idx in wrong_indices:
+        if idx >= len(OPT_TAGS):
+            continue
+        tag = OPT_TAGS[idx]
+        hi_tag = HI_TAGS[idx]
+        if is_hindi:
+            pat = re.compile(
+                rf"^(?:विकल्प|Option)\s*\(?(?:{tag}|{tag.lower()}|{hi_tag})\)?(?:[\s:)\-]|$)|^\(?(?:{tag}|{tag.lower()}|{hi_tag})\)[\s:(\-]|^(?:{tag}|{hi_tag})\s*:",
+                re.IGNORECASE,
+            )
+        else:
+            pat = re.compile(
+                rf"^Options?\s*\(?{tag}\)?(?:[\s:)\-]|$)|^\({tag}\)\s|^\[{tag}\]\s|^{tag}[\):]\s",
+                re.IGNORECASE,
+            )
+        if not any(pat.search(ln) for ln in lines):
+            missing.append(tag)
+    return missing
+
+
 def build_batch_payload(batch_questions: list) -> list:
-    opt_tags = ["A", "B", "C", "D", "E"]
     payload = []
     for q in batch_questions:
         opts = q.get("options", {})
@@ -281,7 +354,7 @@ def build_batch_payload(batch_questions: list) -> list:
             hi_opts = opts.get("hi") or en_opts
 
         c_idx = q.get("correct", 0)
-        c_tag = opt_tags[c_idx] if isinstance(c_idx, int) and 0 <= c_idx < len(opt_tags) else str(c_idx)
+        c_tag = OPT_TAGS[c_idx] if isinstance(c_idx, int) and 0 <= c_idx < len(OPT_TAGS) else str(c_idx)
         c_en = en_opts[c_idx] if isinstance(c_idx, int) and 0 <= c_idx < len(en_opts) else ""
         c_hi = hi_opts[c_idx] if isinstance(c_idx, int) and 0 <= c_idx < len(hi_opts) else ""
 
@@ -303,8 +376,8 @@ def build_batch_payload(batch_questions: list) -> list:
     return payload
 
 
-# ================= STRICT 360° QUALITY GATE (CATCHES LITE SHORTCUTS) =================
-def validate_360_quality(item: dict) -> tuple[bool, str]:
+# ================= STRICT 360° + OPTION-BY-OPTION QUALITY GATE =================
+def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, str]:
     lazy_phrases = ("उपर्युक्त प्रश्न की व्याख्या", "see previous question", "as explained above", "same as above")
     bad_latex = ("\\frac", "\\times", "\\rightarrow", "\\sqrt")
 
@@ -329,28 +402,98 @@ def validate_360_quality(item: dict) -> tuple[bool, str]:
     dyk_en = format_rich_html(item["didYouKnow"]["en"])
     dyk_hi = format_rich_html(item["didYouKnow"]["hi"])
 
-    if len(wc_en) < 180 or len(wc_hi) < 150 or wc_en.count("<br>") < 1:
-        return False, "whyCorrect is too short or lacks multi-bullet depth (need 3 crisp bullets with concept + mechanism + exam facts)"
-    if len(ww_en) < 130 or len(ww_hi) < 110:
-        return False, "whyWrong is too short (must break down each wrong option on its own bullet with PYQ examples)"
-    if len(kt_en) < 160 or len(kt_hi) < 140:
-        return False, "keyTakeaway is too short (must include 360° Revision Capsule + Confusion Killer + Next Exam Twist)"
-    if ("confusion killer" not in kt_en.lower() and "⚡" not in kt_en):
-        return False, "keyTakeaway missing '⚡ Confusion Killer:' micro-card"
-    if ("next exam twist" not in kt_en.lower() and "🎯" not in kt_en):
-        return False, "keyTakeaway missing '🎯 Next Exam Twist:' micro-card"
-    if len(dyk_en) < 80 or len(dyk_hi) < 70:
-        return False, "didYouKnow is too short (need engaging anecdote/origin or memory hook + bonus PYQ fact)"
+    # 1. Strict whyCorrect depth & 3-bullet structure (EN + HI)
+    if len(_plain_text(wc_en)) < 260 or wc_en.count("<br>") < 2:
+        return False, "whyCorrect.en is too short — write 3 full bullets (Concept + Mechanism/Key Facts + Exam Application, >=260 chars)"
+    if len(_plain_text(wc_hi)) < 220 or wc_hi.count("<br>") < 2:
+        return False, "whyCorrect.hi बहुत छोटा है — 3 पूरे बुलेट (अवधारणा + प्रक्रिया/मुख्य तथ्य + परीक्षा अनुप्रयोग) लिखें"
+
+    # 2. Strict whyWrong: check EVERY wrong option gets its OWN bullet FIRST, then proportional depth
+    wrong_indices = []
+    sub_wrong_count = 3
+    meta_wrong_count = 0
+    if orig_q and orig_q.get("options"):
+        opts = orig_q["options"]
+        en_opts = opts if isinstance(opts, list) else (opts.get("en") or [])
+        c_idx = orig_q.get("correct", -1)
+        wrong_indices = [i for i in range(len(en_opts)) if i != c_idx and i < len(OPT_TAGS)]
+        if wrong_indices:
+            meta_wrong_count = sum(1 for i in wrong_indices if _is_meta_option(en_opts[i]))
+            sub_wrong_count = len(wrong_indices) - meta_wrong_count
+
+    if wrong_indices:
+        miss_en = _find_missing_option_bullets(ww_en, wrong_indices, is_hindi=False)
+        if miss_en:
+            return False, f"whyWrong.en is missing separate bullet(s) for wrong Option(s): {', '.join(miss_en)} — give EVERY wrong option its own line (do not skip or merge)"
+        miss_hi = _find_missing_option_bullets(ww_hi, wrong_indices, is_hindi=True)
+        if miss_hi:
+            return False, f"whyWrong.hi में गलत विकल्प {', '.join(miss_hi)} का अलग बुलेट गायब है — हर गलत विकल्प को अलग लाइन में समझाएँ"
+
+    min_ww_en = max(220, sub_wrong_count * 90 + meta_wrong_count * 40)
+    min_ww_hi = max(190, sub_wrong_count * 75 + meta_wrong_count * 35)
+
+    if len(_plain_text(ww_en)) < min_ww_en:
+        return False, f"whyWrong.en is too short ({len(_plain_text(ww_en))} chars, need >={min_ww_en}) — explain why each wrong option is wrong with 1-2 PYQ examples"
+    if len(_plain_text(ww_hi)) < min_ww_hi:
+        return False, f"whyWrong.hi बहुत छोटा है ({len(_plain_text(ww_hi))} chars, need >={min_ww_hi}) — हर गलत विकल्प के साथ 1-2 PYQ उदाहरण लिखें"
+
+    # 3. Strict didYouKnow depth
+    if len(_plain_text(dyk_en)) < 90 or len(_plain_text(dyk_hi)) < 75:
+        return False, "didYouKnow is too short (include an authentic anecdote/mechanism + bonus PYQ fact)"
+
+    kt_en_low = _plain_text(kt_en).lower()
+    kt_hi_low = _plain_text(kt_hi).lower()
+
+    # Block deprecated Next Exam Twist in all newly enriched questions
+    if "next exam twist" in kt_en_low or "अगला संभावित सवाल" in kt_hi_low:
+        return False, "Do NOT include 'Next Exam Twist' — replace it with 'Examiner's Trap Zone'"
+
+    # 4. Check EN 3-part keyTakeaway structure & real depth per subsection
+    idx_ck_en = _find_first(kt_en_low, ("confusion killer",))
+    idx_tz_en = _find_first(kt_en_low, ("examiner's trap zone", "examiner’s trap zone", "examiner trap zone", "trap zone"))
+    if ("360" not in kt_en_low) or idx_ck_en == -1 or idx_tz_en == -1 or not (idx_ck_en < idx_tz_en):
+        return False, "keyTakeaway.en must contain in order: '360° Revision Capsule:' -> 'Confusion Killer:' -> 'Examiner's Trap Zone:'"
+
+    cap_en = _plain_text(kt_en[:idx_ck_en]) if idx_ck_en > 0 else ""
+    ck_en = _plain_text(kt_en[idx_ck_en:idx_tz_en])
+    tz_en = _plain_text(kt_en[idx_tz_en:])
+
+    if len(cap_en) < 160:
+        return False, "360° Revision Capsule (EN) is too rushed/short — explain every connected fact completely (zero half-baked name-dropping)"
+    if len(ck_en) < 80:
+        return False, "Confusion Killer (EN) is too short — give a clear, complete A vs B distinction"
+    if len(tz_en) < 180 or "trap" not in tz_en.lower():
+        return False, "Examiner's Trap Zone (EN) is too short — include 1-2 genuine topic-level PYQ traps"
+    if not (("myth" in tz_en.lower() or "common mistake" in tz_en.lower()) and ("reality" in tz_en.lower() or "truth" in tz_en.lower())):
+        return False, "Examiner's Trap Zone (EN) must clearly format each trap with 'Myth:' and 'Reality:'"
+
+    # 5. Check HI 3-part keyTakeaway structure & real depth per subsection
+    idx_ck_hi = _find_first(kt_hi_low, ("कन्फ़्यूज़न किलर", "कन्फ्यूजन किलर", "confusion killer"))
+    idx_tz_hi = _find_first(kt_hi_low, ("एग्ज़ामिनर ट्रैप ज़ोन", "एग्जामिनर ट्रैप जोन", "ट्रैप ज़ोन", "ट्रैप जोन", "trap zone"))
+    if idx_ck_hi == -1 or idx_tz_hi == -1 or not (idx_ck_hi < idx_tz_hi):
+        return False, "keyTakeaway.hi must contain in order: '360° रिवीज़न कैप्सूल:' -> 'कन्फ़्यूज़न किलर:' -> 'एग्ज़ामिनर ट्रैप ज़ोन:'"
+
+    cap_hi = _plain_text(kt_hi[:idx_ck_hi]) if idx_ck_hi > 0 else ""
+    ck_hi = _plain_text(kt_hi[idx_ck_hi:idx_tz_hi])
+    tz_hi = _plain_text(kt_hi[idx_tz_hi:])
+
+    if len(cap_hi) < 130:
+        return False, "360° रिवीज़न कैप्सूल (HI) बहुत छोटा है — हर अतिरिक्त तथ्य को साफ़ और पूरा समझाएँ"
+    if len(ck_hi) < 70:
+        return False, "कन्फ़्यूज़न किलर (HI) बहुत छोटा है — पूरा अंतर स्पष्ट करें"
+    if len(tz_hi) < 150 or not (("भ्रम" in tz_hi or "गलती" in tz_hi) and ("सत्य" in tz_hi or "सही" in tz_hi)):
+        return False, "एग्ज़ामिनर ट्रैप ज़ोन (HI) में प्रत्येक ट्रैप के साथ 'भ्रम:' और 'सत्य:' साफ़ लिखें"
 
     return True, "OK"
 
 
-# ================= 360° DEEP MENTOR PROMPT (WITH GOLD ANCHOR FOR LITE) =================
-GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD DEPTH EXAMPLE (Match this exact depth, tone, HTML & structure):
-- whyCorrect.en: "• <b>Concept (Mutualism):</b> A positive symbiotic interaction (+/+) where both organisms derive essential mutual benefits.<br>• <b>Composite Structure of Lichen:</b> Formed by a <b>Fungus (Mycobiont)</b> and an <b>Alga (Phycobiont)</b> living together.<br>• <b>Division of Labour:</b> The alga contains chlorophyll and synthesizes <b>food (carbohydrates)</b> via photosynthesis, while the fungus provides <b>shelter</b> and absorbs <b>water & minerals</b>."
-- whyWrong.en: "• <b>Option A (Parasitism | +/-):</b> One organism benefits at the host's expense. <b>PYQ Examples:</b> Cuscuta (Amarbel), Plasmodium (malaria), Tapeworm.<br>• <b>Option C (Commensalism | +/0):</b> One benefits while the other is unaffected. <b>PYQ Examples:</b> Orchid on mango branch, Barnacles on whale, Cattle Egret.<br>• <b>Option D (Conversion):</b> Not a valid ecological interaction type."
-- keyTakeaway.en: "• <b>360° Revision Capsule:</b> Lichen is the best bio-indicator of <b>SO₂ air pollution</b>, source of <b>Litmus paper (Roccella)</b>, and a <b>Pioneer species</b> on bare rock. Other Mutualism PYQs: <b>Rhizobium</b> in legumes & <b>Mycorrhiza</b> (fungi + higher plant roots).<br>• <b>⚡ Confusion Killer:</b> Lichen = <b>Fungus + Alga</b> | Mycorrhiza = <b>Fungus + Higher Plant Roots</b>.<br>• <b>⚠️ Exam Trap:</b> Aspirants often confuse Commensalism (+/0) with Mutualism (+/+) or mistakenly assume Lichen is a single plant species.<br>• <b>🎯 Next Exam Twist:</b> Expect a direct PYQ asking which gas kills lichens (<b>SO₂</b>) or which organism yields natural litmus dye (<b>Roccella lichen</b>)."
-- didYouKnow.en: "The red and blue <b>litmus paper</b> used in chemistry labs is extracted from <b>Roccella</b> lichen! Because lichens lack a protective waxy cuticle, they directly absorb dissolved <b>SO₂</b> from polluted air and die—making their absence in industrial cities a live pollution alarm."
+# ================= 360° + EXAMINER'S TRAP ZONE GOLD ANCHOR =================
+GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD DEPTH & FORMAT EXAMPLE (Match this completeness — zero rushed fragments, zero emojis inside labels):
+- whyCorrect.en: "• <b>Concept (Mutualism):</b> A positive symbiotic relationship (+/+) where both organisms gain essential benefits required for survival.<br>• <b>Composite Structure of Lichen:</b> Lichen is formed by a <b>Fungus (Mycobiont)</b> and an <b>Alga or Cyanobacterium (Phycobiont)</b> living tightly together.<br>• <b>Division of Labour:</b> The algal partner contains chlorophyll and makes <b>food (carbohydrates)</b> through photosynthesis, while the fungal partner gives <b>structural shelter</b> and absorbs <b>water and minerals</b>."
+- whyWrong.en: "• <b>Option A (Parasitism | +/-):</b> One organism benefits while harming its host. <b>PYQ Examples:</b> Cuscuta (Amarbel) on plants, Plasmodium (malaria), Tapeworm.<br>• <b>Option C (Commensalism | +/0):</b> One benefits while the other is neither helped nor harmed. <b>PYQ Examples:</b> Orchid on a mango branch, Barnacles on whales, Cattle Egret.<br>• <b>Option D (Conversion):</b> Not a biological or ecological interaction type."
+- keyTakeaway.en: "<b>360° Revision Capsule:</b><br>• <b>SO₂ Air Pollution Bio-indicator:</b> Lichens have no waxy outer cuticle, so they absorb dissolved sulphur dioxide (SO₂) straight from rainwater and air and die in polluted industrial zones—hence their absence flags poor air quality.<br>• <b>Litmus Dye Source:</b> Natural red and blue litmus paper used in labs to test acids and bases is extracted from <i>Roccella</i> lichen (acids turn blue litmus red; bases turn red litmus blue).<br>• <b>Pioneer Species:</b> On bare rocky surfaces, lichens secrete weak acids that weather rock into soil, initiating primary ecological succession.<br><b>Confusion Killer:</b><br>• <b>Lichen</b> (Fungus + Alga — both benefit, +/+) vs <b>Mycorrhiza</b> (Fungus + roots of higher plants like pine/orchids — fungus supplies phosphorus/water while the plant gives sugars, +/+) vs <b>Commensalism</b> (e.g., Orchid on a mango branch — orchid gets sunlight/support, mango tree is unaffected, +/0).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Lichen is NOT a True Plant or Moss</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants classify species with 'moss' in their name—like Reindeer Moss (<i>Cladonia</i>) and Iceland Moss (<i>Cetraria</i>)—as bryophytes (true mosses).<br><b>Reality:</b> Despite their names, Reindeer Moss and Iceland Moss are <b>lichens</b> (fungal-algal partnerships), whereas true mosses (bryophytes) are <i>Funaria</i> and <i>Sphagnum</i>.<br><b>Trap 2: SO₂ Indicator vs General Pollution / Nitrogen Fixation Trap</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Students assume lichens detect CO₂/CO or that all lichens fix atmospheric nitrogen.<br><b>Reality:</b> Lichens specifically indicate <b>SO₂ pollution</b> (not CO₂), and only lichens containing <b>cyanobacteria</b> (blue-green algae) as the algal partner can fix atmospheric nitrogen."
+- keyTakeaway.hi: "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>SO₂ वायु प्रदूषण जैव-सूचक:</b> लाइकेन पर पानी रोकने वाली मोमी बाहरी परत (Cuticle) नहीं होती, इसलिए यह वर्षा व हवा से घुली सल्फ़र डाइऑक्साइड (SO₂) को सीधे सोखकर मर जाता है—औद्योगिक शहरों में इसका न होना प्रदूषण का संकेत है।<br>• <b>लिटमस पेपर का स्रोत:</b> प्रयोगशाला में अम्ल-क्षार जाँचने वाला प्राकृतिक लिटमस पेपर <i>Roccella</i> नामक लाइकेन से बनता है (अम्ल नीले लिटमस को लाल और क्षार लाल को नीला करता है)।<br>• <b>अग्रणी प्रजाति (Pioneer Species):</b> नग्न चट्टानों पर लाइकेन हल्के अम्ल छोड़कर चट्टान को मिट्टी में बदलता है और प्राथमिक पारिस्थितिक अनुक्रमण की शुरुआत करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लाइकेन</b> (कवक + शैवाल, दोनों को लाभ +/+) बनाम <b>माइकोराइज़ा</b> (कवक + उच्च पौधे की जड़ जैसे चीड़ — कवक पानी व फॉस्फोरस देता है और पौधा भोजन, +/+) बनाम <b>सहभोजिता</b> (जैसे आम पर ऑर्किड — ऑर्किड को सहारा/धूप मिलती है, आम अप्रभावित, +/0)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'मॉस' नाम वाले सभी जीव मॉस (ब्रायोफाइटा) नहीं होते</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र 'रेनडियर मॉस' (<i>Cladonia</i>) और 'आइसलैंड मॉस' (<i>Cetraria</i>) के नाम में मॉस देखकर उन्हें ब्रायोफाइटा मान लेते हैं।<br><b>सत्य:</b> नाम के बावजूद ये दोनों वास्तव में <b>लाइकेन</b> (कवक-शैवाल संबंध) हैं, जबकि असली मॉस (ब्रायोफाइटा) <i>Funaria</i> और <i>Sphagnum</i> हैं।<br><b>ट्रैप 2: SO₂ संकेतक बनाम नाइट्रोजन स्थिरीकरण</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि लाइकेन CO₂ प्रदूषण बताता है और हर लाइकेन नाइट्रोजन स्थिरीकरण करता है।<br><b>सत्य:</b> लाइकेन मुख्यतः <b>SO₂ प्रदूषण</b> का सूचक है (CO₂ का नहीं), और केवल वे लाइकेन जिनमें <b>सायनोबैक्टीरिया</b> (नील-हरित शैवाल) शामिल होता है, नाइट्रोजन स्थिरीकरण करते हैं।"
+- didYouKnow.en: "During the 19th-century Industrial Revolution in Britain, SO₂ soot killed pale lichens on tree bark, turning trunks dark and favoring dark peppered moths (<i>Biston betularia</i>) over pale ones—linking lichen ecology directly to Darwinian natural selection (industrial melanism)."
 """
 
 
@@ -367,45 +510,42 @@ def build_enrich_prompt(payload: list, single_item: bool, retry_feedback: str = 
     if retry_feedback:
         feedback_block = (
             f"\n⚠️ PREVIOUS DRAFT WAS REJECTED FOR THIS REASON: {retry_feedback}\n"
-            f"Fix that completely now — write full 360° Deep Mentor depth with zero shortcuts!\n"
+            f"Fix this completely now — never rush, skip any wrong option, or leave any introduced fact half-explained!\n"
         )
 
-    return f"""You are a Senior Indian Competitive Exam Mentor (BPSC, SSC, RRB, CDS, NDA, UPSC Prelims & State PCS).
-Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for {target_desc} into **360° Deep Mentor** quality.
+    return f"""You are a Senior Indian Competitive Exam Mentor specializing in BPSC, State PCS, SSC, RRB, CDS & NDA.
+Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for {target_desc} into complete, doubt-free **360° Deep Mentor** notes.
 {feedback_block}
 CRITICAL LOCK RULES:
 1. NEVER change `id` and NEVER contradict `lockedCorrectAnswer`. If `existingNoteReference` mentions a BPSC Starred (*) flawed option or commission dispute, preserve and clearly explain that exact fact!
-2. ZERO SHALLOW STUBS: Never write lazy 1-2 line summaries. After reading your 4 boxes, an aspirant must master the ENTIRE mini-topic, its core technical definitions, examples, and 4-6 connected PYQs with zero doubts left.
-3. ZERO CHILDISH TRIVIA OR REPETITIVE FLUFF: Every sentence must deliver real competitive-exam PYQ value (no kiddie GK, no repetitive Testbook-style essay padding).
-4. SUBJECT-ADAPTIVE DEPTH:
-   - **Science:** Define core technical terms crisply first -> mechanism/components/formula/order -> high-yield exam examples & applications.
-   - **History:** Exact chronology/years -> cause-effect, leaders, treaties, sessions, books -> authentic historical backstory in `didYouKnow`.
-   - **Polity:** Exact Articles, Schedules, Amendments, Committees, SC judgments -> Constitutional Assembly / political backstory in `didYouKnow`.
-   - **Geography:** Location/map anchor -> physical/climatic mechanism -> India & Bihar PYQ linkage.
-   - **Economy:** Crisp definition of economic terms -> RBI/Budget/Committee PYQ linkage -> real Indian economic context.
-   - **Current Affairs:** Core scheme/event/report facts -> linked static GK & Bihar/National PYQ facts.
+2. ZERO HALF-BAKED OR RUSHED FACTS: Whenever you mention ANY extra fact, term, law, scientist, or concept in `whyCorrect`, `whyWrong`, `360° Revision Capsule`, or `Confusion Killer`, explain it cleanly and completely (what it is, how it works, or why it differs) so the student NEVER has to leave the app and search Google to understand it.
+3. DO NOT INCLUDE `Next Exam Twist` OR `अगला संभावित सवाल` anywhere. Replace it strictly with `Examiner's Trap Zone` (`एग्ज़ामिनर ट्रैप ज़ोन`).
+4. NO FLASHY EMOJIS inside `keyTakeaway` headings — use clean plain HTML bold headings (`<b>360° Revision Capsule:</b>`, `<b>Confusion Killer:</b>`, `<b>Examiner's Trap Zone:</b>`).
+5. REAL PYQ TRAPS ONLY (ZERO IMAGINATION): In `Examiner's Trap Zone`, pull 1 to 2 genuinely recurring PYQ pitfalls from the **same question OR its broader chapter/topic** — prioritizing **BPSC-style deep factual nuances, exception cases, and close/confusing option traps** (along with CDS / NDA / SSC / RRB where genuinely relevant). Put exam names in square brackets `[BPSC / CDS]` only when confident; NEVER fabricate fake exam years or shift dates.
+6. CLEAN HTML & UNICODE ONLY: Use ONLY `<b>...</b>`, `<i>...</i>`, and `<br>`. NEVER use Markdown `**` and NEVER use LaTeX (`$`, `\\frac`, `\\times`). Use Unicode symbols (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `²`, `⁸`, `₂`, `H₂SO₄`, `SO₂`, `10⁻¹⁰ m`).
 
 EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
-Use ONLY clean HTML `<b>...</b>` and `<br>` (NEVER markdown `**`, NEVER LaTeX `$` or `\\frac` — use clean Unicode `×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `²`, `₂`, `H₂SO₄`, `SO₂`, `10⁻¹⁰ m`).
 
-1. `whyCorrect` (3 substantive `•` bullets separated by `<br>`):
-   - Bullet 1 (`• <b>Concept:</b> ...` / `• <b>अवधारणा:</b> ...`): Crisp exam-level definition of the key term/principle + why the locked answer is right.
-   - Bullet 2 (`• <b>Mechanism / Key Facts:</b> ...` / `• <b>प्रक्रिया / मुख्य तथ्य:</b> ...`): Deep breakdown (components, formula, order/trend, Article/year) leaving zero conceptual doubt.
-   - Bullet 3: High-yield exam application/specifics directly linked to the correct answer (plus commission dispute note if relevant).
+1. `whyCorrect` (MUST be 3 full `•` bullets separated by `<br>`, >=260 chars EN / >=220 chars HI):
+   - Bullet 1 (`• <b>Concept:</b> ...` / `• <b>अवधारणा:</b> ...`): Complete definition of the core term/principle + why the locked correct answer wins.
+   - Bullet 2 (`• <b>Mechanism / Key Facts:</b> ...` / `• <b>प्रक्रिया / मुख्य तथ्य:</b> ...`): Detailed factual/formula/component/article breakdown leaving zero conceptual doubt.
+   - Bullet 3 (`• <b>Exam Application:</b> ...` / `• <b>परीक्षा अनुप्रयोग:</b> ...`): High-yield exam specifics/application directly tied to the answer (and commission dispute note if relevant).
 
-2. `whyWrong` (SEPARATE `<br>` bullet for EVERY wrong option — NEVER glue options on one line!):
-   - Format EN: `• <b>Option A (Name):</b> Why wrong + 1-2 genuine BPSC/SSC/RRB/CDS PYQ examples or exam identities.<br>• <b>Option B (Name):</b> ...`
-   - Format HI: `• <b>विकल्प A (नाम):</b> गलत क्यों है + 1-2 असली परीक्षा उदाहरण / PYQ तथ्य।<br>• <b>विकल्प B (नाम):</b> ...`
-   - If an option is "More than one" / "None of the above", briefly note why it doesn't apply and put extra PYQ depth into the substantive options.
+2. `whyWrong` (MUST give EVERY SINGLE wrong option its OWN separate `<br>` line — NEVER skip or merge ANY option!):
+   - Format EN: `• <b>Option A (Name):</b> Why it is wrong + 1-2 genuine PYQ examples or clear exam identity.<br>• <b>Option C (Name):</b> ...`
+   - Format HI: `• <b>विकल्प A (नाम):</b> गलत क्यों है + 1-2 असली परीक्षा उदाहरण / PYQ तथ्य।<br>• <b>विकल्प C (नाम):</b> ...`
+   - Even for "More than one of the above" / "None of the above", put each one on its OWN short bullet explaining why it does not apply here, and put deeper PYQ examples on every substantive option (>=90 chars EN / >=75 chars HI per substantive option).
 
-3. `keyTakeaway` (PUT EACH ITEM ON ITS OWN `<br>` LINE so UI micro-cards render separately!):
-   - Line 1: `• <b>360° Revision Capsule:</b> ...` (HI: `• <b>360° रिवीज़न कैप्सूल:</b> ...`) — 2-3 high-yield connected PYQ facts/sister examples from this mini-topic.
-   - Line 2: `<br>• <b>⚡ Confusion Killer:</b> ...` (HI: `<br>• <b>⚡ कन्फ़्यूज़न किलर:</b> ...`) — sharp `A vs B` contrast of closely confused exam terms, formulas, articles, or treaties.
-   - Line 3 (ONLY if a genuine PYQ examiner trap exists — NEVER invent fake traps!): `<br>• <b>⚠️ Exam Trap:</b> ...` (HI: `<br>• <b>⚠️ परीक्षा ट्रैप:</b> ...`) — real mistake students make in BPSC/SSC/RRB/CDS PYQs.
-   - Line 4: `<br>• <b>🎯 Next Exam Twist:</b> ...` (HI: `<br>• <b>🎯 अगला संभावित सवाल:</b> ...`) — exact sister-question or twisted angle frequently asked next.
+3. `keyTakeaway` (EXACTLY 3 calm, complete sub-sections in this exact order — NO `Next Exam Twist`, NO rushed one-liners!):
+   - Part 1: `<b>360° Revision Capsule:</b><br>• <b>Point 1 Title:</b> Complete, self-contained explanation.<br>• <b>Point 2 Title:</b> ...`
+     (Hindi: `<b>360° रिवीज़न कैप्सूल:</b><br>• <b>बिंदु 1:</b> ...`)
+   - Part 2: `<br><b>Confusion Killer:</b><br>• Clear, complete side-by-side comparison (`A vs B` or `A vs B vs C`) specifying the exact differentiating rule so zero doubt remains.`
+     (Hindi: `<br><b>कन्फ़्यूज़न किलर:</b><br>• ...`)
+   - Part 3: `<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Clear Trap Title</b> [BPSC / relevant exams]<br><b>Myth:</b> Exact misconception or close-option trap students fall for.<br><b>Reality:</b> Complete verified rule, exception, or NCERT/BPSC nuance.<br><b>Trap 2: ...</b>` *(include 2 traps when the chapter genuinely has 2 strong recurring PYQ traps; otherwise 1 deep, rock-solid trap — never fabricate!)*
+     (Hindi: `<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: साफ़ शीर्षक</b> [BPSC / संबंधित परीक्षाएँ]<br><b>भ्रम:</b> ...<br><b>सत्य:</b> ...`)
 
-4. `didYouKnow` (Engaging + 100% Exam-Relevant, 2-3 crisp sentences):
-   - Authentic scientific/historical/constitutional anecdote, origin story, or real-world mechanism tied to a bonus competitive-exam PYQ fact.
+4. `didYouKnow` (Engaging + 100% Exam-Relevant, 2–3 crisp sentences):
+   - Authentic scientific/historical/constitutional anecdote, origin story, or real-world link that permanently locks the concept and connects to a bonus PYQ fact (no kiddie trivia).
 
 {GOLD_ANCHOR_EXAMPLE}
 
@@ -444,10 +584,10 @@ def main():
 
     total_eligible = len(pending_indices) + len(done_ids)
     target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
-    print(f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | Already Enriched: {len(done_ids)} | Pending: {len(pending_indices)} | Target This Run: {target_this_run}")
+    print(f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | Already Enriched (Untouched): {len(done_ids)} | Pending: {len(pending_indices)} | Target This Run: {target_this_run}")
 
     if not pending_indices:
-        print("🎉 All eligible non-language questions are already upgraded to 360° Deep Mentor quality!")
+        print("🎉 All eligible non-language questions are already upgraded!")
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
@@ -477,12 +617,11 @@ def main():
             results, used_model = switcher.generate_enriched(prompt, deadline_ts, single_item)
             res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
 
-            # Single-item quality auto-retry if Lite wrote a shallow draft
             if single_item:
                 qid = batch_ids[0]
                 item = res_map.get(qid)
                 if item:
-                    ok, reason = validate_360_quality(item)
+                    ok, reason = validate_360_quality(item, batch_qs[0])
                     if not ok:
                         print(f"   🔁 Quality gate rejected draft ({reason}) — retrying once with strict depth feedback...")
                         time.sleep(SLEEP_BETWEEN_CALLS)
@@ -496,12 +635,12 @@ def main():
                 if not item or qid not in id_to_idx:
                     print(f"   ⚠️ Missing response for {qid}; will retry in next run.")
                     continue
-                ok, reason = validate_360_quality(item)
+                target = master[id_to_idx[qid]]
+                ok, reason = validate_360_quality(item, target)
                 if not ok:
                     print(f"   ⚠️ Quality gate skipped {qid} ({reason}); will retry in next run.")
                     continue
 
-                target = master[id_to_idx[qid]]
                 target["whyCorrect"] = format_bilingual_rich(item["whyCorrect"])
                 target["whyWrong"] = format_bilingual_rich(item["whyWrong"])
                 target["keyTakeaway"] = format_bilingual_rich(item["keyTakeaway"])
