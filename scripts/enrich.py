@@ -1,6 +1,8 @@
 import json
 import os
+import queue
 import re
+import threading
 import time
 from pathlib import Path
 from pydantic import BaseModel
@@ -21,6 +23,7 @@ ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
 if ENRICH_MODE == "full_power":
     BATCH_SIZE = 6
     SLEEP_BETWEEN_CALLS = 5.0
+    CALL_TIMEOUT_SEC = 120
     MODEL_POOL = [
         "gemini-4-hydrogen",
         "gemini-helium",
@@ -33,6 +36,7 @@ else:
     ENRICH_MODE = "lite_micro"
     BATCH_SIZE = 1       # 1 Q/call gives maximum depth & zero fatigue on Lite models
     SLEEP_BETWEEN_CALLS = 3.2
+    CALL_TIMEOUT_SEC = 90
     MODEL_POOL = [
         "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite",
@@ -43,12 +47,13 @@ if os.environ.get("MAX_QUESTIONS"):
 elif os.environ.get("MAX_BATCHES"):
     MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_BATCHES"]) * BATCH_SIZE)
 else:
-    MAX_QUESTIONS_PER_RUN = 120
+    MAX_QUESTIONS_PER_RUN = 60
 
-MAX_RUN_SECONDS = 1320   # 22-min safety guard for GitHub's 30-min job limit
+MAX_RUN_SECONDS = 1200   # 20-min clean stop guard (plenty of buffer before 30/35-min GitHub limit)
 
 OPT_TAGS = ["A", "B", "C", "D", "E"]
 HI_TAGS = ["क", "ख", "ग", "घ", "ङ"]
+HI_ALT_TAGS = ["अ", "ब", "स", "द", "इ"]
 
 
 # ================= STRICT OUTPUT SCHEMA =================
@@ -65,6 +70,27 @@ class EnrichedItem(BaseModel):
     didYouKnow: BilingualText
 
 
+# ================= TIMEOUT WRAPPER (PREVENTS HANGING API CALLS) =================
+def call_with_timeout(fn, timeout_sec: float):
+    q = queue.Queue(maxsize=1)
+
+    def _runner():
+        try:
+            q.put((True, fn()))
+        except Exception as exc:
+            q.put((False, exc))
+
+    t = threading.Thread(target=_runner, daemon=True)
+    t.start()
+    try:
+        ok, payload = q.get(timeout=max(5.0, float(timeout_sec)))
+    except queue.Empty:
+        raise RuntimeError(f"deadline exceeded: API call timed out after {int(timeout_sec)}s")
+    if ok:
+        return payload
+    raise payload
+
+
 # ================= CLEAN MODEL SWITCHER =================
 class CleanModelSwitcher:
     def __init__(self, api_key: str, models: list[str], mode_name: str):
@@ -79,7 +105,7 @@ class CleanModelSwitcher:
         self.cooldown_until = {}
         self.quota_hits = {}
         self.active_model = self.models[0]
-        print(f"🚀 Mode: [{mode_name}] | Batch Size: {BATCH_SIZE} Q/call | Models: {self.models}")
+        print(f"🚀 Mode: [{mode_name}] | Batch Size: {BATCH_SIZE} Q/call | Call Timeout: {CALL_TIMEOUT_SEC}s | Models: {self.models}", flush=True)
 
     def _pick_next_model(self):
         now = time.time()
@@ -90,9 +116,7 @@ class CleanModelSwitcher:
         if not candidates:
             return None, 0
 
-        if self.active_model in candidates and self.cooldown_until.get(self.active_model, 0) <= now:
-            return self.active_model, 0
-
+        # Always prefer highest-priority model whose cooldown has ended
         for m in candidates:
             if self.cooldown_until.get(m, 0) <= now:
                 return m, 0
@@ -108,7 +132,8 @@ class CleanModelSwitcher:
         schema = EnrichedItem if single_item else list[EnrichedItem]
 
         while attempts < max_attempts:
-            if time.time() >= deadline_ts:
+            remaining = deadline_ts - time.time()
+            if remaining <= 15:
                 raise TimeoutError("TIME_GUARD_REACHED")
 
             model_name, wait_sec = self._pick_next_model()
@@ -116,29 +141,33 @@ class CleanModelSwitcher:
                 raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
 
             if wait_sec > 0:
-                if time.time() + wait_sec >= deadline_ts:
+                if wait_sec + 15 >= remaining:
                     raise TimeoutError("TIME_GUARD_REACHED")
                 if wait_sec > 90:
                     raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
-                print(f"⏳ Models cooling down. Waiting {wait_sec}s for {model_name}...")
+                print(f"⏳ Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
                 time.sleep(wait_sec)
 
             if model_name != self.active_model:
-                print(f"🔄 Switching model: {self.active_model} → {model_name}")
+                print(f"🔄 Switching model: {self.active_model} → {model_name}", flush=True)
                 self.active_model = model_name
 
+            call_budget = min(CALL_TIMEOUT_SEC, max(10, int(deadline_ts - time.time()) - 10))
             attempts += 1
             try:
-                resp = self.client.models.generate_content(
-                    model=model_name,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json",
-                        response_schema=schema,
-                        temperature=0.25,
-                        max_output_tokens=16384 if single_item else 65536,
-                    ),
-                )
+                def _do_call():
+                    return self.client.models.generate_content(
+                        model=model_name,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            response_schema=schema,
+                            temperature=0.25,
+                            max_output_tokens=16384 if single_item else 65536,
+                        ),
+                    )
+
+                resp = call_with_timeout(_do_call, call_budget)
                 self.quota_hits[model_name] = 0
                 busy_streak = 0
                 if resp.parsed:
@@ -152,26 +181,26 @@ class CleanModelSwitcher:
                 short_err = str(e).replace("\n", " ")[:180]
 
                 if any(k in msg for k in ("404", "not_found", "no longer available", "403", "permission_denied", "not supported")):
-                    print(f"🚫 Dropping unavailable model {model_name}: {short_err}")
+                    print(f"🚫 Dropping unavailable model {model_name}: {short_err}", flush=True)
                     self.dead_models.add(model_name)
                 elif any(k in msg for k in ("429", "quota", "resource_exhausted", "rate limit")):
                     hits = self.quota_hits.get(model_name, 0) + 1
                     self.quota_hits[model_name] = hits
                     if hits >= 2 or "per day" in msg or "daily" in msg:
-                        print(f"🛑 Daily quota exhausted on {model_name}; switching to next model.")
+                        print(f"🛑 Daily quota exhausted on {model_name}; switching to next model.", flush=True)
                         self.exhausted_models.add(model_name)
                     else:
-                        print(f"⏳ Rate limit (429) on {model_name}; cooling 65s & switching...")
+                        print(f"⏳ Rate limit (429) on {model_name}; cooling 65s & switching...", flush=True)
                         self.cooldown_until[model_name] = time.time() + 65
-                elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline")):
+                elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline", "timed out")):
                     busy_streak += 1
-                    cool = 20 if busy_streak < 8 else 40
-                    print(f"⚠️ Server busy ({model_name}) [503 #{busy_streak}]; cooling {cool}s & switching...")
+                    cool = 25 if busy_streak < 8 else 45
+                    print(f"⚠️ Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching...", flush=True)
                     self.cooldown_until[model_name] = time.time() + cool
                     if busy_streak >= 14:
                         raise TimeoutError("SERVER_OVERLOADED_503")
                 else:
-                    print(f"⚠️ Unexpected error on {model_name}: {short_err}")
+                    print(f"⚠️ Unexpected error on {model_name}: {short_err}", flush=True)
                     self.cooldown_until[model_name] = time.time() + 25
                     if attempts >= 6:
                         raise
@@ -230,7 +259,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v3.1_clean_slice",
+        "schema_version": "360_deep_mentor_v3.2_timeout_safe",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -246,9 +275,9 @@ def format_rich_html(text: str) -> str:
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
     s = re.sub(r"\s+•\s+", "\n• ", s)
-    s = re.sub(r"([.।;])\s+(\([a-eA-E]\)\s+|Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङ])", r"\1\n• \2", s)
+    s = re.sub(r"([.।;])\s+(\([a-eA-E]\)\s+|Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङअ-इ])", r"\1\n• \2", s)
     s = re.sub(
-        r"([^\n•>])\s+(<b>\s*(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङ]))",
+        r"([^\n•>])\s+(<b>\s*(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[a-eA-Eक-ङअ-इ]))",
         r"\1\n• \2",
         s,
         flags=re.IGNORECASE,
@@ -329,14 +358,15 @@ def _find_missing_option_bullets(html_block: str, wrong_indices: list[int], is_h
             continue
         tag = OPT_TAGS[idx]
         hi_tag = HI_TAGS[idx]
+        hi_alt = HI_ALT_TAGS[idx]
         if is_hindi:
             pat = re.compile(
-                rf"^(?:विकल्प|Option)\s*\(?(?:{tag}|{tag.lower()}|{hi_tag})\)?(?:[\s:)\-]|$)|^\(?(?:{tag}|{tag.lower()}|{hi_tag})\)[\s:(\-]|^(?:{tag}|{hi_tag})\s*:",
+                rf"^(?:विकल्प|Option)\s*\(?(?:{tag}|{tag.lower()}|{hi_tag}|{hi_alt})\)?(?:[\s:)\-.]|$)|^\(?(?:{tag}|{tag.lower()}|{hi_tag}|{hi_alt})[\)\].:]\s|^(?:{tag}|{hi_tag}|{hi_alt})\s*[:\-]",
                 re.IGNORECASE,
             )
         else:
             pat = re.compile(
-                rf"^Options?\s*\(?{tag}\)?(?:[\s:)\-]|$)|^\({tag}\)\s|^\[{tag}\]\s|^{tag}[\):]\s",
+                rf"^Options?\s*\(?{tag}\)?(?:[\s:)\-.]|$)|^\({tag}\)\s|^\[{tag}\]\s|^{tag}[\):.]\s",
                 re.IGNORECASE,
             )
         if not any(pat.search(ln) for ln in lines):
@@ -450,7 +480,6 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     kt_hi_plain = _plain_text(kt_hi)
     kt_hi_low = kt_hi_plain.lower()
 
-    # Block deprecated Next Exam Twist in all newly enriched questions
     if "next exam twist" in kt_en_low or "अगला संभावित सवाल" in kt_hi_low:
         return False, "Do NOT include 'Next Exam Twist' — replace it with 'Examiner's Trap Zone'"
 
@@ -599,10 +628,10 @@ def main():
 
     total_eligible = len(pending_indices) + len(done_ids)
     target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
-    print(f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | Already Enriched (Untouched): {len(done_ids)} | Pending: {len(pending_indices)} | Target This Run: {target_this_run}")
+    print(f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | Already Enriched (Untouched): {len(done_ids)} | Pending: {len(pending_indices)} | Target This Run: {target_this_run}", flush=True)
 
     if not pending_indices:
-        print("🎉 All eligible non-language questions are already upgraded!")
+        print("🎉 All eligible non-language questions are already upgraded!", flush=True)
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
@@ -612,106 +641,107 @@ def main():
     enriched_this_run = 0
     upgraded_log = []
 
-    for start in range(0, len(pending_indices), BATCH_SIZE):
-        elapsed = time.time() - run_start
-        if processed_attempts >= target_this_run or elapsed >= MAX_RUN_SECONDS:
-            reason = f"time guard ({int(elapsed)}s)" if elapsed >= MAX_RUN_SECONDS else f"target limit ({target_this_run} Qs)"
-            print(f"⏸️ Reached {reason}. Safely saved — run workflow again to auto-resume!")
-            break
+    try:
+        for start in range(0, len(pending_indices), BATCH_SIZE):
+            elapsed = time.time() - run_start
+            if processed_attempts >= target_this_run or elapsed >= MAX_RUN_SECONDS - 15:
+                reason = f"time guard ({int(elapsed)}s)" if elapsed >= MAX_RUN_SECONDS - 15 else f"target limit ({target_this_run} Qs)"
+                print(f"⏸️ Reached {reason}. Safely saved — run workflow again to auto-resume!", flush=True)
+                break
 
-        idx_slice = pending_indices[start : start + BATCH_SIZE]
-        batch_qs = [master[i] for i in idx_slice]
-        batch_ids = [str(q.get("id")) for q in batch_qs]
-        single_item = len(batch_qs) == 1
+            idx_slice = pending_indices[start : start + BATCH_SIZE]
+            batch_qs = [master[i] for i in idx_slice]
+            batch_ids = [str(q.get("id")) for q in batch_qs]
+            single_item = len(batch_qs) == 1
 
-        print(f"\n✨ Step {processed_attempts + 1}/{target_this_run} | Enriching {len(batch_qs)} Q(s) [{switcher.active_model}] | {batch_ids[0]}")
+            print(f"\n✨ Step {processed_attempts + 1}/{target_this_run} | Enriching {len(batch_qs)} Q(s) [{switcher.active_model}] | {batch_ids[0]}", flush=True)
 
-        try:
-            payload = build_batch_payload(batch_qs)
-            prompt = build_enrich_prompt(payload, single_item)
-            results, used_model = switcher.generate_enriched(prompt, deadline_ts, single_item)
-            res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
+            try:
+                payload = build_batch_payload(batch_qs)
+                prompt = build_enrich_prompt(payload, single_item)
+                results, used_model = switcher.generate_enriched(prompt, deadline_ts, single_item)
+                res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
 
-            if single_item:
-                qid = batch_ids[0]
-                item = res_map.get(qid)
-                if item:
-                    ok, reason = validate_360_quality(item, batch_qs[0])
+                if single_item:
+                    qid = batch_ids[0]
+                    item = res_map.get(qid)
+                    if item:
+                        ok, reason = validate_360_quality(item, batch_qs[0])
+                        if not ok:
+                            print(f"   🔁 Quality gate rejected draft ({reason}) — retrying once with strict depth feedback...", flush=True)
+                            time.sleep(SLEEP_BETWEEN_CALLS)
+                            retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason)
+                            results, used_model = switcher.generate_enriched(retry_prompt, deadline_ts, True)
+                            res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
+
+                batch_updated = 0
+                for qid in batch_ids:
+                    item = res_map.get(qid)
+                    if not item or qid not in id_to_idx:
+                        print(f"   ⚠️ Missing response for {qid}; will retry in next run.", flush=True)
+                        continue
+                    target = master[id_to_idx[qid]]
+                    ok, reason = validate_360_quality(item, target)
                     if not ok:
-                        print(f"   🔁 Quality gate rejected draft ({reason}) — retrying once with strict depth feedback...")
-                        time.sleep(SLEEP_BETWEEN_CALLS)
-                        retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason)
-                        results, used_model = switcher.generate_enriched(retry_prompt, deadline_ts, True)
-                        res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
+                        print(f"   ⚠️ Quality gate skipped {qid} ({reason}); will retry in next run.", flush=True)
+                        continue
 
-            batch_updated = 0
-            for qid in batch_ids:
-                item = res_map.get(qid)
-                if not item or qid not in id_to_idx:
-                    print(f"   ⚠️ Missing response for {qid}; will retry in next run.")
-                    continue
-                target = master[id_to_idx[qid]]
-                ok, reason = validate_360_quality(item, target)
-                if not ok:
-                    print(f"   ⚠️ Quality gate skipped {qid} ({reason}); will retry in next run.")
-                    continue
+                    target["whyCorrect"] = format_bilingual_rich(item["whyCorrect"])
+                    target["whyWrong"] = format_bilingual_rich(item["whyWrong"])
+                    target["keyTakeaway"] = format_bilingual_rich(item["keyTakeaway"])
+                    target["didYouKnow"] = format_bilingual_rich(item["didYouKnow"])
+                    done_ids.add(qid)
+                    batch_updated += 1
+                    enriched_this_run += 1
 
-                target["whyCorrect"] = format_bilingual_rich(item["whyCorrect"])
-                target["whyWrong"] = format_bilingual_rich(item["whyWrong"])
-                target["keyTakeaway"] = format_bilingual_rich(item["keyTakeaway"])
-                target["didYouKnow"] = format_bilingual_rich(item["didYouKnow"])
-                done_ids.add(qid)
-                batch_updated += 1
-                enriched_this_run += 1
+                    src = target.get("source") if isinstance(target.get("source"), dict) else {}
+                    q_pair = extract_text_pair(target.get("q"))
+                    upgraded_log.append({
+                        "model": used_model,
+                        "id": qid,
+                        "exam": f"{src.get('exam', '')} {target.get('year', '')}".strip(),
+                        "subject": target.get("subject", ""),
+                        "subSubject": target.get("subSubject", ""),
+                        "topic": target.get("topic", "General"),
+                        "q_hi": q_pair["hi"][:90],
+                        "q_en": q_pair["en"][:90],
+                    })
 
-                src = target.get("source") if isinstance(target.get("source"), dict) else {}
-                q_pair = extract_text_pair(target.get("q"))
-                upgraded_log.append({
-                    "model": used_model,
-                    "id": qid,
-                    "exam": f"{src.get('exam', '')} {target.get('year', '')}".strip(),
-                    "subject": target.get("subject", ""),
-                    "subSubject": target.get("subSubject", ""),
-                    "topic": target.get("topic", "General"),
-                    "q_hi": q_pair["hi"][:90],
-                    "q_en": q_pair["en"][:90],
-                })
+                if batch_updated > 0:
+                    save_master_questions(master)
+                    save_enrich_progress(done_ids)
+                    print(f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] | Total Enriched: {len(done_ids)}/{total_eligible}", flush=True)
 
-            if batch_updated > 0:
-                save_master_questions(master)
-                save_enrich_progress(done_ids)
-                print(f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] | Total Enriched: {len(done_ids)}/{total_eligible}")
+                processed_attempts += len(batch_qs)
+                time.sleep(SLEEP_BETWEEN_CALLS)
 
-            processed_attempts += len(batch_qs)
-            time.sleep(SLEEP_BETWEEN_CALLS)
+            except TimeoutError as te:
+                code = str(te)
+                if code == "TIME_GUARD_REACHED":
+                    print("⏸️ Reached 20-minute safety guard. Completed questions safely saved for Auto-Resume!", flush=True)
+                elif code == "SERVER_OVERLOADED_503":
+                    print("⚠️ Google servers are temporarily busy (503). Completed questions safely saved — retry after 15 mins!", flush=True)
+                else:
+                    print(f"🛑 All [{ENRICH_MODE}] model buckets hit daily quota. Completed questions safely saved!", flush=True)
+                break
+            except Exception as e:
+                print(f"❌ Error on {batch_ids}: {e}", flush=True)
+                processed_attempts += len(batch_qs)
+                time.sleep(SLEEP_BETWEEN_CALLS)
+    finally:
+        if upgraded_log:
+            print("\n" + "=" * 68, flush=True)
+            print(f"📋 UPGRADED QUESTIONS LIST ({len(upgraded_log)} Qs) — Open in App → Topics:", flush=True)
+            print("=" * 68, flush=True)
+            for idx, row in enumerate(upgraded_log, start=1):
+                path_lbl = " › ".join(x for x in (row["subject"], row["subSubject"], row["topic"]) if x)
+                print(f"{idx}. [{row['model']}] {path_lbl} | {row['exam']} (ID: {row['id']})", flush=True)
+                print(f"   HI: {row['q_hi']}", flush=True)
+                print(f"   EN: {row['q_en']}", flush=True)
+            print("=" * 68, flush=True)
 
-        except TimeoutError as te:
-            code = str(te)
-            if code == "TIME_GUARD_REACHED":
-                print("⏸️ Reached 22-minute safety guard. Completed questions safely saved for Auto-Resume!")
-            elif code == "SERVER_OVERLOADED_503":
-                print("⚠️ Google servers are temporarily busy (503). Completed questions safely saved — retry after 15 mins!")
-            else:
-                print(f"🛑 All [{ENRICH_MODE}] model buckets hit daily quota. Completed questions safely saved!")
-            break
-        except Exception as e:
-            print(f"❌ Error on {batch_ids}: {e}")
-            processed_attempts += len(batch_qs)
-            time.sleep(SLEEP_BETWEEN_CALLS)
-
-    if upgraded_log:
-        print("\n" + "=" * 68)
-        print(f"📋 UPGRADED QUESTIONS LIST ({len(upgraded_log)} Qs) — Open in App → Topics:")
-        print("=" * 68)
-        for idx, row in enumerate(upgraded_log, start=1):
-            path_lbl = " › ".join(x for x in (row["subject"], row["subSubject"], row["topic"]) if x)
-            print(f"{idx}. [{row['model']}] {path_lbl} | {row['exam']} (ID: {row['id']})")
-            print(f"   HI: {row['q_hi']}")
-            print(f"   EN: {row['q_en']}")
-        print("=" * 68)
-
-    remaining = max(0, len(pending_indices) - enriched_this_run)
-    print(f"\n✅ Enricher Run Summary: +{enriched_this_run} Upgraded | Total Done: {len(done_ids)} | Remaining: {remaining} | Elapsed: {int(time.time() - run_start)}s")
+        remaining = max(0, len(pending_indices) - enriched_this_run)
+        print(f"\n✅ Enricher Run Summary: +{enriched_this_run} Upgraded | Total Done: {len(done_ids)} | Remaining: {remaining} | Elapsed: {int(time.time() - run_start)}s", flush=True)
 
 
 if __name__ == "__main__":
