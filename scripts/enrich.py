@@ -16,40 +16,42 @@ PROGRESS_FILE = ROOT / "scripts" / "enrich_progress.json"
 
 SKIP_SUBJECTS = {"english language", "hindi language"}
 
-ENRICH_MODE = os.environ.get("ENRICH_MODE", "lite_micro").strip().lower()
+ENRICH_MODE = os.environ.get("ENRICH_MODE", "auto_hybrid").strip().lower()
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
 
-# Support clean MAX_QUESTIONS input (with backward compatibility for MAX_BATCHES)
-if ENRICH_MODE == "full_power":
-    BATCH_SIZE = 6
-    SLEEP_BETWEEN_CALLS = 5.0
-    CALL_TIMEOUT_SEC = 120
-    MODEL_POOL = [
-        "gemini-4-hydrogen",
-        "gemini-helium",
-        "gemini-3.8-flash",
-        "gemini-3.6-flash",
-        "gemini-3.7-flash",
-        "gemini-3.5-flash",
-    ]
-else:
-    ENRICH_MODE = "lite_micro"
-    BATCH_SIZE = 1       # 1 Q/call gives maximum depth & zero fatigue on Lite models
-    SLEEP_BETWEEN_CALLS = 3.2
-    CALL_TIMEOUT_SEC = 90
-    MODEL_POOL = [
-        "gemini-3.5-flash-lite",
-        "gemini-3.1-flash-lite",
-    ]
+# Tier 1: Full-Power High Models (strictly from active free-tier buckets)
+HIGH_MODELS = [
+    "gemini-4-hydrogen",
+    "gemini-helium",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3-flash",       # Auto-drops cleanly if API expects a different ID
+]
+HIGH_BATCH_SIZE = 4         # Sweet spot: 4 Qs/call saves calls while keeping full 360° depth
+HIGH_SLEEP_SEC = 12.5       # Gentle spacing for 5 RPM free-tier limit (avoids wasted 429s)
+HIGH_TIMEOUT_SEC = 150      # Longer timeout for 4-Q bilingual JSON output
+
+# Tier 2: High-Volume Lite Fallback (1 Q/call for max depth)
+LITE_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
+LITE_BATCH_SIZE = 1
+LITE_SLEEP_SEC = 3.2
+LITE_TIMEOUT_SEC = 90
+
+if ENRICH_MODE not in ("auto_hybrid", "full_power", "lite_micro"):
+    ENRICH_MODE = "auto_hybrid"
 
 if os.environ.get("MAX_QUESTIONS"):
     MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_QUESTIONS"]))
 elif os.environ.get("MAX_BATCHES"):
-    MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_BATCHES"]) * BATCH_SIZE)
+    default_bs = LITE_BATCH_SIZE if ENRICH_MODE == "lite_micro" else HIGH_BATCH_SIZE
+    MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_BATCHES"]) * default_bs)
 else:
-    MAX_QUESTIONS_PER_RUN = 60
+    MAX_QUESTIONS_PER_RUN = 100
 
-MAX_RUN_SECONDS = 1200   # 20-min clean stop guard (plenty of buffer before 30/35-min GitHub limit)
+MAX_RUN_SECONDS = 1200   # 20-min clean stop guard (big buffer before 35-min GitHub limit)
 
 OPT_TAGS = ["A", "B", "C", "D", "E"]
 HI_TAGS = ["क", "ख", "ग", "घ", "ङ"]
@@ -91,21 +93,31 @@ def call_with_timeout(fn, timeout_sec: float):
     raise payload
 
 
-# ================= CLEAN MODEL SWITCHER =================
+# ================= STRICT TIERED MODEL SWITCHER =================
 class CleanModelSwitcher:
-    def __init__(self, api_key: str, models: list[str], mode_name: str):
+    def __init__(self, api_key: str, models: list[str], tier_label: str, batch_size: int, call_timeout_sec: int):
         key = api_key.strip()
         if not key:
             raise ValueError("GEMINI_API_KEY secret is empty!")
 
         self.client = genai.Client(api_key=key)
+        self.tier_label = tier_label
+        self.batch_size = batch_size
+        self.call_timeout_sec = call_timeout_sec
         self.models = list(models)
         self.dead_models = set()
         self.exhausted_models = set()
         self.cooldown_until = {}
         self.quota_hits = {}
         self.active_model = self.models[0]
-        print(f"🚀 Mode: [{mode_name}] | Batch Size: {BATCH_SIZE} Q/call | Call Timeout: {CALL_TIMEOUT_SEC}s | Models: {self.models}", flush=True)
+        print(
+            f"🚀 Tier: [{tier_label}] | Batch Size: {batch_size} Q/call | "
+            f"Call Timeout: {call_timeout_sec}s | Models: {self.models}",
+            flush=True,
+        )
+
+    def has_remaining_models(self) -> bool:
+        return any(m not in self.dead_models and m not in self.exhausted_models for m in self.models)
 
     def _pick_next_model(self):
         now = time.time()
@@ -116,7 +128,7 @@ class CleanModelSwitcher:
         if not candidates:
             return None, 0
 
-        # Always prefer highest-priority model whose cooldown has ended
+        # Always prefer highest-priority model in THIS tier whose cooldown has ended
         for m in candidates:
             if self.cooldown_until.get(m, 0) <= now:
                 return m, 0
@@ -128,7 +140,7 @@ class CleanModelSwitcher:
     def generate_enriched(self, prompt: str, deadline_ts: float, single_item: bool) -> tuple[list, str]:
         attempts = 0
         busy_streak = 0
-        max_attempts = max(16, len(self.models) * 6)
+        max_attempts = max(20, len(self.models) * 6)
         schema = EnrichedItem if single_item else list[EnrichedItem]
 
         while attempts < max_attempts:
@@ -144,15 +156,15 @@ class CleanModelSwitcher:
                 if wait_sec + 15 >= remaining:
                     raise TimeoutError("TIME_GUARD_REACHED")
                 if wait_sec > 90:
-                    raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
-                print(f"⏳ Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
+                    wait_sec = min(wait_sec, 65)
+                print(f"⏳ [{self.tier_label}] Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
                 time.sleep(wait_sec)
 
             if model_name != self.active_model:
-                print(f"🔄 Switching model: {self.active_model} → {model_name}", flush=True)
+                print(f"🔄 [{self.tier_label}] Switching model: {self.active_model} → {model_name}", flush=True)
                 self.active_model = model_name
 
-            call_budget = min(CALL_TIMEOUT_SEC, max(10, int(deadline_ts - time.time()) - 10))
+            call_budget = min(self.call_timeout_sec, max(10, int(deadline_ts - time.time()) - 10))
             attempts += 1
             try:
                 def _do_call():
@@ -181,31 +193,35 @@ class CleanModelSwitcher:
                 short_err = str(e).replace("\n", " ")[:180]
 
                 if any(k in msg for k in ("404", "not_found", "no longer available", "403", "permission_denied", "not supported")):
-                    print(f"🚫 Dropping unavailable model {model_name}: {short_err}", flush=True)
+                    print(f"🚫 [{self.tier_label}] Dropping unavailable model {model_name}: {short_err}", flush=True)
                     self.dead_models.add(model_name)
                 elif any(k in msg for k in ("429", "quota", "resource_exhausted", "rate limit")):
+                    is_daily = any(k in msg for k in ("per day", "per_day", "perday", "daily"))
                     hits = self.quota_hits.get(model_name, 0) + 1
                     self.quota_hits[model_name] = hits
-                    if hits >= 2 or "per day" in msg or "daily" in msg:
-                        print(f"🛑 Daily quota exhausted on {model_name}; switching to next model.", flush=True)
+                    if is_daily or hits >= 3:
+                        print(f"🛑 [{self.tier_label}] Daily quota exhausted on {model_name}; switching to next model in this tier.", flush=True)
                         self.exhausted_models.add(model_name)
                     else:
-                        print(f"⏳ Rate limit (429) on {model_name}; cooling 65s & switching...", flush=True)
+                        print(f"⏳ [{self.tier_label}] Rate limit (429 #{hits}) on {model_name}; cooling 65s & staying in {self.tier_label}...", flush=True)
                         self.cooldown_until[model_name] = time.time() + 65
                 elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline", "timed out")):
                     busy_streak += 1
                     cool = 25 if busy_streak < 8 else 45
-                    print(f"⚠️ Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching...", flush=True)
+                    print(f"⚠️ [{self.tier_label}] Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching within {self.tier_label}...", flush=True)
                     self.cooldown_until[model_name] = time.time() + cool
                     if busy_streak >= 14:
                         raise TimeoutError("SERVER_OVERLOADED_503")
                 else:
-                    print(f"⚠️ Unexpected error on {model_name}: {short_err}", flush=True)
+                    print(f"⚠️ [{self.tier_label}] Unexpected error on {model_name}: {short_err}", flush=True)
                     self.cooldown_until[model_name] = time.time() + 25
                     if attempts >= 6:
                         raise
 
-        raise TimeoutError("SERVER_OVERLOADED_503" if busy_streak > 0 else "ALL_MODELS_QUOTA_REACHED")
+        # Distinguish genuine daily quota exhaustion from temporary 503 overload
+        if not self.has_remaining_models():
+            raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
+        raise TimeoutError("SERVER_OVERLOADED_503")
 
 
 # ================= HELPERS =================
@@ -259,7 +275,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v3.2_timeout_safe",
+        "schema_version": "360_deep_mentor_v4_auto_hybrid",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -282,7 +298,6 @@ def format_rich_html(text: str) -> str:
         s,
         flags=re.IGNORECASE,
     )
-    # Break any glued section headers, Trap headings, or Myth/Reality labels onto separate lines
     s = re.sub(
         r"([^\n•>])\s+((?:<b>\s*)?(?:360°?\s*(?:Revision|रिवीज़न|रिवीजन)|Confusion\s*Killer|कन्फ़्यूज़न\s*किलर|कन्फ्यूजन\s*किलर|Examiner'?s?\s*Trap\s*Zone|एग्ज़ामिनर(?:'स| का)?\s*ट्रैप\s*ज़ोन|एग्जामिनर\s*ट्रैप\s*जोन|Trap\s+\d+\s*:|ट्रैप\s+\d+\s*:))",
         r"\1\n\2",
@@ -439,7 +454,7 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if len(_plain_text(wc_hi)) < 220 or wc_hi.count("<br>") < 2:
         return False, "whyCorrect.hi बहुत छोटा है — 3 पूरे बुलेट (अवधारणा + प्रक्रिया/मुख्य तथ्य + परीक्षा अनुप्रयोग) लिखें"
 
-    # 2. Strict whyWrong: check EVERY wrong option gets its OWN bullet FIRST, then proportional depth
+    # 2. Strict whyWrong: EVERY wrong option on its OWN bullet FIRST, then proportional depth
     wrong_indices = []
     sub_wrong_count = 3
     meta_wrong_count = 0
@@ -543,7 +558,7 @@ GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD DEPTH & FORMAT EXAMPLE (Match this comple
 
 def build_enrich_prompt(payload: list, single_item: bool, retry_feedback: str = "") -> str:
     data_str = json.dumps(payload[0] if single_item else payload, ensure_ascii=False)
-    target_desc = "this SINGLE question" if single_item else f"ALL {len(payload)} questions"
+    target_desc = "this SINGLE question" if single_item else f"ALL {len(payload)} questions (KEEP EQUAL FULL 360° DEPTH FROM Q1 THROUGH Q{len(payload)} — never shorten later items!)"
     return_desc = (
         "Return ONLY a valid JSON object matching the schema with the exact `id`."
         if single_item
@@ -628,33 +643,55 @@ def main():
 
     total_eligible = len(pending_indices) + len(done_ids)
     target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
-    print(f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | Already Enriched (Untouched): {len(done_ids)} | Pending: {len(pending_indices)} | Target This Run: {target_this_run}", flush=True)
+    print(
+        f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | "
+        f"Already Enriched (Untouched): {len(done_ids)} | Pending: {len(pending_indices)} | "
+        f"Mode: [{ENRICH_MODE}] | Target This Run: {target_this_run}",
+        flush=True,
+    )
 
     if not pending_indices:
         print("🎉 All eligible non-language questions are already upgraded!", flush=True)
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
-    switcher = CleanModelSwitcher(api_key, MODEL_POOL, ENRICH_MODE)
 
+    # Build strict Tier plan
+    if ENRICH_MODE == "lite_micro":
+        current_tier = "lite"
+        switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
+        cur_sleep = LITE_SLEEP_SEC
+    else:
+        current_tier = "high"
+        switcher = CleanModelSwitcher(api_key, HIGH_MODELS, "HIGH-TIER", HIGH_BATCH_SIZE, HIGH_TIMEOUT_SEC)
+        cur_sleep = HIGH_SLEEP_SEC
+
+    cursor = 0
     processed_attempts = 0
     enriched_this_run = 0
+    skipped_this_run = 0
     upgraded_log = []
 
     try:
-        for start in range(0, len(pending_indices), BATCH_SIZE):
+        while cursor < len(pending_indices) and processed_attempts < target_this_run:
             elapsed = time.time() - run_start
-            if processed_attempts >= target_this_run or elapsed >= MAX_RUN_SECONDS - 15:
-                reason = f"time guard ({int(elapsed)}s)" if elapsed >= MAX_RUN_SECONDS - 15 else f"target limit ({target_this_run} Qs)"
-                print(f"⏸️ Reached {reason}. Safely saved — run workflow again to auto-resume!", flush=True)
+            if elapsed >= MAX_RUN_SECONDS - 15:
+                print(f"⏸️ Reached time guard ({int(elapsed)}s). Safely saved — run workflow again to auto-resume!", flush=True)
                 break
 
-            idx_slice = pending_indices[start : start + BATCH_SIZE]
+            left_target = target_this_run - processed_attempts
+            cur_bs = min(switcher.batch_size, left_target, len(pending_indices) - cursor)
+            idx_slice = pending_indices[cursor : cursor + cur_bs]
             batch_qs = [master[i] for i in idx_slice]
             batch_ids = [str(q.get("id")) for q in batch_qs]
             single_item = len(batch_qs) == 1
 
-            print(f"\n✨ Step {processed_attempts + 1}/{target_this_run} | Enriching {len(batch_qs)} Q(s) [{switcher.active_model}] | {batch_ids[0]}", flush=True)
+            print(
+                f"\n✨ [{switcher.tier_label}] Progress {processed_attempts + 1}..{processed_attempts + len(batch_qs)}/{target_this_run} "
+                f"| {len(batch_qs)} Q(s) [{switcher.active_model}] | {batch_ids[0]}"
+                + (f" (+{len(batch_qs) - 1} more)" if len(batch_qs) > 1 else ""),
+                flush=True,
+            )
 
             try:
                 payload = build_batch_payload(batch_qs)
@@ -662,14 +699,15 @@ def main():
                 results, used_model = switcher.generate_enriched(prompt, deadline_ts, single_item)
                 res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
 
-                if single_item:
+                # Single-item retry ONLY on Lite tier (saves precious High-tier calls!)
+                if single_item and current_tier == "lite":
                     qid = batch_ids[0]
                     item = res_map.get(qid)
                     if item:
                         ok, reason = validate_360_quality(item, batch_qs[0])
                         if not ok:
-                            print(f"   🔁 Quality gate rejected draft ({reason}) — retrying once with strict depth feedback...", flush=True)
-                            time.sleep(SLEEP_BETWEEN_CALLS)
+                            print(f"   🔁 [LITE] Quality gate rejected ({reason}) — retrying once...", flush=True)
+                            time.sleep(cur_sleep)
                             retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason)
                             results, used_model = switcher.generate_enriched(retry_prompt, deadline_ts, True)
                             res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
@@ -678,12 +716,14 @@ def main():
                 for qid in batch_ids:
                     item = res_map.get(qid)
                     if not item or qid not in id_to_idx:
-                        print(f"   ⚠️ Missing response for {qid}; will retry in next run.", flush=True)
+                        print(f"   ⚠️ Missing response for {qid}; skipped (will retry next run).", flush=True)
+                        skipped_this_run += 1
                         continue
                     target = master[id_to_idx[qid]]
                     ok, reason = validate_360_quality(item, target)
                     if not ok:
-                        print(f"   ⚠️ Quality gate skipped {qid} ({reason}); will retry in next run.", flush=True)
+                        print(f"   ⚠️ Quality gate skipped {qid} ({reason}); skipped (will retry next run).", flush=True)
+                        skipped_this_run += 1
                         continue
 
                     target["whyCorrect"] = format_bilingual_rich(item["whyCorrect"])
@@ -710,24 +750,50 @@ def main():
                 if batch_updated > 0:
                     save_master_questions(master)
                     save_enrich_progress(done_ids)
-                    print(f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] | Total Enriched: {len(done_ids)}/{total_eligible}", flush=True)
+                    print(
+                        f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] "
+                        f"| Total Enriched: {len(done_ids)}/{total_eligible}",
+                        flush=True,
+                    )
 
+                cursor += len(batch_qs)
                 processed_attempts += len(batch_qs)
-                time.sleep(SLEEP_BETWEEN_CALLS)
+                time.sleep(cur_sleep)
 
             except TimeoutError as te:
                 code = str(te)
                 if code == "TIME_GUARD_REACHED":
                     print("⏸️ Reached 20-minute safety guard. Completed questions safely saved for Auto-Resume!", flush=True)
-                elif code == "SERVER_OVERLOADED_503":
-                    print("⚠️ Google servers are temporarily busy (503). Completed questions safely saved — retry after 15 mins!", flush=True)
-                else:
-                    print(f"🛑 All [{ENRICH_MODE}] model buckets hit daily quota. Completed questions safely saved!", flush=True)
+                    break
+
+                if code == "SERVER_OVERLOADED_503":
+                    # Strict barrier: temporary 503 overload NEVER unlocks Lite!
+                    print(
+                        f"⚠️ [{switcher.tier_label}] Servers temporarily busy (503). "
+                        f"Progress saved safely — NOT dropping to Lite on a temporary spike! Retry in 15 mins.",
+                        flush=True,
+                    )
+                    break
+
+                # code == "ALL_MODELS_QUOTA_REACHED"
+                if current_tier == "high" and ENRICH_MODE == "auto_hybrid":
+                    print("\n" + "!" * 68, flush=True)
+                    print("🔓 ALL HIGH MODELS HIT DAILY QUOTA! Now unlocking Tier 2: Lite-Micro (1 Q/call).", flush=True)
+                    print("!" * 68 + "\n", flush=True)
+                    current_tier = "lite"
+                    switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
+                    cur_sleep = LITE_SLEEP_SEC
+                    # Do NOT advance cursor — retry this exact unfinished batch cleanly at 1 Q/call on Lite!
+                    continue
+
+                print(f"🛑 All [{switcher.tier_label}] model buckets hit daily quota. Progress safely saved!", flush=True)
                 break
+
             except Exception as e:
                 print(f"❌ Error on {batch_ids}: {e}", flush=True)
+                cursor += len(batch_qs)
                 processed_attempts += len(batch_qs)
-                time.sleep(SLEEP_BETWEEN_CALLS)
+                time.sleep(cur_sleep)
     finally:
         if upgraded_log:
             print("\n" + "=" * 68, flush=True)
@@ -741,7 +807,11 @@ def main():
             print("=" * 68, flush=True)
 
         remaining = max(0, len(pending_indices) - enriched_this_run)
-        print(f"\n✅ Enricher Run Summary: +{enriched_this_run} Upgraded | Total Done: {len(done_ids)} | Remaining: {remaining} | Elapsed: {int(time.time() - run_start)}s", flush=True)
+        print(
+            f"\n✅ Enricher Run Summary: +{enriched_this_run} Upgraded | {skipped_this_run} Skipped | "
+            f"Total Done: {len(done_ids)} | Remaining: {remaining} | Elapsed: {int(time.time() - run_start)}s",
+            flush=True,
+        )
 
 
 if __name__ == "__main__":
