@@ -230,7 +230,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v3_strict_options",
+        "schema_version": "360_deep_mentor_v3.1_clean_slice",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -288,7 +288,8 @@ def extract_text_pair(val) -> dict:
 
 
 def _plain_text(html_s: str) -> str:
-    return re.sub(r"<[^>]+>", " ", str(html_s or "")).strip()
+    txt = re.sub(r"<[^>]+>", " ", str(html_s or ""))
+    return re.sub(r"\s+", " ", txt).strip()
 
 
 def _find_first(low: str, keys: tuple[str, ...]) -> int:
@@ -432,17 +433,22 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     min_ww_en = max(220, sub_wrong_count * 90 + meta_wrong_count * 40)
     min_ww_hi = max(190, sub_wrong_count * 75 + meta_wrong_count * 35)
 
-    if len(_plain_text(ww_en)) < min_ww_en:
-        return False, f"whyWrong.en is too short ({len(_plain_text(ww_en))} chars, need >={min_ww_en}) — explain why each wrong option is wrong with 1-2 PYQ examples"
-    if len(_plain_text(ww_hi)) < min_ww_hi:
-        return False, f"whyWrong.hi बहुत छोटा है ({len(_plain_text(ww_hi))} chars, need >={min_ww_hi}) — हर गलत विकल्प के साथ 1-2 PYQ उदाहरण लिखें"
+    ww_en_len = len(_plain_text(ww_en))
+    ww_hi_len = len(_plain_text(ww_hi))
+    if ww_en_len < min_ww_en:
+        return False, f"whyWrong.en is too short ({ww_en_len} chars, need >={min_ww_en}) — explain why each wrong option is wrong with 1-2 PYQ examples"
+    if ww_hi_len < min_ww_hi:
+        return False, f"whyWrong.hi बहुत छोटा है ({ww_hi_len} chars, need >={min_ww_hi}) — हर गलत विकल्प के साथ 1-2 PYQ उदाहरण लिखें"
 
     # 3. Strict didYouKnow depth
     if len(_plain_text(dyk_en)) < 90 or len(_plain_text(dyk_hi)) < 75:
         return False, "didYouKnow is too short (include an authentic anecdote/mechanism + bonus PYQ fact)"
 
-    kt_en_low = _plain_text(kt_en).lower()
-    kt_hi_low = _plain_text(kt_hi).lower()
+    # Slice strictly on plain text so HTML tags never shift section offsets
+    kt_en_plain = _plain_text(kt_en)
+    kt_en_low = kt_en_plain.lower()
+    kt_hi_plain = _plain_text(kt_hi)
+    kt_hi_low = kt_hi_plain.lower()
 
     # Block deprecated Next Exam Twist in all newly enriched questions
     if "next exam twist" in kt_en_low or "अगला संभावित सवाल" in kt_hi_low:
@@ -454,17 +460,20 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if ("360" not in kt_en_low) or idx_ck_en == -1 or idx_tz_en == -1 or not (idx_ck_en < idx_tz_en):
         return False, "keyTakeaway.en must contain in order: '360° Revision Capsule:' -> 'Confusion Killer:' -> 'Examiner's Trap Zone:'"
 
-    cap_en = _plain_text(kt_en[:idx_ck_en]) if idx_ck_en > 0 else ""
-    ck_en = _plain_text(kt_en[idx_ck_en:idx_tz_en])
-    tz_en = _plain_text(kt_en[idx_tz_en:])
+    cap_en = kt_en_plain[:idx_ck_en].strip() if idx_ck_en > 0 else ""
+    ck_en = kt_en_plain[idx_ck_en:idx_tz_en].strip()
+    tz_en = kt_en_plain[idx_tz_en:].strip()
+    tz_en_low = tz_en.lower()
 
     if len(cap_en) < 160:
-        return False, "360° Revision Capsule (EN) is too rushed/short — explain every connected fact completely (zero half-baked name-dropping)"
+        return False, f"360° Revision Capsule (EN) is too rushed/short ({len(cap_en)} chars, need >=160) — explain every connected fact completely"
     if len(ck_en) < 80:
-        return False, "Confusion Killer (EN) is too short — give a clear, complete A vs B distinction"
-    if len(tz_en) < 180 or "trap" not in tz_en.lower():
-        return False, "Examiner's Trap Zone (EN) is too short — include 1-2 genuine topic-level PYQ traps"
-    if not (("myth" in tz_en.lower() or "common mistake" in tz_en.lower()) and ("reality" in tz_en.lower() or "truth" in tz_en.lower())):
+        return False, f"Confusion Killer (EN) is too short ({len(ck_en)} chars, need >=80) — give a clear, complete A vs B distinction"
+    if len(tz_en) < 180:
+        return False, f"Examiner's Trap Zone (EN) is too short ({len(tz_en)} chars, need >=180) — include 1-2 genuine topic-level PYQ traps"
+    if "trap" not in tz_en_low:
+        return False, "Examiner's Trap Zone (EN) must include 'Trap 1:' heading"
+    if not (("myth" in tz_en_low or "common mistake" in tz_en_low) and ("reality" in tz_en_low or "truth" in tz_en_low)):
         return False, "Examiner's Trap Zone (EN) must clearly format each trap with 'Myth:' and 'Reality:'"
 
     # 5. Check HI 3-part keyTakeaway structure & real depth per subsection
@@ -473,15 +482,21 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if idx_ck_hi == -1 or idx_tz_hi == -1 or not (idx_ck_hi < idx_tz_hi):
         return False, "keyTakeaway.hi must contain in order: '360° रिवीज़न कैप्सूल:' -> 'कन्फ़्यूज़न किलर:' -> 'एग्ज़ामिनर ट्रैप ज़ोन:'"
 
-    cap_hi = _plain_text(kt_hi[:idx_ck_hi]) if idx_ck_hi > 0 else ""
-    ck_hi = _plain_text(kt_hi[idx_ck_hi:idx_tz_hi])
-    tz_hi = _plain_text(kt_hi[idx_tz_hi:])
+    cap_hi = kt_hi_plain[:idx_ck_hi].strip() if idx_ck_hi > 0 else ""
+    ck_hi = kt_hi_plain[idx_ck_hi:idx_tz_hi].strip()
+    tz_hi = kt_hi_plain[idx_tz_hi:].strip()
 
     if len(cap_hi) < 130:
-        return False, "360° रिवीज़न कैप्सूल (HI) बहुत छोटा है — हर अतिरिक्त तथ्य को साफ़ और पूरा समझाएँ"
+        return False, f"360° रिवीज़न कैप्सूल (HI) बहुत छोटा है ({len(cap_hi)} अक्षर, कम से कम 130 चाहिए) — हर अतिरिक्त तथ्य को साफ़ और पूरा समझाएँ"
     if len(ck_hi) < 70:
-        return False, "कन्फ़्यूज़न किलर (HI) बहुत छोटा है — पूरा अंतर स्पष्ट करें"
-    if len(tz_hi) < 150 or not (("भ्रम" in tz_hi or "गलती" in tz_hi) and ("सत्य" in tz_hi or "सही" in tz_hi)):
+        return False, f"कन्फ़्यूज़न किलर (HI) बहुत छोटा है ({len(ck_hi)} अक्षर, कम से कम 70 चाहिए) — पूरा अंतर स्पष्ट करें"
+    if len(tz_hi) < 150:
+        return False, f"एग्ज़ामिनर ट्रैप ज़ोन (HI) बहुत छोटा है ({len(tz_hi)} अक्षर, कम से कम 150 चाहिए) — 1-2 असली PYQ ट्रैप विस्तार से लिखें"
+    if "ट्रैप" not in tz_hi and "trap" not in tz_hi.lower():
+        return False, "एग्ज़ामिनर ट्रैप ज़ोन (HI) में 'ट्रैप 1:' शीर्षक साफ़ लिखें"
+    has_myth_hi = any(k in tz_hi for k in ("भ्रम", "गलती", "मिथक", "भ्रांति", "गलत धारणा"))
+    has_truth_hi = any(k in tz_hi for k in ("सत्य", "सही", "वास्तविकता", "सच", "तथ्य"))
+    if not (has_myth_hi and has_truth_hi):
         return False, "एग्ज़ामिनर ट्रैप ज़ोन (HI) में प्रत्येक ट्रैप के साथ 'भ्रम:' और 'सत्य:' साफ़ लिखें"
 
     return True, "OK"
