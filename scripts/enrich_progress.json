@@ -1,6 +1,6 @@
 {
   "schema_version": "360_deep_mentor_v4_auto_hybrid",
-  "enriched_count": 1123,
+  "enriched_count": 1127,
   "enriched_ids": [
     "bpsc_aedo_p2_2026_1",
     "bpsc_aedo_p2_2026_10",
@@ -325,6 +325,7 @@
     "bpsc_ghatnachakra_science_p01_05_p5_4_12",
     "bpsc_ghatnachakra_science_p01_05_p5_5_13",
     "bpsc_ghatnachakra_science_p01_05_p5_6_1",
+    "bpsc_ghatnachakra_science_p01_05_p5_7_2",
     "bpsc_ghatnachakra_science_p06_98_p10_7_32",
     "bpsc_ghatnachakra_science_p06_98_p11_1_33",
     "bpsc_ghatnachakra_science_p06_98_p11_2_34",
@@ -384,6 +385,9 @@
     "bpsc_ghatnachakra_science_p06_98_p19_5_26",
     "bpsc_ghatnachakra_science_p06_98_p19_6_27",
     "bpsc_ghatnachakra_science_p06_98_p19_7_28",
+    "bpsc_ghatnachakra_science_p06_98_p1_1_3",
+    "bpsc_ghatnachakra_science_p06_98_p1_2_4",
+    "bpsc_ghatnachakra_science_p06_98_p1_3_5",
     "bpsc_ghatnachakra_science_p06_98_p20_1_29",
     "bpsc_ghatnachakra_science_p06_98_p20_2_30",
     "bpsc_ghatnachakra_science_p06_98_p20_3_31",
