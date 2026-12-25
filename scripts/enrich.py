@@ -16,6 +16,9 @@ PROGRESS_FILE = ROOT / "scripts" / "enrich_progress.json"
 
 SKIP_SUBJECTS = {"english language", "hindi language"}
 
+# Auto-detect & re-upgrade earlier enriched questions missing Examiner's Trap Zone
+UPGRADE_LEGACY_TRAP = os.environ.get("UPGRADE_LEGACY_TRAP", "true").strip().lower() != "false"
+
 ENRICH_MODE = os.environ.get("ENRICH_MODE", "auto_hybrid").strip().lower()
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
 
@@ -56,6 +59,11 @@ MAX_RUN_SECONDS = 1200   # 20-min clean stop guard (big buffer before 35-min Git
 OPT_TAGS = ["A", "B", "C", "D", "E"]
 HI_TAGS = ["क", "ख", "ग", "घ", "ङ"]
 HI_ALT_TAGS = ["अ", "ब", "स", "द", "इ"]
+
+EN_CONF_KEYS = ("confusion killer",)
+EN_TRAP_KEYS = ("examiner's trap zone", "examiner’s trap zone", "examiner trap zone", "trap zone")
+HI_CONF_KEYS = ("कन्फ़्यूज़न किलर", "कन्फ्यूजन किलर", "confusion killer")
+HI_TRAP_KEYS = ("एग्ज़ामिनर ट्रैप ज़ोन", "एग्जामिनर ट्रैप जोन", "ट्रैप ज़ोन", "ट्रैप जोन", "trap zone")
 
 
 # ================= STRICT OUTPUT SCHEMA =================
@@ -218,7 +226,6 @@ class CleanModelSwitcher:
                     if attempts >= 6:
                         raise
 
-        # Distinguish genuine daily quota exhaustion from temporary 503 overload
         if not self.has_remaining_models():
             raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
         raise TimeoutError("SERVER_OVERLOADED_503")
@@ -275,7 +282,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v4_auto_hybrid",
+        "schema_version": "360_deep_mentor_v4.1_auto_legacy_trapzone",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -339,6 +346,42 @@ def _plain_text(html_s: str) -> str:
 def _find_first(low: str, keys: tuple[str, ...]) -> int:
     hits = [low.find(k) for k in keys if low.find(k) != -1]
     return min(hits) if hits else -1
+
+
+# ================= AUTO-DETECT OLD FORMAT MISSING EXAMINER'S TRAP ZONE =================
+def needs_trap_zone_upgrade(q: dict) -> bool:
+    """
+    Returns True if a question in data/questions.js is still on the older solution format
+    (e.g., contains deprecated 'Next Exam Twist' or is missing 'Examiner's Trap Zone' /
+    'Confusion Killer' / '360° Revision Capsule' in EN or HI).
+    Already-upgraded Trap Zone questions return False so API calls are not wasted.
+    """
+    kt = q.get("keyTakeaway")
+    if not kt:
+        return True
+
+    pair = extract_text_pair(kt)
+    en_low = _plain_text(pair["en"]).lower()
+    hi_low = _plain_text(pair["hi"]).lower()
+
+    if not en_low or not hi_low:
+        return True
+
+    # Old v1 questions contain deprecated Next Exam Twist
+    if "next exam twist" in en_low or "अगला संभावित सवाल" in hi_low:
+        return True
+
+    idx_ck_en = _find_first(en_low, EN_CONF_KEYS)
+    idx_tz_en = _find_first(en_low, EN_TRAP_KEYS)
+    if "360" not in en_low or idx_ck_en == -1 or idx_tz_en == -1 or not (idx_ck_en < idx_tz_en):
+        return True
+
+    idx_ck_hi = _find_first(hi_low, HI_CONF_KEYS)
+    idx_tz_hi = _find_first(hi_low, HI_TRAP_KEYS)
+    if idx_ck_hi == -1 or idx_tz_hi == -1 or not (idx_ck_hi < idx_tz_hi):
+        return True
+
+    return False
 
 
 def _is_meta_option(opt_text: str) -> bool:
@@ -499,8 +542,8 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
         return False, "Do NOT include 'Next Exam Twist' — replace it with 'Examiner's Trap Zone'"
 
     # 4. Check EN 3-part keyTakeaway structure & real depth per subsection
-    idx_ck_en = _find_first(kt_en_low, ("confusion killer",))
-    idx_tz_en = _find_first(kt_en_low, ("examiner's trap zone", "examiner’s trap zone", "examiner trap zone", "trap zone"))
+    idx_ck_en = _find_first(kt_en_low, EN_CONF_KEYS)
+    idx_tz_en = _find_first(kt_en_low, EN_TRAP_KEYS)
     if ("360" not in kt_en_low) or idx_ck_en == -1 or idx_tz_en == -1 or not (idx_ck_en < idx_tz_en):
         return False, "keyTakeaway.en must contain in order: '360° Revision Capsule:' -> 'Confusion Killer:' -> 'Examiner's Trap Zone:'"
 
@@ -521,8 +564,8 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
         return False, "Examiner's Trap Zone (EN) must clearly format each trap with 'Myth:' and 'Reality:'"
 
     # 5. Check HI 3-part keyTakeaway structure & real depth per subsection
-    idx_ck_hi = _find_first(kt_hi_low, ("कन्फ़्यूज़न किलर", "कन्फ्यूजन किलर", "confusion killer"))
-    idx_tz_hi = _find_first(kt_hi_low, ("एग्ज़ामिनर ट्रैप ज़ोन", "एग्जामिनर ट्रैप जोन", "ट्रैप ज़ोन", "ट्रैप जोन", "trap zone"))
+    idx_ck_hi = _find_first(kt_hi_low, HI_CONF_KEYS)
+    idx_tz_hi = _find_first(kt_hi_low, HI_TRAP_KEYS)
     if idx_ck_hi == -1 or idx_tz_hi == -1 or not (idx_ck_hi < idx_tz_hi):
         return False, "keyTakeaway.hi must contain in order: '360° रिवीज़न कैप्सूल:' -> 'कन्फ़्यूज़न किलर:' -> 'एग्ज़ामिनर ट्रैप ज़ोन:'"
 
@@ -614,18 +657,14 @@ QUESTION DATA:
 {data_str}"""
 
 
-# ================= MAIN PIPELINE =================
-def main():
-    run_start = time.time()
-    deadline_ts = run_start + MAX_RUN_SECONDS
-
-    master = load_master_questions()
-    done_ids = load_enrich_progress()
-
-    id_to_idx = {str(q.get("id")): i for i, q in enumerate(master) if q.get("id")}
-
-    pending_indices = []
+# ================= QUEUE BUILDER =================
+def build_pending_queue(master: list, done_ids: set, order: str, include_legacy: bool):
     skipped_lang = 0
+    latest_ready = 0
+    pending_new = []
+    pending_legacy = []
+    kind_by_id = {}
+
     for i, q in enumerate(master):
         qid = str(q.get("id") or "").strip()
         if not qid:
@@ -634,29 +673,54 @@ def main():
         if subj in SKIP_SUBJECTS:
             skipped_lang += 1
             continue
-        if qid in done_ids:
-            continue
-        pending_indices.append(i)
 
-    if ENRICH_ORDER == "newest_first":
-        pending_indices.reverse()
+        if qid not in done_ids:
+            pending_new.append(i)
+            kind_by_id[qid] = "NEW"
+        elif include_legacy and needs_trap_zone_upgrade(q):
+            pending_legacy.append(i)
+            kind_by_id[qid] = "LEGACY-TRAP"
+        else:
+            latest_ready += 1
 
-    total_eligible = len(pending_indices) + len(done_ids)
+    if order == "newest_first":
+        pending_new.reverse()
+        pending_legacy.reverse()
+
+    # Always finish remaining NEW questions first, then auto-upgrade LEGACY questions missing Trap Zone
+    combined = pending_new + pending_legacy
+    return combined, pending_new, pending_legacy, kind_by_id, skipped_lang, latest_ready
+
+
+# ================= MAIN PIPELINE =================
+def main():
+    run_start = time.time()
+    deadline_ts = run_start + MAX_RUN_SECONDS
+
+    master = load_master_questions()
+    done_ids = load_enrich_progress()
+    id_to_idx = {str(q.get("id")): i for i, q in enumerate(master) if q.get("id")}
+
+    pending_indices, pending_new, pending_legacy, kind_by_id, skipped_lang, latest_ready = build_pending_queue(
+        master, done_ids, ENRICH_ORDER, UPGRADE_LEGACY_TRAP
+    )
+
+    total_eligible = len(pending_indices) + latest_ready
     target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
     print(
         f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | "
-        f"Already Enriched (Untouched): {len(done_ids)} | Pending: {len(pending_indices)} | "
-        f"Mode: [{ENRICH_MODE}] | Target This Run: {target_this_run}",
+        f"Latest Trap-Zone Ready: {latest_ready} | Pending New: {len(pending_new)} | "
+        f"Legacy Missing Trap Zone: {len(pending_legacy)} | Mode: [{ENRICH_MODE}] | "
+        f"Target This Run: {target_this_run}",
         flush=True,
     )
 
     if not pending_indices:
-        print("🎉 All eligible non-language questions are already upgraded!", flush=True)
+        print("🎉 All eligible non-language questions now have the latest Examiner's Trap Zone format!", flush=True)
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
 
-    # Build strict Tier plan
     if ENRICH_MODE == "lite_micro":
         current_tier = "lite"
         switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
@@ -668,7 +732,8 @@ def main():
 
     cursor = 0
     processed_attempts = 0
-    enriched_this_run = 0
+    upgraded_new = 0
+    upgraded_legacy = 0
     skipped_this_run = 0
     upgraded_log = []
 
@@ -685,9 +750,10 @@ def main():
             batch_qs = [master[i] for i in idx_slice]
             batch_ids = [str(q.get("id")) for q in batch_qs]
             single_item = len(batch_qs) == 1
+            batch_tags = "+".join(sorted({kind_by_id.get(qid, "NEW") for qid in batch_ids}))
 
             print(
-                f"\n✨ [{switcher.tier_label}] Progress {processed_attempts + 1}..{processed_attempts + len(batch_qs)}/{target_this_run} "
+                f"\n✨ [{switcher.tier_label} | {batch_tags}] Progress {processed_attempts + 1}..{processed_attempts + len(batch_qs)}/{target_this_run} "
                 f"| {len(batch_qs)} Q(s) [{switcher.active_model}] | {batch_ids[0]}"
                 + (f" (+{len(batch_qs) - 1} more)" if len(batch_qs) > 1 else ""),
                 flush=True,
@@ -732,11 +798,17 @@ def main():
                     target["didYouKnow"] = format_bilingual_rich(item["didYouKnow"])
                     done_ids.add(qid)
                     batch_updated += 1
-                    enriched_this_run += 1
+
+                    kind = kind_by_id.get(qid, "NEW")
+                    if kind == "LEGACY-TRAP":
+                        upgraded_legacy += 1
+                    else:
+                        upgraded_new += 1
 
                     src = target.get("source") if isinstance(target.get("source"), dict) else {}
                     q_pair = extract_text_pair(target.get("q"))
                     upgraded_log.append({
+                        "kind": kind,
                         "model": used_model,
                         "id": qid,
                         "exam": f"{src.get('exam', '')} {target.get('year', '')}".strip(),
@@ -750,9 +822,10 @@ def main():
                 if batch_updated > 0:
                     save_master_questions(master)
                     save_enrich_progress(done_ids)
+                    ready_now = latest_ready + upgraded_new + upgraded_legacy
                     print(
                         f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] "
-                        f"| Total Enriched: {len(done_ids)}/{total_eligible}",
+                        f"| Latest Trap-Zone Ready: {ready_now}/{total_eligible}",
                         flush=True,
                     )
 
@@ -767,7 +840,6 @@ def main():
                     break
 
                 if code == "SERVER_OVERLOADED_503":
-                    # Strict barrier: temporary 503 overload NEVER unlocks Lite!
                     print(
                         f"⚠️ [{switcher.tier_label}] Servers temporarily busy (503). "
                         f"Progress saved safely — NOT dropping to Lite on a temporary spike! Retry in 15 mins.",
@@ -775,7 +847,6 @@ def main():
                     )
                     break
 
-                # code == "ALL_MODELS_QUOTA_REACHED"
                 if current_tier == "high" and ENRICH_MODE == "auto_hybrid":
                     print("\n" + "!" * 68, flush=True)
                     print("🔓 ALL HIGH MODELS HIT DAILY QUOTA! Now unlocking Tier 2: Lite-Micro (1 Q/call).", flush=True)
@@ -783,7 +854,6 @@ def main():
                     current_tier = "lite"
                     switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
                     cur_sleep = LITE_SLEEP_SEC
-                    # Do NOT advance cursor — retry this exact unfinished batch cleanly at 1 Q/call on Lite!
                     continue
 
                 print(f"🛑 All [{switcher.tier_label}] model buckets hit daily quota. Progress safely saved!", flush=True)
@@ -801,15 +871,21 @@ def main():
             print("=" * 68, flush=True)
             for idx, row in enumerate(upgraded_log, start=1):
                 path_lbl = " › ".join(x for x in (row["subject"], row["subSubject"], row["topic"]) if x)
-                print(f"{idx}. [{row['model']}] {path_lbl} | {row['exam']} (ID: {row['id']})", flush=True)
+                print(f"{idx}. [{row['kind']} | {row['model']}] {path_lbl} | {row['exam']} (ID: {row['id']})", flush=True)
                 print(f"   HI: {row['q_hi']}", flush=True)
                 print(f"   EN: {row['q_en']}", flush=True)
             print("=" * 68, flush=True)
 
-        remaining = max(0, len(pending_indices) - enriched_this_run)
+        total_upgraded = upgraded_new + upgraded_legacy
+        rem_new = max(0, len(pending_new) - upgraded_new)
+        rem_legacy = max(0, len(pending_legacy) - upgraded_legacy)
+        ready_now = latest_ready + total_upgraded
         print(
-            f"\n✅ Enricher Run Summary: +{enriched_this_run} Upgraded | {skipped_this_run} Skipped | "
-            f"Total Done: {len(done_ids)} | Remaining: {remaining} | Elapsed: {int(time.time() - run_start)}s",
+            f"\n✅ Enricher Run Summary: +{total_upgraded} Upgraded "
+            f"(New: {upgraded_new}, Legacy Trap-Zone: {upgraded_legacy}) | {skipped_this_run} Skipped | "
+            f"Latest Ready: {ready_now}/{total_eligible} | "
+            f"Remaining New: {rem_new} | Remaining Legacy: {rem_legacy} | "
+            f"Elapsed: {int(time.time() - run_start)}s",
             flush=True,
         )
 
