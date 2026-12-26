@@ -2435,5 +2435,867 @@ window.STUDYHUB_SHARDS["polity.js"] = [
       "en": "The 73rd Constitutional Amendment Act, 1992, gave constitutional status to Panchayati Raj Institutions (PRIs) and added Part IX and Schedule 11 to the Constitution. Bihar was the first state in India to provide 50% reservation for women in Panchayati Raj Institutions, going beyond the constitutional minimum of 33%.",
       "hi": "73वें संविधान संशोधन अधिनियम, 1992 ने पंचायती राज संस्थाओं (PRIs) को संवैधानिक दर्जा दिया और संविधान में भाग IX और 11वीं अनुसूची जोड़ी। बिहार भारत का पहला राज्य था जिसने पंचायती राज संस्थाओं में महिलाओं के लिए 50% आरक्षण प्रदान किया, जो कि 33% की संवैधानिक न्यूनतम सीमा से अधिक है।"
     }
+  },
+  {
+    "id": "gc_polity_p1_1_1",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre (Re-Exam)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre (Re-Exam)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "When was the first meeting of the Constituent Assembly held?",
+      "hi": "संविधान सभा की प्रथम बैठक कब हुई ?"
+    },
+    "options": {
+      "en": [
+        "9 December, 1946",
+        "15 August, 1947",
+        "26 November, 1949",
+        "26 January, 1946",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "9 दिसंबर, 1946",
+        "15 अगस्त, 1947",
+        "26 नवंबर, 1949",
+        "26 जनवरी, 1946",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The first meeting of the Constituent Assembly was held on 9 December, 1946, chaired by its temporary President Dr. Sachchidananda Sinha. Later, on 11 December, 1946, Dr. Rajendra Prasad was unanimously elected as the permanent President (Chairman) of the Constituent Assembly.",
+      "hi": "संविधान सभा की प्रथम बैठक 9 दिसंबर, 1946 को हुई थी, जिसकी अध्यक्षता अस्थायी अध्यक्ष डॉ. सच्चिदानंद सिन्हा ने की थी। बाद में 11 दिसंबर, 1946 को डॉ. राजेंद्र प्रसाद को सर्वसम्मति से संविधान सभा का स्थायी अध्यक्ष (सभापति) चुना गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p1_2_2",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre (Re-Exam)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre (Re-Exam)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Dr. Rajendra Prasad was elected as the Chairman of the Constituent Assembly—",
+      "hi": "डॉ. राजेंद्र प्रसाद को संविधान सभा का सभापति चुना गया-"
+    },
+    "options": {
+      "en": [
+        "In September, 1946",
+        "In October, 1946",
+        "In November, 1946",
+        "In December, 1946",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सितंबर, 1946 ई. में",
+        "अक्टूबर, 1946 ई. में",
+        "नवंबर, 1946 ई. में",
+        "दिसंबर, 1946 ई. में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "On 11 December, 1946, the Constituent Assembly unanimously elected Dr. Rajendra Prasad as its permanent President (Chairman). He succeeded temporary President Dr. Sachchidananda Sinha, who had presided over the inaugural sitting on 9 December, 1946.",
+      "hi": "11 दिसंबर, 1946 को संविधान सभा ने डॉ. राजेंद्र प्रसाद को सर्वसम्मति से अपना स्थायी अध्यक्ष (सभापति) चुना था। उन्होंने 9 दिसंबर, 1946 की प्रथम बैठक की अध्यक्षता करने वाले अस्थायी अध्यक्ष डॉ. सच्चिदानंद सिन्हा का स्थान लिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p1_3_3",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How much time did it take to frame the Indian Constitution?",
+      "hi": "भारतीय संविधान को बनाने में कितना समय लगा ?"
+    },
+    "options": {
+      "en": [
+        "2 years, 11 months and 18 days",
+        "1 year, 10 months and 12 days",
+        "2 years, 10 months and 5 days",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "2 वर्ष, 11 माह और 18 दिन",
+        "1 वर्ष, 10 माह और 12 दिन",
+        "2 वर्ष, 10 माह और 5 दिन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Constituent Assembly took a total of 2 years, 11 months and 18 days to draft and adopt the Indian Constitution. The first meeting was held on 9 December, 1946, and the Constitution was adopted on 26 November, 1949.",
+      "hi": "भारतीय संविधान के निर्माण और उसके अंगीकृत होने तक संविधान सभा को कुल 2 वर्ष, 11 माह एवं 18 दिन का समय लगा था। संविधान सभा की पहली बैठक 9 दिसंबर, 1946 को हुई थी, जबकि 26 नवंबर, 1949 को संविधान को अंगीकृत किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p1_4_4",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The Indian Constitution was adopted by the Constituent Assembly—",
+      "hi": "भारतीय संविधान को संविधान सभा द्वारा अंगीकृत किया गया-"
+    },
+    "options": {
+      "en": [
+        "On 26 November, 1949",
+        "On 15 August, 1949",
+        "On 2 October, 1949",
+        "On 15 November, 1949"
+      ],
+      "hi": [
+        "26 नवंबर, 1949 को",
+        "15 अगस्त, 1949 को",
+        "2 अक्टूबर, 1949 को",
+        "15 नवंबर, 1949 को"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Preamble states that on 26 November, 1949, the people of India adopted, enacted and gave to themselves the Constitution. Provisions relating to citizenship, provisional parliament, and temporary and transitional provisions came into force on this date, while the remaining provisions took effect on 26 January, 1950.",
+      "hi": "भारतीय संविधान की उद्देशिका में उल्लेख है कि 26 नवंबर, 1949 को भारत के लोगों ने संविधान को अंगीकृत, अधिनियमित और आत्मार्पित किया। इसी दिन नागरिकता, अंतर्कालीन संसद तथा अस्थायी और संक्रमणकालीन उपबंध लागू हो गए, जबकि शेष उपबंध 26 जनवरी, 1950 से प्रभावी हुए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p1_5_5",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The decision to enforce the Constitution on 26 January was taken because—",
+      "hi": "संविधान को 26 जनवरी के दिन लागू करने का निर्णय इसलिए किया गया, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "The Congress had observed this date as Independence Day in 1930.",
+        "The Quit India Movement was launched on this date in 1942.",
+        "It was an auspicious day.",
+        "None of the above"
+      ],
+      "hi": [
+        "कांग्रेस ने इस तिथि को 1930 में स्वतंत्रता दिवस के रूप में मनाया था।",
+        "इस तिथि को 1942 में भारत छोड़ो आंदोलन प्रारंभ किया गया था।",
+        "यह एक शुभ दिन था।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "At the Lahore session of the Indian National Congress (December 1929), 'Purna Swaraj' was declared and it was resolved to celebrate 26 January, 1930 as 'Independence Day'. After India gained independence on 15 August, 1947, to commemorate the historic significance of 26 January, the Constitution was fully enforced on 26 January, 1950, observed thereafter as Republic Day.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के लाहौर अधिवेशन (दिसंबर, 1929) में 'पूर्ण स्वराज्य' की घोषणा कर 26 जनवरी, 1930 को 'स्वतंत्रता दिवस' के रूप में मनाने का संकल्प लिया गया था। भारत के 15 अगस्त, 1947 को स्वतंत्र होने के बाद 26 जनवरी की तिथि को अविस्मरणीय बनाने हेतु संविधान को पूर्णतः 26 जनवरी, 1950 को लागू किया गया और तब से इसे 'गणतंत्र दिवस' के रूप में मनाया जाने लगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p1_6_6",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "BPSC CDPO / 39th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO / 39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "By whom was the Constitution of India adopted?",
+      "hi": "भारत का संविधान किसके द्वारा ग्रहण किया गया ?"
+    },
+    "options": {
+      "en": [
+        "Governor-General",
+        "British Parliament",
+        "Constituent Assembly",
+        "Parliament of India",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गवर्नर जनरल",
+        "ब्रिटिश संसद",
+        "संविधान सभा",
+        "भारत की संसद",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Constitution of India was framed and formally adopted by the Constituent Assembly on 26 November, 1949. Acting as a sovereign body representing the people of India, the Assembly enacted the supreme law of the country.",
+      "hi": "भारत के संविधान का निर्माण एवं अंगीकरण संविधान सभा द्वारा 26 नवंबर, 1949 को किया गया था। संविधान सभा ने भारत के लोगों का प्रतिनिधित्व करने वाली एक संप्रभु संस्था के रूप में कार्य करते हुए देश का सर्वोच्च कानून पारित किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p2_1_7",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Indian Constitution Day is celebrated on-",
+      "hi": "भारतीय संविधान दिवस मनाया जाता है-"
+    },
+    "options": {
+      "en": [
+        "26 October",
+        "26 November",
+        "26 January",
+        "15 August",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "26 अक्टूबर",
+        "26 नवंबर",
+        "26 जनवरी",
+        "15 अगस्त",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Indian Constitution Day is celebrated on 26 November. The Indian Constitution was completed and adopted by the Constituent Assembly on 26 November 1949 with some provisions coming into force that day, whereas it came into full effect on 26 January 1950, which is celebrated as Republic Day.",
+      "hi": "'भारतीय संविधान दिवस' 26 नवंबर को मनाया जाता है। भारतीय संविधान 26 नवंबर, 1949 को बनकर तैयार और संविधान सभा द्वारा अंगीकृत हुआ था तथा इसके कुछ प्रावधान इसी दिन लागू किए गए थे, जबकि यह 26 जनवरी, 1950 को पूर्णरूप से लागू हुआ जिसे 'गणतंत्र दिवस' के रूप में मनाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p2_2_1",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "On 29 August 1947, the Drafting Committee of the Constitution was constituted, with Dr. B.R. Ambedkar as its Chairman and six other members. Who among the following was NOT a member of this committee?",
+      "hi": "29 अगस्त, 1947 को संविधान की लेखन समिति गठित की गई, जिसके अध्यक्ष डॉ. बी.आर. अंबेडकर व अन्य छह सदस्य थे। इनमें से कौन इस समिति के सदस्य नहीं थे?"
+    },
+    "options": {
+      "en": [
+        "N. Gopalaswami Ayyangar",
+        "Jawaharlal Nehru",
+        "Kanhaiyalal Maniklal Munshi",
+        "Alladi Krishnaswami Ayyar"
+      ],
+      "hi": [
+        "एन. गोपालस्वामी अयंगार",
+        "जवाहरलाल नेहरू",
+        "कन्हैयालाल माणिकलाल मुंशी",
+        "अल्लादी कृष्णास्वामी अय्यर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Drafting Committee formed on 29 August 1947 under Dr. B.R. Ambedkar had six other members: N. Gopalaswami Ayyangar, K.M. Munshi, Alladi Krishnaswami Ayyar, Syed Mohammad Saadullah, B.L. Mitter (replaced by N. Madhava Rau), and D.P. Khaitan (replaced by T.T. Krishnamachari after his death in 1948). Jawaharlal Nehru was not a member of this committee.",
+      "hi": "29 अगस्त, 1947 को डॉ. बी.आर. अंबेडकर की अध्यक्षता में गठित प्रारूप समिति के 6 अन्य सदस्य थे— एन. गोपालस्वामी अयंगार, कन्हैयालाल माणिकलाल मुंशी, अल्लादी कृष्णास्वामी अय्यर, सैयद मुहम्मद सादुल्लाह, बी.एल. मित्र (स्थान पर एन. माधव राव) एवं डी.पी. खेतान (1948 में मृत्यु के बाद टी.टी. कृष्णामाचारी)। जवाहरलाल नेहरू इस समिति के सदस्य नहीं थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p2_3_2",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2009",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2009",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was the first Chairman of the Order of Business Committee (printed in Hindi as Vyapar Samiti) of the Constituent Assembly?",
+      "hi": "निम्नलिखित में से कौन संविधान सभा की व्यापार समिति के व्यवस्थापन के पहले अध्यक्ष थे?"
+    },
+    "options": {
+      "en": [
+        "Jawaharlal Nehru",
+        "Sachchidananda Sinha",
+        "Kanhaiyalal Maniklal Munshi",
+        "Harendra Kumar Mookerjee"
+      ],
+      "hi": [
+        "जवाहरलाल नेहरू",
+        "सच्चिदानंद सिन्हा",
+        "कन्हैयालाल माणिकलाल मुंशी",
+        "हरेंद्र कुमार मुखर्जी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Kanhaiyalal Maniklal Munshi was the first Chairman of the Order of Business Committee of the Constituent Assembly, elected from Bombay on a Congress Party ticket. Referring to it as the 'Vyapar Samiti' (Trade Committee) in the Hindi question text is a translation error.",
+      "hi": "संविधान सभा की व्यवसाय क्रम समिति (Order of Business Committee) के पहले अध्यक्ष कन्हैयालाल माणिकलाल मुंशी थे, जिन्हें कांग्रेस पार्टी के टिकट पर बंबई (मुंबई) से चुना गया था। दिए गए प्रश्न में 'व्यापार समिति' का उल्लेख त्रुटिपूर्ण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p2_4_1",
+    "subject": "Polity",
+    "topic": "Sources of the Indian Constitution",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "From which country's constitution is the concept of 'equality before law' written in Article 14 of the Indian Constitution borrowed?",
+      "hi": "भारतीय संविधान के अनुच्छेद 14 में लिखा हुआ 'कानून के समक्ष समानता' किस देश के संविधान से लिया गया है?"
+    },
+    "options": {
+      "en": [
+        "France",
+        "Britain",
+        "USA",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "फ्रांस",
+        "ब्रिटेन",
+        "यू.एस.ए.",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Article 14 states that the State shall not deny to any person (citizen or foreigner) equality before the law or the equal protection of the laws within the territory of India. The concept of 'equality before law' is borrowed from British tradition, whereas 'equal protection of the laws' is derived from the US Constitution.",
+      "hi": "अनुच्छेद 14 के अनुसार राज्य भारत की सीमा के भीतर किसी भी व्यक्ति (नागरिक या विदेशी) को विधि के समक्ष समानता या विधियों के समान संरक्षण से वंचित नहीं करेगा। 'विधि के समक्ष समानता' ब्रिटिश परंपरा से लिया गया है, जबकि 'कानूनों के समान संरक्षण' की अवधारणा अमेरिकी संविधान से ली गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p2_5_2",
+    "subject": "Polity",
+    "topic": "Sources of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Where did the inspiration for 'Liberty, Equality and Fraternity' come from?",
+      "hi": "'स्वतंत्रता, समानता और भ्रातृत्व' की प्रेरणा कहां से आई?"
+    },
+    "options": {
+      "en": [
+        "American Revolution",
+        "French Revolution",
+        "Russian Revolution",
+        "Chinese Revolution",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अमेरिकी क्रांति",
+        "फ्रेंच क्रांति",
+        "रूसी क्रांति",
+        "चीनी क्रांति",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The French Revolution of 1789 was a reaction against absolute monarchy. Its guiding slogan was 'Liberty, Equality and Fraternity', which inspired the inclusion of these ideals in the Indian Constitution.",
+      "hi": "1789 ई. की फ्रांसीसी क्रांति निरंकुश राजतंत्र के विरुद्ध प्रतिक्रिया थी। इस क्रांति का सूत्र वाक्य 'स्वतंत्रता, समानता और भ्रातृत्व' था, जिसकी प्रेरणा से यह विचार भारतीय संविधान में आया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p2_6_3",
+    "subject": "Polity",
+    "topic": "Sources of the Indian Constitution",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The concept of Directive Principles of State Policy in the Indian Constitution was borrowed from the constitution of which country?",
+      "hi": "भारतीय संविधान में राज्य के नीति निदेशक सिद्धांत की अवधारणा किस देश के संविधान से ली गई थी?"
+    },
+    "options": {
+      "en": [
+        "Ireland",
+        "England",
+        "Switzerland",
+        "None of the above"
+      ],
+      "hi": [
+        "आयरलैंड",
+        "इंग्लैंड",
+        "स्विट्जरलैंड",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Directive Principles of State Policy (DPSP), enshrined in Part IV (Articles 36–51) of the Indian Constitution, were borrowed from the Irish Constitution of 1937. Ireland itself had drawn inspiration for these principles from the Spanish Constitution.",
+      "hi": "भारतीय संविधान के भाग IV (अनुच्छेद 36–51) में वर्णित राज्य के नीति निदेशक सिद्धांतों की अवधारणा आयरलैंड के संविधान (1937) से ली गई है। आयरलैंड ने इसे स्पेन के संविधान से ग्रहण किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p3_1_4",
+    "subject": "Polity",
+    "topic": "Sources of the Indian Constitution",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The reference of the idea of Fundamental Rights in the Indian Constitution has been taken from which country?",
+      "hi": "भारतीय संविधान में मौलिक अधिकारों के विचार का संदर्भ किस देश से लिया गया है ?"
+    },
+    "options": {
+      "en": [
+        "Canada",
+        "Ireland",
+        "United States of America",
+        "United Kingdom"
+      ],
+      "hi": [
+        "कनाडा",
+        "आयरलैंड",
+        "संयुक्त राज्य अमेरिका",
+        "यूनाइटेड किंगडम"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The concept of Fundamental Rights in the Indian Constitution has been borrowed from the United States of America (USA). Other key provisions adopted from the USA include impeachment of the President, the office of the Vice-President, removal of Supreme Court and High Court judges, judicial review, independence of the judiciary, and the idea of the Preamble.",
+      "hi": "भारतीय संविधान में मौलिक अधिकारों की अवधारणा संयुक्त राज्य अमेरिका (USA) से ली गई है। अमेरिका से लिए गए अन्य प्रमुख प्रावधानों में राष्ट्रपति पर महाभियोग, उपराष्ट्रपति का पद, सर्वोच्च न्यायालय एवं उच्च न्यायालय के न्यायाधीशों का हटाया जाना, न्यायिक पुनर्विलोकन, न्यायालय की स्वतंत्रता और उद्देशिका का विचार शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p3_2_5",
+    "subject": "Polity",
+    "topic": "Sources of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The Directive Principles of State Policy are described in Part-IV of the Indian Constitution. This feature of the Indian Constitution is inspired and influenced by the Constitution of which country in the world?",
+      "hi": "भारतीय संविधान के भाग-IV में राज्य के नीति निर्धारक सिद्धांत वर्णित हैं। भारतीय संविधान की यह बात विश्व के किस देश के संविधान से प्रेरित व प्रभावित है ?"
+    },
+    "options": {
+      "en": [
+        "Canada",
+        "Australia",
+        "America",
+        "Ireland"
+      ],
+      "hi": [
+        "कनाडा",
+        "ऑस्ट्रेलिया",
+        "अमेरिका",
+        "आयरलैंड"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Directive Principles of State Policy (DPSP) enshrined in Part-IV of the Indian Constitution are borrowed from the Constitution of Ireland. Other provisions taken from Ireland include the method of election of the President and the nomination of certain members to the Rajya Sabha.",
+      "hi": "भारतीय संविधान के भाग-IV में वर्णित राज्य के नीति निदेशक सिद्धांत आयरलैंड के संविधान से प्रेरित एवं लिए गए हैं। आयरलैंड से ली गई अन्य प्रमुख विशेषताओं में राष्ट्रपति के निर्वाचन की पद्धति और राज्य सभा में कुछ सदस्यों का नामित किया जाना शामिल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p3_3_6",
+    "subject": "Polity",
+    "topic": "Sources of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Match List-I with List-II and select the answer using the codes given below: List-I (Items of the Constitution): A. Directive Principles of State Policy, B. Fundamental Rights, C. Concurrent List of relations between the Union and the States, D. India as a Union of States with more power given to the Centre. List-II (Country from which borrowed): 1. Australia, 2. Canada, 3. Ireland, 4. United States of America. Code:",
+      "hi": "सूची I को सूची-II से मिलाइए और नीचे दिए गए कूटों का प्रयोग करते हुए उत्तर का चयन कीजिए : सूची-I (संविधान के मद): A. राज्य के नीति निदेशक सिद्धांत, B. मौलिक अधिकार, C. संघ एवं राज्यों के बीच संबंध की समवर्ती सूची, D. भारत राज्यों का संघ जिसमें केंद्र को अधिक शक्ति प्रदान की गई है। सूची-II (देश, जिनसे लिया गया): 1. ऑस्ट्रेलिया, 2. कनाडा, 3. आयरलैंड, 4. संयुक्त राज्य अमेरिका। कूट :"
+    },
+    "options": {
+      "en": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-4, C-1, D-2"
+      ],
+      "hi": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-4, C-1, D-2"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The correct matching is: Directive Principles of State Policy — Ireland (3); Fundamental Rights — United States of America (4); Concurrent List of relations between Union and States — Australia (1); and India as a Union of States with greater power to the Centre — Canada (2). Therefore, the correct code is A-3, B-4, C-1, D-2.",
+      "hi": "सही सुमेलन इस प्रकार है: राज्य के नीति निदेशक सिद्धांत — आयरलैंड (3); मौलिक अधिकार — संयुक्त राज्य अमेरिका (4); संघ एवं राज्यों के बीच संबंध की समवर्ती सूची — ऑस्ट्रेलिया (1); तथा भारत राज्यों का संघ जिसमें केंद्र को अधिक शक्ति प्रदान की गई है — कनाडा (2)। अतः सही कूट A-3, B-4, C-1, D-2 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p3_4_7",
+    "subject": "Polity",
+    "topic": "Sources of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "From where has India taken the idea of a 'Federal System' with a strong Centre?",
+      "hi": "भारत ने सुदृढ़ केंद्र के साथ 'संघीय ढांचा' (Federal System) का विचार कहां से लिया है?"
+    },
+    "options": {
+      "en": [
+        "U.S.A.",
+        "Canada",
+        "Australia",
+        "New Zealand"
+      ],
+      "hi": [
+        "यू.एस.ए.",
+        "कनाडा",
+        "ऑस्ट्रेलिया",
+        "न्यूजीलैंड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "India adopted the idea of a federal system with a strong Centre from the Constitution of Canada. Other key features borrowed from Canada include residuary powers vested in the Centre, appointment of Governors by the Centre, and the advisory jurisdiction of the Supreme Court.",
+      "hi": "भारत ने सुदृढ़ केंद्र के साथ संघीय ढांचे का विचार कनाडा के संविधान से लिया है। कनाडा से लिए गए अन्य प्रमुख प्रावधानों में केंद्र में निहित अवशिष्ट शक्तियां, केंद्र द्वारा राज्यपालों की नियुक्ति और सर्वोच्च न्यायालय का परामर्शी न्याय निर्णयन शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
