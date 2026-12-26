@@ -257,17 +257,14 @@ def parse_json_items(raw_text: str, single_item: bool) -> list:
             pass
     return []
 
-
 def load_master_questions() -> list:
-    if not QUESTIONS_FILE.exists():
-        raise FileNotFoundError(f"Missing {QUESTIONS_FILE}")
-    raw = QUESTIONS_FILE.read_text(encoding="utf-8").strip()
-    raw = re.sub(r"^[\s\S]*?window\.MASTER_QUESTIONS\s*=\s*", "", raw)
-    raw = re.sub(r";\s*$", "", raw).strip()
-    return json.loads(raw) if raw else []
+    migrate_if_needed()
+    return load_all_questions()
 
 
 def save_master_questions(questions: list):
+    save_all_questions(questions)
+
     output = f"window.MASTER_QUESTIONS = {json.dumps(questions, ensure_ascii=False, indent=2)};\n"
     QUESTIONS_FILE.write_text(output, encoding="utf-8")
 
