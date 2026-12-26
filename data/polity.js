@@ -3297,5 +3297,3117 @@ window.STUDYHUB_SHARDS["polity.js"] = [
       "en": "Before Partition in 1947, the Cabinet Mission Plan had proposed a weak Centre controlling only defence, foreign affairs, and communications. After Partition, the Constituent Assembly pivoted sharply toward Canada's strong-Centre model to prevent further disintegration—leading constitutional expert K.C. Wheare to call India <b>'quasi-federal'</b> and Granville Austin to describe it as <b>'cooperative federalism.'</b>",
       "hi": "1947 में विभाजन से पहले कैबिनेट मिशन योजना ने केवल रक्षा, विदेश मामलों और संचार तक सीमित एक कमजोर केंद्र का प्रस्ताव दिया था। विभाजन की त्रासदी के बाद संविधान सभा ने देश की एकता बचाने के लिए कनाडा के सशक्त-केंद्र मॉडल को अपनाया—इसी विशेषता के कारण के.सी. व्हीयर ने भारत को <b>'अर्ध-संघीय' (Quasi-federal)</b> और ग्रेनविल ऑस्टिन ने इसे <b>'सहकारी संघवाद' (Cooperative Federalism)</b> कहा।"
     }
+  },
+  {
+    "id": "gc_polity_p4_1_1",
+    "subject": "Polity",
+    "topic": "Structure & Articles of the Indian Constitution",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The Indian Constitution includes-",
+      "hi": "भारतीय संविधान में शामिल हैं-"
+    },
+    "options": {
+      "en": [
+        "395 Articles, 22 Parts and 12 Schedules",
+        "371 Articles, 21 Parts and 11 Schedules",
+        "372 Articles, 20 Parts and 7 Schedules",
+        "381 Articles, 23 Parts and 8 Schedules"
+      ],
+      "hi": [
+        "395 अनुच्छेद‚ 22 भाग एवं 12 सूचियां",
+        "371 अनुच्छेद‚ 21 भाग एवं 11 सूचियां",
+        "372 अनुच्छेद‚ 20 भाग एवं 7 सूचियां",
+        "381 अनुच्छेद‚ 23 भाग एवं 8 सूचियां"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Originally, the Indian Constitution contained 395 Articles divided into 22 Parts and 8 Schedules. At present, due to various amendments, the number of Schedules has increased to 12, while the base articles remain 395 (over 470 with sub-clauses).",
+      "hi": "भारतीय संविधान के मूल पाठ में 22 भाग, 395 अनुच्छेद और 8 अनुसूचियां थीं। संशोधनों के कारण नई अनुसूचियां जोड़ी गईं जिनकी संख्या बढ़कर 12 हो गई है, जबकि मूल अनुच्छेदों की संख्या 395 ही बनी हुई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p4_2_2",
+    "subject": "Polity",
+    "topic": "Structure & Articles of the Indian Constitution",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "The Indian Constitution contains-",
+      "hi": "भारतीय संविधान में हैं-"
+    },
+    "options": {
+      "en": [
+        "300 Articles",
+        "350 Articles",
+        "More than 400 Articles",
+        "500 Articles"
+      ],
+      "hi": [
+        "300 आर्टिकल्स (अनुच्छेद)",
+        "350 आर्टिकल्स (अनुच्छेद)",
+        "400 से अधिक आर्टिकल्स (अनुच्छेद)",
+        "500 आर्टिकल्स (अनुच्छेद)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Originally, the Indian Constitution had 395 Articles. Due to several amendments over time, various sub-articles were added, bringing the total count of articles to more than 400 (around 470 at present).",
+      "hi": "भारतीय संविधान में मूल रूप से 395 अनुच्छेद थे। समय-समय पर हुए संशोधनों के कारण इसमें नए उप-अनुच्छेद जोड़े गए, जिससे कुल अनुच्छेदों की संख्या 400 से अधिक (वर्तमान में लगभग 470) हो चुकी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p4_3_3",
+    "subject": "Polity",
+    "topic": "Structure & Articles of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "At present, the Constitution of India includes-",
+      "hi": "भारत के संविधान में वर्तमान में शामिल हैं-"
+    },
+    "options": {
+      "en": [
+        "295 Articles",
+        "444 Articles",
+        "259 Articles",
+        "301 Articles",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "295 धाराएं",
+        "444 धाराएं",
+        "259 धाराएं",
+        "301 धाराएं",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The original Constitution of India contained 395 Articles in 22 Parts. Over time, amendments increased the count of articles, but none of the printed options accurately represent the original 395 articles, leading to a starred question.",
+      "hi": "भारतीय संविधान में मूलतः 395 अनुच्छेद एवं 22 भाग थे। विकल्प में मूल 395 अनुच्छेदों का सटीक उल्लेख न होने के कारण इसे आयोग द्वारा स्टार-चिह्नित (*) घोषित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p4_4_4",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Abolition of Untouchability is provided under which provision of the Constitution?",
+      "hi": "संविधान के किस प्रावधान द्वारा अस्पृश्यता का उन्मूलन किया गया है?"
+    },
+    "options": {
+      "en": [
+        "Article 14",
+        "Article 21",
+        "Article 17",
+        "Article 19"
+      ],
+      "hi": [
+        "अनुच्छेद 14",
+        "अनुच्छेद 21",
+        "अनुच्छेद 17",
+        "अनुच्छेद 19"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 17 of the Indian Constitution abolishes 'Untouchability' and forbids its practice in any form. Enforcing any disability arising out of untouchability is an offense punishable in accordance with law.",
+      "hi": "भारतीय संविधान के अनुच्छेद 17 द्वारा अस्पृश्यता का उन्मूलन किया गया है। इसके तहत अस्पृश्यता का अंत किया गया है और इसका किसी भी रूप में आचरण निषिद्ध घोषित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p4_5_5",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which Article of the Indian Constitution gives precedence to constitutional provisions over rules/laws made by the Union Parliament/State Legislatures?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद संवैधानिक प्रावधानों की संघीय संसद/राज्य विधान पालिकाओं द्वारा बनाए गए नियमों/कानूनों पर प्राथमिकता प्रदान करता है?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "32",
+        "245",
+        "326"
+      ],
+      "hi": [
+        "13",
+        "32",
+        "245",
+        "326"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 13 provides that the State shall not make any law that takes away or abridges the fundamental rights conferred in Part III. Any law made in contravention of fundamental rights shall be void to the extent of the contravention.",
+      "hi": "अनुच्छेद 13 में यह प्रावधान है कि राज्य कोई ऐसा कानून नहीं बनाएगा जो भाग-3 में प्रदत्त मौलिक अधिकारों को छीनता या कम करता हो। मौलिक अधिकारों के उल्लंघन में बनाया गया कानून उल्लंघन की मात्रा तक शून्य होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p4_6_6",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Article 300 of the Indian Constitution is related to-",
+      "hi": "भारतीय संविधान का अनुच्छेद 300 किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Suits and proceedings",
+        "Government contracts",
+        "Attorney General",
+        "Restrictions on trade and commerce",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मुकदमे तथा कार्यवाही",
+        "सरकारी ठेके",
+        "महान्यायवादी",
+        "व्यापार तथा वाणिज्य पर प्रतिबंध",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 300 of the Indian Constitution relates to 'Suits and Proceedings', providing that the Government of India may sue or be sued by the name of the Union of India, and state governments by the name of the State.",
+      "hi": "भारतीय संविधान के अनुच्छेद 300 के अंतर्गत 'मुकदमे (वाद) और कार्यवाहियां' का उल्लेख है। अनुच्छेद 302 में व्यापार और वाणिज्य पर निर्बंधन तथा अनुच्छेद 76 में महान्यायवादी का उल्लेख है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p4_7_7",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Under which Article(s) can the Speaker permit any member of the House to address the House in their mother tongue?",
+      "hi": "किस/किन अनुच्छेद/अनुच्छेदों के अंतर्गत अध्यक्ष सदन के किसी सदस्य को उसकी मातृभाषा में बोलने की इजाजत दे सकता है?"
+    },
+    "options": {
+      "en": [
+        "Article 110 (1)",
+        "Article 122 (2)",
+        "Article 120 (1)",
+        "Both (a) and (b)"
+      ],
+      "hi": [
+        "अनुच्छेद 110 (1)",
+        "अनुच्छेद 122 (2)",
+        "अनुच्छेद 120 (1)",
+        "(a) और (b) दोनों"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 120(1) of the Indian Constitution, the Chairman of the Council of States or Speaker of the House of the People may permit any member who cannot adequately express themselves in Hindi or English to address the House in their mother tongue.",
+      "hi": "भारतीय संविधान के अनुच्छेद 120 (1) के अनुसार, राज्य सभा का सभापति या लोक सभा का अध्यक्ष किसी सदस्य को, जो हिंदी या अंग्रेजी में अपनी पर्याप्त अभिव्यक्ति नहीं कर सकता, अपनी मातृभाषा में सदन को संबोधित करने की अनुज्ञा दे सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p5_1_1",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Match the following: I. Union List - A. 97 entries; II. State List - B. 47 entries; III. Concurrent List - C. 66 entries. Code (I, II, III):",
+      "hi": "मिलान करें- I. संघीय सूची - A. 97 प्रविष्टियां; II. राज्य सूची - B. 47 प्रविष्टियां; III. समवर्ती सूची - C. 66 प्रविष्टियां। कूट (I, II, III):"
+    },
+    "options": {
+      "en": [
+        "A, B, C",
+        "A, C, B",
+        "C, A, B",
+        "C, B, A",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "A, B, C",
+        "A, C, B",
+        "C, A, B",
+        "C, B, A",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct matching under the Seventh Schedule is: Union List has 97 entries (currently 98 by count), State List has 66 entries (currently 59 by count), and Concurrent List has 47 entries (currently 52 by count).",
+      "hi": "सही सुमेलित हैं: संघ सूची में 97 प्रविष्टियां (वर्तमान में गणनानुसार 98), राज्य सूची में 66 प्रविष्टियां (वर्तमान में गणनानुसार 59) तथा समवर्ती सूची में 47 प्रविष्टियां (वर्तमान में गणनानुसार 52) हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p5_2_2",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Economic planning is a subject:",
+      "hi": "आर्थिक नियोजन विषय है-"
+    },
+    "options": {
+      "en": [
+        "In the Union List",
+        "In the State List",
+        "In the Concurrent List",
+        "Not mentioned in any specific list"
+      ],
+      "hi": [
+        "संघ सूची में",
+        "राज्य सूची में",
+        "समवर्ती सूची में",
+        "किसी विशेष सूची में उल्लिखित नहीं है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Economic planning (economic and social planning) is mentioned in Entry 20 of the Concurrent List in the Seventh Schedule. Both the Centre and the States can make laws on subjects in the Concurrent List, though the Central law prevails in case of a conflict between the two.",
+      "hi": "आर्थिक नियोजन (आर्थिक और सामाजिक योजना) सातवीं अनुसूची के समवर्ती सूची की प्रविष्टि 20 में उल्लिखित है। समवर्ती सूची में शामिल विषयों पर केंद्र और राज्य दोनों विधि बना सकते हैं, किंतु दोनों सरकारों द्वारा बनाई गई विधियों में विरोध होने पर केंद्रीय विधि, राज्य की विधि पर अभिभावी होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p5_3_3",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Land reform comes under the subjects of ------.",
+      "hi": "भूमि सुधार ------ के विषयों के अंतर्गत है।"
+    },
+    "options": {
+      "en": [
+        "Union List",
+        "Concurrent List",
+        "State List",
+        "None of these"
+      ],
+      "hi": [
+        "संघ सूची",
+        "समवर्ती सूची",
+        "राज्य सूची",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Land reform is a subject of the State List. The State List contains a total of 66 entries (59 by count).",
+      "hi": "भूमि सुधार राज्य सूची का विषय है। राज्य सूची में कुल 66 प्रविष्टियां (गणनानुसार 59) हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p5_4_4",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which Schedule of the Indian Constitution are the forms of 'oath or affirmation' given?",
+      "hi": "भारतीय संविधान की किस सूची में ‘शपथ या शपथ-पत्र’ के प्रारूप दिए गए हैं?"
+    },
+    "options": {
+      "en": [
+        "Second Schedule",
+        "Third Schedule",
+        "Fourth Schedule",
+        "Fifth Schedule"
+      ],
+      "hi": [
+        "दूसरी सूची",
+        "तीसरी सूची",
+        "चौथी सूची",
+        "पांचवीं सूची"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Third Schedule of the Constitution contains the forms of oaths or affirmations. It includes oaths for Union and State Ministers, candidates for election and members of Parliament and State Legislatures, Judges of the Supreme Court and High Courts, and the Comptroller and Auditor General of India.",
+      "hi": "संविधान की तीसरी अनुसूची में शपथ या प्रतिज्ञान के प्रारूप दिए गए हैं। इसमें संघ एवं राज्य के मंत्रियों, संसद एवं राज्य विधानमंडल के निर्वाचन के अभ्यर्थियों व सदस्यों, उच्चतम एवं उच्च न्यायालय के न्यायाधीशों तथा भारत के नियंत्रक एवं महालेखापरीक्षक के शपथ या प्रतिज्ञान के प्रारूप शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p5_5_5",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following subjects of various lists of the Indian Constitution: 1. Protection of wildlife; 2. Income from agriculture; 3. Tax on consumption or sale of electricity; 4. Price control. Which of the following subjects come under the Concurrent List? Among these:",
+      "hi": "भारतीय संविधान के विभिन्न सूचियों के निम्नलिखित विषयों पर विचार कीजिए। निम्नलिखित में से कौन विषय समवर्ती सूची में आते हैं? 1. वन्यजीवों की सुरक्षा; 2. कृषि पर आय; 3. विद्युत उपभोग अथवा बिक्री पर कर; 4. मूल्य नियंत्रण। इनमें से :"
+    },
+    "options": {
+      "en": [
+        "1 and 4 are correct",
+        "2 and 3 are correct",
+        "Only 4 is correct",
+        "Only 2 is correct"
+      ],
+      "hi": [
+        "1 तथा 4 सही हैं",
+        "2 तथा 3 सही हैं",
+        "केवल 4 सही है",
+        "केवल 2 सही है"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the Seventh Schedule, protection of wild animals and birds (Entry 17B) and price control (Entry 34) fall under the Concurrent List, where Parliamentary law prevails in case of conflict. Meanwhile, taxes on agricultural income (Entry 46) and taxes on consumption or sale of electricity (Entry 53) belong to the State List.",
+      "hi": "सातवीं अनुसूची में वन्य जीव-जंतुओं और पक्षियों का संरक्षण (प्रविष्टि 17B) तथा मूल्य नियंत्रण (प्रविष्टि 34) समवर्ती सूची के विषय हैं। वहीं, कृषि आय पर कर (प्रविष्टि 46) और विद्युत के उपभोग अथवा बिक्री पर कर (प्रविष्टि 53) राज्य सूची में आते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p5_6_6",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following subjects is in the Concurrent List?",
+      "hi": "निम्नलिखित में से कौन-सा विषय समवर्ती सूची में है?"
+    },
+    "options": {
+      "en": [
+        "Agriculture",
+        "Education",
+        "Police",
+        "Defence"
+      ],
+      "hi": [
+        "कृषि",
+        "शिक्षा",
+        "पुलिस",
+        "रक्षा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "To strengthen the federal structure in the Indian Constitution, subjects are divided into the Union List, State List, and Concurrent List based on their importance. Education was originally included in the State List before being placed in the Concurrent List.",
+      "hi": "भारतीय संविधान में संघीय ढांचे को मजबूती प्रदान करने के लिए विषयों को महत्व के आधार पर संघ सूची, राज्य सूची एवं समवर्ती सूची में विभाजित किया गया है। शिक्षा प्रारंभ में राज्य सूची में शामिल थी, जो अब समवर्ती सूची में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p6_1_7",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is NOT included in the Eleventh Schedule of the Constitution?",
+      "hi": "निम्नलिखित में से क्या संविधान की ग्यारहवीं अनुसूची में शामिल नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Libraries",
+        "Fuel and fodder",
+        "Rural sports",
+        "Technical training",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पुस्तकालय",
+        "ईंधन और चारा",
+        "ग्रामीण खेल",
+        "तकनीकी प्रशिक्षण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Eleventh Schedule of the Constitution deals with Panchayats and contains a total of 29 subjects. It includes libraries, fuel and fodder, technical training and vocational education, drinking water, rural housing, minor forest produce, and fisheries, whereas 'Rural sports' is not mentioned in it.",
+      "hi": "संविधान की ग्यारहवीं अनुसूची में पंचायतों का उल्लेख है, जिसमें कुल 29 विषय शामिल हैं। पुस्तकालय, ईंधन और चारा, तकनीकी प्रशिक्षण और व्यावसायिक शिक्षा, पेयजल, ग्रामीण आवासन, लघु वन उपज, मत्स्य उद्योग इत्यादि विषय इसमें शामिल हैं, लेकिन 'ग्रामीण खेल' का उल्लेख ग्यारहवीं अनुसूची में नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p6_2_8",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Over how many subjects have Panchayati Raj Institutions been given control under the Eleventh Schedule?",
+      "hi": "अनुसूची ग्यारहवीं के द्वारा पंचायती राज संस्थाओं को कितने विषयों पर नियंत्रण करने का अधिकार दिया गया है?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "29",
+        "26",
+        "27"
+      ],
+      "hi": [
+        "18",
+        "29",
+        "26",
+        "27"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Eleventh Schedule of the Indian Constitution, added by the 73rd Constitutional Amendment Act, 1992, lists a total of 29 subjects under the purview of Panchayati Raj Institutions. It empowers Panchayats to plan and implement schemes related to economic development and social justice on these subjects.",
+      "hi": "भारतीय संविधान की ग्यारहवीं अनुसूची (73वें संविधान संशोधन अधिनियम, 1992 द्वारा जोड़ी गई) में पंचायती राज संस्थाओं से संबंधित कुल 29 विषय शामिल हैं। इन विषयों पर पंचायतों को आर्थिक विकास और सामाजिक न्याय की योजनाएं बनाने व लागू करने का अधिकार दिया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p6_3_9",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre (Re-Exam)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre (Re-Exam)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Under which list of the Indian Constitution is the 'Prevention of Cruelty to Animals' placed?",
+      "hi": "जानवरों के प्रति क्रूरता की रोकथाम को भारतीय संविधान की किस सूची में रखा गया है?"
+    },
+    "options": {
+      "en": [
+        "Union List",
+        "State List",
+        "Concurrent List",
+        "Preamble",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केंद्र सूची",
+        "राज्य सूची",
+        "समवर्ती सूची",
+        "उद्घोषिका",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "'Prevention of Cruelty to Animals' is listed under Entry 17 of the Concurrent List in the Seventh Schedule of the Indian Constitution. Both Parliament and State Legislatures are authorized to make laws on subjects in the Concurrent List.",
+      "hi": "जानवरों के प्रति क्रूरता की रोकथाम (Prevention of Cruelty to Animals) संविधान की सातवीं अनुसूची की समवर्ती सूची में प्रविष्टि 17 के तहत उल्लिखित है। समवर्ती सूची के विषयों पर संसद और राज्य विधानमंडल दोनों कानून बना सकते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p6_5_11",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Schedules of the Indian Constitution contains provisions regarding the allocation of seats in the Council of States?",
+      "hi": "भारतीय संविधान की निम्नलिखित अनुसूचियों में से किसमें राज्यों की परिषद में सीटों के आवंटन के प्रावधान समाविष्ट हैं?"
+    },
+    "options": {
+      "en": [
+        "First",
+        "Third",
+        "Fifth",
+        "Fourth"
+      ],
+      "hi": [
+        "प्रथम",
+        "तीसरी",
+        "पांचवीं",
+        "चौथी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Fourth Schedule of the Indian Constitution mentions the number of members—that is, the allocation of seats—in the Rajya Sabha (Council of States) for States and Union Territories. The Indian Constitution is divided into 22 Parts and contains over 470 Articles by enumeration and 12 Schedules.",
+      "hi": "भारतीय संविधान की चौथी अनुसूची में राज्यों एवं केंद्रशासित प्रदेशों के लिए राज्य सभा में सदस्यों की संख्या अर्थात् सीटों के आवंटन के बारे में उल्लेख है। भारतीय संविधान 22 भागों में विभाजित है तथा इसमें गणानुसार 470 से अधिक अनुच्छेद तथा 12 अनुसूचियां हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p6_6_12",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The Fifth Schedule deals with the governance and protection of the interests of which specific group of people?",
+      "hi": "पांचवीं अनुसूची किस विशिष्ट समूह के लोगों के शासन और हितों की सुरक्षा से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Linguistic minorities",
+        "Scheduled Castes",
+        "Religious minorities",
+        "Scheduled Tribes"
+      ],
+      "hi": [
+        "भाषायी अल्पसंख्यक",
+        "अनुसूचित जाति",
+        "धार्मिक अल्पसंख्यक",
+        "अनुसूचित जनजाति"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Fifth Schedule deals with the governance and protection of the interests of Scheduled Tribes and provides for the administration and control of Scheduled Areas and Scheduled Tribes. Under its provisions, the Governor of each concerned state must submit a report to the President annually, or whenever required, regarding the administration of Scheduled Areas in that state.",
+      "hi": "पांचवीं अनुसूची अनुसूचित जनजाति के लोगों के शासन और हितों की सुरक्षा से संबंधित है और इसमें अनुसूचित क्षेत्रों तथा अनुसूचित जनजातियों के प्रशासन और नियंत्रण का उपबंध किया गया है। इसके प्रावधानों के अंतर्गत प्रत्येक संबंधित राज्य के राज्यपाल का कर्तव्य है कि वह प्रतिवर्ष या राष्ट्रपति द्वारा अपेक्षा किए जाने पर उस राज्य के अनुसूचित क्षेत्रों के प्रशासन के संबंध में राष्ट्रपति को प्रतिवेदन देगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p6_7_13",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre (Re-Exam)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre (Re-Exam)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In which of the following Schedules of the Indian Constitution are the provisions of the Anti-Defection Act placed?",
+      "hi": "भारतीय संविधान की निम्न में से किस अनुसूची में दल-विरोधी अधिनियम के प्रावधान रखे गए हैं?"
+    },
+    "options": {
+      "en": [
+        "Fifth Schedule",
+        "Second Schedule",
+        "Eighth Schedule",
+        "Tenth Schedule"
+      ],
+      "hi": [
+        "पांचवीं अनुसूची",
+        "द्वितीय अनुसूची",
+        "आठवीं अनुसूची",
+        "दसवीं अनुसूची"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "By the 52nd Constitutional Amendment Act, 1985, provisions for disqualification on the ground of defection were inserted under the Tenth Schedule. It covers provisions related to collective defection, smaller splits, and voting against the direction of an authorized party person, and granted constitutional recognition to political parties in India for the first time.",
+      "hi": "भारतीय संविधान में 52वें संविधान संशोधन (1985) द्वारा दसवीं अनुसूची के तहत दल-बदल के आधार पर निरर्हता संबंधी उपबंध किए गए हैं। इसमें किसी दल में एक साथ पूर्ण दल-बदल, एक साथ लघु दल-बदल एवं दल के प्राधिकृत व्यक्ति के निर्देश के विरुद्ध मतदान करने संबंधी प्रावधान हैं तथा इसके तहत भारत में प्रथम बार राजनीतिक दलों को संवैधानिक मान्यता प्रदान की गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p7_2_15",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The Tenth Schedule of the Indian Constitution is related to:",
+      "hi": "भारतीय संविधान की दसवीं अनुसूची का संबंध है-"
+    },
+    "options": {
+      "en": [
+        "National language of India",
+        "Administration of Scheduled and Tribal Areas",
+        "Judicial review",
+        "Anti-defection law"
+      ],
+      "hi": [
+        "भारत की राष्ट्रीय भाषा से",
+        "अनुसूचित एवं अनुसूचित जनजातीय क्षेत्रों के प्रशासन से",
+        "न्यायिक पुनरावलोकन से",
+        "दल-बदल विरोधी कानून से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Tenth Schedule deals with the anti-defection law, laying down provisions for disqualification of Members of Parliament and State Legislatures on grounds of defection. It was inserted by the 52nd Amendment Act in 1985.",
+      "hi": "भारतीय संविधान की दसवीं अनुसूची दल-बदल विरोधी कानून से संबंधित है। इसमें संसद तथा राज्य विधानमंडलों के सदस्यों की दल-बदल के आधार पर अयोग्यता से जुड़े प्रावधान हैं, जिसे 52वें संविधान संशोधन (1985) द्वारा जोड़ा गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p7_3_1",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following sequences is correct in the context of the Preamble of the Indian Constitution?",
+      "hi": "भारतीय संविधान की प्रस्तावना के सिलसिले में निम्नलिखित में कौन-सा क्रम सही है ?"
+    },
+    "options": {
+      "en": [
+        "Republic, Democratic, Secular, Socialist, Sovereign",
+        "Sovereign, Socialist, Democratic, Secular, Republic",
+        "Sovereign, Democratic, Secular, Socialist, Republic",
+        "Sovereign, Socialist, Secular, Democratic, Republic"
+      ],
+      "hi": [
+        "गणतंत्र, जनवादी, धर्मनिरपेक्ष, समाजवादी, सार्वभौम सत्तासंपन्न।",
+        "सार्वभौम सत्तासंपन्न, समाजवादी, जनवादी, धर्मनिरपेक्ष, गणतंत्र",
+        "सार्वभौम सत्तासंपन्न, जनवादी, धर्मनिरपेक्ष, समाजवादी, गणतंत्र",
+        "सार्वभौम सत्तासंपन्न, समाजवादी, धर्मनिरपेक्ष, जनवादी, गणतंत्र"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The words given in the question describe the nature of the Indian polity in the Preamble. The words 'Socialist' and 'Secular' were added by the 42nd Amendment, after which the sequence is Sovereign, Socialist, Secular, Democratic, Republic (officially worded as संपूर्ण प्रभुत्व-संपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य).",
+      "hi": "प्रश्न में दिए गए शब्द भारतीय संविधान की प्रस्तावना में वर्णित भारतीय राजव्यवस्था के स्वरूप को दर्शाते हैं। 42वें संशोधन द्वारा समाजवादी और धर्मनिरपेक्ष (पंथनिरपेक्ष) शब्द जोड़े जाने के बाद इनका निर्धारित क्रम सार्वभौम सत्तासंपन्न, समाजवादी, धर्मनिरपेक्ष, जनवादी, गणतंत्र (संपूर्ण प्रभुत्व-संपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p7_4_2",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following was not originally included prominently in the Preamble of the Constitution of India?",
+      "hi": "भारत के संविधान की प्रस्तावना में निम्नलिखित में से किस एक को पहले मुख्य रूप से सम्मिलित नहीं किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Liberty and Equality",
+        "Secular and Democratic",
+        "Socialism and Equality",
+        "Socialism and Secularism"
+      ],
+      "hi": [
+        "स्वतंत्रता और समानता",
+        "धर्मनिरपेक्ष और प्रजातंत्र",
+        "समाजवाद और समानता",
+        "समाजवाद और धर्मनिरपेक्षता"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The words 'Socialist' and 'Secular' (along with 'Integrity') were not part of the original Preamble of the Indian Constitution. They were incorporated later by the 42nd Constitutional Amendment Act, 1976.",
+      "hi": "मूल संविधान की प्रस्तावना में 'समाजवादी' और 'धर्मनिरपेक्ष' (पंथनिरपेक्ष) शब्द सम्मिलित नहीं थे। इन्हें बाद में 42वें संविधान संशोधन अधिनियम, 1976 द्वारा प्रस्तावना में जोड़ा गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p7_5_3",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Under which amendment was the word 'Socialist' added to the Preamble of the Indian Constitution?",
+      "hi": "भारतीय संविधान की प्रस्तावना में 'समाजवादी' शब्द किस संशोधन के तहत जोड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "42nd Amendment",
+        "44th Amendment",
+        "46th Amendment",
+        "74th Amendment",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "42वां संशोधन",
+        "44वां संशोधन",
+        "46वां संशोधन",
+        "74वां संशोधन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The word 'Socialist' was added to the Preamble of the Indian Constitution by the 42nd Constitutional Amendment Act, 1976. Along with it, the words 'Secular' and 'Integrity' were also inserted.",
+      "hi": "भारतीय संविधान की प्रस्तावना में 'समाजवादी' शब्द 42वें संविधान संशोधन अधिनियम, 1976 के तहत जोड़ा गया था। इसी संशोधन द्वारा 'पंथनिरपेक्ष' और 'अखंडता' शब्द भी जोड़े गए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p7_6_4",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "By which amendment were the words 'Socialist and Secular' added to the Preamble of the Indian Constitution?",
+      "hi": "भारतीय संविधान की प्रस्तावना (Preamble) में किस संशोधन द्वारा 'समाजवादी एवं धर्मनिरपेक्ष' (Socialist and Secular) शब्द जोड़े गए हैं?"
+    },
+    "options": {
+      "en": [
+        "39th",
+        "40th",
+        "42nd",
+        "44th"
+      ],
+      "hi": [
+        "39वां",
+        "40वां",
+        "42वां",
+        "44वां"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The words 'Socialist' and 'Secular' were added to the Preamble of the Indian Constitution by the 42nd Constitutional Amendment Act, 1976. This was the only time the Preamble has been amended.",
+      "hi": "भारतीय संविधान की प्रस्तावना में 'समाजवादी एवं धर्मनिरपेक्ष' (पंथनिरपेक्ष) शब्द 42वें संविधान संशोधन (1976) द्वारा जोड़े गए हैं। प्रस्तावना में अब तक केवल एक ही बार संशोधन हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p7_7_5",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which two words were added to the Preamble by the 42nd Amendment?",
+      "hi": "42वें संशोधन द्वारा कौन-से दो शब्द प्रस्तावना में जोड़े गए?"
+    },
+    "options": {
+      "en": [
+        "Democratic and Socialist",
+        "Republic and Secular",
+        "Socialist and Sovereign",
+        "Secular and Socialist"
+      ],
+      "hi": [
+        "प्रजातांत्रिक एवं समाजवादी",
+        "गणराज्य एवं धर्मनिरपेक्ष",
+        "समाजवादी एवं प्रभुसत्ता संपन्न",
+        "धर्मनिरपेक्ष एवं समाजवादी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "By the 42nd Constitutional Amendment Act, 1976, the words 'Socialist' and 'Secular' (along with 'Integrity') were added to the Preamble of the Indian Constitution. The words Democratic, Republic, and Sovereign were already present in the original Preamble.",
+      "hi": "42वें संविधान संशोधन (1976) द्वारा भारतीय संविधान की प्रस्तावना में 'धर्मनिरपेक्ष' (पंथनिरपेक्ष) एवं 'समाजवादी' शब्द (तथा 'अखंडता') जोड़े गए। प्रजातांत्रिक, गणराज्य और प्रभुसत्ता संपन्न शब्द मूल प्रस्तावना में पहले से ही मौजूद थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p7_8_6",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "In what form has India been declared in the Preamble of the Indian Constitution?",
+      "hi": "भारतीय संविधान की प्रस्तावना में भारत को किस रूप में घोषित किया गया है?"
+    },
+    "options": {
+      "en": [
+        "A Sovereign, Democratic, Republic",
+        "A Socialist, Democratic, Republic",
+        "A Sovereign, Socialist, Secular, Democratic Republic",
+        "None of these"
+      ],
+      "hi": [
+        "एक सार्वभौम, प्रजातांत्रिक, गणतंत्र",
+        "एक समाजवादी, प्रजातांत्रिक, गणतंत्र",
+        "एक सार्वभौम, समाजवादी, धर्मनिरपेक्ष, प्रजातांत्रिक गणतंत्र",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Following the 42nd Constitutional Amendment (1976), the Preamble of the Indian Constitution declares India to be a 'Sovereign, Socialist, Secular, Democratic Republic'. Originally, it was declared as a Sovereign Democratic Republic.",
+      "hi": "42वें संविधान संशोधन (1976) के पश्चात भारतीय संविधान की प्रस्तावना में भारत को एक 'सार्वभौम (संपूर्ण प्रभुत्व-संपन्न), समाजवादी, धर्मनिरपेक्ष (पंथनिरपेक्ष), प्रजातांत्रिक (लोकतंत्रात्मक) गणतंत्र (गणराज्य)' घोषित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p8_1_7",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "There is popular sovereignty in India because the Preamble of the Constitution begins with the words:",
+      "hi": "भारत में लौकिक सार्वभौमिकता है, क्योंकि संविधान की प्रस्तावना आरंभ होती है-"
+    },
+    "options": {
+      "en": [
+        "Democratic India",
+        "People's Democracy",
+        "Democracy of the People",
+        "We, the people of India"
+      ],
+      "hi": [
+        "प्रजातांत्रिक भारत शब्दों से",
+        "जनता के जनतंत्र शब्दों से",
+        "जनता के लोकतंत्र शब्दों से",
+        "हम भारत के लोग शब्दों से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Preamble of the Indian Constitution begins with the words 'We, the people of India', establishing popular sovereignty in India. It signifies that the people are the ultimate source of power and are not subordinate to any external authority.",
+      "hi": "भारतीय संविधान की प्रस्तावना 'हम भारत के लोग' शब्दों से शुरू होती है, अतः भारत में लौकिक सार्वभौमिकता है। इसका अर्थ है कि जनता सर्वशक्तिमान है और किसी बाह्य सत्ता के अधीन नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p8_2_8",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Consider the following words: A. Socialist, B. Democratic, C. Sovereign, D. Secular. Give the correct sequence of these words according to their ideological order in the Preamble.",
+      "hi": "निम्न शब्दों पर विचार करें। A. समाजवादी, B. प्रजातांत्रिक, C. सार्वभौमिक, D. धर्मनिरपेक्ष। सही शब्दों को विचारानुसार क्रम दीजिए।"
+    },
+    "options": {
+      "en": [
+        "C, A, D and B",
+        "C, D, A and B",
+        "C, D, B and A",
+        "D, A, C and B"
+      ],
+      "hi": [
+        "C, A, D एवं B",
+        "C, D, A एवं B",
+        "C, D, B एवं A",
+        "D, A, C एवं B"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Preamble declares India to be a Sovereign, Socialist, Secular, Democratic Republic. Therefore, the correct sequence of the given words is Sovereign (C), Socialist (A), Secular (D), and Democratic (B).",
+      "hi": "भारतीय संविधान की प्रस्तावना में भारत को एक संपूर्ण प्रभुत्वसंपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य के रूप में घोषित किया गया है। अतः दिए गए शब्दों का सही क्रम सार्वभौमिक (C), समाजवादी (A), धर्मनिरपेक्ष (D) तथा प्रजातांत्रिक (B) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p8_3_9",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following describes India as a secular state?",
+      "hi": "निम्नलिखित में से कौन-सा भारतवर्ष को एक धर्मनिरपेक्ष राज्य के रूप में वर्णित करता है?"
+    },
+    "options": {
+      "en": [
+        "Fundamental Rights",
+        "Ninth Schedule",
+        "Fundamental Duties",
+        "Preamble of the Constitution",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मौलिक अधिकार",
+        "नौवीं सूची",
+        "मौलिक कर्तव्य",
+        "संविधान की प्रस्तावना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the Preamble of the Indian Constitution, India is a Sovereign, Socialist, Secular, Democratic Republic. The Preamble is based on the Objectives Resolution drafted by Pandit Jawaharlal Nehru and adopted by the Constituent Assembly.",
+      "hi": "भारतीय संविधान की प्रस्तावना के अनुसार, भारत एक संपूर्ण प्रभुत्वसंपन्न, समाजवादी, धर्मनिरपेक्ष (पंथनिरपेक्ष), लोकतंत्रात्मक गणराज्य है। संविधान की प्रस्तावना पंडित जवाहरलाल नेहरू द्वारा प्रारूपित एवं संविधान सभा द्वारा स्वीकृत उद्देश्य प्रस्ताव पर आधारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p8_4_10",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is called the 'Soul' of the Indian Constitution?",
+      "hi": "निम्नलिखित में से किसे भारतीय संविधान की 'आत्मा' (Soul) कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Chapter on Fundamental Rights",
+        "Chapter on Directive Principles of State Policy",
+        "Preamble of the Constitution",
+        "Right to Constitutional Remedies"
+      ],
+      "hi": [
+        "मौलिक अधिकार का अध्याय",
+        "राज्य के नीति-निदेशक सिद्धांत का अध्याय",
+        "संविधान की प्रस्तावना",
+        "संवैधानिक उपचारों का अधिकार"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Preamble enshrined in the Indian Constitution is regarded as the 'Soul of the Constitution'. It declares India to be a Sovereign, Socialist, Secular, Democratic Republic.",
+      "hi": "भारतीय संविधान में निहित प्रस्तावना को 'संविधान की आत्मा' माना गया है। भारतीय संविधान की प्रस्तावना में भारत को एक संपूर्ण प्रभुत्व संपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य के रूप में घोषित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p8_5_11",
+    "subject": "Polity",
+    "topic": "Supreme Court & Judicial Review",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which of the following cases did the Supreme Court propound the 'Theory of Basic Structure' of the Constitution?",
+      "hi": "इनमें से किस प्रकरण में सर्वोच्च न्यायालय ने संविधान का 'मूलभूत ढांचा सिद्धांत' प्रतिपादित किया?"
+    },
+    "options": {
+      "en": [
+        "Gopalan vs State of Madras",
+        "Golaknath Case",
+        "Kesavananda Bharati Case",
+        "Minerva Mills Case"
+      ],
+      "hi": [
+        "गोपालन बनाम मद्रास राज्य",
+        "गोलकनाथ प्रकरण",
+        "केशवानंद भारती प्रकरण",
+        "मिनर्वा मिल्स प्रकरण"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In the 1973 Kesavananda Bharati vs State of Kerala case, a 13-judge Constitution Bench of the Supreme Court propounded the 'Theory of Basic Structure'. While upholding Parliament's power to amend the Constitution, the Court ruled that no amendment can violate its basic structure.",
+      "hi": "सर्वोच्च न्यायालय ने वर्ष 1973 के केशवानंद भारती बनाम केरल राज्य वाद में संविधान के 'मूलभूत ढांचा सिद्धांत' का प्रतिपादन किया था। 13-सदस्यीय संविधान पीठ ने संसद की संशोधन शक्ति को स्वीकार करते हुए निर्धारित किया कि संसद संविधान के मूलभूत ढांचे का उल्लंघन करने वाला कोई संशोधन नहीं कर सकती।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p8_6_12",
+    "subject": "Polity",
+    "topic": "Supreme Court & Judicial Review",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which case/cases did the Supreme Court of India for the first time give the doctrine of 'Basic Structure' of the Constitution?",
+      "hi": "भारतीय सर्वोच्च न्यायालय ने किस/किन मुकदमे/मुकदमों में सर्वप्रथम संविधान के 'मूल ढांचे' का सिद्धांत दिया?"
+    },
+    "options": {
+      "en": [
+        "Golaknath vs State of Punjab",
+        "Kesavananda Bharati vs State of Kerala",
+        "Minerva Mills vs Union of India",
+        "Both (a) and (b)"
+      ],
+      "hi": [
+        "गोलकनाथ बनाम पंजाब राज्य",
+        "केशवानंद भारती बनाम केरल राज्य",
+        "मिनर्वा मिल्स बनाम भारतीय संघ",
+        "(a) और (b) दोनों"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Supreme Court of India first propounded the doctrine of 'Basic Structure' in the historic Kesavananda Bharati vs State of Kerala case in 1973. The 13-judge bench held that Parliament cannot alter the fundamental framework of the Constitution through amendments.",
+      "hi": "भारतीय सर्वोच्च न्यायालय ने सर्वप्रथम वर्ष 1973 के ऐतिहासिक केशवानंद भारती बनाम केरल राज्य वाद में संविधान के 'मूल ढांचे' का सिद्धांत प्रतिपादित किया था। 13-सदस्यीय संविधान पीठ ने स्पष्ट किया कि संसद संविधान संशोधन द्वारा इसके आधारभूत ढांचे को नष्ट नहीं कर सकती।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p8_7_1",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the nature of the Indian Constitution?",
+      "hi": "भारतीय संविधान की प्रकृति क्या है?"
+    },
+    "options": {
+      "en": [
+        "Federal",
+        "Unitary",
+        "Parliamentary",
+        "Federal in nature but unitary in spirit",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "संघीय",
+        "एकात्मक",
+        "संसदीय",
+        "प्रकृति में संघीय किंतु भावना में एकात्मक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Constitutional experts classify constitutions broadly into federal and unitary systems. The Indian Constitution combines features of both, making it federal in structure (with division of powers between Centre and States) yet unitary in spirit (with strong centralizing features).",
+      "hi": "संविधानवेत्ताओं ने संविधानों को मुख्यतः संघात्मक तथा एकात्मक दो वर्गों में विभाजित किया है। भारतीय संविधान में दोनों प्रणालियों की विशेषताएं विद्यमान हैं, जिससे यह प्रकृति में संघीय किंतु भावना में एकात्मक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p9_1_2",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is supreme in the Indian political system?",
+      "hi": "भारतीय राजनीतिक व्यवस्था में इनमें से कौन सर्वोच्च है?"
+    },
+    "options": {
+      "en": [
+        "Supreme Court",
+        "Constitution",
+        "Parliament",
+        "Religion"
+      ],
+      "hi": [
+        "सर्वोच्च न्यायालय",
+        "संविधान",
+        "संसद",
+        "धर्म"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the Indian political system, the Constitution is supreme. It determines the nature and objectives of the polity and provides for the creation of various organs of government, all of which derive their authority and powers from it.",
+      "hi": "भारतीय राजनीतिक व्यवस्था में संविधान सर्वोच्च है। यही राजव्यवस्था के स्वरूप और उद्देश्य का निर्धारण करता है एवं विभिन्न इकाइयों के सृजन का प्रावधान करता है। संविधान से ही शासन के सभी अंग अधिकार एवं शक्ति प्राप्त करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p9_2_3",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is correct regarding the parliamentary form of government?",
+      "hi": "सरकार की संसदीय व्यवस्था के विषय में निम्नलिखित में से कौन-सा वक्तव्य सही है?"
+    },
+    "options": {
+      "en": [
+        "The legislature is accountable to the judiciary.",
+        "The legislature is accountable to the executive.",
+        "Both the legislature and the executive are independent.",
+        "The President is accountable to the judiciary.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विधायिका, न्यायपालिका के प्रति जवाबदेह है।",
+        "विधायिका, कार्यपालिका के प्रति जवाबदेह है।",
+        "विधायिका एवं कार्यपालिका दोनों स्वतंत्र हैं।",
+        "राष्ट्रपति, न्यायपालिका के प्रति जवाबदेह है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "India follows the British parliamentary system in which the executive is formed from members of the legislature and is collectively responsible to the legislature. The judiciary can review the actions of the executive and legislature, and the President is not accountable to the judiciary; hence option (e) is correct.",
+      "hi": "भारत में ग्रेट ब्रिटेन का अनुसरण करते हुए संसदीय शासन व्यवस्था को अपनाया गया है, जिसमें विधायिका के सदस्य ही कार्यपालिका का गठन करते हैं और कार्यपालिका, विधायिका के प्रति उत्तरदायी होती है। न्यायपालिका कार्यपालिका एवं विधायिका के कार्यों की न्यायिक समीक्षा कर सकती है तथा राष्ट्रपति न्यायपालिका के प्रति जवाबदेह नहीं होता है; अतः विकल्प (e) सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p9_3_4",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Democracy in India is based on the fact that-",
+      "hi": "भारत में प्रजातंत्र इस तथ्य पर आधारित है कि-"
+    },
+    "options": {
+      "en": [
+        "the Constitution is written.",
+        "Fundamental Rights are provided here.",
+        "the people have the right to elect and change governments.",
+        "Directive Principles of State Policy exist here."
+      ],
+      "hi": [
+        "संविधान लिखित है।",
+        "यहां मौलिक अधिकार प्रदान किए गए हैं।",
+        "जनता को सरकारों को चुनने तथा बदलने का अधिकार प्राप्त है।",
+        "यहां राज्य के नीति-निदेशक तत्व हैं।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Democracy means government of the people, by the people, and for the people. It fundamentally signifies that citizens have the right to choose and change their governments through elections.",
+      "hi": "प्रजातंत्र का आशय है—जनता द्वारा, जनता के लिए, जनता की सरकार। इसका मूल अर्थ यह है कि लोगों को चुनाव के माध्यम से सरकार को चुनने और बदलने का अधिकार प्राप्त है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p9_4_5",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What is the meaning of 'Rule of Law'?",
+      "hi": "'विधि का नियम' या 'कानून का अधिराज्य' का मतलब क्या है?"
+    },
+    "options": {
+      "en": [
+        "One law for all and one judiciary for all",
+        "One law for all and one state for all",
+        "One state for all and one judiciary for all",
+        "All laws for one and one judiciary for all",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सभी के लिए एक कानून और सभी के लिए एक न्यायतंत्र",
+        "सभी के लिए एक कानून और सभी के लिए एक राज्य",
+        "सभी के लिए एक राज्य और सभी के लिए एक न्यायतंत्र",
+        "एक के लिए सभी कानून और सभी के लिए एक न्यायतंत्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "'Rule of Law' means one law for all and one judiciary for all, ensuring that all persons are equal before the law and no one is above it. In the Indian Constitution, Article 14 guarantees equality before the law and equal protection of the laws without discrimination.",
+      "hi": "'विधि का नियम' या 'कानून का अधिराज्य' का तात्पर्य सभी के लिए एक कानून और सभी के लिए एक न्यायतंत्र से है, अर्थात् कानून के समक्ष सभी समान हैं और कोई भी कानून से ऊपर नहीं है। भारतीय संविधान के अनुच्छेद 14 में विधि के समक्ष समता और विधियों के समान संरक्षण का अधिकार प्रदान किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p9_5_6",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In Indian administration, the 'split system' is related to which of the following?",
+      "hi": "भारतीय प्रशासन में 'विभाजन प्रणाली' किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Audit/Accounts",
+        "Centre/State",
+        "Policy/Implementation",
+        "All India Services/Central Services",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लेखा-परीक्षण/लेखा",
+        "केंद्र/राज्य",
+        "नीति/कार्यान्वयन",
+        "अखिल भारतीय सेवाएं/केंद्रीय सेवाएं",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The 'split system' in Indian administration is related to the separation of policy formulation and implementation. Under this system, the Secretariat formulates policies while the Directorate handles their implementation.",
+      "hi": "भारतीय प्रशासन में 'विभाजन प्रणाली' नीति निर्माण और कार्यान्वयन के पृथक्करण से संबंधित है। इसमें सचिवालय नीति निर्माण करता है, जबकि कार्यान्वयन निदेशालय द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p9_6_7",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following characteristics is NOT correct for a Unitary form of Government?",
+      "hi": "निम्नलिखित विशेषताओं में से केंद्रीय शासन व्यवस्था (Unitary form of Government) के लिए कौन-सी सही नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Quick decision-making",
+        "Flexibility",
+        "Ideal for large countries",
+        "Uniformity of laws",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "त्वरित निर्णय",
+        "लचीलापन",
+        "बड़े देशों के लिए आदर्श",
+        "कानून की एकरूपता",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "A unitary form of government ensures quick decision-making, flexibility, and uniformity of laws, making it suitable for small and relatively homogeneous countries. It is not ideal for large and diverse countries, where a federal system is generally preferred.",
+      "hi": "केंद्रीय (एकात्मक) शासन व्यवस्था त्वरित निर्णय, लचीलेपन और कानून की एकरूपता को बढ़ावा देती है, इसलिए यह छोटे एवं अपेक्षाकृत समरूप देशों के लिए उपयुक्त होती है। यह बड़े और विविधतापूर्ण देशों के लिए आदर्श नहीं होती, जहाँ संघीय शासन व्यवस्था अधिक उपयुक्त मानी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_1_8",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Prelims",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is true?",
+      "hi": "निम्नलिखित में से कौन-सा कथन सत्य है?"
+    },
+    "options": {
+      "en": [
+        "There is a federal system of government in the United States of America.",
+        "India has both federal and unitary types of government systems.",
+        "There is a federal system of government in France.",
+        "In Pakistan, the Prime Minister is appointed directly by the people."
+      ],
+      "hi": [
+        "संयुक्त राज्य अमेरिका में सरकार की संघीय प्रणाली है।",
+        "भारत में सरकार की संघीय और एकात्मक (Federal and Unitary) दोनों प्रकार की प्रणाली है।",
+        "फ्रांस में सरकार की संघीय प्रणाली है।",
+        "पाकिस्तान में प्रधानमंत्री की नियुक्ति वहां की जनता के द्वारा होती है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The United States Constitution explicitly establishes a federal system of government. In contrast, India's Constitution describes India as a Union of States with a federal structure having strong unitary features.",
+      "hi": "अमेरिका के संविधान में संघीय प्रणाली का स्पष्ट उल्लेख है। भारतीय संविधान में भारत को 'राज्यों का संघ' कहा गया है जो मूलतः संघीय है परंतु एकात्मक झुकाव भी रखता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_2_1",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Prelims",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Delhi is a/an:",
+      "hi": "दिल्ली है-"
+    },
+    "options": {
+      "en": [
+        "State",
+        "Union Territory",
+        "Autonomous Council",
+        "None of the above"
+      ],
+      "hi": [
+        "एक राज्य",
+        "एक केंद्रशासित प्रदेश",
+        "एक स्वायत्तशासी परिषद",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the First Schedule of the Constitution of India, Delhi is specified as a Union Territory (National Capital Territory of Delhi).",
+      "hi": "भारतीय संविधान की प्रथम अनुसूची के अनुसार, दिल्ली एक संघ राज्य क्षेत्र या केंद्रशासित प्रदेश है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_3_2",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Prelims",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Sikkim was made a state of India under:",
+      "hi": "सिक्किम भारत का एक राज्य बनाया गया था-"
+    },
+    "options": {
+      "en": [
+        "30th Amendment",
+        "32nd Amendment",
+        "35th Amendment",
+        "42nd Amendment"
+      ],
+      "hi": [
+        "30वें संशोधन के अंतर्गत",
+        "32वें संशोधन के अंतर्गत",
+        "35वें संशोधन के अंतर्गत",
+        "42वें संशोधन के अंतर्गत"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "By the 35th Constitutional Amendment Act, 1974, Sikkim was included as an 'Associate State' of India. Subsequently, the 36th Constitutional Amendment Act, 1975 granted Sikkim full statehood as the 22nd state of India.",
+      "hi": "35वें संविधान संशोधन अधिनियम, 1974 के तहत सिक्किम को भारत में 'सहयुक्त राज्य' (Associate State) का दर्जा दिया गया था, जिसे बाद में 36वें संशोधन (1975) द्वारा पूर्ण राज्य का दर्जा दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_4_3",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Prelims",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Sikkim became a full-fledged state of the Indian Union in:",
+      "hi": "सिक्किम भारतीय संघ का पूर्ण राज्य बन गया -"
+    },
+    "options": {
+      "en": [
+        "1976",
+        "1974",
+        "1975",
+        "None of the above"
+      ],
+      "hi": [
+        "1976 में",
+        "1974 में",
+        "1975 में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the 36th Constitutional Amendment Act of 1975, Sikkim became the 22nd full-fledged state of the Indian Union with special provisions under Article 371F.",
+      "hi": "36वें संविधान संशोधन अधिनियम, 1975 के तहत सिक्किम भारतीय संघ का 22वां पूर्ण राज्य बना। इसे अनुच्छेद 371F के तहत विशेष प्रावधान प्रदान किए गए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_5_4",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Prelims",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Creation of a separate Vananchal state by carving out Bihar is possible:",
+      "hi": "बिहार को काटकर एक पृथक वनांचल राज्य का बनना संभव है-"
+    },
+    "options": {
+      "en": [
+        "By passing a law in the State Legislative Assembly",
+        "By issuing an Ordinance by the Governor",
+        "By abolishing constitutional formality",
+        "None of the above"
+      ],
+      "hi": [
+        "राज्य विधानसभा में कानून पारित करके",
+        "राज्यपाल द्वारा अध्यादेश को पारित करके",
+        "संवैधानिक औपचारिकता को समाप्त करके",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under Article 3 of the Indian Constitution, the power to create new states or alter state boundaries rests solely with the Parliament of India by enacting a law. Therefore, option (d) is correct.",
+      "hi": "संविधान के अनुच्छेद 3 के अनुसार, नए राज्यों के निर्माण का अधिकार केवल संसद के पास है। संसद कानून बनाकर ही नए राज्य का निर्माण कर सकती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_6_5",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam Prelims",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam Prelims",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The state of Manipur was formed in:",
+      "hi": "मणिपुर राज्य का गठन हुआ था-"
+    },
+    "options": {
+      "en": [
+        "1972",
+        "1987",
+        "1985",
+        "1963",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1972 में",
+        "1987 में",
+        "1985 में",
+        "1963 में",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under the North-Eastern Areas (Reorganisation) Act, 1971, Manipur was established as a full state on 21 January 1972 alongside Meghalaya and Tripura.",
+      "hi": "उत्तर-पूर्वी क्षेत्र (पुनर्गठन) अधिनियम, 1971 के तहत मणिपुर राज्य का गठन मेघालय और त्रिपुरा के साथ 21 जनवरी, 1972 को किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_7_6",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Prelims",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the 28th state of the Indian Union?",
+      "hi": "निम्नलिखित में से कौन भारतीय संघ का 28वां राज्य है?"
+    },
+    "options": {
+      "en": [
+        "Uttarakhand",
+        "Jharkhand",
+        "Chhattisgarh",
+        "None of the above"
+      ],
+      "hi": [
+        "उत्तराखंड",
+        "झारखंड",
+        "छत्तीसगढ़",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Jharkhand was carved out of Bihar by the Bihar Reorganisation Act and established as the 28th state of India on 15 November 2000.",
+      "hi": "झारखंड की स्थापना बिहार पुनर्गठन अधिनियम द्वारा 15 नवंबर, 2000 को भारत के 28वें राज्य के रूप में की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p10_8_7",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Prelims",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which year were the states reorganized on a linguistic basis in India after independence?",
+      "hi": "आजादी के बाद भाषा के आधार पर भारत के राज्यों का पुनर्गठन किस वर्ष में हुआ?"
+    },
+    "options": {
+      "en": [
+        "1947",
+        "1951",
+        "1956",
+        "2000",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1947",
+        "1951",
+        "1956",
+        "2000",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "States Reorganisation Act was enacted in 1956 based on the recommendations of the Fazl Ali Commission, reorganizing Indian states on linguistic lines.",
+      "hi": "स्वतंत्रता के पश्चात् राज्य पुनर्गठन अधिनियम, 1956 के तहत भाषाई आधार पर राज्यों का पुनर्गठन 1956 में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p11_1_8",
+    "subject": "Polity",
+    "topic": "Union and its Territory",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who among the following were members of the States Reorganisation Commission (SRC) in 1953?",
+      "hi": "निम्न में से कौन 1953 में राज्य पुनर्गठन आयोग (एस.आर.सी.) के सदस्य थे?"
+    },
+    "options": {
+      "en": [
+        "K.M. Panikkar",
+        "Hriday Nath Kunzru",
+        "Fazl Ali",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "के.एम. पणिक्कर",
+        "हृदय नाथ कुंजरू",
+        "फजल अली",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The first States Reorganisation Commission was constituted on 22 December 1953 under the chairmanship of Justice Fazl Ali. Its members were Hriday Nath Kunzru and K.M. Panikkar along with Chairman Justice Fazl Ali. It recommended creating linguistic states for major linguistic groups; hence option (d) is correct.",
+      "hi": "22 दिसंबर, 1953 को न्यायाधीश फजल अली की अध्यक्षता में प्रथम राज्य पुनर्गठन आयोग का गठन हुआ। इस आयोग के अध्यक्ष न्यायमूर्ति फजल अली तथा सदस्य हृदयनाथ कुंजरू और के.एम. पणिक्कर थे। इसने प्रमुख भाषाई समूहों के लिए भाषाई राज्यों के निर्माण की सिफारिश की; अतः विकल्प (d) सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p11_2_1",
+    "subject": "Polity",
+    "topic": "Citizenship",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Indian citizenship cannot be acquired by:",
+      "hi": "भारतीय नागरिकता नहीं प्राप्त की जा सकती है -"
+    },
+    "options": {
+      "en": [
+        "By birth",
+        "By naturalisation",
+        "By incorporation of territory",
+        "By depositing money in an Indian bank"
+      ],
+      "hi": [
+        "जन्म द्वारा",
+        "देशीकरण द्वारा",
+        "किसी भू-भाग के सम्मिलन द्वारा",
+        "भारतीय बैंक में धन जमा करके"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under the Indian Citizenship Act, 1955 (as amended), Indian citizenship can be acquired in five ways: (1) by birth, (2) by descent, (3) by registration, (4) by naturalisation, and (5) by incorporation of territory into India. Depositing money in an Indian bank is a commercial transaction, not a mode of acquiring citizenship.",
+      "hi": "भारतीय नागरिकता अधिनियम, 1955 (बाद में यथासंशोधित) द्वारा भारतीय नागरिकता पांच तरीकों से प्राप्त की जा सकती है—(1) जन्म द्वारा, (2) वंशक्रम द्वारा, (3) रजिस्ट्रीकरण द्वारा, (4) देशीकरण द्वारा, और (5) किसी भू-भाग के भारत में सम्मिलन द्वारा। भारतीय बैंक में धन जमा करना एक वाणिज्यिक व्यवहार है, नागरिकता प्राप्त करने का तरीका नहीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p11_3_2",
+    "subject": "Polity",
+    "topic": "Citizenship (Amendment) Act, 2019",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "When was the Citizenship (Amendment) Act passed?",
+      "hi": "नागरिकता (संशोधन) कानून कब पारित हुआ ?"
+    },
+    "options": {
+      "en": [
+        "11 December, 2018",
+        "11 December, 2019",
+        "11 October, 2019",
+        "11 October, 2020",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "11 दिसंबर, 2018",
+        "11 दिसंबर, 2019",
+        "11 अक्टूबर, 2019",
+        "11 अक्टूबर, 2020",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Citizenship (Amendment) Bill, 2019 was introduced and passed by the Lok Sabha on 9 December 2019, and passed by the Rajya Sabha on 11 December 2019. It received the President's assent on 12 December 2019 to become an Act. The rules related to the Act were notified on 11 March 2024.",
+      "hi": "नागरिकता (संशोधन) विधेयक, 2019 को 9 दिसंबर, 2019 को लोकसभा में प्रस्तुत व पारित किया गया तथा 11 दिसंबर, 2019 को राज्यसभा द्वारा पारित किया गया। राष्ट्रपति की 12 दिसंबर, 2019 की मंजूरी के साथ यह अधिनियम बन गया और इससे संबंधित नियम 11 मार्च, 2024 को अधिसूचित किए गए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p11_4_3",
+    "subject": "Polity",
+    "topic": "Citizenship (Amendment) Act, 2019",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the objective of the Citizenship (Amendment) Act, 2019?",
+      "hi": "नागरिकता (संशोधन) अधिनियम, 2019 का उद्देश्य क्या है?"
+    },
+    "options": {
+      "en": [
+        "To remove illegal Bangladeshi immigrants",
+        "To identify genuine Indian citizens",
+        "To check border infiltration by foreigners",
+        "To grant citizenship to persecuted minority groups in Afghanistan, Bangladesh, and Pakistan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बांग्लादेशी अवैध आप्रवासियों को हटाना",
+        "वास्तविक भारतीय नागरिकों की पहचान करना",
+        "विदेशियों द्वारा सीमा में घुसपैठ की जांच करना",
+        "अफगानिस्तान, बांग्लादेश और पाकिस्तान में उत्पीड़ित अल्पसंख्यक समूहों को नागरिकता प्रदान करना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The objective of the Citizenship (Amendment) Act, 2019 is to grant Indian citizenship to minority communities (Hindus, Sikhs, Buddhists, Jains, Parsis, and Christians) who entered India as illegal migrants due to persecution in Afghanistan, Bangladesh, and Pakistan.",
+      "hi": "नागरिकता (संशोधन) अधिनियम, 2019 का उद्देश्य अफगानिस्तान, बांग्लादेश और पाकिस्तान में उत्पीड़न के कारण अवैध प्रवासियों के रूप में भारत आए वहां के अल्पसंख्यक समूहों (हिंदू, सिख, बौद्ध, जैन, पारसी और ईसाई) को भारत की नागरिकता प्रदान करना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p11_5_1",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "39th & 44th BPSC",
+      "stage": "Pre",
+      "date": "1994 / 2000",
+      "shift": ""
+    },
+    "exams": [
+      "39th & 44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Under which Articles of the Indian Constitution are Fundamental Rights granted to citizens?",
+      "hi": "भारतीय संविधान में किस अनुच्छेद के अंतर्गत नागरिकों को मौलिक अधिकार प्रदान किए गए हैं ?"
+    },
+    "options": {
+      "en": [
+        "Articles 112 to 115",
+        "Articles 12 to 35",
+        "Articles 222 to 235",
+        "None of these"
+      ],
+      "hi": [
+        "अनुच्छेद 112 से 115",
+        "अनुच्छेद 12 से 35",
+        "अनुच्छेद 222 से 235",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Fundamental Rights are described in Part III of the Indian Constitution from Articles 12 to 35. At present, a total of 6 Fundamental Rights are guaranteed to citizens.",
+      "hi": "भारतीय संविधान के भाग-3 में अनुच्छेद 12 से 35 तक मौलिक अधिकारों का वर्णन किया गया है। वर्तमान में नागरिकों को कुल 6 मौलिक अधिकार प्रदान किए गए हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p11_6_2",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following subjects falls under the jurisdiction of both the High Court and the Supreme Court?",
+      "hi": "निम्नलिखित में से कौन-सा विषय उच्च न्यायालय और सर्वोच्च न्यायालय दोनों के अधिकार क्षेत्र में आता है?"
+    },
+    "options": {
+      "en": [
+        "Disputes between the Centre and the States",
+        "Disputes between the States",
+        "Protection of Fundamental Rights",
+        "Protection against violation of the Constitution"
+      ],
+      "hi": [
+        "केंद्र और राज्य के बीच विवाद",
+        "राज्यों के बीच विवाद",
+        "मौलिक अधिकारों का संरक्षण",
+        "संविधान के उल्लंघन से संरक्षण"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The protection and enforcement of Fundamental Rights falls under the jurisdiction of both the Supreme Court (Article 32) and the High Courts (Article 226). While the protection of the basic structure of the Constitution and judicial review also involve both courts, protection of Fundamental Rights is specifically under their concurrent writ jurisdiction.",
+      "hi": "मौलिक अधिकारों का संरक्षण एवं प्रवर्तन सर्वोच्च न्यायालय (अनुच्छेद 32) और उच्च न्यायालय (अनुच्छेद 226) दोनों के अधिकार क्षेत्र में आता है। हालांकि संविधान के मूल ढांचे का संरक्षण और न्यायिक समीक्षा भी दोनों से जुड़े हैं, पर मौलिक अधिकारों का संरक्षण स्पष्ट रूप से दोनों के समवर्ती रिट क्षेत्राधिकार का विषय है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p12_1_3",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The Right to Constitutional Remedies comes under which of the following?",
+      "hi": "संवैधानिक उपचार का अधिकार किसके अंतर्गत आता है ?"
+    },
+    "options": {
+      "en": [
+        "Fundamental Right",
+        "Legal Right",
+        "Constitutional Right",
+        "Natural Right",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मौलिक अधिकार",
+        "कानूनी अधिकार",
+        "संवैधानिक अधिकार",
+        "प्राकृतिक अधिकार",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Right to Constitutional Remedies (Articles 32 to 35 in Part III of the Constitution) is itself the right to protect other Fundamental Rights, enabling individuals to approach courts if their Fundamental Rights are violated. It falls under Fundamental Right, Legal Right, and Constitutional Right simultaneously. Therefore, option (e) is the correct answer.",
+      "hi": "संवैधानिक उपचारों का अधिकार संविधान के भाग-3 (मूल अधिकार) के तहत अनुच्छेद 32 से 35 तक है, जो अन्य मौलिक अधिकारों के हनन पर न्यायालय की शरण लेने का अधिकार देता है। यह मौलिक अधिकार, कानूनी अधिकार और संवैधानिक अधिकार तीनों के अंतर्गत आता है। अतः विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p12_2_4",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The Indian Constitution provides for reasonable restrictions on Fundamental Rights, but reasonableness must keep in mind that: 1. The interest of the general public is protected. 2. Existing social values and social needs are not obstructed. 3. Directive Principles of State Policy can be ignored. 4. Collective interest is not greater. Among these:",
+      "hi": "भारतीय संविधान मौलिक अधिकारों पर औचित्यपूर्ण प्रतिबंध का प्रावधान करता है किन्तु औचित्य को ध्यान में रखना चाहिए कि : 1. सामान्य जन का हित संरक्षित हो। 2. विद्यमान सामाजिक मूल्य एवं सामाजिक आवश्यकताएं अवरोध न हो। 3. राज्य के नीति निर्देशक सिद्धांतों को नजरअंदाज किया जा सकता है। 4. सामूहिक हित बृहत्तर नहीं है। इनमें से :"
+    },
+    "options": {
+      "en": [
+        "1 and 2 are correct",
+        "2 and 3 are correct",
+        "Only 4 is correct",
+        "Only 1 is correct"
+      ],
+      "hi": [
+        "1 और 2 सही हैं",
+        "2 और 3 सही हैं",
+        "केवल 4 सही है",
+        "केवल 1 सही है"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under Articles 19(2) to 19(6), the state can impose reasonable restrictions by law on the freedoms under Article 19 only for specified grounds such as sovereignty and integrity of India, security of the state, friendly relations with foreign states, public order, decency or morality, interests of the general public and Scheduled Tribes, contempt of court, defamation, or incitement to an offence. Thus, only statements 1 and 2 align with the constitutional and judicial tests of reasonable restriction, while statements 3 and 4 are incorrect.",
+      "hi": "अनुच्छेद 19(2) से 19(6) के अनुसार राज्य कानून द्वारा अनुच्छेद 19 की स्वतंत्रताओं पर केवल निश्चित उद्देश्यों जैसे भारत की प्रभुता और अखंडता, राज्य की सुरक्षा, विदेशी राज्यों से मैत्रीपूर्ण संबंध, सार्वजनिक व्यवस्था, शिष्टाचार या नैतिकता, साधारण जनता एवं अनुसूचित जनजाति के हितों, न्यायालय-अवमान, मानहानि या अपराध-उद्दीपन के लिए ही औचित्यपूर्ण प्रतिबंध लगा सकता है। अतः केवल कथन 1 और 2 संवैधानिक एवं न्यायिक कसौटियों के अनुरूप हैं, जबकि कथन 3 और 4 गलत हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p12_3_5",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following writs is applicable against the illegal detention of a person?",
+      "hi": "किसी व्यक्ति की अवैध हिरासत के खिलाफ निम्नलिखित में से कौन-सी रिट लागू होती है ?"
+    },
+    "options": {
+      "en": [
+        "Habeas corpus",
+        "Mandamus",
+        "Certiorari",
+        "Quo warranto",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बंदी प्रत्यक्षीकरण (Habeas corpus)",
+        "परमादेश (Mandamus)",
+        "उत्प्रेषण-लेख (Certiorari)",
+        "अधिकार-पृच्छा (Quo warranto)",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under Article 32, the Supreme Court can issue the writ of Habeas Corpus against the forcible or illegal detention of a person by another. Through this writ, the court orders the detaining authority to produce the detained person before the court within a specified time.",
+      "hi": "सर्वोच्च न्यायालय को अनुच्छेद 32 के तहत बंदी प्रत्यक्षीकरण (Habeas corpus) रिट जारी करने का अधिकार है, जो किसी व्यक्ति को जबरन या अवैध हिरासत में रखने के विरुद्ध होती है। इसके द्वारा बंदीकरण अधिकारी को आदेश दिया जाता है कि वह बंदी व्यक्ति को निश्चित समय के अंदर न्यायालय के समक्ष प्रस्तुत करे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p12_4_6",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rights conferred by the Indian Constitution is also available to non-citizens?",
+      "hi": "भारतीय संविधान द्वारा प्रदत्त निम्न में से कौन-सा अधिकार गैर-नागरिकों को भी उपलब्ध है ?"
+    },
+    "options": {
+      "en": [
+        "Freedom of expression",
+        "Right to move and settle in any part of the country",
+        "Right to acquire property",
+        "Right to constitutional remedies"
+      ],
+      "hi": [
+        "अभिव्यक्ति की स्वतंत्रता",
+        "देश के किसी भाग में घूमने एवं बसने का अधिकार",
+        "संपत्ति अर्जित करने का अधिकार",
+        "संवैधानिक निराकरण का अधिकार"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Right to Constitutional Remedies (Article 32) is available to non-citizens with respect to the Fundamental Rights guaranteed to them. While protection from deprivation of property without authority of law under Article 300A applies to non-citizens, the right to acquire property (formerly Article 19(1)(f) for citizens) is no longer a constitutionally guaranteed right.",
+      "hi": "संवैधानिक निराकरण या संवैधानिक उपचारों का अधिकार (अनुच्छेद 32) गैर-नागरिकों को प्राप्त मूल अधिकारों के संदर्भ में उन्हें उपलब्ध है। अनुच्छेद 300 क के तहत विधि के प्राधिकार के बिना संपत्ति से वंचित न किया जाना गैर-नागरिकों को प्राप्त है, किंतु संपत्ति अर्जित करने का अधिकार (जो मूल संविधान में अनुच्छेद 19(1)(च) के तहत केवल नागरिकों को प्राप्त था) अब संविधान प्रदत्त अधिकार नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p12_5_7",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "A British citizen living in India cannot claim which right?",
+      "hi": "एक ब्रिटिश नागरिक जो कि भारत में रह रहा है, किस अधिकार की मांग नहीं कर सकता है ?"
+    },
+    "options": {
+      "en": [
+        "Freedom of religion",
+        "Protection of life and personal liberty",
+        "Freedom of trade and profession",
+        "Equality before law"
+      ],
+      "hi": [
+        "धार्मिक स्वतंत्रता",
+        "जीवन और वैयक्तिक स्वतंत्रता का संरक्षण",
+        "व्यापार और व्यवसाय की स्वतंत्रता",
+        "कानून के समक्ष समानता"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Fundamental Rights under Articles 15, 16, 19, 29, and 30 are available exclusively to Indian citizens, so freedom of trade and profession under Article 19(1)(g) cannot be claimed by a British citizen. In contrast, equality before law (Article 14), protection of life and personal liberty (Article 21), and freedom of religion (Article 25) are available to foreigners as well.",
+      "hi": "संविधान के अनुच्छेद 15, 16, 19, 29 और 30 केवल भारतीय नागरिकों को प्राप्त हैं, इसलिए अनुच्छेद 19(1)(छ) के तहत व्यापार और व्यवसाय की स्वतंत्रता की मांग कोई ब्रिटिश नागरिक नहीं कर सकता। इसके विपरीत कानून के समक्ष समानता (अनुच्छेद 14), जीवन और वैयक्तिक स्वतंत्रता (अनुच्छेद 21) तथा धार्मिक स्वतंत्रता (अनुच्छेद 25) विदेशियों को भी उपलब्ध हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
