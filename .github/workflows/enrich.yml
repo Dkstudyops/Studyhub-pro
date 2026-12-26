@@ -26,10 +26,11 @@ on:
           - oldest_first
 
 permissions:
+  contents: write
+
 concurrency:
   group: studyhub-data-pipeline
   cancel-in-progress: false
-  contents: write
 
 jobs:
   enrich-questions:
@@ -61,8 +62,7 @@ jobs:
         run: |
           git config user.name "StudyHub Auto-Enricher"
           git config user.email "actions@github.com"
-                    git add -A data/
-
+          git add -A data/
           if [ -f scripts/enrich_progress.json ]; then git add scripts/enrich_progress.json; fi
           if git diff --staged --quiet; then
             echo "No new changes to commit."
