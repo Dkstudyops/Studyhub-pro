@@ -1,6 +1,6 @@
 {
   "schema_version": "360_deep_mentor_v4.1_auto_legacy_trapzone",
-  "enriched_count": 1191,
+  "enriched_count": 1199,
   "enriched_ids": [
     "bpsc_aedo_p2_2026_1",
     "bpsc_aedo_p2_2026_10",
@@ -1093,6 +1093,14 @@
     "bpsc_tre3_11_12_gs_2024_68",
     "bpsc_tre3_11_12_gs_2024_69",
     "bpsc_tre3_11_12_gs_2024_70",
+    "gc_polity_p2_3_2",
+    "gc_polity_p2_4_1",
+    "gc_polity_p2_5_2",
+    "gc_polity_p2_6_3",
+    "gc_polity_p3_1_4",
+    "gc_polity_p3_2_5",
+    "gc_polity_p3_3_6",
+    "gc_polity_p3_4_7",
     "q_1796741744223_0",
     "q_1796741744223_1",
     "q_1796741744223_10",
