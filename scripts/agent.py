@@ -1,8 +1,11 @@
 import io
 import json
 import os
+import queue
 import re
 import shutil
+import sys
+import threading
 import time
 from pathlib import Path
 from pydantic import BaseModel
@@ -10,17 +13,42 @@ from pypdf import PdfReader, PdfWriter
 from google import genai
 from google.genai import types
 
+# Ensure scripts/ is importable whether invoked from repo root or scripts/
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from data_store import infer_sub_subject, load_all_questions, migrate_if_needed, save_all_questions
+
 # ================= CONFIGURATION =================
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "raw_pdfs"
 DONE_DIR = ROOT / "done_pdfs"
-QUESTIONS_FILE = ROOT / "data" / "questions.js"
 PROGRESS_FILE = ROOT / "scripts" / "progress.json"
 
-PAGES_PER_CHUNK = 1       # 1 page per chunk (best accuracy for 2-column Question Banks)
-MAX_CHUNKS_PER_RUN = 18   # Up to ~18 pages (~140 Qs) per run; auto-resumes smoothly
-MAX_RUN_SECONDS = 1380    # 23-min safety guard so GitHub's 30-min timeout never kills a commit
-SLEEP_BETWEEN_CALLS = 4   # Short polite gap between calls
+PAGES_PER_CHUNK = 1       # 1 page per call = highest OCR accuracy on 2-column Question Banks
+AGENT_MODE = os.environ.get("AGENT_MODE", "auto_hybrid").strip().lower()
+if AGENT_MODE not in ("auto_hybrid", "full_power", "lite_micro"):
+    AGENT_MODE = "auto_hybrid"
+
+MAX_PAGES_PER_RUN = max(1, int(os.environ.get("MAX_PAGES", "30")))
+MAX_RUN_SECONDS = 1200    # 20-min safety guard (plenty of buffer before 35-min GitHub limit)
+
+# Tier 1: Full-Power High Models (strictly from active free-tier buckets)
+HIGH_MODELS = [
+    "gemini-4-hydrogen",
+    "gemini-helium",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3-flash",       # Auto-drops cleanly if API expects a different ID
+]
+HIGH_SLEEP_SEC = 12.5       # Gentle spacing for 5 RPM free-tier limit
+HIGH_TIMEOUT_SEC = 150
+
+# Tier 2: High-Volume Lite Fallback (1 page/call, fast extraction)
+LITE_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
+LITE_SLEEP_SEC = 3.5
+LITE_TIMEOUT_SEC = 110
 
 ALLOWED_SUBJECTS = [
     "History",
@@ -36,7 +64,7 @@ ALLOWED_SUBJECTS = [
 TRIAL_PREFIXES_TO_CLEAN = ("bssc_trial_",)
 
 
-# ================= STRICT OUTPUT SCHEMA =================
+# ================= LEAN EXTRACTION SCHEMA (1 CALL / PAGE, ZERO TRUNCATION) =================
 class BilingualText(BaseModel):
     en: str
     hi: str
@@ -47,7 +75,7 @@ class BilingualOptions(BaseModel):
     hi: list[str]
 
 
-class QuestionItem(BaseModel):
+class ExtractedQuestion(BaseModel):
     qNum: str
     examName: str
     year: str
@@ -61,81 +89,53 @@ class QuestionItem(BaseModel):
     q: BilingualText
     options: BilingualOptions
     correct: int
-    whyCorrect: BilingualText
-    whyWrong: BilingualText
-    keyTakeaway: BilingualText
-    didYouKnow: BilingualText
+    bookExplanation: BilingualText
 
 
-# ================= AUTO-MODEL QUOTA SWITCHER =================
-class ModelSwitcher:
-    def __init__(self, api_key: str):
+# ================= TIMEOUT WRAPPER =================
+def call_with_timeout(fn, timeout_sec: float):
+    q = queue.Queue(maxsize=1)
+
+    def _runner():
+        try:
+            q.put((True, fn()))
+        except Exception as exc:
+            q.put((False, exc))
+
+    t = threading.Thread(target=_runner, daemon=True)
+    t.start()
+    try:
+        ok, payload = q.get(timeout=max(5.0, float(timeout_sec)))
+    except queue.Empty:
+        raise RuntimeError(f"deadline exceeded: API call timed out after {int(timeout_sec)}s")
+    if ok:
+        return payload
+    raise payload
+
+
+# ================= STRICT TIERED MODEL SWITCHER =================
+class CleanModelSwitcher:
+    def __init__(self, api_key: str, models: list[str], tier_label: str, call_timeout_sec: int):
         key = api_key.strip()
         if not key:
             raise ValueError("GEMINI_API_KEY secret is empty!")
 
         self.client = genai.Client(api_key=key)
-        self.models = self._discover_models()
+        self.tier_label = tier_label
+        self.call_timeout_sec = call_timeout_sec
+        self.models = list(models)
         self.dead_models = set()
         self.exhausted_models = set()
         self.cooldown_until = {}
         self.quota_hits = {}
         self.active_model = self.models[0]
-        print(f"🚀 Model Switcher Pool ({len(self.models)} models): {self.models}")
-
-    def _discover_models(self) -> list[str]:
-        discovered = []
-        skip_keywords = (
-            "embedding", "tts", "audio", "image", "veo", "robotics",
-            "computer-use", "live", "native", "banana", "omni",
-            "argon", "carbon", "hydrogen", "neon", "helium", "gemma", "learnlm",
+        print(
+            f"🚀 Tier: [{tier_label}] | Call Timeout: {call_timeout_sec}s | Models: {self.models}",
+            flush=True,
         )
-        try:
-            for m in self.client.models.list():
-                name = (getattr(m, "name", "") or "").replace("models/", "").strip()
-                actions = [str(a).lower() for a in (getattr(m, "supported_actions", None) or [])]
-                if actions and not any("generatecontent" in a for a in actions):
-                    continue
-                low = name.lower()
-                if not low.startswith("gemini-"):
-                    continue
-                if any(bad in low for bad in skip_keywords):
-                    continue
-                discovered.append(name)
-        except Exception as e:
-            print(f"⚠️ Could not list models dynamically: {str(e)[:160]}")
 
-        def model_rank(m_name: str):
-            low = m_name.lower()
-            ver_match = re.search(r"gemini-(\d+(?:\.\d+)?)", low)
-            ver = float(ver_match.group(1)) if ver_match else 0.0
-            is_preview = 1 if ("preview" in low or "exp" in low) else 0
-            if "flash" in low and "lite" not in low:
-                tier = 0
-            elif "flash-lite" in low:
-                tier = 1
-            elif "pro" in low:
-                tier = 2
-            else:
-                tier = 3
-            return (tier, is_preview, -ver)
-
-        discovered.sort(key=model_rank)
-
-        fallback_models = [
-            "gemini-3.8-flash",
-            "gemini-3.7-flash",
-            "gemini-3.6-flash",
-            "gemini-3.5-flash",
-            "gemini-3.5-flash-lite",
-            "gemini-3.1-flash-lite",
-            "gemini-2.5-pro",
-        ]
-        pool = []
-        for m in discovered + fallback_models:
-            if m not in pool:
-                pool.append(m)
-        return pool
+    def has_remaining_models(self) -> bool:
+        return any(m not in self.dead_models and m not in self.exhausted_models for m in self.models)
 
     def _pick_next_model(self):
         now = time.time()
@@ -146,9 +146,6 @@ class ModelSwitcher:
         if not candidates:
             return None, 0
 
-        if self.active_model in candidates and self.cooldown_until.get(self.active_model, 0) <= now:
-            return self.active_model, 0
-
         for m in candidates:
             if self.cooldown_until.get(m, 0) <= now:
                 return m, 0
@@ -157,68 +154,87 @@ class ModelSwitcher:
         wait_sec = max(1, int(self.cooldown_until.get(soonest, now) - now) + 1)
         return soonest, wait_sec
 
-    def generate_structured(self, contents, temperature: float) -> list:
+    def generate_extracted(self, contents, deadline_ts: float, temperature: float = 0.15) -> tuple[list, str]:
         attempts = 0
-        max_attempts = max(12, len(self.models) * 2)
+        busy_streak = 0
+        max_attempts = max(20, len(self.models) * 6)
 
         while attempts < max_attempts:
+            remaining = deadline_ts - time.time()
+            if remaining <= 15:
+                raise TimeoutError("TIME_GUARD_REACHED")
+
             model_name, wait_sec = self._pick_next_model()
             if not model_name:
                 raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
 
             if wait_sec > 0:
-                if wait_sec > 75:
-                    raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
-                print(f"⏳ All active models cooling down. Waiting {wait_sec}s for {model_name}...")
+                if wait_sec + 15 >= remaining:
+                    raise TimeoutError("TIME_GUARD_REACHED")
+                if wait_sec > 90:
+                    wait_sec = min(wait_sec, 65)
+                print(f"⏳ [{self.tier_label}] Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
                 time.sleep(wait_sec)
 
             if model_name != self.active_model:
-                print(f"🔄 Switching model: {self.active_model} → {model_name}")
+                print(f"🔄 [{self.tier_label}] Switching model: {self.active_model} → {model_name}", flush=True)
                 self.active_model = model_name
 
+            call_budget = min(self.call_timeout_sec, max(10, int(deadline_ts - time.time()) - 10))
             attempts += 1
             try:
-                resp = self.client.models.generate_content(
-                    model=model_name,
-                    contents=contents,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json",
-                        response_schema=list[QuestionItem],
-                        temperature=temperature,
-                        max_output_tokens=65536,
-                    ),
-                )
+                def _do_call():
+                    return self.client.models.generate_content(
+                        model=model_name,
+                        contents=contents,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            response_schema=list[ExtractedQuestion],
+                            temperature=temperature,
+                            max_output_tokens=32768,
+                        ),
+                    )
+
+                resp = call_with_timeout(_do_call, call_budget)
                 self.quota_hits[model_name] = 0
+                busy_streak = 0
                 if resp.parsed:
-                    return [item.model_dump() for item in resp.parsed]
-                return parse_json_array(resp.text or "")
+                    return [item.model_dump() for item in resp.parsed], model_name
+                return parse_json_array(resp.text or ""), model_name
 
             except Exception as e:
                 msg = str(e).lower()
                 short_err = str(e).replace("\n", " ")[:180]
 
                 if any(k in msg for k in ("404", "not_found", "no longer available", "403", "permission_denied", "not supported")):
-                    print(f"🚫 Dropping unavailable model {model_name}: {short_err}")
+                    print(f"🚫 [{self.tier_label}] Dropping unavailable model {model_name}: {short_err}", flush=True)
                     self.dead_models.add(model_name)
                 elif any(k in msg for k in ("429", "quota", "resource_exhausted", "rate limit")):
+                    is_daily = any(k in msg for k in ("per day", "per_day", "perday", "daily"))
                     hits = self.quota_hits.get(model_name, 0) + 1
                     self.quota_hits[model_name] = hits
-                    if hits >= 2 or "per day" in msg or "daily" in msg:
-                        print(f"🛑 Quota exhausted on {model_name}; switching to next bucket.")
+                    if is_daily or hits >= 3:
+                        print(f"🛑 [{self.tier_label}] Daily quota exhausted on {model_name}; switching to next model in this tier.", flush=True)
                         self.exhausted_models.add(model_name)
                     else:
-                        print(f"⏳ Rate limit (429) on {model_name}; cooling 65s & switching...")
+                        print(f"⏳ [{self.tier_label}] Rate limit (429 #{hits}) on {model_name}; cooling 65s & staying in {self.tier_label}...", flush=True)
                         self.cooldown_until[model_name] = time.time() + 65
-                elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline")):
-                    print(f"⚠️ Server busy ({model_name}): {short_err} — switching model...")
-                    self.cooldown_until[model_name] = time.time() + 45
+                elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline", "timed out")):
+                    busy_streak += 1
+                    cool = 25 if busy_streak < 8 else 45
+                    print(f"⚠️ [{self.tier_label}] Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching within {self.tier_label}...", flush=True)
+                    self.cooldown_until[model_name] = time.time() + cool
+                    if busy_streak >= 14:
+                        raise TimeoutError("SERVER_OVERLOADED_503")
                 else:
-                    print(f"⚠️ Unexpected error on {model_name}: {short_err}")
-                    self.cooldown_until[model_name] = time.time() + 30
-                    if attempts >= 4:
+                    print(f"⚠️ [{self.tier_label}] Unexpected error on {model_name}: {short_err}", flush=True)
+                    self.cooldown_until[model_name] = time.time() + 25
+                    if attempts >= 6:
                         raise
 
-        raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
+        if not self.has_remaining_models():
+            raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
+        raise TimeoutError("SERVER_OVERLOADED_503")
 
 
 # ================= HELPERS =================
@@ -235,7 +251,7 @@ def detect_exam_meta(filename: str):
         exam = "BPSC ASO"
     elif "BSSC" in up:
         exam = "BSSC"
-    elif "BPSC" in up:
+    elif "BPSC" in up or "GHATNA" in up or "GC_" in up:
         exam = "BPSC"
     elif "CHSL" in up:
         exam = "SSC CHSL"
@@ -243,13 +259,30 @@ def detect_exam_meta(filename: str):
         exam = "SSC CGL"
     elif "GROUP" in up:
         exam = "RRB Group D"
-    elif "NTPC" in up or "RRB" in up:
+    elif "ALP" in up:
+        exam = "RRB ALP"
+    elif "NTPC" in up or "RRB" in up or "RAILWAY" in up:
         exam = "RRB NTPC"
     else:
         exam = "BPSC"
 
+    hint_subject = ""
+    low = filename.lower()
+    if "hist" in low:
+        hint_subject = "History"
+    elif "pol" in low:
+        hint_subject = "Polity"
+    elif "geo" in low:
+        hint_subject = "Geography"
+    elif "eco" in low:
+        hint_subject = "Economy"
+    elif "sci" in low or "phys" in low or "chem" in low or "bio" in low:
+        hint_subject = "Science"
+    elif "curr" in low:
+        hint_subject = "Current Affairs"
+
     slug = re.sub(r"[^a-z0-9]+", "_", Path(filename).stem.lower()).strip("_")
-    return exam, year, slug
+    return exam, year, slug, hint_subject
 
 
 def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", raw_year: str = "") -> str:
@@ -279,6 +312,15 @@ def normalize_exam_name(raw_exam: str, fallback_exam: str, raw_date: str = "", r
             return "BPSC TRE 1.0"
         return "BPSC TRE"
 
+    if "group" in low and "d" in low and "rrb" in low:
+        return "RRB Group D"
+    if "ntpc" in low:
+        return "RRB NTPC"
+    if "chsl" in low:
+        return "SSC CHSL"
+    if "cgl" in low:
+        return "SSC CGL"
+
     txt = re.sub(r"\(\s*Pre\s*\)", "", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\bPre\b", "", txt, flags=re.IGNORECASE)
     txt = re.sub(r"\b(19\d{2}|20\d{2})(-\d{2})?\b", "", txt)
@@ -300,6 +342,7 @@ def format_rich_html(text: str) -> str:
         return ""
     s = str(text).strip()
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    s = s.replace("$$", "").replace("$", "")
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"\n{2,}", "<br>", s)
     s = s.replace("\n", "<br>")
@@ -359,23 +402,6 @@ def parse_json_array(raw_text: str) -> list:
     return salvaged
 
 
-def load_master_questions() -> list:
-    if not QUESTIONS_FILE.exists():
-        return []
-    raw = QUESTIONS_FILE.read_text(encoding="utf-8").strip()
-    raw = re.sub(r"^[\s\S]*?window\.MASTER_QUESTIONS\s*=\s*", "", raw)
-    raw = re.sub(r";\s*$", "", raw).strip()
-    if not raw:
-        return []
-    return json.loads(raw)
-
-
-def save_master_questions(questions: list):
-    QUESTIONS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    output = f"window.MASTER_QUESTIONS = {json.dumps(questions, ensure_ascii=False, indent=2)};\n"
-    QUESTIONS_FILE.write_text(output, encoding="utf-8")
-
-
 def load_progress() -> dict:
     if not PROGRESS_FILE.exists():
         return {}
@@ -412,6 +438,13 @@ def get_existing_topics_by_subject(master: list) -> dict:
     return {k: sorted(v)[:45] for k, v in by_sub.items()}
 
 
+def _is_already_enriched(q: dict) -> bool:
+    kt = q.get("keyTakeaway")
+    if isinstance(kt, dict):
+        return len(str(kt.get("en") or "").strip()) > 120
+    return len(str(kt or "").strip()) > 120
+
+
 def clean_trial_entries(master: list, progress: dict) -> bool:
     changed = False
     before = len(master)
@@ -423,8 +456,8 @@ def clean_trial_entries(master: list, progress: dict) -> bool:
     removed = before - len(cleaned)
     if removed > 0:
         master[:] = cleaned
-        save_master_questions(master)
-        print(f"🧹 Cleaned {removed} trial questions. Master Bank: {len(master)} Questions")
+        save_all_questions(master)
+        print(f"🧹 Cleaned {removed} trial questions. Master Bank: {len(master)} Questions", flush=True)
         changed = True
 
     stale_keys = [k for k in list(progress.keys()) if "trial" in k.lower()]
@@ -444,7 +477,8 @@ def sanitize_and_merge(
     fallback_year: str,
     slug: str,
     page_tag: int,
-) -> tuple:
+    hint_subject: str = "",
+) -> tuple[int, int, int]:
     id_to_idx = {q.get("id"): i for i, q in enumerate(master) if q.get("id")}
     text_to_idx = {}
     for i, q in enumerate(master):
@@ -453,7 +487,7 @@ def sanitize_and_merge(
         if key:
             text_to_idx[key] = i
 
-    added, updated = 0, 0
+    added, updated, skipped_dup = 0, 0, 0
     for seq, item in enumerate(new_items, start=1):
         if not isinstance(item, dict):
             continue
@@ -473,7 +507,7 @@ def sanitize_and_merge(
         if not isinstance(correct, int) or correct < 0 or correct >= len(en_opts):
             continue
 
-        subj = str(item.get("subject", "Science")).strip()
+        subj = str(item.get("subject") or hint_subject or "Science").strip()
         if subj not in ALLOWED_SUBJECTS:
             low = subj.lower()
             if "hist" in low:
@@ -491,7 +525,7 @@ def sanitize_and_merge(
             elif "hin" in low:
                 subj = "Hindi Language"
             else:
-                subj = "Science"
+                subj = hint_subject or "Science"
 
         raw_exam = str(item.get("examName") or fallback_exam).strip()
         raw_date = str(item.get("date") or "").strip()
@@ -509,7 +543,7 @@ def sanitize_and_merge(
         clean_q = {
             "id": q_id,
             "subject": subj,
-            "topic": str(item.get("topic") or "General").strip(),
+            "topic": str(item.get("topic") or "General").strip() or "General",
             "source": {
                 "exam": clean_exam,
                 "stage": clean_stage,
@@ -527,284 +561,309 @@ def sanitize_and_merge(
             },
             "options": {"en": [str(x).strip() for x in en_opts], "hi": [str(x).strip() for x in hi_opts]},
             "correct": correct,
-            "whyCorrect": format_bilingual_rich(item.get("whyCorrect")),
-            "whyWrong": format_bilingual_rich(item.get("whyWrong")),
-            "keyTakeaway": format_bilingual_rich(item.get("keyTakeaway")),
-            "didYouKnow": format_bilingual_rich(item.get("didYouKnow")),
+            "whyCorrect": format_bilingual_rich(item.get("bookExplanation")),
+            "whyWrong": {"en": "", "hi": ""},
+            "keyTakeaway": {"en": "", "hi": ""},
+            "didYouKnow": {"en": "", "hi": ""},
         }
-        if subj == "Science" and item.get("subSubject"):
-            clean_q["subSubject"] = str(item["subSubject"]).strip()
+
+        if subj in ("Science", "History", "Geography"):
+            clean_q["subSubject"] = str(item.get("subSubject") or "").strip()
+            clean_q["subSubject"] = infer_sub_subject(clean_q)
 
         dedupe_key = clean_q["q"]["en"].strip().lower()
-        if q_id in id_to_idx:
-            master[id_to_idx[q_id]] = clean_q
-            updated += 1
-        elif dedupe_key in text_to_idx:
-            master[text_to_idx[dedupe_key]] = clean_q
+        existing_idx = id_to_idx.get(q_id)
+        if existing_idx is None and dedupe_key in text_to_idx:
+            existing_idx = text_to_idx[dedupe_key]
+
+        if existing_idx is not None:
+            if _is_already_enriched(master[existing_idx]):
+                skipped_dup += 1
+                continue
+            master[existing_idx] = clean_q
             updated += 1
         else:
             id_to_idx[q_id] = len(master)
-            text_to_idx[dedupe_key] = len(master)
+            if dedupe_key:
+                text_to_idx[dedupe_key] = len(master)
             master.append(clean_q)
             added += 1
 
-    return added, updated
+    return added, updated, skipped_dup
 
 
-# ================= AGENT 1: AUTONOMOUS READER + SUBJECT-ADAPTIVE TOPPER WRITER =================
-def run_agent_1_extract(
-    switcher: ModelSwitcher,
+# ================= AGENT 1: 1-CALL/PAGE PRECISION PDF EXTRACTOR =================
+def run_precision_extract(
+    switcher: CleanModelSwitcher,
     pdf_bytes: bytes,
+    deadline_ts: float,
     fallback_exam: str,
     fallback_year: str,
+    hint_subject: str = "",
     last_subject: str = "",
     last_sub_subject: str = "",
     last_topic: str = "",
     existing_topics: dict | None = None,
-) -> list:
+) -> tuple[list, str]:
     carry_note = ""
     if last_subject or last_sub_subject or last_topic:
         carry_note = (
             f"\nCONTINUATION CONTEXT FROM PREVIOUS PAGE: "
             f"Previous subject = '{last_subject}', subSubject = '{last_sub_subject}', topic = '{last_topic}'. "
             f"Use this ONLY as a hint if this page continues the exact same chapter without a new heading. "
-            f"ALWAYS verify from each question's actual content and switch immediately whenever a new subject, subSubject (e.g., Physics -> Chemistry -> Biology), or chapter starts!\n"
+            f"Switch immediately whenever a new subject, subSubject, or chapter starts!\n"
         )
+
+    subj_hint_note = f"\nFILENAME SUBJECT HINT: '{hint_subject}' (still verify independently from each question's content).\n" if hint_subject else ""
 
     topics_note = ""
     if existing_topics:
         topics_note = (
-            f"\nEXISTING MASTER TOPIC NAMES IN DATABASE (REUSE EXACTLY WHENEVER A QUESTION FITS — DO NOT INVENT SYNONYMS like 'Laws of Motion' if 'Mechanics' already exists):\n"
+            f"\nEXISTING MASTER TOPIC NAMES (REUSE EXACTLY WHEN A QUESTION FITS — avoid duplicate synonyms):\n"
             f"{json.dumps(existing_topics, ensure_ascii=False)}\n"
         )
 
-    prompt = f"""You are Agent 1 (Autonomous Senior Competitive Exam Mentor & PYQ Strategist) for BPSC, SSC, RRB, CDS, NDA & State PCS (Default commission: {fallback_exam}).
-Read ALL complete MCQs on this PDF page (2-column layout: read left column top-to-bottom, then right column top-to-bottom).
-The PDF may contain MIXED subjects (e.g., History, Polity, Physics, Chemistry, Biology, Geography, Economy) and may start mid-chapter without a heading. You MUST autonomously classify every single question accurately from its content!
-{carry_note}{topics_note}
-STRICT EXTRACTION & TOPPER-GRADE QUALITY RULES:
-1. ZERO-SKIP RULE: Extract EVERY complete MCQ on this page. Ignore ONLY orphan explanation text at the top of a column left over from the previous page.
+    prompt = f"""You are Agent 1 (Precision PYQ PDF Extractor & Classifier) for StudyHub Pro (Default commission: {fallback_exam}).
+Read ALL complete MCQs on this single PDF page (2-column layout: read left column top-to-bottom, then right column top-to-bottom).
+Your ONLY job is 100% accurate extraction, bilingual translation (`en` + natural Devanagari `hi`), answer-key verification, and subject/subSubject/topic tagging.
+(Deep 360° explanations & Examiner's Trap Zone will be added separately by Agent 2 — do NOT write long essays here!)
+{subj_hint_note}{carry_note}{topics_note}
+STRICT EXTRACTION RULES:
+1. ZERO-SKIP RULE: Extract EVERY complete MCQ on this page. Ignore ONLY orphan explanation text at the very top of a column left over from the previous page.
 2. STARRED (*) & DISPUTED QUESTIONS — NEVER SKIP:
-   - If marked `उत्तर-(*)` because all 4 printed options are wrong/incomplete, keep the 4 options and append a 5th option:
+   - If marked `उत्तर-(*)` because all 4 printed options are wrong/incomplete, keep the 4 printed options and append a 5th option:
      en: "None of the above [BPSC Starred (*) — Flawed Options]"
      hi: "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
-     Set `correct = 4`, and clearly state the true answer AND why the commission's options were flawed.
+     Set `correct = 4`, and clearly note the true factual answer AND why the printed options were flawed inside `bookExplanation`.
    - If marked `उत्तर-(*)` because multiple printed options are right (and no "More than one" option exists), append a 5th option:
      en: "More than one of the above [BPSC Starred (*)]"
      hi: "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
-     Set `correct = 4`.
-   - If marked with dual answers like `(b) & (d)` where the official key accepted one, set `correct` to the commission's official answer and explain both valid options clearly.
+     Set `correct = 4`, and note both valid options inside `bookExplanation`.
+   - If marked with dual answers like `(b) & (d)`, set `correct` to the commission's official accepted option and note both valid options inside `bookExplanation`.
 3. EXACT EXAM & YEAR TAGGING (NO DOTS):
-   - Always write `BPSC` (never `B.P.S.C.`), `64th BPSC`, `71st BPSC`, `BPSC CDPO`, `BPSC BAO`, etc.
+   - Always write `BPSC` (never `B.P.S.C.`), `64th BPSC`, `71st BPSC`, `BPSC CDPO`, `BPSC BAO`, `BSSC`, `RRB NTPC`, `RRB Group D`, `SSC CGL`, `SSC CHSL`.
    - Normalize Teacher exams cleanly:
      * `TRE-3` / July 2024 -> `BPSC TRE 3.0`, year `2024`
      * `TRE-4` -> `BPSC TRE 4.0`
      * `Teacher`/`Headmaster` in Aug 2023 -> `BPSC TRE 1.0`, year `2023`
      * `Teacher`/`Headmaster` in Dec 2023 -> `BPSC TRE 2.0`, year `2023`
-   - Put exact stage/class in `stage`, exact date (if printed) in `date`, and 4-digit year in `year` (fallback: "{fallback_year}").
-4. SUBJECT-ADAPTIVE TOPPER 4-BOX FORMAT (STRICTLY EXAM-LEVEL & PYQ-DRIVEN):
-   Use ONLY clean HTML `<b>...</b>` and `<br>` (NEVER markdown `**`, NEVER copy "उपर्युक्त प्रश्न की व्याख्या देखें"). Every box must be standalone and bilingual (`en` & `hi`). Zero childish/irrelevant GK trivia — every extra fact must be a genuine competitive-exam PYQ fact!
-   Adapt your depth to each question's subject naturally:
-   - **Science:** Define any core technical term first (e.g., Enthalpy, Entropy, Dispersion, Osmosis) in 1 crisp exam-level line -> exact principle/formula/order -> exam application.
-   - **History:** Exact chronology/year -> cause-effect, key personalities/treaties/sessions/books -> authentic historical backstory in `didYouKnow`.
-   - **Polity:** Exact Article/Schedule/Amendment/Committee/SC judgment -> Constitutional Assembly/political backstory in `didYouKnow`.
-   - **Geography:** Location/map anchor -> physical process/climate/resource mechanism -> India/Bihar PYQ linkage.
-   - **Economy:** Crisp definition of any economic term (e.g., Fiscal Deficit, Stagflation, Repo Rate) -> RBI/Budget/Committee PYQ linkage -> real Indian economy context.
+   - Put exact stage/shift if printed in `stage` / `shift`, exact date in `date`, and 4-digit year in `year` (fallback: "{fallback_year}").
+4. CONCISE `bookExplanation` (2-3 crisp sentences in BOTH `en` and `hi`):
+   - Summarize the book's exact answer justification and key facts cleanly (NEVER copy "उपर्युक्त प्रश्न की व्याख्या देखें" — write the standalone fact directly).
+   - Use ONLY clean Unicode math/chemistry (`×`, `÷`, `→`, `²`, `₂`, `H₂SO₄`, `SO₂`, `°C`), NEVER LaTeX (`$`, `\\frac`).
+5. AUTONOMOUS SUBJECT, SUB-SUBJECT & TOPIC CLASSIFICATION:
+   - `subject`: strictly one of {json.dumps(ALLOWED_SUBJECTS)}.
+   - `subSubject` (REQUIRED for large subjects):
+     * If `subject == "Science"` -> strictly one of `"Physics"`, `"Chemistry"`, `"Biology"`, `"Space & Tech"`.
+     * If `subject == "History"` -> strictly one of `"Ancient"`, `"Medieval"`, `"Modern"`.
+     * If `subject == "Geography"` -> strictly one of `"Indian"`, `"World"`, `"Physical & Env"`.
+     * For all other subjects (`Polity`, `Economy`, `Current Affairs`, `English Language`, `Hindi Language`) -> `""`.
+   - `topic`: clean standard English chapter/topic name (reuse exact name from EXISTING MASTER TOPIC NAMES whenever applicable).
+   - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`.
+   - `correct`: 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Preserve original `qNum`. Double-check that `options.en` and `options.hi` have the exact same number of items and exact same option order!"""
 
-   BOX-BY-BOX BLUEPRINT:
-   - `whyCorrect`: 2-3 crisp `•` bullets (`• ...<br>• ...`).
-     * Bullet 1: If the question involves a technical/academic term, define it crisply in 1 line (`• <b>Concept:</b> ...` / `• <b>अवधारणा:</b> ...`) and state why the correct option wins.
-     * Bullet 2-3: Exact formula, order/trend, Article/year, or numerical derivation (zero repetitive prose).
-   - `whyWrong`: Option-to-PYQ Mining! For EACH wrong option, explain why it is wrong AND state the exact PYQ fact/identity associated with that option so 1 question builds 4 PYQs.
-   - `keyTakeaway`: High-yield competitive micro-cards (use EXACT labels below so the app renders colored callout cards!):
-     * `• <b>⚡ Confusion Killer:</b> ...` (Hindi: `• <b>⚡ कन्फ़्यूज़न किलर:</b> ...`) — crisp side-by-side contrast of closely confused exam facts/formulas/articles (`A vs B`).
-     * `<br>• <b>⚠️ Exam Trap:</b> ...` (Hindi: `<br>• <b>⚠️ परीक्षा ट्रैप:</b> ...`) — include ONLY when a genuine PYQ examiner trap exists (never invent fake traps).
-     * `<br>• <b>🎯 Next Exam Twist:</b> ...` (Hindi: `<br>• <b>🎯 अगला संभावित सवाल:</b> ...`) — exact angle/sister-exception from which the next PYQ in BPSC/SSC/RRB/CDS is framed.
-   - `didYouKnow`: Keep it engaging yet 100% exam-worthy (NO childish trivia!):
-     * Where an authentic historical, constitutional, or scientific anecdote/origin story exists for the topic, share it crisply + link 1 bonus PYQ fact.
-     * Where no natural anecdote fits, give a sharp Memory Hook / real-world Indian application + 1 high-yield PYQ fact asked in UPSC/BPSC/SSC/CDS/RRB.
-5. CLEAN UNICODE MATH/CHEMISTRY ONLY:
-   NEVER output LaTeX (`$`, `$$`, `\\frac`, `\\times`, `\\rightarrow`). Always use clean Unicode (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `°F`, `α`, `β`, `γ`, `μ`, `ρ`, `Δ`, `⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻`, `₀₁₂₃₄₅₆₇₈₉`), e.g., `H₂SO₄`, `10⁻¹⁰ m`, `F = G·m₁·m₂ / r²`.
-6. AUTONOMOUS SUBJECT, SUB-SUBJECT & TOPIC CLASSIFICATION:
-   - `subject`: strictly one of {json.dumps(ALLOWED_SUBJECTS)}, determined independently from each question's content.
-   - If `subject == "Science"`, set `subSubject` strictly to `"Physics"`, `"Chemistry"`, `"Biology"`, or `"Space & Tech"` based on the question's actual domain (switch automatically even without a heading!). For non-Science subjects, set `subSubject` to `""`.
-   - `topic`: clean standard English topic name — REUSE an exact matching name from EXISTING MASTER TOPIC NAMES whenever applicable so topics stay unified across PDFs!
-   - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`. `shift`: `""` if not printed.
-   - `correct`: 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Preserve original `qNum`."""
-
-    return switcher.generate_structured(
+    return switcher.generate_extracted(
         [types.Part.from_bytes(data=pdf_bytes, mime_type="application/pdf"), prompt],
-        temperature=0.25,
+        deadline_ts=deadline_ts,
+        temperature=0.15,
     )
-
-
-# ================= AGENT 2: SINGLE-CALL AUDITOR & FACT-CHECKER =================
-def run_agent_2_review(switcher: ModelSwitcher, draft_questions: list, existing_topics: dict | None = None) -> list:
-    if not draft_questions:
-        return []
-
-    topics_hint = ""
-    if existing_topics:
-        topics_hint = f"\nEXISTING MASTER TOPICS (prefer these exact topic names when matching): {json.dumps(existing_topics, ensure_ascii=False)}\n"
-
-    prompt = f"""You are Agent 2 (Strict PYQ Auditor & Quality Editor) for StudyHub Pro.
-Audit all {len(draft_questions)} questions below in ONE pass and return the exact same number of verified questions.
-{topics_hint}
-AUDIT CHECKLIST:
-1. FACT & ANSWER KEY LOCK: Verify `correct` index (0=A..4=E) strictly matches `whyCorrect` and factual/official PYQ accuracy. Fix any index mismatch immediately.
-2. AUTONOMOUS CLASSIFICATION & TAG ACCURACY:
-   - Verify `subject` (strictly one of {json.dumps(ALLOWED_SUBJECTS)}), `subSubject` (`Physics`/`Chemistry`/`Biology`/`Space & Tech` for Science, else `""`), and `topic` match each question's true content (reuse existing master topic names where appropriate).
-   - Ensure `examName` has NO dots (`BPSC`, not `B.P.S.C.`), Teacher exams use `BPSC TRE 1.0`/`2.0`/`3.0`/`4.0`, and `year` is a clean 4-digit year.
-3. TOPPER-GRADE QUALITY AUDIT:
-   - Remove any lazy cross-reference ("see previous question" / "उपर्युक्त प्रश्न की व्याख्या देखें").
-   - Ensure core technical terms in Science/Economy/Polity are crisply defined in `whyCorrect`, with zero childish/irrelevant fluff or repetitive prose.
-   - Ensure `whyWrong` mines exam-relevant PYQ facts from the other options.
-   - Ensure `keyTakeaway` uses exact labels `⚡ Confusion Killer:` / `⚡ कन्फ़्यूज़न किलर:`, genuine `⚠️ Exam Trap:` / `⚠️ परीक्षा ट्रैप:` (remove fake/forced traps), and `🎯 Next Exam Twist:` / `🎯 अगला संभावित सवाल:`.
-   - Ensure `didYouKnow` has an authentic topic-linked anecdote or memory hook + exam-relevant PYQ fact (no kiddie trivia).
-4. UNICODE & SCHEMA CHECK: Replace any accidental LaTeX (`$`, `\\frac`, `\\times`) with Unicode and any markdown `**` with `<b>...</b>`. Ensure `options.en` & `options.hi` match in length and order. Keep all `qNum` values intact.
-
-DRAFT JSON:
-{json.dumps(draft_questions, ensure_ascii=False)}"""
-
-    try:
-        reviewed = switcher.generate_structured(prompt, temperature=0.1)
-        if reviewed and len(reviewed) == len(draft_questions):
-            return reviewed
-        print(f"     ⚠️ Agent 2 count mismatch ({len(reviewed) if reviewed else 0} vs {len(draft_questions)}); safely keeping Agent 1 draft.")
-        return draft_questions
-    except TimeoutError:
-        raise
-    except Exception as e:
-        print(f"     ⚠️ Agent 2 warning ({str(e)[:120]}); safely keeping Agent 1 draft.")
-        return draft_questions
 
 
 # ================= MAIN PIPELINE =================
 def main():
     run_start = time.time()
+    deadline_ts = run_start + MAX_RUN_SECONDS
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     DONE_DIR.mkdir(parents=True, exist_ok=True)
 
-    master = load_master_questions()
-    progress = load_progress()
+    # One-time auto-split if legacy data/questions.js is still present
+    migrated = migrate_if_needed()
 
+    master = load_all_questions()
+    progress = load_progress()
     clean_trial_entries(master, progress)
 
     pdfs = sorted(RAW_DIR.glob("*.pdf"))
     if not pdfs:
-        print(f"📭 No PDF files found in raw_pdfs/. Master Bank: {len(master)} Questions.")
+        msg = "Migration complete! " if migrated else ""
+        print(f"📭 {msg}No PDF files found in raw_pdfs/. Master Bank: {len(master)} Questions across sharded data/*.js.", flush=True)
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
-    switcher = ModelSwitcher(api_key)
+    if AGENT_MODE == "lite_micro":
+        current_tier = "lite"
+        switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_TIMEOUT_SEC)
+        cur_sleep = LITE_SLEEP_SEC
+    else:
+        current_tier = "high"
+        switcher = CleanModelSwitcher(api_key, HIGH_MODELS, "HIGH-TIER", HIGH_TIMEOUT_SEC)
+        cur_sleep = HIGH_SLEEP_SEC
 
-    chunks_done_this_run = 0
-    total_added, total_updated = 0, 0
+    print(
+        f"📊 Master Bank: {len(master)} Qs | Queued PDFs: {len(pdfs)} | "
+        f"Mode: [{AGENT_MODE}] | Max Pages This Run: {MAX_PAGES_PER_RUN}",
+        flush=True,
+    )
+
+    pages_done_this_run = 0
+    total_added, total_updated, total_dups = 0, 0, 0
+    page_logs = []
     stop_all = False
 
-    for pdf_path in pdfs:
-        if stop_all:
-            break
-
-        fname = pdf_path.name
-        fallback_exam, fallback_year, slug = detect_exam_meta(fname)
-        total_pages = len(PdfReader(str(pdf_path)).pages)
-        state = get_pdf_state(progress, fname)
-        page = state["page"]
-        last_subject = state["last_subject"]
-        last_sub_subject = state["last_sub_subject"]
-        last_topic = state["last_topic"]
-
-        print(f"\n📘 Processing: {fname} | Default: {fallback_exam} | Pages: {page + 1}..{total_pages}")
-
-        completed_pdf = True
-
-        while page < total_pages:
-            elapsed = time.time() - run_start
-            if chunks_done_this_run >= MAX_CHUNKS_PER_RUN or elapsed >= MAX_RUN_SECONDS:
-                reason = f"time guard ({int(elapsed)}s)" if elapsed >= MAX_RUN_SECONDS else f"page limit ({MAX_CHUNKS_PER_RUN})"
-                print(f"⏸️ Reached {reason}. Progress safely saved — click Run workflow to auto-resume!")
-                completed_pdf = False
-                stop_all = True
+    try:
+        for pdf_path in pdfs:
+            if stop_all:
                 break
 
-            end_page = min(page + PAGES_PER_CHUNK, total_pages)
-            existing_topics = get_existing_topics_by_subject(master)
-            print(f"  🤖 Agent 1 reading page {page + 1}/{total_pages} [{switcher.active_model}]...")
-            chunk_bytes = extract_pdf_chunk_bytes(pdf_path, page, end_page)
+            fname = pdf_path.name
+            fallback_exam, fallback_year, slug, hint_subject = detect_exam_meta(fname)
+            total_pages = len(PdfReader(str(pdf_path)).pages)
+            state = get_pdf_state(progress, fname)
+            page = state["page"]
+            last_subject = state["last_subject"] or hint_subject
+            last_sub_subject = state["last_sub_subject"]
+            last_topic = state["last_topic"]
 
-            try:
-                draft = run_agent_1_extract(
-                    switcher,
-                    chunk_bytes,
-                    fallback_exam,
-                    fallback_year,
-                    last_subject,
-                    last_sub_subject,
-                    last_topic,
-                    existing_topics,
+            print(
+                f"\n📘 Processing: {fname} | Default Exam: {fallback_exam} | "
+                f"Subject Hint: {hint_subject or 'Auto'} | Pages: {page + 1}..{total_pages}",
+                flush=True,
+            )
+
+            completed_pdf = True
+
+            while page < total_pages:
+                elapsed = time.time() - run_start
+                if pages_done_this_run >= MAX_PAGES_PER_RUN or elapsed >= MAX_RUN_SECONDS - 15:
+                    reason = f"time guard ({int(elapsed)}s)" if elapsed >= MAX_RUN_SECONDS - 15 else f"page limit ({MAX_PAGES_PER_RUN})"
+                    print(f"⏸️ Reached {reason}. Progress safely saved — click Run workflow to auto-resume!", flush=True)
+                    completed_pdf = False
+                    stop_all = True
+                    break
+
+                end_page = min(page + PAGES_PER_CHUNK, total_pages)
+                existing_topics = get_existing_topics_by_subject(master)
+                print(
+                    f"  🤖 [{switcher.tier_label}] Reading {fname} page {page + 1}/{total_pages} [{switcher.active_model}]...",
+                    flush=True,
                 )
-                print(f"     ↳ Agent 1 extracted {len(draft)} questions.")
-                time.sleep(SLEEP_BETWEEN_CALLS)
+                chunk_bytes = extract_pdf_chunk_bytes(pdf_path, page, end_page)
 
-                if draft:
-                    print(f"  🛡️ Agent 2 auditing {len(draft)} questions in 1 fast pass [{switcher.active_model}]...")
-                    verified = run_agent_2_review(switcher, draft, existing_topics)
-                    added, updated = sanitize_and_merge(
-                        master,
-                        verified,
+                try:
+                    extracted, used_model = run_precision_extract(
+                        switcher,
+                        chunk_bytes,
+                        deadline_ts,
                         fallback_exam,
                         fallback_year,
-                        slug,
-                        page + 1,
+                        hint_subject,
+                        last_subject,
+                        last_sub_subject,
+                        last_topic,
+                        existing_topics,
                     )
-                    total_added += added
-                    total_updated += updated
-                    print(f"     ↳ Merged! (+{added} new, {updated} updated | Master Total: {len(master)})")
+                    print(f"     ↳ Extracted {len(extracted)} Qs via [{used_model}]", flush=True)
 
-                    last_item = verified[-1]
-                    if isinstance(last_item, dict):
-                        if last_item.get("subject"):
-                            last_subject = str(last_item["subject"]).strip()
-                        if last_subject == "Science" and last_item.get("subSubject"):
-                            last_sub_subject = str(last_item["subSubject"]).strip()
-                        elif last_subject != "Science":
-                            last_sub_subject = ""
-                        if last_item.get("topic"):
-                            last_topic = str(last_item["topic"]).strip()
+                    added, updated, dups = 0, 0, 0
+                    if extracted:
+                        added, updated, dups = sanitize_and_merge(
+                            master,
+                            extracted,
+                            fallback_exam,
+                            fallback_year,
+                            slug,
+                            page + 1,
+                            hint_subject,
+                        )
+                        total_added += added
+                        total_updated += updated
+                        total_dups += dups
+                        print(
+                            f"     ↳ Saved to sharded data/! (+{added} new, {updated} updated, {dups} protected dups | Total: {len(master)})",
+                            flush=True,
+                        )
 
-                    time.sleep(SLEEP_BETWEEN_CALLS)
+                        last_item = extracted[-1]
+                        if isinstance(last_item, dict):
+                            if last_item.get("subject"):
+                                last_subject = str(last_item["subject"]).strip()
+                            if last_subject in ("Science", "History", "Geography"):
+                                last_sub_subject = infer_sub_subject({
+                                    "subject": last_subject,
+                                    "subSubject": last_item.get("subSubject", ""),
+                                    "topic": last_item.get("topic", ""),
+                                    "q": last_item.get("q", {}),
+                                })
+                            else:
+                                last_sub_subject = ""
+                            if last_item.get("topic"):
+                                last_topic = str(last_item["topic"]).strip()
 
-                page = end_page
-                progress[fname] = {
-                    "page": page,
-                    "last_subject": last_subject,
-                    "last_sub_subject": last_sub_subject,
-                    "last_topic": last_topic,
-                }
-                save_master_questions(master)
+                    page_logs.append(f"{fname} p.{page + 1} [{used_model}] -> +{added} new ({last_subject}{f' › {last_sub_subject}' if last_sub_subject else ''})")
+                    page = end_page
+                    progress[fname] = {
+                        "page": page,
+                        "last_subject": last_subject,
+                        "last_sub_subject": last_sub_subject,
+                        "last_topic": last_topic,
+                    }
+                    save_all_questions(master)
+                    save_progress(progress)
+                    pages_done_this_run += 1
+                    time.sleep(cur_sleep)
+
+                except TimeoutError as te:
+                    code = str(te)
+                    if code == "TIME_GUARD_REACHED":
+                        print("⏸️ Reached 20-minute safety guard. Completed pages safely saved!", flush=True)
+                        completed_pdf = False
+                        stop_all = True
+                        break
+                    if code == "SERVER_OVERLOADED_503":
+                        print(f"⚠️ [{switcher.tier_label}] Servers busy (503). Safely saved — NOT dropping to Lite on a temporary spike!", flush=True)
+                        completed_pdf = False
+                        stop_all = True
+                        break
+                    if current_tier == "high" and AGENT_MODE == "auto_hybrid":
+                        print("\n" + "!" * 68, flush=True)
+                        print("🔓 ALL HIGH MODELS HIT DAILY QUOTA! Switching Extractor to Tier 2: Lite.", flush=True)
+                        print("!" * 68 + "\n", flush=True)
+                        current_tier = "lite"
+                        switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_TIMEOUT_SEC)
+                        cur_sleep = LITE_SLEEP_SEC
+                        continue
+                    print(f"🛑 All [{switcher.tier_label}] buckets hit daily quota. Completed pages safely saved!", flush=True)
+                    completed_pdf = False
+                    stop_all = True
+                    break
+
+                except Exception as e:
+                    print(f"❌ Error on {fname} page {page + 1}: {e}", flush=True)
+                    completed_pdf = False
+                    stop_all = True
+                    break
+
+            if completed_pdf and page >= total_pages:
+                dest = DONE_DIR / fname
+                shutil.move(str(pdf_path), str(dest))
+                progress.pop(fname, None)
                 save_progress(progress)
-                chunks_done_this_run += 1
+                print(f"🎉 Finished {fname} completely! Moved to done_pdfs/{fname}", flush=True)
+    finally:
+        if page_logs:
+            print("\n" + "=" * 68, flush=True)
+            print(f"📋 EXTRACTED PAGES SUMMARY ({len(page_logs)} pages):", flush=True)
+            print("=" * 68, flush=True)
+            for idx, ln in enumerate(page_logs, start=1):
+                print(f"{idx}. {ln}", flush=True)
+            print("=" * 68, flush=True)
 
-            except TimeoutError:
-                print("🛑 All model buckets hit quota limit. Completed pages are safely saved for Auto-Resume!")
-                completed_pdf = False
-                stop_all = True
-                break
-            except Exception as e:
-                print(f"❌ Error on page {page + 1}: {e}")
-                completed_pdf = False
-                stop_all = True
-                break
-
-        if completed_pdf and page >= total_pages:
-            dest = DONE_DIR / fname
-            shutil.move(str(pdf_path), str(dest))
-            progress.pop(fname, None)
-            save_progress(progress)
-            print(f"🎉 Finished {fname} completely! Moved to done_pdfs/{fname}")
-
-    print(f"\n✅ Run Summary: +{total_added} New | {total_updated} Updated | Master Bank: {len(master)} Questions | Elapsed: {int(time.time() - run_start)}s")
+        print(
+            f"\n✅ Extractor Run Summary: {pages_done_this_run} Pages | +{total_added} New | "
+            f"{total_updated} Updated | {total_dups} Enriched Dups Protected | "
+            f"Master Bank: {len(master)} Qs | Elapsed: {int(time.time() - run_start)}s",
+            flush=True,
+        )
 
 
 if __name__ == "__main__":
