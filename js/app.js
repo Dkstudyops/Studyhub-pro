@@ -1,5 +1,11 @@
-const QUESTIONS = window.MASTER_QUESTIONS || [];
 const CFG = window.APP_CONFIG || {};
+
+// --- MODULAR SHARD & MANIFEST ENGINE (v6.0) ---
+let MANIFEST = window.DATA_MANIFEST || null;
+const LOADED_SHARDS = new Set();
+const FULL_Q_MAP = new Map();
+let META_ITEMS = [];
+let isStartingQuiz = false;
 
 let appLang = localStorage.getItem('sh5_lang') || 'both';
 let userName = localStorage.getItem('sh5_user') || 'Aspirant';
@@ -25,6 +31,97 @@ const escJs = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'")
 
 const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en || v.hi || ''));
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
+
+function loadScriptTag(src) {
+  return new Promise((resolve, reject) => {
+    const sc = document.createElement('script');
+    sc.src = src;
+    sc.async = true;
+    sc.onload = () => resolve();
+    sc.onerror = () => reject(new Error(`Failed to load ${src}`));
+    document.head.appendChild(sc);
+  });
+}
+
+async function bootDataIndex() {
+  META_ITEMS = [];
+  MANIFEST = window.DATA_MANIFEST || null;
+
+  // Always fetch fresh manifest.js first (tiny ~30-50 KB index)
+  if (!MANIFEST) {
+    try {
+      await loadScriptTag(`data/manifest.js?t=${Date.now()}`);
+      MANIFEST = window.DATA_MANIFEST || null;
+    } catch (_) {
+      MANIFEST = null;
+    }
+  }
+
+  if (MANIFEST && Array.isArray(MANIFEST.rows) && MANIFEST.tables) {
+    const t = MANIFEST.tables;
+    MANIFEST.rows.forEach(r => {
+      const examName = (t.exams[r[4]] || '').trim();
+      const stageVal = (t.stages[r[5]] || '').trim();
+      const yearVal = (t.years[r[6]] || '').trim();
+      const shiftVal = (t.shifts[r[7]] || '').trim();
+      META_ITEMS.push({
+        id: r[0],
+        subject: t.subjects[r[1]] || '',
+        subSubject: t.subSubjects[r[2]] || '',
+        topic: t.topics[r[3]] || 'General',
+        source: { exam: examName, stage: stageVal, date: yearVal, shift: shiftVal },
+        exams: examName ? [examName] : [],
+        stage: stageVal,
+        year: yearVal,
+        shift: shiftVal,
+        difficulty: t.difficulties[r[8]] || 'Moderate',
+        shard: t.shards[r[9]] || ''
+      });
+    });
+    return;
+  }
+
+  // Seamless fallback to legacy data/questions.js before first migration run
+  if (!Array.isArray(window.MASTER_QUESTIONS)) {
+    try {
+      await loadScriptTag(`data/questions.js?t=${Date.now()}`);
+    } catch (_) {
+      // No data file present yet
+    }
+  }
+  if (Array.isArray(window.MASTER_QUESTIONS)) {
+    window.MASTER_QUESTIONS.forEach(q => {
+      if (q && q.id) FULL_Q_MAP.set(q.id, q);
+      META_ITEMS.push(q);
+    });
+  }
+}
+
+function loadSingleShard(shardFile) {
+  if (!shardFile || LOADED_SHARDS.has(shardFile)) return Promise.resolve();
+  if (window.STUDYHUB_SHARDS && Array.isArray(window.STUDYHUB_SHARDS[shardFile])) {
+    window.STUDYHUB_SHARDS[shardFile].forEach(q => { if (q && q.id) FULL_Q_MAP.set(q.id, q); });
+    LOADED_SHARDS.add(shardFile);
+    return Promise.resolve();
+  }
+  const ver = (MANIFEST && MANIFEST.version) ? `?v=${MANIFEST.version}` : '';
+  return loadScriptTag(`data/${shardFile}${ver}`).then(() => {
+    const arr = (window.STUDYHUB_SHARDS && window.STUDYHUB_SHARDS[shardFile]) || [];
+    arr.forEach(q => { if (q && q.id) FULL_Q_MAP.set(q.id, q); });
+    LOADED_SHARDS.add(shardFile);
+  });
+}
+
+async function ensureShardsLoaded(shardList) {
+  const unique = Array.from(new Set((shardList || []).filter(Boolean))).filter(s => !LOADED_SHARDS.has(s));
+  if (!unique.length) return;
+  await Promise.all(unique.map(loadSingleShard));
+}
+
+async function loadAllShardsForAdmin() {
+  if (!MANIFEST || !Array.isArray(MANIFEST.shards)) return;
+  await ensureShardsLoaded(MANIFEST.shards.map(s => s.file));
+}
 
 function getDualHtml(v) {
   if (!v) return '';
@@ -78,13 +175,9 @@ function beautifySolutionText(raw) {
   let s = String(raw).trim();
   if (!s) return '';
 
-  // 1. Convert accidental Markdown bold (**text**) -> clean HTML <b>text</b>
   s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-
-  // 2. Normalize newlines and <br> tags
   s = s.replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n');
 
-  // Ensure any glued section headers split cleanly onto their own line
   s = s.replace(
     /([^\n•>])\s+((?:<b>\s*)?(?:360°?\s*(?:Revision|रिवीज़न|रिवीजन)|Confusion\s*Killer|कन्फ़्यूज़न\s*किलर|कन्फ्यूजन\s*किलर|Examiner(?:'s|’s)?\s*Trap\s*Zone|एग्ज़ामिनर(?:'स| का)?\s*ट्रैप\s*ज़ोन|एग्जामिनर\s*ट्रैप\s*जोन|Exam\s*Trap|परीक्षा\s*ट्रैप|Next\s*Exam\s*Twist|अगला\s*संभावित\s*सवाल|Trap\s+\d+\s*:|ट्रैप\s+\d+\s*:))/gi,
     '$1\n$2'
@@ -92,7 +185,6 @@ function beautifySolutionText(raw) {
 
   const hasRichStructure = s.includes('\n') || s.includes('•');
 
-  // 3. Auto-format legacy plain paragraphs into crisp bullets
   if (!hasRichStructure) {
     s = s.replace(
       /\s*(?:;\s*|\|\s*|\s+)(?=(?:Options?\s+\(?[A-E]|विकल्प\s*\(?[A-Eक-ङa-e]|Statement\s+\d|कथन\s+\d|Note:|नोट:|Exception:|अपवाद:|Formula:|सूत्र:|⚡|⚠️|🎯))/gi,
@@ -116,7 +208,7 @@ function beautifySolutionText(raw) {
   const trapSubLabelRegex = /^((?:Myth|Common\s*Mistake|Pitfall|Reality|Truth|Correct\s*Rule|भ्रम|सबसे\s*आम\s*गलती|आम\s*गलती|सत्य|सही\s*नियम)\s*:)/i;
 
   const out = [];
-  let activeBox = null; // { cls, lblCls, title, items: [] }
+  let activeBox = null;
 
   const flushBox = () => {
     if (!activeBox) return;
@@ -149,7 +241,6 @@ function beautifySolutionText(raw) {
     let txt = line.replace(/^[•\-\*▪▸◦]\s*/, '').trim();
     if (!txt) return;
 
-    // 1. 360° Revision Capsule (calm editorial box)
     if (capRegex.test(txt)) {
       flushBox();
       const isHi = /रिवीज़न|रिवीजन/.test(txt);
@@ -164,7 +255,6 @@ function beautifySolutionText(raw) {
       return;
     }
 
-    // 2. Confusion Killer (calm editorial box)
     if (confRegex.test(txt)) {
       flushBox();
       const isHi = /कन्फ़्यूज़न|कन्फ्यूजन/.test(txt);
@@ -179,7 +269,6 @@ function beautifySolutionText(raw) {
       return;
     }
 
-    // 3. New Examiner's Trap Zone (clean topic-level PYQ trap card)
     if (trapZoneRegex.test(txt)) {
       flushBox();
       const isHi = /[\u0900-\u097F]/.test(txt);
@@ -194,7 +283,6 @@ function beautifySolutionText(raw) {
       return;
     }
 
-    // 4. Legacy Exam Trap (kept intact for already-enriched ~170-180 Qs, calm look)
     if (legacyTrapRegex.test(txt)) {
       flushBox();
       const isHi = /परीक्षा|एग्जाम/.test(txt);
@@ -209,7 +297,6 @@ function beautifySolutionText(raw) {
       return;
     }
 
-    // 5. Legacy Next Exam Twist (kept intact for already-enriched ~170-180 Qs, calm look)
     if (legacyTwistRegex.test(txt)) {
       flushBox();
       const isHi = /अगला|ट्विस्ट/.test(txt);
@@ -224,7 +311,6 @@ function beautifySolutionText(raw) {
       return;
     }
 
-    // Collect nested lines inside active editorial section box
     if (activeBox) {
       if (activeBox.type === 'trap') {
         const plainCheck = txt.replace(/<\/?(?:b|strong)>/gi, '').trim();
@@ -259,7 +345,6 @@ function beautifySolutionText(raw) {
       return;
     }
 
-    // Standalone normal bullet/paragraph (whyCorrect, whyWrong, didYouKnow, legacy plain text)
     out.push(renderInlineBullet(txt, hadBullet || lines.length > 1));
   });
 
@@ -324,7 +409,6 @@ function findExamConfig(examKey) {
       if (e.id.toLowerCase() === key || e.name.toLowerCase() === key) return e;
     }
   }
-  // Legacy saved target name compatibility
   for (const b of (CFG.boards || [])) {
     for (const e of (b.exams || [])) {
       if (key.includes('tre') && e.id.toLowerCase().includes('tre')) return e;
@@ -364,7 +448,7 @@ function getSourceBadgeHtml(q) {
 }
 
 function openSourceModal(qId) {
-  const q = activeQs.find(x => x.id === qId) || QUESTIONS.find(x => x.id === qId);
+  const q = activeQs.find(x => x.id === qId) || FULL_Q_MAP.get(qId) || META_ITEMS.find(x => x.id === qId);
   if (!q) return;
   const s = getPrimarySource(q);
 
@@ -399,27 +483,33 @@ function closeSourceModal() {
   if (modal) modal.classList.remove('open');
 }
 
-function initApp() {
+async function initApp() {
   ensureSolutionStyles();
-  document.getElementById('app-version').textContent = CFG.version || 'v5.5 • Strict Exam & Subject Filter';
+  document.getElementById('app-version').textContent = CFG.version || 'v6.0 • Modular Fast Bank';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
-  document.getElementById('total-bank-stat').textContent = `${QUESTIONS.length} Master Questions • Strict Exam Isolation`;
-  document.getElementById('merger-cur-cnt').textContent = `${QUESTIONS.length} Questions`;
+  document.getElementById('total-bank-stat').textContent = 'Loading question index...';
   document.getElementById('ticker-content').innerHTML = (CFG.announcements || []).map(a =>
     `<span class="ticker-item"><span class="ticker-new">[${a.tag}]</span>${a.text}</span>`
   ).join('');
 
-  populateDynamicFilterDropdowns();
   updateStreak();
   updateLangButtons();
+
+  await bootDataIndex();
+
+  const shardLabel = (MANIFEST && Array.isArray(MANIFEST.shards)) ? ` • ${MANIFEST.shards.length} Modular Packs` : '';
+  document.getElementById('total-bank-stat').textContent = `${META_ITEMS.length} Master Questions${shardLabel}`;
+  document.getElementById('merger-cur-cnt').textContent = `${META_ITEMS.length} Questions`;
+
+  populateDynamicFilterDropdowns();
   renderHomeDashboard();
   renderTaxonomy();
   updateStatsUI();
 }
 
 function populateDynamicFilterDropdowns() {
-  const years = Array.from(new Set(QUESTIONS.map(q => q.year).filter(Boolean))).sort().reverse();
-  const shifts = Array.from(new Set(QUESTIONS.map(q => q.shift).filter(Boolean))).sort();
+  const years = Array.from(new Set(META_ITEMS.map(q => q.year).filter(Boolean))).sort().reverse();
+  const shifts = Array.from(new Set(META_ITEMS.map(q => q.shift).filter(Boolean))).sort();
 
   const yearSel = document.getElementById('flt-year');
   const shiftSel = document.getElementById('flt-shift');
@@ -444,7 +534,7 @@ function renderHomeDashboard() {
 
   const grid = document.getElementById('home-subject-grid');
   grid.innerHTML = (CFG.subjects || []).map(s => {
-    const cnt = QUESTIONS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
+    const cnt = META_ITEMS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
     return `
       <div class="sub-card" style="${cnt === 0 ? 'opacity:0.55;' : ''}" onclick="${cnt === 0 ? `alert('No questions uploaded in ${escJs(s.name)} yet (0 Questions).')` : `openConfigModal({ modeType: 'subject', subject: '${escJs(s.id)}', title: '${escJs(s.name)} — All Exams' })`}">
         <div class="sub-ico" style="background:${s.bg}; color:${s.color};">${s.icon}</div>
@@ -490,7 +580,7 @@ function renderTopicHub() {
     );
 
     box.innerHTML = subs.map(s => {
-      const sQs = QUESTIONS.filter(item => (item.subject || '').toLowerCase() === s.id.toLowerCase());
+      const sQs = META_ITEMS.filter(item => (item.subject || '').toLowerCase() === s.id.toLowerCase());
       const topicCount = new Set(sQs.map(item => (item.topic || 'General').trim()).filter(Boolean)).size;
       return `
         <div class="board-card" style="${sQs.length === 0 ? 'opacity:0.55;' : ''}" onclick="selectTopicSubject('${escJs(s.id)}', '${escJs(s.name)}')">
@@ -513,32 +603,39 @@ function renderTopicHub() {
   h.textContent = `${selectedTopicSubject.name} — Topics`;
   sub.textContent = 'Choose a topic to start practice';
 
-  const subQs = QUESTIONS.filter(item => (item.subject || '').toLowerCase() === selectedTopicSubject.id.toLowerCase());
+  const subQs = META_ITEMS.filter(item => (item.subject || '').toLowerCase() === selectedTopicSubject.id.toLowerCase());
   const topicMap = new Map();
   subQs.forEach(item => {
     const tName = (item.topic || 'General').trim() || 'General';
-    topicMap.set(tName, (topicMap.get(tName) || 0) + 1);
+    const cur = topicMap.get(tName) || { cnt: 0, subs: new Set() };
+    cur.cnt++;
+    if (item.subSubject) cur.subs.add(item.subSubject);
+    topicMap.set(tName, cur);
   });
 
   const topics = Array.from(topicMap.entries())
-    .filter(([tName]) => tName.toLowerCase().includes(q))
-    .sort((a, b) => b[1] - a[1]);
+    .filter(([tName, info]) =>
+      tName.toLowerCase().includes(q) ||
+      Array.from(info.subs).some(ss => ss.toLowerCase().includes(q))
+    )
+    .sort((a, b) => b[1].cnt - a[1].cnt);
 
   if (!topics.length) {
     box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No topics found for this filter.</p>';
     return;
   }
 
-  box.innerHTML = topics.map(([tName, cnt]) => {
+  box.innerHTML = topics.map(([tName, info]) => {
     const safeTitle = escJs(`${selectedTopicSubject.name}: ${tName}`);
     const safeTopic = escJs(tName);
+    const subTag = info.subs.size ? `${selectedTopicSubject.name} › ${Array.from(info.subs).join(', ')}` : selectedTopicSubject.name;
     return `
       <div class="board-card" onclick="openConfigModal({ modeType: 'topic', subject: '${escJs(selectedTopicSubject.id)}', topic: '${safeTopic}', title: '${safeTitle}' })">
         <div class="board-left">
           <div class="board-ico">📌</div>
           <div>
             <div class="board-name">${tName}</div>
-            <div class="board-sub">${selectedTopicSubject.name} • ${cnt} Questions</div>
+            <div class="board-sub">${subTag} • ${info.cnt} Questions</div>
           </div>
         </div>
         <span style="color:var(--primary); font-weight:700; font-size:13px;">Practice ›</span>
@@ -558,7 +655,7 @@ function selectTopicSubject(id, name) {
 function openCustomizeHub() {
   const box = document.getElementById('customize-subject-list');
   box.innerHTML = (CFG.subjects || []).map(s => {
-    const cnt = QUESTIONS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
+    const cnt = META_ITEMS.filter(q => (q.subject || '').toLowerCase() === s.id.toLowerCase()).length;
     return `
       <div class="board-card" style="${cnt === 0 ? 'opacity:0.55;' : ''}" onclick="${cnt === 0 ? `alert('No questions uploaded in ${escJs(s.name)} yet (0 Questions).')` : `openConfigModal({ modeType: 'subject', subject: '${escJs(s.id)}', title: 'Custom ${escJs(s.name)} Quiz' })`}">
         <div class="board-left">
@@ -575,9 +672,9 @@ function openCustomizeHub() {
   switchTab('customize');
 }
 
-// --- STRICT QUESTION RESOLVER (ZERO FALLBACKS) ---
+// --- STRICT QUESTION RESOLVER (INSTANT ON MANIFEST INDEX, ZERO FALLBACKS) ---
 function resolveQuestions(filter, applyModalFilters = true) {
-  let pool = [...QUESTIONS];
+  let pool = [...META_ITEMS];
 
   if (filter && filter.modeType === 'subject') {
     pool = pool.filter(q => (q.subject || '').toLowerCase() === (filter.subject || '').toLowerCase());
@@ -616,7 +713,7 @@ function resolveQuestions(filter, applyModalFilters = true) {
   return pool;
 }
 
-// Dynamic Multi-Level Taxonomy (Skips Stage step cleanly when stages is empty)
+// Dynamic Multi-Level Taxonomy
 function openExamExplorer() {
   taxLevel = 1; selBoard = null; selExam = null; selStage = null;
   document.getElementById('exam-search').value = '';
@@ -785,7 +882,7 @@ function pickStage(st) {
   renderTaxonomy();
 }
 
-function quickStartTarget() {
+async function quickStartTarget() {
   const targetPool = resolveQuestions({ modeType: 'exam', exam: activeTarget.exam }, false);
   if (!targetPool.length) {
     return alert(`${activeTarget.exam} में अभी कोई प्रश्न अपलोड नहीं है (0 Questions)। कृपया Exams में जाकर कोई दूसरा सेक्शन चुनें।`);
@@ -795,7 +892,7 @@ function quickStartTarget() {
   document.getElementById('flt-diff').value = 'ALL';
   document.getElementById('flt-year').value = 'ALL';
   document.getElementById('flt-shift').value = 'ALL';
-  startQuiz('practice');
+  await startQuiz('practice');
 }
 
 function resumeLastActivity() {
@@ -845,45 +942,71 @@ function updateManualScheme() {
   cfgNeg = (!isNaN(n) && n >= 0) ? n : 0;
 }
 
-function startQuiz(mode) {
-  const pool = resolveQuestions(currentFilter, true).sort(() => Math.random() - 0.5);
-  if (!pool.length) {
+async function startQuiz(mode) {
+  if (isStartingQuiz) return;
+  const metaPool = resolveQuestions(currentFilter, true).sort(() => Math.random() - 0.5);
+  if (!metaPool.length) {
     return alert('इस सेक्शन या फ़िल्टर के लिए कोई प्रश्न उपलब्ध नहीं है (0 Questions)।');
   }
 
-  if (document.getElementById('manual-scheme-box').classList.contains('show')) updateManualScheme();
-  closeModal();
-  quizMode = mode;
-  localStorage.setItem('sh5_last', JSON.stringify({ title: currentFilter.title, filter: currentFilter }));
+  isStartingQuiz = true;
+  const availBadge = document.getElementById('modal-avail');
+  const prevBadgeTxt = availBadge ? availBadge.textContent : '';
 
-  activeQs = cfgCount === 'all' ? pool : pool.slice(0, Math.min(cfgCount, pool.length));
-  curIdx = 0;
-  answers = new Array(activeQs.length).fill(null);
-  visited = new Array(activeQs.length).fill(false);
-  markedReview = new Array(activeQs.length).fill(false);
-  visited[0] = true;
+  try {
+    if (document.getElementById('manual-scheme-box').classList.contains('show')) updateManualScheme();
+    const chosenMeta = cfgCount === 'all' ? metaPool : metaPool.slice(0, Math.min(cfgCount, metaPool.length));
 
-  document.getElementById('quiz-title').textContent = currentFilter.title;
-  switchTab('quiz');
+    // Load ONLY the subject/subSubject shard files required by chosen questions
+    const neededShards = chosenMeta.map(m => m.shard).filter(Boolean);
+    if (neededShards.length) {
+      if (availBadge) availBadge.textContent = '⏳ Loading selected subject pack...';
+      await ensureShardsLoaded(neededShards);
+    }
 
-  const timerEl = document.getElementById('q-timer');
-  timerEl.classList.remove('danger');
-  if (mode === 'exam') {
-    totalTimeSec = activeQs.length * 45;
-    timerSec = totalTimeSec;
-    updateTimerText();
-    timerId = setInterval(() => {
-      timerSec--;
+    const resolvedFull = chosenMeta.map(m => FULL_Q_MAP.get(m.id) || m).filter(q => q && q.q && q.options);
+    if (!resolvedFull.length) {
+      throw new Error('Could not load question pack. Check your internet connection and retry.');
+    }
+
+    closeModal();
+    quizMode = mode;
+    localStorage.setItem('sh5_last', JSON.stringify({ title: currentFilter.title, filter: currentFilter }));
+
+    activeQs = resolvedFull;
+    curIdx = 0;
+    answers = new Array(activeQs.length).fill(null);
+    visited = new Array(activeQs.length).fill(false);
+    markedReview = new Array(activeQs.length).fill(false);
+    visited[0] = true;
+
+    document.getElementById('quiz-title').textContent = currentFilter.title;
+    switchTab('quiz');
+
+    const timerEl = document.getElementById('q-timer');
+    timerEl.classList.remove('danger');
+    if (mode === 'exam') {
+      totalTimeSec = activeQs.length * 45;
+      timerSec = totalTimeSec;
       updateTimerText();
-      if (timerSec <= 30) timerEl.classList.add('danger');
-      if (timerSec <= 0) finishQuiz();
-    }, 1000);
-  } else {
-    totalTimeSec = 0; timerSec = 0;
-    timerEl.textContent = 'Practice';
-    timerId = setInterval(() => { timerSec++; }, 1000);
+      timerId = setInterval(() => {
+        timerSec--;
+        updateTimerText();
+        if (timerSec <= 30) timerEl.classList.add('danger');
+        if (timerSec <= 0) finishQuiz();
+      }, 1000);
+    } else {
+      totalTimeSec = 0; timerSec = 0;
+      timerEl.textContent = 'Practice';
+      timerId = setInterval(() => { timerSec++; }, 1000);
+    }
+    renderQ();
+  } catch (err) {
+    if (availBadge) availBadge.textContent = prevBadgeTxt;
+    alert(err.message || 'Could not load questions.');
+  } finally {
+    isStartingQuiz = false;
   }
-  renderQ();
 }
 
 function updateTimerText() {
@@ -1018,6 +1141,12 @@ function buildRichSolutionBlocks(q, picked, showYourAns = true) {
   }
   ansHtml += `</div>`;
 
+  const hasContent = (val) => {
+    if (!val) return false;
+    if (typeof val === 'string') return val.trim().length > 0;
+    return Boolean((val.en && val.en.trim()) || (val.hi && val.hi.trim()));
+  };
+
   const whyOk = q.whyCorrect || q.explanation;
   let html = ansHtml + `
     <div class="sol-sec sol-why-ok">
@@ -1026,7 +1155,7 @@ function buildRichSolutionBlocks(q, picked, showYourAns = true) {
     </div>
   `;
 
-  if (q.whyWrong) {
+  if (hasContent(q.whyWrong)) {
     html += `
       <div class="sol-sec sol-why-bad">
         <span class="sol-sec-title">✕ Why Other Options Are Incorrect</span>
@@ -1035,7 +1164,7 @@ function buildRichSolutionBlocks(q, picked, showYourAns = true) {
     `;
   }
 
-  if (q.keyTakeaway) {
+  if (hasContent(q.keyTakeaway)) {
     html += `
       <div class="sol-sec sol-takeaway">
         <span class="sol-sec-title">📌 Key Takeaway</span>
@@ -1044,7 +1173,7 @@ function buildRichSolutionBlocks(q, picked, showYourAns = true) {
     `;
   }
 
-  if (q.didYouKnow) {
+  if (hasContent(q.didYouKnow)) {
     html += `
       <div class="sol-sec sol-dyk">
         <span class="sol-sec-title">💡 Did You Know?</span>
@@ -1091,8 +1220,8 @@ function shareScorecard() {
   else navigator.clipboard.writeText(lastShareText).then(() => alert('Scorecard copied to clipboard!'));
 }
 
-// --- SMART ADMIN DATA MERGER + AUTO-CLEAN LOGIC ---
-function processAndDownloadMerge() {
+// --- SMART ADMIN DATA MERGER (COMPATIBLE WITH SHARDED BANK) ---
+async function processAndDownloadMerge() {
   const raw = document.getElementById('merger-input').value.trim();
   const statusBox = document.getElementById('merger-status');
   statusBox.className = 'merge-status';
@@ -1103,16 +1232,18 @@ function processAndDownloadMerge() {
     return;
   }
 
-  // --- AUTO-CLEAN MODE ---
+  statusBox.className = 'merge-status ok';
+  statusBox.textContent = '⏳ Loading all subject packs for merge...';
+  await loadAllShardsForAdmin();
+  const allLoaded = META_ITEMS.map(m => FULL_Q_MAP.get(m.id)).filter(Boolean);
+
   if (raw.toUpperCase() === 'CLEAN') {
-    const beforeCount = QUESTIONS.length;
+    const beforeCount = allLoaded.length;
     const isDeep = (q) => Boolean(q && (q.whyCorrect || q.whyWrong || q.keyTakeaway));
 
-    let cleaned = QUESTIONS.filter(q => {
+    let cleaned = allLoaded.filter(q => {
       const idStr = String(q.id || '');
-      if (idStr.startsWith('bpsc_aedo_2026_') && !isDeep(q)) {
-        return false;
-      }
+      if (idStr.startsWith('bpsc_aedo_2026_') && !isDeep(q)) return false;
       return true;
     });
 
@@ -1120,24 +1251,18 @@ function processAndDownloadMerge() {
     const finalMerged = [];
     cleaned.forEach(q => {
       const key = (typeof q.q === 'string' ? q.q : (q.q?.en || q.q?.hi || '')).trim().toLowerCase();
-      if (!key) {
-        finalMerged.push(q);
-        return;
-      }
+      if (!key) { finalMerged.push(q); return; }
       if (!seenMap.has(key)) {
         seenMap.set(key, finalMerged.length);
         finalMerged.push(q);
       } else {
         const existingIdx = seenMap.get(key);
-        if (isDeep(q) && !isDeep(finalMerged[existingIdx])) {
-          finalMerged[existingIdx] = q;
-        }
+        if (isDeep(q) && !isDeep(finalMerged[existingIdx])) finalMerged[existingIdx] = q;
       }
     });
 
     const removedCount = beforeCount - finalMerged.length;
     const deepCount = finalMerged.filter(isDeep).length;
-
     const fileOutput = `window.MASTER_QUESTIONS = ${JSON.stringify(finalMerged, null, 2)};\n`;
     const blob = new Blob([fileOutput], { type: 'application/javascript' });
     const a = document.createElement('a');
@@ -1148,7 +1273,7 @@ function processAndDownloadMerge() {
     document.body.removeChild(a);
 
     statusBox.className = 'merge-status ok';
-    statusBox.innerHTML = `✅ <strong>Auto-Clean Done!</strong> Removed <strong>${removedCount}</strong> old shallow duplicates.<br>🛡️ Deep Explanation Questions Safe: <strong>${deepCount}</strong> | New Total: <strong>${finalMerged.length} Questions</strong>.<br>Upload the downloaded <code>questions.js</code> to GitHub <code>data/</code> folder.`;
+    statusBox.innerHTML = `✅ <strong>Auto-Clean Done!</strong> Removed <strong>${removedCount}</strong> old duplicates. Deep Safe: <strong>${deepCount}</strong> | Total: <strong>${finalMerged.length} Questions</strong>.`;
     return;
   }
 
@@ -1160,10 +1285,10 @@ function processAndDownloadMerge() {
       throw new Error('Input must be a valid non-empty array of question objects.');
     }
 
-    const existingIds = new Set(QUESTIONS.map(q => q.id));
+    const existingIds = new Set(allLoaded.map(q => q.id));
     let addedCount = 0;
     let updatedCount = 0;
-    const merged = [...QUESTIONS];
+    const merged = [...allLoaded];
 
     parsedNew.forEach((item, idx) => {
       if (!item || !item.q || !item.options) return;
@@ -1191,7 +1316,7 @@ function processAndDownloadMerge() {
     document.body.removeChild(a);
 
     statusBox.className = 'merge-status ok';
-    statusBox.innerHTML = `✅ <strong>Success!</strong> Updated: <strong>${updatedCount}</strong> | New Added: <strong>${addedCount}</strong><br>New Total: <strong>${merged.length} Questions</strong>. Upload the downloaded <code>questions.js</code> to GitHub <code>data/</code> folder.`;
+    statusBox.innerHTML = `✅ <strong>Success!</strong> Updated: <strong>${updatedCount}</strong> | New Added: <strong>${addedCount}</strong><br>New Total: <strong>${merged.length} Questions</strong>. Upload to GitHub <code>data/questions.js</code> and run Auto-Pipeline to auto-shard.`;
   } catch (err) {
     statusBox.className = 'merge-status err';
     statusBox.textContent = `❌ Format Error: ${err.message}. Make sure you copied the full code block without missing brackets.`;
@@ -1226,10 +1351,30 @@ function toggleBookmark() {
   renderHomeDashboard();
 }
 
-function renderSaved() {
-  const items = QUESTIONS.filter(q => savedIds.includes(q.id));
+async function renderSaved() {
   const box = document.getElementById('saved-list');
-  if (!items.length) { box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions yet.</p>'; return; }
+  const savedMeta = META_ITEMS.filter(q => savedIds.includes(q.id));
+  if (!savedMeta.length) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions yet.</p>';
+    return;
+  }
+
+  const neededShards = savedMeta.map(m => m.shard).filter(Boolean);
+  if (neededShards.some(s => !LOADED_SHARDS.has(s))) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">⏳ Loading saved questions...</p>';
+    try {
+      await ensureShardsLoaded(neededShards);
+    } catch (_) {
+      box.innerHTML = '<p style="color:var(--red); font-size:13px;">Could not load saved questions. Please retry.</p>';
+      return;
+    }
+  }
+
+  const items = savedMeta.map(m => FULL_Q_MAP.get(m.id)).filter(Boolean);
+  if (!items.length) {
+    box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions found.</p>';
+    return;
+  }
   box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualHtml(q.q)}</div><div style="font-size:12px; color:var(--green);">Answer: ${getOpts(q.options)[q.correct]}</div></div>`).join('');
 }
 
