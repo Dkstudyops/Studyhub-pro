@@ -6409,5 +6409,2369 @@ window.STUDYHUB_SHARDS["polity.js"] = [
       "en": "In the landmark case <i>Louis De Raedt v. Union of India</i> (1991), the Supreme Court clarified that while foreigners living in India are fully protected by Article 21 (life and liberty), they do not possess a fundamental right to reside and settle permanently in India—that right belongs strictly to citizens under Article 19(1)(e), and the government retains sovereign power to expel foreigners under the Foreigners Act, 1946.",
       "hi": "ऐतिहासिक मामले <i>लुईस डी रेट बनाम भारत संघ</i> (1991) में सर्वोच्च न्यायालय ने स्पष्ट किया था कि भारत में रहने वाले विदेशियों को अनुच्छेद 21 (जीवन व दैहिक स्वतंत्रता) का पूरा संरक्षण प्राप्त है, लेकिन उन्हें भारत में स्थायी रूप से निवास करने और बसने का मौलिक अधिकार नहीं है—यह अधिकार अनुच्छेद 19(1)(e) के तहत केवल भारतीय नागरिकों का है, और सरकार विदेशी अधिनियम, 1946 के अंतर्गत किसी विदेशी को निष्कासित करने की संप्रभु शक्ति रखती है।"
     }
+  },
+  {
+    "id": "gc_polity_p13_1_8",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Select the Fundamental Rights which are available to Indian citizens, but not to non-citizens: I. Freedom of speech and expression II. Equality before the law III. Rights of minorities IV. Protection of life and liberty",
+      "hi": "उन मौलिक अधिकारों का चयन करें, जो भारतीय नागरिकों को प्राप्त हैं, परंतु गैर-नागरिकों को नहीं- I. भाषण एवं अभिव्यक्ति की स्वतंत्रता II. कानून के समक्ष समता III. अल्पसंख्यकों के अधिकार IV. जीवन और स्वतंत्रता का संरक्षण"
+    },
+    "options": {
+      "en": [
+        "I and III",
+        "I and IV",
+        "II and IV",
+        "II and III",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "I और III",
+        "I और IV",
+        "II और IV",
+        "II और III",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under Part III of the Indian Constitution, Article 19(1)(a) (freedom of speech and expression) and Article 29 (protection of interests of minorities) are available only to Indian citizens, not to foreigners. In contrast, Article 14 (equality before the law) and Article 21 (protection of life and personal liberty) are available to both citizens and foreigners.",
+      "hi": "भारतीय संविधान के भाग-3 में वर्णित मौलिक अधिकार, अनुच्छेद 19(1)(क) (भाषण एवं अभिव्यक्ति की स्वतंत्रता) तथा अनुच्छेद 29 (अल्पसंख्यक वर्गों के हितों का संरक्षण) मात्र भारतीय नागरिकों को प्राप्त हैं, गैर-नागरिकों (विदेशी) को नहीं। जबकि अनुच्छेद 14 (कानून के समक्ष समानता) और अनुच्छेद 21 (जीवन और दैहिक स्वतंत्रता का संरक्षण) भारतीय नागरिकों तथा विदेशियों दोनों को प्राप्त हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p13_2_9",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Fundamental Rights has not been given to the citizens in the Indian Constitution?",
+      "hi": "निम्नलिखित में से कौन-सा मूल अधिकार भारतीय संविधान में नागरिकों को नहीं दिया गया है?"
+    },
+    "options": {
+      "en": [
+        "Right to Constitutional Remedies",
+        "Right to Property",
+        "Right to assemble peacefully",
+        "Right to move freely throughout the territory of India"
+      ],
+      "hi": [
+        "संवैधानिक प्रतिकार का अधिकार",
+        "संपत्ति का अधिकार",
+        "शांतिपूर्वक एकत्र होने का अधिकार",
+        "देशभर में आजादी के साथ आने-जाने का अधिकार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "By the 44th Constitutional Amendment Act, 1978 (effective from June 20, 1979), the Right to Property was removed from the list of Fundamental Rights and given the status of a legal right. At that time, Morarji Desai was the Prime Minister heading the Janata Party government.",
+      "hi": "संविधान के 44वें संशोधन अधिनियम, 1978 (20 जून, 1979 से प्रभावी) द्वारा संपत्ति के मूल अधिकार का लोप किया गया तथा इसे विधिक या कानूनी अधिकार का दर्जा दिया गया। उस समय मोरारजी देसाई जनता पार्टी के शासन में प्रधानमंत्री थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p13_3_10",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "During whose tenure was the Right to Property removed from the list of Fundamental Rights?",
+      "hi": "मौलिक अधिकारों की सूची में से संपत्ति का अधिकार (Right of Property) किसके शासनकाल में निकाल दिया गया था?"
+    },
+    "options": {
+      "en": [
+        "Indira Gandhi",
+        "Charan Singh",
+        "Rajiv Gandhi",
+        "Morarji Desai"
+      ],
+      "hi": [
+        "इंदिरा गांधी",
+        "चरण सिंह",
+        "राजीव गांधी",
+        "मोरारजी देसाई"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Through the 44th Constitutional Amendment Act, 1978, the Right to Property was converted from a Fundamental Right into a legal right under Article 300A of the Indian Constitution. Morarji Desai was the Prime Minister of India at the time of the 44th Constitutional Amendment after the Emergency.",
+      "hi": "44वें संविधान संशोधन अधिनियम, 1978 द्वारा संपत्ति के अधिकार को मौलिक अधिकार से कानूनी अधिकार में परिवर्तित कर अनुच्छेद 300क के तहत स्थापित किया गया। आपातकाल के बाद 44वें संविधान संशोधन (1978) के समय मोरारजी देसाई भारत के प्रधानमंत्री थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p13_4_11",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "According to the ruling of the Supreme Court, hoisting the National Flag atop private buildings is a Fundamental Right of every citizen under ..............",
+      "hi": "उच्चतम न्यायालय की व्यवस्था अनुसार, निजी भवनों के ऊपर राष्ट्रीय झंडे को फहराना.............. के तहत हर नागरिक का मौलिक अधिकार है।"
+    },
+    "options": {
+      "en": [
+        "Article 14 of the Constitution",
+        "Article 19(1)(a) of the Constitution",
+        "Article 21 of the Constitution",
+        "Article 25 of the Constitution",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "संविधान का अनुच्छेद 14",
+        "संविधान का अनुच्छेद 19 (1) (a)",
+        "संविधान का अनुच्छेद 21",
+        "संविधान का अनुच्छेद 25",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the ruling of the Supreme Court, hoisting the National Flag atop private buildings is a Fundamental Right of every citizen under Article 19(1)(a) of the Constitution.",
+      "hi": "उच्चतम न्यायालय की व्यवस्था के अनुसार, निजी भवनों के ऊपर राष्ट्रीय झंडे को फहराना संविधान के अनुच्छेद 19(1)(a) के तहत हर नागरिक का मौलिक अधिकार है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p13_5_12",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following human rights is also a Fundamental Right under the Indian Constitution?",
+      "hi": "निम्न में से कौन-सा एक मानव अधिकार भारतीय संविधान के अंतर्गत मौलिक अधिकार भी है?"
+    },
+    "options": {
+      "en": [
+        "Right to Information",
+        "Right to Work",
+        "Right to Education",
+        "Right to Housing",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "सूचना का अधिकार",
+        "काम का अधिकार",
+        "शिक्षा का अधिकार",
+        "मकान का अधिकार",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Both options (a) Right to Information and (c) Right to Education are correct. The Right to Education is a human right as well as a Fundamental Right introduced by the 86th Constitutional Amendment Act, 2002. Similarly, as per Supreme Court rulings, the Right to Information is both a human right and a Fundamental Right implicit under Article 19(1)(a) (freedom of speech and expression).",
+      "hi": "इस प्रश्न में विकल्प (a) सूचना का अधिकार और (c) शिक्षा का अधिकार दोनों सही हैं। शिक्षा का अधिकार मानवाधिकार के साथ-साथ 86वें संविधान संशोधन अधिनियम, 2002 द्वारा प्रदत्त मूल अधिकार भी है। इसी प्रकार, सर्वोच्च न्यायालय के निर्णयों के अनुसार सूचना का अधिकार अनुच्छेद 19(1)(क) की वाक् एवं अभिव्यक्ति की स्वतंत्रता में निहित मूल अधिकार तथा मानवाधिकार दोनों है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p14_1_14",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "When was the Right to Education added by amending the Indian Constitution?",
+      "hi": "भारतीय संविधान में संशोधन करके शिक्षा का अधिकार कब जोड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "1 April, 2010",
+        "1 August, 2010",
+        "1 October, 2010",
+        "1 December, 2010"
+      ],
+      "hi": [
+        "1 अप्रैल, 2010",
+        "1 अगस्त, 2010",
+        "1 अक्टूबर, 2010",
+        "1 दिसंबर, 2010"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Through the 86th Constitutional Amendment Act, 2002, a new Article 21A was added to Part-III of the Constitution to provide free and compulsory education to all children aged 6-14 years. In this sequence, Parliament passed the Right to Education Act, 2009, which came into effect along with the corresponding constitutional amendment from 1 April, 2010.",
+      "hi": "86वें संविधान संशोधन अधिनियम, 2002 के द्वारा संविधान के भाग-III में नया अनुच्छेद 21-क जोड़ा गया, जिसके तहत राज्य 6-14 वर्ष की आयु के सभी बालकों हेतु निःशुल्क और अनिवार्य शिक्षा की व्यवस्था करेगा। इसी अनुक्रम में संसद द्वारा पारित शिक्षा का अधिकार अधिनियम, 2009 तत्संबंधी संविधान संशोधन के साथ 1 अप्रैल, 2010 से प्रभावी हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p14_2_15",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was added to the original list of Fundamental Rights?",
+      "hi": "मौलिक अधिकारों की मूल सूची में निम्नलिखित में से किसे जोड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "Right to property",
+        "Right to constitutional remedies",
+        "Right to religious freedom",
+        "Right to free and compulsory primary education"
+      ],
+      "hi": [
+        "संपत्ति का अधिकार",
+        "संवैधानिक उपचारों का अधिकार",
+        "धार्मिक स्वतंत्रता का अधिकार",
+        "निःशुल्क एवं अनिवार्य प्राथमिक शिक्षा का अधिकार"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Article 21A of the Constitution, the State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine. Thus, option (d) is the closest correct answer, though strictly it should be 'education' instead of 'primary education'.",
+      "hi": "संविधान के अनुच्छेद 21क के अनुसार, राज्य छह वर्ष से चौदह वर्ष तक की आयु वाले सभी बालकों के लिए निःशुल्क और अनिवार्य शिक्षा देने का ऐसी रीति में उपबंध करेगा, जो राज्य विधि द्वारा अवधारित करे। अतः निकटतम उत्तर के रूप में विकल्प (d) सही है, यद्यपि इसमें 'प्राथमिक शिक्षा' के स्थान पर केवल 'शिक्षा' होना चाहिए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p14_3_16",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Articles of the Constitution of India is related to the freedom of press?",
+      "hi": "भारत के संविधान का निम्नलिखित में से कौन-सा अनुच्छेद प्रेस की स्वतंत्रता से संबंधित है ?"
+    },
+    "options": {
+      "en": [
+        "Article 19",
+        "Article 20",
+        "Article 21",
+        "Article 22"
+      ],
+      "hi": [
+        "अनुच्छेद 19",
+        "अनुच्छेद 20",
+        "अनुच्छेद 21",
+        "अनुच्छेद 22"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Rights to Freedom are mentioned in Articles 19 to 22 of the Indian Constitution. Article 19(1)(a) deals with freedom of speech and expression, which inherently includes the freedom of the press.",
+      "hi": "भारतीय संविधान के अनुच्छेद 19 से 22 तक में स्वतंत्रता के अधिकारों का उल्लेख किया गया है। अनुच्छेद 19 (1) (क) वाक् और अभिव्यक्ति की स्वतंत्रता से संबंधित है, जिसमें प्रेस की स्वतंत्रता भी निहित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p14_4_17",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following constitutional remedies is also known as 'postmortem'?",
+      "hi": "निम्नलिखित संवैधानिक उपचारों में से किसे 'पोस्टमॉर्टम' भी कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Prohibition",
+        "Mandamus",
+        "Certiorari",
+        "Quo-warranto",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रतिषेध",
+        "परमादेश",
+        "उत्प्रेषण",
+        "अधिकार-पृच्छा",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Dr. Bhimrao Ambedkar called the Right to Constitutional Remedies (Article 32) the heart and soul of the Constitution. Among the writs under constitutional remedies, the writ of Certiorari has also been referred to as a 'postmortem'.",
+      "hi": "डॉ. भीमराव अंबेडकर ने संवैधानिक उपचारों का अधिकार (अनु. 32) को संविधान की आत्मा और हृदय कहा है। संवैधानिक उपचारों के अधिकार में उत्प्रेषण रिट को 'पोस्टमॉर्टम' भी कहा गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p14_5_18",
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who among the following is empowered by the Constitution to enforce Fundamental Rights?",
+      "hi": "निम्नलिखित में से किसको संविधान द्वारा मौलिक अधिकारों को लागू करने की शक्ति दी गई है ?"
+    },
+    "options": {
+      "en": [
+        "All courts in India",
+        "Parliament",
+        "The President",
+        "The Supreme Court and High Courts"
+      ],
+      "hi": [
+        "भारत के सभी न्यायालयों को",
+        "संसद को",
+        "राष्ट्रपति को",
+        "सर्वोच्च न्यायालय एवं उच्च न्यायालयों को"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The power to enforce Fundamental Rights is vested in the Supreme Court (Article 32) and the High Courts (Article 226). In exercising this power, the courts issue 5 types of writs: Mandamus, Habeas Corpus, Quo-warranto, Certiorari, and Prohibition.",
+      "hi": "मूल अधिकारों को प्रवर्तित करने की शक्ति उच्चतम न्यायालय (अनुच्छेद 32) तथा उच्च न्यायालयों (अनुच्छेद 226) को प्राप्त है। न्यायालय अपनी इस शक्ति के प्रयोग में 5 प्रकार की रिट जारी करते हैं - परमादेश, बंदी प्रत्यक्षीकरण, अधिकार पृच्छा, उत्प्रेषण तथा प्रतिषेध।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p14_6_1",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The concept of a Welfare State is included in the Constitution of India in the-",
+      "hi": "कल्याणकारी राज्य की संकल्पना का समावेश भारत के संविधान में है-"
+    },
+    "options": {
+      "en": [
+        "Directive Principles of State Policy",
+        "Fourth Schedule",
+        "Fundamental Rights",
+        "Preamble"
+      ],
+      "hi": [
+        "राज्य के नीति निदेशक तत्वों में",
+        "चौथी अनुसूची में",
+        "मौलिक अधिकारों में",
+        "प्रस्तावना में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The concept of a Welfare State is included in the Directive Principles of State Policy (Part IV, Articles 36 to 51) of the Indian Constitution. Although the ideal of a welfare state is also reflected in the Preamble, when there is no option to select both, the Directive Principles of State Policy is the correct answer.",
+      "hi": "कल्याणकारी राज्य की संकल्पना का समावेश भारतीय संविधान में भाग 4 के तहत अनुच्छेद 36 से 51 के अंतर्गत राज्य के नीति के निदेशक तत्वों में किया गया है। यद्यपि प्रस्तावना में भी कल्याणकारी राज्य का आदर्श पाया जाता है, किंतु दोनों के चयन का विकल्प न होने पर इसका उत्तर नीति निदेशक तत्व ही होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p15_1_2",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The ideal of a welfare state is enshrined in -",
+      "hi": "एक कल्याणकारी राज्य का आदर्श वर्णित है -"
+    },
+    "options": {
+      "en": [
+        "Directive Principles of State Policy",
+        "Chapter on Fundamental Rights",
+        "Seventh Schedule of the Constitution",
+        "Preamble of the Constitution"
+      ],
+      "hi": [
+        "राज्य के नीति निदेशक तत्वों में",
+        "मौलिक अधिकारों के अध्याय में",
+        "संविधान की सातवीं अनुसूची में",
+        "संविधान की प्रस्तावना में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The ideal of a welfare state is enshrined in Part IV (Articles 36 to 51) of the Indian Constitution under the Directive Principles of State Policy (DPSP). They aim to establish social and economic democracy in India.",
+      "hi": "एक कल्याणकारी राज्य का आदर्श भारतीय संविधान के भाग-IV (अनुच्छेद 36 से 51) के अंतर्गत राज्य के नीति निदेशक तत्वों में वर्णित है। इनका उद्देश्य भारत में सामाजिक और आर्थिक लोकतंत्र की स्थापना करना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p15_2_3",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Directive Principles are not in accordance with Gandhian principles? 1. Organisation of village panchayats 2. Uniform Civil Code 3. Promotion of cottage industries in rural areas 4. Right to work",
+      "hi": "निम्नलिखित में से कौन-से नीति निर्देशक तत्व गांधीवादी सिद्धांतों के अनुरूप नहीं हैं? 1. ग्राम पंचायतों का गठन 2. समान नागरिक संहिता 3. ग्रामीण क्षेत्रों में कुटीर उद्योगों की प्रोन्नति 4. काम का अधिकार"
+    },
+    "options": {
+      "en": [
+        "1 and 2",
+        "Only 2",
+        "2 and 4",
+        "1 and 3"
+      ],
+      "hi": [
+        "1 तथा 2",
+        "केवल 2",
+        "2 और 4",
+        "1 और 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Statements 1 (Organisation of village panchayats) and 3 (Promotion of cottage industries in rural areas) align with Gandhian principles. In contrast, Statement 2 (Uniform Civil Code) and Statement 4 (Right to work) belong to other categories (Liberal-Intellectual and Socialistic principles), not Gandhian.",
+      "hi": "कथन 1 (ग्राम पंचायतों का गठन) और 3 (ग्रामीण क्षेत्रों में कुटीर उद्योगों की प्रोन्नति) गांधीवादी सिद्धांतों के अनुरूप हैं, जबकि कथन 2 (समान नागरिक संहिता) और 4 (काम का अधिकार) अन्य वर्गों (उदार-बौद्धिक एवं समाजवादी) के नीति निर्देशक तत्व हैं, गांधीवादी नहीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p15_3_4",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is/are listed among the Directive Principles in Part IV of the Constitution of India? I. Equal pay for equal work II. Uniform Civil Code III. Small family norm IV. Education through mother tongue at primary level",
+      "hi": "भारतीय संविधान के भाग IV में दिए गए निदेशक सिद्धांतों में निम्न में से कौन-सा/से सूचीबद्ध है/हैं? I. समान कार्य के लिए समान वेतन II. समान नागरिक संहिता III. छोटे परिवार का मानदंड IV. प्राथमिक स्तर पर मातृभाषा में शिक्षा"
+    },
+    "options": {
+      "en": [
+        "I, II and III",
+        "I and II",
+        "II and III",
+        "I, II and IV",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "I, II और III",
+        "I और II",
+        "II और III",
+        "I, II और IV",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Part IV of the Indian Constitution, equal pay for equal work for both men and women is listed in Article 39(d), and a Uniform Civil Code for citizens is listed in Article 44. Article 350A gives a special directive for instruction in the mother tongue at the primary stage, which is outside Part IV though its effect is similar and non-binding on the State.",
+      "hi": "भारतीय संविधान के भाग IV में अनुच्छेद 39(घ) में पुरुषों और स्त्रियों दोनों को समान कार्य के लिए समान वेतन तथा अनुच्छेद 44 में नागरिकों के लिए एक समान नागरिक संहिता सूचीबद्ध हैं। अनुच्छेद 350क प्राथमिक स्तर पर मातृभाषा में शिक्षा देने का विशेष निर्देश देता है, जो भाग IV में उल्लिखित नहीं है, यद्यपि इसका प्रभाव भी राज्य पर बाध्यकारी नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p15_4_5",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "How are the Directive Principles of State Policy different from Fundamental Rights?",
+      "hi": "राज्य के नीति निदेशक सिद्धांत किस प्रकार मौलिक अधिकारों से भिन्न हैं?"
+    },
+    "options": {
+      "en": [
+        "The former is for the Central Government and the latter is for the States",
+        "The former is not a part of the Constitution, whereas the latter is",
+        "The Directive Principles are not enforceable, whereas the Fundamental Rights are enforceable",
+        "None of the above"
+      ],
+      "hi": [
+        "पूर्वोक्त केंद्रीय सरकार के लिए हैं और उपर्युक्त राज्यों के लिए",
+        "पूर्वोक्त संविधान का अंश नहीं हैं, जबकि उपर्युक्त हैं",
+        "नीति-निदेशक सिद्धांत प्रवर्तनीय नहीं हैं, जबकि मौलिक अधिकार प्रवर्तनीय हैं",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Directive Principles of State Policy (Part IV) are not enforceable by courts, whereas Fundamental Rights (Part III) are enforceable by courts. DPSPs are directives for establishing a welfare state, while Fundamental Rights guarantee protection to individuals against the State.",
+      "hi": "राज्य के नीति निदेशक सिद्धांत (भाग-4) न्यायालय द्वारा प्रवर्तनीय नहीं हैं, जबकि मौलिक अधिकार (भाग-3) न्यायालय द्वारा प्रवर्तनीय हैं। निदेशक सिद्धांत कल्याणकारी राज्य की स्थापना के लिए दिए गए निर्देश हैं, जबकि मौलिक अधिकार व्यक्तियों को राज्य के प्रति दी गई सुरक्षा की गारंटी हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p15_7_8",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Articles directs the State Governments to organize Village Panchayats?",
+      "hi": "निम्न में से कौन-सा अनुच्छेद पंचायत के गठन के लिए राज्य सरकारों को निर्देश देता है?"
+    },
+    "options": {
+      "en": [
+        "Article 33",
+        "Article 40",
+        "Article 48",
+        "Article 50",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अनुच्छेद 33",
+        "अनुच्छेद 40",
+        "अनुच्छेद 48",
+        "अनुच्छेद 50",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Article 40 under Part IV of the Indian Constitution directs the State to organize village panchayats and endow them with necessary powers and authority to function as units of self-government.",
+      "hi": "भारतीय संविधान के भाग IV के अंतर्गत अनुच्छेद 40 राज्य को ग्राम पंचायतों का संगठन करने तथा उन्हें स्वायत्त शासन की इकाइयों के रूप में कार्य करने योग्य बनाने हेतु आवश्यक शक्तियां और प्राधिकार प्रदान करने का निर्देश देता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p15_6_7",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following Articles of the Indian Constitution directs the State Governments to organize Village Panchayats?",
+      "hi": "भारतीय संविधान के निम्नलिखित अनुच्छेदों में से कौन-सा अनुच्छेद राज्य की सरकारों को ग्राम पंचायतों को संगठित करने का निर्देश देता है?"
+    },
+    "options": {
+      "en": [
+        "Article 32",
+        "Article 40",
+        "Article 48",
+        "Article 51"
+      ],
+      "hi": [
+        "अनुच्छेद 32",
+        "अनुच्छेद 40",
+        "अनुच्छेद 48",
+        "अनुच्छेद 51"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Part IV (Directive Principles of State Policy) of the Indian Constitution, Article 40 directs the State Governments to organize village panchayats and endow them with necessary powers and authority to function as units of self-government.",
+      "hi": "भारतीय संविधान के भाग IV (राज्य के नीति निदेशक तत्व) के अंतर्गत अनुच्छेद 40 राज्य सरकारों को ग्राम पंचायतों को संगठित करने तथा उन्हें स्वायत्त शासन की इकाइयों के रूप में कार्य करने हेतु आवश्यक शक्तियां व प्राधिकार प्रदान करने का निर्देश देता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p17_1_1",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who is the Executive Head of India?",
+      "hi": "भारत का कार्यपालिका अध्यक्ष (Executive Head) कौन है?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Prime Minister",
+        "Leader of the Opposition",
+        "Chief Secretary of the Government of India"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "विरोधी दल के नेता",
+        "भारत सरकार के मुख्य सचिव"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Article 53(1), the executive power of the Union shall be vested in the President and shall be exercised by him either directly or through officers subordinate to him in accordance with the Constitution. Thus, the President is the Executive Head of the Indian Union.",
+      "hi": "अनुच्छेद 53 (1) के अनुसार, संघ की कार्यपालिका शक्ति राष्ट्रपति में निहित होगी, जिसका प्रयोग वह इस संविधान के अनुसार, स्वयं या अपने अधीनस्थ अधिकारियों के द्वारा करेगा। इस प्रकार भारतीय संघ का कार्यपालिका अध्यक्ष (Executive Head) राष्ट्रपति होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p17_2_2",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The executive power of the Union Government is vested by the Constitution in-",
+      "hi": "संविधान द्वारा केंद्रीय सरकार की कार्यपालिका शक्ति निहित की गई है-"
+    },
+    "options": {
+      "en": [
+        "the Constitution",
+        "the President",
+        "the Governor",
+        "the Prime Minister",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संविधान में",
+        "राष्ट्रपति में",
+        "राज्यपाल में",
+        "प्रधानमंत्री में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 53(1) of the Indian Constitution, the executive power of the Union (Central Government) is vested in the President. The President exercises this power either directly or through subordinate officers in accordance with the Constitution.",
+      "hi": "भारतीय संविधान के अनुच्छेद 53(1) के अनुसार, संघ (केंद्रीय सरकार) की कार्यपालिका शक्ति राष्ट्रपति में निहित होती है। राष्ट्रपति इस शक्ति का प्रयोग संविधान के अनुसार स्वयं या अपने अधीनस्थ अधिकारियों के द्वारा करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p17_3_3",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "In whom are the executive powers of the Central Government vested in the Indian Constitution?",
+      "hi": "भारतीय संविधान में केंद्रीय सरकार की अधिशासी शक्तियों को किसमें निहित किया गया है?"
+    },
+    "options": {
+      "en": [
+        "President of India",
+        "Prime Minister of India",
+        "Union Cabinet",
+        "All three"
+      ],
+      "hi": [
+        "भारत के राष्ट्रपति",
+        "भारत के प्रधानमंत्री",
+        "केंद्रीय मंत्रिमंडल",
+        "सभी तीनों में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Article 53(1), the Indian Constitution vests all executive powers of the Central Government in the President of India. He exercises these powers directly or through subordinate officers in accordance with the Constitution.",
+      "hi": "अनुच्छेद 53(1) के अनुसार, भारतीय संविधान में केंद्रीय सरकार की सभी कार्यपालिका (अधिशासी) शक्तियाँ भारत के राष्ट्रपति में निहित की गई हैं। वह इनका प्रयोग संविधान के अनुसार स्वयं या अपने अधीनस्थ अधिकारियों के द्वारा करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p17_4_4",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The President -",
+      "hi": "राष्ट्रपति -"
+    },
+    "options": {
+      "en": [
+        "is not a part of Parliament.",
+        "is a part of Parliament.",
+        "is a part of Parliament and sits in Parliament.",
+        "can vote in Parliament.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संसद का हिस्सा नहीं होता है।",
+        "संसद का हिस्सा होता है।",
+        "संसद का हिस्सा होता है और संसद में बैठता है।",
+        "संसद में वोट दे सकता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The President of India, along with the Lok Sabha and Rajya Sabha, constitutes Parliament and is an integral part of it. In a parliamentary system of government, the executive is responsible to the legislature for its policies and actions; this system is also known as 'Cabinet Government', 'Responsible Government', or the 'Westminster model of government'.",
+      "hi": "भारत का राष्ट्रपति, लोक सभा और राज्य सभा के साथ मिलकर संसद का निर्माण करता है और इस प्रकार वह संसद का अभिन्न अंग है। सरकार की संसदीय व्यवस्था में कार्यपालिका अपनी नीतियों एवं कार्यों के लिए विधायिका के प्रति उत्तरदायी होती है, जिसे 'कैबिनेट सरकार', 'उत्तरदायी सरकार' या 'सरकार का वेस्टमिंस्टर मॉडल' भी कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p17_5_5",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who is the Supreme Commander of the Defence Forces of India?",
+      "hi": "भारतवर्ष के रक्षा बलों के सुप्रीम कमांडर होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Chief of the Indian Army",
+        "President of India",
+        "Prime Minister of India",
+        "Defence Minister of India",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भारतीय सेना के सेनाध्यक्ष",
+        "भारत के राष्ट्रपति",
+        "भारत के प्रधानमंत्री",
+        "भारत के रक्षा मंत्री",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The supreme command of the Indian Armed Forces is vested in the President of India. The responsibility for national defence rests with the Cabinet, and it is discharged through the Ministry of Defence.",
+      "hi": "भारतीय सशस्त्र सेनाओं की सर्वोच्च कमान भारत के राष्ट्रपति के पास होती है। राष्ट्र की रक्षा का दायित्व मंत्रिमंडल के पास होता है, इसका निर्वहन रक्षा मंत्रालय से किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p17_6_6",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The President of India exercises his powers-",
+      "hi": "भारत के राष्ट्रपति अपनी शक्तियों का प्रयोग करते हैं-"
+    },
+    "options": {
+      "en": [
+        "directly or through officers subordinate to him",
+        "through Ministers",
+        "through the Prime Minister",
+        "through the Cabinet",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सीधे अथवा अपने अधीनस्थ अधिकारियों द्वारा",
+        "मंत्रियों के द्वारा",
+        "प्रधानमंत्री के द्वारा",
+        "मंत्रिमंडल के द्वारा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Indian Constitution, there shall be a President of India (Article 52). Under Article 53(1), the executive power of the Union is vested in the President and exercised by him either directly or through officers subordinate to him in accordance with the Constitution.",
+      "hi": "भारतीय संविधान के अनुसार, भारत का एक राष्ट्रपति (अनुच्छेद 52) होगा। संघ की कार्यपालिका शक्ति राष्ट्रपति में निहित होगी और वह इसका प्रयोग इस संविधान के अनुसार, स्वयं या अपने अधीनस्थ अधिकारियों के द्वारा करेगा [अनुच्छेद 53(1)]।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p17_7_7",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "How many times is the President of India eligible for re-election?",
+      "hi": "भारत का राष्ट्रपति कितनी बार पुनः चुनाव के लिए पात्र होता है?"
+    },
+    "options": {
+      "en": [
+        "Once",
+        "Twice",
+        "Thrice",
+        "Any number of times",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एक बार",
+        "दो बार",
+        "तीन बार",
+        "कितनी भी बार",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Article 57 of the Indian Constitution deals with eligibility for re-election of the President. It states that a person who holds, or has held, office as President shall, subject to other provisions of the Constitution, be eligible for re-election; thus, the President of India is eligible for re-election any number of times.",
+      "hi": "भारतीय संविधान का अनुच्छेद 57 राष्ट्रपति के पुनर्निर्वाचन के लिए पात्रता के बारे में है। इसके अनुसार, कोई व्यक्ति जो राष्ट्रपति के रूप में पद धारण करता है या कर चुका है, इस संविधान के अन्य उपबंधों के अधीन रहते हुए उस पद के लिए पुनर्निर्वाचन का पात्र होगा। इस प्रकार भारत का राष्ट्रपति कितनी भी बार पुनः चुनाव के लिए पात्र होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p18_1_8",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Preliminary",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who among the following are included in the 'Electoral College' for the election of the President of India?",
+      "hi": "भारत के राष्ट्रपति के ‘चुनाव मंडल’ में कौन-कौन सम्मिलित होते हैं?"
+    },
+    "options": {
+      "en": [
+        "All elected members of the Rajya Sabha",
+        "All elected members of the Lok Sabha",
+        "All members of the State Legislative Assemblies",
+        "All elected members of both Houses of Parliament and all elected members of the State Legislative Assemblies",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राज्य सभा के सभी निर्वाचित सदस्य",
+        "लोक सभा के सभी निर्वाचित सदस्य",
+        "राज्य विधानसभाओं के सभी सदस्य",
+        "संसद के दोनों सदनों के सभी निर्वाचित सदस्य एवं राज्य विधानसभाओं के सभी निर्वाचित सदस्य",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Article 54 of the Indian Constitution, the Electoral College for the President consists of the elected members of both Houses of Parliament and the elected members of the Legislative Assemblies of the States (including Delhi and Puducherry). Members of State Legislative Councils are not included.",
+      "hi": "भारतीय संविधान के अनुच्छेद 54 के अनुसार, राष्ट्रपति के निर्वाचक मंडल में संसद के दोनों सदनों के निर्वाचित सदस्य तथा राज्यों (दिल्ली और पुडुचेरी सहित) की विधानसभाओं के निर्वाचित सदस्य शामिल होते हैं। राज्य विधान परिषदों के सदस्य इसमें शामिल नहीं होते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p18_3_10",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Preliminary",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The President of India is elected by -",
+      "hi": "भारत में राष्ट्रपति का चुनाव किया जाता है-"
+    },
+    "options": {
+      "en": [
+        "Direct election",
+        "Single transferable vote system",
+        "Proportional representation system",
+        "Open ballot system",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "प्रत्यक्ष निर्वाचन द्वारा",
+        "एकल हस्तांतरणीय मत प्रणाली द्वारा",
+        "आनुपातिक मत प्रणाली द्वारा",
+        "खुला बैलट प्रणाली द्वारा",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Under Article 55(3) of the Constitution, the President is elected in accordance with the system of proportional representation by means of the single transferable vote. Since both options (b) and (c) are correct, this question is starred.",
+      "hi": "संविधान के अनुच्छेद 55(3) के अनुसार, राष्ट्रपति का निर्वाचन आनुपातिक प्रतिनिधित्व पद्धति के अनुसार एकल संक्रमणीय (हस्तांतरणीय) मत प्रणाली द्वारा होता है। अतः विकल्प (b) तथा (c) दोनों सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p18_4_11",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Preliminary",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "If there is any dispute regarding the election of the President of India, it can be referred to -",
+      "hi": "अगर भारत के राष्ट्रपति के चुनाव में कोई विवाद है, तो उस विवाद को सौंपा जा सकता है -"
+    },
+    "options": {
+      "en": [
+        "Advocate General of India",
+        "Parliament",
+        "Supreme Court of India",
+        "None of these"
+      ],
+      "hi": [
+        "भारत के महाधिवक्ता को",
+        "संसद को",
+        "भारत के सर्वोच्च न्यायालय को",
+        "इसमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 71(1) of the Constitution, any dispute arising out of or in connection with the election of the President of India is referred to and decided by the Supreme Court of India, whose decision is final.",
+      "hi": "अनुच्छेद 71(1) के अनुसार, भारत के राष्ट्रपति के चुनाव से संबंधित किसी भी विवाद की जांच और निर्णय सर्वोच्च न्यायालय द्वारा किया जाएगा और सर्वोच्च न्यायालय द्वारा दिया गया निर्णय अंतिम होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p18_5_12",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Preliminary",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following functions as part of the Electoral College for the President, but does not participate in the impeachment process?",
+      "hi": "निम्न में से कौन राष्ट्रपति के निर्वाचक मंडल के रूप में कार्य करता है, लेकिन महाभियोग प्रक्रिया में भाग नहीं लेता है?"
+    },
+    "options": {
+      "en": [
+        "State Legislative Councils",
+        "State Legislative Assemblies",
+        "Rajya Sabha",
+        "Lok Sabha"
+      ],
+      "hi": [
+        "राज्य विधान परिषदें",
+        "राज्य विधानसभाएं",
+        "राज्य सभा",
+        "लोक सभा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 54, elected members of State Legislative Assemblies participate in the election of the President. However, impeachment under Article 61 is a quasi-judicial process conducted only by Parliament, in which State Assemblies do not participate.",
+      "hi": "अनुच्छेद 54 के अनुसार राज्य विधानसभाओं के निर्वाचित सदस्य राष्ट्रपति के चुनाव में भाग लेते हैं। हालांकि, अनुच्छेद 61 के तहत महाभियोग प्रक्रिया केवल संसद द्वारा चलाई जाती है और राज्य विधानसभाएं इसमें भाग नहीं लेती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p18_6_13",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "Preliminary",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "Preliminary",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the President of India:\n1. Article 53 of the Constitution of India states that the executive power of the Union shall be vested in the President.\n2. The President shall hold office for a term of five years after entering upon office.\n3. Article 60 of the Constitution of India mentions the procedure for impeachment of the President.\nWhich of the above statements is/are correct?",
+      "hi": "भारत के राष्ट्रपति के संदर्भ में निम्नलिखित कथनों पर विचार करें।\n1. भारत के संविधान के अनुच्छेद 53 में उल्लेख है कि संघ की कार्यकारी शक्ति राष्ट्रपति में निहित होगी।\n2. राष्ट्रपति अपने पद पर आसीन होने के बाद पांच वर्ष के लिए पद ग्रहण करेंगे।\n3. भारत के संविधान के अनुच्छेद 60 में राष्ट्रपति पर महाभियोग की प्रक्रिया के बारे में उल्लेख है।\nदिए गए उपर्युक्त कथनों में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "Only 1 and 2",
+        "1, 2 and 3",
+        "Only 2 and 3"
+      ],
+      "hi": [
+        "केवल 1",
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 2 और 3"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Statements 1 and 2 are correct. Statement 3 is incorrect because the procedure for impeachment of the President is prescribed under Article 61 of the Constitution, whereas Article 60 deals with the Oath or Affirmation by the President.",
+      "hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है क्योंकि राष्ट्रपति पर महाभियोग की प्रक्रिया का उल्लेख संविधान के अनुच्छेद 61 में है, जबकि अनुच्छेद 60 राष्ट्रपति द्वारा ली जाने वाली शपथ से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p19_1_14",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "If the office of both the President and the Vice-President is vacant, who acts as the President of India?",
+      "hi": "यदि राष्ट्रपति एवं उपराष्ट्रपति का पद खाली हो‚ तो भारत के राष्ट्रपति के पद पर कौन होता है?"
+    },
+    "options": {
+      "en": [
+        "Prime Minister",
+        "Chief Justice of India",
+        "Speaker of Lok Sabha",
+        "None of these"
+      ],
+      "hi": [
+        "प्रधानमंत्री",
+        "भारत का मुख्य न्यायाधीश",
+        "लोक सभा अध्यक्ष",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 65 and the President (Discharge of Functions) Act, 1969, if both the offices of the President and Vice-President are vacant, the Chief Justice of India (or in their absence, the senior-most Judge of the Supreme Court) discharges the functions of the President.",
+      "hi": "अनुच्छेद 65 एवं राष्ट्रपति (कृत्यों का निर्वहन) अधिनियम, 1969 के अनुसार, यदि राष्ट्रपति एवं उपराष्ट्रपति दोनों का पद रिक्त हो, तो भारत के मुख्य न्यायाधीश (या उनकी अनुपस्थिति में उच्चतम न्यायालय के वरिष्ठतम न्यायाधीश) राष्ट्रपति के कृत्यों का संपादन करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p19_2_15",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "If the post of President of India is vacant and the Vice-President and the Chief Justice of India are not available, who will be appointed as the President of India?",
+      "hi": "यदि भारत के राष्ट्रपति का पद खाली है और उपराष्ट्रपति तथा भारत के मुख्य न्यायाधीश उपलब्ध नहीं हैं‚ तो भारत का राष्ट्रपति किसे नियुक्त किया जाएगा?"
+    },
+    "options": {
+      "en": [
+        "Attorney General of India",
+        "Speaker of Lok Sabha",
+        "Senior Judge of the Supreme Court",
+        "None of these"
+      ],
+      "hi": [
+        "भारत के महान्यायवादी",
+        "लोक सभा के अध्यक्ष",
+        "सुप्रीम कोर्ट के वरिष्ठ न्यायाधीश",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the President (Discharge of Functions) Act, 1969, if the Chief Justice of India is also unavailable, the senior-most judge of the Supreme Court available at the time performs the functions of the President.",
+      "hi": "राष्ट्रपति (कृत्यों का निर्वहन) अधिनियम, 1969 के तहत यदि भारत का मुख्य न्यायाधीश भी उपलब्ध नहीं है, तो उस समय उपलब्ध सर्वोच्च न्यायालय का वरिष्ठतम न्यायाधीश राष्ट्रपति के कर्तव्यों का निर्वहन करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p19_3_16",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The President of India can be removed from office by:",
+      "hi": "भारत के राष्ट्रपति को उसके पद से हटाया जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "The Prime Minister of India",
+        "The Lok Sabha",
+        "The Chief Justice of India",
+        "The Parliament"
+      ],
+      "hi": [
+        "भारत के प्रधानमंत्री द्वारा",
+        "लोक सभा के द्वारा",
+        "भारत के मुख्य न्यायाधीश द्वारा",
+        "संसद द्वारा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Article 56(1)(b), the President can be removed from office for violation of the Constitution by impeachment conducted by Parliament under the procedure laid down in Article 61.",
+      "hi": "अनुच्छेद 56(1)(ख) के अनुसार, संविधान के अतिक्रमण पर राष्ट्रपति को अनुच्छेद 61 के तहत संसद द्वारा चलाई गई महाभियोग प्रक्रिया के माध्यम से पद से हटाया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p19_4_17",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The Constitution of India does not give the President of India the power to:",
+      "hi": "भारतीय संविधान भारत के राष्ट्रपति को अधिकार नहीं देता है -"
+    },
+    "options": {
+      "en": [
+        "Appoint the Prime Minister",
+        "Appoint the Chief Ministers of States",
+        "Be the Supreme Commander of Defence Forces",
+        "Impose Emergency in any part of the country"
+      ],
+      "hi": [
+        "प्रधानमंत्री की नियुक्ति का",
+        "राज्यों के मुख्यमंत्री की नियुक्ति का",
+        "रक्षा बलों का सर्वोच्च कमांडर होने का",
+        "देश के किसी भाग में आपातकालीन स्थिति लागू करने का"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 164(1) of the Constitution, Chief Ministers of States are appointed by the Governor of the respective State, not by the President of India.",
+      "hi": "संविधान के अनुच्छेद 164(1) के अनुसार, राज्यों के मुख्यमंत्रियों की नियुक्ति राज्यपाल द्वारा की जाती है, राष्ट्रपति द्वारा नहीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p19_5_18",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The President of India does not have the right to:",
+      "hi": "भारत के राष्ट्रपति को यह अधिकार नहीं प्राप्त है कि वह-"
+    },
+    "options": {
+      "en": [
+        "Grant pardon",
+        "Remove a judge of the Supreme Court",
+        "Declare emergency",
+        "Promulgate ordinances"
+      ],
+      "hi": [
+        "क्षमा दान करे",
+        "सर्वोच्च न्यायालय के न्यायाधीश को हटाए",
+        "आपातकाल की घोषणा करे",
+        "अध्यादेश जारी करे"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 124(4), a judge of the Supreme Court can only be removed by an order of the President passed after an address by each House of Parliament supported by a special majority, not by the President independently.",
+      "hi": "संविधान के अनुच्छेद 124(4) के अनुसार, उच्चतम न्यायालय के किसी न्यायाधीश को संसद के दोनों सदनों द्वारा विशेष बहुमत से पारित समावेदन के आधार पर ही राष्ट्रपति द्वारा हटाया जा सकता है, राष्ट्रपति स्वयं स्वतंत्र रूप से उन्हें नहीं हटा सकते।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p19_6_19",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "What is the order of Smt. Pratibha Patil as the President of the Republic of India?",
+      "hi": "श्रीमती प्रतिभा पाटिल का भारतीय गणतंत्र के राष्ट्रपति के रूप में क्रम क्या है?"
+    },
+    "options": {
+      "en": [
+        "10th",
+        "11th",
+        "12th",
+        "13th"
+      ],
+      "hi": [
+        "10वां",
+        "11वां",
+        "12वां",
+        "13वां"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Smt. Pratibha Devisingh Patil was sworn in as the 12th President of India (person-wise) on 25 July 2007. Term-wise, her position was 14th.",
+      "hi": "श्रीमती प्रतिभा देवीसिंह पाटिल ने 25 जुलाई 2007 को व्यक्ति अनुसार भारत के 12वें राष्ट्रपति के रूप में शपथ ली थी (कार्यकाल अनुसार क्रम 14वां था)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p19_7_20",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "From which state was the first President of India, Dr. Rajendra Prasad?",
+      "hi": "भारत के प्रथम राष्ट्रपति राजेंद्र प्रसाद किस राज्य से थे?"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Haryana",
+        "Delhi",
+        "Uttar Pradesh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बिहार",
+        "हरियाणा",
+        "दिल्ली",
+        "उत्तर प्रदेश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Dr. Rajendra Prasad, the first President of India, belonged to the state of Bihar. He was born on 3 December 1884 in Ziradei, Siwan district, Bihar, and served as President from 26 January 1950 to 13 May 1962.",
+      "hi": "भारत के प्रथम राष्ट्रपति डॉ. राजेंद्र प्रसाद मूलतः बिहार राज्य से थे। उनका जन्म 3 दिसंबर 1884 को बिहार के सिवान जिले (जीरादेई) में हुआ था। वे 26 जनवरी 1950 से 13 मई 1962 तक भारत के राष्ट्रपति रहे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_1_21",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Prelims",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The first President of independent India was from -",
+      "hi": "स्वतंत्र भारत के प्रथम राष्ट्रपति थे -"
+    },
+    "options": {
+      "en": [
+        "Uttar Pradesh",
+        "Andhra Pradesh",
+        "Bihar",
+        "Tamil Nadu"
+      ],
+      "hi": [
+        "उत्तर प्रदेश से",
+        "आंध्र प्रदेश से",
+        "बिहार से",
+        "तमिलनाडु से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The first President of independent India, Dr. Rajendra Prasad, was from Bihar. He was born on 3 December 1884 in Ziradei village of Siwan district in Bihar.",
+      "hi": "स्वतंत्र भारत के प्रथम राष्ट्रपति डॉ. राजेंद्र प्रसाद बिहार से संबंधित थे। उनका जन्म 3 दिसंबर, 1884 को बिहार के सीवान जिले के जीरादेई गाँव में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_2_22",
+    "subject": "Polity",
+    "topic": "President of India",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Prelims",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "A bill introduced in Parliament becomes an Act after which of the following actions?",
+      "hi": "एक विधेयक जो संसद में प्रस्तुत किया जाता है, कौन-सी क्रिया के बाद अधिनियम बन जाता है?"
+    },
+    "options": {
+      "en": [
+        "When it is passed by both Houses of Parliament.",
+        "When the President gives his assent.",
+        "When the Prime Minister signs it.",
+        "When the Supreme Court declares it to be within the jurisdiction of the Union Parliament."
+      ],
+      "hi": [
+        "जब वह संसद के दोनों सदनों के द्वारा पारित हो जाता है।",
+        "जब राष्ट्रपति अपनी सहमति दे देता है।",
+        "जब प्रधानमंत्री इस पर हस्ताक्षर कर देता है।",
+        "जब सर्वोच्च न्यायालय इसे केंद्रीय संसद के अधिकार क्षेत्र में होना घोषित करता है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 111 of the Indian Constitution, a bill passed by both Houses of Parliament becomes an Act only after the President gives assent to it.",
+      "hi": "संविधान के अनुच्छेद 111 के अनुसार, संसद के दोनों सदनों द्वारा पारित विधेयक राष्ट्रपति के हस्ताक्षर एवं सहमति प्राप्त करने के बाद ही अधिनियम बन पाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_3_1",
+    "subject": "Polity",
+    "topic": "Vice-President of India",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Prelims",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The Chairman of which House is not a member of that House?",
+      "hi": "किस सभा का अध्यक्ष उसका सदस्य नहीं होता है?"
+    },
+    "options": {
+      "en": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "hi": [
+        "राज्य सभा",
+        "लोक सभा",
+        "विधानसभा",
+        "विधान परिषद"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Articles 64 and 89(1) of the Constitution, the Vice-President of India is the ex-officio Chairman of the Rajya Sabha but is not a member of that House.",
+      "hi": "संविधान के अनुच्छेद 64 और 89(1) के अनुसार, उपराष्ट्रपति राज्य सभा का पदेन सभापति होता है और वह राज्य सभा का सदस्य नहीं होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_4_2",
+    "subject": "Polity",
+    "topic": "Vice-President of India",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Prelims",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "hi": "राज्य सभा का पदेन अध्यक्ष कौन होता है?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Vice-President",
+        "Prime Minister",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "उपराष्ट्रपति",
+        "प्रधानमंत्री",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Articles 64 and 89(1) of the Constitution, the Vice-President of India serves as the ex-officio Chairman of the Rajya Sabha.",
+      "hi": "भारतीय संविधान के अनुच्छेद 64 तथा 89(1) के अनुसार, भारत का उपराष्ट्रपति राज्य सभा का पदेन सभापति (अध्यक्ष) होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_5_3",
+    "subject": "Polity",
+    "topic": "Vice-President of India",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Prelims",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who is the Chairman of the Rajya Sabha?",
+      "hi": "राज्य सभा का सभापति कौन है?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Vice-President",
+        "Prime Minister",
+        "Speaker of Lok Sabha"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "उपराष्ट्रपति",
+        "प्रधानमंत्री",
+        "लोक सभा के अध्यक्ष"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Vice-President of India is the ex-officio Chairman of the Council of States (Rajya Sabha) as provided under Article 64.",
+      "hi": "अनुच्छेद 64 के तहत भारत का उपराष्ट्रपति राज्य सभा का पदेन सभापति होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_6_4",
+    "subject": "Polity",
+    "topic": "Vice-President of India",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Prelims",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "The Chairman of Rajya Sabha is -",
+      "hi": "राज्य सभा के चेयरमैन हैं -"
+    },
+    "options": {
+      "en": [
+        "Vice-President of India",
+        "Chief Justice of Supreme Court",
+        "Chief Election Commissioner",
+        "Prime Minister of India"
+      ],
+      "hi": [
+        "भारत के उपराष्ट्रपति",
+        "उच्चतम न्यायालय के प्रधान न्यायाधीश",
+        "मुख्य चुनाव आयुक्त",
+        "भारत के प्रधानमंत्री"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Vice-President of India is the ex-officio Chairman (presiding officer) of the Rajya Sabha as per Articles 64 and 89(1).",
+      "hi": "अनुच्छेद 64 एवं 89(1) के अनुसार, भारत का उपराष्ट्रपति राज्य सभा का पदेन चेयरमैन (सभापति) होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_8_6",
+    "subject": "Polity",
+    "topic": "Vice-President of India",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam Prelims",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam Prelims",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "How many members were there in the electoral college for the 16th Vice-Presidential election of India in 2022?",
+      "hi": "2022 के भारत के 16वें उपराष्ट्रपति चुनाव के लिए निर्वाचक मंडल में कितने सदस्य हैं?"
+    },
+    "options": {
+      "en": [
+        "798",
+        "788",
+        "545",
+        "250",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "798",
+        "788",
+        "545",
+        "250",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The electoral college for the 16th Vice-Presidential election in 2022 comprised 788 members: 543 elected members of Lok Sabha, 233 elected members of Rajya Sabha, and 12 nominated members of Rajya Sabha.",
+      "hi": "वर्ष 2022 के 16वें उपराष्ट्रपति चुनाव हेतु निर्वाचक मंडल में कुल 788 सदस्य शामिल थे (लोक सभा के 543 निर्वाचित सदस्य, राज्य सभा के 233 निर्वाचित सदस्य और 12 मनोनीत सदस्य)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p20_9_7",
+    "subject": "Polity",
+    "topic": "Vice-President of India",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Prelims",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "What was the order of Mr. Mohammad Hamid Ansari as the Vice-President of India?",
+      "hi": "श्री मोहम्मद हामिद अंसारी का भारत के उपराष्ट्रपति के रूप में क्रमांक है-"
+    },
+    "options": {
+      "en": [
+        "10th",
+        "11th",
+        "12th",
+        "13th"
+      ],
+      "hi": [
+        "10वां",
+        "11वां",
+        "12वां",
+        "13वां"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mohammad Hamid Ansari was the 12th individual person to hold the office of the Vice-President of India (though by tenure it was the 13th term). BPSC accepted option (c).",
+      "hi": "श्री मोहम्मद हामिद अंसारी व्यक्ति क्रमानुसार भारत के 12वें उपराष्ट्रपति थे (यद्यपि कार्यकाल के अनुसार यह 13वां कार्यकाल था)। बीपीएससी ने विकल्प (c) को सही माना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
