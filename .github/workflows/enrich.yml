@@ -26,6 +26,9 @@ on:
           - oldest_first
 
 permissions:
+concurrency:
+  group: studyhub-data-pipeline
+  cancel-in-progress: false
   contents: write
 
 jobs:
