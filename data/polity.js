@@ -8773,5 +8773,1941 @@ window.STUDYHUB_SHARDS["polity.js"] = [
       "en": "Before entering politics, Mohammad Hamid Ansari served as a career Indian Foreign Service (IFS) diplomat, India's Permanent Representative to the UN, Vice-Chancellor of Aligarh Muslim University, and Chairperson of the National Commission for Minorities. Just like Dr. Radhakrishnan—who was a philosopher-diplomat—Ansari completed two full five-year terms, though unlike Radhakrishnan, he never went on to become President.",
       "hi": "राजनीति में आने से पहले मोहम्मद हामिद अंसारी भारतीय विदेश सेवा (IFS) के राजनयिक, संयुक्त राष्ट्र में भारत के स्थायी प्रतिनिधि, अलीगढ़ मुस्लिम विश्वविद्यालय के कुलपति और राष्ट्रीय अल्पसंख्यक आयोग के अध्यक्ष रहे। दार्शनिक-राजनयिक डॉ. राधाकृष्णन की तरह उन्होंने भी उपराष्ट्रपति के दो पूर्ण कार्यकाल पूरे किए, यद्यपि राधाकृष्णन के विपरीत वे आगे चलकर राष्ट्रपति नहीं बने।"
     }
+  },
+  {
+    "id": "gc_polity_p21_1_1",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The Prime Minister of India is the head of -",
+      "hi": "भारत का प्रधानमंत्री मुख्य है-"
+    },
+    "options": {
+      "en": [
+        "State Government",
+        "Central Government",
+        "Both State and Central Government",
+        "None of the above"
+      ],
+      "hi": [
+        "राज्य सरकार का",
+        "केंद्रीय सरकार का",
+        "राज्य तथा केंद्रीय सरकार दोनों का",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 74(1) of the Constitution, there shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President. Thus, the Prime Minister is the practical head of the Central Government and leader of the majority party or coalition in the Lok Sabha.",
+      "hi": "भारतीय संविधान के अनुच्छेद 74(1) के अनुसार, राष्ट्रपति को सहायता और सलाह देने के लिए एक मंत्रिपरिषद होगी जिसका प्रधान प्रधानमंत्री होगा। इस प्रकार भारत का प्रधानमंत्री केंद्रीय सरकार का व्यावहारिक प्रमुख और लोकसभा में बहुमत प्राप्त दल का नेता होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p21_2_2",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Generally, the Prime Minister of India is -",
+      "hi": "आमतौर पर भारत के प्रधानमंत्री होते हैं -"
+    },
+    "options": {
+      "en": [
+        "Not a member of Parliament",
+        "A member of Lok Sabha",
+        "A member of Rajya Sabha",
+        "A member of both Houses"
+      ],
+      "hi": [
+        "संसद का सदस्य नहीं",
+        "लोक सभा का सदस्य",
+        "राज्य सभा का सदस्य",
+        "दोनों सदनों का सदस्य"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the Constitution, the Prime Minister can be a member of either House of Parliament. However, they are usually a member of the Lok Sabha since it is directly elected by the people and represents the democratic government.",
+      "hi": "संविधान के अनुसार, प्रधानमंत्री दोनों सदनों में से किसी का भी सदस्य हो सकता है। आमतौर पर वह लोकसभा का सदस्य होता है क्योंकि लोकसभा जनता द्वारा प्रत्यक्ष रूप से निर्वाचित निकाय है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p21_3_3",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "To whom is the Prime Minister of India accountable?",
+      "hi": "भारत का प्रधानमंत्री किसके प्रति जवाबदेह है?"
+    },
+    "options": {
+      "en": [
+        "Cabinet",
+        "President",
+        "Lok Sabha",
+        "Rajya Sabha",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "मंत्रिमंडल",
+        "राष्ट्रपति",
+        "लोक सभा",
+        "राज्य सभा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under Article 75(3) of the Indian Constitution, the Council of Ministers is collectively responsible to the Lok Sabha. Since the Prime Minister is the head of the Council of Ministers, they are accountable to the Lok Sabha.",
+      "hi": "भारतीय संविधान के अनुच्छेद 75(3) के तहत मंत्रिपरिषद सामूहिक रूप से लोकसभा के प्रति उत्तरदायी होती है। चूंकि मंत्रिपरिषद का प्रधान प्रधानमंत्री होता है, अतः प्रधानमंत्री भी लोकसभा के प्रति ही जवाबदेह है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p21_4_4",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The ministers of the Union Council of Ministers are collectively responsible to -",
+      "hi": "संघीय मंत्रिपरिषद के मंत्री सामूहिक रूप से उत्तरदायी होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Prime Minister",
+        "President",
+        "Parliament",
+        "Lok Sabha only"
+      ],
+      "hi": [
+        "प्रधानमंत्री के प्रति",
+        "राष्ट्रपति के प्रति",
+        "संसद के प्रति",
+        "केवल लोक सभा के प्रति"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Article 75(3) of the Constitution, the Council of Ministers is collectively responsible to the House of the People (Lok Sabha).",
+      "hi": "भारतीय संविधान के अनुच्छेद 75(3) के अनुसार, मंत्रिपरिषद सामूहिक रूप से लोकसभा के प्रति उत्तरदायी होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p21_5_5",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the Central Government: 1. Ministries and departments are created by the Prime Minister in consultation with the Cabinet Secretary. 2. Portfolios are allocated to each minister by the President on the advice of the Prime Minister. Which of the above is/are correct?",
+      "hi": "केन्द्रीय सरकार के बारे में निम्न कथनों पर विचार कीजिए। 1. मंत्रालय तथा विभागों का निर्माण प्रधानमंत्री द्वारा कैबिनेट सचिव के परामर्श से होता है। 2. प्रत्येक मंत्री को मंत्रालय राष्ट्रपति द्वारा प्रधानमंत्री के परामर्श पर आवंटित किया जाता है। इनमें से :"
+    },
+    "options": {
+      "en": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "hi": [
+        "केवल 1 सही है",
+        "केवल 2 सही है",
+        "1 और 2 सही हैं",
+        "न तो 1 सही है और न ही 2 सही है"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 77(3), the President makes rules for the more convenient transaction of business of the Government of India. Ministries/departments are created or reorganized by the President through amendment rules, and portfolios are allocated on the advice of the Prime Minister. Hence statement 1 is incorrect and statement 2 is correct.",
+      "hi": "अनुच्छेद 77(3) के अंतर्गत राष्ट्रपति सरकार के कार्य के आवंटन के लिए नियम बनाता है, जिसके तहत राष्ट्रपति प्रधानमंत्री की सलाह पर मंत्रियों के बीच पोर्टफोलियो आवंटित करता है। अतः कथन 1 गलत है और कथन 2 सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p21_6_6",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The Council of Ministers is responsible to -",
+      "hi": "मंत्रिपरिषद उत्तरदायी होती है -"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Prime Minister",
+        "Speaker",
+        "Parliament"
+      ],
+      "hi": [
+        "राष्ट्रपति के प्रति",
+        "प्रधानमंत्री के प्रति",
+        "अध्यक्ष (स्पीकर) के प्रति",
+        "संसद के प्रति"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under Article 75(3), the Council of Ministers is collectively responsible to the Lok Sabha. Since Lok Sabha is part of Parliament, Parliament is taken as the closest correct option when Lok Sabha is not specifically listed alone.",
+      "hi": "भारतीय संविधान के अनुच्छेद 75(3) के अनुसार मंत्रिपरिषद लोकसभा के प्रति सामूहिक रूप से उत्तरदायी होती है। चूँकि विकल्प में सीधे लोकसभा नहीं है, अतः निकटतम उत्तर संसद होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p21_7_7",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "In the Indian political system, the executive functions under the subordination of -",
+      "hi": "भारतीय राजनीतिक व्यवस्था में कार्यपालिका..............के अधीन रहकर कार्य करती है।"
+    },
+    "options": {
+      "en": [
+        "Judiciary",
+        "Legislature",
+        "Election Commission",
+        "Union Public Service Commission"
+      ],
+      "hi": [
+        "न्यायपालिका",
+        "विधायिका",
+        "चुनाव आयोग",
+        "संघ लोक सेवा आयोग"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "India has adopted a parliamentary system of government where the executive functions under the subordination of the legislature, as the political executive is drawn from the members of the legislature and is collectively responsible to it.",
+      "hi": "भारत में संसदात्मक शासन प्रणाली अपनाई गई है जहाँ कार्यपालिका विधायिका के अधीन रहकर कार्य करती है क्योंकि कार्यपालिका का गठन सामान्यतः विधायिका के सदस्यों में से होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p22_1_8",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments (93rd Amendment)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "By which of the following Constitutional Amendment Acts was the size of the Council of Ministers limited to 15 percent of the total members of the Lok Sabha?",
+      "hi": "निम्नलिखित में से किस संवैधानिक संशोधन अधिनियम द्वारा मंत्रिपरिषद की संख्या‚ लोक सभा के कुल सदस्यों के 15 प्रतिशत की सीमा तक निर्धारित की गई है?"
+    },
+    "options": {
+      "en": [
+        "95th Constitutional Amendment Act, 2009",
+        "93rd Constitutional Amendment Act, 2005",
+        "91st Constitutional Amendment Act, 2003",
+        "90th Constitutional Amendment Act, 2003",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "95वां संवैधानिक संशोधन अधिनियम‚ 2009",
+        "93वां संवैधानिक संशोधन अधिनियम‚ 2005",
+        "91वां संवैधानिक संशोधन अधिनियम‚ 2003",
+        "90वां संवैधानिक संशोधन अधिनियम‚ 2003",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "By the 91st Constitutional Amendment Act, 2003, clause (1-A) was added to Article 75 of the Constitution, stipulating that the total number of ministers including the Prime Minister in the Council of Ministers shall not exceed 15 percent of the total members of the Lok Sabha.",
+      "hi": "91वें संविधान संशोधन अधिनियम‚ 2003 द्वारा संविधान के अनुच्छेद 75 में खंड (1-क) जोड़कर यह प्रावधान किया गया कि केंद्रीय मंत्रिपरिषद में प्रधानमंत्री सहित मंत्रियों की कुल संख्या लोक सभा के कुल सदस्यों की संख्या के 15 प्रतिशत से अधिक नहीं होनी चाहिए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p22_2_9",
+    "subject": "Polity",
+    "topic": "Parliamentary & Financial Functionaries",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who is the highest civil service officer in the Central Government?",
+      "hi": "केंद्र सरकार में उच्‍चतम नागरिक सेवा अधिकारी कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Attorney General of India",
+        "Cabinet Secretary",
+        "Home Secretary",
+        "Finance Secretary",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भारत का महान्यायवादी",
+        "मंत्रिमंडल सचिव",
+        "गृह सचिव",
+        "वित्त सचिव",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Cabinet Secretary is the highest civil service officer in the Central Government.",
+      "hi": "केंद्र सरकार में उच्‍चतम नागरिक सेवा अधिकारी मंत्रिमंडल (कैबिनेट) सचिव होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p22_3_1",
+    "subject": "Polity",
+    "topic": "Attorney General of India",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The Attorney General of India:",
+      "hi": "भारत का महान्यायवादी :"
+    },
+    "options": {
+      "en": [
+        "is not qualified to be heard in any court other than the Supreme Court.",
+        "gives advice to the President on legal matters.",
+        "cannot take part in the proceedings of either House of Parliament.",
+        "is a full-time legal advisor to the government.",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सर्वोच्‍च न्यायालय के अतिरिक्त सुनवाई हेतु अर्ह नहीं है।",
+        "राष्ट्रपति को विधिक मामलों में परामर्श देता है।",
+        "संसद के सदन की प्रक्रिया में भाग नहीं ले सकता है।",
+        "सरकार का पूर्ण कालिक सलाहकार है।",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Attorney General of India is the highest law officer and chief legal advisor to the Government of India. Under Article 76(2), it is the duty of the Attorney General to give advice to the Government of India upon such legal matters as referred by the President.",
+      "hi": "भारत का महान्यायवादी देश का सर्वोच्‍च विधि अधिकारी तथा भारत सरकार का मुख्य विधिक सलाहकार होता है। वह राष्ट्रपति को विधिक मामलों में परामर्श देता है तथा उसे सभी न्यायालयों में सुनवाई का अधिकार प्राप्त है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p22_4_2",
+    "subject": "Polity",
+    "topic": "Attorney General of India",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who advises the Government of India on legal matters?",
+      "hi": "भारत सरकार को कानूनी विषयों पर कौन परामर्श देता है?"
+    },
+    "options": {
+      "en": [
+        "Attorney General",
+        "Chief Justice of the Supreme Court",
+        "Chairman of the Law Commission",
+        "None of these",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अटॉर्नी जनरल",
+        "उच्‍चतम न्यायालय के मुख्य न्यायाधीश",
+        "विधि आयोग के अध्यक्ष",
+        "इनमें से कोई नहीं",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Article 76 of the Indian Constitution, the President appoints the Attorney General to give advice to the Government of India on legal matters. He holds office during the pleasure of the President.",
+      "hi": "भारतीय संविधान के अनुच्छेद 76 के अनुसार‚ भारत सरकार को कानूनी मामलों में परामर्श देने के लिए राष्ट्रपति अटॉर्नी जनरल की नियुक्ति करता है। यह भारत सरकार का प्रथम विधि अधिकारी होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p22_5_3",
+    "subject": "Polity",
+    "topic": "Attorney General of India",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "By whom is the Attorney General of India appointed?",
+      "hi": "भारत का महान्यायवादी किसके द्वारा नियुक्त किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Law Minister",
+        "President of India",
+        "Speaker of the Lok Sabha",
+        "Prime Minister",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "विधि मंत्री",
+        "भारत के राष्ट्रपति",
+        "लोक सभा का अध्यक्ष",
+        "प्रधानमंत्री",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Attorney General of India is appointed by the President of India under Article 76 of the Constitution.",
+      "hi": "भारतीय संविधान के अनुच्छेद 76 के प्रावधान के अंतर्गत भारत के महान्यायवादी की नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p22_6_4",
+    "subject": "Polity",
+    "topic": "Attorney General of India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which officer of the Government of India has the right to take part in the proceedings of the Parliament of India even though he is not a member?",
+      "hi": "भारत सरकार का कौन-सा अधिकारी सदस्य न होते हुए भी भारतीय संसद की कार्यवाही में भाग लेने का अधिकार रखता है?"
+    },
+    "options": {
+      "en": [
+        "Vice-President",
+        "Attorney General",
+        "Comptroller and Auditor General (CAG)",
+        "Election Commissioner",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "उपराष्ट्रपति",
+        "अटॉर्नी जनरल",
+        "नियंत्रक एवं महालेखा परीक्षक (कैग)",
+        "चुनाव आयुक्त",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 88, the Attorney General of India has the right to speak and take part in the proceedings of either House of Parliament or any joint sitting without being entitled to vote.",
+      "hi": "अनुच्छेद 88 के अनुसार, भारत के महान्यायवादी को यह अधिकार है कि वह संसद के किसी भी सदन या उसकी संयुक्त बैठक में बोल सकता है और कार्यवाही में भाग ले सकता है, किंतु उसे मत देने का अधिकार नहीं होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p23_1_1",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who among the following can participate in the proceedings of either House of Parliament as a non-member?",
+      "hi": "एक गैर-सदस्य के रूप में संसद के किसी एक सदन की कार्यवाही में भाग ले सकता है-"
+    },
+    "options": {
+      "en": [
+        "Vice-President",
+        "Chief Justice",
+        "Attorney General",
+        "Chief Election Commissioner",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "उपराष्ट्रपति",
+        "मुख्य न्यायाधीश",
+        "महान्यायवादी",
+        "मुख्य निर्वाचन आयुक्त",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Under Article 76, the Attorney General of India has the right to speak and take part in the proceedings of either House of Parliament. The Vice-President is an ex-officio Chairman of Rajya Sabha but is not a member of either House. Due to official commission discrepancies, option (a) and (c) were both considered valid.",
+      "hi": "अनुच्छेद 76 के तहत भारत के महान्यायवादी को संसद के दोनों सदनों की कार्यवाही में भाग लेने और बोलने का अधिकार है। उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं लेकिन सदन के सदस्य नहीं होते हैं। आयोग की त्रुटियों के कारण विकल्प (a) और (c) दोनों को सही माना गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p23_2_1",
+    "subject": "Polity",
+    "topic": "Parliamentary & Financial Functionaries",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who among the following comes first in the Table of Precedence of India?",
+      "hi": "भारत के वरीयता-क्रम में निम्नलिखित में से कौन पहले आता है?"
+    },
+    "options": {
+      "en": [
+        "Chairman of UPSC",
+        "Chief Election Commissioner",
+        "Comptroller and Auditor General",
+        "Chief Justice of a High Court",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "UPSC का अध्यक्ष",
+        "मुख्य चुनाव आयुक्त",
+        "नियंत्रक एवं महालेखापरीक्षक",
+        "उच्च न्यायालय का मुख्य न्यायाधीश",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the Table of Precedence, the Chairman of UPSC, the Chief Election Commissioner (CEC), and the Comptroller and Auditor General (CAG) are placed at the same rank (9A). Therefore, more than one of the options holds the same position, making (e) the correct answer.",
+      "hi": "वरीयता क्रम (Table of Precedence) के अनुसार संघ लोक सेवा आयोग के अध्यक्ष, मुख्य निर्वाचन आयुक्त तथा नियंत्रक एवं महालेखापरीक्षक को एक समान (9 क) रखा गया है। अतः विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p23_3_2",
+    "subject": "Polity",
+    "topic": "Parliamentary & Financial Functionaries",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Arrange the following words in a logical and meaningful order: 1. Vice-President 2. President 3. Speaker 4. Prime Minister 5. Member of Parliament",
+      "hi": "निम्नलिखित शब्दों को तार्किक और सार्थक क्रम में सजाइए: 1. उपराष्ट्रपति 2. राष्ट्रपति 3. अध्यक्ष 4. प्रधानमंत्री 5. सांसद"
+    },
+    "options": {
+      "en": [
+        "5, 1, 2, 3, 4",
+        "4, 2, 1, 3, 5",
+        "2, 1, 4, 3, 5",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "5, 1, 2, 3, 4",
+        "4, 2, 1, 3, 5",
+        "2, 1, 4, 3, 5",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the official Table of Precedence in the Indian political system, the President holds the highest rank, followed by the Vice-President, Prime Minister, Speaker of Lok Sabha, and Members of Parliament.",
+      "hi": "भारतीय राजनीतिक प्रणाली में संविधान के अंतर्गत अधिकारियों के वरीयता क्रम के अनुसार राष्ट्रपति को सर्वोच्च पद प्राप्त है। उसके बाद क्रमशः उपराष्ट्रपति, प्रधानमंत्री, अध्यक्ष (लोक सभा) तथा सांसदों का क्रम आता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p23_4_1",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "What is the minimum age limit for a person to be elected for election to the Lok Sabha?",
+      "hi": "लोक सभा के लिए चुनाव में निर्वाचित होने के लिए किसी व्यक्ति के लिए न्यूनतम आयु सीमा है -"
+    },
+    "options": {
+      "en": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "None of these"
+      ],
+      "hi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 84(b), the minimum age for election to the Lok Sabha is 25 years, while for the Rajya Sabha, it is 30 years.",
+      "hi": "अनुच्छेद 84 (ख) के अनुसार, लोक सभा में निर्वाचित होने के लिए न्यूनतम आयु सीमा 25 वर्ष है तथा राज्य सभा में निर्वाचित होने के लिए न्यूनतम आयु सीमा 30 वर्ष है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p23_5_2",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "A person should not be less than what age to be elected as a member of the Lok Sabha?",
+      "hi": "लोक सभा का सदस्य चुने जाने के लिए एक व्यक्ति को किस आयु से कम का नहीं होना चाहिए?"
+    },
+    "options": {
+      "en": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "30 years",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under Article 84(b) of the Indian Constitution, the minimum age requirement for contesting an election to the Lok Sabha is 25 years.",
+      "hi": "भारतीय संविधान के अनुच्छेद 84 (ख) के अनुसार लोक सभा के लिए निर्वाचित होने हेतु न्यूनतम आयु 25 वर्ष निर्धारित की गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p23_6_3",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What should be the minimum age for becoming a Lok Sabha member, Rajya Sabha member, and President respectively?",
+      "hi": "लोक सभा सदस्य, राज्य सभा सदस्य एवं राष्ट्रपति बनने के लिए न्यूनतम उम्र क्या होनी चाहिए?"
+    },
+    "options": {
+      "en": [
+        "25, 30 and 35",
+        "25, 35 and 45",
+        "25, 30 and 30",
+        "25, 35 and 35"
+      ],
+      "hi": [
+        "25, 30 एवं 35",
+        "25, 35 एवं 45",
+        "25, 30 एवं 30",
+        "25, 35 एवं 35"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under Article 58(1)(b) of the Constitution, the minimum age for the President is 35 years, and under Article 84(b), the minimum age for Lok Sabha and Rajya Sabha members is 25 and 30 years respectively.",
+      "hi": "संविधान के अनुच्छेद 58(1) (ख) के तहत राष्ट्रपति पद के लिए न्यूनतम उम्र 35 वर्ष तथा अनुच्छेद 84 (ख) के तहत लोक सभा और राज्य सभा सदस्य के लिए न्यूनतम उम्र क्रमशः 25 वर्ष और 30 वर्ष है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p23_7_4",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the minimum age for becoming a Member of Parliament?",
+      "hi": "संसद सदस्य बनने हेतु न्यूनतम उम्र क्या है?"
+    },
+    "options": {
+      "en": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "30 years",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Since the minimum age for Lok Sabha is 25 years and for Rajya Sabha is 30 years, 'Member of Parliament' can refer to either house. Thus, more than one option (25 years and 30 years) is technically valid depending on the house, making option (e) the correct choice.",
+      "hi": "लोक सभा सदस्य हेतु न्यूनतम आयु 25 वर्ष तथा राज्य सभा सदस्य हेतु 30 वर्ष है, अतः 'संसद सदस्य' दोनों सदनों में से किसी के भी हो सकते हैं। इस प्रकार एक से अधिक विकल्प सही होने के कारण विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_1_5",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The allocation of state-wise seats in the Lok Sabha is based on the 1971 census. This determination will remain in force until which year?",
+      "hi": "लोक सभा में राज्यवार सीटों का आवंटन सन् 1971 की जनगणना पर आधारित है। यह निर्धारण किस वर्ष तक यथावत रहेगा?"
+    },
+    "options": {
+      "en": [
+        "2031",
+        "2026",
+        "2021",
+        "2011"
+      ],
+      "hi": [
+        "2031",
+        "2026",
+        "2021",
+        "2011"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "By the 84th Constitutional Amendment Act, 2001, the freeze on the allocation of state-wise seats in the Lok Sabha based on the 1971 census has been extended up to the year 2026.",
+      "hi": "संविधान के 84वें संशोधन अधिनियम, 2001 द्वारा लोक सभा में राज्यवार सीटों के आवंटन का निर्धारण वर्ष 2026 तक संशोधित किया गया है, जिसके लिए 1971 की जनगणना आधार बनी रहेगी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_2_6",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The determination of Lok Sabha seats in each state is done by the Delimitation Commission. This delimitation has been frozen until which year?",
+      "hi": "प्रत्येक राज्य में लोक सभा की सीटों का निर्धारण परिसीमन आयोग द्वारा किया जाता है। इस परिसीमन को किस वर्ष तक रोक दिया गया है?"
+    },
+    "options": {
+      "en": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The freeze on the redrawing of constituencies (delimitation) of Lok Sabha seats based on the 84th Constitutional Amendment Act has been extended until the year 2026.",
+      "hi": "84वें संविधान संशोधन अधिनियम के अनुसार लोकसभा सीटों के परिसीमन को वर्ष 2026 तक के लिए स्थगित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_3_7",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "The allocation of seats for each state in the present Lok Sabha is based on -",
+      "hi": "वर्तमान लोक सभा में प्रत्येक राज्य के लिए स्थानों का आवंटन आधारित है -"
+    },
+    "options": {
+      "en": [
+        "1951 Census",
+        "1961 Census",
+        "1971 Census",
+        "1981 Census"
+      ],
+      "hi": [
+        "1951 की जनगणना पर",
+        "1961 की जनगणना पर",
+        "1971 की जनगणना पर",
+        "1981 की जनगणना पर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The allocation of seats for each state in the Lok Sabha continues to be based on the 1971 census as per constitutional amendments.",
+      "hi": "वर्तमान लोक सभा में प्रत्येक राज्य के लिए स्थानों का आवंटन 1971 की जनगणना पर आधारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_4_8",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who has the power to nominate members from the Anglo-Indian community to the Lok Sabha?",
+      "hi": "लोक सभा में आंग्ल-भारतीय समुदाय से सदस्य मनोनीत करने की शक्ति किसके पास है?"
+    },
+    "options": {
+      "en": [
+        "Minority",
+        "President of India",
+        "Prime Minister",
+        "Vice-President"
+      ],
+      "hi": [
+        "अल्पसंख्यक",
+        "भारत के राष्ट्रपति",
+        "प्रधानमंत्री",
+        "उपराष्ट्रपति"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 331, the President had the power to nominate up to two members from the Anglo-Indian community to the Lok Sabha. However, this provision was discontinued by the 104th Constitutional Amendment Act, 2019.",
+      "hi": "अनुच्छेद 331 के अनुसार राष्ट्रपति के पास लोकसभा में दो आंग्ल-भारतीय सदस्यों को मनोनीत करने की शक्ति थी, जिसे 104वें संविधान संशोधन अधिनियम, 2019 द्वारा निष्प्रभावी कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_5_9",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the status of representation of the Anglo-Indian community in the Lok Sabha?",
+      "hi": "लोक सभा में आंग्ल-भारतीय समुदाय के प्रतिनिधित्व की क्या स्थिति है?"
+    },
+    "options": {
+      "en": [
+        "Their nomination has been terminated by the 104th Constitutional Amendment.",
+        "Two Anglo-Indians are nominated by the President.",
+        "They are nominated according to their population.",
+        "One Anglo-Indian is nominated by the President."
+      ],
+      "hi": [
+        "(a) 104वें संवैधानिक संशोधन द्वारा उनका मनोनीत करना समाप्त कर दिया गया है।",
+        "(b) राष्ट्रपति द्वारा दो आंग्ल-भारतीय मनोनीत किए जाते हैं।",
+        "(c) वे उनकी आबादी के अनुसार मनोनीत होते हैं।",
+        "(d) राष्ट्रपति द्वारा एक आंग्ल-भारतीय मनोनीत किया जाता है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 104th Constitutional Amendment Act, 2019 ended the nomination of Anglo-Indian community members to the Lok Sabha and State Legislative Assemblies.",
+      "hi": "104वें संविधान संशोधन अधिनियम, 2019 के द्वारा लोकसभा और राज्य विधानसभाओं में आंग्ल-भारतीय सदस्यों के मनोनयन की व्यवस्था को समाप्त कर दिया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_6_10",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "By which amendment of the Constitution were the two seats reserved for the Anglo-Indian community abolished?",
+      "hi": "संविधान के किस संशोधन द्वारा एंग्लो-इंडियन समुदाय के लिए आरक्षित दो सीटों को समाप्त कर दिया गया?"
+    },
+    "options": {
+      "en": [
+        "108th Amendment",
+        "100th Amendment",
+        "102nd Amendment",
+        "104th Amendment"
+      ],
+      "hi": [
+        "108वां",
+        "100वां",
+        "102वां",
+        "104वां"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 104th Constitutional Amendment Act, 2019 abolished the reserved seats and nomination provisions for the Anglo-Indian community while extending reservation for SCs and STs.",
+      "hi": "104वें संविधान संशोधन अधिनियम, 2019 द्वारा आंग्ल-भारतीय समुदाय के लिए आरक्षित सीटों और मनोनयन की व्यवस्था को समाप्त कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_7_11",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The Lok Sabha can be dissolved even before the expiry of its term by -",
+      "hi": "लोक सभा को उसके कार्यकाल की समाप्ति के पूर्व ही भंग किया जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "The President at his discretion",
+        "The Speaker",
+        "The President on the advice of the Council of Ministers",
+        "The President on the advice of the Speaker"
+      ],
+      "hi": [
+        "राष्ट्रपति द्वारा, उसके इच्छानुसार",
+        "अध्यक्ष (स्पीकर) द्वारा",
+        "राष्ट्रपति द्वारा, मंत्रिपरिषद की सलाह पर",
+        "राष्ट्रपति द्वारा, अध्यक्ष की सलाह पर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 85(2)(b), the President can dissolve the Lok Sabha on the recommendation of the Prime Minister (Council of Ministers).",
+      "hi": "अनुच्छेद 85(2)(ख) के अनुसार, मंत्रिपरिषद की सलाह पर राष्ट्रपति द्वारा लोकसभा को उसके कार्यकाल पूरा होने से पहले भंग किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p24_8_12",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "The Lok Sabha can be dissolved before the completion of its term -",
+      "hi": "लोक सभा को कार्यकाल पूरा होने के पहले भंग किया जा सकता है -"
+    },
+    "options": {
+      "en": [
+        "By the President at his discretion",
+        "By the Prime Minister at his discretion",
+        "By the Speaker of Lok Sabha at his discretion",
+        "By the President on the recommendation of the Prime Minister"
+      ],
+      "hi": [
+        "राष्ट्रपति द्वारा स्वविवेक से",
+        "प्रधानमंत्री द्वारा स्वविवेक से",
+        "लोक सभा अध्यक्ष द्वारा स्वविवेक से",
+        "प्रधानमंत्री की सिफारिश पर राष्ट्रपति द्वारा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The President dissolves the Lok Sabha prior to its term completion based strictly on the recommendation/advice of the Prime Minister.",
+      "hi": "प्रधानमंत्री की सिफारिश पर राष्ट्रपति द्वारा लोकसभा को समयापूर्व भंग किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_1_13",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Generally, how many sessions of the Lok Sabha are held?",
+      "hi": "लोक सभा में सामान्यतः कितने सत्र होते हैं?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under Article 85 of the Constitution, the President summons each House of Parliament from time to time such that the gap between two sessions does not exceed six months. Thus, at least two sessions must be held annually, though generally three sessions are held: Budget Session, Monsoon Session, and Winter Session.",
+      "hi": "संविधान के अनुच्छेद 85 के अंतर्गत राष्ट्रपति संसद के प्रत्येक सदन का सत्र बुलाते हैं और दो बैठकों के बीच 6 माह से अधिक का अंतर नहीं होना चाहिए। सामान्यतः भारत में लोक सभा के एक वर्ष में तीन सत्र (बजेट सत्र, मानसून सत्र और शीतकालीन सत्र) बुलाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_2_14",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "At least how many sessions of the Lok Sabha are called?",
+      "hi": "लोक सभा के कम-से-कम कितने सत्र बुलाए जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "Once a year",
+        "Twice a year",
+        "Thrice a year",
+        "Four times a year"
+      ],
+      "hi": [
+        "वर्ष में एक बार",
+        "वर्ष में दो बार",
+        "वर्ष में तीन बार",
+        "वर्ष में चार बार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 85, the maximum gap between two consecutive sessions of Parliament cannot exceed six months, which mandates at least two sessions to be held in a year.",
+      "hi": "अनुच्छेद 85 के अनुसार संसद के दो सत्रों के बीच अधिकतम अंतराल 6 महीने से अधिक नहीं हो सकता, जिसका अर्थ है कि वर्ष में कम-से-कम दो सत्र होने अनिवार्य हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_3_15",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The maximum interval between two sessions of Parliament should be -",
+      "hi": "संसद के दो सत्रों के बीच अधिकाधिक अंतराल होना चाहिए-"
+    },
+    "options": {
+      "en": [
+        "Four months",
+        "Six months",
+        "One year",
+        "The time determined by the President"
+      ],
+      "hi": [
+        "चार महीने का",
+        "छः महीने का",
+        "एक वर्ष का",
+        "जो समय राष्ट्रपति निर्धारित करें"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Article 85(1) of the Indian Constitution specifies that six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session.",
+      "hi": "भारतीय संविधान के अनुच्छेद 85(1) के अनुसार संसद के एक सत्र की अंतिम बैठक और आगामी सत्र की प्रथम बैठक के मध्य 6 माह से अधिक का अंतर नहीं होना चाहिए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_4_16",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which state sends the maximum number of representatives to the Lok Sabha?",
+      "hi": "कौन-सा राज्य सबसे अधिक प्रतिनिधि लोक सभा में भेजता है?"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Madhya Pradesh",
+        "West Bengal",
+        "Uttar Pradesh"
+      ],
+      "hi": [
+        "बिहार",
+        "मध्य प्रदेश",
+        "पश्चिम बंगाल",
+        "उत्तर प्रदेश"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Uttar Pradesh sends the maximum number of representatives (80 seats) to the Lok Sabha among all states in India.",
+      "hi": "उत्तर प्रदेश भारत में लोक सभा में सर्वाधिक प्रतिनिधि (80 सीटें) भेजने वाला राज्य है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_5_17",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "As far as representation in the Lok Sabha is concerned, which states are at the second and third rank?",
+      "hi": "जहां तक लोक सभा में प्रतिनिधित्व का प्रश्न है, कौन-से राज्य दूसरे तथा तीसरे दर्जे पर हैं?"
+    },
+    "options": {
+      "en": [
+        "Bihar and Maharashtra",
+        "Madhya Pradesh and Tamil Nadu",
+        "Madhya Pradesh and Maharashtra",
+        "Bihar and Madhya Pradesh"
+      ],
+      "hi": [
+        "बिहार तथा महाराष्ट्र",
+        "मध्य प्रदेश तथा तमिलनाडु",
+        "मध्य प्रदेश तथा महाराष्ट्र",
+        "बिहार तथा मध्य प्रदेश"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "At the time of this question's exam, Bihar had 54 and Maharashtra had 48 seats. After the creation of new states in 2000, the current rankings in Lok Sabha are Uttar Pradesh first (80), Maharashtra second (48), and West Bengal third (42).",
+      "hi": "प्रश्नकाल के समय बिहार में 54 और महाराष्ट्र में 48 सीटें थीं। वर्ष 2000 में नए राज्यों के गठन के बाद वर्तमान स्थिति में उत्तर प्रदेश (80) प्रथम, महाराष्ट्र (48) द्वितीय और पश्चिम बंगाल (42) तृतीय स्थान पर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_6_18",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "A candidate in a Lok Sabha election loses their security deposit if they fail to secure -",
+      "hi": "लोक सभा चुनाव का कोई प्रत्याशी अपनी जमानत खो देता है, यदि उसे प्राप्त न हो सके-"
+    },
+    "options": {
+      "en": [
+        "1/3 of valid votes",
+        "1/4 of valid votes",
+        "1/5 of valid votes",
+        "None of the above"
+      ],
+      "hi": [
+        "वैध मतों का 1/3",
+        "वैध मतों का 1/4",
+        "वैध मतों का 1/5",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "A candidate loses their security deposit if they fail to secure more than 1/6th of the total valid votes polled in the election. Hence, 'None of the above' is correct.",
+      "hi": "लोक सभा चुनाव में यदि कोई प्रत्याशी कुल वैध मतों का 1/6 भाग से अधिक प्राप्त नहीं कर पाता, तो उसकी जमानत राशि जब्त हो जाती है। अतः सही उत्तर 'उपर्युक्त में से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_7_19",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "When was the first general election of the Lok Sabha held?",
+      "hi": "लोक सभा का पहला आम चुनाव कब हुआ था?"
+    },
+    "options": {
+      "en": [
+        "1949",
+        "1952",
+        "1950",
+        "1954"
+      ],
+      "hi": [
+        "1949 में",
+        "1952 में",
+        "1950 में",
+        "1954 में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The first general elections to the Lok Sabha were held between October 25, 1951, and February 21, 1952. The first session of the Lok Sabha commenced on May 13, 1952.",
+      "hi": "लोक सभा का प्रथम आम चुनाव 25 अक्टूबर, 1951 से 21 फरवरी, 1952 के मध्य हुआ था और इसका प्रथम अधिवेशन 13 मई, 1952 को हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p25_8_20",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "When was the Ninth Lok Sabha dissolved?",
+      "hi": "नौवीं लोक सभा कब भंग की गई थी?"
+    },
+    "options": {
+      "en": [
+        "March, 1991",
+        "June, 1996",
+        "April, 1997",
+        "February, 1998"
+      ],
+      "hi": [
+        "मार्च, 1991",
+        "जून, 1996",
+        "अप्रैल, 1997",
+        "फरवरी, 1998"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Ninth Lok Sabha was constituted on December 2, 1989, and was subsequently dissolved on March 13, 1991.",
+      "hi": "नौवीं लोक सभा का गठन 2 दिसंबर, 1989 को हुआ था और इसे 13 मार्च, 1991 को भंग कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
