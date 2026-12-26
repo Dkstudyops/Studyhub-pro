@@ -8,6 +8,9 @@ from pathlib import Path
 from pydantic import BaseModel
 from google import genai
 from google.genai import types
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from data_store import load_all_questions, migrate_if_needed, save_all_questions
 
 # ================= CONFIGURATION =================
 ROOT = Path(__file__).resolve().parent.parent
