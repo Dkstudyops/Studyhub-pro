@@ -1,26 +1,51 @@
-name: StudyHub Multi-Agent PDF Processor
+name: StudyHub Auto-Pipeline (Agent 1 + Agent 2)
 
 on:
   push:
     paths:
       - 'raw_pdfs/*.pdf'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Mode: auto_hybrid (High -> Lite after daily quota), full_power, or lite_micro"
+        required: true
+        type: choice
+        default: "auto_hybrid"
+        options:
+          - auto_hybrid
+          - full_power
+          - lite_micro
+      max_pages:
+        description: "Agent 1: Max PDF pages to extract per run (15 pages = ~100-110 Qs)"
+        required: true
+        default: "15"
+      auto_enrich:
+        description: "Agent 2: Auto-upgrade extracted questions to 360° + Trap Zone right after?"
+        required: true
+        type: boolean
+        default: true
+      max_enrich:
+        description: "Agent 2: Max questions to enrich right after extraction"
+        required: true
+        default: "100"
 
 permissions:
   contents: write
 
 concurrency:
-  group: studyhub-auto-agent
+  group: studyhub-data-pipeline
   cancel-in-progress: false
 
 jobs:
-  process-pdfs:
+  extract-pdfs:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
 
     steps:
       - name: Checkout Studyhub-pro repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,20 +53,66 @@ jobs:
           python-version: '3.11'
 
       - name: Install required packages
-        run: pip install --upgrade google-genai pypdf
+        run: pip install --upgrade google-genai pypdf pydantic
 
-      - name: Run Multi-Agent Pipeline (Agent 1 + Agent 2)
+      - name: Run Agent 1 (Precision PDF Extractor)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AGENT_MODE: ${{ github.event.inputs.mode || 'auto_hybrid' }}
+          MAX_PAGES: ${{ github.event.inputs.max_pages || '15' }}
         run: python scripts/agent.py
 
-      - name: Commit and publish updated questions
+      - name: Commit and publish extracted questions
+        if: always()
         run: |
           git config user.name "StudyHub Auto-Agent"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add -A data/ raw_pdfs/ done_pdfs/
+          if [ -f scripts/progress.json ]; then git add scripts/progress.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-Agent: Processed PDF and updated questions.js"
+            git commit -m "Auto-Agent (${{ github.event.inputs.mode || 'auto_hybrid' }}): Extracted PDF & updated sharded data/"
+            git push
+          else
+            echo "No new changes to commit."
+          fi
+
+  enrich-questions:
+    needs: extract-pdfs
+    if: ${{ !cancelled() && needs.extract-pdfs.result == 'success' && (github.event_name == 'push' || github.event.inputs.auto_enrich != 'false') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout latest main branch (with Agent 1 output)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install required packages
+        run: pip install --upgrade google-genai pydantic
+
+      - name: Run Agent 2 (360° Deep Mentor Auto-Enricher)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ENRICH_MODE: ${{ github.event.inputs.mode || 'auto_hybrid' }}
+          MAX_QUESTIONS: ${{ github.event.inputs.max_enrich || '100' }}
+          ENRICH_ORDER: "newest_first"
+        run: python scripts/enrich.py
+
+      - name: Commit and publish enriched questions
+        if: always()
+        run: |
+          git config user.name "StudyHub Auto-Enricher"
+          git config user.email "actions@github.com"
+          git add -A data/
+          if [ -f scripts/enrich_progress.json ]; then git add scripts/enrich_progress.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-Enricher (${{ github.event.inputs.mode || 'auto_hybrid' }}): Upgraded new Qs to 360° + Trap Zone"
             git push
           else
             echo "No new changes to commit."
