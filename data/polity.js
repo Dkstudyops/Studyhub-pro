@@ -1,0 +1,2439 @@
+window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
+window.STUDYHUB_SHARDS["polity.js"] = [
+  {
+    "id": "bpsc_aso_39",
+    "subject": "Polity",
+    "topic": "State Legislature",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "If a question arises as to the disqualification of a member of a State Legislature, it is referred for decision to the:",
+      "hi": "यदि किसी राज्य विधान मण्डल के सदस्य की अयोग्यता का प्रश्न उठता है, तो यह प्रश्न निर्णय हेतु भेजा जाएगा:"
+    },
+    "options": {
+      "en": [
+        "Election Commission",
+        "Supreme Court",
+        "President",
+        "Governor"
+      ],
+      "hi": [
+        "निर्वाचन आयोग को",
+        "उच्चतम न्यायालय को",
+        "राष्ट्रपति को",
+        "राज्यपाल को"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Under Article 192, the Governor decides on disqualification after obtaining the opinion of the Election Commission.",
+      "hi": "अनुच्छेद 192 के तहत यह प्रश्न राज्यपाल को निर्णय हेतु भेजा जाता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Under <b>Article 192(1)</b> of the Indian Constitution, whenever a question arises as to whether a sitting member of a State Legislature (MLA or MLC) has become subject to any of the constitutional disqualifications listed in <b>Article 191(1)</b>, the matter is referred for the decision of the <b>Governor</b>, whose decision is constitutionally declared final.<br>• <b>Mechanism / Key Facts:</b> Article 191(1) disqualifies a member for holding an office of profit (except exempted offices), being of unsound mind (declared by a competent court), being an undischarged insolvent, losing Indian citizenship / showing foreign allegiance, or being disqualified under any law enacted by Parliament (such as the Representation of the People Act, 1951). Under <b>Article 192(2)</b>, before pronouncing a decision, the Governor MUST obtain the opinion of the <b>Election Commission of India (ECI)</b> and is constitutionally bound to act in accordance with that opinion—not on the advice of the State Council of Ministers.<br>• <b>Exam Application:</b> Note two vital BPSC/UPSC nuances: first, Article 192 governs <b>post-election</b> (supervening) disqualifications only; second, although the text says the Governor's decision is 'final', it remains open to judicial review under Articles 226 and 32 on grounds of mala fides, arbitrariness, or procedural violation.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान के <b>अनुच्छेद 192(1)</b> के अनुसार, यदि यह प्रश्न उठता है कि राज्य विधानमंडल (विधानसभा या विधानपरिषद) का कोई सदस्य <b>अनुच्छेद 191(1)</b> में वर्णित किसी अयोग्यता से ग्रस्त हो गया है या नहीं, तो वह प्रश्न निर्णय के लिए <b>राज्यपाल</b> को भेजा जाता है और उनका निर्णय संवैधानिक रूप से अंतिम माना जाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अनुच्छेद 191(1) के अंतर्गत अयोग्यता के आधार हैं—लाभ का पद धारण करना (छूट प्राप्त पदों को छोड़कर), सक्षम न्यायालय द्वारा विकृतचित्त घोषित होना, अनुन्मोचित दिवालिया होना, भारत का नागरिक न रहना या विदेशी निष्ठा स्वीकार करना, अथवा संसद द्वारा बनाए गए किसी कानून (जैसे जनप्रतिनिधित्व अधिनियम, 1951) के अधीन अयोग्य होना। <b>अनुच्छेद 192(2)</b> के तहत निर्णय देने से पूर्व राज्यपाल को <b>भारत निर्वाचन आयोग (ECI)</b> की राय लेनी होती है और वह उसी राय के अनुसार कार्य करने के लिए बाध्य होता है (राज्य मंत्रिपरिषद की सलाह पर नहीं)।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC/UPSC में दो सूक्ष्म बिंदु ज़रूर याद रखें—पहला, अनुच्छेद 192 केवल <b>चुनाव के बाद</b> उत्पन्न अयोग्यता पर लागू होता है; दूसरा, 'अंतिम' लिखे होने के बावजूद यह निर्णय दुर्भावना या संवैधानिक उल्लंघन के आधार पर अनुच्छेद 226 और 32 के अधीन न्यायिक समीक्षा के दायरे में रहता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Election Commission):</b> Incorrect because under Article 192(2) the Election Commission of India only renders a <b>binding advisory opinion</b>; the constitutional question is formally referred to and decided by the Governor, not directly adjudicated by the ECI alone (and note it is the Central ECI, not the State Election Commission).<br>• <b>Option B (Supreme Court):</b> Incorrect because the Supreme Court does not directly decide routine MLA/MLC disqualification questions under Article 191(1). Its exclusive original jurisdiction for election disputes (Article 71) applies only to the <b>President and Vice-President</b>, whereas MLA/MLC election petitions go to the concerned High Court.<br>• <b>Option C (President):</b> Incorrect because under <b>Article 103</b>, the <b>President</b> (acting on the ECI's binding opinion) decides disqualification disputes exclusively for Members of <b>Parliament (MPs — Lok Sabha and Rajya Sabha)</b> under Article 102(1), NOT for State Legislature members.",
+      "hi": "• <b>विकल्प A (निर्वाचन आयोग को):</b> गलत है क्योंकि अनुच्छेद 192(2) के तहत भारत निर्वाचन आयोग केवल एक <b>बाध्यकारी राय</b> देता है; संवैधानिक रूप से प्रश्न औपचारिक तौर पर राज्यपाल को भेजा जाता है और अंतिम निर्णय राज्यपाल के नाम से ही होता है (ध्यान रहे, यह केंद्रीय निर्वाचन आयोग है, राज्य निर्वाचन आयोग नहीं)।<br>• <b>विकल्प B (उच्चतम न्यायालय को):</b> गलत है क्योंकि अनुच्छेद 191(1) से जुड़े सामान्य विधायक अयोग्यता मामले सीधे उच्चतम न्यायालय में नहीं जाते। चुनाव विवादों पर अनुच्छेद 71 के तहत उसका अनन्य मूल क्षेत्राधिकार केवल <b>राष्ट्रपति और उपराष्ट्रपति</b> के चुनाव तक सीमित है, जबकि विधायक चुनाव याचिकाएँ संबंधित उच्च न्यायालय में सुनी जाती हैं।<br>• <b>विकल्प C (राष्ट्रपति को):</b> गलत है क्योंकि <b>अनुच्छेद 103</b> के अंतर्गत <b>राष्ट्रपति</b> (ECI की बाध्यकारी राय पर) केवल <b>संसद सदस्यों (सांसदों — लोकसभा व राज्यसभा)</b> की अनुच्छेद 102(1) से जुड़ी अयोग्यता का निर्णय करते हैं, राज्य विधानमंडल सदस्यों की नहीं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Exact Union–State Constitutional Pairing:</b> At the Centre, <b>Article 102(1)</b> defines disqualifications for MPs and <b>Article 103</b> vests final decision-making in the <b>President</b> (on ECI's binding opinion). At the State level, <b>Article 191(1)</b> defines disqualifications for MLAs/MLCs and <b>Article 192</b> vests final decision-making in the <b>Governor</b> (on ECI's binding opinion).<br>• <b>Discretionary Independence from Council of Ministers:</b> In deciding Article 103 / Article 192 matters, neither the President nor the Governor consults the Prime Minister/Chief Minister's Council of Ministers; they must strictly follow the opinion of the <b>Election Commission of India (Article 324)</b>.<br>• <b>Office of Profit Exception:</b> Holding an 'office of profit' under the Union or State government triggers disqualification under Articles 102(1)(a) and 191(1)(a). However, the office of a <b>Minister</b> (Union or State) and any office explicitly exempted by Parliament/State Legislature law are excluded from being disqualifying offices of profit.<br><b>Confusion Killer:</b><br>• <b>General Disqualification (Art. 191(1) / Art. 192)</b> — decided by the <b>Governor</b> on ECI's binding opinion (office of profit, citizenship, insolvency, post-election RP Act 1951 bars) vs <b>Anti-Defection Disqualification (Tenth Schedule, Art. 191(2))</b> — decided by the <b>Speaker / Chairman</b> of the House (no ECI opinion involved) vs <b>Pre-Election Disqualification / Corrupt Practices</b> — challenged via an election petition before the <b>High Court</b> (with appeal to the Supreme Court).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Anti-Defection Cases Go to the Presiding Officer, NOT the Governor</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Students assume that every disqualification of an MLA—including defection or switching political parties—is decided by the Governor on ECI's advice.<br><b>Reality:</b> Disqualification under the <b>Tenth Schedule (Anti-Defection Law, added by the 52nd Amendment Act, 1985)</b> is explicitly outside Article 192. It is decided solely by the <b>Speaker</b> (Legislative Assembly) or <b>Chairman</b> (Legislative Council), subject to judicial review (<i>Kihoto Hollohan v. Zachillhu, 1992</i>).<br><b>Trap 2: Central ECI vs State Election Commission & Pre- vs Post-Election Scope</b> [BPSC / State PCS / NDA]<br><b>Myth:</b> Aspirants think the Governor consults the State Election Commission for MLA disqualifications, or that Article 192 covers disqualifications that existed even before election day.<br><b>Reality:</b> Under Article 192(2), the Governor must consult the <b>Election Commission of India (Central ECI)</b>—the State Election Commission handles only Panchayats and Municipalities (Articles 243K & 243ZA). Furthermore, the Supreme Court held in <i>Election Commission of India v. Saka Venkata Subba Rao (1953)</i> that Article 192 covers only disqualifications incurred <b>after</b> becoming a member.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>केंद्र–राज्य संवैधानिक युग्म (बिल्कुल सटीक जोड़ा):</b> केंद्र में <b>अनुच्छेद 102(1)</b> सांसदों की अयोग्यता बताता है और <b>अनुच्छेद 103</b> के तहत अंतिम निर्णय <b>राष्ट्रपति</b> (ECI की बाध्यकारी राय पर) लेते हैं। राज्य में <b>अनुच्छेद 191(1)</b> विधायकों की अयोग्यता बताता है और <b>अनुच्छेद 192</b> के तहत अंतिम निर्णय <b>राज्यपाल</b> (ECI की बाध्यकारी राय पर) लेते हैं।<br>• <b>मंत्रिपरिषद से स्वतंत्रता:</b> अनुच्छेद 103 व 192 के मामलों में राष्ट्रपति या राज्यपाल प्रधानमंत्री/मुख्यमंत्री की मंत्रिपरिषद से सलाह नहीं लेते; वे सीधे <b>भारत निर्वाचन आयोग (अनुच्छेद 324)</b> की बाध्यकारी राय के अनुसार कार्य करते हैं।<br>• <b>लाभ के पद (Office of Profit) का अपवाद:</b> केंद्र या राज्य सरकार के अधीन 'लाभ का पद' धारण करने पर अनुच्छेद 102(1)(a) व 191(1)(a) के तहत अयोग्यता लगती है, किंतु <b>मंत्री</b> का पद तथा संसद/राज्य विधानमंडल द्वारा कानून बनाकर छूट प्राप्त पद इसमें शामिल नहीं होते।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>सामान्य अयोग्यता (अनु. 191(1) / अनु. 192)</b> — <b>राज्यपाल</b> द्वारा ECI की बाध्यकारी राय पर निर्णय (लाभ का पद, नागरिकता, दिवालियापन, चुनाव बाद RP एक्ट 1951 के मामले) बनाम <b>दल-बदल अयोग्यता (दसवीं अनुसूची, अनु. 191(2))</b> — सदन के <b>अध्यक्ष / सभापति</b> द्वारा निर्णय (ECI की राय नहीं लगती) बनाम <b>चुनाव-पूर्व अयोग्यता या भ्रष्ट आचरण</b> — <b>उच्च न्यायालय</b> में चुनाव याचिका द्वारा निर्णय (अपील सर्वोच्च न्यायालय में)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: दल-बदल के मामले राज्यपाल नहीं, पीठासीन अधिकारी सुनते हैं</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र मान लेते हैं कि पार्टी बदलने (दल-बदल) सहित विधायक की हर अयोग्यता का निर्णय राज्यपाल ECI की सलाह पर करते हैं।<br><b>सत्य:</b> <b>दसवीं अनुसूची (52वाँ संविधान संशोधन अधिनियम, 1985)</b> अनुच्छेद 192 से अलग है। दल-बदल संबंधी अयोग्यता का निर्णय विधानसभा में <b>अध्यक्ष (Speaker)</b> और विधानपरिषद में <b>सभापति (Chairman)</b> करते हैं, जो न्यायिक समीक्षा के अधीन है (<i>किहोतो होलोहन बनाम ज़चिल्हू, 1992</i>)।<br><b>ट्रैप 2: केंद्रीय ECI बनाम राज्य निर्वाचन आयोग और चुनाव-पूर्व बनाम चुनाव-पश्चात अयोग्यता</b> [BPSC / State PCS / NDA]<br><b>भ्रम:</b> छात्र सोचते हैं कि राज्यपाल राज्य निर्वाचन आयोग की सलाह लेते हैं या अनुच्छेद 192 चुनाव से पहले मौजूद अयोग्यता पर भी लागू होता है।<br><b>सत्य:</b> अनुच्छेद 192(2) के अंतर्गत राज्यपाल <b>भारत निर्वाचन आयोग (केंद्रीय ECI)</b> से राय लेते हैं—राज्य निर्वाचन आयोग का क्षेत्र केवल पंचायत और नगर निकाय चुनाव (अनुच्छेद 243K व 243ZA) हैं। साथ ही <i>ECI बनाम साका वेंकट सुब्बा राव (1953)</i> में सर्वोच्च न्यायालय ने स्पष्ट किया कि अनुच्छेद 192 केवल सदस्य बनने के <b>बाद</b> उत्पन्न अयोग्यता पर लागू होता है।"
+    },
+    "didYouKnow": {
+      "en": "The phrase 'has become subject to' in Article 192 was famously interpreted in <i>Election Commission of India v. Saka Venkata Subba Rao (1953)</i>, establishing that any disqualification already existing before election day must be challenged via an <b>election petition</b> rather than sent to the Governor. Later, in <i>Jaya Bachchan v. Union of India (2006)</i>, the Supreme Court clarified that an 'office of profit' depends on whether the office is <i>capable of yielding pecuniary gain</i>—even if the legislator voluntarily refuses to accept the salary or allowances.",
+      "hi": "अनुच्छेद 192 के वाक्यांश 'अयोग्य हो गया है' (has become subject to) की प्रसिद्ध व्याख्या <i>भारत निर्वाचन आयोग बनाम साका वेंकट सुब्बा राव (1953)</i> मामले में हुई, जिसमें स्पष्ट किया गया कि चुनाव के समय पहले से मौजूद अयोग्यता को राज्यपाल को भेजने के बजाय <b>चुनाव याचिका</b> से चुनौती देनी होगी। आगे <i>जया बच्चन बनाम भारत संघ (2006)</i> में सर्वोच्च न्यायालय ने तय किया कि 'लाभ का पद' इस पर निर्भर करता है कि उस पद से <i>आर्थिक लाभ मिलने की संभावना</i> है या नहीं—भले ही सदस्य स्वेच्छा से वेतन लेने से मना कर दे।"
+    }
+  },
+  {
+    "id": "bpsc_aso_47",
+    "subject": "Polity",
+    "topic": "Governor & State Bills",
+    "exams": [
+      "BPSC",
+      "BPSC ASO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "When a bill is passed by State Legislature, the Governor:\n1. Gives assent\n2. May return for reconsideration\n3. May withhold assent\n4. May return a Money Bill\nWhich are correct?",
+      "hi": "जब एक विधेयक राज्य की विधायिका द्वारा पारित किया जा चुका है तब राज्यपाल:\n1. विधेयक पर सहमति देता है।\n2. विधेयक पुनर्विचार हेतु लौटा सकता है।\n3. अपनी सहमति रोक सकता है।\n4. धन विधेयक लौटा सकता है।\nइनमें से:"
+    },
+    "options": {
+      "en": [
+        "1 and 3 are correct",
+        "1, 2 and 3 are correct",
+        "Only 2 is correct",
+        "Only 4 is correct"
+      ],
+      "hi": [
+        "1 तथा 3 सही हैं",
+        "1, 2 तथा 3 सही हैं",
+        "केवल 2 सही है",
+        "केवल 4 सही है"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "Under Article 200, 1, 2 and 3 are valid; a Money Bill cannot be returned.",
+      "hi": "अनुच्छेद 200 के तहत कथन 1, 2 और 3 सही हैं; धन विधेयक वापस नहीं लौटाया जा सकता।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Article 200):</b> When a bill is passed by the State Legislature, it is presented to the Governor, who holds constitutional authority to decide its fate under Article 200. The Governor can grant assent, withhold assent, or return the bill for reconsideration.<br>• <b>Mechanism:</b> The Governor's power to return a bill for reconsideration is limited to non-Money Bills. If the legislature passes the bill again with or without amendments, the Governor must give assent. This ensures the legislative will prevails while allowing for a check against hasty legislation.<br>• <b>Exam Application:</b> Options 1, 2, and 3 are standard constitutional powers of the Governor. Option 4 is excluded because the Governor cannot return a Money Bill for reconsideration; it must be presented to the Governor only with their prior recommendation.",
+      "hi": "• <b>अवधारणा (अनुच्छेद 200):</b> जब राज्य विधायिका द्वारा कोई विधेयक पारित किया जाता है, तो उसे राज्यपाल के पास भेजा जाता है। अनुच्छेद 200 के तहत राज्यपाल के पास विधेयक पर सहमति देने, सहमति रोकने या पुनर्विचार के लिए लौटाने की संवैधानिक शक्ति है।<br>• <b>प्रक्रिया:</b> राज्यपाल की पुनर्विचार के लिए विधेयक लौटाने की शक्ति केवल गैर-धन विधेयकों तक सीमित है। यदि विधायिका विधेयक को संशोधनों के साथ या बिना दोबारा पारित करती है, तो राज्यपाल को सहमति देनी ही पड़ती है। यह व्यवस्था जल्दबाजी में बने कानूनों पर नियंत्रण रखती है।<br>• <b>परीक्षा अनुप्रयोग:</b> विकल्प 1, 2 और 3 राज्यपाल की मानक संवैधानिक शक्तियाँ हैं। विकल्प 4 गलत है क्योंकि राज्यपाल धन विधेयक को पुनर्विचार के लिए नहीं लौटा सकते; धन विधेयक राज्यपाल की पूर्व सिफारिश पर ही पेश किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1 and 3 are correct):</b> This is incomplete as it ignores the Governor's power to return non-Money Bills for reconsideration (Option 2), which is a core constitutional provision under Article 200.<br>• <b>Option C (Only 2 is correct):</b> This is incorrect because it ignores the Governor's primary power to give assent (Option 1) or withhold it (Option 3), which are fundamental functions of the office.<br>• <b>Option D (Only 4 is correct):</b> This is factually wrong because the Governor is explicitly prohibited from returning a Money Bill for reconsideration. A Money Bill is introduced in the State Assembly only on the Governor's prior recommendation, making the 'return' power inapplicable.",
+      "hi": "• <b>विकल्प A (1 तथा 3 सही हैं):</b> यह अधूरा है क्योंकि यह राज्यपाल की गैर-धन विधेयकों को पुनर्विचार के लिए लौटाने की शक्ति (विकल्प 2) को अनदेखा करता है, जो अनुच्छेद 200 के तहत एक प्रमुख संवैधानिक प्रावधान है।<br>• <b>विकल्प C (केवल 2 सही है):</b> यह गलत है क्योंकि यह राज्यपाल की सहमति देने (विकल्प 1) या रोकने (विकल्प 3) की प्राथमिक शक्तियों को नजरअंदाज करता है, जो उनके कार्यालय के मौलिक कार्य हैं।<br>• <b>विकल्प D (केवल 4 सही है):</b> यह तथ्यात्मक रूप से गलत है क्योंकि राज्यपाल को धन विधेयक को पुनर्विचार के लिए लौटाने से स्पष्ट रूप से प्रतिबंधित किया गया है। धन विधेयक राज्यपाल की पूर्व सिफारिश पर ही पेश होता है, इसलिए उसे लौटाने का प्रश्न ही नहीं उठता।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 200 Powers:</b> The Governor has four options: (i) Assent, (ii) Withhold assent, (iii) Return for reconsideration (non-Money Bills only), (iv) Reserve for President's consideration.<br>• <b>Money Bill Exception:</b> Money Bills cannot be returned for reconsideration because they are introduced with the Governor's prior recommendation.<br>• <b>Presidential Reservation:</b> If a bill endangers the position of the High Court, the Governor MUST reserve it for the President's consideration.<br><b>Confusion Killer:</b><br>• <b>Governor's Veto (State) vs President's Veto (Centre):</b> The President can return a non-Money Bill for reconsideration, but if passed again, he is bound to give assent. Similarly, the Governor is bound to give assent if the State Legislature passes the returned bill again.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Money Bill Return Power</b> [BPSC / CDS]<br><b>Myth:</b> Students often think the Governor can return any bill to the legislature.<br><b>Reality:</b> Money Bills are an exception; they cannot be returned for reconsideration as they require prior recommendation.<br><b>Trap 2: Absolute Veto vs Suspensive Veto</b> [UPSC / BPSC]<br><b>Myth:</b> Confusing the Governor's power to withhold assent (Absolute Veto) with the power to return (Suspensive Veto).<br><b>Reality:</b> Both are distinct; withholding assent kills the bill, while returning it gives the legislature a chance to override the Governor's objection.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 200 की शक्तियाँ:</b> राज्यपाल के पास चार विकल्प हैं: (i) सहमति देना, (ii) सहमति रोकना, (iii) पुनर्विचार के लिए लौटाना (केवल गैर-धन विधेयक), (iv) राष्ट्रपति के विचारार्थ आरक्षित करना।<br>• <b>धन विधेयक अपवाद:</b> धन विधेयक को पुनर्विचार के लिए नहीं लौटाया जा सकता क्योंकि वे राज्यपाल की पूर्व सिफारिश पर ही पेश किए जाते हैं।<br>• <b>राष्ट्रपति के लिए आरक्षण:</b> यदि कोई विधेयक उच्च न्यायालय की स्थिति को खतरे में डालता है, तो राज्यपाल को उसे राष्ट्रपति के विचारार्थ आरक्षित करना ही होगा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राज्यपाल की वीटो (राज्य) बनाम राष्ट्रपति की वीटो (केंद्र):</b> राष्ट्रपति गैर-धन विधेयक को पुनर्विचार के लिए लौटा सकते हैं, लेकिन दोबारा पारित होने पर वे सहमति देने के लिए बाध्य हैं। इसी तरह, राज्यपाल भी दोबारा पारित विधेयक पर सहमति देने के लिए बाध्य हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: धन विधेयक लौटाने की शक्ति</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि राज्यपाल किसी भी विधेयक को विधायिका को लौटा सकते हैं।<br><b>सत्य:</b> धन विधेयक एक अपवाद है; इन्हें पुनर्विचार के लिए नहीं लौटाया जा सकता क्योंकि इनके लिए पूर्व सिफारिश अनिवार्य है।<br><b>ट्रैप 2: एब्सोल्यूट वीटो बनाम सस्पेंसिव वीटो</b> [UPSC / BPSC]<br><b>भ्रम:</b> सहमति रोकने की शक्ति (एब्सोल्यूट वीटो) और पुनर्विचार के लिए लौटाने की शक्ति (सस्पेंसिव वीटो) में भ्रम।<br><b>सत्य:</b> दोनों अलग हैं; सहमति रोकने से विधेयक समाप्त हो जाता है, जबकि लौटाने से विधायिका को राज्यपाल की आपत्ति को दरकिनार करने का मौका मिलता है।"
+    },
+    "didYouKnow": {
+      "en": "The Governor's power to reserve a bill for the President (Article 201) is a unique feature of the Indian federal structure, ensuring that state laws do not conflict with national interests or the Constitution. This power is discretionary and cannot be challenged in court.",
+      "hi": "राज्यपाल की राष्ट्रपति के लिए विधेयक आरक्षित करने की शक्ति (अनुच्छेद 201) भारतीय संघीय ढांचे की एक अनूठी विशेषता है, जो यह सुनिश्चित करती है कि राज्य के कानून राष्ट्रीय हितों या संविधान के साथ संघर्ष न करें। यह शक्ति विवेकाधीन है और इसे अदालत में चुनौती नहीं दी जा सकती।"
+    }
+  },
+  {
+    "id": "bpsc_aso_62",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "A Member of Parliament cannot ask:",
+      "hi": "एक संसद सदस्य नहीं पूछ सकता है:"
+    },
+    "options": {
+      "en": [
+        "A starred question",
+        "A question that is sub-judice",
+        "A short notice question",
+        "A supplementary question"
+      ],
+      "hi": [
+        "एक प्रश्न जो तारांकित है",
+        "एक प्रश्न जो न्यायालय में विचाराधीन है",
+        "अल्प सूचना पर प्रश्न",
+        "पूरक प्रश्न"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "Questions on matters sub-judice (pending before a court) are inadmissible in Parliament.",
+      "hi": "न्यायालय में विचाराधीन (Sub-judice) विषय पर संसद में प्रश्न नहीं पूछा जा सकता।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Sub-judice Rule):</b> Questions relating to matters that are sub-judice—meaning they are currently pending adjudication before any court of law or judicial tribunal—are strictly inadmissible in Parliament to prevent interference with the judicial process and preserve the independence of the judiciary.<br>• <b>Mechanism / Parliamentary Rules:</b> Under Rule 41 of the Rules of Procedure and Conduct of Business in Lok Sabha, a question must not ask for information on matters that are under judicial consideration; allowing it could prejudice ongoing trials or create conflicting institutional opinions.<br>• <b>Exam Application:</b> MPs have wide-ranging rights to question the executive, but this is subject to admissibility conditions like not seeking information on secret matters, not referring to individuals without substantive motions, and strictly avoiding sub-judice matters.",
+      "hi": "• <b>अवधारणा (विचाराधीन मामला नियम):</b> वे प्रश्न जो न्यायालय में विचाराधीन (sub-judice) हैं—यानी किसी अदालत या न्यायिक न्यायाधिकरण में जिन पर सुनवाई चल रही है—संसद में पूरी तरह से अस्वीकार्य होते हैं ताकि न्यायिक प्रक्रिया में हस्तक्षेप न हो और न्यायपालिका की स्वतंत्रता बनी रहे।<br>• <b>प्रक्रिया / संसदीय नियम:</b> लोकसभा की प्रक्रिया और कार्य संचालन नियमों के नियम 41 के तहत, कोई भी प्रश्न ऐसे मामलों पर जानकारी नहीं मांग सकता जो न्यायिक विचाराधीन हों; ऐसा करने से चल रहे मुकुदमों पर असर पड़ सकता है या विरोधाभासी विचार उत्पन्न हो सकते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> सांसदों को सरकार से सवाल पूछने का व्यापक अधिकार है, लेकिन यह स्वीकार्यता की शर्तों के अधीन है जैसे गुप्त मामलों पर जानकारी न मांगना, बिना ठोस प्रस्ताव के व्यक्तियों का जिक्र न करना, और सख्ती से विचाराधीन मामलों से बचना।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (A starred question):</b> Starred questions are completely permissible; they are marked by an asterisk (*) and require an oral answer on the floor of the House, followed by supplementary questions.<br>• <b>Option C (A short notice question):</b> Short notice questions are valid and permissible; they can be asked with shorter notice than the mandatory 10 days on matters of urgent public importance.<br>• <b>Option D (A supplementary question):</b> Supplementary questions are fully allowed and are a core feature of answering starred questions, where any MP can ask follow-up questions for immediate clarification.",
+      "hi": "• <b>विकल्प A (एक प्रश्न जो तारांकित है):</b> तारांकित प्रश्न पूरी तरह से वैध हैं; इन पर तारा (*) का निशान होता है और सदन में इनका मौखिक उत्तर दिया जाता है, जिसके बाद पूरक प्रश्न भी पूछे जा सकते हैं।<br>• <b>विकल्प C (अल्प सूचना पर प्रश्न):</b> अल्प सूचना प्रश्न वैध हैं; इन्हें तत्काल लोक महत्व के मामलों पर अनिवार्य 10 दिनों की सूचना से कम समय में पूछा जा सकता है।<br>• <b>विकल्प D (पूरक प्रश्न):</b> पूरक प्रश्न पूरी तरह से अनुमति प्राप्त हैं और तारांकित प्रश्नों के उत्तर का एक मुख्य हिस्सा हैं, जहाँ कोई भी सांसद तुरंत स्पष्टीकरण के लिए अनुवर्ती प्रश्न पूछ सकता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Question Hour:</b> The first hour of every parliamentary sitting is designated for Question Hour, where MPs ask questions and ministers give answers.<br>• <b>Types of Questions:</b> Classified mainly into Starred (oral answer, supplements allowed), Unstarred (written answer, no supplements), and Short Notice (asked with less than 10 days notice on urgent matters).<br>• <b>Admissibility Criteria:</b> Speaker of Lok Sabha / Chairman of Rajya Sabha decides the admissibility of questions based on established rules, ensuring they do not touch upon matters like secret state policies or sub-judice trials.<br><b>Confusion Killer:</b><br>• <b>Starred Question</b> (requires oral answer + allows supplementary questions) vs <b>Unstarred Question</b> (requires written answer + zero supplementary questions permitted) vs <b>Short Notice Question</b> (asked on urgent public matters with <10 days notice answered orally).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Sub-Judice Absolute Bar vs Privilege Committee Inquiry</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Students assume that because a matter is sub-judice in court, Parliament cannot discuss it under any circumstance.<br><b>Reality:</b> While questions/discussions on sub-judice matters are restricted during normal legislative business to avoid trial prejudice, Parliament can discuss judicial conduct through a formal removal motion of a judge (Article 124) or matters investigated by parliamentary committees under specific conditions.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्रश्न काल:</b> प्रत्येक संसदीय बैठक का पहला घंटा प्रश्न काल के लिए निर्धारित होता है, जहाँ सांसद प्रश्न पूछते हैं और मंत्री उत्तर देते हैं।<br>• <b>प्रश्नों के प्रकार:</b> मुख्य रूप से तारांकित (मौखिक उत्तर, पूरक प्रश्न अनुमति), अतारांकित (लिखित उत्तर, कोई पूरक प्रश्न नहीं), और अल्प सूचना (तत्काल मामलों पर 10 दिन से कम नोटिस पर) में वर्गीकृत।<br>• <b>स्वीकार्यता मानदंड:</b> लोकसभा अध्यक्ष / राज्यसभा सभापति स्थापित नियमों के आधार पर प्रश्नों की स्वीकार्यता तय करते हैं, यह सुनिश्चित करते हुए कि वे गुप्त मामलों या विचाराधीन मुकदमों को न छुएं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तारांकित प्रश्न</b> (मौखिक उत्तर + पूरक प्रश्न की अनुमति) बनाम <b>अतारांकित प्रश्न</b> (लिखित उत्तर + कोई पूरक प्रश्न नहीं) बनाम <b>अल्प सूचना प्रश्न</b> (तत्काल सार्वजनिक मामलों पर <10 दिन के नोटिस पर मौखिक उत्तर)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विचाराधीन मामला नियम बनाम संसद में न्यायाधीश महाभियोग चर्चा</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि चूँकि कोई मामला अदालत में विचाराधीन है, इसलिए संसद किसी भी परिस्थिति में उस पर चर्चा नहीं कर सकती।<br><b>सत्य:</b> हालाँकि सामान्य विधाई कार्य के दौरान विचाराधीन मामलों पर प्रश्न और चर्चा प्रतिबंधित होती है, लेकिन संसद किसी न्यायाधीश को हटाने के औपचारिक प्रस्ताव (अनुच्छेद 124) या विशेष संसदीय समिति की जाँच के तहत उन मामलों पर चर्चा कर सकती है।"
+    },
+    "didYouKnow": {
+      "en": "The tradition of Question Hour in Indian parliaments is an adaptation of the British Westminster model, serving as the most effective instrument of parliamentary control over executive accountability. Interestingly, the first hour of the Indian Lok Sabha sitting has accommodated Question Hour since 1952, though Zero Hour (the time immediately following Question Hour) is an Indian innovation unique to world parliamentary procedures.",
+      "hi": "भारतीय संसदों में प्रश्न काल की परंपरा ब्रिटिश वेस्टमिंस्टर मॉडल का एक रूप है, जो कार्यपालिका की जवाबदेही पर संसदीय नियंत्रण का सबसे प्रभावी साधन है। दिलचस्प बात यह है कि 1952 से भारतीय लोकसभा की बैठक का पहला घंटा प्रश्न काल के लिए तय किया गया है, जबकि शून्यकाल (प्रश्न काल के तुरंत बाद का समय) विश्व संसदीय प्रक्रियाओं में पूरी तरह से एक भारतीय नवाचार है।"
+    }
+  },
+  {
+    "id": "bpsc_aso_75",
+    "subject": "Polity",
+    "topic": "High Court",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Who has the power to transfer a Judge from one High Court to another?",
+      "hi": "किसे एक न्यायाधीश को एक से दूसरे उच्च न्यायालय में स्थानान्तरित करने की शक्ति प्राप्त है?"
+    },
+    "options": {
+      "en": [
+        "Parliament",
+        "Prime Minister's Office",
+        "President",
+        "Chief Justice of High Court"
+      ],
+      "hi": [
+        "संसद",
+        "प्रधानमंत्री कार्यालय",
+        "राष्ट्रपति",
+        "उच्च न्यायालय के मुख्य न्यायाधीश"
+      ]
+    },
+    "correct": 2,
+    "explanation": {
+      "en": "Under Article 222, the President transfers High Court Judges.",
+      "hi": "अनुच्छेद 222 के तहत राष्ट्रपति उच्च न्यायालय के न्यायाधीशों का स्थानांतरण करता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Under <b>Article 222(1)</b> of the Constitution of India, the <b>President</b> is empowered to transfer a Judge from one High Court to any other High Court in the country after mandatory consultation with the Chief Justice of India (CJI).<br>• <b>Mechanism / Key Facts:</b> Following the Supreme Court's verdict in the <i>Third Judges Case (1998)</i>, the CJI's opinion requires institutional consultation with a Collegium consisting of the CJI and the <b>four senior-most judges</b> of the Supreme Court, alongside consulting the Chief Justices of both High Courts involved (the High Court from which transfer occurs and the High Court to which transfer is made).<br>• <b>Exam Application:</b> Article 222(2) also stipulates that when a judge is so transferred, they are entitled to receive a compensatory allowance determined by Parliament by law. The power to order transfer rests strictly with the President, acting on the Collegium's binding recommendation.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान के <b>अनुच्छेद 222(1)</b> के अंतर्गत, <b>राष्ट्रपति</b> को भारत के मुख्य न्यायाधीश (CJI) से परामर्श के उपरांत किसी उच्च न्यायालय के न्यायाधीश का स्थानांतरण किसी अन्य उच्च न्यायालय में करने की अनन्य शक्ति प्राप्त है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> <i>तीसरे न्यायाधीश मामले (1998)</i> के अनुसार, CJI द्वारा दिया जाने वाला परामर्श सर्वोच्च न्यायालय के <b>चार वरिष्ठतम न्यायाधीशों</b> के कॉलेजियम की राय पर आधारित होता है। इसके साथ ही दोनों संबंधित उच्च न्यायालयों (जहाँ से स्थानांतरण हो रहा है और जहाँ भेजा जा रहा है) के मुख्य न्यायाधीशों से भी परामर्श लिया जाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> अनुच्छेद 222(2) के अनुसार स्थानांतरित न्यायाधीश को संसद द्वारा निर्धारित विशेष प्रतिपूरक भत्ता प्राप्त करने का अधिकार होता है। औपचारिक स्थानांतरण आदेश केवल भारत के राष्ट्रपति द्वारा ही जारी किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Parliament):</b> Parliament can legislate on High Court jurisdiction (Article 230), establish common High Courts (Article 231), or initiate removal proceedings via impeachment (Article 124(4) read with 217(1)(b)), but has no constitutional power to transfer judges.<br>• <b>Option B (Prime Minister's Office):</b> The executive branch processes judicial appointment and transfer files through the Union Law Ministry, but the Prime Minister's Office has no independent constitutional authority to order judicial transfers.<br>• <b>Option D (Chief Justice of High Court):</b> A High Court Chief Justice allocates benches and rosters within their own High Court (Master of the Roster) and may request retired judges to sit under Article 224A, but possesses zero authority to transfer judges across High Courts.",
+      "hi": "• <b>विकल्प A (संसद):</b> संसद उच्च न्यायालयों के क्षेत्राधिकार का विस्तार कर सकती है (अनुच्छेद 230), दो या अधिक राज्यों के लिए साझा उच्च न्यायालय बना सकती है (अनुच्छेद 231), या महाभियोग चला सकती है, किंतु न्यायाधीशों का स्थानांतरण नहीं कर सकती।<br>• <b>विकल्प B (प्रधानमंत्री कार्यालय):</b> केंद्रीय कानून मंत्रालय और पीएमओ प्रशासनिक प्रक्रिया में शामिल होते हैं, किंतु संविधान न्यायाधीशों के स्थानांतरण की कोई स्वतंत्र शक्ति प्रधानमंत्री कार्यालय को नहीं देता।<br>• <b>विकल्प D (उच्च न्यायालय के मुख्य न्यायाधीश):</b> उच्च न्यायालय के मुख्य न्यायाधीश अपने न्यायालय में पीठों का आवंटन (Master of Roster) करते हैं और अनुच्छेद 224A के तहत सेवानिवृत्त जजों को बुला सकते हैं, किंतु अन्य उच्च न्यायालय में स्थानांतरण करने का अधिकार उनके पास नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 217:</b> Appointment and conditions of the office of a Judge of a High Court (appointed by the President by warrant under hand and seal).<br>• <b>Article 222:</b> Transfer of a Judge from one High Court to another High Court by the President after CJI consultation.<br>• <b>Collegium Composition for HC Transfers:</b> CJI + <b>4 senior-most judges</b> of the Supreme Court (Note: For regular HC appointments, the SC Collegium is CJI + 2 senior-most judges, but for HC TRANSFERS it requires 4 senior-most judges).<br><b>Confusion Killer:</b><br>• <b>Appointment of HC Judges</b> (President consults CJI, Governor of the State, and Chief Justice of that HC under Art 217) vs <b>Transfer of HC Judges</b> (President consults CJI and Collegium under Art 222; Governor plays NO role in transfer) vs <b>Oath of HC Judges</b> (Administered by the <b>Governor</b> of the State under Art 219, NOT the President).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Who Administers Oath vs Who Appoints/Transfers</b> [BPSC / State PCS]<br><b>Myth:</b> Since the President appoints and transfers High Court judges, the President also administers their oath.<br><b>Reality:</b> High Court judges are appointed and transferred by the <b>President</b>, but their oath of office is administered by the <b>Governor of the State</b> (or person appointed by him) under <b>Article 219</b>.<br><b>Trap 2: SC Collegium Size Trap (Appointment vs Transfer)</b> [UPSC / BPSC]<br><b>Myth:</b> The SC Collegium always consists of CJI + 2 senior-most judges for all High Court matters.<br><b>Reality:</b> For appointing High Court judges, the Collegium is CJI + <b>2 senior-most</b> SC judges; but for <b>transferring</b> High Court judges, the Collegium must consist of CJI + <b>4 senior-most</b> SC judges.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 217:</b> उच्च न्यायालय के न्यायाधीशों की नियुक्ति (राष्ट्रपति द्वारा अपने हस्ताक्षर और मुद्रा सहित अधिपत्र द्वारा)।<br>• <b>अनुच्छेद 222:</b> एक उच्च न्यायालय से दूसरे उच्च न्यायालय में न्यायाधीश का स्थानांतरण (राष्ट्रपति द्वारा CJI से परामर्श के बाद)।<br>• <b>स्थानांतरण कॉलेजियम संरचना:</b> भारत के मुख्य न्यायाधीश (CJI) + सर्वोच्च न्यायालय के <b>4 वरिष्ठतम न्यायाधीश</b> (ध्यान रहे: उच्च न्यायालय में नई नियुक्ति हेतु CJI + 2 वरिष्ठ जज होते हैं, किंतु स्थानांतरण हेतु 4 वरिष्ठ जज अनिवार्य हैं)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नियुक्ति</b> (अनुच्छेद 217: राष्ट्रपति द्वारा CJI, संबंधित राज्य के राज्यपाल और HC के मुख्य न्यायाधीश से परामर्श) बनाम <b>स्थानांतरण</b> (अनुच्छेद 222: राष्ट्रपति द्वारा केवल CJI/कॉलेजियम से परामर्श; राज्यपाल की कोई भूमिका नहीं) बनाम <b>शपथ</b> (अनुच्छेद 219: <b>राज्यपाल</b> द्वारा दिलाई जाती है, राष्ट्रपति द्वारा नहीं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: नियुक्ति/स्थानांतरण बनाम शपथ</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र मान लेते हैं कि जब नियुक्ति और स्थानांतरण राष्ट्रपति करते हैं, तो शपथ भी राष्ट्रपति ही दिलाते होंगे।<br><b>सत्य:</b> उच्च न्यायालय के न्यायाधीशों की नियुक्ति और स्थानांतरण <b>राष्ट्रपति</b> करते हैं, परंतु उन्हें पद की शपथ <b>संबंधित राज्य के राज्यपाल</b> (अनुच्छेद 219) दिलाते हैं।<br><b>ट्रैप 2: कॉलेजियम के आकार का जाल</b> [UPSC / BPSC]<br><b>भ्रम:</b> उच्च न्यायालय के सभी मामलों में कॉलेजियम CJI + 2 जजों का होता है।<br><b>सत्य:</b> उच्च न्यायालय में नियुक्ति की सिफारिश हेतु CJI + 2 वरिष्ठ जज होते हैं, लेकिन उच्च न्यायालय के न्यायाधीशों के <b>स्थानांतरण</b> के लिए CJI + <b>4 वरिष्ठतम जजों</b> की राय अनिवार्य होती है।"
+    },
+    "didYouKnow": {
+      "en": "In the landmark <i>Union of India v. Sankalchand Himatlal Sheth (1977)</i> and <i>S.P. Gupta (First Judges Case, 1981)</i>, the Supreme Court ruled that judicial transfers cannot be used as a weapon of punishment by the executive, establishing that every transfer must strictly serve public interest and the better administration of justice.",
+      "hi": "ऐतिहासिक <i>संकालचंद सेठ वाद (1977)</i> और <i>एस.पी. गुप्ता वाद (1981)</i> में सर्वोच्च न्यायालय ने स्पष्ट व्यवस्था दी थी कि कार्यपालिका द्वारा न्यायाधीशों के स्थानांतरण का उपयोग दंडात्मक हथियार के रूप में नहीं किया जा सकता; स्थानांतरण केवल जनहित और न्याय प्रशासन की बेहतरी के लिए ही हो सकता है।"
+    }
+  },
+  {
+    "id": "bpsc_aso_93",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which committee is NOT related to the Panchayati Raj system?",
+      "hi": "निम्नलिखित में से कौन-सी समिति पंचायती व्यवस्था से सम्बन्धित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "G. V. K. Rao Committee",
+        "Swaran Singh Committee",
+        "L. M. Singhvi Committee",
+        "Ashok Mehta Committee"
+      ],
+      "hi": [
+        "जी. वी. के. राव समिति",
+        "स्वर्ण सिंह समिति",
+        "एल. एम. सिंघवी समिति",
+        "अशोक मेहता समिति"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "Swaran Singh Committee is associated with Fundamental Duties.",
+      "hi": "स्वर्ण सिंह समिति मौलिक कर्तव्यों से संबंधित है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Role of Swaran Singh Committee):</b> Constituted in <b>1976</b> by Prime Minister Indira Gandhi's government during the Internal Emergency (1975–77), the <b>Sardar Swaran Singh Committee</b> was specifically tasked with studying and recommending <b>Fundamental Duties</b> of Indian citizens—it had <b>nothing to do with Panchayati Raj</b>.<br>• <b>Constitutional Outcome:</b> Accepting most of its suggestions, Parliament enacted the <b>42nd Constitutional Amendment Act, 1976</b> (the 'Mini-Constitution'), inserting <b>Part IV-A</b> and <b>Article 51A</b> containing <b>10 Fundamental Duties</b> (inspired by the <b>USSR Constitution</b>). Later, the <b>86th Amendment Act, 2002</b> added the 11th duty (Article 51A(k) — providing education opportunities for children aged 6–14 years).<br>• <b>Exam Application:</b> Because the question asks which committee is <b>NOT</b> related to Panchayati Raj, <b>Swaran Singh Committee (Option B)</b> is unambiguously correct—while all other three options (G. V. K. Rao, L. M. Singhvi, and Ashok Mehta) are classic Panchayati Raj committees.",
+      "hi": "• <b>अवधारणा (स्वर्ण सिंह समिति का वास्तविक उद्देश्य):</b> <b>1976</b> में आंतरिक आपातकाल (1975–77) के दौरान इंदिरा गांधी सरकार द्वारा गठित <b>सरदार स्वर्ण सिंह समिति</b> का कार्य भारतीय नागरिकों के <b>मौलिक कर्तव्यों (Fundamental Duties)</b> की सिफारिश करना था—इसका <b>पंचायती राज व्यवस्था से कोई संबंध नहीं</b> था।<br>• <b>संवैधानिक परिणाम:</b> इसकी अधिकांश सिफारिशों को स्वीकार करते हुए संसद ने <b>42वाँ संविधान संशोधन अधिनियम, 1976</b> ('लघु संविधान') पारित किया, जिसके तहत संविधान में <b>भाग IV-A</b> और <b>अनुच्छेद 51A</b> जोड़कर <b>10 मौलिक कर्तव्य</b> शामिल किए गए (जो <b>सोवियत संघ / USSR के संविधान</b> से प्रेरित हैं)। बाद में <b>86वें संशोधन (2002)</b> द्वारा 11वाँ मौलिक कर्तव्य (6–14 वर्ष के बच्चों की शिक्षा से जुड़ा, अनुच्छेद 51A(k)) जोड़ा गया।<br>• <b>परीक्षा अनुप्रयोग:</b> चूँकि प्रश्न पूछ रहा है कि कौन-सी समिति पंचायती राज से <b>संबंधित नहीं</b> है, इसलिए <b>स्वर्ण सिंह समिति (विकल्प B)</b> पूरी तरह सही है—जबकि शेष तीनों समितियाँ (जी. वी. के. राव, एल. एम. सिंघवी और अशोक मेहता) पंचायती राज सुधारों से जुड़ी हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (G. V. K. Rao Committee, 1985):</b> Appointed by the Planning Commission to review rural development and poverty alleviation administration. Famously described the over-bureaucratized Panchayati Raj setup as <b>'grass without roots'</b> and recommended strengthening the Zila Parishad as the pivotal district body along with creating the post of District Development Commissioner.<br>• <b>Option C (L. M. Singhvi Committee, 1986):</b> Appointed by the Rajiv Gandhi government on 'Revitalisation of Panchayati Raj Institutions for Democracy and Development'. It was the first committee to strongly recommend granting <b>Constitutional Status</b> to Panchayati Raj Institutions, recognizing the <b>Gram Sabha</b> as the embodiment of direct democracy, and establishing Nyaya Panchayats.<br>• <b>Option D (Ashok Mehta Committee, 1977):</b> Appointed by the Janata Party government; recommended replacing the 3-tier system with a <b>2-tier system</b> (Zila Parishad at district level and Mandal Panchayat for 15,000–20,000 population), allowing political parties to participate officially in Panchayat elections, and reserving seats for SCs/STs.",
+      "hi": "• <b>विकल्प A (जी. वी. के. राव समिति, 1985):</b> योजना आयोग द्वारा ग्रामीण विकास और गरीबी उन्मूलन के प्रशासनिक ढाँचे की समीक्षा हेतु गठित। इसने अत्यधिक नौकरशाही वाले ढाँचे को प्रसिद्ध रूप से <b>'बिना जड़ की घास' (Grass without roots)</b> कहा और ज़िला परिषद को मुख्य केंद्र बनाने तथा ज़िला विकास आयुक्त पद सृजित करने की सिफारिश की।<br>• <b>विकल्प C (एल. एम. सिंघवी समिति, 1986):</b> राजीव गांधी सरकार द्वारा 'लोकतंत्र व विकास के लिए पंचायती राज संस्थाओं के पुनरोद्धार' हेतु गठित। इसी समिति ने सबसे पहले पंचायती राज को <b>संवैधानिक दर्जा</b> देने, <b>ग्राम सभा</b> को प्रत्यक्ष लोकतंत्र की आत्मा मानने और न्याय पंचायतों की स्थापना की ठोस सिफारिश की।<br>• <b>विकल्प D (अशोक मेहता समिति, 1977):</b> जनता पार्टी सरकार द्वारा गठित; इसने त्रि-स्तरीय के स्थान पर <b>द्वि-स्तरीय व्यवस्था</b> (ज़िला स्तर पर ज़िला परिषद और 15,000–20,000 आबादी पर मंडल पंचायत), पंचायत चुनावों में राजनीतिक दलों की खुली भागीदारी और SC/ST आरक्षण की सिफारिश की।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Master Chronology of Panchayati Raj Committees:</b> <b>Balwant Rai Mehta (1957)</b> → 3-tier system (first launched in Nagaur, Rajasthan on 2 October 1959); <b>Ashok Mehta (1977)</b> → 2-tier system; <b>G. V. K. Rao (1985)</b> → 'grass without roots' & pivotal Zila Parishad; <b>L. M. Singhvi (1986)</b> → Constitutional status; <b>P. K. Thungon & Gadgil (1988)</b> → Constitutional recognition & fixed 5-year term.<br>• <b>73rd Constitutional Amendment Act, 1992:</b> Enforced on <b>24 April 1993</b> (celebrated as <b>National Panchayati Raj Day</b>). Added <b>Part IX (Articles 243 to 243-O)</b> and the <b>11th Schedule (29 functional subjects)</b>; mandates <b>1/3rd reservation for women</b> (Bihar was the first state in 2006 to grant <b>50%</b> reservation to women in PRIs).<br>• <b>Swaran Singh Committee Unadopted Ideas:</b> It originally suggested <b>8 duties</b>, including duty to pay taxes, punishment/penalty for non-compliance, and immunity of such laws from Fundamental Rights challenge—Parliament rejected all three penalty/tax proposals while enacting 10 duties.<br><b>Confusion Killer:</b><br>• <b>Swaran Singh Committee (1976 — Fundamental Duties, Part IV-A, Art 51A)</b> vs <b>Balwant Rai Mehta (1957 — 3-tier Panchayati Raj)</b> vs <b>Ashok Mehta (1977 — 2-tier Panchayati Raj)</b> vs <b>L. M. Singhvi (1986 — Constitutional Status for PRIs)</b>. Remember the chronology mnemonic <b>B-A-G-L-T</b> (Balwant → Ashok → GVK Rao → LM Singhvi → Thungon).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Swaran Singh Committee = 8 Duties vs 10 vs 11 Duties</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants blindly answer that Swaran Singh Committee recommended 10 (or all 11) Fundamental Duties currently in Article 51A.<br><b>Reality:</b> Swaran Singh Committee proposed only <b>8 Fundamental Duties</b> (including paying taxes). The 42nd Amendment (1976) enacted <b>10 duties</b> (dropping taxes & penalties), and the <b>11th duty</b> was added later by the 86th Amendment (2002).<br><b>Trap 2: Who Recommended Constitutional Status First?</b> [BPSC / UPPCS / SSC]<br><b>Myth:</b> Because Balwant Rai Mehta is called the 'Architect of Panchayati Raj', students assume his committee recommended constitutional status.<br><b>Reality:</b> Balwant Rai Mehta (1957) recommended the <b>3-tier democratic decentralisation structure</b> (adopted without constitutional status). The first committee to strongly push for <b>constitutional recognition</b> was <b>L. M. Singhvi (1986)</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पंचायती राज समितियों का क्रम:</b> <b>बलवंत राय मेहता (1957)</b> → त्रि-स्तरीय व्यवस्था (पहली बार नागौर, राजस्थान में 2 अक्टूबर 1959 को लागू); <b>अशोक मेहता (1977)</b> → द्वि-स्तरीय व्यवस्था; <b>जी. वी. के. राव (1985)</b> → 'बिना जड़ की घास' व शक्तिशाली ज़िला परिषद; <b>एल. एम. सिंघवी (1986)</b> → संवैधानिक दर्जा; <b>पी. के. थुंगन व गाडगिल (1988)</b> → संवैधानिक मान्यता और निश्चित 5 वर्ष कार्यकाल।<br>• <b>73वाँ संविधान संशोधन अधिनियम, 1992:</b> <b>24 अप्रैल 1993</b> से लागू (इसी दिन <b>राष्ट्रीय पंचायती राज दिवस</b> मनाया जाता है)। इसने <b>भाग IX (अनुच्छेद 243 से 243-O)</b> और <b>11वीं अनुसूची (29 विषय)</b> जोड़े। इसमें महिलाओं के लिए न्यूनतम <b>एक-तिहाई (33%) आरक्षण</b> अनिवार्य है (बिहार 2006 में महिलाओं को <b>50%</b> आरक्षण देने वाला देश का पहला राज्य बना)।<br>• <b>स्वर्ण सिंह समिति की अस्वीकृत सिफारिशें:</b> इसने मूलतः <b>8 कर्तव्यों</b> का सुझाव दिया था, जिसमें कर चुकाने का कर्तव्य और कर्तव्य न मानने पर दंड/जुर्माने का प्रावधान भी था—संसद ने कर व दंड वाले सुझावों को अस्वीकार कर 10 मौलिक कर्तव्य जोड़े।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्वर्ण सिंह समिति (1976 — मौलिक कर्तव्य, भाग IV-A, अनु. 51A)</b> बनाम <b>बलवंत राय मेहता (1957 — त्रि-स्तरीय पंचायत)</b> बनाम <b>अशोक मेहता (1977 — द्वि-स्तरीय पंचायत)</b> बनाम <b>एल. एम. सिंघवी (1986 — संवैधानिक दर्जा)</b>। क्रम याद रखने का सूत्र: <b>B-A-G-L-T</b> (बलवंत → अशोक → जी.वी.के. राव → एल.एम. सिंघवी → थुंगन)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्वर्ण सिंह समिति — 8 कर्तव्य बनाम 10 बनाम 11</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र सीधे मान लेते हैं कि स्वर्ण सिंह समिति ने अनुच्छेद 51A के 10 (या सभी 11) मौलिक कर्तव्यों की सिफारिश की थी।<br><b>सत्य:</b> स्वर्ण सिंह समिति ने केवल <b>8 मौलिक कर्तव्य</b> सुझाए थे (जिनमें कर देना भी शामिल था)। 42वें संशोधन (1976) से <b>10 कर्तव्य</b> जोड़े गए (कर व दंड हटाकर), जबकि <b>11वाँ कर्तव्य</b> 86वें संशोधन (2002) द्वारा जोड़ा गया।<br><b>ट्रैप 2: संवैधानिक दर्जे की पहली सिफारिश किसने की?</b> [BPSC / UPPCS / SSC]<br><b>भ्रम:</b> 'पंचायती राज के शिल्पी' कहे जाने के कारण छात्र मान लेते हैं कि बलवंत राय मेहता समिति ने संवैधानिक दर्जे की सिफारिश की थी।<br><b>सत्य:</b> बलवंत राय मेहता (1957) ने केवल <b>त्रि-स्तरीय लोकतांत्रिक विकेंद्रीकरण</b> का ढाँचा सुझाया था। <b>संवैधानिक मान्यता</b> की सबसे पहले ठोस सिफ़ारिश <b>एल. एम. सिंघवी समिति (1986)</b> ने की थी।"
+    },
+    "didYouKnow": {
+      "en": "Originally, India's Constitution had no Fundamental Duties at all—our founding fathers believed rights and civic sense naturally coexisted, and Fundamental Duties were added 26 years later only via the Swaran Singh Committee during the Emergency. Like DPSPs, Fundamental Duties are non-justiciable (you cannot be directly sued for ignoring them), though Parliament enforces specific ones through ordinary laws such as the Prevention of Insults to National Honour Act, 1971 and the Wildlife Protection Act, 1972.",
+      "hi": "मूल भारतीय संविधान में मौलिक कर्तव्य शामिल नहीं थे; इन्हें संविधान लागू होने के 26 वर्ष बाद आपातकाल के दौरान स्वर्ण सिंह समिति की सिफारिश पर जोड़ा गया। नीति-निदेशक तत्वों (DPSP) की तरह मौलिक कर्तव्य भी गैर-वादयोग्य (Non-justiciable) हैं, अर्थात् इनके उल्लंघन पर सीधे न्यायालय में मुकदमा नहीं हो सकता—फिर भी संसद साधारण कानूनों (जैसे राष्ट्रीय गौरव अपमान निवारण अधिनियम, 1971 और वन्यजीव संरक्षण अधिनियम, 1972) के माध्यम से इनमें से कई को लागू करती है।"
+    }
+  },
+  {
+    "id": "bpsc_aso_112",
+    "subject": "Polity",
+    "topic": "Municipalities (74th Amendment)",
+    "exams": [
+      "BPSC",
+      "BPSC ASO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Consider:\n1. Election to constitute a Municipality shall be completed before 6 months from its dissolution.\n2. Election shall be held 3 months prior to expiry.\n3. A Municipality constituted upon premature dissolution continues only for the remainder of the period.\n4. Newly constituted Municipality after dissolution runs for full 5 years.\nWhich are correct?",
+      "hi": "कथनों पर विचार कीजिए:\n1. नगरपालिका का गठन करने हेतु निर्वाचन इसके विघटन से छह माह की अवधि पूर्ण होने से पूर्व पूरा हो जाएगा।\n2. निर्वाचन समाप्ति अवधि से तीन माह पूर्व हो जाना चाहिए।\n3. समय से पूर्व विघटित नगरपालिका के स्थान पर गठित नगरपालिका केवल शेष बचे हुए समय तक चलेगी।\n4. विघटन के बाद नयी नगरपालिका पाँच वर्षों के लिए गठित होगी।\nइनमें से:"
+    },
+    "options": {
+      "en": [
+        "Only 2 is correct",
+        "1 and 3 are correct",
+        "Only 4 is correct",
+        "2 and 4 are correct"
+      ],
+      "hi": [
+        "केवल 2 सही है",
+        "1 तथा 3 सही हैं",
+        "केवल 4 सही है",
+        "2 तथा 4 सही हैं"
+      ]
+    },
+    "correct": 1,
+    "explanation": {
+      "en": "Under Article 243U, statements 1 and 3 are constitutional provisions.",
+      "hi": "अनुच्छेद 243U के अनुसार कथन 1 और 3 सही हैं।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Under <b>Article 243U</b> of the Constitution of India (inserted by the 74th Constitutional Amendment Act, 1992), every Municipality has a fixed five-year duration from the date appointed for its first meeting, unless dissolved sooner under state law.<br>• <b>Mechanism / Key Facts:</b> Article 243U(3) explicitly mandates two clear election deadlines: (a) An election to constitute a Municipality must be completed <b>before the expiry of its duration</b> of five years; and (b) in case of premature dissolution, the election must be completed <b>before the expiration of a period of 6 months</b> from the date of its dissolution (confirming <b>Statement 1 is correct</b> and Statement 2 is incorrect). Furthermore, Article 243U(4) provides that a Municipality constituted upon the dissolution of a Municipality before the expiration of its duration shall continue <b>only for the remainder of the period</b> for which the dissolved Municipality would have continued had it not been so dissolved (confirming <b>Statement 3 is correct</b> and Statement 4 is incorrect).<br>• <b>Exam Application:</b> A crucial proviso to Article 243U(3) states that if the remainder of the period for which the dissolved Municipality would have continued is <b>less than six months</b>, it is not necessary to hold any intermediate election for constituting the Municipality for that short period.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान के <b>अनुच्छेद 243U</b> (74वां संविधान संशोधन अधिनियम, 1992 द्वारा अंतःस्थापित) के तहत प्रत्येक नगरपालिका अपनी पहली बैठक की तारीख से 5 वर्ष की अवधि तक कार्य करती है, जब तक कि राज्य विधि के तहत उसे पहले विघटित न कर दिया जाए।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अनुच्छेद 243U(3) चुनाव कराने की दो स्पष्ट समय-सीमाएं तय करता है: (क) सामान्य 5 वर्ष की अवधि समाप्त होने से पूर्व चुनाव पूरा होना चाहिए, और (ख) यदि नगरपालिका समय से पूर्व विघटित कर दी जाती है, तो विघटन की तारीख से <b>6 माह की अवधि समाप्त होने से पूर्व</b> निर्वाचन पूरा करना अनिवार्य है (अतः <b>कथन 1 सही है</b> तथा कथन 2 गलत है)। इसके अतिरिक्त, अनुच्छेद 243U(4) स्पष्ट करता है कि समय से पूर्व विघटन के बाद गठित नई नगरपालिका केवल <b>मूल 5 वर्ष की शेष बची अवधि (Remainder of the period)</b> तक ही कार्य करेगी (अतः <b>कथन 3 सही है</b> तथा कथन 4 गलत है)।<br>• <b>परीक्षा अनुप्रयोग:</b> अनुच्छेद 243U(3) का एक महत्वपूर्ण परंतुक (Proviso) यह भी है कि यदि विघटित नगरपालिका का शेष बचा हुआ कार्यकाल <b>6 महीने से कम</b> है, तो उस छोटी अवधि के लिए मध्यावधि चुनाव कराना आवश्यक नहीं होता।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Only 2 is correct):</b> Incorrect because Statement 2 asserts election must be held 3 months prior to expiry, which is a fabricated figure; the Constitution uses the phrase 'before the expiry of its duration' or 'within 6 months of dissolution' (Article 243U(3)).<br>• <b>Option C (Only 4 is correct):</b> Incorrect because Statement 4 claims the newly constituted Municipality runs for a full 5 years, which violates Article 243U(4); a municipality formed after premature dissolution serves solely for the unexpired remnant term.<br>• <b>Option D (2 and 4 are correct):</b> Incorrect because both statements are demonstrably false under Article 243U of Part IX-A of the Constitution.",
+      "hi": "• <b>विकल्प A (केवल 2 सही है):</b> गलत है क्योंकि कथन 2 कहता है कि चुनाव 3 माह पूर्व होना चाहिए, जबकि संविधान में 3 माह का कोई उल्लेख नहीं है; संविधान 'अवधि की समाप्ति से पूर्व' तथा 'विघटन से 6 माह के भीतर' की शर्त रखता है।<br>• <b>विकल्प C (केवल 4 सही है):</b> गलत है क्योंकि कथन 4 दावा करता है कि विघटन के बाद बनी नई नगरपालिका पूरे 5 वर्षों तक चलेगी, जो अनुच्छेद 243U(4) का सीधा उल्लंघन है; मध्यावधि चुनाव से बनी संस्था केवल शेष कार्यकाल पूरा करती है।<br>• <b>विकल्प D (2 तथा 4 सही हैं):</b> गलत है क्योंकि भारतीय संविधान के भाग IX-A के अनुच्छेद 243U के अनुसार ये दोनों ही कथन पूरी तरह त्रुटिपूर्ण हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Panchayats vs Municipalities Duration Parallel:</b> The duration and dissolution rules for Panchayats under <b>Article 243E</b> and Municipalities under <b>Article 243U</b> are completely identical word-for-word in the Constitution.<br>• <b>Remainder Term Rule:</b> If a Municipality is dissolved after 3 years, the newly elected body holds office only for the remaining 2 years—never a fresh 5-year span.<br>• <b>The Less Than 6 Months Exception:</b> If a Municipality is dissolved when only 4 months of its original term remain, no bye-election is held; the general election is held at the end of the regular 5-year cycle.<br><b>Confusion Killer:</b><br>• <b>Dissolution of Municipality/Panchayat</b> (Article 243E & 243U: Reconstituted body runs ONLY for remainder period) vs <b>Dissolution of Lok Sabha / State Legislative Assembly</b> (Article 83 & 172: Newly elected Lok Sabha or Assembly ALWAYS enjoys a fresh, full term of 5 years).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Fresh 5 Years vs Remainder Term</b> [BPSC / UPPSC / CDS]<br><b>Myth:</b> Whenever any constitutional body in India is elected after dissolution, it begins a brand new 5-year tenure.<br><b>Reality:</b> Only Lok Sabha and Vidhan Sabhas start a fresh 5-year term. Local bodies (Panchayats & Municipalities) reconstituted after premature dissolution serve ONLY for the residual unexpired portion of the original 5 years.<br><b>Trap 2: The 'Less than 6 Months Left' Mandatory Election Myth</b> [BPSC / State PCS]<br><b>Myth:</b> Elections must ALWAYS take place within 6 months of dissolution, without exception.<br><b>Reality:</b> If the remaining term of the dissolved local body is less than 6 months, holding an election is NOT mandatory at all until the regular general election cycle.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पंचायत व नगरपालिका समानता:</b> पंचायतों के कार्यकाल (<b>अनुच्छेद 243E</b>) और नगरपालिकाओं के कार्यकाल (<b>अनुच्छेद 243U</b>) के संवैधानिक नियम अक्षरशः एक समान हैं।<br>• <b>शेष कार्यकाल का नियम:</b> यदि कोई नगरपालिका 3 वर्ष बाद विघटित होती है, तो मध्यावधि चुनाव से गठित नई नगरपालिका केवल शेष 2 वर्ष के लिए ही कार्य करेगी, पूरे 5 वर्ष के लिए नहीं।<br>• <b>6 माह से कम का अपवाद:</b> यदि विघटित नगरपालिका का कार्यकाल केवल 4 माह बचा हो, तो मध्यावधि चुनाव कराना आवश्यक नहीं होता; सीधे आम चुनाव कराया जाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्थानीय निकाय (पंचायत / नगरपालिका):</b> अनुच्छेद 243E व 243U के तहत विघटन के बाद गठित निकाय केवल <b>शेष बचे समय</b> के लिए रहता है बनाम <b>लोकसभा / विधानसभा:</b> अनुच्छेद 83 व 172 के तहत विघटन के बाद निर्वाचित नई लोकसभा या विधानसभा पूरे <b>नए 5 वर्षों</b> के लिए कार्य करती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'नए 5 वर्ष' बनाम 'शेष कार्यकाल'</b> [BPSC / UPPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि भारत में किसी भी सदन या संस्था का चुनाव होने पर वह नए 5 वर्ष के लिए बनती है।<br><b>सत्य:</b> लोकसभा और विधानसभा का नया चुनाव पूरे 5 साल के लिए होता है, किंतु पंचायत और नगरपालिका समय पूर्व विघटन के बाद केवल <i>शेष अवधि</i> के लिए बनती हैं।<br><b>ट्रैप 2: 6 माह से कम समय बचे होने पर चुनाव की अनिवार्यता</b> [BPSC / State PCS]<br><b>भ्रम:</b> विघटन होते ही हर हाल में 6 माह के भीतर चुनाव कराना अनिवार्य है।<br><b>सत्य:</b> यदि मूल 5 वर्ष का कार्यकाल समाप्त होने में 6 महीने से कम का समय शेष रह गया हो, तो अंतरिम चुनाव कराना कतई अनिवार्य नहीं है।"
+    },
+    "didYouKnow": {
+      "en": "Before the 74th Amendment in 1992, state governments routinely dissolved municipal bodies arbitrarily and delayed elections for decades (for example, the Patna Municipal Corporation and Calcutta Municipal Corporation experienced long multi-year dissolutions), prompting Parliament to constitutionally mandate the strict 6-month election rule under Article 243U.",
+      "hi": "1992 के 74वें संशोधन से पहले, राज्य सरकारें नगरपालिकाओं को अपनी मर्जी से भंग कर देती थीं और दशकों तक चुनाव नहीं कराती थीं (जैसे पटना नगर निगम को वर्षों तक प्रशासक के अधीन रखा गया था), इसी मनमानी को रोकने के लिए अनुच्छेद 243U में 6 महीने की सख्त बाध्यता जोड़ी गई।"
+    }
+  },
+  {
+    "id": "bpsc_aso_129",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which pair is NOT correctly matched?",
+      "hi": "निम्नलिखित में से कौन-सा एक युग्म सुमेलित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Freedom of trade and commerce – Article 301",
+        "Administration of Scheduled and Tribal Areas – Article 244",
+        "Consolidated Fund of India – Article 266",
+        "Power of Parliament to legislate on a State subject – Article 248"
+      ],
+      "hi": [
+        "व्यापार एवं वाणिज्य की स्वतंत्रता - अनुच्छेद 301",
+        "अनुसूचित तथा जनजातीय क्षेत्रों का प्रशासन - अनुच्छेद 244",
+        "भारत की संचित निधि - अनुच्छेद 266",
+        "राज्य के किसी विषय पर संसद की विधि निर्माण की शक्तियाँ - अनुच्छेद 248"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Article 248 deals with Residuary powers of legislation, while Article 249 deals with Parliament's power to legislate on a State List matter in national interest.",
+      "hi": "अनुच्छेद 248 अवशिष्ट विधायी शक्तियों से संबंधित है, जबकि राज्य सूची पर संसद की शक्ति अनुच्छेद 249 में है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Article 248 vests the <b>Residuary Powers of Legislation</b> exclusively in the Parliament of India, covering any matter not enumerated in the Concurrent List or State List; it does NOT directly empower Parliament to legislate on items already present in the State List.<br>• <b>Mechanism / Key Facts:</b> Parliament's power to legislate on matters in the State List under national interest arises through <b>Article 249</b>, which requires the Rajya Sabha to pass a resolution supported by not less than two-thirds of the members present and voting. Other articles allowing Parliament to legislate on State List matters include Article 250 (during National Emergency), Article 252 (consent of two or more States), and Article 253 (to implement international treaties).<br>• <b>Exam Application:</b> Pair D is incorrectly matched because Article 248 is for 'Residuary Powers', whereas Article 249 is for 'Power of Parliament to legislate with respect to a matter in the State List in the national interest'.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान का <b>अनुच्छेद 248 संसद की 'अवशिष्ट विधायी शक्तियों' (Residuary Powers)</b> से संबंधित है, जिसका अर्थ है कि जो विषय तीनों सूचियों (संघ, राज्य या समवर्ती सूची) में शामिल नहीं हैं, उन पर कानून बनाने का अनन्य अधिकार केवल संसद को है; यह राज्य सूची के विषयों पर सामान्य विधि निर्माण का प्रावधान नहीं करता।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> राष्ट्रीय हित में राज्य सूची के किसी विषय पर संसद को विधि निर्माण की शक्ति <b>अनुच्छेद 249</b> के तहत प्राप्त होती है, जिसके लिए राज्य सभा को उपस्थित और मतदान करने वाले सदस्यों के कम से कम दो-तिहाई बहुमत से प्रस्ताव पारित करना अनिवार्य होता है। इसके अलावा अनुच्छेद 250 (राष्ट्रीय आपातकाल), अनुच्छेद 252 (राज्यों की सहमति) और अनुच्छेद 253 (अंतरराष्ट्रीय समझौतों को लागू करने) के तहत भी संसद राज्य सूची पर कानून बना सकती है।<br>• <b>परीक्षा अनुप्रयोग:</b> युग्म D गलत सुमेलित है क्योंकि अनुच्छेद 248 'अवशिष्ट शक्तियों' का है, जबकि राष्ट्रीय हित में राज्य सूची पर संसद की शक्ति अनुच्छेद 249 में दी गई है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Freedom of trade and commerce – Article 301):</b> Correctly matched. Article 301 declares that trade, commerce, and intercourse throughout the territory of India shall be free, subject to the regulatory provisions of Part XIII (Articles 302–307).<br>• <b>Option B (Administration of Scheduled and Tribal Areas – Article 244):</b> Correctly matched. Article 244 (Part X) governs the administration of Scheduled Areas and Scheduled Tribes under the Fifth Schedule (10 states) and Sixth Schedule (Assam, Meghalaya, Tripura, Mizoram - AMTM).<br>• <b>Option C (Consolidated Fund of India – Article 266):</b> Correctly matched. Article 266(1) establishes the Consolidated Fund of India and the Consolidated Fund of each State, into which all revenues, loans, and loan repayments are credited.",
+      "hi": "• <b>विकल्प A (व्यापार एवं वाणिज्य की स्वतंत्रता - अनुच्छेद 301):</b> सही सुमेलित है। संविधान का भाग XIII (अनुच्छेद 301 से 307) भारत के संपूर्ण राज्यक्षेत्र में व्यापार, वाणिज्य और समागम की स्वतंत्रता की गारंटी देता है।<br>• <b>विकल्प B (अनुसूचित तथा जनजातीय क्षेत्रों का प्रशासन - अनुच्छेद 244):</b> सही सुमेलित है। भाग X के अनुच्छेद 244 के तहत 5वीं अनुसूची (10 राज्य) और 6वीं अनुसूची (असम, मेघालय, त्रिपुरा, मिज़ोरम) के जनजातीय क्षेत्रों के प्रशासन का प्रावधान है।<br>• <b>विकल्प C (भारत की संचित निधि - अनुच्छेद 266):</b> सही सुमेलित है। अनुच्छेद 266(1) के तहत केंद्र और राज्यों के लिए संचित निधि (Consolidated Fund) का गठन किया गया है, जिसमें सरकार के सभी कर, ऋण और प्राप्तियाँ जमा होती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Parliament Legislating on State List (5 Exceptional Scenarios):</b><br>1. Article 249: Rajya Sabha resolution in national interest (valid for 1 year at a time).<br>2. Article 250: During a National Emergency under Article 352.<br>3. Article 252: When legislatures of two or more States pass resolutions requesting Parliament.<br>4. Article 253: For giving effect to international treaties and agreements.<br>5. Article 356: During President's Rule in a State.<br>• <b>Residuary Powers (Article 248):</b> Vested in the Union Parliament (borrowed from the Canadian Constitution, unlike the USA/Australia where residuary powers lie with States).<br><b>Confusion Killer:</b><br>• <b>Article 248</b> (Residuary powers: new subjects like Cyber Law, Space Law not in 7th Schedule) vs <b>Article 249</b> (Rajya Sabha empowers Parliament to make laws on an existing State List item in national interest).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Article 266 vs Article 267 Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants interchange the Consolidated Fund of India and Contingency Fund of India.<br><b>Reality:</b> Article 266 covers both the <b>Consolidated Fund</b> (no money withdrawn without parliamentary appropriation act) and the <b>Public Account of India</b>. Article 267 establishes the <b>Contingency Fund of India</b> (held by the Finance Secretary on behalf of the President for unforeseen expenditures).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संसद द्वारा राज्य सूची पर कानून बनाने की 5 विशेष स्थितियाँ:</b><br>1. अनुच्छेद 249: राष्ट्रीय हित में राज्य सभा के 2/3 बहुमत प्रस्ताव पर (एक बार में 1 वर्ष हेतु प्रभावी)।<br>2. अनुच्छेद 250: राष्ट्रीय आपातकाल (अनुच्छेद 352) लागू होने पर।<br>3. अनुच्छेद 252: दो या अधिक राज्यों के विधानमंडलों के अनुरोध प्रस्ताव पर।<br>4. अनुच्छेद 253: अंतरराष्ट्रीय संधियों और समझौतों को प्रभावी करने हेतु।<br>5. अनुच्छेद 356: राज्य में राष्ट्रपति शासन लागू होने पर।<br>• <b>अवशिष्ट शक्तियाँ (अनुच्छेद 248):</b> संसद में निहित हैं (कनाडा के संविधान से प्रेरित; जबकि अमेरिका और ऑस्ट्रेलिया में अवशिष्ट शक्तियाँ राज्यों के पास हैं)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 248</b> (अवशिष्ट शक्तियाँ: नए विषय जैसे साइबर कानून जो तीनों सूचियों में नहीं हैं) बनाम <b>अनुच्छेद 249</b> (राज्य सूची के मौजूदा विषय पर राष्ट्रीय हित में कानून बनाने का राज्य सभा का विशेष अधिकार)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: संचित निधि बनाम आकस्मिकता निधि</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र अनुच्छेद 266 और 267 में भ्रमित होकर आकस्मिकता निधि को 266 में मान लेते हैं।<br><b>सत्य:</b> अनुच्छेद 266 <b>भारत की संचित निधि (Consolidated Fund)</b> और लोक लेखा से संबंधित है (संसदीय विनियोग विधेयक के बिना धन नहीं निकाला जा सकता); जबकि अनुच्छेद 267 <b>आकस्मिकता निधि (Contingency Fund)</b> से संबंधित है, जो राष्ट्रपति के नियंत्रण में अप्रत्याशित व्यय हेतु होती है।"
+    },
+    "didYouKnow": {
+      "en": "Under the Government of India Act 1935, residuary legislative powers were given neither to the federal legislature nor to the provincial legislatures, but were placed solely in the hands of the Governor-General of India to decide at his personal discretion.",
+      "hi": "भारत सरकार अधिनियम 1935 के तहत अवशिष्ट शक्तियाँ न तो संघीय विधायिका को दी गई थीं और न ही प्रांतीय विधायिका को, बल्कि वे विशेष रूप से भारत के गवर्नर-जनरल (वायसराय) के व्यक्तिगत विवेकाधिकार में निहित थीं।"
+    }
+  },
+  {
+    "id": "bpsc_aso_132",
+    "subject": "Polity",
+    "topic": "Supreme Court Jurisdiction",
+    "exams": [
+      "BPSC",
+      "BPSC ASO"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "The appellate jurisdiction of the Supreme Court in criminal matters is:",
+      "hi": "आपराधिक मामलों से सम्बन्धित उच्चतम न्यायालय का अपीलीय क्षेत्राधिकार:"
+    },
+    "options": {
+      "en": [
+        "Limited",
+        "Related only to political matters",
+        "Unlimited",
+        "Not defined in the Constitution"
+      ],
+      "hi": [
+        "सीमित है",
+        "केवल राजनीतिक मामलों से सम्बन्धित है",
+        "असीमित है",
+        "संविधान में परिभाषित नहीं है"
+      ]
+    },
+    "correct": 0,
+    "explanation": {
+      "en": "Under Article 134, criminal appellate jurisdiction of the Supreme Court is limited to specific conditions (such as High Court reversing an acquittal into death sentence or certifying the case).",
+      "hi": "अनुच्छेद 134 के अंतर्गत आपराधिक मामलों में सर्वोच्च न्यायालय का अपीलीय क्षेत्राधिकार सीमित है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Appellate jurisdiction refers to the authority of a higher court to hear appeals against judgments of lower courts. In criminal matters, the Supreme Court's ordinary appellate jurisdiction under <b>Article 134</b> is strictly <b>limited</b>—it is not open to every criminal conviction as a matter of right, unlike a general appellate court.<br>• <b>Mechanism / Key Facts:</b> Under <b>Article 134(1)</b>, a criminal appeal lies to the Supreme Court only if a High Court: (a) on appeal reverses an order of <b>acquittal</b> and sentences the accused to <b>death</b>;<br>• (b) withdraws a case from a subordinate court and after trial sentences the accused to <b>death</b>; or (c) certifies under <b>Article 134A</b> that the case is fit for appeal to the Supreme Court. Later, under <b>Article 134(2)</b>, Parliament enacted the <b>Supreme Court (Enlargement of Criminal Appellate Jurisdiction) Act, 1970</b>, extending these first two grounds to sentences of <b>life imprisonment or imprisonment for 10 years or more</b>.<br>• <b>Exam Application:</b> BPSC and State PCS frequently test whether criminal appellate jurisdiction is 'limited' or 'unlimited'—even after the 1970 enlargement Act, strict statutory thresholds remain, so minor or ordinary criminal sentences cannot reach the Supreme Court automatically as an appeal under Article 134.",
+      "hi": "• <b>अवधारणा:</b> अपीलीय क्षेत्राधिकार का अर्थ उच्च न्यायालयों के निर्णयों के विरुद्ध ऊपरी अदालत में अपील सुनने की शक्ति है। आपराधिक मामलों में <b>अनुच्छेद 134</b> के तहत उच्चतम न्यायालय का साधारण अपीलीय क्षेत्राधिकार स्पष्ट रूप से <b>सीमित</b> है—हर आपराधिक सज़ा के विरुद्ध अधिकार के रूप में यहाँ अपील नहीं की जा सकती।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> <b>अनुच्छेद 134(1)</b> के अनुसार आपराधिक अपील केवल तभी हो सकती है जब उच्च न्यायालय: (क) अपील में दोषमुक्ति (Acquittal) के आदेश को पलटकर अभियुक्त को <b>मृत्युदंड</b> दे; (ख) अधीनस्थ न्यायालय से कोई मामला अपने पास मँगाकर <b>मृत्युदंड</b> सुनाए; या (ग) <b>अनुच्छेद 134A</b> के तहत प्रमाणपत्र दे कि मामला उच्चतम न्यायालय में अपील के योग्य है। आगे <b>अनुच्छेद 134(2)</b> का उपयोग कर संसद ने <b>1970 के विस्तार अधिनियम</b> द्वारा इन शुरुआती दो श्रेणियों में <b>आजीवन कारावास या 10 वर्ष या अधिक के कारावास</b> को भी जोड़ दिया।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में अक्सर पूछा जाता है कि क्या यह क्षेत्राधिकार सीमित है या असीमित—1970 के अधिनियम के बाद भी कठोर शर्तें लागू रहती हैं, इसलिए साधारण आपराधिक मामलों में स्वतः अपील नहीं की जा सकती।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Related only to political matters):</b> Incorrect because Article 134 deals strictly with criminal proceedings involving serious punishments (death, life imprisonment, or 10+ years after acquittal reversal) or High Court certification—it has no restriction to political offences. <b>PYQ Identity:</b> Inter-state political/federal disputes actually fall under Original Jurisdiction (Article 131).<br>• <b>Option C (Unlimited):</b> Incorrect because ordinary criminal appeals to the Supreme Court are tightly bounded by Article 134 conditions and the 1970 Act; routine convictions carrying shorter jail terms do not qualify automatically. Even under Article 136 (Special Leave Petition), leave is discretionary—not a right—and excludes military courts-martial.<br>• <b>Option D (Not defined in the Constitution):</b> Incorrect because the Constitution explicitly defines Supreme Court appellate jurisdiction across four dedicated articles: Article 132 (constitutional matters), Article 133 (civil matters), Article 134 (criminal matters), and Article 134A (certificate for appeal).",
+      "hi": "• <b>विकल्प B (केवल राजनीतिक मामलों से सम्बन्धित है):</b> यह गलत है क्योंकि अनुच्छेद 134 गंभीर आपराधिक दंड (दोषमुक्ति पलटकर मृत्युदंड, आजीवन कारावास या 10+ वर्ष) तथा उच्च न्यायालय के प्रमाणपत्र से जुड़ा है; इसका राजनीतिक अपराधों तक कोई सीमित दायरा नहीं है। <b>PYQ तथ्य:</b> केंद्र-राज्य संघीय विवाद मूल क्षेत्राधिकार (अनुच्छेद 131) में आते हैं।<br>• <b>विकल्प C (असीमित है):</b> यह गलत है क्योंकि साधारण आपराधिक अपीलें अनुच्छेद 134 और 1970 के अधिनियम की स्पष्ट शर्तों से बंधी हैं; कम अवधि की सामान्य सज़ाओं के खिलाफ स्वतः अपील नहीं होती। यहाँ तक कि अनुच्छेद 136 (विशेष इजाजत याचिका) भी न्यायालय का विवेकाधिकार है, अधिकार नहीं, और इसमें सैन्य न्यायालय शामिल नहीं हैं।<br>• <b>विकल्प D (संविधान में परिभाषित नहीं है):</b> यह गलत है क्योंकि संविधान उच्चतम न्यायालय के अपीलीय क्षेत्राधिकार को स्पष्ट रूप से परिभाषित करता है—अनुच्छेद 132 (संवैधानिक मामले), अनुच्छेद 133 (दीवानी मामले), अनुच्छेद 134 (आपराधिक मामले) और अनुच्छेद 134A (अपील प्रमाणपत्र)।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Four Pillars of Appellate Jurisdiction (Arts 132–134A):</b> Article 132 covers <i>constitutional</i> matters involving a substantial question of law interpreting the Constitution; Article 133 covers <i>civil</i> matters involving a substantial question of law of general importance; Article 134 covers <i>criminal</i> matters under specific punishment/certification criteria; Article 134A (inserted by the <b>44th Constitutional Amendment Act, 1978</b>) prescribes how the High Court issues the certificate for appeal either <i>suo motu</i> or on immediate oral application.<br>• <b>Special Leave Petition (Article 136):</b> Empowers the Supreme Court to grant discretionary special leave to appeal against any judgment, decree, or order of any court or tribunal in India, <b>except</b> any court or tribunal constituted under law relating to the <b>Armed Forces (courts-martial)</b> under Article 136(2).<br>• <b>Original vs Appellate Jurisdiction:</b> Under <b>Article 131</b>, the Supreme Court holds exclusive original jurisdiction over federal disputes (Centre vs State, State vs State), whereas appellate jurisdiction applies when reviewing lower courts' decisions.<br><b>Confusion Killer:</b><br>• <b>Article 134 (Criminal Appeal)</b> is a <i>limited right</i> available only under prescribed High Court conditions (death/life/10+ yrs via 1970 Act or HC certificate) vs <b>Article 136 (SLP)</b> which is a <i>discretionary plenary power</i> covering civil, criminal, or tribunal orders—not a right, and excludes military tribunals vs <b>Article 133 (Civil Appeal)</b> which requires a substantial question of law of general importance (no minimum money limit today).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Death Sentence vs Life Imprisonment / 10+ Years</b> [BPSC / State PCS]<br><b>Myth:</b> Students believe the original Constitution under Article 134 included life imprisonment and 10-year sentences, or that Parliament needed a Constitutional Amendment to add them.<br><b>Reality:</b> Originally, Article 134(1)(a) and (b) covered <b>only the death sentence</b>. Parliament added life imprisonment and 10+ years simply via an ordinary law—the <b>1970 Enlargement Act</b>—using its power under Article 134(2).<br><b>Trap 2: Article 136 Scope & Armed Forces Exclusion</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants read 'any court or tribunal' in Article 136 and conclude that courts-martial can also be challenged directly via SLP.<br><b>Reality:</b> Article 136(2) expressly <b>bars</b> SLP jurisdiction over decisions of military courts or tribunals constituted under laws relating to the Armed Forces.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अपीलीय क्षेत्राधिकार के चार स्तंभ (अनुच्छेद 132–134A):</b> अनुच्छेद 132 में संविधान की व्याख्या से जुड़े <i>संवैधानिक</i> मामले; अनुच्छेद 133 में सामान्य महत्व के विधि प्रश्न वाले <i>दीवानी</i> मामले; अनुच्छेद 134 में सीमित शर्तों वाले <i>आपराधिक</i> मामले; और <b>44वें संविधान संशोधन अधिनियम, 1978</b> द्वारा जोड़े गए अनुच्छेद 134A में उच्च न्यायालय द्वारा स्वतः या मौखिक आवेदन पर अपील प्रमाणपत्र जारी करने की प्रक्रिया दी गई है।<br>• <b>विशेष इजाजत याचिका (अनुच्छेद 136):</b> इसके तहत उच्चतम न्यायालय भारत के किसी भी न्यायालय या अधिकरण के निर्णय के विरुद्ध अपील की विशेष अनुमति देने का विवेकाधिकार रखता है, परंतु अनुच्छेद 136(2) के तहत <b>सशस्त्र बलों से संबंधित न्यायालयों/अधिकरणों (कोर्ट-मार्शल)</b> को इससे बाहर रखा गया है।<br>• <b>मूल बनाम अपीलीय क्षेत्राधिकार:</b> <b>अनुच्छेद 131</b> के अंतर्गत संघीय विवादों (केंद्र बनाम राज्य, राज्य बनाम राज्य) पर अनन्य मूल क्षेत्राधिकार होता है, जबकि अपीलीय क्षेत्राधिकार निचली अदालतों के निर्णयों की समीक्षा से जुड़ा है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 134 (आपराधिक अपील)</b> एक <i>सीमित अधिकार</i> है जो केवल तय शर्तों (मृत्युदंड, 1970 अधिनियम से आजीवन/10+ वर्ष या HC प्रमाणपत्र) पर मिलता है बनाम <b>अनुच्छेद 136 (SLP)</b> एक <i>विवेकाधीन शक्ति</i> है (अधिकार नहीं) और इसमें सैन्य न्यायालय शामिल नहीं हैं बनाम <b>अनुच्छेद 133 (दीवानी अपील)</b> जिसमें सामान्य महत्व का विधि प्रश्न अनिवार्य है (वर्तमान में कोई न्यूनतम धनराशि सीमा नहीं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मृत्युदंड बनाम आजीवन कारावास / 10+ वर्ष</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र मानते हैं कि मूल संविधान में ही अनुच्छेद 134 के अंतर्गत आजीवन कारावास और 10 वर्ष की सज़ा शामिल थी, या इसे जोड़ने के लिए संविधान संशोधन किया गया।<br><b>सत्य:</b> मूल रूप से अनुच्छेद 134(1)(क)-(ख) में <b>केवल मृत्युदंड</b> शामिल था। संसद ने अनुच्छेद 134(2) की शक्ति से एक साधारण कानून—<b>1970 का विस्तार अधिनियम</b>—बनाकर आजीवन कारावास और 10+ वर्ष की सज़ा को जोड़ा।<br><b>ट्रैप 2: अनुच्छेद 136 और सैन्य न्यायालय अपवाद</b> [BPSC / CDS]<br><b>भ्रम:</b> अनुच्छेद 136 में 'किसी भी न्यायालय या अधिकरण' शब्द पढ़कर छात्र समझ लेते हैं कि कोर्ट-मार्शल को भी सीधे SLP से चुनौती दी जा सकती है।<br><b>सत्य:</b> अनुच्छेद 136(2) स्पष्ट रूप से <b>सशस्त्र बलों के न्यायालयों और अधिकरणों</b> को SLP के दायरे से बाहर रखता है।"
+    },
+    "didYouKnow": {
+      "en": "Before 1972, civil appeals to the Supreme Court under Article 133 carried a monetary threshold of ₹20,000, which excluded countless legally significant disputes involving modest property. The <b>30th Constitutional Amendment Act, 1972</b> abolished this pecuniary limit and replaced it with a pure qualitative test—whether the case involves a 'substantial question of law of general importance'—so access to the apex court depends on legal principle rather than wealth.",
+      "hi": "वर्ष 1972 से पहले अनुच्छेद 133 के अंतर्गत उच्चतम न्यायालय में दीवानी अपील करने के लिए ₹20,000 की न्यूनतम धनराशि शर्त थी, जिससे कई महत्वपूर्ण कानूनी विवाद बाहर रह जाते थे। <b>30वें संविधान संशोधन अधिनियम, 1972</b> ने इस आर्थिक सीमा को हटाकर केवल 'सामान्य महत्व के विधि का सारवान प्रश्न' होने की शर्त रखी, ताकि न्याय की पहुँच संपत्ति नहीं बल्कि कानूनी सिद्धांत पर आधारित हो।"
+    }
+  },
+  {
+    "id": "bpsc_aso_136",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Who addresses the first session after each general election to the Lok Sabha?",
+      "hi": "लोकसभा के प्रत्येक आम चुनाव के बाद निम्नलिखित में से कौन प्रथम सत्र को सम्बोधित करता है?"
+    },
+    "options": {
+      "en": [
+        "Speaker of Lok Sabha",
+        "Prime Minister",
+        "Minister of Parliamentary Affairs",
+        "President"
+      ],
+      "hi": [
+        "लोकसभा का अध्यक्ष",
+        "प्रधानमंत्री",
+        "संसदीय कार्य मंत्री",
+        "राष्ट्रपति"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "Under Article 87(1), the President addresses the first session after each general election.",
+      "hi": "अनुच्छेद 87(1) के तहत राष्ट्रपति प्रथम सत्र को संबोधित करता है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Under <b>Article 87(1)</b> of the Indian Constitution, the <b>President of India</b> delivers a mandatory <b>'Special Address'</b> to both Houses of Parliament assembled together at the commencement of the <b>first session after each general election to the Lok Sabha</b>, and also at the commencement of the <b>first session of each year</b>.<br>• <b>Mechanism / Key Facts:</b> During this address, the President formally informs Parliament of the causes of its summons. Although delivered personally by the President as Constitutional Head of State, the speech is drafted and approved by the <b>Union Council of Ministers (Cabinet)</b>, outlining the government's achievements, priorities, and legislative agenda for the upcoming year. Following the address, each House debates it through a <b>Motion of Thanks</b> under <b>Article 87(2)</b>.<br>• <b>Exam Application:</b> A Motion of Thanks <b>must be passed in the Lok Sabha</b>; its defeat amounts to a defeat of the government (loss of majority confidence). Notice the exact wording of Article 87(1)—it applies specifically after general elections to the <b>Lok Sabha (House of the People)</b>, not Rajya Sabha biennial elections.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान के <b>अनुच्छेद 87(1)</b> के तहत <b>भारत के राष्ट्रपति</b> <b>लोकसभा के प्रत्येक आम चुनाव के बाद प्रथम सत्र</b> की शुरुआत में तथा <b>प्रत्येक वर्ष के प्रथम सत्र</b> की शुरुआत में एक साथ समवेत संसद के दोनों सदनों को अनिवार्य <b>'विशेष अभिभाषण'</b> देते हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस अभिभाषण में राष्ट्रपति संसद को उसके आह्वान के कारण बताते हैं। संवैधानिक राष्ट्राध्यक्ष होने के नाते इसे राष्ट्रपति पढ़ते अवश्य हैं, किंतु इसका मसौदा <b>केंद्रीय मंत्रिपरिषद (कैबिनेट)</b> तैयार करती है, जिसमें सरकार की नीतियाँ, उपलब्धियाँ और आगामी विधायी कार्ययोजना होती है। इसके बाद <b>अनुच्छेद 87(2)</b> के अंतर्गत दोनों सदनों में <b>धन्यवाद प्रस्ताव (Motion of Thanks)</b> पर चर्चा होती है।<br>• <b>परीक्षा अनुप्रयोग:</b> <b>लोकसभा में धन्यवाद प्रस्ताव का पारित होना अनिवार्य है</b>; यदि यह गिर जाए तो इसे सरकार की हार (अविश्वास) माना जाता है। ध्यान रहे, अनुच्छेद 87(1) केवल <b>लोकसभा</b> के आम चुनावों पर लागू होता है, राज्यसभा के द्विवार्षिक चुनावों पर नहीं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Speaker of Lok Sabha):</b> Incorrect because the Speaker (Article 93) is elected by Lok Sabha members <i>after</i> they take oath before the Pro-tem Speaker; the Speaker presides over Lok Sabha sittings, maintains order, and certifies Money Bills (Article 110)—not the opening Special Address to both Houses.<br>• <b>Option B (Prime Minister):</b> Incorrect because the Prime Minister (Article 74/75) leads the Council of Ministers that <i>prepares</i> the content of the Special Address and delivers the reply to the Motion of Thanks debate inside Parliament, whereas the constitutional duty to deliver the opening address rests strictly with the President.<br>• <b>Option C (Minister of Parliamentary Affairs):</b> Incorrect because this minister acts as the executive coordinator scheduling sessions, legislative business, and floor management between the government and Parliament; there is no constitutional mandate allowing this minister to address both Houses together.",
+      "hi": "• <b>विकल्प A (लोकसभा का अध्यक्ष):</b> यह गलत है क्योंकि लोकसभा अध्यक्ष (अनुच्छेद 93) का चुनाव प्रोटेम स्पीकर के समक्ष सदस्यों की शपथ के <i>बाद</i> होता है; वे सदन की अध्यक्षता करते हैं और धन विधेयक (अनुच्छेद 110) प्रमाणित करते हैं, दोनों सदनों को विशेष अभिभाषण नहीं देते।<br>• <b>विकल्प B (प्रधानमंत्री):</b> यह गलत है क्योंकि प्रधानमंत्री (अनुच्छेद 74/75) उस मंत्रिपरिषद का नेतृत्व करते हैं जो अभिभाषण की सामग्री <i>तैयार</i> करती है और संसद में धन्यवाद प्रस्ताव पर हुई बहस का उत्तर देते हैं; प्रारंभिक विशेष अभिभाषण देने का संवैधानिक दायित्व केवल राष्ट्रपति का है।<br>• <b>विकल्प C (संसदीय कार्य मंत्री):</b> यह गलत है क्योंकि यह मंत्री सरकार और संसद के बीच सत्रों के कार्यक्रम, विधायी कार्यों और समन्वय का प्रबंधन करते हैं; उन्हें दोनों सदनों को एक साथ संबोधित करने का कोई संवैधानिक अधिकार नहीं है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 86 vs Article 87:</b> Under <b>Article 86(1)</b>, the President <i>may</i> address either House or both Houses assembled together at any time (discretionary right) and send messages regarding pending bills (Article 86(2)). Under <b>Article 87(1)</b>, the Special Address <i>must</i> be delivered on two specific occasions—the first session after every Lok Sabha general election and the first session of each year.<br>• <b>State-Level Parallel (Article 176):</b> Exactly mirroring Article 87, the <b>Governor</b> delivers a mandatory Special Address to the State Legislative Assembly (or both Houses together in bicameral states like Bihar, UP, Maharashtra, Karnataka, Andhra Pradesh, and Telangana) at the start of the first session after each Assembly general election and the first session of each year.<br>• <b>Pro-tem Speaker Context:</b> After a new Lok Sabha is constituted, the President appoints the senior-most member as <b>Pro-tem Speaker</b> to administer oaths to newly elected MPs and conduct the election of the permanent Speaker (Article 93).<br><b>Confusion Killer:</b><br>• <b>Special Address (Article 87)</b>: Mandatory policy address delivered by the <b>President</b> to both Houses assembled together (no deadlock, no bill voting during the address) vs <b>Joint Sitting (Article 108)</b>: Summoned by the <b>President</b> to break a legislative deadlock on an <i>ordinary bill</i> (never a Money Bill or Constitutional Amendment Bill) and <b>presided over by the Speaker of Lok Sabha</b> (Article 118(4)).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Does the President Address Every Session of Parliament?</b> [BPSC / State PCS]<br><b>Myth:</b> Students think the President delivers the opening address in all three sessions (Budget, Monsoon, and Winter) every year.<br><b>Reality:</b> Under Article 87(1), the mandatory Special Address happens <b>only at the first session of each year</b> (typically the Budget Session) and the <b>first session after each Lok Sabha general election</b>—never before Monsoon or Winter sessions.<br><b>Trap 2: Who Presides Over Joint Sitting vs Who Delivers Special Address?</b> [BPSC / CDS / SSC]<br><b>Myth:</b> Because 'both Houses assembled together' appears in both contexts, aspirants wrongly assume the President presides over a Joint Sitting or the Speaker delivers the opening address.<br><b>Reality:</b> The <b>President</b> delivers the Special Address (Art 87) and <i>summons</i> a Joint Sitting (Art 108), while the <b>Speaker of Lok Sabha</b> <i>presides</i> over the Joint Sitting (followed by Deputy Speaker, then Deputy Chairman of Rajya Sabha in absence—never the Chairman of Rajya Sabha/Vice-President).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 86 बनाम अनुच्छेद 87:</b> <b>अनुच्छेद 86(1)</b> राष्ट्रपति को कभी भी किसी एक सदन या दोनों सदनों को संबोधित करने का <i>अधिकार</i> तथा लंबित विधेयकों पर संदेश भेजने (86(2)) की शक्ति देता है। वहीं <b>अनुच्छेद 87(1)</b> दो निश्चित अवसरों—लोकसभा आम चुनाव के बाद प्रथम सत्र और प्रतिवर्ष प्रथम सत्र—पर <i>अनिवार्य</i> विशेष अभिभाषण तय करता है।<br>• <b>राज्यों में समानांतर प्रावधान (अनुच्छेद 176):</b> ठीक अनुच्छेद 87 की तरह, <b>राज्यपाल</b> प्रत्येक विधानसभा आम चुनाव के बाद प्रथम सत्र तथा प्रतिवर्ष प्रथम सत्र की शुरुआत में विधानसभा (या बिहार, यूपी, महाराष्ट्र, कर्नाटक, आंध्र प्रदेश, तेलंगाना जैसे द्विसदनीय राज्यों में दोनों सदनों) को विशेष अभिभाषण देते हैं।<br>• <b>प्रोटेम स्पीकर की भूमिका:</b> नई लोकसभा गठित होने पर राष्ट्रपति सामान्यतः सबसे वरिष्ठ सदस्य को <b>प्रोटेम स्पीकर</b> नियुक्त करते हैं, जो नवनिर्वाचित सांसदों को शपथ दिलाते हैं और स्थायी लोकसभा अध्यक्ष (अनुच्छेद 93) का चुनाव संपन्न कराते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>विशेष अभिभाषण (अनुच्छेद 87)</b>: <b>राष्ट्रपति</b> द्वारा दोनों सदनों को दिया जाने वाला अनिवार्य नीतिगत संबोधन (कोई गतिरोध या विधेयक मतदान नहीं) बनाम <b>संयुक्त बैठक (अनुच्छेद 108)</b>: <i>साधारण विधेयक</i> पर गतिरोध दूर करने हेतु <b>राष्ट्रपति द्वारा आहूत</b> की जाती है (धन या संविधान संशोधन विधेयक पर नहीं) और इसकी <b>अध्यक्षता लोकसभा अध्यक्ष</b> (अनुच्छेद 118(4)) करते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: क्या राष्ट्रपति संसद के हर सत्र को संबोधित करते हैं?</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र सोचते हैं कि राष्ट्रपति प्रतिवर्ष तीनों सत्रों (बजट, मानसून और शीतकालीन) की शुरुआत में अभिभाषण देते हैं।<br><b>सत्य:</b> अनुच्छेद 87(1) के अनुसार अनिवार्य विशेष अभिभाषण <b>केवल प्रत्येक वर्ष के प्रथम सत्र</b> (प्रायः बजट सत्र) तथा <b>लोकसभा आम चुनाव के बाद प्रथम सत्र</b> में ही होता है—मानसून या शीतकालीन सत्रों में नहीं।<br><b>ट्रैप 2: संयुक्त बैठक की अध्यक्षता बनाम विशेष अभिभाषण</b> [BPSC / CDS / SSC]<br><b>भ्रम:</b> दोनों सदनों के एक साथ बैठने के कारण छात्र गलती से मान लेते हैं कि राष्ट्रपति संयुक्त बैठक की अध्यक्षता करते हैं।<br><b>सत्य:</b> <b>राष्ट्रपति</b> विशेष अभिभाषण देते हैं (अनुच्छेद 87) और संयुक्त बैठक <i>बुलाते</i> हैं (अनुच्छेद 108), किंतु संयुक्त बैठक की <i>अध्यक्षता</i> <b>लोकसभा अध्यक्ष</b> करते हैं (उनकी अनुपस्थिति में उपाध्यक्ष, फिर राज्यसभा उपसभापति—कभी भी उपराष्ट्रपति नहीं)।"
+    },
+    "didYouKnow": {
+      "en": "India's Special Address tradition evolved from the British monarch's 'Speech from the Throne' at the State Opening of Parliament. In India, even though the Rajya Sabha cannot topple a government, it can pass amendments to the Motion of Thanks—an unusual parliamentary embarrassment that has happened multiple times in India's history whenever the ruling coalition lacked a majority in the Upper House.",
+      "hi": "भारत में राष्ट्रपति के विशेष अभिभाषण की परंपरा ब्रिटिश सम्राट के 'स्पीच फ्रॉम द थ्रोन' (संसद के राजकीय उद्घाटन भाषण) से विकसित हुई है। भारत में यद्यपि राज्यसभा सरकार नहीं गिरा सकती, किंतु वह धन्यवाद प्रस्ताव में संशोधन पारित कर सकती है—इतिहास में कई बार ऐसा हुआ है जब उच्च सदन में बहुमत न होने पर सत्ताधारी दल के लिए यह असहज स्थिति बनी है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_39",
+    "subject": "Polity",
+    "topic": "Bihar Polity & History",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "The first Chief Minister of Bihar after independence was:",
+      "hi": "आज़ादी के बाद बिहार के पहले मुख्यमंत्री कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Jaiprakash Narayan",
+        "Dr. Anugrah Narayan Sinha",
+        "Shri Krishna Sinha",
+        "Dr. Rajendra Prasad"
+      ],
+      "hi": [
+        "जयप्रकाश नारायण",
+        "डॉ. अनुग्रह नारायण सिन्हा",
+        "श्री कृष्ण सिन्हा",
+        "डॉ. राजेन्द्र प्रसाद"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (First Chief Minister):</b> Dr. Shri Krishna Sinha (popularly known as 'Bihar Kesari') was elected as the first Chief Minister of independent Bihar and led the state continuously from 1946 until 1961.<br>• <b>Mechanism / Key Facts:</b> He took the oath first as Prime Minister of Bihar province under the British regime in 1946, and post-independence, the designation transitioned to Chief Minister under the Indian Constitution in 1950. He was a stalwart freedom fighter, a key leader of the Congress Party, and spearheaded major social reforms in Bihar such as temple entry for Dalits (Baidyanath Dham movement) and the abolition of the Zamindari system.<br>• <b>Exam Application:</b> BPSC frequently asks about Bihar's foundational political figures, their titles, and historical milestones. Recognizing 'Sri Babu' or 'Bihar Kesari' is vital for Bihar special sections in BPSC, BSSC, and Bihar Police exams.",
+      "hi": "• <b>अवधारणा (पहले मुख्यमंत्री):</b> डॉ. श्री कृष्ण सिन्हा (जिन्हें 'बिहार केसरी' के नाम से भी जाना जाता है) आज़ाद भारत के बिहार के पहले मुख्यमंत्री चुने गए और उन्होंने 1946 से 1961 तक लगातार राज्य का नेतृत्व किया।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> उन्होंने 1946 में ब्रिटिश शासन के तहत पहले बिहार प्रांत के प्रधानमंत्री के रूप में शपथ ली थी और आज़ादी के बाद 1950 में भारतीय संविधान के लागू होने पर यह पद मुख्यमंत्री में परिवर्तित हो गया। वे एक दिग्गज स्वतंत्रता सेनानी, कांग्रेस पार्टी के प्रमुख नेता और बिहार में दलितों के लिए मंदिर प्रवेश (बैद्यनाथ धाम आंदोलन) तथा ज़मींदारी प्रथा के उन्मूलन जैसे बड़े सामाजिक सुधारों के अग्रदूत थे।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC अक्सर बिहार के बुनियादी राजनीतिक दिग्गजों, उनकी उपाधियों और ऐतिहासिक मील के पत्थरों के बारे में पूछता है। BPSC, BSSC और बिहार पुलिस परीक्षाओं में बिहार विशेष खंड के लिए 'श्री बाबू' या 'बिहार केसरी' को पहचानना अत्यंत महत्वपूर्ण है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Jaiprakash Narayan):</b> JP was a legendary freedom fighter, socialist leader, and the architect of the 1974 Total Revolution (Sampoorna Kranti) against Indira Gandhi's government, but he never held the office of Chief Minister of Bihar.<br>• <b>Option B (Dr. Anugrah Narayan Sinha):</b> He was a very close associate of Shri Krishna Sinha, served as the first Deputy Chief Minister and Finance Minister of Bihar, and was popularly known as 'Bihar Vibhuti', but he was not the Chief Minister.<br>• <b>Option D (Dr. Rajendra Prasad):</b> He was an eminent freedom fighter, the President of the Constituent Assembly, and went on to become the first President of independent India, not the Chief Minister of Bihar.",
+      "hi": "• <b>विकल्प A (जयप्रकाश नारायण):</b> जेपी एक महान स्वतंत्रता सेनानी, समाजवादी नेता और इंदिरा गांधी सरकार के खिलाफ 1974 की संपूर्ण क्रांति के सूत्रधार थे, लेकिन उन्होंने कभी बिहार के मुख्यमंत्री का पद नहीं संभाला।<br>• <b>विकल्प B (डॉ. अनुग्रह नारायण सिन्हा):</b> वे श्री कृष्ण सिन्हा के बहुत करीबी सहयोगी थे, उन्होंने बिहार के पहले उपमुख्यमंत्री और वित्त मंत्री के रूप में कार्य किया और उन्हें 'बिहार विभूति' के नाम से जाना जाता था, लेकिन वे मुख्यमंत्री नहीं थे।<br>• <b>विकल्प D (डॉ. राजेन्द्र प्रसाद):</b> वे एक प्रख्यात स्वतंत्रता सेनानी, संविधान सभा के अध्यक्ष और स्वतंत्र भारत के पहले राष्ट्रपति बने, न कि बिहार के मुख्यमंत्री।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Title of 'Bihar Kesari':</b> Dr. Shri Krishna Sinha was bestowed the title 'Bihar Kesari' for his fierce roar against colonial oppression and his indomitable leadership in the freedom struggle.<br>• <b>Abolition of Zamindari:</b> Under his administration, Bihar became the first state in independent India to pass and implement the Zamindari Abolition Act, later successfully defending it up to the Supreme Court.<br>• <b>First Non-Congress CM:</b> Mahamaya Prasad Sinha later became Bihar's first non-Congress Chief Minister in 1967 following the United Front coalition.<br><b>Confusion Killer:</b><br>• <b>Dr. Shri Krishna Sinha</b> (First Chief Minister / Bihar Kesari) vs <b>Dr. Anugrah Narayan Sinha</b> (First Deputy Chief Minister & Finance Minister / Bihar Vibhuti) vs <b>Dr. Rajendra Prasad</b> (First President of India & President of Constituent Assembly).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusion between First Chief Minister and First Governor</b> [BPSC / BSSC]<br><b>Myth:</b> Students often confuse Shri Krishna Sinha with Jairamdas Daulatram, assuming the latter was also a political executive head.<br><b>Reality:</b> Jairamdas Daulatram was the <b>first Governor</b> of Bihar after independence (constitutional head), whereas Shri Krishna Sinha was the <b>first Chief Minister</b> (executive head).<br><b>Trap 2: Prime Minister vs Chief Minister Title in 1946</b> [BPSC Special]<br><b>Myth:</b> Aspirants think Shri Krishna Sinha became Chief Minister immediately in 1946 under independent India's laws.<br><b>Reality:</b> In 1946, under the Government of India Act 1935, the head of the provincial government was designated as <b>Prime Minister (Premier)</b>, which was later renamed Chief Minister in January 1950.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>'बिहार केसरी' की उपाधि:</b> डॉ. श्री कृष्ण सिन्हा को औपपनिवेशिक अत्याचार के खिलाफ उनकी मुखर आवाज़ और स्वतंत्रता संग्राम में उनके अदम्य नेतृत्व के लिए 'बिहार केसरी' की उपाधि दी गई थी।<br>• <b>ज़मींदारी उन्मूलन:</b> उनके प्रशासन के दौरान, बिहार स्वतंत्र भारत में ज़मींदारी उन्मूलन अधिनियम को पारित करने और लागू करने वाला पहला राज्य बना, जिसे बाद में सुप्रीम कोर्ट तक सफलतापूर्वक बचाया गया।<br>• <b>पहले गैर-कांग्रेस सीएम:</b> महामाया प्रसाद सिन्हा बाद में संयुक्त मोर्चा गठबंधन के बाद 1967 में बिहार के पहले गैर-कांग्रेस मुख्यमंत्री बने।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>डॉ. श्री कृष्ण सिन्हा</b> (पहले मुख्यमंत्री / बिहार केसरी) बनाम <b>डॉ. अनुग्रह नारायण सिन्हा</b> (पहले उपमुख्यमंत्री और वित्त मंत्री / बिहार विभूति) बनाम <b>डॉ. राजेन्द्र प्रसाद</b> (भारत के पहले राष्ट्रपति और संविधान सभा के अध्यक्ष)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पहले मुख्यमंत्री और पहले राज्यपाल के बीच भ्रम</b> [BPSC / BSSC]<br><b>भ्रम:</b> छात्र अक्सर श्री कृष्ण सिन्हा और जयरामदास दौलतराम को लेकर भ्रमित होते हैं, और मान लेते हैं कि दोनों एक ही पद पर थे।<br><b>सत्य:</b> जयरामदास दौलतराम आज़ादी के बाद बिहार के <b>पहले राज्यपाल</b> (संवैधानिक प्रमुख) थे, जबकि श्री कृष्ण सिन्हा <b>पहले मुख्यमंत्री</b> (कार्यकारी प्रमुख) थे।<br><b>ट्रैप 2: 1946 में प्रधानमंत्री बनाम मुख्यमंत्री पदनाम</b> [BPSC स्पेशल]<br><b>भ्रम:</b> परीक्षार्थी सोचते हैं कि श्री कृष्ण सिन्हा 1946 में ही स्वतंत्र भारत के कानूनों के तहत मुख्यमंत्री बन गए थे।<br><b>सत्य:</b> 1946 में, भारत सरकार अधिनियम 1935 के तहत प्रांतीय सरकार के प्रमुख को <b>प्रधानमंत्री (प्रीमियर)</b> कहा जाता था, जिसे जनवरी 1950 में बदलकर मुख्यमंत्री कर दिया गया।"
+    },
+    "didYouKnow": {
+      "en": "Dr. Shri Krishna Sinha spent a total of nearly 7.5 years behind bars in British prisons during various freedom movements, and despite holding supreme political power in Bihar for 15 post-independence years, he passed away in 1961 leaving behind virtually no personal wealth or property.",
+      "hi": "डॉ. श्री कृष्ण सिन्हा ने विभिन्न स्वतंत्रता आंदोलनों के दौरान ब्रिटिश जेलों में कुल लगभग साढ़े सात साल बिताए और आज़ादी के बाद 1950 से 1961 तक बिहार में सर्वोच्च राजनीतिक सत्ता संभालने के बावजूद, 1961 में उनका निधन लगभग बिना किसी व्यक्तिगत संपत्ति या धन के हुआ था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_48",
+    "subject": "Polity",
+    "topic": "Electoral Reforms Committees",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "What is the correct chronological sequence of the following?\n1) Joint Parliamentary Committee on Reform of Electoral Law\n2) Goswami Committee on Electoral Reforms\n3) Tarkunde Committee on Electoral Reforms\n4) Election Commission Campaign against Criminalization of Politics",
+      "hi": "निम्नलिखित का सही कालानुक्रमिक क्रम क्या है?\n1) चुनावी कानून सुधार पर संयुक्त संसदीय समिति\n2) चुनावी सुधारों पर गोस्वामी समिति\n3) चुनावी सुधारों पर तारकुंडे समिति\n4) राजनीति के अपराधीकरण के विरुद्ध चुनाव आयोग का अभियान"
+    },
+    "options": {
+      "en": [
+        "4 - 1 - 3 - 2",
+        "4 - 1 - 2 - 3",
+        "1 - 4 - 2 - 3",
+        "1 - 3 - 2 - 4"
+      ],
+      "hi": [
+        "4 - 1 - 3 - 2",
+        "4 - 1 - 2 - 3",
+        "1 - 4 - 2 - 3",
+        "1 - 3 - 2 - 4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The chronological sequence of electoral reform committees and initiatives in India reflects the evolving milestones in strengthening Indian democracy and ensuring free and fair elections.<br>• <b>Timeline of Events:</b> 1) Joint Parliamentary Committee on Reform of Electoral Law (1971-72) was set up first; 2) Tarkunde Committee (Committee on Electoral Reforms) was appointed by JP Narayan in 1974 and submitted report in 1975; 3) Dinesh Goswami Committee on Electoral Reforms was formed in 1990 under the V.P. Singh government; 4) Election Commission's Campaign against Criminalization of Politics gained prominent momentum around 1997 with crucial EC directives.<br>• <b>Exam Application:</b> BPSC, UPSC, and State PCS exams frequently test chronological arrangements of historical committees. Memorizing the exact years (1971, 1974, 1990, 1997) guarantees a correct answer under Option D (1 - 3 - 2 - 4).",
+      "hi": "• <b>अवधारणा:</b> भारत में चुनावी सुधार समितियों और पहलों का कालानुक्रमिक क्रम भारतीय लोकतंत्र को मजबूत करने और स्वतंत्र एवं निष्पक्ष चुनाव सुनिश्चित करने के विकासशील मील के पत्थरों को दर्शाता है।<br>• <b>घटनाओं का समयरेखा:</b> 1) चुनावी कानून सुधार पर संयुक्त संसदीय समिति (1971-72) सबसे पहले गठित की गई थी; 2) तारकुंडे समिति (चुनावी सुधार समिति) को जेपी नारायण द्वारा 1974 में नियुक्त किया गया था और इसने 1975 में रिपोर्ट दी थी; 3) चुनावी सुधारों पर दिनेश गोस्वामी समिति 1990 में वी.पी. सिंह सरकार के तहत बनाई गई थी; 4) राजनीति के अपराधीकरण के खिलाफ चुनाव आयोग का अभियान 1997 के आसपास महत्वपूर्ण चुनाव आयोग के निर्देशों के साथ प्रमुख गति प्राप्त कर चुका था।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC, UPSC और राज्य PCS परीक्षाएं ऐतिहासिक समितियों के कालानुक्रमिक व्यवस्था का परीक्षण करती हैं। सटीक वर्षों (1971, 1974, 1990, 1997) को याद रखना विकल्प D (1 - 3 - 2 - 4) के तहत सही उत्तर सुनिश्चित करता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (4 - 1 - 3 - 2):</b> Incorrect because it places the Election Commission's campaign (1997) at the very beginning, whereas it was the chronologically latest event among the four.<br>• <b>Option B (4 - 1 - 2 - 3):</b> Incorrect as it misplaces both the EC campaign (1997) and places Goswami Committee (1990) before Tarkunde Committee (1974).<br>• <b>Option C (1 - 4 - 2 - 3):</b> Incorrect because it places the EC campaign (1997) before the Tarkunde (1974) and Goswami (1990) committees.",
+      "hi": "• <b>विकल्प A (4 - 1 - 3 - 2):</b> गलत है क्योंकि यह चुनाव आयोग के अभियान (1997) को बिल्कुल शुरुआत में रखता है, जबकि यह चारों में सबसे बाद की घटना थी।<br>• <b>विकल्प B (4 - 1 - 2 - 3):</b> गलत है क्योंकि यह चुनाव आयोग के अभियान (1997) को गलत जगह रखता है और गोस्वामी समिति (1990) को तारकुंडे समिति (1974) से पहले रखता है।<br>• <b>विकल्प C (1 - 4 - 2 - 3):</b> गलत है क्योंकि यह चुनाव आयोग के अभियान (1997) को तारकुंडे (1974) और गोस्वामी (1990) समितियों से पहले रखता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>JPC on Electoral Law (1971-72):</b> Formed in the wake of the 5th Lok Sabha elections to review election laws and recommend comprehensive amendments.<br>• <b>Tarkunde Committee (1974):</b> Formed by Jayaprakash Narayan (JP Movement); recommended lowering voting age to 21 (later 61st Amendment made it 18) and state funding of elections.<br>• <b>Goswami Committee (1990):</b> Recommended state funding of elections, strengthening the Election Commission as a multi-member body, and checking criminal-politician nexus.<br><b>Confusion Killer:</b><br>• <b>Tarkunde Committee (1974)</b> vs <b>Indrajit Gupta Committee (1998):</b> While Tarkunde Committee recommended state funding of elections in a limited way, the Indrajit Gupta Committee was exclusively appointed on State Funding of Elections.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Multi-member Election Commission Chronology</b> [BPSC / UPSC]<br><b>Myth:</b> Students confuse the establishment of the Election Commission (1950) with when it became a multi-member body.<br><b>Reality:</b> The EC was a single-member body until October 1989, briefly became multi-member, reverted to single-member, and permanently became a 3-member body in October 1993 via the Election Commission Amendment Act, 1993.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>चुनावी कानून पर JPC (1971-72):</b> 5वीं लोकसभा चुनाव के बाद चुनाव कानूनों की समीक्षा और व्यापक संशोधनों की सिफारिश करने के लिए गठित की गई थी।<br>• <b>तारकुंडे समिति (1974):</b> जयप्रकाश नारायण (जेपी आंदोलन) द्वारा गठित; मतदान की आयु 21 वर्ष करने (बाद में 61वें संशोधन ने इसे 18 किया) और चुनावों के राज्य वित्त पोषण की सिफारिश की।<br>• <b>गोस्वामी समिति (1990):</b> चुनावों के राज्य वित्त पोषण, बहु-सदस्यीय निकाय के रूप में चुनाव आयोग को मजबूत करने और अपराधी-राजनेता गठजोड़ की जाँच करने की सिफारिश की।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>तारकुंडे समिति (1974)</b> बनाम <b>इंद्रजीत गुप्ता समिति (1998):</b> जहाँ तारकुंडे समिति ने सीमित रूप से चुनावों के राज्य वित्त पोषण की सिफारिश की थी, वहीं इंद्रजीत गुप्ता समिति विशेष रूप से चुनावों के राज्य वित्त पोषण पर नियुक्त की गई थी।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: बहु-सदस्यीय चुनाव आयोग कालक्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र चुनाव आयोग की स्थापना (1950) को इसके बहु-सदस्यीय निकाय बनने के समय के साथ भ्रमित करते हैं।<br><b>सत्य:</b> चुनाव आयोग अक्टूबर 1989 तक एक एकल-सदस्यीय निकाय था, कुछ समय के लिए बहु-सदस्यीय बना, फिर एकल-सदस्यीय हुआ, और अंततः अक्टूबर 1993 में निर्वाचन आयोग संशोधन अधिनियम, 1993 के माध्यम से स्थायी रूप से 3-सदस्यीय निकाय बन गया।"
+    },
+    "didYouKnow": {
+      "en": "The Tarkunde Committee was established unofficially by revolutionary leader Jayaprakash Narayan during the height of the Total Revolution movement, setting a historic precedent where civil society initiatives directly influenced formal parliamentary electoral reforms.",
+      "hi": "तारकुंडे समिति की स्थापना क्रांतिकारी नेता जयप्रकाश नारायण द्वारा 'संपूर्ण क्रांति' आंदोलन के चरम पर अनौपचारिक रूप से की गई थी, जिसने एक ऐतिहासिक मिसाल कायम की जहाँ नागरिक समाज की पहलों ने सीधे तौर पर औपचारिक संसदीय चुनावी सुधारों को प्रभावित किया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_49",
+    "subject": "Polity",
+    "topic": "Union and its Territory (Article 1)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Assertion (A): The Constitution has described India as a 'Union of States', and not a Federation.\nReason (R): Indian polity is a result of agreement between States to form an indestructible Union.",
+      "hi": "अभिकथन (A): संविधान ने भारत को 'राज्यों का संघ' (Union of States) बताया है, न कि एक फेडरेशन।\nकारण (R): भारतीय राजनीति एक अविनाशी संघ बनाने के लिए राज्यों के बीच समझौते का परिणाम है।"
+    },
+    "options": {
+      "en": [
+        "(A) is false, while (R) is true",
+        "Both (A) and (R) are true but (R) is not the correct explanation for (A)",
+        "(A) is true, while (R) is false",
+        "Both (A) and (R) are true and (R) is the correct explanation for (A)"
+      ],
+      "hi": [
+        "(A) असत्य है, जबकि (R) सत्य है",
+        "(A) और (R) दोनों सत्य हैं लेकिन (R), (A) का सही स्पष्टीकरण नहीं है",
+        "(A) सत्य है, जबकि (R) असत्य है",
+        "(A) और (R) दोनों सत्य हैं और (R), (A) का सही स्पष्टीकरण है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Article 1 of the Indian Constitution explicitly declares that 'India, that is Bharat, shall be a Union of States', establishing a distinctive constitutional architecture.<br>• <b>Mechanism / Key Facts:</b> Assertion (A) is completely true because Dr. B.R. Ambedkar and the Drafting Committee deliberately chose the term 'Union of States' over 'Federation' to emphasize that the Indian federation is not the result of an agreement among the states, and that no state has the right to secede from it.<br>• <b>Exam Application:</b> Reason (R) is false because the American Federation (USA) was formed by a compact or agreement among sovereign states, whereas the Indian Union is indestructible and formed by a centralized constitutional process where states were reorganized for administrative convenience, making (A) true and (R) false.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान का अनुच्छेद 1 स्पष्ट रूप से घोषित करता है कि 'इंडिया, अर्थात भारत, राज्यों का संघ (Union of States) होगा', जो एक विशिष्ट संवैधानिक ढांचा स्थापित करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अभिकथन (A) पूरी तरह से सत्य है क्योंकि डॉ. बी.आर. अंबेडकर और मसौदा समिति ने 'फेडरेशन' के बजाय 'राज्यों का संघ' शब्द जानबूझकर चुना ताकि इस बात पर जोर दिया जा सके कि भारतीय संघ राज्यों के बीच किसी समझौते का परिणाम नहीं है, और किसी भी राज्य को इससे अलग होने (Secede) का अधिकार नहीं है।<br>• <b>परीक्षा अनुप्रयोग:</b> कारण (R) असत्य है क्योंकि अमेरिकी फेडरेशन (USA) संप्रभु राज्यों के बीच एक समझौते (Compact) से बना है, जबकि भारतीय संघ एक अविनाशी संघ है जिसे प्रशासनिक सुविधा के लिए पुनर्गठित किया गया है, जिससे (A) सत्य है और (R) असत्य है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A ((A) is false, while (R) is true):</b> Incorrect because Assertion (A) is factually correct as per Article 1, while Reason (R) is factually false since Indian states did not enter into any agreement to form the Union.<br>• <b>Option B (Both (A) and (R) are true...):</b> Incorrect because Reason (R) is completely wrong, invalidating any argument that both statements are correct.<br>• <b>Option D (Both (A) and (R) are true and (R) is the correct explanation...):</b> Incorrect because Reason (R) stands negated by constitutional history and Dr. B.R. Ambedkar's Constituent Assembly debates.",
+      "hi": "• <b>विकल्प A ((A) असत्य है, जबकि (R) सत्य है):</b> गलत है क्योंकि अनुच्छेद 1 के अनुसार अभिकथन (A) पूरी तरह सही है, जबकि कारण (R) तथ्यात्मक रूप से गलत है क्योंकि भारतीय राज्यों ने संघ बनाने के लिए कोई समझौता नहीं किया था।<br>• <b>विकल्प B ((A) और (R) दोनों सत्य हैं...):</b> गलत है क्योंकि कारण (R) पूरी तरह गलत है, जिससे दोनों कथनों के सत्य होने की बात खारिज हो जाती है।<br>• <b>विकल्प D ((A) और (R) दोनों सत्य हैं और (R) सही स्पष्टीकरण है...):</b> गलत है क्योंकि कारण (R) संवैधानिक इतिहास और संविधान सभा में डॉ. अंबेडकर की बहसों के विपरीत है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Why 'Union' over 'Federation':</b> Dr. B.R. Ambedkar stated that the phrase 'Union of States' was preferred to indicate two things: first, that the Indian Federation is not the result of an agreement by the states; and second, that the states have no right to secede from the federation.<br>• <b>Indestructible Union of Destructible States:</b> Unlike the USA where federal laws cannot alter state boundaries without state consent, the Indian Parliament can unilaterally alter areas, boundaries, or names of states under Article 3.<br>• <b>Federal Features with Unitary Bias:</b> India has a dual polity, written constitution, and independent judiciary, but features a single citizenship, integrated judiciary, and emergency provisions that tilt power heavily toward the Centre.<br><b>Confusion Killer:</b><br>• <b>American Federation (Compact Model | Agreement-based)</b> where independent sovereign states united to form a federation vs <b>Indian Union (Centripetal Model | Non-agreement-based)</b> where a pre-existing unified territory was divided into administrative states for governance.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: American vs Indian Federal Terminology</b> [BPSC / CDS / IAS]<br><b>Myth:</b> Students assume that because India has a federal structure with division of powers (7th Schedule), the word 'Federation' must be explicitly used in the Indian Constitution.<br><b>Reality:</b> The word 'Federation' (संघ) does not occur anywhere in the text of the Constitution of India; Article 1 uses only the term 'Union of States' (राज्यों का संघ).<br><b>Trap 2: State Secession Rights</b> [SSC CGL / RRB NTPC]<br><b>Myth:</b> Aspirants believe Indian states possess the right to hold a referendum or secede from the Union if disputes arise with the Central Government.<br><b>Reality:</b> India is described as an 'indestructible Union of destructible states'; states possess zero right to secede, and Parliament holds absolute power under Article 3 to reorganize state territories.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>'फेडरेशन' के बजाय 'संघ' क्यों:</b> डॉ. बी.आर. अंबेडकर ने बताया था कि 'राज्यों का संघ' शब्द दो बातें स्पष्ट करने के लिए चुना गया: पहला, भारतीय संघ राज्यों के समझौते का परिणाम नहीं है; और दूसरा, राज्यों को संघ से अलग होने का कोई अधिकार नहीं है।<br>• <b>विनाशकारी राज्यों का अविनाशी संघ:</b> अमेरिका के विपरीत जहाँ केंद्र राज्यों की सहमति बिना उनकी सीमा नहीं बदल सकता, भारतीय संसद अनुच्छेद 3 के तहत राज्यों के क्षेत्र, सीमा या नाम में एकतरफा बदलाव कर सकती है।<br>• <b>एकात्मक झुकाव के साथ संघीय विशेषताएँ:</b> भारत में दोहरी राजनीति, लिखित संविधान और स्वतंत्र न्यायपालिका है, लेकिन एकल नागरिकता, एकीकृत न्यायपालिका और आपातकालीन प्रावधान सत्ता को केंद्र की ओर झुकाते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अमेरिकी फेडरेशन (समझौता आधारित मॉडल)</b> जहाँ स्वतंत्र संप्रभु राज्यों ने मिलकर संघ बनाया बनाम <b>भारतीय संघ (केंद्रीयकृत मॉडल - बिना समझौते के)</b> जहाँ पहले से मौजूद एकीकृत क्षेत्र को शासन के लिए राज्यों में बांटा गया।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अमेरिकी बनाम भारतीय संघीय शब्दावली</b> [BPSC / CDS / IAS]<br><b>Myth (भ्रम):</b> छात्र मानते हैं कि चूँकि भारत में शक्तियों के विभाजन (सातवीं अनुसूची) के साथ संघीय ढांचा है, इसलिए भारतीय संविधान में 'फेडरेशन' शब्द का स्पष्ट उल्लेख होना चाहिए।<br><b>Reality (सत्य):</b> भारत के संविधान के पाठ में 'फेडरेशन' शब्द कहीं भी उपयोग नहीं हुआ है; अनुच्छेद 1 केवल 'राज्यों का संघ' (Union of States) शब्द का उपयोग करता है।<br><b>Trap 2: राज्यों के अलग होने (Secession) का अधिकार</b> [SSC CGL / RRB NTPC]<br><b>Myth (भ्रम):</b> उम्मीदवारों का मानना है कि केंद्र सरकार के साथ विवाद होने पर भारतीय राज्य जनमत संग्रह कराकर संघ से अलग हो सकते हैं।<br><b>Reality (सत्य):</b> भारत को 'विनाशकारी राज्यों का अविनाशी संघ' कहा जाता है; राज्यों को अलग होने का कोई अधिकार नहीं है, और संसद के पास अनुच्छेद 3 के तहत राज्यों के क्षेत्रों को पुनर्गठित करने की असीमित शक्ति है।"
+    },
+    "didYouKnow": {
+      "en": "During the Constituent Assembly debates in 1948, Dr. B.R. Ambedkar explicitly clarified that using the word 'Union' instead of 'Federation' was a deliberate choice to prevent any future legal claim by states that they joined the Indian dominion through a bilateral contract.",
+      "hi": "1948 में संविधान सभा की बहसों के दौरान, डॉ. बी.आर. अंबेडकर ने स्पष्ट रूप से समझाया था कि 'फेडरेशन' के बजाय 'संघ' (Union) शब्द का उपयोग करना एक सचेत विकल्प था ताकि राज्यों द्वारा भविष्य में यह दावा करने का कोई कानूनी आधार न बचे कि वे द्विपक्षीय अनुबंध के माध्यम से भारतीय आधिपत्य में शामिल हुए थे।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_50",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Which of the following statements is/are INCORRECT?\n1) The Constitution does not contain any specific procedure for the selection and appointment of the Chief Minister.\n2) Upon death of incumbent Chief Minister, if the ruling party appoints a new leader, then the Governor has to appoint the new leader as Chief Minister.",
+      "hi": "निम्नलिखित कथनों में से कौन-सा/से गलत है/हैं?\n1) संविधान में मुख्यमंत्री के चयन और नियुक्ति के लिए कोई विशिष्ट प्रक्रिया नहीं है।\n2) वर्तमान मुख्यमंत्री की मृत्यु के बाद, यदि सत्तारूढ़ दल किसी नए नेता को चुनता है, तो राज्यपाल को नए नेता को मुख्यमंत्री नियुक्त करना होगा।"
+    },
+    "options": {
+      "en": [
+        "Neither 1 nor 2",
+        "2 only",
+        "Both 1 and 2",
+        "1 only"
+      ],
+      "hi": [
+        "न तो 1 और न ही 2",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "केवल 1"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Both statements given in the question are completely correct regarding the constitutional provisions and conventions surrounding the appointment of a Chief Minister in India.<br>• <b>Mechanism / Key Facts:</b> Article 164 of the Indian Constitution simply states that 'The Chief Minister shall be appointed by the Governor and the other Ministers shall be appointed by the Governor on the advice of the Chief Minister.' It does not prescribe any specific procedure or mechanism for how the ruling party or coalition must select its leader.<br>• <b>Exam Application:</b> In the unfortunate event of the death or sudden resignation of an incumbent Chief Minister while in office, if the ruling legislative party or coalition immediately elects a new leader, the Governor is constitutionally bound to invite that newly elected leader to form the government and take oath as Chief Minister, possessing zero personal discretion to reject them if they command a verified majority. Thus, since neither statement is incorrect, the correct choice is Neither 1 nor 2.",
+      "hi": "• <b>अवधारणा:</b> भारत में मुख्यमंत्री की नियुक्ति से संबंधित संवैधानिक प्रावधानों और परंपराओं के संदर्भ में प्रश्न में दिए गए दोनों कथन पूरी तरह से सही हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारतीय संविधान का अनुच्छेद 164 सीधे तौर पर कहता है कि 'मुख्यमंत्री की नियुक्ति राज्यपाल द्वारा की जाएगी और अन्य मंत्रियों की नियुक्ति राज्यपाल द्वारा मुख्यमंत्री की सलाह पर की जाएगी।' यह सत्तारूढ़ दल या गठबंधन द्वारा अपने नेता का चयन करने के लिए किसी विशिष्ट प्रक्रिया या तंत्र को निर्धारित नहीं करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> पद पर रहते हुए किसी वर्तमान मुख्यमंत्री की मृत्यु या अचानक इस्तीफे की दुर्भाग्यपूर्ण स्थिति में, यदि सत्तारूढ़ विधायक दल या गठबंधन तुरंत नए नेता का चुनाव कर लेता है, तो राज्यपाल उस नवनिर्वाचित नेता को सरकार बनाने और मुख्यमंत्री के रूप में शपथ दिलाने के लिए संवैधानिक रूप से बाध्य होता है, और यदि वे बहुमत साबित करते हैं तो राज्यपाल के पास उन्हें अस्वीकार करने का कोई व्यक्तिगत विवेक नहीं होता है। अतः चूँकि कोई भी कथन गलत नहीं है, सही विकल्प 'न तो 1 और न ही 2' है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (2 only):</b> Statement 2 is entirely correct because in parliamentary democracy, when a sitting CM dies, the ruling party's choice of successor must be appointed by the Governor to prevent constitutional vacuum. <b>PYQ Examples:</b> Appointment of successor CMs following sudden deaths like C.N. Annadurai, Y.S. Rajasekhara Reddy, or Jayalalithaa.<br>• <b>Option C (Both 1 and 2):</b> Incorrect because it falsely labels both statements as wrong, whereas both statements accurately reflect Articles 164 and established constitutional conventions.<br>• <b>Option D (1 only):</b> Incorrect because Statement 1 is factually correct. The Constitution remains silent on internal party election methods for choosing a Chief Minister.",
+      "hi": "• <b>विकल्प B (केवल 2):</b> कथन 2 पूरी तरह से सही है क्योंकि संसदीय लोकतंत्र में, जब किसी बैठे हुए मुख्यमंत्री की मृत्यु होती है, तो संवैधानिक शून्यता को रोकने के लिए राज्यपाल को सत्तारूढ़ दल के उत्तराधिकारी को नियुक्त करना ही होता है। <b>PYQ उदाहरण:</b> सी.एन. अन्नादुरै, वाई.एस. राजशेखर रेड्डी या जे. जयललिता जैसे नेताओं की आकस्मिक मृत्यु के बाद उत्तराधिकारी मुख्यमंत्रियों की नियुक्ति।<br>• <b>विकल्प C (1 और 2 दोनों):</b> गलत है क्योंकि यह दोनों कथनों को गलत बताता है, जबकि दोनों कथन अनुच्छेद 164 और स्थापित संवैधानिक परंपराओं को सटीक रूप से दर्शाते हैं।<br>• <b>विकल्प D (केवल 1):</b> गलत है क्योंकि कथन 1 तथ्यात्मक रूप से सही है। संविधान मुख्यमंत्री चुनने के लिए आंतरिक पार्टी चुनाव विधियों पर मौन है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Silence on CM Selection:</b> Similar to the Prime Minister at the Centre under Article 75, the Constitution of India does not lay down any procedural rules for choosing a Chief Minister, leaving it entirely to party dynamics and legislative majority.<br>• <b>Governor's Limited Discretion:</b> The Governor's discretionary powers under Article 163 are very narrow and apply mainly when no single party secures a clear majority in the assembly (hung assembly situation).<br>• <b>Majority Test on Floor:</b> In complex leadership successions or coalition splits, the ultimate constitutional test of majority is proven on the floor of the Legislative Assembly, not at the Raj Bhavan.<br><b>Confusion Killer:</b><br>• <b>Appointment Procedure (Article 164)</b> (Governor appoints CM without constitutional constraints on party selection) vs <b>Floor Test Mandate</b> (CM must prove majority in assembly within a time frame set by the Governor when support is contested).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Constitutional Procedure for CM Selection</b> [BPSC / UPSC]<br><b>Myth:</b> Students often assume that since the Constitution prescribes detailed rules for electing the President and Speaker, it must also outline a formal procedure for selecting a Chief Minister.<br><b>Reality:</b> The Constitution is completely silent on internal party nomination or selection processes for both the Prime Minister and Chief Minister.<br><b>Trap 2: Governor's Personal Choice upon CM's Death</b> [CDS / State PCS]<br><b>Myth:</b> Aspirants believe that if a CM dies, the Governor can dissolve the assembly or pick anyone from the opposition based on personal discretion.<br><b>Reality:</b> The Governor must invite the newly elected leader of the ruling majority party first; dissolving the assembly without testing the ruling party's majority is unconstitutional.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>मुख्यमंत्री चयन पर संविधान का मौन रहना:</b> अनुच्छेद 75 के तहत केंद्र में प्रधानमंत्री की तरह, भारत का संविधान मुख्यमंत्री चुनने के लिए कोई प्रक्रियात्मक नियम तय नहीं करता है, इसे पूरी तरह से पार्टी की गतिशीलता और विधायी बहुमत पर छोड़ देता है।<br>• <b>राज्यपाल का सीमित विवेक:</b> अनुच्छेद 163 के तहत राज्यपाल की विवेकशील शक्तियां बहुत सीमित होती हैं और मुख्य रूप से तब लागू होती हैं जब विधानसभा में किसी भी दल को स्पष्ट बहुमत न मिले (त्रिशंकु विधानसभा स्थिति)।<br>• <b>सदन में बहुमत परीक्षण:</b> जटिल नेतृत्व उत्तराधिकार या गठबंधन टूटने की स्थिति में, बहुमत की अंतिम संवैधानिक परीक्षा राजभवन में नहीं, बल्कि विधानसभा के पटल पर साबित होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>नियुक्ति प्रक्रिया (अनुच्छेद 164)</b> (राज्यपाल पार्टी चयन पर बिना किसी संवैधानिक बाधा के सीएम नियुक्त करते हैं) बनाम <b>फ्लोर टेस्ट का आदेश</b> (समर्थन विवादित होने पर राज्यपाल द्वारा तय समय सीमा में सीएम को सदन में बहुमत साबित करना होता है)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सीएम चयन के लिए संवैधानिक प्रक्रिया</b> [BPSC / UPSC]<br><b>Myth (भ्रम):</b> छात्र अक्सर यह मान लेते हैं कि चूंकि संविधान राष्ट्रपति और अध्यक्ष के चुनाव के लिए विस्तृत नियम निर्धारित करता है, इसलिए इसे मुख्यमंत्री के चयन के लिए भी एक औपचारिक प्रक्रिया की रूपरेखा तैयार करनी चाहिए।<br><b>Reality (सत्य):</b> प्रधानमंत्री और मुख्यमंत्री दोनों के लिए आंतरिक पार्टी नामांकन या चयन प्रक्रियाओं पर संविधान पूरी तरह से मौन है।<br><b>ट्रैप 2: सीएम की मृत्यु पर राज्यपाल की व्यक्तिगत पसंद</b> [CDS / State PCS]<br><b>Myth (भ्रम):</b> आकांक्षी मानते हैं कि यदि किसी सीएम की मृत्यु हो जाती है, तो राज्यपाल अपने व्यक्तिगत विवेक के आधार पर विधानसभा को भंग कर सकते हैं या विपक्ष से किसी को भी चुन सकते हैं।<br><b>Reality (सत्य):</b> राज्यपाल को पहले सत्तारूढ़ बहुमत दल के नवनिर्वाचित नेता को आमंत्रित करना होगा; सत्तारूढ़ दल के बहुमत का परीक्षण किए बिना विधानसभा को भंग करना असंवैधानिक है।"
+    },
+    "didYouKnow": {
+      "en": "In 1970, following the sudden death of Jammu and Kashmir Chief Minister G.M. Sadiq, the state ruling party quickly elected Syed Mir Qasim as their new leader, and Governor B.K. Nehru immediately appointed him without delay, cementing the vital convention that ruling party succession must be honored instantly.",
+      "hi": "1970 में, जम्मू-कश्मीर के मुख्यमंत्री जी.एम. सादिक की अचानक मृत्यु के बाद, राज्य के सत्तारूढ़ दल ने तुरंत सैयद मीर कासिम को अपना नया नेता चुना, और राज्यपाल बी.के. नेहरू ने बिना किसी देरी के तुरंत उनकी नियुक्ति की, जिससे इस महत्वपूर्ण परंपरा को मजबूती मिली कि सत्तारूढ़ दल के उत्तराधिकारी का तत्काल सम्मान किया जाना चाहिए।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_51",
+    "subject": "Polity",
+    "topic": "Parliamentary & Financial Functionaries",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Match List-I with List-II:\na) Speaker | 1) Fixes the time limit for discussion of demands\nb) Finance Minister | 2) Examines the financial operation of the executive\nc) President | 3) Makes mention in Parliament about the annual financial statement\nd) C & AG | 4) Participates in the formulation of Five Year Plan",
+      "hi": "सूची-I को सूची-II से सुमेलित कीजिए:\na) अध्यक्ष (Speaker) | 1) मांगों पर चर्चा के लिए समय सीमा निर्धारित करता है\nb) वित्त मंत्री | 2) कार्यपालिका के वित्तीय संचालन की जाँच करता है\nc) राष्ट्रपति | 3) संसद में वार्षिक वित्तीय विवरण का उल्लेख (प्रस्तुत) करवाता है\nd) नियंत्रक एवं महालेखा परीक्षक (CAG) | 4) पंचवर्षीय योजना के निर्माण में भाग लेता है"
+    },
+    "options": {
+      "en": [
+        "a-4, b-1, c-3, d-2",
+        "a-4, b-1, c-2, d-3",
+        "a-1, b-4, c-2, d-3",
+        "a-1, b-4, c-3, d-2"
+      ],
+      "hi": [
+        "a-4, b-1, c-3, d-2",
+        "a-4, b-1, c-2, d-3",
+        "a-1, b-4, c-2, d-3",
+        "a-1, b-4, c-3, d-2"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Constitutional and Parliamentary Functionaries):</b> The correct matching pairs the constitutional roles and administrative duties of key dignitaries in the Indian parliamentary and financial system, leading directly to option D (a-1, b-4, c-3, d-2).<br>• <b>Mechanism / Key Facts:</b> The Speaker of Lok Sabha allots time for discussion on Demands for Grants (a-1). Historically, the Finance Minister participates in national planning bodies and economic policy formulation like Five Year Plans (b-4). Under Article 112, the President causes the Annual Financial Statement (Budget) to be laid before Parliament (c-3). The Comptroller and Auditor General (CAG) under Article 148-151 audits and examines the financial operations and accounts of the executive (d-2).<br>• <b>Exam Application:</b> BPSC and UPSC frequently test the exact statutory responsibilities and Article-based mandates of executive and legislative functionaries, requiring precise pairing of List-I and List-II matching questions.",
+      "hi": "• <b>अवधारणा (संवैधानिक और संसदीय पदाधिकारी):</b> सही मिलान भारतीय संसदीय और वित्तीय प्रणाली के प्रमुख पदाधिकारियों की संवैधानिक भूमिकाओं और प्रशासनिक कर्तव्यों को जोड़ता है, जिससे विकल्प D (a-1, b-4, c-3, d-2) सही उत्तर बनता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> लोकसभा अध्यक्ष अनुदान मांगों पर चर्चा के लिए समय सीमा निर्धारित करता है (a-1)। वित्त मंत्री राष्ट्रीय योजना निकायों और आर्थिक नीति निर्माण जैसे पंचवर्षीय योजना में भाग लेता है (b-4)। अनुच्छेद 112 के तहत राष्ट्रपति संसद के समक्ष वार्षिक वित्तीय विवरण (बजट) प्रस्तुत करवाता है (c-3)। नियंत्रक एवं महालेखा परीक्षक (CAG) अनुच्छेद 148-151 के अंतर्गत कार्यपालिका के वित्तीय संचालन और खातों की जाँच करता है (d-2)।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और UPSC अक्सर कार्यकारी और विधाई पदाधिकारियों की सटीक विधिक जिम्मेदारियों और अनुच्छेद-आधारित जनादेश का परीक्षण करते हैं, जिसमें सूची-I और सूची-II के मिलान वाले प्रश्नों का सटीक ज्ञान आवश्यक होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (a-4, b-1, c-3, d-2):</b> Incorrect because it mispairs the Speaker with Five Year Plan formulation and the Finance Minister with fixing time limits for discussion, violating parliamentary rules of procedure.<br>• <b>Option B (a-4, b-1, c-2, d-3):</b> Incorrect as it assigns the CAG's core duty of examining executive accounts to the President, while incorrectly linking the President to the CAG's audit functions.<br>• <b>Option C (a-1, b-4, c-2, d-3):</b> Incorrect because it correctly pairs the Speaker and Finance Minister but mixes up the President's constitutional budget presentation duty with the CAG's audit role.",
+      "hi": "• <b>विकल्प A (a-4, b-1, c-3, d-2):</b> गलत है क्योंकि यह अध्यक्ष को पंचवर्षीय योजना निर्माण से और वित्त मंत्री को चर्चा के लिए समय सीमा तय करने से गलत तरीके से जोड़ता है।<br>• <b>विकल्प B (a-4, b-1, c-2, d-3):</b> गलत है क्योंकि यह CAG के मुख्य कर्तव्य (कार्यपालिका के खातों की जाँच) को राष्ट्रपति से जोड़ता है और राष्ट्रपति को CAG के कार्यों से जोड़ता है।<br>• <b>विकल्प C (a-1, b-4, c-2, d-3):</b> गलत है क्योंकि यह अध्यक्ष और वित्त मंत्री का मिलान तो सही करता है लेकिन राष्ट्रपति के बजट प्रस्तुतीकरण कर्तव्य को CAG के ऑडिट कार्य से आपस में बदल देता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Annual Financial Statement (Article 112):</b> The term 'Budget' is not mentioned in the Constitution; instead, Article 112 mandates the President to cause the Annual Financial Statement to be laid before both Houses of Parliament.<br>• <b>Demands for Grants:</b> Following general discussion on the budget, Lok Sabha discusses Demands for Grants where the Speaker has absolute power to allot specific hours or days for discussion and apply guillotines.<br>• <b>CAG's Audit Role:</b> Often called the guardian of the public purse, the CAG audits accounts relating to consolidated funds, contingencies, and public accounts under Article 149.<br><b>Confusion Killer:</b><br>• <b>President causing budget presentation (Article 112)</b> vs <b>Finance Minister presenting the budget in Lok Sabha</b>: The President orders/causes the statement to be laid constitutionally, but the Finance Minister delivers the budget speech and introduces it on behalf of the government.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Constitutional mention of the word 'Budget'</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants believe the word 'Budget' is explicitly mentioned in Article 112 of the Indian Constitution.<br><b>Reality:</b> The Constitution of India uses the expression <b>'Annual Financial Statement'</b>, and the word 'Budget' never appears in the text.<br><b>Trap 2: Power to guillotine Demands for Grants</b> [BPSC / UPSC]<br><b>Myth:</b> Students think the Finance Minister or Prime Minister decides when to cut short discussions on budget demands.<br><b>Reality:</b> The <b>Speaker of Lok Sabha</b> holds the exclusive authority to fix time limits and apply the guillotine to pass remaining undiscussed demands.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वार्षिक वित्तीय विवरण (अनुच्छेद 112):</b> भारतीय संविधान में 'बजट' शब्द का उल्लेख नहीं है; इसके बजाय अनुच्छेद 112 राष्ट्रपति को संसद के दोनों सदनों के समक्ष वार्षिक वित्तीय विवरण रखवाने का निर्देश देता है।<br>• <b>अनुदान माँगे (Demands for Grants):</b> बजट पर सामान्य चर्चा के बाद लोकसभा अनुदान मांगों पर चर्चा करती है जहाँ अध्यक्ष के पास चर्चा के लिए घंटे/दिन तय करने और गिलोटिन लगाने की पूर्ण शक्ति होती है।<br>• <b>CAG की लेखापरीक्षा भूमिका:</b> इसे सार्वजनिक धन का संरक्षक कहा जाता है, जो अनुच्छेद 149 के तहत संचित निधि, आकस्मिकता निधि और लोक लेखा से संबंधित खातों की ऑडिट करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>राष्ट्रपति द्वारा बजट प्रस्तुत करवाना (अनुच्छेद 112)</b> बनाम <b>लोकसभा में वित्त मंत्री द्वारा बजट पेश करना</b>: राष्ट्रपति संवैधानिक रूप से विवरण रखवाते हैं, जबकि वित्त मंत्री सरकार की ओर से बजट भाषण देते हैं और इसे प्रस्तुत करते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: भारतीय संविधान में 'बजट' शब्द का उल्लेख</b> [BPSC / SSC]<br><b>भ्रम:</b> आकांक्षी मानते हैं कि भारतीय संविधान के अनुच्छेद 112 में स्पष्ट रूप से 'बजट' शब्द लिखा हुआ है।<br><b>सत्य:</b> भारत के संविधान में <b>'वार्षिक वित्तीय विवरण' (Annual Financial Statement)</b> शब्द का प्रयोग किया गया है, और 'बजट' शब्द पूरे संविधान में कहीं नहीं है।<br><b>ट्रैप 2: अनुदान मांगों पर गिलोटिन लगाने की शक्ति</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र सोचते हैं कि वित्त मंत्री या प्रधानमंत्री यह तय करते हैं कि बजट मांगों पर चर्चा कब समाप्त करनी है।<br><b>सत्य:</b> चर्चा की समय सीमा तय करने और बची हुई मांगों को बिना चर्चा के पारित करने के लिए गिलोटिन लगाने का अधिकार केवल <b>लोकसभा अध्यक्ष</b> के पास होता है।"
+    },
+    "didYouKnow": {
+      "en": "The first Union Budget of independent India was presented by Sir R.K. Chetty Shanmukham on November 26, 1947, and it was an interim budget that did not contain any new taxation proposals.",
+      "hi": "स्वतंत्र भारत का पहला केंद्रीय बजट 26 नवंबर 1947 को सर आर.के. चेट्टी शणमुखम द्वारा प्रस्तुत किया गया था, और यह एक अंतरिम बजट था जिसमें कोई नया कराधान प्रस्ताव शामिल नहीं था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_52",
+    "subject": "Polity",
+    "topic": "Panchayati Raj Institutions (73rd Amendment)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Which of the following is/are probable cause(s) of the ineffectiveness of PRIs in India?\n1) Transfer of governance functions like education, health, sanitation and water was not mandated by the 73rd Amendment Act.\n2) Lack of finances for PRIs.\n3) Despite mandatory reservations for women and SC/STs in PRIs, there is hardly any representation of these vulnerable groups.",
+      "hi": "निम्नलिखित में से कौन-सा/से भारत में पंचायती राज संस्थाओं (PRIs) की अप्रभावीता का संभावित कारण है/हैं?\n1) शिक्षा, स्वास्थ्य, स्वच्छता और जल जैसे कार्यों का हस्तांतरण 73वें संशोधन अधिनियम द्वारा अनिवार्य नहीं था।\n2) पंचायती राज संस्थाओं के लिए वित्त की कमी।\n3) महिलाओं और SC/ST के लिए अनिवार्य आरक्षण के बावजूद, इन कमजोर समूहों का प्रतिनिधित्व शायद ही है।"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 only"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Structural Ineffectiveness of PRIs):</b> Panchayati Raj Institutions (PRIs) in India face systemic bottlenecks due to incomplete decentralization, legislative discretion, and severe fiscal federalism gaps at the grassroots level.<br>• <b>Mechanism / Key Facts:</b> Statement 1 is correct because Article 243G of the Constitution lists 29 subjects in the Eleventh Schedule, but their actual devolution to panchayats was left entirely to the discretion of State Legislatures, leading to uneven and weak transfer of functions like education and health. Statement 2 is correct because PRIs possess extremely limited independent tax-raising powers and heavily depend on state/central grants, causing chronic financial deficits.<br>• <b>Exam Application:</b> BPSC and UPSC frequently test structural reforms and shortcomings of the 73rd Constitutional Amendment Act, 1992, highlighting why local self-governments remain administrative puppets without genuine fiscal autonomy.",
+      "hi": "• <b>अवधारणा (PRIs की संरचनात्मक अप्रभावीता):</b> भारत में पंचायती राज संस्थाएँ (PRIs) अधूरे विकेंद्रीकरण, विधायी विवेक और जमीनी स्तर पर गंभीर वित्तीय संघवाद की कमियों के कारण प्रणालीगत बाधाओं का सामना करती हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कथन 1 सही है क्योंकि संविधान के अनुच्छेद 243G में ग्यारहवीं अनुसूची के तहत 29 विषयों को सूचीबद्ध किया गया है, लेकिन उनका वास्तविक हस्तांतरण पूरी तरह से राज्य विधानमंडलों के विवेक पर छोड़ दिया गया, जिससे शिक्षा और स्वास्थ्य जैसे कार्यों का हस्तांतरण कमजोर और असमान रहा। कथन 2 सही है क्योंकि PRIs के पास कर लगाने की बेहद सीमित स्वतंत्र शक्तियाँ हैं और वे भारी वित्तीय घाटे का सामना करते हुए राज्य/केंद्रीय अनुदानों पर अत्यधिक निर्भर हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और UPSC अक्सर 73वें संवैधानिक संशोधन अधिनियम, 1992 की संरचनात्मक कमियों और सुधारों पर सवाल पूछते हैं, जिसमें यह रेखांकित किया जाता है कि स्थानीय स्वशासन वास्तविक वित्तीय स्वायत्तता के बिना प्रशासनिक रूप से कमजोर क्यों रहता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1, 2 and 3):</b> Incorrect because statement 3 is factually false. Mandatory constitutional reservations under Article 243D (not less than one-third for women, and proportional reservation for SC/STs) have successfully ensured massive numerical representation of women and marginalized communities in rural local bodies across India, even if patriarchal hurdles persist in functioning.<br>• <b>Option C (2 and 3 only):</b> Incorrect because statement 3 is entirely wrong (vulnerable groups do have substantial numerical representation due to mandatory constitutional quotas), making any option containing statement 3 invalid.<br>• <b>Option D (1 only):</b> Incorrect because statement 2 is also correct. PRIs suffer immensely from a lack of independent financial resources and heavy reliance on tied grants, which is universally cited by committees like the Sarkaria and Punchhi Commissions as a primary cause of rural local government failure.",
+      "hi": "• <b>विकल्प A (1, 2 और 3):</b> गलत है क्योंकि कथन 3 तथ्यात्मक रूप से असत्य है। अनुच्छेद 243D के तहत अनिवार्य संवैधानिक आरक्षण (महिलाओं के लिए कम से कम एक-तिहाई, और SC/ST के लिए आनुपातिक आरक्षण) ने पूरे भारत में ग्रामीण स्थानीय निकायों में महिलाओं और वंचित समुदायों का भारी संख्यात्मक प्रतिनिधित्व सुनिश्चित किया है, भले ही कामकाज में पितृसत्तात्मक बाधाएँ बनी रहती हों।<br>• <b>विकल्प C (केवल 2 और 3):</b> गलत है क्योंकि कथन 3 पूरी तरह से गलत है (अनिवार्य संवैधानिक कोटे के कारण कमजोर समूहों का पर्याप्त संख्यात्मक प्रतिनिधित्व है), जिससे कथन 3 वाला कोई भी विकल्प अमान्य हो जाता है।<br>• <b>विकल्प D (केवल 1):</b> गलत है क्योंकि कथन 2 भी सही है। PRIs स्वतंत्र वित्तीय संसाधनों की कमी और अनुबंधित अनुदानों पर अत्यधिक निर्भरता से बुरी तरह पीड़ित हैं, जिसे सरकारिया और पंछी आयोगों जैसी समितियों द्वारा ग्रामीण स्थानीय सरकार की विफलता का प्राथमिक कारण बताया गया है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Eleventh Schedule Devolution:</b> Article 243G empowers State Legislatures to endow panchayats with powers and responsibilities over 29 functional items, but states retain veto power over actual devolution.<br>• <b>State Finance Commission (SFC):</b> Article 243I mandates the governor of a state to constitute an SFC every five years to review the financial position of panchayats and recommend principles for tax devolution.<br>• <b>Reservation Mandate:</b> Article 243D ensures not less than one-third reservation for women (with several states like Bihar raising this to 50%) and reservation for SC/STs proportionate to their population.<br><b>Confusion Killer:</b><br>• <b>Mandatory Provisions of 73rd Amendment</b> (Establishment of 3-tier system, direct elections for all levels, reservation for women and SC/ST, State Election Commission, State Finance Commission) vs <b>Discretionary Provisions</b> (Devolution of 29 subjects under 11th Schedule, power to levy taxes and fees, establishment of Nyaya Panchayats).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Representation vs Effective Power</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume that because reservations for women and SC/STs are mandatory, these groups exercise total independent authority over local governance.<br><b>Reality:</b> While <i>numerical representation</i> is legally guaranteed and massive (e.g., 'Pradhan Pati' or proxy rule phenomena), actual executive control and financial sanctioning powers frequently remain co-opted by dominant upper-caste or patriarchal elites.<br><b>Trap 2: Origin of State Finance Commission</b> [BPSC / SSC]<br><b>Myth:</b> Aspirants confuse the State Finance Commission (Article 243I) with the Central Finance Commission (Article 280), assuming the central body directly allocates funds to panchayats.<br><b>Reality:</b> Central Finance Commission recommends grants-in-aid to states for local bodies (as per 14th and 15th FC recommendations), but the <i>State Finance Commission</i> specifically governs intra-state fiscal distribution.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ग्यारहवीं अनुसूची का हस्तांतरण:</b> अनुच्छेद 243G राज्य विधानमंडलों को पंचायतों को 29 कार्यात्मक मदों पर शक्तियाँ और जिम्मेदारियाँ प्रदान करने का अधिकार देता है, लेकिन वास्तविक हस्तांतरण पर राज्यों के पास वीटो शक्ति होती है।<br>• <b>राज्य वित्त आयोग (SFC):</b> अनुच्छेद 243I राज्यपाल को पंचायतों की वित्तीय स्थिति की समीक्षा करने और कर हस्तांतरण के सिद्धांतों की सिफारिश करने के लिए हर पाँच साल में एक SFC गठित करने का निर्देश देता है।<br>• <b>आरक्षण आदेश:</b> अनुच्छेद 243D महिलाओं के लिए एक तिहाई से कम आरक्षण (बिहार जैसे कई राज्यों ने इसे बढ़ाकर 50% कर दिया है) और उनकी जनसंख्या के अनुपात में SC/ST के लिए आरक्षण सुनिश्चित करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>73वें संशोधन के अनिवार्य प्रावधान</b> (त्रि-स्तरीय प्रणाली की स्थापना, सभी स्तरों के लिए प्रत्यक्ष चुनाव, महिलाओं और SC/ST के लिए आरक्षण, राज्य चुनाव आयोग, राज्य वित्त आयोग) बनाम <b>विवेकाधीन प्रावधान</b> (11वीं अनुसूची के तहत 29 विषयों का हस्तांतरण, कर और शुल्क लगाने की शक्ति, न्याय पंचायतों की स्थापना)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्रतिनिधित्व बनाम प्रभावी शक्ति</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि चूँकि महिलाओं और SC/ST के लिए आरक्षण अनिवार्य है, इसलिए ये समूह स्थानीय शासन पर पूरी तरह से स्वतंत्र अधिकार रखते हैं।<br><b>सत्य:</b> हालाँकि कानूनी रूप से <i>संख्यात्मक प्रतिनिधित्व</i> की गारंटी है और यह बड़े पैमाने पर है (जैसे 'प्रधान पति' या प्रॉक्सी शासन घटना), वास्तविक कार्यकारी नियंत्रण और वित्तीय स्वीकृति शक्तियाँ अक्सर प्रभावी सवर्णों या पितृसत्तात्मक अभिजात वर्ग के पास ही रहती हैं।<br><b>ट्रैप 2: राज्य वित्त आयोग का स्रोत</b> [BPSC / SSC]<br><b>भ्रम:</b> अभ्यर्थी राज्य वित्त आयोग (अनुच्छेद 243I) को केंद्रीय वित्त आयोग (अनुच्छेद 280) के साथ भ्रमित कर देते हैं, यह मानते हुए कि केंद्रीय निकाय सीधे पंचायतों को धन आवंटित करता है।<br><b>सत्य:</b> केंद्रीय वित्त आयोग स्थानीय निकायों के लिए राज्यों को सहायता अनुदान की सिफारिश करता है (14वें और 15वें वित्त आयोग की सिफारिशों के अनुसार), लेकिन <i>राज्य वित्त आयोग</i> विशेष रूप से राज्य के भीतर वित्तीय वितरण को नियंत्रित करता है।"
+    },
+    "didYouKnow": {
+      "en": "In 2006, Bihar became the pioneering state in India to constitutionally reserve 50 percent of seats for women in Panchayati Raj Institutions, a landmark step that radically transformed grassroots political mobilization and inspired nationwide administrative reforms.",
+      "hi": "वर्ष 2006 में, बिहार पंचायती राज संस्थाओं में महिलाओं के लिए 50 प्रतिशत सीटें आरक्षित करने वाला भारत का अग्रणी राज्य बन गया, जो जमीनी स्तर की राजनीतिक गतिशीलता को मौलिक रूप से बदलने और देशव्यापी प्रशासनिक सुधारों को प्रेरित करने वाला एक ऐतिहासिक कदम था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_53",
+    "subject": "Polity",
+    "topic": "State Legislature (Lapsing of Bills)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Consider the following bills in a State Legislature:\n1) A bill passed by the assembly but pending in the council.\n2) A bill passed by the council but pending in the assembly.\n3) A bill passed by the state legislature but pending the assent of the governor.\n4) A bill passed by the state legislature but returned by the president for reconsideration.\nWhich of the above bills lapse when the State Legislative Assembly is dissolved?",
+      "hi": "राज्य विधानमंडल में निम्नलिखित विधेयकों पर विचार करें:\n1) विधानसभा द्वारा पारित लेकिन परिषद में लंबित विधेयक।\n2) परिषद द्वारा पारित लेकिन विधानसभा में लंबित विधेयक।\n3) राज्य विधानमंडल द्वारा पारित लेकिन राज्यपाल की स्वीकृति के लिए लंबित विधेयक।\n4) राज्य विधानमंडल द्वारा पारित लेकिन राष्ट्रपति द्वारा पुनर्विचार के लिए लौटाया गया विधेयक।\nविधानसभा के भंग होने पर कौन-से विधेयक व्यपगत (रद्द) हो जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "3 and 4 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 only"
+      ],
+      "hi": [
+        "केवल 3 और 4",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Article 196 Lapsing Rule):</b> Under Article 196 of the Indian Constitution, the dissolution of a State Legislative Assembly causes specific pending legislative bills to lapse depending on their origin and stage, ensuring that the new assembly is not bound by incomplete bills of the dissolved house.<br>• <b>Mechanism / Key Facts:</b> Statement 1 (A bill passed by the assembly but pending in the council) lapses because it originated in the assembly and has not yet completed the bicameral enactment process. Statement 2 (A bill passed by the council but pending in the assembly) also lapses because the Assembly, as the representative house where the bill was currently pending, has been dissolved. Both 1 and 2 directly meet the constitutional criteria for lapsing upon assembly dissolution.<br>• <b>Exam Application:</b> This distinction is a high-yield BPSC and State PCS favorite. Even if a bill has cleared one house (the Legislative Council), if it is pending in the Legislative Assembly or originated and is pending elsewhere, dissolution wipes the slate clean for those specific unfinished proceedings.",
+      "hi": "• <b>अवधारणा (अनुच्छेद 196 व्यपगत नियम):</b> भारतीय संविधान के अनुच्छेद 196 के तहत राज्य विधानसभा के भंग होने पर कुछ लंबित विधायी विधेयक समाप्त (व्यपगत) हो जाते हैं, जिससे यह सुनिश्चित होता है कि नई विधानसभा पिछली भंग सभा के अधूरे विधेयकों से बाध्य न हो।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कथन 1 (विधानसभा द्वारा पारित लेकिन परिषद में लंबित विधेयक) व्यपगत हो जाता है क्योंकि यह विधानसभा में शुरू हुआ था और अभी तक विधायी प्रक्रिया पूरी नहीं कर पाया था। कथन 2 (परिषद द्वारा पारित लेकिन विधानसभा में लंबित विधेयक) भी व्यपगत हो जाता है क्योंकि जिस विधानसभा में वह लंबित था, वह भंग हो चुकी है। दोनों कथन विधानसभा भंग होने पर लैप्स होने के संवैधानिक नियमों के अंतर्गत आते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> यह भेद BPSC और राज्य PCS का एक अत्यंत महत्वपूर्ण विषय है। भले ही कोई विधेयक एक सदन (विधान परिषद) से पारित हो चुका हो, यदि वह विधानसभा में लंबित है या मूल रूप से वहीं अटका है, तो विधानसभा के भंग होते ही वह समाप्त हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (3 and 4 only):</b> Incorrect because bills pending Governor's assent or returned by the President for reconsideration (statements 3 and 4) do NOT lapse upon assembly dissolution under Article 196(5). They remain alive for the succeeding assembly or executive action.<br>• <b>Option C (2 and 3 only):</b> Incorrect because statement 3 does not lapse, while statement 1 DOES lapse. Combining a non-lapsing bill with a lapsing bill makes this combination wrong.<br>• <b>Option D (1 only):</b> Incorrect because it misses statement 2. A bill passed by the council but pending in the assembly also lapses when the assembly dissolves, as the receiving house no longer exists.",
+      "hi": "• <b>विकल्प A (केवल 3 और 4):</b> गलत है क्योंकि अनुच्छेद 196(5) के तहत राज्यपाल की स्वीकृति के लिए लंबित या राष्ट्रपति द्वारा पुनर्विचार हेतु लौटाए गए विधेयक (कथन 3 और 4) विधानसभा भंग होने पर व्यपगत नहीं होते हैं। वे अगली विधानसभा के लिए सुरक्षित रहते हैं।<br>• <b>विकल्प C (केवल 2 और 3):</b> गलत है क्योंकि कथन 3 व्यपगत नहीं होता है, जबकि कथन 1 व्यपगत होता है। एक गैर-व्यपगत और एक व्यपगत कथन का यह मेल गलत है।<br>• <b>विकल्प D (केवल 1):</b> गलत है क्योंकि यह कथन 2 को छोड़ देता है। परिषद द्वारा पारित लेकिन विधानसभा में लंबित विधेयक भी विधानसभा भंग होने पर लैप्स हो जाता है क्योंकि प्राप्तकर्ता सदन अब अस्तित्व में नहीं रहता।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Non-Lapsing Bills (Article 196):</b> Bills pending in the Legislative Council (which were NOT passed by the Assembly), bills passed by both houses but pending Presidential/Governor assent, and bills returned by the President for reconsideration do NOT lapse upon assembly dissolution.<br>• <b>Origin Matters:</b> A bill pending in the Council originating in the Council and not passed by the Assembly does not lapse when the Assembly dissolves, because the Legislative Council is a permanent house (upper house) not subject to dissolution.<br>• <b>Effect of Prorogation vs Dissolution:</b> Prorogation (termination of a session) of the house does NOT cause any bill to lapse; only dissolution of the Legislative Assembly triggers the lapsing rules under Article 196.<br><b>Confusion Killer:</b><br>• <b>Assembly Dissolution Lapsing Rule</b> (Bills pending in Assembly or passed by Assembly but pending in Council lapse; bills pending only in Council do NOT lapse) vs <b>Presidential/Governor Assent Pending</b> (Bills awaiting assent never lapse on assembly dissolution because they have already cleared the legislature stage).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Permanent Nature of Legislative Council Trick</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Students assume that because the State Legislature is bicameral, dissolution of the Assembly dissolves the entire state legislature, causing all council bills to lapse.<br><b>Reality:</b> The Legislative Council (Vidhan Parishad) is a permanent body and is <b>not subject to dissolution</b>; only the Legislative Assembly (Vidhan Sabha) dissolves.<br><b>Trap 2: President Reconsideration Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Aspirants think that if a bill is returned by the President to the state legislature for reconsideration, the dissolution of the assembly kills that bill.<br><b>Reality:</b> Under Article 201, when a President returns a bill, the houses must reconsider it within six months; even if the assembly dissolves in the meantime, the bill does not lapse and can be considered by the newly elected assembly.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>गैर-व्यपगत विधेयक (अनुच्छेद 196):</b> विधान परिषद में लंबित विधेयक (जिसे विधानसभा ने पारित नहीं किया था), दोनों सदनों द्वारा पारित लेकिन राष्ट्रपति/राज्यपाल की अनुमति के प्रतीक्षारत विधेयक, और राष्ट्रपति द्वारा पुनर्विचार के लिए लौटाए गए विधेयक विधानसभा भंग होने पर व्यपगत नहीं होते हैं।<br>• <b>उत्पत्ति का महत्व:</b> विधान परिषद में लंबित ऐसा विधेयक जिसकी उत्पत्ति परिषद में ही हुई हो और जो विधानसभा द्वारा पारित न किया गया हो, विधानसभा भंग होने पर व्यपगत नहीं होता क्योंकि विधान परिषद एक स्थायी सदन है जो भंग नहीं होता।<br>• <b>सत्रावसान (Prorogation) बनाम विघटन (Dissolution):</b> सदन के सत्रावसान से कोई भी विधेयक व्यपगत नहीं होता; केवल विधानसभा का विघटन ही अनुच्छेद 196 के तहत व्यपगत के नियमों को सक्रिय करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>विधानसभा विघटन व्यपगत नियम</b> (विधानसभा में लंबित या विधानसभा द्वारा पारित लेकिन परिषद में लंबित विधेयक व्यपगत होते हैं; केवल परिषद में लंबित विधेयक व्यपगत नहीं होते) बनाम <b>राज्यपाल/राष्ट्रपति की स्वीकृति लंबित विधेयक</b> (स्वीकृति के प्रतीक्षारत विधेयक विधानसभा विघटन पर कभी व्यपगत नहीं होते क्योंकि वे विधायिका चरण पार कर चुके होते हैं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: विधान परिषद की स्थायी प्रकृति का भ्रम</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि राज्य विधानमंडल द्विसदनीय होने के कारण विधानसभा भंग होने पर पूरा राज्य विधानमंडल भंग हो जाता है और परिषद के सारे विधेयक व्यपगत हो जाते हैं।<br><b>सत्य:</b> विधान परिषद एक स्थायी निकाय है और यह <b>भंग नहीं होती</b>; केवल विधानसभा (विधान सभा) ही भंग होती है।<br><b>ट्रैप 2: राष्ट्रपति पुनर्विचार ट्रैप</b> [BPSC / राज्य PCS]<br><b>भ्रम:</b> आकांक्षी सोचते हैं कि यदि कोई विधेयक राष्ट्रपति द्वारा पुनर्विचार के लिए राज्य विधानमंडल को लौटाया जाता है, तो विधानसभा का विघटन उस विधेयक को समाप्त कर देता है।<br><b>सत्य:</b> अनुच्छेद 201 के तहत, जब राष्ट्रपति कोई विधेयक लौटाते हैं, तो सदनों को 6 महीने के भीतर उस पर पुनर्विचार करना होता है; इस बीच यदि विधानसभा भंग भी हो जाए, तो भी वह विधेयक व्यपगत नहीं होता और नई चुनी गई विधानसभा द्वारा उस पर विचार किया जा सकता है।"
+    },
+    "didYouKnow": {
+      "en": "Unlike the Indian Parliament where a bill pending in the Rajya Sabha (upper house) does NOT lapse if the Lok Sabha dissolves, in a state legislature, any bill pending in the Legislative Council—if it originated in the Assembly or was passed by it—will lapse upon the dissolution of the Legislative Assembly.",
+      "hi": "भारतीय संसद के विपरीत, जहाँ राज्यसभा (उच्च सदन) में लंबित विधेयक लोकसभा के भंग होने पर व्यपगत नहीं होता, राज्य विधानमंडल में विधान परिषद में लंबित कोई भी विधेयक—यदि वह विधानसभा में शुरू हुआ था या उसके द्वारा पारित किया गया था—विधानसभा के भंग होने पर व्यपगत हो जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_54",
+    "subject": "Polity",
+    "topic": "CAG & Parliamentary Committees",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Which of the following committees are helped by the CAG in his work of exercising legislative control over the executive?\n1) Public Accounts Committee\n2) Privileges Committee\n3) Estimates Committee\n4) Committee on Public Undertakings",
+      "hi": "निम्नलिखित में से कौन-सी समितियाँ कार्यपालिका पर विधायी नियंत्रण रखने के कार्य में CAG की सहायता से कार्य करती हैं?\n1) लोक लेखा समिति\n2) विशेषाधिकार समिति\n3) प्राक्कलन समिति\n4) सार्वजनिक उपक्रम समिति"
+    },
+    "options": {
+      "en": [
+        "1, 3 and 4",
+        "1, 2 and 4",
+        "1, 2 and 3",
+        "1 and 4"
+      ],
+      "hi": [
+        "1, 3 और 4",
+        "1, 2 और 4",
+        "1, 2 और 3",
+        "1 और 4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (CAG & Legislative Control):</b> The Comptroller and Auditor General (CAG) acts as the guardian of the public purse and assists parliamentary committees in holding the executive accountable for public spending under Article 148 to 151 of the Indian Constitution.<br>• <b>Mechanism / Key Facts:</b> The CAG submits three audit reports to the President (Audit Report on Appropriation Accounts, Audit Report on Finance Accounts, and Audit Report on Public Undertakings). These reports form the foundational material for examination exclusively by the Public Accounts Committee (PAC) and the Committee on Public Undertakings (COPU).<br>• <b>Exam Application:</b> In BPSC and UPSC exams, statement-based questions frequently test which committees work directly with the CAG. Only PAC (Statement 1) and COPU (Statement 4) maintain a direct working synergy with the CAG, earning the PAC the famous epithet of being the 'friend, philosopher, and guide' of the CAG.",
+      "hi": "• <b>अवधारणा (CAG और विधायी नियंत्रण):</b> भारत के नियंत्रक-महालेखापरीक्षक (CAG) सार्वजनिक धन के संरक्षक हैं और भारतीय संविधान के अनुच्छेद 148 से 151 के तहत कार्यपालिका पर वित्तीय नियंत्रण रखने में संसदीय समितियों की सहायता करते हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> CAG राष्ट्रपति को तीन ऑडिट रिपोर्ट सौंपते हैं—विनियोग लेखा (Appropriation Accounts), वित्त लेखा (Finance Accounts), और सार्वजनिक उपक्रमों पर रिपोर्ट। इन रिपोर्टों की गहराई से जाँच केवल लोक लेखा समिति (PAC) और सार्वजनिक उपक्रम समिति (COPU) द्वारा की जाती है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और अन्य परीक्षाओं में अक्सर कथन आधारित प्रश्न पूछे जाते हैं कि CAG के साथ कौन सी समितियाँ सीधे काम करती हैं। केवल PAC (कथन 1) और COPU (कथन 4) CAG की रिपोर्टों की समीक्षा करती हैं, और PAC को CAG का 'मित्र, दार्शनिक और मार्गदर्शक' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1, 3 and 4):</b> Incorrect because the Estimates Committee (Statement 3) examines budget estimates and suggests economies in public expenditure, but it does NOT examine CAG audit reports or receive direct assistance from the CAG.<br>• <b>Option B (1, 2 and 4):</b> Incorrect because the Privileges Committee (Statement 2) deals with breaches of parliamentary privileges of the House or its members and has no administrative or working link with the audit reports of the CAG.<br>• <b>Option C (1, 2 and 3):</b> Incorrect because it incorrectly includes both the Privileges Committee and the Estimates Committee, neither of which examines CAG audit reports or collaborates with the CAG in legislative oversight.<br>• <b>Option D (1 and 4):</b> This is the correct combination as only the Public Accounts Committee (1) and the Committee on Public Undertakings (4) rely directly on the CAG's audit reports.",
+      "hi": "• <b>विकल्प A (1, 3 और 4):</b> यह गलत है क्योंकि प्राक्कलन समिति (कथन 3) बजट अनुमानों की जाँच करती है और खर्च में कमी के उपाय सुझाती है, लेकिन यह CAG की ऑडिट रिपोर्टों की जाँच नहीं करती और न ही CAG से सहायता लेती है।<br>• <b>विकल्प B (1, 2 और 4):</b> यह गलत है क्योंकि विशेषाधिकार समिति (कथन 2) सदन या उसके सदस्यों के विशेषाधिकार हनन के मामलों से निपटती है और इसका CAG की लेखा परीक्षा रिपोर्टों से कोई संबंध नहीं है।<br>• <b>विकल्प C (1, 2 और 3):</b> यह गलत है क्योंकि इसमें विशेषाधिकार समिति और प्राक्कलन समिति दोनों को शामिल किया गया है, जबकि इनमें से कोई भी CAG के साथ कार्य नहीं करती है।<br>• <b>विकल्प D (1 और 4):</b> यह सही संयोजन है क्योंकि केवल लोक लेखा समिति (1) और सार्वजनिक उपक्रम समिति (4) ही सीधे तौर पर CAG की रिपोर्टों के आधार पर कार्य करती हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Public Accounts Committee (PAC):</b> Consists of 22 members (15 from Lok Sabha, 7 from Rajya Sabha) elected through proportional representation; chaired mandatorily by an opposition member appointed by the Speaker since 1967.<br>• <b>Estimates Committee:</b> The largest parliamentary committee with 30 members, all exclusively from the Lok Sabha; it examines whether public spending is aligned with policy limits and suggests economy.<br>• <b>Committee on Public Undertakings (COPU):</b> Created in 1964 on the recommendation of the Krishna Menon Committee; has 22 members (15 Lok Sabha + 7 Rajya Sabha) to examine reports on public sector enterprises.<br><b>Confusion Killer:</b><br>• <b>PAC (Public Accounts Committee)</b> examines post-expenditure accounts and CAG audit reports (retrospective audit control) vs <b>Estimates Committee</b> examines budget estimates before allocation and suggests policy economies (prospective financial scrutiny).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Estimates Committee and CAG Association</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume that since the Estimates Committee deals with government expenditure and finances, it must examine the CAG reports along with the PAC.<br><b>Reality:</b> The Estimates Committee does <i>not</i> examine CAG reports at all; its mandate is purely focused on examining estimates before Parliament votes on them and suggesting administrative economies.<br><b>Trap 2: Rajya Sabha Membership in Financial Committees</b> [CDS / BPSC / SSC]<br><b>Myth:</b> Candidates believe that all major parliamentary financial committees have a mixed 2:1 ratio of Lok Sabha and Rajya Sabha members.<br><b>Reality:</b> While PAC and COPU have 22 members each (15 Lok Sabha + 7 Rajya Sabha), the <b>Estimates Committee</b> has 30 members coming <i>exclusively from the Lok Sabha</i> with zero representation from the Rajya Sabha.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>लोक लेखा समिति (PAC):</b> इसमें 22 सदस्य (15 लोकसभा + 7 राज्यसभा) होते हैं जो आनुपातिक प्रतिनिधित्व प्रणाली से चुने जाते हैं; 1967 से इसकी अध्यक्षता हमेशा विपक्ष के नेता को दी जाती है, जिसकी नियुक्ति लोकसभा अध्यक्ष करते हैं।<br>• <b>प्राक्कलन समिति:</b> यह संसद की सबसे बड़ी समिति है जिसमें 30 सदस्य होते हैं और सभी केवल लोकसभा से होते हैं; यह जाँच करती है कि बजट में धन का उपयोग नीति के भीतर हो रहा है या नहीं।<br>• <b>सार्वजनिक उपक्रम समिति (COPU):</b> कृष्णा मेनन समिति की सिफारिश पर 1964 में गठित; इसमें 22 सदस्य (15 लोकसभा + 7 राज्यसभा) होते हैं जो सार्वजनिक क्षेत्र के उपक्रमों की CAG रिपोर्टों की जाँच करते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लोक लेखा समिति (PAC)</b> खर्च होने के बाद के खातों और CAG रिपोर्टों की जाँच करती है (पश्चात्वर्ती लेखा परीक्षा) बनाम <b>प्राक्कलन समिति</b> अनुदान की माँगों और बजट अनुमानों की पहले से जाँच करती है (पूर्वावर्ती वित्तीय संवीक्षा)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: प्राक्कलन समिति और CAG का संबंध</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि चूँकि प्राक्कलन समिति सरकारी खर्च और वित्त से जुड़ी है, इसलिए यह PAC की तरह CAG रिपोर्टों की भी जाँच करती होगी।<br><b>सत्य:</b> प्राक्कलन समिति CAG रिपोर्टों की कोई जाँच नहीं करती है; इसका कार्य संसद द्वारा बजट पारित होने से पहले अनुमानों की समीक्षा करना और मितव्ययिता सुझाना है।<br><b>ट्रैप 2: वित्तीय समितियों में राज्यसभा की सदस्यता</b> [CDS / BPSC / SSC]<br><b>भ्रम:</b> उम्मीदवारों को लगता है कि सभी प्रमुख वित्तीय समितियों में लोकसभा और राज्यसभा दोनों के सदस्य होते हैं।<br><b>सत्य:</b> जबकि PAC और COPU में 22-22 सदस्य होते हैं (लोकसभा + राज्यसभा), <b>प्राक्कलन समिति</b> में सभी 30 सदस्य <i>केवल लोकसभा</i> से होते हैं, राज्यसभा से एक भी सदस्य नहीं होता।"
+    },
+    "didYouKnow": {
+      "en": "The Comptroller and Auditor General (CAG) of India was described by Dr. B.R. Ambedkar as 'the most important officer under the Constitution of India', holding a role comparable in independence and constitutional authority to that of a judge of the Supreme Court.",
+      "hi": "भारत के नियंत्रक-महालेखापरीक्षक (CAG) के बारे में डॉ. बी.आर. अंबेडकर ने कहा था कि यह 'भारतीय संविधान के तहत सबसे महत्वपूर्ण अधिकारी' हैं, जिनका पद और स्वतंत्रता सर्वोच्च न्यायालय के न्यायाधीश के समान है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_55",
+    "subject": "Polity",
+    "topic": "Citizenship (Amendment) Act, 2019",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Consider the following statements regarding the Citizenship (Amendment) Bill/Act, 2019:\n1) The Act allows the specified class of illegal migrants to apply for citizenship by naturalization after five years of residency in India.\n2) The provisions of the Bill are applicable across the country.\n3) The cutoff date for immigration is on or before December 31, 2014.\nWhich of the above statements is/are correct?",
+      "hi": "नागरिकता (संशोधन) विधेयक, 2019 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1) यह अधिनियम अवैध प्रवासियों के निर्दिष्ट वर्ग को भारत में पाँच वर्ष के निवास के बाद प्राकृतिककरण द्वारा नागरिकता के लिए आवेदन की अनुमति देता है।\n2) विधेयक के प्रावधान पूरे देश में लागू हैं।\n3) आव्रजन की अंतिम तिथि 31 दिसंबर, 2014 या उससे पहले है।\nउपरोक्त कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 3 only",
+        "2 only",
+        "2 and 3 only",
+        "1 only"
+      ],
+      "hi": [
+        "केवल 1 और 3",
+        "केवल 2",
+        "केवल 2 और 3",
+        "केवल 1"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept & Provisions of CAA 2019:</b> The Citizenship (Amendment) Act, 2019 amends the Citizenship Act, 1955 to make foreign illegal migrants belonging to specific religious minorities (Hindu, Sikh, Buddhist, Jain, Parsi, and Christian) from Afghanistan, Bangladesh, and Pakistan eligible for Indian citizenship.<br>• <b>Mechanism of Statement 1 & 3:</b> Statement 1 is correct because the Act relaxes the standard naturalization residency requirement from 11 years down to just <b>5 years</b> for these persecuted groups. Statement 3 is correct because the statutory cutoff date for their entry into India is strictly fixed as <b>on or before December 31, 2014</b>.<br>• <b>Exam Application:</b> This question tests deep factual thresholds under Articles 5-11 and subsequent statutory amendments, a frequent testing zone in BPSC and UPSC preliminary exams regarding fundamental demographic and citizenship rights.",
+      "hi": "• <b>अवधारणा और सीएए 2019 के प्रावधान:</b> नागरिकता (संशोधन) अधिनियम, 2019, नागरिकता अधिनियम, 1955 में संशोधन करता है ताकि अफगानिस्तान, बांग्लादेश और पाकिस्तान से आने वाले हिंदू, सिख, बौद्ध, जैन, पारसी और ईसाई धार्मिक अल्पसंख्यकों के अवैध प्रवासियों को भारत की नागरिकता मिल सके।<br>• <b>कथन 1 और 3 की प्रक्रिया:</b> कथन 1 सही है क्योंकि यह अधिनियम इन पीड़ित समूहों के लिए प्राकृतिककरण (Naturalization) की सामान्य 11 वर्ष की निवास आवश्यकता को घटाकर मात्र <b>5 वर्ष</b> कर देता है। कथन 3 सही है क्योंकि भारत में प्रवेश की अंतिम और वैधानिक तिथि कड़ाई से <b>31 दिसंबर, 2014 या उससे पहले</b> निर्धारित की गई है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रश्न अनुच्छेद 5-11 के अंतर्गत आने वाले वैधानिक संशोधनों और नागरिकता के मानदंडों की गहरी तथ्यात्मक समझ का परीक्षण करता है, जो BPSC और अन्य राज्य लोक सेवा आयोग परीक्षाओं में अत्यधिक बार पूछा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (2 only):</b> Incorrect because Statement 2 is factually flawed. The provisions of the CAA 2019 are <b>not</b> applicable across the entire country; they specifically exempt areas under the <b>Inner Line Permit (ILP)</b> regime (regulated under the Bengal Eastern Frontier Regulation, 1873) in Arunachal Pradesh, Mizoram, Nagaland, and Manipur, as well as the tribal areas included in the <b>Sixth Schedule</b> of the Constitution covering parts of Assam, Meghalaya, Tripura, and Mizoram.<br>• <b>Option C (2 and 3 only):</b> Incorrect because Statement 2 is false (as ILP and Sixth Schedule regions are exempted), making any option containing statement 2 invalid.<br>• <b>Option D (1 only):</b> Incorrect because Statement 3 is also entirely correct regarding the December 31, 2014 cutoff date, making '1 and 3 only' the comprehensive correct choice.",
+      "hi": "• <b>विकल्प B (केवल 2):</b> यह गलत है क्योंकि कथन 2 तथ्यात्मक रूप से त्रुटिपूर्ण है। CAA 2019 के प्रावधान देश भर में लागू <b>नहीं</b> हैं; यह अधिनियम अरुणाचल प्रदेश, मिजोरम, नागालैंड और मणिपुर में <b>इनर लाइन परमिट (ILP)</b> क्षेत्रों (बंगाल ईस्टर्न फ्रंटियर रेगुलेशन, 1873 के तहत विनियमित) और असम, मेघालय, त्रिपुरा तथा मिजोरम के संविधान की <b>छठी अनुसूची</b> के तहत आने वाले आदिवासी क्षेत्रों को स्पष्ट छूट देता है।<br>• <b>विकल्प C (केवल 2 और 3):</b> गलत है क्योंकि कथन 2 गलत है (चूँकि ILP और छठी अनुसूची क्षेत्र बाहर रखे गए हैं), इसलिए कथन 2 वाला कोई भी विकल्प सही नहीं हो सकता।<br>• <b>विकल्प D (केवल 1):</b> गलत है क्योंकि कथन 3 भी 31 दिसंबर, 2014 की अंतिम तिथि के संबंध में पूरी तरह सही है, इसलिए केवल कथन 1 सही नहीं है बल्कि कथन 3 भी सही है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Eligible Communities & Countries:</b> Only 6 non-Muslim religious minorities (Hindus, Sikhs, Buddhists, Jains, Parsis, and Christians) coming strictly from 3 neighboring nations (Pakistan, Bangladesh, and Afghanistan) are covered under this Act.<br>• <b>Exempted Areas Protection:</b> The Act safeguards indigenous tribal cultures by excluding areas governed by the Inner Line Permit (ILP) and the Sixth Schedule of the Indian Constitution.<br>• <b>Constitutional Validity:</b> The Citizenship Act derives its parliamentary backing from Article 11 of the Indian Constitution, which empowers Parliament to regulate the right of citizenship by law.<br><b>Confusion Killer:</b><br>• <b>Naturalization Residency for CAA Beneficiaries (5 Years)</b> vs <b>Standard Naturalization Residency for Regular Foreigners (11 Years)</b> vs <b>Registration Requirement for Persons of Indian Origin / Overseas Citizens (typically 7 years or specified durations)</b>—always check if the question refers to persecuted minorities under CAA 2019 or general immigration rules.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Nationwide Applicability Assumption</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants assume that central citizenship laws override all regional protections and apply uniformly to every inch of Indian territory.<br><b>Reality:</b> The CAA explicitly excludes Inner Line Permit (ILP) states and Sixth Schedule tribal areas to protect local demographic and indigenous rights.<br><b>Trap 2: Inclusion of Muslims from Neighboring Countries</b> [BPSC / SSC]<br><b>Myth:</b> Students often get trapped into thinking the law applies to all persecuted minorities universally, including Ahmadiyyas, Hazaras, or Rohingya Muslims from these same countries.<br><b>Reality:</b> The 2019 Act explicitly names only six non-Muslim communities and excludes Muslims from its purview, as they are not classified as religious minorities facing state persecution in those Islamic Republics.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>पात्र समुदाय और देश:</b> इस अधिनियम के अंतर्गत केवल 3 पड़ोसी देशों (पाकिस्तान, बांग्लादेश और अफगानिस्तान) से आने वाले 6 गैर-मुस्लिम धार्मिक अल्पसंख्यकों (हिंदू, सिख, बौद्ध, जैन, पारसी और ईसाई) को शामिल किया गया है।<br>• <b>छूट प्राप्त क्षेत्र संरक्षण:</b> यह अधिनियम इनर लाइन परमिट (ILP) और भारतीय संविधान की छठी अनुसूची द्वारा शासित क्षेत्रों को बाहर रखकर स्वदेशी आदिवासी संस्कृतियों की रक्षा करता है।<br>• <b>संवैधानिक वैधता:</b> नागरिकता अधिनियम को भारतीय संविधान के अनुच्छेद 11 से संसदीय समर्थन प्राप्त है, जो संसद को कानून द्वारा नागरिकता के अधिकार को विनियमित करने की शक्ति देता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>CAA लाभार्थियों के लिए प्राकृतिककरण निवास (5 वर्ष)</b> बनाम <b>सामान्य विदेशियों के लिए मानक प्राकृतिककरण निवास (11 वर्ष)</b> बनाम <b>भारतीय मूल के व्यक्तियों या ओवरसीज नागरिकों के लिए पंजीकरण आवश्यकता (आमतौर पर 7 वर्ष या निर्धारित अवधि)</b>—हमेशा जाँचें कि प्रश्न CAA 2019 के तहत पीड़ित अल्पसंख्यकों के बारे में है या सामान्य आप्रवासन नियमों के बारे में।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: देशव्यापी प्रयोज्यता की धारणा</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि केंद्रीय नागरिकता कानून सभी क्षेत्रीय सुरक्षा उपायों को ओवरराइड करते हैं और भारतीय क्षेत्र के हर कोने पर समान रूप से लागू होते हैं।<br><b>सत्य:</b> CAA स्थानीय जनसांख्यिकी और स्वदेशी अधिकारों की रक्षा के लिए इनर लाइन परमिट (ILP) राज्यों और छठी अनुसूची के आदिवासी क्षेत्रों को स्पष्ट रूप से बाहर रखता है।<br><b>ट्रैप 2: पड़ोसी देशों के मुसलमानों को शामिल करना</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर इस भ्रम में फंस जाते हैं कि यह कानून इन्हीं देशों के अहमदियों, हजारा या रोहिंग्या मुसलमानों सहित सभी पीड़ित अल्पसंख्यकों पर सार्वभौमिक रूप से लागू होता है।<br><b>सत्य:</b> 2019 का अधिनियम स्पष्ट रूप से केवल छह गैर-मुस्लिम समुदायों का नाम लेता है और मुसलमानों को इसके दायरे से बाहर रखता है, क्योंकि उन्हें उन इस्लामी गणराज्यों में राज्य द्वारा persecuted (उत्पीड़ित) धार्मिक अल्पसंख्यक के रूप में वर्गीकृत नहीं किया गया है।"
+    },
+    "didYouKnow": {
+      "en": "Article 11 of the Indian Constitution grants Parliament sweeping and exclusive power to make any provision with respect to the acquisition and termination of citizenship and all other matters relating to it, ensuring that citizenship legislation remains an exclusively central domain under Union List entry 17.",
+      "hi": "भारतीय संविधान का अनुच्छेद 11 संसद को नागरिकता के अर्जन, समाप्ति और उससे संबंधित सभी मामलों पर कोई भी प्रावधान करने की व्यापक और अनन्य शक्ति प्रदान करता है, जिससे यह सुनिश्चित होता है कि नागरिकता कानून संघ सूची की प्रविष्टि 17 के तहत पूरी तरह से केंद्र का विषय बना रहे।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_56",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments (Article 371-J)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "Which of the following statements is/are correct regarding the 98th Constitutional Amendment Act?\n1) It inserted Article 371-J, providing special provisions for the Hyderabad-Karnataka region.\n2) The special provisions aim to establish an institutional mechanism for equitable allocation of funds for the region's development.\n3) Article 371-J provides for reservation of seats in educational and vocational training institutions in the region for local students.",
+      "hi": "98वें संविधान संशोधन अधिनियम के संबंध में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\n1) इसने अनुच्छेद 371-J जोड़ा, जिसमें हैदराबाद-कर्नाटक क्षेत्र के लिए विशेष प्रावधान हैं।\n2) इसका उद्देश्य क्षेत्र के विकास हेतु धन के समान आवंटन के लिए संस्थागत तंत्र स्थापित करना है।\n3) अनुच्छेद 371-J क्षेत्र के छात्रों के लिए शैक्षणिक और व्यावसायिक प्रशिक्षण संस्थानों में सीटों के आरक्षण का प्रावधान करता है।"
+    },
+    "options": {
+      "en": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "hi": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (98th Amendment & Article 371-J):</b> The 98th Constitutional Amendment Act of 2012 inserted Article 371-J into the Indian Constitution, granting special provisions for the Hyderabad-Karnataka region (now officially renamed Kalyana-Karnataka), fulfilling a long-standing regional demand.<br>• <b>Mechanism / Key Facts:</b> It empowers the Governor of Karnataka to establish a separate development board for the region, ensure equitable allocation of funds for developmental expenditure, and reserve seats in educational/vocational institutions and state government jobs for local persons.<br>• <b>Exam Application:</b> This is a high-yield question tested across BPSC and UPSC exams where aspirants often confuse the amendment numbers or regional jurisdictions covered under various Articles from 371 to 371-J.",
+      "hi": "• <b>अवधारणा (98वां संशोधन और अनुच्छेद 371-J):</b> वर्ष 2012 के 98वें संविधान संशोधन अधिनियम ने भारतीय संविधान में अनुच्छेद 371-J को जोड़ा, जिससे हैदराबाद-कर्नाटक क्षेत्र (जिसे अब आधिकारिक तौर पर कल्याणा-कर्नाटक कहा जाता है) के लिए विशेष प्रावधान किए गए।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह कर्नाटक के राज्यपाल को इस क्षेत्र के लिए एक अलग विकास बोर्ड स्थापित करने, विकास संबंधी व्यय के लिए धन का समान आवंटन सुनिश्चित करने और स्थानीय लोगों के लिए शैक्षणिक/व्यावसायिक संस्थानों तथा राज्य सरकार की नौकरियों में सीटें आरक्षित करने का अधिकार देता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह BPSC और UPSC परीक्षाओं में पूछा जाने वाला एक उच्च-उपज वाला प्रश्न है, जहाँ अक्सर छात्र अनुच्छेद 371 से 371-J तक के विभिन्न अनुच्छेदों के अंतर्गत आने वाले संशोधन नंबरों या क्षेत्रीय क्षेत्राधिकारों में भ्रमित हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1 and 3 only):</b> Incorrect because statement 2 is also fully accurate. The 98th Amendment explicitly mandates an institutional mechanism through a separate development board to ensure equitable distribution of development funds, making statement 2 correct.<br>• <b>Option B (2 and 3 only):</b> Incorrect because statement 1 is also completely correct. Article 371-J was indeed inserted specifically by the 98th Constitutional Amendment Act to address regional backwardness in Hyderabad-Karnataka.<br>• <b>Option D (1 and 2 only):</b> Incorrect because statement 3 is also correct. Article 371-J provides local reservations in educational and vocational training institutions, alongside employment, making all three statements true.",
+      "hi": "• <b>विकल्प A (केवल 1 और 3):</b> गलत है क्योंकि कथन 2 भी पूरी तरह से सही है। 98वें संशोधन में विकास निधि का समान वितरण सुनिश्चित करने के लिए एक अलग विकास बोर्ड के माध्यम से एक संस्थागत तंत्र को स्पष्ट रूप से अनिवार्य किया गया है, जिससे कथन 2 सही हो जाता है।<br>• <b>विकल्प B (केवल 2 और 3):</b> गलत है क्योंकि कथन 1 भी पूरी तरह सही है। हैदराबाद-कर्नाटक में क्षेत्रीय पिछड़ेपन को दूर करने के लिए 98वें संविधान संशोधन अधिनियम द्वारा ही अनुच्छेद 371-J को जोड़ा गया था।<br>• <b>विकल्प D (केवल 1 और 2):</b> गलत है क्योंकि कथन 3 भी सही है। अनुच्छेद 371-J रोजगार के साथ-साथ शैक्षणिक और व्यावसायिक प्रशिक्षण संस्थानों में स्थानीय आरक्षण प्रदान करता है, जिससे तीनों कथन सत्य हो जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Kalyana-Karnataka Renaming:</b> The Hyderabad-Karnataka region was officially renamed as Kalyana-Karnataka in September 2019 by the Government of Karnataka to shed colonial or erstwhile Nizam-era nomenclature.<br>• <b>Governor's Special Responsibility:</b> Under Article 371-J, the Governor's responsibility extends to establishing a separate development board whose annual report must be laid before the State Legislative Assembly.<br>• <b>Spectrum of Article 371 Articles:</b> Articles 371 through 371-J provide special provisions for various states including Maharashtra, Gujarat, Nagaland, Assam, Manipur, Andhra Pradesh, Telangana, Sikkim, Mizoram, Arunachal Pradesh, Goa, and Karnataka.<br><b>Confusion Killer:</b><br>• <b>Article 371-D & 371-E (Andhra Pradesh/Telangana)</b> vs <b>Article 371-J (Karnataka - Hyderabad-Karnataka)</b>: Aspirants frequently mix up state-specific regional reservations. While 371-D deals with educational and employment opportunities in specified areas of Andhra Pradesh, 371-J specifically targets the backward districts of northern Karnataka.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Constitutional Amendment Number Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume Article 371-J was added by a recent amendment like the 103rd or 104th Amendment.<br><b>Reality:</b> Article 371-J was enacted via the <b>98th Constitutional Amendment Act, 2012</b>. Do not confuse it with recent reservation or EWS amendments.<br><b>Trap 2: Power of Central Parliament vs State Governor</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants believe the President or Parliament directly administers the development board under Article 371-J.<br><b>Reality:</b> The Constitution vests the special responsibility and power to establish the institutional development board directly in the <b>Governor of Karnataka</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>कल्याणा-कर्नाटक नामकरण:</b> औपनिवेशिक या निजाम-युग के नाम को हटाने के लिए कर्नाटक सरकार द्वारा सितंबर 2019 में हैदराबाद-कर्नाटक क्षेत्र का नाम आधिकारिक तौर पर बदलकर कल्याणा-कर्नाटक कर दिया गया था।<br>• <b>राज्यपाल की विशेष जिम्मेदारी:</b> अनुच्छेद 371-J के तहत, राज्यपाल की जिम्मेदारी एक अलग विकास बोर्ड स्थापित करने तक फैली हुई है जिसकी वार्षिक रिपोर्ट राज्य विधानसभा के पटल पर रखी जानी चाहिए।<br>• <b>अनुच्छेद 371 श्रृंखला का दायरा:</b> अनुच्छेद 371 से 371-J तक महाराष्ट्र, गुजरात, नागालैंड, असम, मणिपुर, आंध्र प्रदेश, तेलंगाना, सिक्किम, मिजोरम, अरुणाचल प्रदेश, गोवा और कर्नाटक सहित विभिन्न राज्यों के लिए विशेष प्रावधान प्रदान करते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 371-D और 371-E (आंध्र प्रदेश/तेलंगाना)</b> बनाम <b>अनुच्छेद 371-J (कर्नाटक - हैदराबाद-कर्नाटक)</b>: अभ्यर्थी अक्सर राज्य-विशिष्ट क्षेत्रीय आरक्षणों में उलझ जाते हैं। जबकि 371-D आंध्र प्रदेश के निर्दिष्ट क्षेत्रों में शैक्षिक और रोजगार अवसरों से संबंधित है, 371-J विशेष रूप से उत्तरी कर्नाटक के पिछड़े जिलों को लक्षित करता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: संवैधानिक संशोधन संख्या का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि अनुच्छेद 371-J को 103वें या 104वें संशोधन जैसे किसी हालिया संशोधन द्वारा जोड़ा गया था।<br><b>सत्य:</b> अनुच्छेद 371-J को <b>98वें संविधान संशोधन अधिनियम, 2012</b> के माध्यम से अधिनियमित किया गया था। इसे हालिया आरक्षण या EWS संशोधनों के साथ भ्रमित न करें।<br><b>ट्रैप 2: केंद्रीय संसद बनाम राज्य के राज्यपाल की शक्ति</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थियों का मानना ​​है कि राष्ट्रपति या संसद अनुच्छेद 371-J के तहत विकास बोर्ड का सीधा प्रशासन करती है।<br><b>सत्य:</b> संविधान संस्थागत विकास बोर्ड स्थापित करने की विशेष जिम्मेदारी और शक्ति सीधे <b>कर्नाटक के राज्यपाल</b> में निहित करता है।"
+    },
+    "didYouKnow": {
+      "en": "Article 371-J was introduced following the unanimous recommendation of a high-power committee led by Dr. D.M. Nanjundappa, which investigated regional imbalances in Karnataka and highlighted the severe socio-economic backwardness of the Hyderabad-Karnataka districts.",
+      "hi": "डॉ. डी.एम. नंजुंडप्पा के नेतृत्व वाली एक उच्च-स्तरीय समिति की सर्वसम्मति से की गई सिफारिश के बाद अनुच्छेद 371-J पेश किया गया था, जिसने कर्नाटक में क्षेत्रीय असंतुलन की जाँच की और हैदराबाद-कर्नाटक जिलों के गंभीर सामाजिक-आर्थिक पिछड़ेपन को उजागर किया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p2_2026_57",
+    "subject": "Polity",
+    "topic": "Centre-State Legislative Relations",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-II",
+      "date": "17 Apr 2026",
+      "shift": "Series P"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-II",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series P",
+    "q": {
+      "en": "With regard to Legislative Relations between Union and States, consider the following statements:\n1) A State law reserved for the President's assent and receiving it can prevail over the law made by Parliament for the whole country.\n2) The Constitution expressly secures the predominance of Union List and Concurrent List over the State List.\n3) All matters enumerated in the State List can be introduced in the State Legislature without prior sanction from the Union or President.\nWhich of the above statements is/are correct?",
+      "hi": "संघ और राज्यों के बीच विधायी संबंधों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1) राष्ट्रपति की स्वीकृति प्राप्त राज्य का कानून संसद द्वारा पूरे देश के लिए बनाए गए कानून पर प्रबल हो सकता है।\n2) संविधान स्पष्ट रूप से संघ सूची और समवर्ती सूची को राज्य सूची पर प्रभुत्व प्रदान करता है।\n3) राज्य सूची के सभी मामलों को संघ या राष्ट्रपति की पूर्व स्वीकृति के बिना विधानमंडल में प्रस्तुत किया जा सकता है।\nउपरोक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "2 only",
+        "1 only"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 2",
+        "केवल 1"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Centre-State Legislative Relations):</b> Governed by Part XI of the Constitution (Articles 245–255), where Article 246 establishes the distribution of legislative subjects across the Union List (List I, 100 items), State List (List II, 61 items), and Concurrent List (List III, 52 items).<br>• <b>Mechanism / Key Facts:</b> Statement 2 is correct because Article 246(1) and Article 246(2) explicitly secure the constitutional predominance of the Union List over the State and Concurrent Lists, and of the Concurrent List over the State List in case of repugnancy.<br>• <b>Exam Application:</b> Statement 1 is incorrect because a Parliamentary law on a Concurrent List matter prevails over a State law unless the State law received presidential assent <i>and</i> was enacted earlier (Article 254(2)); however, Parliament can override it anytime by enacting a subsequent valid law. Statement 3 is incorrect because several State List matters (e.g., Article 304(b) regarding trade and commerce restrictions, or Article 31 (now repealed/amended) property bills) require prior presidential sanction.",
+      "hi": "• <b>अवधारणा (केंद्र-राज्य विधायी संबंध):</b> संविधान के भाग XI (अनुच्छेद 245–255) द्वारा शासित, जहाँ अनुच्छेद 246 संघ सूची (सूची I, 100 विषय), राज्य सूची (सूची II, 61 विषय) और समवर्ती सूची (सूची III, 52 विषय) के बीच विधायी विषयों का वितरण निर्धारित करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कथन 2 सही है क्योंकि अनुच्छेद 246(1) और 246(2) स्पष्ट रूप से राज्य और समवर्ती सूचियों पर संघ सूची के संवैधानिक प्रभुत्व तथा विरोधाभास की स्थिति में राज्य सूची पर समवर्ती सूची के प्रभुत्व को सुनिश्चित करते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> कथन 1 गलत है क्योंकि समवर्ती सूची के मामले पर संसद का कानून राज्य के कानून पर तब तक भारी रहता है जब तक कि राज्य के कानून को राष्ट्रपति की स्वीकृति न मिल गई हो और वह पहले अधिनियमित न किया गया हो (अनुच्छेद 254(2)); हालाँकि संसद बाद में नया कानून बनाकर इसे कभी भी ओवरराइड कर सकती है। कथन 3 गलत है क्योंकि कई राज्य सूची के मामलों (जैसे व्यापार और वाणिज्य प्रतिबंधों से संबंधित अनुच्छेद 304(b)) के लिए राष्ट्रपति या संघ की पूर्व मंजूरी आवश्यक होती है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (1, 2 and 3):</b> Incorrect because statements 1 and 3 are factually flawed. Statement 1 ignores the parliamentary overriding power under Article 254(1), and Statement 3 ignores exceptions where prior presidential sanction is mandatory.<br>• <b>Option B (2 and 3 only):</b> Incorrect because statement 3 is wrong, as certain state legislative bills concerning trade/commerce (Article 304) or financial obligations require prior sanction from the President.<br>• <b>Option D (1 only):</b> Incorrect because statement 1 is factually incorrect under Article 254, and statement 2 is the correct foundational rule of legislative supremacy under Article 246.",
+      "hi": "• <b>विकल्प A (1, 2 और 3):</b> गलत है क्योंकि कथन 1 और 3 तथ्यात्मक रूप से त्रुटिपूर्ण हैं। कथन 1 अनुच्छेद 254(1) के तहत संसद की सर्वोपरि शक्ति की उपेक्षा करता है, और कथन 3 उन अपवादों को नजरअंदाज करता है जहाँ पूर्व राष्ट्रपति की मंजूरी अनिवार्य है।<br>• <b>विकल्प B (केवल 2 और 3):</b> गलत है क्योंकि कथन 3 गलत है, क्योंकि व्यापार/वाणिज्य (अनुच्छेद 304) या वित्तीय दायित्वों से संबंधित कुछ राज्य विधायी विधेयकों के लिए राष्ट्रपति की पूर्व मंजूरी की आवश्यकता होती है।<br>• <b>विकल्प D (केवल 1):</b> गलत है क्योंकि अनुच्छेद 254 के तहत कथन 1 तथ्यात्मक रूप से गलत है, और कथन 2 अनुच्छेद 246 के तहत विधायी सर्वोच्चता का सही मूलभूत नियम है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 246 & Seventh Schedule:</b> The division of legislative powers is exhaustively listed under three lists: Union List (national importance, 100 subjects), State List (local importance, 61 subjects), and Concurrent List (uniformity needed, 52 subjects).<br>• <b>Doctrinal Supremacy:</b> If there is an irreconcilable conflict between a Central law and a State law on a Concurrent List subject, the Central law prevails by virtue of Article 254(1), embodying the principle of 'Repugnancy'.<br>• <b>Presidential Assent Exception (Article 254(2)):</b> A State law on a Concurrent List subject can prevail in that State over a Parliamentary law only if it was reserved for the consideration of the President and has received such assent.<br><b>Confusion Killer:</b><br>• <b>Union List Supremacy (Article 246)</b> vs <b>Concurrent List Overriding Power (Article 254):</b> Article 246 gives exclusive domain and overriding weight to Union List items over State List items <i>in abstract distribution</i>, whereas Article 254 deals specifically with operational conflict (repugnancy) when both Parliament and State legislatures legislate on the <i>same</i> Concurrent List matter.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Absolute State Immunity on State List</b> [BPSC / UPSC]<br><b>Myth:</b> Aspirants believe that because the State Legislature has exclusive jurisdiction over the State List (List II), Parliament can never make laws on State List subjects under any circumstance.<br><b>Reality:</b> Parliament <i>can</i> legislate on State List subjects under extraordinary circumstances: Rajya Sabha resolution (Article 249), National Emergency (Article 250), President's Rule (Article 356), international treaty implementation (Article 253), or request by two or more states (Article 252).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 246 और सातवीं अनुसूची:</b> विधायी शक्तियों का विभाजन तीन सूचियों के तहत विस्तार से सूचीबद्ध है: संघ सूची (राष्ट्रीय महत्व, 100 विषय), राज्य सूची (स्थानीय महत्व, 61 विषय), और समवर्ती सूची (एकरूपता की आवश्यकता, 52 विषय)।<br>• <b>सैद्धांतिक सर्वोच्चता:</b> समवर्ती सूची के विषय पर केंद्रीय कानून और राज्य कानून के बीच असंगति होने पर, अनुच्छेद 254(1) के तहत 'विरोधाभास' (Repugnancy) के सिद्धांत के कारण केंद्रीय कानून प्रभावी होता है।<br>• <b>राष्ट्रपती की स्वीकृति का अपवाद (अनुच्छेद 254(2)):</b> समवर्ती सूची के विषय पर राज्य का कानून संसद के कानून पर तभी भारी पड़ सकता है जब उसे राष्ट्रपति के विचार के लिए आरक्षित किया गया हो और उसे ऐसी स्वीकृति मिल गई हो।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>संघ सूची की सर्वोच्चता (अनुच्छेद 246)</b> बनाम <b>समवर्ती सूची की ओवरराइडिंग शक्ति (अनुच्छेद 254):</b> अनुच्छेद 246 अमूर्त वितरण में राज्य सूची के मदों पर संघ सूची के मदों को विशेष अधिकार और अधिक वजन देता है, जबकि अनुच्छेद 254 विशेष रूप से परिचालन संघर्ष (विरोधाभास) से निपटता है जब संसद और राज्य विधानमंडल दोनों एक ही समवर्ती सूची के मामले पर कानून बनाते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राज्य सूची पर पूर्ण राज्य की प्रतिरक्षा</b> [BPSC / UPSC]<br><b>भ्रम:</b> आकांक्षी मानते हैं कि चूंकि राज्य विधानमंडल का राज्य सूची (सूची II) पर अनन्य क्षेत्राधिकार है, इसलिए संसद किसी भी परिस्थिति में राज्य सूची के विषयों पर कानून नहीं बना सकती है।<br><b>सत्य:</b> संसद असाधारण परिस्थितियों में राज्य सूची के विषयों पर कानून <i>बना सकती है</i>: राज्यसभा का प्रस्ताव (अनुच्छेद 249), राष्ट्रीय आपातकाल (अनुच्छेद 250), राष्ट्रपति शासन (अनुच्छेद 356), अंतरराष्ट्रीय संधि का कार्यान्वयन (अनुच्छेद 253), या दो या दो से अधिक राज्यों का अनुरोध (अनुच्छेद 252)।"
+    },
+    "didYouKnow": {
+      "en": "The legislative relations framework in the Indian Constitution is heavily borrowed from the Government of India Act of 1935, which introduced a similar three-fold division of powers (Federal, Provincial, and Concurrent legislative lists) to manage federal dynamics under British rule.",
+      "hi": "भारतीय संविधान में विधायी संबंधों का ढांचा बड़े पैमाने पर भारत सरकार अधिनियम, 1935 से लिया गया है, जिसने ब्रिटिश शासन के तहत संघीय गतिशीलता को प्रबंधित करने के लिए शक्तियों का ऐसा ही त्रि-स्तरीय विभाजन (संघीय, प्रांतीय और समवर्ती विधायीसूचियाँ) पेश किया था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_11",
+    "subject": "Polity",
+    "topic": "PESA Act 1996",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which among the following is true about the Panchayats Extension to the Scheduled Areas (PESA) Act?\n1. It was enacted in 1996.\n2. It accords statutory status to the Gram Sabhas in Scheduled V areas.\n3. Section 4(i) mandates that the Gram Sabha or Panchayat should consent before any land acquisition for development projects.",
+      "hi": "अनुसूचित क्षेत्रों में पंचायत विस्तार अधिनियम (PESA) के बारे में क्या सत्य है?\n1. यह 1996 में अधिनियमित किया गया था।\n2. यह पाँचवीं अनुसूची क्षेत्रों में ग्राम सभाओं को वैधानिक दर्जा देता है।\n3. धारा 4(i) विकास परियोजनाओं के लिए भूमि अधिग्रहण से पूर्व ग्राम सभा या पंचायत से परामर्श/सहमति अनिवार्य करती है।"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "1 and 2",
+        "All of the above",
+        "2 and 3"
+      ],
+      "hi": [
+        "केवल 1",
+        "1 और 2",
+        "उपरोक्त सभी",
+        "2 और 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (PESA Act 1996):</b> The Panchayats Extension to the Scheduled Areas (PESA) Act was enacted on December 24, 1996, to extend Part IX of the Constitution (Panchayats) with specific modifications to the Fifth Schedule tribal areas across ten states.<br>• <b>Mechanism / Key Facts:</b> PESA elevates the Gram Sabha to the central pillar of local governance, granting it extensive statutory powers over community resources, minor forest produce, minor minerals, and dispute resolution. Section 4(i) explicitly mandates that the Gram Sabha or Panchayats at the appropriate level must be consulted prior to the acquisition of land for development projects and before resettling persons.<br>• <b>Exam Application:</b> BPSC and State PCS exams frequently test PESA's structural application under Article 243M, distinguishing Fifth Schedule tribal provisions from general constitutional panchayat rules.",
+      "hi": "• <b>अवधारणा (PESA अधिनियम 1996):</b> अनुसूचित क्षेत्रों में पंचायत विस्तार (PESA) अधिनियम 24 दिसंबर 1996 को अधिनियमित किया गया था, जिसका उद्देश्य संविधान के भाग IX (पंचायतों) को दस राज्यों के पाँचवीं अनुसूची के आदिवासी क्षेत्रों में विशिष्ट संशोधनों के साथ विस्तारित करना था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> PESA अधिनियम ग्राम सभा को स्थानीय शासन के केंद्रीय स्तंभ के रूप में स्थापित करता है, जिसे सामुदायिक संसाधनों, लघु वनोपज, लघु खनिजों और विवाद समाधान पर व्यापक वैधानिक अधिकार प्राप्त हैं। धारा 4(i) स्पष्ट रूप से यह अनिवार्य करती है कि विकास परियोजनाओं के लिए भूमि अधिग्रहण करने और लोगों के पुनर्वास से पहले ग्राम सभा या उचित स्तर की पंचायत से परामर्श/सहमति ली जानी चाहिए।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और राज्य PCS परीक्षाओं में अनुच्छेद 243M के तहत PESA की संरचनात्मक विशेषताओं और पाँचवीं अनुसूची के आदिवासी प्रावधानों पर अक्सर सवाल पूछे जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Only 1):</b> Incorrect because statement 1 is true, but statements 2 and 3 are equally correct as PESA grants statutory authority and mandatory consultation powers to Gram Sabhas under Section 4(i).<br>• <b>Option B (1 and 2):</b> Incorrect because statement 3 is also entirely accurate; Section 4(i) mandates Gram Sabha consultation/consent prior to land acquisition for development projects in Scheduled V areas.<br>• <b>Option D (2 and 3):</b> Incorrect because statement 1 is also completely true (the Act was enacted in 1996), making all three statements correct.",
+      "hi": "• <b>विकल्प A (केवल 1):</b> गलत है क्योंकि कथन 1 सत्य है, लेकिन कथन 2 और 3 भी पूरी तरह सही हैं क्योंकि PESA अधिनियम ग्राम सभा को वैधानिक दर्जा और धारा 4(i) के तहत भूमि अधिग्रहण पर परामर्श का अधिकार देता है।<br>• <b>विकल्प B (1 और 2):</b> गलत है क्योंकि कथन 3 भी पूर्णतः सत्य है; धारा 4(i) पाँचवीं अनुसूची क्षेत्रों में विकास परियोजनाओं के लिए भूमि अधिग्रहण से पूर्व ग्राम सभा की सहमति को अनिवार्य बनाती है।<br>• <b>विकल्प D (2 और 3):</b> गलत है क्योंकि कथन 1 भी पूरी तरह सत्य है (यह अधिनियम 1996 में बना था), जिसके कारण तीनों कथन सही हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Bhuria Committee Recommendation:</b> The PESA Act was enacted based on the recommendations of the Dileep Singh Bhuria Committee (1995), which was formed to examine self-governance and tribal autonomy in Fifth Schedule areas.<br>• <b>Applicability:</b> PESA applies to 10 states with Fifth Schedule areas: Andhra Pradesh, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan, and Telangana.<br>• <b>Key Powers of Gram Sabha:</b> Under PESA, the Gram Sabha has the power to approve plans/programs for social and economic development, identify beneficiaries for poverty alleviation schemes, and issue certificates of utilization of funds.<br><b>Confusion Killer:</b><br>• <b>Fifth Schedule (PESA - Part IX Extension)</b> vs <b>Sixth Schedule (Articles 244(2) and 275(1) - Autonomous District Councils in Assam, Meghalaya, Tripura, Mizoram)</b>: PESA operates through decentralized village-level Gram Sabhas in regular states with tribal populations, whereas the Sixth Schedule establishes specialized Autonomous District Councils (ADCs) with legislative and judicial powers in Northeast India.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: PESA vs Sixth Schedule States Applicability</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Aspirants assume that PESA applies to the tribal-majority Northeastern states covered under the Sixth Schedule.<br><b>Reality:</b> PESA explicitly applies <i>only</i> to Fifth Schedule areas across 10 mainland states and does <b>not</b> apply to Sixth Schedule states (Assam, Meghalaya, Tripura, Mizoram) as they already possess independent Autonomous District Councils.<br><b>Trap 2: Advisory vs Mandatory Consent on Land Acquisition</b> [BPSC / SSC]<br><b>Myth:</b> Students think Gram Sabha consultation under PESA Section 4(i) is merely advisory and can be overridden easily by state executives.<br><b>Reality:</b> Supreme Court rulings (such as the Samata judgment) and statutory guidelines interpret PESA provisions and Section 4(i) as a strong participatory mandate requiring proactive consultation and consent from Gram Sabhas to protect tribal land rights.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भूरिया समिति की सिफारिश:</b> PESA अधिनियम दिलीप सिंह भूरिया समिति (1995) की सिफारिशों के आधार पर बनाया गया था, जिसे पाँचवीं अनुसूची क्षेत्रों में स्वशासन और आदिवासी स्वायत्तता की जाँच के लिए गठित किया गया था।<br>• <b>व्याप्ति (Applicability):</b> PESA पाँचवीं अनुसूची वाले 10 राज्यों में लागू होता है: आंध्र प्रदेश, छत्तीसगढ़, गुजरात, हिमाचल प्रदेश, झारखंड, मध्य प्रदेश, महाराष्ट्र, ओडिशा, राजस्थान और तेलंगाना।<br>• <b>ग्राम सभा की मुख्य शक्तियाँ:</b> PESA के तहत ग्राम सभा के पास सामाजिक और आर्थिक विकास योजनाओं को मंजूरी देने, गरीबी उन्मूलन योजनाओं के लाभार्थियों की पहचान करने और धन के उपयोग का प्रमाण पत्र देने की शक्ति है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>पाँचवीं अनुसूची (PESA - भाग IX का विस्तार)</b> बनाम <b>छठी अनुसूची (अनुच्छेद 244(2) और 275(1) - असम, मेघालय, त्रिपुरा, मिजोरम में स्वायत्त जिला परिषदें)</b>: PESA मुख्य भूमि के आदिवासी राज्यों में विकेंद्रीकृत ग्राम सभाओं के माध्यम से काम करता है, जबकि छठी अनुसूची पूर्वोत्तर भारत में विधायी और न्यायिक शक्तियों वाली विशेष स्वायत्त जिला परिषद (ADC) स्थापित करती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: PESA बनाम छठी अनुसूची राज्यों में प्रयोज्यता</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र यह मान लेते हैं कि PESA अधिनियम छठी अनुसूची के अंतर्गत आने वाले पूर्वोत्तर के आदिवासी बहुल राज्यों पर भी लागू होता है।<br><b>सत्य:</b> PESA स्पष्ट रूप से <i>केवल</i> 10 मुख्य भूमि राज्यों के पाँचवीं अनुसूची क्षेत्रों पर लागू होता है और यह छठी अनुसूची के राज्यों (असम, मेघालय, त्रिपुरा, मिजोरम) पर लागू <b>नहीं</b> होता क्योंकि वहाँ पहले से ही स्वतंत्र स्वायत्त जिला परिषदें मौजूद हैं।<br><b>ट्रैप 2: भूमि अधिग्रहण पर परामर्श बनाम अनिवार्य सहमति</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्रों को लगता है कि PESA की धारा 4(i) के तहत ग्राम सभा का परामर्श केवल एक औपचारिकता है जिसे राज्य सरकारें आसानी से नजरअंदाज कर सकती हैं।<br><b>सत्य:</b> सुप्रीम कोर्ट के फैसलों (जैसे समता जजमेंट) और वैधानिक दिशा-निर्देशों के अनुसार, PESA की धारा 4(i) के तहत आदिवासी भूमि अधिकारों की रक्षा के लिए ग्राम सभा की पूर्व सलाह और सहमति लेना एक मजबूत और अनिवार्य भागीदारी प्रावधान है।"
+    },
+    "didYouKnow": {
+      "en": "The PESA Act marked a monumental shift in Indian democracy by legally recognizing the traditional community ownership systems of indigenous tribal populations, placing natural resource management directly in the hands of the Gram Sabha rather than distant bureaucratic state machinery.",
+      "hi": "PESA अधिनियम ने स्वदेशी आदिवासी आबादी की पारंपरिक सामुदायिक स्वामित्व प्रणालियों को कानूनी मान्यता देकर भारतीय लोकतंत्र में एक ऐतिहासिक बदलाव की शुरुआत की, जिससे प्राकृतिक संसाधन प्रबंधन दूरदराज की नौकरशाही राज्य मशीनरी के बजाय सीधे ग्राम सभा के हाथों में आ गया।"
+    }
+  },
+  {
+    "id": "q_1796741744223_19",
+    "subject": "Polity",
+    "topic": "Fundamental Rights (Article 21)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which of the following rights has been held by the Supreme Court as an integral part of Article 21?",
+      "hi": "निम्नलिखित में से किस अधिकार को सर्वोच्च न्यायालय ने अनुच्छेद 21 का अभिन्न अंग माना है?"
+    },
+    "options": {
+      "en": [
+        "Right to property",
+        "Right to privacy",
+        "Right to strike",
+        "Right to contest election as a fundamental right"
+      ],
+      "hi": [
+        "संपत्ति का अधिकार",
+        "निजता का अधिकार (Right to privacy)",
+        "हड़ताल का अधिकार",
+        "चुनाव लड़ने का मूल अधिकार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Right to Privacy):</b> The Supreme Court, in the landmark <i>K.S. Puttaswamy vs. Union of India (2017)</i> case, unanimously declared that the Right to Privacy is a fundamental right protected under Article 21 as an intrinsic part of the right to life and personal liberty.<br>• <b>Mechanism / Key Facts:</b> A 9-judge Constitution Bench ruled that privacy is not surrendered upon entering the public domain; it encompasses bodily autonomy, informational privacy, and the right to be left alone, preventing arbitrary state interference.<br>• <b>Exam Application:</b> This judgment overruled previous rulings (M.P. Sharma and Kharak Singh cases) that had denied privacy as a fundamental right, making it a high-yield topic for BPSC and other state PCS exams regarding constitutional evolution.",
+      "hi": "• <b>अवधारणा (निजता का अधिकार):</b> सर्वोच्च न्यायालय ने <i>के.एस. पुट्टास्वामी बनाम भारत संघ (2017)</i> मामले में सर्वसम्मति से घोषित किया कि निजता का अधिकार अनुच्छेद 21 के तहत जीवन और व्यक्तिगत स्वतंत्रता का अभिन्न अंग है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 9 न्यायाधीशों की संविधान पीठ ने फैसला सुनाया कि निजता का अधिकार सार्वजनिक क्षेत्र में प्रवेश करने पर समाप्त नहीं होता; इसमें शारीरिक स्वायत्तता, सूचनात्मक निजता और अकेले रहने का अधिकार शामिल है, जो राज्य के मनमाने हस्तक्षेप को रोकता है।<br>• <b>परीक्षा अनुप्रयोग:</b> इस फैसले ने पिछले निर्णयों (एम.पी. शर्मा और खड़क सिंह मामले) को पलट दिया, जिन्होंने निजता को मौलिक अधिकार मानने से इनकार कर दिया था, इसलिए यह BPSC और अन्य राज्य PCS परीक्षाओं के लिए संवैधानिक विकास के संदर्भ में अत्यंत महत्वपूर्ण है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Right to Property):</b> It was removed from the list of Fundamental Rights by the 44th Constitutional Amendment Act (1978) and is now only a legal right under Article 300A.<br>• <b>Option C (Right to Strike):</b> The Supreme Court has consistently held that there is no fundamental right to strike; it is a statutory right governed by industrial laws and can be restricted.<br>• <b>Option D (Right to Contest Election):</b> The Supreme Court has clarified in various judgments that the right to contest an election is neither a fundamental right nor a common law right; it is a constitutional or statutory right subject to specific conditions.",
+      "hi": "• <b>विकल्प A (संपत्ति का अधिकार):</b> इसे 44वें संवैधानिक संशोधन अधिनियम (1978) द्वारा मौलिक अधिकारों की सूची से हटा दिया गया था और अब यह अनुच्छेद 300A के तहत केवल एक कानूनी अधिकार है।<br>• <b>विकल्प C (हड़ताल का अधिकार):</b> सर्वोच्च न्यायालय ने लगातार माना है कि हड़ताल करने का कोई मौलिक अधिकार नहीं है; यह औद्योगिक कानूनों द्वारा शासित एक वैधानिक अधिकार है जिसे प्रतिबंधित किया जा सकता है।<br>• <b>विकल्प D (चुनाव लड़ने का अधिकार):</b> सर्वोच्च न्यायालय ने विभिन्न निर्णयों में स्पष्ट किया है कि चुनाव लड़ने का अधिकार न तो मौलिक अधिकार है और न ही सामान्य कानून का अधिकार; यह विशिष्ट शर्तों के अधीन एक संवैधानिक या वैधानिक अधिकार है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 21 Expansion:</b> The SC has interpreted 'Life' to mean more than mere animal existence; it includes the right to live with human dignity, clean environment, speedy trial, and legal aid.<br>• <b>Puttaswamy Impact:</b> This judgment serves as the bedrock for modern digital rights, data protection laws, and challenges against state surveillance.<br><b>Confusion Killer:</b><br>• <b>Fundamental Right vs. Statutory Right:</b> A Fundamental Right (e.g., Privacy) is enforceable directly against the State via Article 32/226, whereas a Statutory Right (e.g., Right to Property under 300A) requires specific legislation for enforcement and can be altered by simple law.<br><b>Examiner's Trap Zone:</b><br>• <b>Trap 1: Privacy as an Absolute Right</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think the Right to Privacy is absolute.<br><b>Reality:</b> It is a qualified right; the State can impose reasonable restrictions based on legality, need (legitimate aim), and proportionality.<br>• <b>Trap 2: Right to Education vs. Right to Privacy</b> [CDS / NDA]<br><b>Myth:</b> Confusing the timeline of rights expansion.<br><b>Reality:</b> Right to Education was added via 86th Amendment (2002) as Article 21A, whereas Right to Privacy was recognized via judicial interpretation of Article 21 in 2017.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 21 का विस्तार:</b> सर्वोच्च न्यायालय ने 'जीवन' का अर्थ केवल पशुवत अस्तित्व से कहीं अधिक माना है; इसमें मानवीय गरिमा के साथ जीने का अधिकार, स्वच्छ पर्यावरण, त्वरित सुनवाई और कानूनी सहायता शामिल है।<br>• <b>पुट्टास्वामी का प्रभाव:</b> यह निर्णय आधुनिक डिजिटल अधिकारों, डेटा संरक्षण कानूनों और राज्य की निगरानी के खिलाफ चुनौतियों के लिए आधारशिला के रूप में कार्य करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>मौलिक अधिकार बनाम वैधानिक अधिकार:</b> मौलिक अधिकार (जैसे निजता) अनुच्छेद 32/226 के माध्यम से सीधे राज्य के खिलाफ लागू करने योग्य हैं, जबकि वैधानिक अधिकार (जैसे 300A के तहत संपत्ति का अधिकार) को लागू करने के लिए विशिष्ट कानून की आवश्यकता होती है और इसे सामान्य कानून द्वारा बदला जा सकता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br>• <b>ट्रैप 1: निजता एक पूर्ण अधिकार है</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि निजता का अधिकार पूर्ण (Absolute) है।<br><b>सत्य:</b> यह एक सीमित अधिकार है; राज्य वैधता, आवश्यकता (वैध उद्देश्य) और आनुपातिकता के आधार पर उचित प्रतिबंध लगा सकता है।<br>• <b>ट्रैप 2: शिक्षा का अधिकार बनाम निजता का अधिकार</b> [CDS / NDA]<br><b>भ्रम:</b> अधिकारों के विस्तार की समयरेखा में भ्रमित होना।<br><b>सत्य:</b> शिक्षा का अधिकार 86वें संशोधन (2002) द्वारा अनुच्छेद 21A के रूप में जोड़ा गया था, जबकि निजता का अधिकार 2017 में अनुच्छेद 21 की न्यायिक व्याख्या के माध्यम से मान्यता प्राप्त हुआ।"
+    },
+    "didYouKnow": {
+      "en": "The <i>K.S. Puttaswamy</i> judgment is often called the 'Magna Carta of the Digital Age' in India. It was triggered by a petition from a 94-year-old retired High Court judge, proving that the quest for constitutional liberty has no age limit.",
+      "hi": "<i>के.एस. पुट्टास्वामी</i> फैसले को अक्सर भारत में 'डिजिटल युग का मैग्ना कार्टा' कहा जाता है। यह एक 94 वर्षीय सेवानिवृत्त उच्च न्यायालय के न्यायाधीश की याचिका से शुरू हुआ था, जो यह साबित करता है कि संवैधानिक स्वतंत्रता की खोज की कोई आयु सीमा नहीं होती।"
+    }
+  },
+  {
+    "id": "q_1796741744223_23",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Anti-defection law provisions are contained in which Schedule of the Constitution of India?",
+      "hi": "दल-बदल विरोधी कानून (Anti-defection law) के प्रावधान भारतीय संविधान की किस अनुसूची में दिए गए हैं?"
+    },
+    "options": {
+      "en": [
+        "8th Schedule",
+        "9th Schedule",
+        "10th Schedule",
+        "11th Schedule"
+      ],
+      "hi": [
+        "8वीं अनुसूची",
+        "9वीं अनुसूची",
+        "10वीं अनुसूची",
+        "11वीं अनुसूची"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (10th Schedule):</b> The 10th Schedule, popularly known as the 'Anti-Defection Law', provides the process by which legislators may be disqualified on grounds of defection by the Presiding Officer of the House.<br>• <b>Mechanism / Key Facts:</b> It was added to the Constitution by the 52nd Constitutional Amendment Act, 1985. It covers disqualification if a member of a House belonging to a political party voluntarily gives up their membership, or votes/abstains from voting contrary to the party's direction (whip) without prior permission.<br>• <b>Exam Application:</b> This schedule is a frequent topic in BPSC and UPSC exams regarding the powers of the Speaker/Chairman. Note that the decision of the Presiding Officer regarding disqualification is subject to judicial review (Kihoto Hollohan case).",
+      "hi": "• <b>अवधारणा (10वीं अनुसूची):</b> 10वीं अनुसूची, जिसे 'दल-बदल विरोधी कानून' के रूप में जाना जाता है, वह प्रक्रिया प्रदान करती है जिसके द्वारा विधायकों को सदन के पीठासीन अधिकारी द्वारा दल-बदल के आधार पर अयोग्य घोषित किया जा सकता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इसे 52वें संविधान संशोधन अधिनियम, 1985 द्वारा जोड़ा गया था। यह तब लागू होता है जब कोई सदस्य स्वेच्छा से अपनी पार्टी की सदस्यता छोड़ देता है, या पार्टी के निर्देश (व्हिप) के विरुद्ध मतदान करता है या मतदान से अनुपस्थित रहता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह BPSC और अन्य परीक्षाओं में स्पीकर/सभापति की शक्तियों के संदर्भ में एक महत्वपूर्ण विषय है। ध्यान दें कि अयोग्यता पर पीठासीन अधिकारी का निर्णय न्यायिक समीक्षा (किहोतो होलोहन मामला) के अधीन है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (8th Schedule):</b> This schedule lists the 22 official languages of India recognized by the Constitution, such as Hindi, Bengali, Tamil, etc. It has nothing to do with defection.<br>• <b>Option B (9th Schedule):</b> This schedule was added by the 1st Amendment (1951) to protect land reform laws from judicial review. It is unrelated to political defection.<br>• <b>Option D (11th Schedule):</b> This schedule was added by the 73rd Amendment (1992) and contains 29 functional items for the Panchayati Raj Institutions (PRIs).",
+      "hi": "• <b>विकल्प A (8वीं अनुसूची):</b> यह अनुसूची संविधान द्वारा मान्यता प्राप्त भारत की 22 आधिकारिक भाषाओं को सूचीबद्ध करती है, जैसे हिंदी, बंगाली, तमिल आदि। इसका दल-बदल से कोई संबंध नहीं है।<br>• <b>विकल्प B (9वीं अनुसूची):</b> इसे प्रथम संशोधन (1951) द्वारा भूमि सुधार कानूनों को न्यायिक समीक्षा से बचाने के लिए जोड़ा गया था। यह राजनीतिक दल-बदल से संबंधित नहीं है।<br>• <b>विकल्प D (11वीं अनुसूची):</b> इसे 73वें संशोधन (1992) द्वारा जोड़ा गया था और इसमें पंचायती राज संस्थाओं (PRIs) के लिए 29 कार्यात्मक विषय शामिल हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>52nd Amendment (1985):</b> Introduced the 10th Schedule to curb the 'Aaya Ram Gaya Ram' culture of frequent political defections.<br>• <b>Role of Presiding Officer:</b> The Speaker or Chairman of the House is the sole authority to decide on disqualification, but their decision is not immune to judicial review.<br>• <b>Exceptions:</b> A merger of a party with another is permitted if at least two-thirds of the members of the legislative party agree to the merger.<br><b>Confusion Killer:</b><br>• <b>10th Schedule (Defection) vs 11th Schedule (Panchayats) vs 12th Schedule (Municipalities):</b> 10th deals with political stability, 11th with rural local governance (29 subjects), and 12th with urban local governance (18 subjects).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Whip' Misconception</b> [BPSC / SSC]<br><b>Myth:</b> Students believe the Anti-Defection law applies to all votes in the house.<br><b>Reality:</b> It applies only to votes related to the party's direction (whip) or if the member acts against the party line without permission. Voting against the party on a 'conscience vote' (if allowed) is an exception.<br><b>Trap 2: Speaker's Finality</b> [CDS / NDA]<br><b>Myth:</b> The Speaker's decision is final and cannot be challenged in court.<br><b>Reality:</b> While the 1985 Act originally stated the Speaker's decision is final, the Supreme Court in the <i>Kihoto Hollohan vs Zachillhu (1992)</i> case ruled that it is subject to judicial review.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>52वां संशोधन (1985):</b> बार-बार होने वाले राजनीतिक दल-बदल की 'आया राम गया राम' संस्कृति को रोकने के लिए 10वीं अनुसूची पेश की गई।<br>• <b>पीठासीन अधिकारी की भूमिका:</b> सदन का अध्यक्ष या सभापति अयोग्यता पर निर्णय लेने वाला एकमात्र प्राधिकारी है, लेकिन उनका निर्णय न्यायिक समीक्षा से परे नहीं है।<br>• <b>अपवाद:</b> यदि किसी विधायी दल के कम से कम दो-तिहाई सदस्य विलय के लिए सहमत हों, तो एक पार्टी का दूसरी पार्टी में विलय मान्य है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>10वीं अनुसूची (दल-बदल) बनाम 11वीं अनुसूची (पंचायत) बनाम 12वीं अनुसूची (नगरपालिका):</b> 10वीं राजनीतिक स्थिरता से, 11वीं ग्रामीण स्थानीय शासन (29 विषय) से, और 12वीं शहरी स्थानीय शासन (18 विषय) से संबंधित है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'व्हिप' का भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र मानते हैं कि दल-बदल विरोधी कानून सदन में सभी वोटों पर लागू होता है।<br><b>सत्य:</b> यह केवल पार्टी के निर्देश (व्हिप) से संबंधित वोटों पर लागू होता है। यदि पार्टी अनुमति दे, तो व्हिप का उल्लंघन नहीं माना जाता।<br><b>ट्रैप 2: स्पीकर का निर्णय अंतिम है</b> [CDS / NDA]<br><b>भ्रम:</b> स्पीकर का निर्णय अंतिम है और उसे अदालत में चुनौती नहीं दी जा सकती।<br><b>सत्य:</b> हालांकि 1985 के अधिनियम में कहा गया था कि स्पीकर का निर्णय अंतिम है, लेकिन सुप्रीम कोर्ट ने <i>किहोतो होलोहन बनाम ज़ाचिल्हू (1992)</i> मामले में फैसला सुनाया कि यह न्यायिक समीक्षा के अधीन है।"
+    },
+    "didYouKnow": {
+      "en": "The term 'Aaya Ram Gaya Ram' originated in 1967 after Gaya Lal, an MLA in Haryana, changed his party three times in a single fortnight. This political instability directly led to the demand for the Anti-Defection Law, which was finally enacted in 1985.",
+      "hi": "'आया राम गया राम' शब्द 1967 में हरियाणा के विधायक गया लाल द्वारा एक पखवाड़े में तीन बार पार्टी बदलने के बाद प्रचलित हुआ था। इसी राजनीतिक अस्थिरता ने दल-बदल विरोधी कानून की मांग को जन्म दिया, जिसे अंततः 1985 में लागू किया गया।"
+    }
+  },
+  {
+    "id": "q_1796741744223_29",
+    "subject": "Polity",
+    "topic": "Parliament of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the minimum age required to become a member of the Lok Sabha?",
+      "hi": "लोकसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी निर्धारित है?"
+    },
+    "options": {
+      "en": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "30 years"
+      ],
+      "hi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> According to Article 84(b) of the Constitution of India, a person must be at least 25 years of age to be qualified for election as a member of the Lok Sabha (House of the People).<br>• <b>Mechanism / Key Facts:</b> This age requirement is identical for the State Legislative Assemblies (Vidhan Sabha). The Constitution sets these age bars to ensure that representatives possess the necessary maturity to participate in legislative processes.<br>• <b>Exam Application:</b> This is a foundational fact for BPSC and other state exams. Always remember: Lok Sabha/Vidhan Sabha = 25 years; Rajya Sabha/Vidhan Parishad = 30 years; President/Vice-President/Governor = 35 years; Voting age = 18 years.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान के अनुच्छेद 84(b) के अनुसार, लोकसभा (जनता का सदन) का सदस्य बनने के लिए व्यक्ति की न्यूनतम आयु 25 वर्ष होनी अनिवार्य है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह आयु सीमा राज्य विधानसभाओं (Vidhan Sabha) के लिए भी समान है। संविधान यह आयु सीमा इसलिए निर्धारित करता है ताकि प्रतिनिधियों में विधायी प्रक्रियाओं में भाग लेने के लिए आवश्यक परिपक्वता हो।<br>• <b>परीक्षा अनुप्रयोग:</b> यह BPSC और अन्य राज्य परीक्षाओं के लिए एक आधारभूत तथ्य है। हमेशा याद रखें: लोकसभा/विधानसभा = 25 वर्ष; राज्यसभा/विधान परिषद = 30 वर्ष; राष्ट्रपति/उपराष्ट्रपति/राज्यपाल = 35 वर्ष; मतदान की आयु = 18 वर्ष।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (18 years):</b> This is the minimum age required to vote in elections in India (as per the 61st Constitutional Amendment Act, 1988).<br>• <b>Option B (21 years):</b> This was the former voting age before the 61st Amendment; it is currently the minimum age for contesting elections to local bodies (Panchayats and Municipalities).<br>• <b>Option D (30 years):</b> This is the minimum age requirement for becoming a member of the Rajya Sabha (Council of States) or the State Legislative Council (Vidhan Parishad).",
+      "hi": "• <b>विकल्प A (18 वर्ष):</b> यह भारत में चुनाव में मतदान करने के लिए आवश्यक न्यूनतम आयु है (61वें संविधान संशोधन अधिनियम, 1988 के अनुसार)।<br>• <b>विकल्प B (21 वर्ष):</b> यह 61वें संशोधन से पहले मतदान की आयु थी; वर्तमान में यह स्थानीय निकायों (पंचायत और नगरपालिका) के चुनाव लड़ने के लिए न्यूनतम आयु है।<br>• <b>विकल्प D (30 वर्ष):</b> यह राज्यसभा (राज्यों की परिषद) या राज्य विधान परिषद (Vidhan Parishad) का सदस्य बनने के लिए आवश्यक न्यूनतम आयु है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Age Thresholds:</b> Lok Sabha/Vidhan Sabha (25) < Rajya Sabha/Vidhan Parishad (30) < President/VP/Governor (35).<br>• <b>Constitutional Basis:</b> Article 84 specifies qualifications for membership of Parliament, while Article 173 specifies qualifications for State Legislatures.<br>• <b>Voting Age:</b> Reduced from 21 to 18 by the 61st Amendment Act, 1988, which came into force in 1989.<br><b>Confusion Killer:</b><br>• <b>Lok Sabha (25) vs Rajya Sabha (30):</b> Lok Sabha is the 'Lower House' (direct election), requiring lower age; Rajya Sabha is the 'Upper House' (indirect election/House of Elders), requiring higher age.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Local Body Age Confusion</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the 21-year age limit for Panchayats with the 25-year limit for State Assemblies.<br><b>Reality:</b> Article 243F explicitly sets 21 years as the minimum age for contesting Panchayat elections, whereas 25 is the constitutional requirement for State/Central legislatures.<br><b>Trap 2: Eligibility vs Disqualification</b> [CDS / NDA]<br><b>Myth:</b> Candidates assume age is the only criterion.<br><b>Reality:</b> Age is a qualification (Art 84), but 'Office of Profit' and 'Unsound Mind' are grounds for disqualification (Art 102).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>आयु सीमा:</b> लोकसभा/विधानसभा (25) < राज्यसभा/विधान परिषद (30) < राष्ट्रपति/उपराष्ट्रपति/राज्यपाल (35)।<br>• <b>संवैधानिक आधार:</b> अनुच्छेद 84 संसद की सदस्यता के लिए योग्यता बताता है, जबकि अनुच्छेद 173 राज्य विधानमंडलों के लिए योग्यता निर्धारित करता है।<br>• <b>मतदान की आयु:</b> 61वें संविधान संशोधन अधिनियम, 1988 द्वारा 21 से घटाकर 18 की गई, जो 1989 में लागू हुआ।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लोकसभा (25) बनाम राज्यसभा (30):</b> लोकसभा 'निचला सदन' (प्रत्यक्ष चुनाव) है, इसलिए कम आयु; राज्यसभा 'उच्च सदन' (अप्रत्यक्ष चुनाव/बुजुर्गों का सदन) है, इसलिए अधिक आयु।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्थानीय निकाय आयु भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर पंचायत के लिए 21 वर्ष की आयु सीमा को राज्य विधानसभा के 25 वर्ष के साथ मिला देते हैं।<br><b>सत्य:</b> अनुच्छेद 243F स्पष्ट रूप से पंचायत चुनाव लड़ने के लिए 21 वर्ष निर्धारित करता है, जबकि राज्य/केंद्र विधायिका के लिए 25 वर्ष संवैधानिक आवश्यकता है।<br><b>ट्रैप 2: योग्यता बनाम अयोग्यता</b> [CDS / NDA]<br><b>भ्रम:</b> उम्मीदवार मानते हैं कि आयु ही एकमात्र मानदंड है।<br><b>सत्य:</b> आयु एक योग्यता (अनुच्छेद 84) है, लेकिन 'लाभ का पद' (Office of Profit) और 'मानसिक रूप से अस्वस्थ' होना अयोग्यता के आधार (अनुच्छेद 102) हैं।"
+    },
+    "didYouKnow": {
+      "en": "The 61st Constitutional Amendment Act, 1988, was a landmark move to empower the youth of India, lowering the voting age from 21 to 18. This change significantly expanded the electorate, making the Indian democracy one of the most inclusive in the world.",
+      "hi": "61वां संविधान संशोधन अधिनियम, 1988 भारत के युवाओं को सशक्त बनाने के लिए एक ऐतिहासिक कदम था, जिसने मतदान की आयु 21 से घटाकर 18 कर दी। इस बदलाव ने मतदाता आधार का काफी विस्तार किया, जिससे भारतीय लोकतंत्र दुनिया के सबसे समावेशी लोकतंत्रों में से एक बन गया।"
+    }
+  },
+  {
+    "id": "q_1796741744223_36",
+    "subject": "Polity",
+    "topic": "Constitutional Bodies (Election Commission)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Article of the Indian Constitution provides for the Election Commission of India?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद भारत के निर्वाचन आयोग का प्रावधान करता है?"
+    },
+    "options": {
+      "en": [
+        "Article 280",
+        "Article 315",
+        "Article 324",
+        "Article 352"
+      ],
+      "hi": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 315",
+        "अनुच्छेद 324",
+        "अनुच्छेद 352"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Article 324 of the Indian Constitution (Part XV) establishes the Election Commission of India (ECI) as an independent constitutional body.<br>• <b>Mechanism / Key Facts:</b> It vests the power of superintendence, direction, and control of elections to Parliament, State Legislatures, the office of the President, and the office of the Vice-President in the ECI. It ensures the democratic process remains free and fair.<br>• <b>Exam Application:</b> This is a foundational article for all competitive exams. It is frequently asked in BPSC and UPSC Prelims regarding the scope of ECI's authority, which covers both Union and State-level elections but excludes local body (Panchayat/Municipality) elections.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान का अनुच्छेद 324 (भाग XV) भारत के निर्वाचन आयोग (ECI) को एक स्वतंत्र संवैधानिक निकाय के रूप में स्थापित करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह संसद, राज्य विधानमंडलों, राष्ट्रपति और उपराष्ट्रपति के चुनावों के अधीक्षण, निर्देशन और नियंत्रण की शक्ति निर्वाचन आयोग में निहित करता है। यह सुनिश्चित करता है कि लोकतांत्रिक प्रक्रिया निष्पक्ष बनी रहे।<br>• <b>परीक्षा अनुप्रयोग:</b> यह सभी प्रतियोगी परीक्षाओं के लिए एक आधारभूत अनुच्छेद है। BPSC और UPSC प्रीलिम्स में अक्सर ECI के अधिकार क्षेत्र के बारे में पूछा जाता है, जो केंद्र और राज्य स्तर के चुनावों को कवर करता है लेकिन स्थानीय निकाय (पंचायत/नगरपालिका) चुनावों को बाहर रखता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Article 280):</b> This article establishes the Finance Commission of India, which recommends the distribution of tax revenues between the Union and the States. It is not related to elections.<br>• <b>Option B (Article 315):</b> This article provides for the establishment of the Union Public Service Commission (UPSC) for the Union and State Public Service Commissions (SPSCs) for the States.<br>• <b>Option D (Article 352):</b> This article deals with the Proclamation of National Emergency by the President of India on the grounds of war, external aggression, or armed rebellion.",
+      "hi": "• <b>विकल्प A (अनुच्छेद 280):</b> यह अनुच्छेद भारत के वित्त आयोग की स्थापना करता है, जो केंद्र और राज्यों के बीच कर राजस्व के वितरण की सिफारिश करता है। इसका चुनावों से कोई संबंध नहीं है।<br>• <b>विकल्प B (अनुच्छेद 315):</b> यह अनुच्छेद संघ के लिए संघ लोक सेवा आयोग (UPSC) और राज्यों के लिए राज्य लोक सेवा आयोग (SPSC) की स्थापना का प्रावधान करता है।<br>• <b>विकल्प D (अनुच्छेद 352):</b> यह अनुच्छेद युद्ध, बाहरी आक्रमण या सशस्त्र विद्रोह के आधार पर भारत के राष्ट्रपति द्वारा राष्ट्रीय आपातकाल की घोषणा से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Status:</b> The ECI is a permanent and independent body established on 25 January 1950. It is a multi-member body (1 Chief Election Commissioner + 2 Election Commissioners).<br>• <b>Scope of Authority:</b> ECI conducts elections for Parliament, State Legislatures, President, and Vice-President. It does NOT conduct elections for Panchayats and Municipalities (which are conducted by State Election Commissions under Articles 243K and 243ZA).<br>• <b>Independence:</b> The Chief Election Commissioner (CEC) enjoys the same security of tenure as a Judge of the Supreme Court.<br><b>Confusion Killer:</b><br>• <b>ECI (Art 324) vs State Election Commission (Art 243K/243ZA):</b> The ECI handles national and state-level legislative elections, whereas the State Election Commission is specifically tasked with local government (Panchayat/Municipality) elections.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Local Body Election Trap</b> [BPSC / SSC]<br><b>Myth:</b> Students assume ECI conducts all elections in India including local bodies.<br><b>Reality:</b> ECI has no jurisdiction over Panchayat or Municipal elections; these are the exclusive domain of the State Election Commission.<br><b>Trap 2: Appointment vs Removal</b> [CDS / NDA]<br><b>Myth:</b> CEC can be removed by the President at his pleasure.<br><b>Reality:</b> The CEC can only be removed from office in the same manner and on the same grounds as a Judge of the Supreme Court (proven misbehavior or incapacity).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक स्थिति:</b> निर्वाचन आयोग 25 जनवरी 1950 को स्थापित एक स्थायी और स्वतंत्र निकाय है। यह एक बहु-सदस्यीय निकाय है (1 मुख्य चुनाव आयुक्त + 2 चुनाव आयुक्त)।<br>• <b>अधिकार क्षेत्र:</b> ECI संसद, राज्य विधानमंडलों, राष्ट्रपति और उपराष्ट्रपति के चुनाव कराता है। यह पंचायतों और नगर पालिकाओं के चुनाव नहीं कराता (जो अनुच्छेद 243K और 243ZA के तहत राज्य निर्वाचन आयोग द्वारा कराए जाते हैं)।<br>• <b>स्वतंत्रता:</b> मुख्य चुनाव आयुक्त (CEC) को सर्वोच्च न्यायालय के न्यायाधीश के समान कार्यकाल की सुरक्षा प्राप्त है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>ECI (अनुच्छेद 324) बनाम राज्य निर्वाचन आयोग (अनुच्छेद 243K/243ZA):</b> ECI राष्ट्रीय और राज्य-स्तरीय विधायी चुनाव संभालता है, जबकि राज्य निर्वाचन आयोग विशेष रूप से स्थानीय सरकार (पंचायत/नगरपालिका) चुनावों के लिए जिम्मेदार है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: स्थानीय निकाय चुनाव ट्रैप</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि ECI भारत में स्थानीय निकायों सहित सभी चुनाव कराता है।<br><b>सत्य:</b> ECI का पंचायत या नगरपालिका चुनावों पर कोई अधिकार क्षेत्र नहीं है; ये राज्य निर्वाचन आयोग का विशेष कार्यक्षेत्र हैं।<br><b>ट्रैप 2: नियुक्ति बनाम निष्कासन</b> [CDS / NDA]<br><b>भ्रम:</b> CEC को राष्ट्रपति अपनी मर्जी से हटा सकते हैं।<br><b>सत्य:</b> CEC को केवल उसी तरीके और आधार पर हटाया जा सकता है जैसे सर्वोच्च न्यायालय के न्यायाधीश को (सिद्ध कदाचार या अक्षमता)।"
+    },
+    "didYouKnow": {
+      "en": "The Election Commission of India was established on 25 January 1950, which is why India celebrates 'National Voters' Day' on this date every year since 2011. This day is dedicated to encouraging more young voters to take part in the political process.",
+      "hi": "भारत निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई थी, इसीलिए भारत 2011 से हर साल इस तारीख को 'राष्ट्रीय मतदाता दिवस' के रूप में मनाता है। यह दिन अधिक से अधिक युवा मतदाताओं को राजनीतिक प्रक्रिया में भाग लेने के लिए प्रोत्साहित करने हेतु समर्पित है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_41",
+    "subject": "Polity",
+    "topic": "Directive Principles of State Policy",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Article of the Indian Constitution directs the State to organize Village Panchayats?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद राज्य को ग्राम पंचायतों के गठन का निर्देश देता है?"
+    },
+    "options": {
+      "en": [
+        "Article 39A",
+        "Article 40",
+        "Article 44",
+        "Article 48A"
+      ],
+      "hi": [
+        "अनुच्छेद 39A",
+        "अनुच्छेद 40",
+        "अनुच्छेद 44",
+        "अनुच्छेद 48A"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Gandhian Principle):</b> Article 40 is a core Gandhian Directive Principle of State Policy (DPSP) under Part IV of the Constitution, reflecting Mahatma Gandhi's vision of 'Gram Swaraj'.<br>• <b>Mechanism / Key Facts:</b> It mandates the State to take steps to organize village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government.<br>• <b>Exam Application:</b> This article served as the constitutional foundation for the 73rd Constitutional Amendment Act, 1992, which gave Panchayati Raj Institutions (PRIs) their formal, uniform, and mandatory status across India.",
+      "hi": "• <b>अवधारणा (गांधीवादी सिद्धांत):</b> अनुच्छेद 40 संविधान के भाग IV के अंतर्गत एक प्रमुख गांधीवादी राज्य के नीति निदेशक सिद्धांत (DPSP) का हिस्सा है, जो महात्मा गांधी के 'ग्राम स्वराज' के सपने को दर्शाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह राज्य को निर्देश देता है कि वह ग्राम पंचायतों को संगठित करने के लिए कदम उठाए और उन्हें ऐसी शक्तियाँ और अधिकार प्रदान करे जो उन्हें स्वशासन की इकाइयों के रूप में कार्य करने में सक्षम बनाए।<br>• <b>परीक्षा अनुप्रयोग:</b> यह अनुच्छेद 73वें संविधान संशोधन अधिनियम, 1992 के लिए संवैधानिक आधार बना, जिसने पंचायती राज संस्थाओं (PRIs) को पूरे भारत में औपचारिक, एकसमान और अनिवार्य दर्जा प्रदान किया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Article 39A):</b> Deals with 'Equal justice and free legal aid' to ensure that the operation of the legal system promotes justice on a basis of equal opportunity.<br>• <b>Option C (Article 44):</b> Directs the State to secure a 'Uniform Civil Code' for the citizens throughout the territory of India.<br>• <b>Option D (Article 48A):</b> Directs the State to protect and improve the environment and to safeguard the forests and wildlife of the country (added by 42nd Amendment).",
+      "hi": "• <b>विकल्प A (अनुच्छेद 39A):</b> यह 'समान न्याय और निःशुल्क विधिक सहायता' से संबंधित है, ताकि यह सुनिश्चित हो सके कि कानूनी प्रणाली समान अवसर के आधार पर न्याय को बढ़ावा दे।<br>• <b>विकल्प C (अनुच्छेद 44):</b> यह राज्य को भारत के पूरे क्षेत्र में नागरिकों के लिए 'समान नागरिक संहिता' (Uniform Civil Code) सुरक्षित करने का निर्देश देता है।<br>• <b>विकल्प D (अनुच्छेद 48A):</b> यह राज्य को पर्यावरण की रक्षा और सुधार करने तथा देश के वनों और वन्यजीवों की सुरक्षा करने का निर्देश देता है (इसे 42वें संशोधन द्वारा जोड़ा गया था)।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Gandhian Principles:</b> These are based on Gandhi's ideology, including Art 40 (Panchayats), Art 43 (Cottage Industries), Art 46 (SC/ST/OBC interests), and Art 47 (Prohibition of intoxicating drinks).<br>• <b>Constitutional Status:</b> While DPSP (Part IV) is non-justiciable, Article 40 provided the moral and legal impetus for the 73rd Amendment, making PRIs a mandatory constitutional reality.<br>• <b>Self-Government:</b> The core objective of Art 40 is decentralization of power, moving governance from the center to the grassroots level.<br><b>Confusion Killer:</b><br>• <b>Article 40 (Organization of Panchayats)</b> vs <b>Article 243 (Definitions/Part IX)</b>: Article 40 is a directive principle (policy goal), whereas Article 243 and subsequent articles (243A-243O) contain the actual operational machinery and structure of Panchayati Raj.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: DPSP vs Fundamental Rights</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse Article 40 as a mandatory Fundamental Right.<br><b>Reality:</b> It is a DPSP; the State was not legally compelled to implement it until the 73rd Amendment Act made it mandatory.<br><b>Trap 2: Gandhian vs Liberal-Intellectual Principles</b> [SSC / NDA]<br><b>Myth:</b> Assuming all DPSPs are Gandhian.<br><b>Reality:</b> DPSPs are categorized into Socialist, Gandhian, and Liberal-Intellectual. Article 40 is strictly Gandhian, while Article 44 (UCC) is Liberal-Intellectual.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>गांधीवादी सिद्धांत:</b> ये गांधीजी की विचारधारा पर आधारित हैं, जिनमें अनुच्छेद 40 (पंचायतें), अनुच्छेद 43 (कुटीर उद्योग), अनुच्छेद 46 (SC/ST/OBC हित) और अनुच्छेद 47 (नशीले पेय पदार्थों पर रोक) शामिल हैं।<br>• <b>संवैधानिक स्थिति:</b> हालाँकि DPSP (भाग IV) गैर-न्यायोचित (non-justiciable) हैं, लेकिन अनुच्छेद 40 ने 73वें संशोधन के लिए नैतिक और कानूनी आधार प्रदान किया, जिससे PRIs एक अनिवार्य संवैधानिक वास्तविकता बन गए।<br>• <b>स्वशासन:</b> अनुच्छेद 40 का मुख्य उद्देश्य सत्ता का विकेंद्रीकरण है, ताकि शासन केंद्र से जमीनी स्तर तक पहुँचे।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 40 (पंचायतों का गठन)</b> बनाम <b>अनुच्छेद 243 (परिभाषाएँ/भाग IX)</b>: अनुच्छेद 40 एक नीति निदेशक सिद्धांत (लक्ष्य) है, जबकि अनुच्छेद 243 और उसके बाद के अनुच्छेद (243A-243O) पंचायती राज की वास्तविक कार्यप्रणाली और संरचना को परिभाषित करते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: DPSP बनाम मौलिक अधिकार</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर अनुच्छेद 40 को एक अनिवार्य मौलिक अधिकार समझ लेते हैं।<br><b>सत्य:</b> यह एक DPSP है; राज्य तब तक इसे लागू करने के लिए कानूनी रूप से बाध्य नहीं था जब तक कि 73वें संशोधन अधिनियम ने इसे अनिवार्य नहीं बना दिया।<br><b>ट्रैप 2: गांधीवादी बनाम उदारवादी-बौद्धिक सिद्धांत</b> [SSC / NDA]<br><b>भ्रम:</b> यह मान लेना कि सभी DPSP गांधीवादी हैं।<br><b>सत्य:</b> DPSP को समाजवादी, गांधीवादी और उदारवादी-बौद्धिक श्रेणियों में बांटा गया है। अनुच्छेद 40 पूरी तरह से गांधीवादी है, जबकि अनुच्छेद 44 (UCC) उदारवादी-बौद्धिक श्रेणी में आता है।"
+    },
+    "didYouKnow": {
+      "en": "Before the 73rd Amendment, the organization of Panchayats was merely a 'Directive Principle' (a goal for the State), which led to inconsistent implementation across states. The 1992 amendment transformed this 'directive' into a 'constitutional mandate', ensuring that every state must have a three-tier Panchayati Raj structure.",
+      "hi": "73वें संशोधन से पहले, पंचायतों का गठन केवल एक 'नीति निदेशक सिद्धांत' (राज्य के लिए एक लक्ष्य) था, जिसके कारण राज्यों में इसका कार्यान्वयन एकसमान नहीं था। 1992 के संशोधन ने इस 'निर्देश' को एक 'संवैधानिक जनादेश' में बदल दिया, जिससे यह सुनिश्चित हुआ कि प्रत्येक राज्य में त्रि-स्तरीय पंचायती राज संरचना अनिवार्य रूप से हो।"
+    }
+  },
+  {
+    "id": "q_1796741744223_47",
+    "subject": "Polity",
+    "topic": "Fundamental Duties",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Fundamental Duties were incorporated into the Indian Constitution on the recommendation of which committee?",
+      "hi": "भारतीय संविधान में मौलिक कर्तव्यों को किस समिति की सिफारिश पर शामिल किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Sarkaria Commission",
+        "Swaran Singh Committee",
+        "Verma Committee",
+        "Balwant Rai Mehta Committee"
+      ],
+      "hi": [
+        "सरकारिया आयोग",
+        "स्वर्ण सिंह समिति",
+        "वर्मा समिति",
+        "बलवंत राय मेहता समिति"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Fundamental Duties (Article 51A) were added to the Indian Constitution via the 42nd Constitutional Amendment Act, 1976, based on the recommendations of the Swaran Singh Committee.<br>• <b>Mechanism / Key Facts:</b> The committee suggested 8 duties, but the government incorporated 10 duties initially. The 11th duty (providing education opportunities to children aged 6-14) was added later by the 86th Amendment Act, 2002.<br>• <b>Exam Application:</b> These duties are non-justiciable (not enforceable by courts) and are inspired by the Constitution of the erstwhile USSR (now Russia).",
+      "hi": "• <b>अवधारणा:</b> मौलिक कर्तव्यों (अनुच्छेद 51A) को 42वें संविधान संशोधन अधिनियम, 1976 के माध्यम से स्वर्ण सिंह समिति की सिफारिशों पर भारतीय संविधान में जोड़ा गया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> समिति ने 8 कर्तव्यों का सुझाव दिया था, लेकिन सरकार ने शुरुआत में 10 कर्तव्यों को शामिल किया। 11वां कर्तव्य (6-14 वर्ष के बच्चों को शिक्षा के अवसर प्रदान करना) बाद में 86वें संशोधन अधिनियम, 2002 द्वारा जोड़ा गया था।<br>• <b>परीक्षा अनुप्रयोग:</b> ये कर्तव्य गैर-न्यायोचित (अदालतों द्वारा प्रवर्तनीय नहीं) हैं और पूर्व सोवियत संघ (अब रूस) के संविधान से प्रेरित हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Sarkaria Commission):</b> Established in 1983 to examine the relationship and balance of power between the Centre and States, not related to Fundamental Duties.<br>• <b>Option C (Verma Committee):</b> The J.S. Verma Committee (1999) was tasked with identifying the existence of legal provisions for the implementation of Fundamental Duties, not their initial incorporation.<br>• <b>Option D (Balwant Rai Mehta Committee):</b> Appointed in 1957 to examine the working of the Community Development Programme and recommended the establishment of the scheme of 'democratic decentralization' (Panchayati Raj).",
+      "hi": "• <b>विकल्प A (सरकारिया आयोग):</b> 1983 में केंद्र और राज्यों के बीच संबंधों और शक्ति संतुलन की जांच के लिए स्थापित किया गया था, इसका मौलिक कर्तव्यों से कोई संबंध नहीं है।<br>• <b>विकल्प C (वर्मा समिति):</b> जे.एस. वर्मा समिति (1999) का गठन मौलिक कर्तव्यों के कार्यान्वयन के लिए कानूनी प्रावधानों की पहचान करने के लिए किया गया था, न कि उन्हें शामिल करने के लिए।<br>• <b>विकल्प D (बलवंत राय मेहता समिति):</b> 1957 में सामुदायिक विकास कार्यक्रम के कामकाज की जांच के लिए नियुक्त किया गया था और इसने 'लोकतांत्रिक विकेंद्रीकरण' (पंचायती राज) की योजना की सिफारिश की थी।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Origin:</b> Part IV-A, Article 51A. Inspired by the USSR constitution. These are moral and civic obligations for citizens.<br>• <b>Evolution:</b> 1976 (42nd Amendment) added 10 duties; 2002 (86th Amendment) added the 11th duty regarding education.<br>• <b>Nature:</b> They are not justiciable, meaning no direct legal action can be taken for their violation unless a specific law is enacted by Parliament to enforce them.<br><b>Confusion Killer:</b><br>• <b>Swaran Singh Committee</b> (Recommended incorporation of duties) vs <b>Verma Committee</b> (Recommended ways to enforce/implement duties through legal provisions).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Justiciability Trap</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse Fundamental Duties with Fundamental Rights, assuming both are enforceable by the Supreme Court.<br><b>Reality:</b> Fundamental Rights (Part III) are justiciable, while Fundamental Duties (Part IV-A) are non-justiciable by default.<br><b>Trap 2: Number of Duties</b> [CDS / NDA]<br><b>Myth:</b> Assuming the Swaran Singh Committee recommended 11 duties.<br><b>Reality:</b> The committee recommended only 8 duties; the 42nd Amendment added 10, and the 11th was added much later in 2002.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>उत्पत्ति:</b> भाग IV-A, अनुच्छेद 51A। सोवियत संघ (USSR) के संविधान से प्रेरित। ये नागरिकों के लिए नैतिक और नागरिक दायित्व हैं।<br>• <b>विकास:</b> 1976 (42वां संशोधन) ने 10 कर्तव्य जोड़े; 2002 (86वां संशोधन) ने शिक्षा से संबंधित 11वां कर्तव्य जोड़ा।<br>• <b>प्रकृति:</b> ये गैर-न्यायोचित हैं, जिसका अर्थ है कि इनके उल्लंघन के लिए सीधे कानूनी कार्रवाई नहीं की जा सकती जब तक कि संसद इन्हें लागू करने के लिए कोई विशिष्ट कानून न बनाए।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्वर्ण सिंह समिति</b> (कर्तव्यों को शामिल करने की सिफारिश की) बनाम <b>वर्मा समिति</b> (कानूनी प्रावधानों के माध्यम से कर्तव्यों को लागू करने के तरीके सुझाए)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: न्यायोचितता का भ्रम</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर मौलिक कर्तव्यों को मौलिक अधिकारों के साथ मिला देते हैं, यह मानकर कि दोनों सर्वोच्च न्यायालय द्वारा प्रवर्तनीय हैं।<br><b>सत्य:</b> मौलिक अधिकार (भाग III) न्यायोचित हैं, जबकि मौलिक कर्तव्य (भाग IV-A) डिफ़ॉल्ट रूप से गैर-न्यायोचित हैं।<br><b>ट्रैप 2: कर्तव्यों की संख्या</b> [CDS / NDA]<br><b>भ्रम:</b> यह मान लेना कि स्वर्ण सिंह समिति ने 11 कर्तव्यों की सिफारिश की थी।<br><b>सत्य:</b> समिति ने केवल 8 कर्तव्यों की सिफारिश की थी; 42वें संशोधन ने 10 जोड़े, और 11वां बहुत बाद में 2002 में जोड़ा गया।"
+    },
+    "didYouKnow": {
+      "en": "The Swaran Singh Committee was constituted during the Internal Emergency (1975-77). Interestingly, the committee also recommended that the Parliament should be empowered to impose a penalty or punishment for any non-compliance with or refusal to observe any of the duties, though this specific recommendation was not accepted by the government.",
+      "hi": "स्वर्ण सिंह समिति का गठन आंतरिक आपातकाल (1975-77) के दौरान किया गया था। दिलचस्प बात यह है कि समिति ने यह भी सिफारिश की थी कि संसद को किसी भी कर्तव्य का पालन न करने या उसे मानने से इनकार करने पर दंड या सजा देने का अधिकार दिया जाना चाहिए, हालांकि सरकार ने इस विशिष्ट सिफारिश को स्वीकार नहीं किया था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_57",
+    "subject": "Polity",
+    "topic": "President of India (Ordinance Power)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Under which Article can the President of India promulgate an Ordinance?",
+      "hi": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति अध्यादेश (Ordinance) जारी कर सकते हैं?"
+    },
+    "options": {
+      "en": [
+        "Article 110",
+        "Article 123",
+        "Article 143",
+        "Article 213"
+      ],
+      "hi": [
+        "अनुच्छेद 110",
+        "अनुच्छेद 123",
+        "अनुच्छेद 143",
+        "अनुच्छेद 213"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Article 123 of the Indian Constitution empowers the President to promulgate Ordinances during the recess of Parliament. This is a legislative power exercised when immediate action is required and Parliament is not in session.<br>• <b>Mechanism / Key Facts:</b> An Ordinance has the same force and effect as an Act of Parliament. It must be approved by Parliament within six weeks of its reassembly; otherwise, it ceases to operate. The maximum life of an Ordinance can be 6 months and 6 weeks (the maximum gap between two sessions of Parliament plus the approval period).<br>• <b>Exam Application:</b> This power is not a parallel power of legislation but a stop-gap arrangement. It is subject to judicial review, as established in the <i>D.C. Wadhwa vs. State of Bihar (1987)</i> case, which ruled that the re-promulgation of ordinances without placing them before the legislature is a fraud on the Constitution.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान का अनुच्छेद 123 राष्ट्रपति को संसद के अवकाश (Recess) के दौरान अध्यादेश जारी करने की शक्ति देता है। यह एक विधायी शक्ति है जिसका प्रयोग तब किया जाता है जब तत्काल कार्रवाई की आवश्यकता हो और संसद सत्र में न हो।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अध्यादेश का प्रभाव संसद द्वारा पारित अधिनियम के समान ही होता है। इसे संसद के पुनः सत्र में आने के छह सप्ताह के भीतर अनुमोदित होना चाहिए; अन्यथा, यह समाप्त हो जाता है। अध्यादेश का अधिकतम जीवनकाल 6 महीने और 6 सप्ताह हो सकता है (संसद के दो सत्रों के बीच अधिकतम अंतराल और अनुमोदन की अवधि)।<br>• <b>परीक्षा अनुप्रयोग:</b> यह शक्ति समानांतर कानून बनाने की शक्ति नहीं है, बल्कि एक अस्थायी व्यवस्था है। यह न्यायिक समीक्षा के अधीन है, जैसा कि <i>डी.सी. वाधवा बनाम बिहार राज्य (1987)</i> मामले में स्थापित किया गया था, जिसमें कहा गया था कि विधायिका के समक्ष रखे बिना अध्यादेशों को बार-बार जारी करना संविधान के साथ धोखाधड़ी है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Article 110):</b> Defines 'Money Bill'. It deals with the imposition, abolition, or regulation of taxes and the regulation of borrowing by the Government of India.<br>• <b>Option C (Article 143):</b> Deals with the 'Power of the President to consult the Supreme Court'. It allows the President to seek an advisory opinion on questions of law or fact of public importance.<br>• <b>Option D (Article 213):</b> Empowers the 'Governor' of a State to promulgate Ordinances during the recess of the State Legislature. It is the state-level equivalent of Article 123.",
+      "hi": "• <b>विकल्प A (अनुच्छेद 110):</b> यह 'धन विधेयक' (Money Bill) को परिभाषित करता है। यह करों को लगाने, समाप्त करने या विनियमित करने और भारत सरकार द्वारा उधार लेने के विनियमन से संबंधित है।<br>• <b>विकल्प C (अनुच्छेद 143):</b> यह 'राष्ट्रपति की सर्वोच्च न्यायालय से परामर्श करने की शक्ति' से संबंधित है। यह राष्ट्रपति को सार्वजनिक महत्व के कानून या तथ्य के प्रश्नों पर सलाह लेने की अनुमति देता है।<br>• <b>विकल्प D (अनुच्छेद 213):</b> यह राज्य विधानमंडल के अवकाश के दौरान राज्य के 'राज्यपाल' को अध्यादेश जारी करने की शक्ति देता है। यह अनुच्छेद 123 का राज्य-स्तरीय समकक्ष है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Ordinance Scope:</b> The President can issue an ordinance only on subjects on which the Parliament has the power to make laws. It is subject to the same constitutional limitations as an Act of Parliament (e.g., cannot violate Fundamental Rights).<br>• <b>Judicial Review:</b> The Supreme Court (in <i>Cooper case, 1970</i>) held that the President's satisfaction is justiciable if it is based on mala fide intentions or irrelevant considerations.<br>• <b>Legislative Gap:</b> The maximum gap between two parliamentary sessions is 6 months; hence, the 6-week approval window makes the total duration 6 months and 6 weeks.<br><b>Confusion Killer:</b><br>• <b>Article 123 (President) vs. Article 213 (Governor):</b> Both are legislative powers during recess. However, the Governor cannot issue an ordinance on certain matters (e.g., those requiring the President's prior sanction) without instructions from the President.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Ordinance as a Permanent Law</b> [BPSC / UPSC]<br><b>Myth:</b> Students often think an ordinance is a permanent law until repealed.<br><b>Reality:</b> It is strictly temporary. It expires automatically if not approved by the legislature within 6 weeks of reassembly.<br><b>Trap 2: Ordinance vs. Money Bill</b> [SSC / RRB]<br><b>Myth:</b> Confusing the power to issue an ordinance with the power to introduce a Money Bill.<br><b>Reality:</b> Money Bills (Art 110) require the President's prior recommendation to be introduced in the Lok Sabha, whereas Ordinances (Art 123) are issued by the President himself.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अध्यादेश का दायरा:</b> राष्ट्रपति केवल उन विषयों पर अध्यादेश जारी कर सकते हैं जिन पर संसद को कानून बनाने की शक्ति है। यह संसद के अधिनियम के समान ही संवैधानिक सीमाओं के अधीन है (जैसे, मौलिक अधिकारों का उल्लंघन नहीं कर सकता)।<br>• <b>न्यायिक समीक्षा:</b> सर्वोच्च न्यायालय ने (<i>कूपर मामला, 1970</i> में) माना कि राष्ट्रपति की संतुष्टि न्यायिक समीक्षा के योग्य है यदि वह दुर्भावनापूर्ण इरादों या अप्रासंगिक विचारों पर आधारित हो।<br>• <b>विधायी अंतराल:</b> दो संसदीय सत्रों के बीच अधिकतम अंतराल 6 महीने का होता है; इसलिए, 6 सप्ताह की अनुमोदन अवधि के साथ कुल अवधि 6 महीने और 6 सप्ताह हो जाती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 123 (राष्ट्रपति) बनाम अनुच्छेद 213 (राज्यपाल):</b> दोनों अवकाश के दौरान विधायी शक्तियाँ हैं। हालाँकि, राज्यपाल राष्ट्रपति के निर्देशों के बिना कुछ मामलों (जैसे, जिन्हें राष्ट्रपति की पूर्व स्वीकृति की आवश्यकता होती है) पर अध्यादेश जारी नहीं कर सकते।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अध्यादेश एक स्थायी कानून है</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि अध्यादेश तब तक स्थायी कानून है जब तक उसे निरस्त न किया जाए।<br><b>सत्य:</b> यह पूरी तरह से अस्थायी है। यदि इसे पुनर्गठन के 6 सप्ताह के भीतर विधायिका द्वारा अनुमोदित नहीं किया जाता है, तो यह स्वतः समाप्त हो जाता है।<br><b>ट्रैप 2: अध्यादेश बनाम धन विधेयक</b> [SSC / RRB]<br><b>भ्रम:</b> अध्यादेश जारी करने की शक्ति को धन विधेयक पेश करने की शक्ति के साथ मिला देना।<br><b>सत्य:</b> धन विधेयक (अनुच्छेद 110) को लोकसभा में पेश करने के लिए राष्ट्रपति की पूर्व सिफारिश की आवश्यकता होती है, जबकि अध्यादेश (अनुच्छेद 123) राष्ट्रपति द्वारा स्वयं जारी किए जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The Ordinance-making power is the most important legislative power of the President and is a unique feature of the Indian Constitution, inherited from the Government of India Act, 1935. Interestingly, the President cannot issue an ordinance to amend the Constitution itself.",
+      "hi": "अध्यादेश जारी करने की शक्ति राष्ट्रपति की सबसे महत्वपूर्ण विधायी शक्ति है और यह भारतीय संविधान की एक अनूठी विशेषता है, जिसे भारत सरकार अधिनियम, 1935 से लिया गया है। दिलचस्प बात यह है कि राष्ट्रपति स्वयं संविधान में संशोधन करने के लिए अध्यादेश जारी नहीं कर सकते।"
+    }
+  },
+  {
+    "id": "q_1796741744223_62",
+    "subject": "Polity",
+    "topic": "Supreme Court & Judicial Review",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Under which Article of the Constitution of India can the Supreme Court issue writs for the enforcement of Fundamental Rights?",
+      "hi": "भारतीय संविधान के किस अनुच्छेद के तहत सर्वोच्च न्यायालय मौलिक अधिकारों के प्रवर्तन के लिए रिट (Writs) जारी कर सकता है?"
+    },
+    "options": {
+      "en": [
+        "Article 32",
+        "Article 131",
+        "Article 226",
+        "Article 136"
+      ],
+      "hi": [
+        "अनुच्छेद 32",
+        "अनुच्छेद 131",
+        "अनुच्छेद 226",
+        "अनुच्छेद 136"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept (Right to Constitutional Remedies):</b> Article 32 is described by Dr. B.R. Ambedkar as the 'Heart and Soul' of the Constitution. It provides a guaranteed remedy to citizens to move the Supreme Court directly for the enforcement of Fundamental Rights.<br>• <b>Mechanism / Key Facts:</b> The Supreme Court is empowered to issue five types of prerogative writs: Habeas Corpus (to produce a detained person), Mandamus (to command a public official), Prohibition (to stop a lower court), Certiorari (to quash a lower court order), and Quo Warranto (to challenge the legality of a public office).<br>• <b>Exam Application:</b> Under Article 32, the Supreme Court's writ jurisdiction is limited strictly to the enforcement of Fundamental Rights (Part III), whereas the High Court's jurisdiction under Article 226 is wider, covering both Fundamental Rights and other legal rights.",
+      "hi": "• <b>अवधारणा (संवैधानिक उपचारों का अधिकार):</b> डॉ. बी.आर. अंबेडकर ने अनुच्छेद 32 को संविधान की 'हृदय और आत्मा' कहा है। यह नागरिकों को मौलिक अधिकारों के प्रवर्तन के लिए सीधे सर्वोच्च न्यायालय जाने का गारंटीकृत अधिकार देता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> सर्वोच्च न्यायालय पाँच प्रकार की रिट जारी कर सकता है: बंदी प्रत्यक्षीकरण (Habeas Corpus), परमादेश (Mandamus), प्रतिषेध (Prohibition), उत्प्रेषण (Certiorari), और अधिकार पृच्छा (Quo Warranto)।<br>• <b>परीक्षा अनुप्रयोग:</b> अनुच्छेद 32 के तहत सर्वोच्च न्यायालय का रिट क्षेत्राधिकार केवल मौलिक अधिकारों (भाग III) के प्रवर्तन तक सीमित है, जबकि अनुच्छेद 226 के तहत उच्च न्यायालय का क्षेत्राधिकार व्यापक है, जो मौलिक अधिकारों के साथ-साथ अन्य कानूनी अधिकारों के लिए भी रिट जारी कर सकता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Article 131):</b> This article deals with the 'Original Jurisdiction' of the Supreme Court regarding disputes between the Centre and States or between States, not writ jurisdiction for individuals.<br>• <b>Option C (Article 226):</b> This article empowers High Courts to issue writs. While it covers Fundamental Rights, it is broader than Article 32 as it also includes 'any other purpose' (legal rights).<br>• <b>Option D (Article 136):</b> This article provides for 'Special Leave Petition' (SLP), allowing the Supreme Court to grant special leave to appeal against any judgment or order from any court or tribunal in India.",
+      "hi": "• <b>विकल्प B (अनुच्छेद 131):</b> यह अनुच्छेद केंद्र और राज्यों के बीच या राज्यों के बीच विवादों से संबंधित सर्वोच्च न्यायालय के 'मूल क्षेत्राधिकार' (Original Jurisdiction) से संबंधित है, न कि व्यक्तिगत मौलिक अधिकारों की रिट से।<br>• <b>विकल्प C (अनुच्छेद 226):</b> यह अनुच्छेद उच्च न्यायालयों को रिट जारी करने की शक्ति देता है। यह मौलिक अधिकारों के साथ-साथ अन्य कानूनी अधिकारों के लिए भी रिट जारी कर सकता है, इसलिए यह अनुच्छेद 32 से व्यापक है।<br>• <b>विकल्प D (अनुच्छेद 136):</b> यह अनुच्छेद 'विशेष अनुमति याचिका' (SLP) का प्रावधान करता है, जो सर्वोच्च न्यायालय को भारत के किसी भी न्यायालय या न्यायाधिकरण के निर्णय के खिलाफ अपील करने की विशेष अनुमति देने की शक्ति देता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Writ Jurisdiction Scope:</b> Article 32 is a Fundamental Right itself, meaning the Supreme Court cannot refuse to entertain a petition under it if a violation of a Fundamental Right is established.<br>• <b>Dr. Ambedkar's View:</b> Without Article 32, the Constitution would be a 'nullity'; it is the most important article that makes other rights enforceable.<br>• <b>Writ Types:</b> Habeas Corpus (to have the body), Mandamus (we command), Prohibition (to forbid), Certiorari (to be certified), Quo Warranto (by what authority).<br><b>Confusion Killer:</b><br>• <b>Article 32 vs Article 226:</b> Article 32 is restricted to Fundamental Rights (Supreme Court), whereas Article 226 is for Fundamental Rights + Legal Rights (High Court). Thus, the High Court's writ jurisdiction is wider in scope but not necessarily more powerful in terms of constitutional protection.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Supreme Court vs High Court Jurisdiction</b> [BPSC / CDS]<br><b>Myth:</b> Students believe the Supreme Court has wider writ jurisdiction than the High Court.<br><b>Reality:</b> The High Court's jurisdiction is wider because it covers 'any other purpose' (legal rights) in addition to Fundamental Rights, whereas the Supreme Court is strictly limited to Part III (Fundamental Rights).<br><b>Trap 2: Article 32 as a Fundamental Right</b> [SSC / RRB]<br><b>Myth:</b> Students think Article 32 is just a power of the court.<br><b>Reality:</b> Article 32 is itself a Fundamental Right, which is why the Supreme Court cannot refuse to hear a petition under it.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>रिट क्षेत्राधिकार का दायरा:</b> अनुच्छेद 32 स्वयं एक मौलिक अधिकार है, जिसका अर्थ है कि यदि मौलिक अधिकारों का उल्लंघन सिद्ध होता है, तो सर्वोच्च न्यायालय याचिका सुनने से इनकार नहीं कर सकता।<br>• <b>अंबेडकर का दृष्टिकोण:</b> अनुच्छेद 32 के बिना संविधान 'शून्य' होता; यह सबसे महत्वपूर्ण अनुच्छेद है जो अन्य अधिकारों को लागू करने योग्य बनाता है।<br>• <b>रिट के प्रकार:</b> बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण, और अधिकार पृच्छा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 32 बनाम अनुच्छेद 226:</b> अनुच्छेद 32 केवल मौलिक अधिकारों तक सीमित है (सर्वोच्च न्यायालय), जबकि अनुच्छेद 226 मौलिक अधिकारों + कानूनी अधिकारों के लिए है (उच्च न्यायालय)। अतः, उच्च न्यायालय का रिट क्षेत्राधिकार दायरे में व्यापक है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सर्वोच्च न्यायालय बनाम उच्च न्यायालय क्षेत्राधिकार</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि सर्वोच्च न्यायालय का रिट क्षेत्राधिकार उच्च न्यायालय से बड़ा है।<br><b>सत्य:</b> उच्च न्यायालय का क्षेत्राधिकार व्यापक है क्योंकि यह मौलिक अधिकारों के अलावा 'किसी अन्य उद्देश्य' (कानूनी अधिकार) के लिए भी रिट जारी कर सकता है।<br><b>ट्रैप 2: अनुच्छेद 32 एक मौलिक अधिकार के रूप में</b> [SSC / RRB]<br><b>भ्रम:</b> छात्र सोचते हैं कि अनुच्छेद 32 केवल न्यायालय की शक्ति है।<br><b>सत्य:</b> अनुच्छेद 32 स्वयं एक मौलिक अधिकार है, इसीलिए सर्वोच्च न्यायालय इसके तहत याचिका सुनने से मना नहीं कर सकता।"
+    },
+    "didYouKnow": {
+      "en": "The concept of 'Writs' in the Indian Constitution was borrowed from the English Law, where they were known as 'Prerogative Writs' issued by the King. In India, these are issued by the judiciary to protect the citizen against the excesses of the state.",
+      "hi": "भारतीय संविधान में 'रिट' की अवधारणा अंग्रेजी कानून से ली गई है, जहाँ इन्हें राजा द्वारा जारी 'विशेषाधिकार रिट' (Prerogative Writs) कहा जाता था। भारत में, इन्हें न्यायपालिका द्वारा राज्य की ज्यादतियों के खिलाफ नागरिक की रक्षा के लिए जारी किया जाता है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_68",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who was appointed as the Chairman of the 16th Finance Commission of India?",
+      "hi": "भारत के 16वें वित्त आयोग (16th Finance Commission) के अध्यक्ष के रूप में किसे नियुक्त किया गया?"
+    },
+    "options": {
+      "en": [
+        "N.K. Singh",
+        "Dr. Arvind Panagariya",
+        "Y.V. Reddy",
+        "Vijay Kelkar"
+      ],
+      "hi": [
+        "एन. के. सिंह",
+        "डॉ. अरविंद पनगढ़िया",
+        "वाई. वी. रेड्डी",
+        "विजय केलकर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Finance Commission is a constitutional body established under Article 280 of the Indian Constitution to define the financial relations between the Central Government and the State Governments.<br>• <b>Mechanism / Key Facts:</b> Dr. Arvind Panagariya, a renowned economist and former Vice-Chairman of NITI Aayog, was appointed as the Chairman of the 16th Finance Commission in December 2023. The commission is tasked with recommending the tax revenue distribution for the period 2026–2031.<br>• <b>Exam Application:</b> The 16th Finance Commission is critical for current affairs in BPSC and other state PCS exams. It is important to note that the commission's recommendations are advisory in nature but carry significant weight in federal fiscal policy.",
+      "hi": "• <b>अवधारणा:</b> वित्त आयोग भारतीय संविधान के अनुच्छेद 280 के तहत स्थापित एक संवैधानिक निकाय है, जिसका मुख्य कार्य केंद्र और राज्य सरकारों के बीच वित्तीय संबंधों को परिभाषित करना है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> प्रसिद्ध अर्थशास्त्री और नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को दिसंबर 2023 में 16वें वित्त आयोग का अध्यक्ष नियुक्त किया गया। यह आयोग 2026-2031 की अवधि के लिए कर राजस्व वितरण की सिफारिशें तैयार करेगा।<br>• <b>परीक्षा अनुप्रयोग:</b> 16वां वित्त आयोग BPSC और अन्य राज्य स्तरीय परीक्षाओं के लिए अत्यंत महत्वपूर्ण है। यह ध्यान रखना आवश्यक है कि आयोग की सिफारिशें प्रकृति में सलाहकार होती हैं, लेकिन संघीय राजकोषीय नीति में इनका अत्यधिक महत्व होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (N.K. Singh):</b> He served as the Chairman of the 15th Finance Commission (2020-2025), not the 16th.<br>• <b>Option C (Y.V. Reddy):</b> He was the Chairman of the 14th Finance Commission (2015-2020).<br>• <b>Option D (Vijay Kelkar):</b> He served as the Chairman of the 13th Finance Commission (2010-2015).",
+      "hi": "• <b>विकल्प A (एन. के. सिंह):</b> इन्होंने 15वें वित्त आयोग (2020-2025) के अध्यक्ष के रूप में कार्य किया था, न कि 16वें के।<br>• <b>विकल्प C (वाई. वी. रेड्डी):</b> ये 14वें वित्त आयोग (2015-2020) के अध्यक्ष थे।<br>• <b>विकल्प D (विजय केलकर):</b> इन्होंने 13वें वित्त आयोग (2010-2015) के अध्यक्ष के रूप में कार्य किया था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Mandate:</b> Article 280 mandates the President to constitute a Finance Commission every five years or earlier.<br>• <b>Composition:</b> It consists of a Chairman and four other members appointed by the President.<br>• <b>Core Function:</b> Distribution of net proceeds of taxes between the Centre and States (Vertical Devolution) and allocation between States (Horizontal Devolution).<br><b>Confusion Killer:</b><br>• <b>13th (Kelkar) vs 14th (Reddy) vs 15th (Singh) vs 16th (Panagariya):</b> Students often confuse the chairmen. Remember: 13th-Kelkar, 14th-Reddy, 15th-Singh, 16th-Panagariya. Always check the 'award period' mentioned in the question.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: NITI Aayog vs Finance Commission</b> [BPSC / UPSC]<br><b>Myth:</b> Students confuse the roles of NITI Aayog and the Finance Commission.<br><b>Reality:</b> NITI Aayog is a think-tank (non-constitutional), while the Finance Commission is a constitutional body with specific powers to recommend tax sharing.<br><b>Trap 2: Tenure Confusion</b> [SSC / RRB]<br><b>Myth:</b> Assuming the Finance Commission is a permanent body.<br><b>Reality:</b> It is a quasi-judicial body constituted every 5 years; it is not a permanent department of the government.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक जनादेश:</b> अनुच्छेद 280 राष्ट्रपति को हर पांच साल या उससे पहले वित्त आयोग का गठन करने का अधिकार देता है।<br>• <b>संरचना:</b> इसमें एक अध्यक्ष और चार अन्य सदस्य होते हैं जिनकी नियुक्ति राष्ट्रपति करते हैं।<br>• <b>मुख्य कार्य:</b> केंद्र और राज्यों के बीच करों के शुद्ध आगम का वितरण (ऊर्ध्वाधर विचलन) और राज्यों के बीच आवंटन (क्षैतिज विचलन)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>13वां (केलकर) बनाम 14वां (रेड्डी) बनाम 15वां (सिंह) बनाम 16वां (पनगढ़िया):</b> छात्र अक्सर अध्यक्षों के नाम में भ्रमित होते हैं। याद रखें: 13वां-केलकर, 14वां-रेड्डी, 15वां-सिंह, 16वां-पनगढ़िया। प्रश्न में दी गई 'अवधि' (Award Period) को हमेशा देखें।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: नीति आयोग बनाम वित्त आयोग</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र नीति आयोग और वित्त आयोग की भूमिकाओं में भ्रमित हो जाते हैं।<br><b>सत्य:</b> नीति आयोग एक थिंक-टैंक (गैर-संवैधानिक) है, जबकि वित्त आयोग एक संवैधानिक निकाय है जिसके पास कर साझाकरण की सिफारिश करने की विशिष्ट शक्तियाँ हैं।<br><b>ट्रैप 2: कार्यकाल का भ्रम</b> [SSC / RRB]<br><b>भ्रम:</b> यह मान लेना कि वित्त आयोग एक स्थायी निकाय है।<br><b>सत्य:</b> यह हर 5 साल में गठित होने वाला एक अर्ध-न्यायिक निकाय है; यह सरकार का कोई स्थायी विभाग नहीं है।"
+    },
+    "didYouKnow": {
+      "en": "The 16th Finance Commission is the first to be constituted after the implementation of the Goods and Services Tax (GST) regime, which significantly altered the fiscal landscape of India. Dr. Arvind Panagariya's appointment is notable as he was the first Vice-Chairman of NITI Aayog, which replaced the Planning Commission in 2015.",
+      "hi": "16वां वित्त आयोग वस्तु एवं सेवा कर (GST) व्यवस्था लागू होने के बाद गठित होने वाला पहला आयोग है, जिसने भारत के राजकोषीय परिदृश्य को काफी बदल दिया है। डॉ. अरविंद पनगढ़िया की नियुक्ति उल्लेखनीय है क्योंकि वे नीति आयोग के पहले उपाध्यक्ष थे, जिसने 2015 में योजना आयोग का स्थान लिया था।"
+    }
+  },
+  {
+    "id": "q_1796741744223_73",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments (GST)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Constitutional Amendment Act introduced the Goods and Services Tax (GST) in India?",
+      "hi": "किस संविधान संशोधन अधिनियम द्वारा भारत में वस्तु एवं सेवा कर (GST) लागू किया गया?"
+    },
+    "options": {
+      "en": [
+        "100th Amendment Act",
+        "101st Amendment Act",
+        "102nd Amendment Act",
+        "103rd Amendment Act"
+      ],
+      "hi": [
+        "100वाँ संशोधन अधिनियम",
+        "101वाँ संशोधन अधिनियम",
+        "102वाँ संशोधन अधिनियम",
+        "103वाँ संशोधन अधिनियम"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The 101st Constitutional Amendment Act, 2016, introduced the Goods and Services Tax (GST) in India, transforming the nation into a 'One Nation, One Tax' regime.<br>• <b>Mechanism / Key Facts:</b> This amendment inserted Article 246A (special provision for GST), Article 269A (levy and collection of GST in inter-state trade), and Article 279A (creation of the GST Council). It replaced multiple indirect taxes like VAT, Excise Duty, and Service Tax.<br>• <b>Exam Application:</b> GST was implemented on 1 July 2017. The GST Council, chaired by the Union Finance Minister, is a constitutional body mandated to make recommendations on tax rates and exemptions.",
+      "hi": "• <b>अवधारणा:</b> 101वाँ संविधान संशोधन अधिनियम, 2016 ने भारत में वस्तु एवं सेवा कर (GST) की शुरुआत की, जिसने देश को 'एक राष्ट्र, एक कर' व्यवस्था में बदल दिया।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस संशोधन ने अनुच्छेद 246A (GST के लिए विशेष प्रावधान), अनुच्छेद 269A (अंतर-राज्यीय व्यापार में GST का उद्ग्रहण और संग्रहण), और अनुच्छेद 279A (GST परिषद का गठन) को संविधान में जोड़ा। इसने VAT, उत्पाद शुल्क और सेवा कर जैसे कई अप्रत्यक्ष करों को प्रतिस्थापित किया।<br>• <b>परीक्षा अनुप्रयोग:</b> GST 1 जुलाई 2017 को लागू हुआ। केंद्रीय वित्त मंत्री की अध्यक्षता वाली GST परिषद एक संवैधानिक निकाय है, जिसे कर दरों और छूटों पर सिफारिशें करने का अधिकार है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (100th Amendment Act):</b> This act (2015) dealt with the exchange of certain enclave territories between India and Bangladesh, not taxation.<br>• <b>Option C (102nd Amendment Act):</b> This act (2018) granted constitutional status to the National Commission for Backward Classes (NCBC) and inserted Article 338B.<br>• <b>Option D (103rd Amendment Act):</b> This act (2019) introduced a 10% reservation for Economically Weaker Sections (EWS) in government jobs and educational institutions by amending Articles 15 and 16.",
+      "hi": "• <b>विकल्प A (100वाँ संशोधन अधिनियम):</b> यह अधिनियम (2015) भारत और बांग्लादेश के बीच कुछ एन्क्लेव क्षेत्रों के आदान-प्रदान से संबंधित था, न कि कराधान से।<br>• <b>विकल्प C (102वाँ संशोधन अधिनियम):</b> यह अधिनियम (2018) ने राष्ट्रीय पिछड़ा वर्ग आयोग (NCBC) को संवैधानिक दर्जा दिया और अनुच्छेद 338B को जोड़ा।<br>• <b>विकल्प D (103वाँ संशोधन अधिनियम):</b> यह अधिनियम (2019) ने अनुच्छेद 15 और 16 में संशोधन करके सरकारी नौकरियों और शैक्षणिक संस्थानों में आर्थिक रूप से कमजोर वर्गों (EWS) के लिए 10% आरक्षण की शुरुआत की।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>GST Council Composition:</b> It includes the Union Finance Minister (Chairperson), Union Minister of State for Finance, and Ministers in charge of Finance/Taxation from each State.<br>• <b>Article 279A:</b> Mandates the President to constitute the GST Council within 60 days of the commencement of the 101st Amendment Act.<br>• <b>Dual GST Model:</b> India adopted a dual GST model where both the Centre and States levy tax concurrently (CGST and SGST).<br><b>Confusion Killer:</b><br>• <b>100th vs 101st vs 102nd:</b> 100th (Land Boundary Agreement with Bangladesh), 101st (GST), 102nd (Constitutional status to NCBC). Remember: 100=Land, 101=Tax, 102=Backward Classes.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: GST Council as a Statutory Body</b> [BPSC / SSC]<br><b>Myth:</b> Students often mark GST Council as a statutory body because it is governed by an Act.<br><b>Reality:</b> It is a <b>Constitutional Body</b> because it was created by a specific Constitutional Amendment (101st) and Article 279A.<br><b>Trap 2: GST Implementation Date</b> [RRB / CDS]<br><b>Myth:</b> Confusing the date of the Amendment Act (2016) with the implementation date.<br><b>Reality:</b> The Act was passed in 2016, but GST came into effect on <b>1 July 2017</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>GST परिषद की संरचना:</b> इसमें केंद्रीय वित्त मंत्री (अध्यक्ष), वित्त राज्य मंत्री और प्रत्येक राज्य के वित्त/कराधान प्रभारी मंत्री शामिल होते हैं।<br>• <b>अनुच्छेद 279A:</b> राष्ट्रपति को 101वें संशोधन अधिनियम के लागू होने के 60 दिनों के भीतर GST परिषद का गठन करने का निर्देश देता है।<br>• <b>दोहरा GST मॉडल:</b> भारत ने एक दोहरे GST मॉडल को अपनाया है जहाँ केंद्र और राज्य दोनों एक साथ कर लगाते हैं (CGST और SGST)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>100वाँ बनाम 101वाँ बनाम 102वाँ:</b> 100वाँ (बांग्लादेश के साथ भूमि सीमा समझौता), 101वाँ (GST), 102वाँ (NCBC को संवैधानिक दर्जा)। याद रखें: 100=भूमि, 101=कर, 102=पिछड़ा वर्ग।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: GST परिषद को वैधानिक निकाय मानना</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर GST परिषद को वैधानिक निकाय (Statutory Body) मान लेते हैं क्योंकि यह एक अधिनियम द्वारा शासित है।<br><b>सत्य:</b> यह एक <b>संवैधानिक निकाय</b> है क्योंकि इसे एक विशिष्ट संविधान संशोधन (101वाँ) और अनुच्छेद 279A द्वारा बनाया गया है।<br><b>ट्रैप 2: GST लागू होने की तिथि</b> [RRB / CDS]<br><b>भ्रम:</b> संशोधन अधिनियम के वर्ष (2016) को लागू होने की तिथि के साथ भ्रमित करना।<br><b>सत्य:</b> अधिनियम 2016 में पारित हुआ था, लेकिन GST <b>1 जुलाई 2017</b> को प्रभावी हुआ।"
+    },
+    "didYouKnow": {
+      "en": "The GST Council operates on a unique voting structure where the Centre has one-third of the total weighted votes, and all States combined have two-thirds. Decisions are taken by a 75% majority, ensuring that both the Centre and States must reach a consensus for any major tax reform.",
+      "hi": "GST परिषद एक अनूठी मतदान संरचना पर काम करती है जहाँ केंद्र के पास कुल भारित मतों का एक-तिहाई हिस्सा होता है, और सभी राज्यों के पास संयुक्त रूप से दो-तिहाई हिस्सा होता है। निर्णय 75% बहुमत से लिए जाते हैं, यह सुनिश्चित करते हुए कि किसी भी बड़े कर सुधार के लिए केंद्र और राज्यों को आम सहमति बनानी होगी।"
+    }
+  },
+  {
+    "id": "q_1796741744223_78",
+    "subject": "Polity",
+    "topic": "Emergency Provisions",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Financial Emergency in India can be proclaimed under which Article of the Constitution?",
+      "hi": "भारत में वित्तीय आपातकाल (Financial Emergency) संविधान के किस अनुच्छेद के तहत घोषित किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Article 352",
+        "Article 356",
+        "Article 360",
+        "Article 368"
+      ],
+      "hi": [
+        "अनुच्छेद 352",
+        "अनुच्छेद 356",
+        "अनुच्छेद 360",
+        "अनुच्छेद 368"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Article 360 of the Indian Constitution empowers the President to proclaim a Financial Emergency if they are satisfied that the financial stability or credit of India, or any part of its territory, is threatened.<br>• <b>Mechanism / Key Facts:</b> Once proclaimed, the executive authority of the Union extends to giving directions to any state to observe canons of financial propriety. This includes reducing salaries and allowances of all or any class of persons serving the Union or State, including Supreme Court and High Court judges.<br>• <b>Exam Application:</b> Financial Emergency has never been declared in India to date. It is a unique provision that remains a 'dead letter' in the Constitution, yet it is a frequent target for static GK questions in BPSC and other state PCS exams.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान का अनुच्छेद 360 राष्ट्रपति को वित्तीय आपातकाल घोषित करने की शक्ति देता है, यदि उन्हें यह समाधान हो जाए कि भारत या उसके किसी क्षेत्र की वित्तीय स्थिरता या साख को खतरा है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> एक बार घोषित होने पर, केंद्र सरकार किसी भी राज्य को वित्तीय औचित्य के सिद्धांतों का पालन करने का निर्देश दे सकती है। इसमें केंद्र या राज्य के अधीन कार्यरत सभी या किसी भी वर्ग के व्यक्तियों (उच्चतम न्यायालय और उच्च न्यायालय के न्यायाधीशों सहित) के वेतन और भत्तों में कटौती का आदेश शामिल है।<br>• <b>परीक्षा अनुप्रयोग:</b> भारत में अब तक कभी भी वित्तीय आपातकाल लागू नहीं हुआ है। यह संविधान का एक ऐसा प्रावधान है जिसे 'मृत पत्र' (dead letter) कहा जाता है, फिर भी यह BPSC और अन्य राज्य परीक्षाओं में एक अत्यंत महत्वपूर्ण स्थिर सामान्य ज्ञान (Static GK) प्रश्न है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Article 352):</b> This article deals with the proclamation of National Emergency on the grounds of war, external aggression, or armed rebellion.<br>• <b>Option B (Article 356):</b> This article deals with the imposition of President's Rule in a state due to the failure of constitutional machinery.<br>• <b>Option D (Article 368):</b> This article deals with the power of Parliament to amend the Constitution and the procedure thereof.",
+      "hi": "• <b>विकल्प A (अनुच्छेद 352):</b> यह अनुच्छेद युद्ध, बाहरी आक्रमण या सशस्त्र विद्रोह के आधार पर राष्ट्रीय आपातकाल की घोषणा से संबंधित है।<br>• <b>विकल्प B (अनुच्छेद 356):</b> यह अनुच्छेद राज्य में संवैधानिक तंत्र की विफलता के कारण राष्ट्रपति शासन लगाने से संबंधित है।<br>• <b>विकल्प D (अनुच्छेद 368):</b> यह अनुच्छेद संसद की संविधान संशोधन करने की शक्ति और उसकी प्रक्रिया से संबंधित है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Emergency Trio:</b> Article 352 (National Emergency), Article 356 (State Emergency/President's Rule), and Article 360 (Financial Emergency).<br>• <b>Judicial Review:</b> The 44th Amendment Act (1978) made the satisfaction of the President in declaring an emergency subject to judicial review.<br>• <b>Duration:</b> Unlike National Emergency, there is no maximum period prescribed for the operation of a Financial Emergency, and it does not require repeated parliamentary approval.<br><b>Confusion Killer:</b><br>• <b>Article 356 vs 360:</b> Article 356 is specific to a State's constitutional failure (State-level), whereas Article 360 is specific to the financial stability of the entire nation or any part of it (National/Territorial-level).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Salary Cut Exemption</b> [BPSC / CDS]<br><b>Myth:</b> Students often believe judges are exempt from salary cuts during a Financial Emergency.<br><b>Reality:</b> The Constitution explicitly allows the reduction of salaries of all persons serving the Union or State, <b>including Supreme Court and High Court judges</b>, during a Financial Emergency.<br><b>Trap 2: Parliamentary Approval</b> [SSC / RRB]<br><b>Myth:</b> Students assume Financial Emergency needs monthly or periodic parliamentary approval like National Emergency.<br><b>Reality:</b> Once approved by Parliament within two months, it continues indefinitely until revoked by the President.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>आपातकालीन त्रयी:</b> अनुच्छेद 352 (राष्ट्रीय आपातकाल), अनुच्छेद 356 (राज्य आपातकाल/राष्ट्रपति शासन), और अनुच्छेद 360 (वित्तीय आपातकाल)।<br>• <b>न्यायिक समीक्षा:</b> 44वें संविधान संशोधन अधिनियम (1978) ने आपातकाल की घोषणा में राष्ट्रपति के समाधान को न्यायिक समीक्षा के अधीन बना दिया है।<br>• <b>अवधि:</b> राष्ट्रीय आपातकाल के विपरीत, वित्तीय आपातकाल के संचालन के लिए कोई अधिकतम अवधि निर्धारित नहीं है और इसे बार-बार संसदीय अनुमोदन की आवश्यकता नहीं होती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 356 बनाम 360:</b> अनुच्छेद 356 किसी राज्य की संवैधानिक विफलता (राज्य-स्तर) के लिए विशिष्ट है, जबकि अनुच्छेद 360 पूरे देश या उसके किसी हिस्से की वित्तीय स्थिरता (राष्ट्रीय/क्षेत्रीय-स्तर) के लिए है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वेतन कटौती से छूट</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र अक्सर मानते हैं कि वित्तीय आपातकाल के दौरान न्यायाधीशों के वेतन में कटौती नहीं की जा सकती।<br><b>सत्य:</b> संविधान स्पष्ट रूप से वित्तीय आपातकाल के दौरान केंद्र या राज्य के अधीन कार्यरत सभी व्यक्तियों, <b>जिनमें उच्चतम न्यायालय और उच्च न्यायालय के न्यायाधीश भी शामिल हैं</b>, के वेतन में कटौती की अनुमति देता है।<br><b>ट्रैप 2: संसदीय अनुमोदन</b> [SSC / RRB]<br><b>भ्रम:</b> छात्र मानते हैं कि वित्तीय आपातकाल को राष्ट्रीय आपातकाल की तरह हर महीने या समय-समय पर संसदीय अनुमोदन की आवश्यकता होती है।<br><b>सत्य:</b> एक बार दो महीने के भीतर संसद द्वारा अनुमोदित हो जाने के बाद, यह राष्ट्रपति द्वारा वापस लिए जाने तक अनिश्चित काल तक जारी रहता है।"
+    },
+    "didYouKnow": {
+      "en": "The concept of Financial Emergency was borrowed from the Constitution of the United States, specifically reflecting the economic crisis experiences of the 1930s. Interestingly, even during the severe 1991 Balance of Payments crisis, India did not invoke Article 360, opting instead for structural economic reforms.",
+      "hi": "वित्तीय आपातकाल की अवधारणा संयुक्त राज्य अमेरिका के संविधान से ली गई है, जो विशेष रूप से 1930 के दशक के आर्थिक संकट के अनुभवों को दर्शाती है। दिलचस्प बात यह है कि 1991 के गंभीर भुगतान संतुलन संकट के दौरान भी, भारत ने अनुच्छेद 360 का उपयोग नहीं किया, बल्कि इसके बजाय संरचनात्मक आर्थिक सुधारों का विकल्प चुना।"
+    }
+  },
+  {
+    "id": "q_1796741744223_82",
+    "subject": "Polity",
+    "topic": "Attorney General of India",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which Article of the Indian Constitution deals with the Attorney General of India?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद भारत के महान्यायवादी (Attorney General) से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Article 72",
+        "Article 76",
+        "Article 148",
+        "Article 165"
+      ],
+      "hi": [
+        "अनुच्छेद 72",
+        "अनुच्छेद 76",
+        "अनुच्छेद 148",
+        "अनुच्छेद 165"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Article 76 of the Indian Constitution provides for the office of the Attorney General (AG) of India, who serves as the highest law officer in the country.<br>• <b>Mechanism / Key Facts:</b> The AG is appointed by the President of India and must be a person qualified to be appointed as a Judge of the Supreme Court. The AG holds office during the pleasure of the President and receives remuneration as determined by the President.<br>• <b>Exam Application:</b> The AG has the right to speak and participate in the proceedings of both Houses of Parliament or their joint sittings, but does not have the right to vote (Article 88).",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान का अनुच्छेद 76 भारत के महान्यायवादी (Attorney General) के पद का प्रावधान करता है, जो देश का सर्वोच्च कानून अधिकारी होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> महान्यायवादी की नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है और वह व्यक्ति सर्वोच्च न्यायालय का न्यायाधीश बनने की योग्यता रखता हो। महान्यायवादी राष्ट्रपति के प्रसादपर्यंत पद धारण करता है और उसे राष्ट्रपति द्वारा निर्धारित पारिश्रमिक प्राप्त होता है।<br>• <b>परीक्षा अनुप्रयोग:</b> महान्यायवादी को संसद के दोनों सदनों या उनकी संयुक्त बैठकों में बोलने और भाग लेने का अधिकार है, लेकिन उसे वोट देने का अधिकार नहीं है (अनुच्छेद 88)।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Article 72):</b> Deals with the Pardoning Power of the President, which allows the President to grant pardons, reprieves, respites, or remissions of punishment.<br>• <b>Option C (Article 148):</b> Deals with the Comptroller and Auditor General (CAG) of India, who is the guardian of the public purse and audits the accounts of the Union and States.<br>• <b>Option D (Article 165):</b> Deals with the Advocate General for the States, who is the highest law officer at the state level, analogous to the Attorney General at the Union level.",
+      "hi": "• <b>विकल्प A (अनुच्छेद 72):</b> यह राष्ट्रपति की क्षमादान शक्ति से संबंधित है, जिसके तहत राष्ट्रपति किसी अपराधी की सजा को माफ, कम या स्थगित कर सकता है।<br>• <b>विकल्प C (अनुच्छेद 148):</b> यह भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) से संबंधित है, जो सार्वजनिक धन का संरक्षक है और केंद्र व राज्यों के खातों का ऑडिट करता है।<br>• <b>विकल्प D (अनुच्छेद 165):</b> यह राज्यों के महाधिवक्ता (Advocate General) से संबंधित है, जो राज्य स्तर पर सर्वोच्च कानून अधिकारी होता है, ठीक वैसे ही जैसे केंद्र स्तर पर महान्यायवादी होता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Role:</b> The AG is not a full-time government servant; they can practice private law, provided it is not against the interests of the Government of India.<br>• <b>Audience:</b> The AG appears on behalf of the Government of India in all cases in the Supreme Court and high courts where the government is a party.<br>• <b>Independence:</b> Unlike other constitutional posts, the AG does not have a fixed tenure and can be removed by the President at any time.<br><b>Confusion Killer:</b><br>• <b>Attorney General (Article 76)</b> vs <b>Advocate General (Article 165)</b>: The former is appointed by the President for the Union, while the latter is appointed by the Governor for the State. Both serve at the pleasure of their respective appointing authorities.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Voting Rights</b> [BPSC / SSC]<br><b>Myth:</b> Students often think that because the AG can attend Parliament, they can vote on bills.<br><b>Reality:</b> The AG has the right of audience in Parliament but is explicitly denied the right to vote under Article 88.<br><b>Trap 2: Cabinet Membership</b> [CDS / NDA]<br><b>Myth:</b> The AG is considered a member of the Union Cabinet.<br><b>Reality:</b> The AG is not a member of the Cabinet; the Union Law Minister is the political head of the Law Ministry, while the AG is the chief legal advisor.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भूमिका:</b> महान्यायवादी पूर्णकालिक सरकारी कर्मचारी नहीं होता; वह निजी वकालत कर सकता है, बशर्ते वह भारत सरकार के हितों के विरुद्ध न हो।<br>• <b>कार्यक्षेत्र:</b> महान्यायवादी सर्वोच्च न्यायालय और उच्च न्यायालयों में भारत सरकार से संबंधित सभी मामलों में सरकार का प्रतिनिधित्व करता है।<br>• <b>स्वतंत्रता:</b> अन्य संवैधानिक पदों के विपरीत, महान्यायवादी का कार्यकाल निश्चित नहीं होता और राष्ट्रपति उसे कभी भी हटा सकते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>महान्यायवादी (अनुच्छेद 76)</b> बनाम <b>महाधिवक्ता (अनुच्छेद 165)</b>: महान्यायवादी की नियुक्ति राष्ट्रपति केंद्र के लिए करते हैं, जबकि महाधिवक्ता की नियुक्ति राज्यपाल राज्य के लिए करते हैं। दोनों अपने नियुक्ति प्राधिकारी के प्रसादपर्यंत कार्य करते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: मतदान का अधिकार</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि चूंकि महान्यायवादी संसद में भाग ले सकता है, इसलिए वह बिलों पर वोट भी दे सकता है।<br><b>सत्य:</b> महान्यायवादी को संसद में बोलने का अधिकार है, लेकिन अनुच्छेद 88 के तहत उसे वोट देने का अधिकार स्पष्ट रूप से नहीं है।<br><b>ट्रैप 2: कैबिनेट सदस्यता</b> [CDS / NDA]<br><b>भ्रम:</b> महान्यायवादी को केंद्रीय मंत्रिमंडल का सदस्य माना जाता है।<br><b>सत्य:</b> महान्यायवादी कैबिनेट का सदस्य नहीं होता; केंद्रीय कानून मंत्री कानून मंत्रालय का राजनीतिक प्रमुख होता है, जबकि महान्यायवादी मुख्य कानूनी सलाहकार होता है।"
+    },
+    "didYouKnow": {
+      "en": "The Attorney General of India is the only person who is not a member of either House of Parliament but is still entitled to participate in the proceedings of both Houses. This unique constitutional provision ensures that the government always has expert legal counsel available during legislative debates.",
+      "hi": "भारत के महान्यायवादी एकमात्र ऐसे व्यक्ति हैं जो संसद के किसी भी सदन के सदस्य नहीं होते, फिर भी उन्हें दोनों सदनों की कार्यवाही में भाग लेने का अधिकार है। यह अनूठा संवैधानिक प्रावधान सुनिश्चित करता है कि विधायी बहसों के दौरान सरकार के पास हमेशा विशेषज्ञ कानूनी सलाह उपलब्ध रहे।"
+    }
+  },
+  {
+    "id": "q_1796741744223_88",
+    "subject": "Polity",
+    "topic": "Preamble of the Indian Constitution",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which three words were added to the Preamble of the Indian Constitution by the 42nd Constitutional Amendment Act, 1976?",
+      "hi": "42वें संविधान संशोधन अधिनियम, 1976 द्वारा भारतीय संविधान की प्रस्तावना में कौन-से तीन शब्द जोड़े गए?"
+    },
+    "options": {
+      "en": [
+        "Democratic, Republic, Justice",
+        "Socialist, Secular, Integrity",
+        "Liberty, Equality, Fraternity",
+        "Sovereign, Federal, Secular"
+      ],
+      "hi": [
+        "लोकतांत्रिक, गणराज्य, न्याय",
+        "समाजवादी, पंथनिरपेक्ष, अखंडता",
+        "स्वतंत्रता, समता, बंधुता",
+        "संप्रभु, संघीय, पंथनिरपेक्ष"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The 42nd Amendment Act (1976) is known as the 'Mini-Constitution' and is the only instance where the Preamble was amended to reflect the evolving socio-political ethos of India.<br>• <b>Mechanism / Key Facts:</b> The amendment inserted three specific terms: 'Socialist' (emphasizing social and economic justice), 'Secular' (ensuring the state has no religion and respects all faiths equally), and 'Integrity' (strengthening national unity).<br>• <b>Exam Application:</b> This is a high-frequency BPSC/SSC question. Remember that these words were added to the original Preamble which previously contained 'Sovereign, Democratic, Republic'.",
+      "hi": "• <b>अवधारणा:</b> 42वां संविधान संशोधन अधिनियम (1976) 'मिनी-संविधान' के रूप में जाना जाता है और यह एकमात्र अवसर है जब भारत के बदलते सामाजिक-राजनीतिक लोकाचार को दर्शाने के लिए प्रस्तावना में संशोधन किया गया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस संशोधन द्वारा तीन विशिष्ट शब्द जोड़े गए: 'समाजवादी' (सामाजिक और आर्थिक न्याय पर जोर देने के लिए), 'पंथनिरपेक्ष' (यह सुनिश्चित करने के लिए कि राज्य का कोई धर्म नहीं है और वह सभी धर्मों का समान सम्मान करता है), और 'अखंडता' (राष्ट्रीय एकता को मजबूत करने के लिए)।<br>• <b>परीक्षा अनुप्रयोग:</b> यह BPSC/SSC का एक उच्च-आवृत्ति वाला प्रश्न है। याद रखें कि ये शब्द मूल प्रस्तावना में जोड़े गए थे जिसमें पहले से ही 'संप्रभु, लोकतांत्रिक, गणराज्य' शामिल थे।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Democratic, Republic, Justice):</b> These terms were already present in the original Preamble adopted in 1950 and were not added by the 42nd Amendment.<br>• <b>Option C (Liberty, Equality, Fraternity):</b> These ideals were borrowed from the French Revolution and were part of the original Preamble since its inception.<br>• <b>Option D (Sovereign, Federal, Secular):</b> While 'Sovereign' and 'Secular' are in the Preamble, 'Federal' is not explicitly mentioned in the Preamble at all, making this option factually incorrect.",
+      "hi": "• <b>विकल्प A (लोकतांत्रिक, गणराज्य, न्याय):</b> ये शब्द 1950 में अपनाई गई मूल प्रस्तावना में पहले से ही मौजूद थे और इन्हें 42वें संशोधन द्वारा नहीं जोड़ा गया था।<br>• <b>विकल्प C (स्वतंत्रता, समता, बंधुता):</b> ये आदर्श फ्रांसीसी क्रांति से लिए गए थे और अपनी शुरुआत से ही मूल प्रस्तावना का हिस्सा थे।<br>• <b>विकल्प D (संप्रभु, संघीय, पंथनिरपेक्ष):</b> हालांकि 'संप्रभु' और 'पंथनिरपेक्ष' प्रस्तावना में हैं, लेकिन 'संघीय' शब्द का उल्लेख प्रस्तावना में कहीं नहीं है, जिससे यह विकल्प तथ्यात्मक रूप से गलत हो जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Amendment Scope:</b> The 42nd Amendment is the only time the Preamble has been amended. The Supreme Court in the <i>Kesavananda Bharati case</i> (1973) ruled that the Preamble is part of the Constitution and can be amended under Article 368, provided the 'Basic Structure' is not altered.<br>• <b>Original Text:</b> The original Preamble (1950) described India as a 'Sovereign Democratic Republic'. The 42nd Amendment added 'Socialist' and 'Secular' to this phrase and 'Integrity' to the 'Unity' clause.<br>• <b>Source of Authority:</b> The Preamble derives its authority from the people of India ('We, the people of India').<br><b>Confusion Killer:</b><br>• <b>Socialist vs. Secular:</b> 'Socialist' refers to the Indian brand of democratic socialism (mixed economy, welfare state) rather than state-controlled communism. 'Secular' in the Indian context means 'Sarva Dharma Sambhava' (equal respect for all religions), unlike the Western concept of total separation of state and religion.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Basic Structure' Trap</b> [BPSC / UPSC]<br><b>Myth:</b> Students believe the Preamble cannot be amended at all.<br><b>Reality:</b> It can be amended, but only to add/expand values, not to destroy the 'Basic Structure' (like Secularism or Democracy).<br><b>Trap 2: Order of Words</b> [SSC / RRB]<br><b>Myth:</b> Confusing the order of the three added words.<br><b>Reality:</b> The correct sequence added is Socialist, Secular, and Integrity (S-S-I).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संशोधन का दायरा:</b> 42वां संशोधन एकमात्र बार है जब प्रस्तावना में संशोधन किया गया है। सर्वोच्च न्यायालय ने <i>केशवानंद भारती मामले</i> (1973) में फैसला सुनाया कि प्रस्तावना संविधान का हिस्सा है और इसे अनुच्छेद 368 के तहत संशोधित किया जा सकता है, बशर्ते 'मूल ढांचा' (Basic Structure) न बदले।<br>• <b>मूल पाठ:</b> मूल प्रस्तावना (1950) ने भारत को 'संप्रभु लोकतांत्रिक गणराज्य' के रूप में वर्णित किया था। 42वें संशोधन ने इस वाक्यांश में 'समाजवादी' और 'पंथनिरपेक्ष' जोड़ा और 'एकता' खंड में 'अखंडता' जोड़ा।<br>• <b>प्राधिकरण का स्रोत:</b> प्रस्तावना अपना अधिकार भारत के लोगों ('हम, भारत के लोग') से प्राप्त करती है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>समाजवादी बनाम पंथनिरपेक्ष:</b> 'समाजवादी' का अर्थ राज्य-नियंत्रित साम्यवाद के बजाय लोकतांत्रिक समाजवाद (मिश्रित अर्थव्यवस्था, कल्याणकारी राज्य) है। भारतीय संदर्भ में 'पंथनिरपेक्ष' का अर्थ 'सर्व धर्म समभाव' है, न कि राज्य और धर्म का पूर्ण अलगाव जैसा कि पश्चिमी देशों में है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'मूल ढांचा' ट्रैप</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि प्रस्तावना में बिल्कुल भी संशोधन नहीं किया जा सकता।<br><b>सत्य:</b> इसमें संशोधन किया जा सकता है, लेकिन केवल मूल्यों को जोड़ने/विस्तार करने के लिए, न कि 'मूल ढांचे' (जैसे पंथनिरपेक्षता या लोकतंत्र) को नष्ट करने के लिए।<br><b>ट्रैप 2: शब्दों का क्रम</b> [SSC / RRB]<br><b>भ्रम:</b> जोड़े गए तीन शब्दों के क्रम को लेकर भ्रमित होना।<br><b>सत्य:</b> जोड़ा गया सही क्रम समाजवादी, पंथनिरपेक्ष और अखंडता (S-S-I) है।"
+    },
+    "didYouKnow": {
+      "en": "The Preamble is often called the 'Identity Card of the Constitution' by constitutional expert N.A. Palkhivala. Interestingly, the Preamble was enacted after the rest of the Constitution was already adopted to ensure it aligned with the final text.",
+      "hi": "प्रस्तावना को अक्सर संवैधानिक विशेषज्ञ एन.ए. पालकीवाला द्वारा 'संविधान का पहचान पत्र' कहा जाता है। दिलचस्प बात यह है कि प्रस्तावना को बाकी संविधान के अपनाए जाने के बाद अधिनियमित किया गया था ताकि यह सुनिश्चित हो सके कि यह अंतिम पाठ के अनुरूप है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_94",
+    "subject": "Polity",
+    "topic": "Money Bill (Article 110)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Who certifies whether a Bill is a Money Bill or not in the Indian Parliament?",
+      "hi": "भारतीय संसद में कोई विधेयक धन विधेयक (Money Bill) है या नहीं, इसका प्रमाणन कौन करता है?"
+    },
+    "options": {
+      "en": [
+        "President of India",
+        "Finance Minister",
+        "Speaker of the Lok Sabha",
+        "Chairman of the Rajya Sabha"
+      ],
+      "hi": [
+        "भारत के राष्ट्रपति",
+        "वित्त मंत्री",
+        "लोकसभा अध्यक्ष (Speaker)",
+        "राज्यसभा के सभापति"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Article 110):</b> Under Article 110(3) of the Indian Constitution, the Speaker of the Lok Sabha holds the exclusive authority to certify a bill as a 'Money Bill'. This certification is final and conclusive.<br>• <b>Mechanism / Key Facts:</b> The Speaker's decision is based on whether the bill contains provisions exclusively dealing with matters listed under Article 110(1)(a) to (g), such as taxation, government borrowing, or the Consolidated Fund of India. No other authority can challenge this certification once issued.<br>• <b>Exam Application:</b> This power is a cornerstone of the Lok Sabha's supremacy in financial matters. In the context of BPSC and other competitive exams, remember that the Speaker's certificate is mandatory when a Money Bill is transmitted to the Rajya Sabha or presented to the President for assent.",
+      "hi": "• <b>अवधारणा (अनुच्छेद 110):</b> भारतीय संविधान के अनुच्छेद 110(3) के तहत, लोकसभा अध्यक्ष के पास किसी विधेयक को 'धन विधेयक' के रूप में प्रमाणित करने का अनन्य अधिकार है। यह प्रमाणन अंतिम और निर्णायक होता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अध्यक्ष का निर्णय इस आधार पर होता है कि क्या विधेयक में केवल अनुच्छेद 110(1)(a) से (g) के तहत सूचीबद्ध मामले शामिल हैं, जैसे कराधान, सरकारी उधार, या भारत की संचित निधि। एक बार जारी होने के बाद इस प्रमाणन को कोई अन्य प्राधिकारी चुनौती नहीं दे सकता।<br>• <b>परीक्षा अनुप्रयोग:</b> यह शक्ति वित्तीय मामलों में लोकसभा की सर्वोच्चता का आधार है। BPSC और अन्य प्रतियोगी परीक्षाओं के संदर्भ में, याद रखें कि जब धन विधेयक को राज्यसभा में भेजा जाता है या राष्ट्रपति की सहमति के लिए प्रस्तुत किया जाता है, तो अध्यक्ष का प्रमाण पत्र अनिवार्य होता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (President of India):</b> The President does not certify Money Bills. The President's role is limited to giving prior recommendation for the introduction of a Money Bill in the Lok Sabha and granting final assent.<br>• <b>Option B (Finance Minister):</b> The Finance Minister introduces the Money Bill on behalf of the government, but they have no constitutional authority to certify its nature; this is strictly the Speaker's prerogative.<br>• <b>Option D (Chairman of the Rajya Sabha):</b> The Rajya Sabha Chairman has no role in certifying Money Bills. In fact, the Rajya Sabha has restricted powers regarding Money Bills and cannot reject or amend them, only make recommendations.",
+      "hi": "• <b>विकल्प A (भारत के राष्ट्रपति):</b> राष्ट्रपति धन विधेयक को प्रमाणित नहीं करते हैं। राष्ट्रपति की भूमिका केवल लोकसभा में धन विधेयक पेश करने के लिए पूर्व सिफारिश देने और अंतिम सहमति प्रदान करने तक सीमित है।<br>• <b>विकल्प B (वित्त मंत्री):</b> वित्त मंत्री सरकार की ओर से धन विधेयक पेश करते हैं, लेकिन उनके पास इसकी प्रकृति को प्रमाणित करने का कोई संवैधानिक अधिकार नहीं है; यह पूरी तरह से अध्यक्ष का विशेषाधिकार है।<br>• <b>विकल्प D (राज्यसभा के सभापति):</b> राज्यसभा के सभापति की धन विधेयक को प्रमाणित करने में कोई भूमिका नहीं है। वास्तव में, राज्यसभा के पास धन विधेयक के संबंध में सीमित शक्तियाँ हैं और वे इसे अस्वीकार या संशोधित नहीं कर सकते, केवल सिफारिशें कर सकते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Finality of Decision:</b> The Speaker's decision on a Money Bill is final and cannot be questioned in any court of law or in either House of Parliament, or even by the President.<br>• <b>Constitutional Scope:</b> A bill is a Money Bill only if it contains provisions for the imposition, abolition, remission, alteration, or regulation of any tax, or the regulation of borrowing by the government.<br>• <b>Rajya Sabha Limitation:</b> Rajya Sabha must return a Money Bill within 14 days with or without recommendations; failure to do so results in the bill being deemed passed in the form it was passed by the Lok Sabha.<br><b>Confusion Killer:</b><br>• <b>Money Bill (Art 110) vs Financial Bill (Art 117):</b> All Money Bills are Financial Bills, but not all Financial Bills are Money Bills. A Money Bill is certified by the Speaker, whereas a Financial Bill (Category I or II) does not require such certification and follows the standard legislative process.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Judicial Review of Speaker's Certificate</b> [BPSC / UPSC]<br><b>Myth:</b> Students often believe the Supreme Court can review the Speaker's decision to certify a bill as a Money Bill.<br><b>Reality:</b> While the Supreme Court has ruled in the <i>Aadhaar</i> case that the Speaker's decision is subject to limited judicial review if the bill contains non-money provisions, the constitutional text explicitly states the Speaker's decision is final.<br><b>Trap 2: Prior Recommendation</b> [SSC / CDS]<br><b>Myth:</b> Students confuse the 'Speaker's Certification' with 'President's Prior Recommendation'.<br><b>Reality:</b> A Money Bill requires the President's prior recommendation to be <i>introduced</i>, but it requires the Speaker's certificate to be <i>transmitted</i> to the Rajya Sabha.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>निर्णय की अंतिमता:</b> धन विधेयक पर अध्यक्ष का निर्णय अंतिम होता है और इसे किसी भी अदालत या संसद के किसी भी सदन में, यहाँ तक कि राष्ट्रपति द्वारा भी चुनौती नहीं दी जा सकती।<br>• <b>संवैधानिक दायरा:</b> कोई विधेयक तभी धन विधेयक होता है यदि उसमें किसी कर को लगाने, समाप्त करने, कम करने, बदलने या विनियमित करने, या सरकार द्वारा उधार लेने के प्रावधान शामिल हों।<br>• <b>राज्यसभा की सीमा:</b> राज्यसभा को 14 दिनों के भीतर सिफारिशों के साथ या बिना सिफारिशों के धन विधेयक वापस करना होगा; ऐसा न करने पर विधेयक को उसी रूप में पारित माना जाता है जैसा लोकसभा ने पारित किया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>धन विधेयक (अनुच्छेद 110) बनाम वित्त विधेयक (अनुच्छेद 117):</b> सभी धन विधेयक वित्त विधेयक होते हैं, लेकिन सभी वित्त विधेयक धन विधेयक नहीं होते। धन विधेयक को अध्यक्ष द्वारा प्रमाणित किया जाता है, जबकि वित्त विधेयक (श्रेणी I या II) को ऐसे प्रमाणन की आवश्यकता नहीं होती और यह सामान्य विधायी प्रक्रिया का पालन करता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अध्यक्ष के प्रमाण पत्र की न्यायिक समीक्षा</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर मानते हैं कि सुप्रीम कोर्ट किसी विधेयक को धन विधेयक के रूप में प्रमाणित करने के अध्यक्ष के निर्णय की समीक्षा कर सकता है।<br><b>सत्य:</b> हालाँकि सुप्रीम कोर्ट ने <i>आधार</i> मामले में फैसला सुनाया है कि यदि विधेयक में गैर-वित्तीय प्रावधान शामिल हैं तो अध्यक्ष का निर्णय सीमित न्यायिक समीक्षा के अधीन है, लेकिन संवैधानिक पाठ स्पष्ट रूप से कहता है कि अध्यक्ष का निर्णय अंतिम है।<br><b>ट्रैप 2: पूर्व सिफारिश</b> [SSC / CDS]<br><b>भ्रम:</b> छात्र 'अध्यक्ष के प्रमाणन' और 'राष्ट्रपति की पूर्व सिफारिश' के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> धन विधेयक को <i>पेश</i> करने के लिए राष्ट्रपति की पूर्व सिफारिश की आवश्यकता होती है, लेकिन इसे राज्यसभा में <i>भेजने</i> के लिए अध्यक्ष के प्रमाण पत्र की आवश्यकता होती है।"
+    },
+    "didYouKnow": {
+      "en": "The Speaker's power to certify a Money Bill is so absolute that even if a bill is wrongly certified, it cannot be challenged on the grounds of procedure in a court of law. This unique power ensures that the government's financial agenda is not stalled by the Upper House, reflecting the British Westminster tradition where the House of Commons holds the 'power of the purse'.",
+      "hi": "धन विधेयक को प्रमाणित करने की अध्यक्ष की शक्ति इतनी पूर्ण है कि यदि किसी विधेयक को गलत तरीके से भी प्रमाणित किया जाता है, तो उसे अदालत में प्रक्रिया के आधार पर चुनौती नहीं दी जा सकती। यह अनूठी शक्ति सुनिश्चित करती है कि सरकार का वित्तीय एजेंडा उच्च सदन द्वारा बाधित न हो, जो ब्रिटिश वेस्टमिंस्टर परंपरा को दर्शाता है जहाँ हाउस ऑफ कॉमन्स के पास 'धन की शक्ति' (power of the purse) होती है।"
+    }
+  },
+  {
+    "id": "q_1796741744223_98",
+    "subject": "Polity",
+    "topic": "Comptroller and Auditor General (CAG)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "What is the tenure of the Comptroller and Auditor General (CAG) of India?",
+      "hi": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) का कार्यकाल कितना होता है?"
+    },
+    "options": {
+      "en": [
+        "5 years or 65 years of age, whichever is earlier",
+        "6 years or 65 years of age, whichever is earlier",
+        "6 years or 62 years of age, whichever is earlier",
+        "5 years or 62 years of age, whichever is earlier"
+      ],
+      "hi": [
+        "5 वर्ष या 65 वर्ष की आयु, जो भी पहले हो",
+        "6 वर्ष या 65 वर्ष की आयु, जो भी पहले हो",
+        "6 वर्ष या 62 वर्ष की आयु, जो भी पहले हो",
+        "5 वर्ष या 62 वर्ष की आयु, जो भी पहले हो"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Comptroller and Auditor General (CAG) is the guardian of the public purse, and their tenure is constitutionally fixed to ensure independence from the executive branch.<br>• <b>Mechanism / Key Facts:</b> Under Article 148 of the Indian Constitution, the CAG is appointed by the President and holds office for a fixed term of 6 years or until they attain the age of 65 years, whichever is earlier.<br>• <b>Exam Application:</b> This tenure is designed to provide security of tenure, similar to a Supreme Court Judge, preventing political interference. The CAG cannot be removed from office except in the same manner and on the same grounds as a Judge of the Supreme Court (proven misbehavior or incapacity).",
+      "hi": "• <b>अवधारणा:</b> नियंत्रक एवं महालेखा परीक्षक (CAG) सार्वजनिक धन का संरक्षक है, और उनकी स्वतंत्रता सुनिश्चित करने के लिए उनका कार्यकाल संवैधानिक रूप से निश्चित किया गया है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> भारतीय संविधान के अनुच्छेद 148 के तहत, CAG की नियुक्ति राष्ट्रपति द्वारा की जाती है और वे 6 वर्ष या 65 वर्ष की आयु, जो भी पहले हो, तक पद धारण करते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> यह कार्यकाल सर्वोच्च न्यायालय के न्यायाधीश के समान सुरक्षा प्रदान करता है ताकि राजनीतिक हस्तक्षेप न हो। CAG को केवल सर्वोच्च न्यायालय के न्यायाधीश के समान आधारों (सिद्ध कदाचार या अक्षमता) पर ही हटाया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (5 years or 65 years):</b> Incorrect. The 5-year term is typically associated with the Election Commission of India (CEC) or other statutory bodies, not the CAG.<br>• <b>Option C (6 years or 62 years):</b> Incorrect. 62 years is the retirement age for High Court judges, not for the CAG or Supreme Court judges.<br>• <b>Option D (5 years or 62 years):</b> Incorrect. This combination does not apply to the constitutional office of the CAG, which follows the 6/65 rule.",
+      "hi": "• <b>विकल्प A (5 वर्ष या 65 वर्ष):</b> गलत। 5 वर्ष का कार्यकाल आमतौर पर भारत के चुनाव आयोग (CEC) या अन्य वैधानिक निकायों से संबंधित है, CAG से नहीं।<br>• <b>विकल्प C (6 वर्ष या 62 वर्ष):</b> गलत। 62 वर्ष उच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु है, न कि CAG या सर्वोच्च न्यायालय के न्यायाधीशों की।<br>• <b>विकल्प D (5 वर्ष या 62 वर्ष):</b> गलत। यह संयोजन CAG के संवैधानिक पद पर लागू नहीं होता, जो 6/65 के नियम का पालन करता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Constitutional Status:</b> CAG is an independent constitutional authority under Article 148. They are not eligible for further office under the Government of India or any State Government after retirement.<br>• <b>Removal Process:</b> Removal requires a special majority in both Houses of Parliament (proven misbehavior or incapacity), making the office highly secure.<br>• <b>Duties:</b> Under Article 149, the CAG performs duties related to the accounts of the Union and States as prescribed by Parliament (CAG Act, 1971).<br><b>Confusion Killer:</b><br>• <b>CAG (6/65) vs. Supreme Court Judge (No fixed term, retirement at 65) vs. High Court Judge (No fixed term, retirement at 62).</b> The CAG has a fixed tenure of 6 years, whereas Judges do not have a fixed tenure but have a fixed retirement age.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Eligibility for Re-appointment</b> [BPSC / SSC]<br><b>Myth:</b> Students often think the CAG can be re-appointed or hold another government post.<br><b>Reality:</b> Article 148(4) explicitly states that the CAG is NOT eligible for further office either under the Government of India or any State Government after they cease to hold office.<br><b>Trap 2: Removal vs. Resignation</b> [CDS / NDA]<br><b>Myth:</b> Students confuse the 'removal' process with the 'resignation' process.<br><b>Reality:</b> While removal requires a complex Parliamentary process, the CAG can resign at any time by writing a letter to the President of India.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>संवैधानिक स्थिति:</b> CAG अनुच्छेद 148 के तहत एक स्वतंत्र संवैधानिक प्राधिकरण है। सेवानिवृत्ति के बाद वे भारत सरकार या किसी राज्य सरकार के अधीन किसी अन्य पद के पात्र नहीं होते।<br>• <b>हटाने की प्रक्रिया:</b> इन्हें हटाने के लिए संसद के दोनों सदनों में विशेष बहुमत (सिद्ध कदाचार या अक्षमता) की आवश्यकता होती है, जो इस पद को अत्यधिक सुरक्षित बनाता है।<br>• <b>कर्तव्य:</b> अनुच्छेद 149 के तहत, CAG संसद द्वारा निर्धारित (CAG अधिनियम, 1971) संघ और राज्यों के खातों से संबंधित कर्तव्यों का पालन करते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>CAG (6/65) बनाम सर्वोच्च न्यायालय के न्यायाधीश (कोई निश्चित कार्यकाल नहीं, 65 वर्ष पर सेवानिवृत्ति) बनाम उच्च न्यायालय के न्यायाधीश (कोई निश्चित कार्यकाल नहीं, 62 वर्ष पर सेवानिवृत्ति)।</b> CAG का 6 वर्ष का निश्चित कार्यकाल होता है, जबकि न्यायाधीशों का कोई निश्चित कार्यकाल नहीं होता, केवल सेवानिवृत्ति की आयु निश्चित होती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: पुनर्नियुक्ति की पात्रता</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर सोचते हैं कि CAG को पुनर्नियुक्त किया जा सकता है या वे कोई अन्य सरकारी पद ले सकते हैं।<br><b>सत्य:</b> अनुच्छेद 148(4) स्पष्ट रूप से कहता है कि पद छोड़ने के बाद CAG भारत सरकार या किसी राज्य सरकार के अधीन किसी भी पद के लिए पात्र नहीं हैं।<br><b>ट्रैप 2: हटाना बनाम इस्तीफा</b> [CDS / NDA]<br><b>भ्रम:</b> छात्र 'हटाने' की प्रक्रिया और 'इस्तीफा' देने की प्रक्रिया में भ्रमित हो जाते हैं।<br><b>सत्य:</b> जहाँ हटाने के लिए जटिल संसदीय प्रक्रिया की आवश्यकता होती है, वहीं CAG भारत के राष्ट्रपति को पत्र लिखकर किसी भी समय इस्तीफा दे सकते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The CAG is often called the 'Friend, Philosopher, and Guide' of the Public Accounts Committee (PAC) of Parliament. This is because the CAG's audit reports are examined by the PAC to ensure financial accountability of the executive to the legislature.",
+      "hi": "CAG को अक्सर संसद की लोक लेखा समिति (PAC) का 'मित्र, दार्शनिक और मार्गदर्शक' कहा जाता है। ऐसा इसलिए है क्योंकि CAG की ऑडिट रिपोर्ट की जाँच PAC द्वारा की जाती है ताकि विधायिका के प्रति कार्यपालिका की वित्तीय जवाबदेही सुनिश्चित की जा सके।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_36",
+    "subject": "Polity",
+    "topic": "Structure & Articles of the Indian Constitution",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which order are the following placed in the Constitution of India?\n(i) Right to freedom of religion\n(ii) Change of state name\n(iii) Imposition of President's rule in a state\n(iv) Mention about the Indian Administrative Service",
+      "hi": "भारत के संविधान में निम्नलिखित को किस क्रम में रखा गया है?\n(i) धर्म की स्वतंत्रता का अधिकार\n(ii) राज्य के नाम में परिवर्तन\n(iii) किसी राज्य में राष्ट्रपति शासन लागू करना\n(iv) भारतीय प्रशासनिक सेवा (IAS) का उल्लेख"
+    },
+    "options": {
+      "en": [
+        "(iv), (ii), (iii), (i)",
+        "(ii), (i), (iv), (iii)",
+        "(iii), (iv), (ii), (i)",
+        "(i), (iii), (iv), (ii)"
+      ],
+      "hi": [
+        "(iv), (ii), (iii), (i)",
+        "(ii), (i), (iv), (iii)",
+        "(iii), (iv), (ii), (i)",
+        "(i), (iii), (iv), (ii)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The Indian Constitution is organized into Parts and Articles. To determine the order, we must map each item to its specific location: (ii) Article 3 (Part I), (i) Articles 25-28 (Part III), (iv) Article 312 (Part XIV), and (iii) Article 356 (Part XVIII).<br>• <b>Mechanism / Key Facts:</b> The sequence follows the numerical progression of the Constitution: Part I (Union & Territory) comes first, followed by Part III (Fundamental Rights), Part XIV (Services under the Union/States), and finally Part XVIII (Emergency Provisions).<br>• <b>Exam Application:</b> This question tests your structural knowledge of the Constitution. By identifying the Part/Article for each, the chronological order is: Article 3 → Articles 25-28 → Article 312 → Article 356.",
+      "hi": "• <b>अवधारणा:</b> भारतीय संविधान भागों और अनुच्छेदों में व्यवस्थित है। सही क्रम जानने के लिए हमें प्रत्येक का स्थान देखना होगा: (ii) अनुच्छेद 3 (भाग I), (i) अनुच्छेद 25-28 (भाग III), (iv) अनुच्छेद 312 (भाग XIV), और (iii) अनुच्छेद 356 (भाग XVIII)।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह क्रम संविधान की संख्यात्मक प्रगति का पालन करता है: भाग I (संघ और उसका क्षेत्र) सबसे पहले आता है, उसके बाद भाग III (मौलिक अधिकार), भाग XIV (संघ और राज्यों के अधीन सेवाएँ), और अंत में भाग XVIII (आपातकालीन प्रावधान)।<br>• <b>परीक्षा अनुप्रयोग:</b> यह प्रश्न संविधान की संरचनात्मक समझ का परीक्षण करता है। प्रत्येक के भाग/अनुच्छेद की पहचान करने पर, सही क्रम है: अनुच्छेद 3 → अनुच्छेद 25-28 → अनुच्छेद 312 → अनुच्छेद 356।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (iv, ii, iii, i):</b> Incorrect because it places Article 312 (Part XIV) before Article 3 (Part I).<br>• <b>Option C (iii, iv, ii, i):</b> Incorrect because it starts with Article 356 (Part XVIII), which is near the end of the Constitution.<br>• <b>Option D (i, iii, iv, ii):</b> Incorrect because it places Fundamental Rights (Part III) before the Union and its Territory (Part I).",
+      "hi": "• <b>विकल्प A (iv, ii, iii, i):</b> गलत है क्योंकि यह अनुच्छेद 312 (भाग XIV) को अनुच्छेद 3 (भाग I) से पहले रखता है, जो संविधान के क्रम के विरुद्ध है।<br>• <b>विकल्प C (iii, iv, ii, i):</b> गलत है क्योंकि यह अनुच्छेद 356 (भाग XVIII) से शुरू होता है, जो संविधान के अंतिम भागों में से एक है।<br>• <b>विकल्प D (i, iii, iv, ii):</b> गलत है क्योंकि यह मौलिक अधिकारों (भाग III) को संघ और उसके क्षेत्र (भाग I) से पहले रखता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Part I (Art 1-4):</b> Deals with the Union and its Territory. Article 3 empowers Parliament to alter names/boundaries.<br>• <b>Part III (Art 12-35):</b> Fundamental Rights, including Freedom of Religion (Art 25-28).<br>• <b>Part XIV (Art 308-323):</b> Services under the Union and States; Article 312 specifically mentions All-India Services (IAS/IPS).<br>• <b>Part XVIII (Art 352-360):</b> Emergency Provisions; Article 356 covers President's Rule in states.<br><b>Confusion Killer:</b><br>• <b>Article 3 (State Name Change) vs Article 368 (Constitutional Amendment):</b> Changing a state name under Article 3 is done by a <i>simple majority</i> and is NOT considered an amendment under Article 368. Conversely, changing the name of the country or major constitutional structures requires a special majority.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: IAS/IPS Mention</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse Article 312 (All-India Services) with Article 315 (Public Service Commissions).<br><b>Reality:</b> Article 312 is for the <i>creation</i> of All-India Services (IAS/IPS/IFoS) by Rajya Sabha resolution, while Article 315 deals with the <i>establishment</i> of UPSC and State PSCs.<br><b>Trap 2: President's Rule vs Financial Emergency</b> [SSC / RRB]<br><b>Myth:</b> Students assume President's Rule is the only emergency.<br><b>Reality:</b> Article 356 is State Emergency (President's Rule), whereas Article 360 is Financial Emergency (never imposed in India).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>भाग I (अनुच्छेद 1-4):</b> संघ और उसके क्षेत्र से संबंधित है। अनुच्छेद 3 संसद को राज्यों के नाम/सीमा बदलने की शक्ति देता है।<br>• <b>भाग III (अनुच्छेद 12-35):</b> मौलिक अधिकार, जिसमें धर्म की स्वतंत्रता (अनुच्छेद 25-28) शामिल है।<br>• <b>भाग XIV (अनुच्छेद 308-323):</b> संघ और राज्यों के अधीन सेवाएँ; अनुच्छेद 312 विशेष रूप से अखिल भारतीय सेवाओं (IAS/IPS) का उल्लेख करता है।<br>• <b>भाग XVIII (अनुच्छेद 352-360):</b> आपातकालीन प्रावधान; अनुच्छेद 356 राज्यों में राष्ट्रपति शासन से संबंधित है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 3 (राज्य नाम परिवर्तन) बनाम अनुच्छेद 368 (संविधान संशोधन):</b> अनुच्छेद 3 के तहत राज्य का नाम बदलना <i>साधारण बहुमत</i> से होता है और इसे अनुच्छेद 368 के तहत संशोधन नहीं माना जाता है। इसके विपरीत, देश का नाम या बड़ी संरचनाएं बदलने के लिए विशेष बहुमत चाहिए।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: IAS/IPS का उल्लेख</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर अनुच्छेद 312 (अखिल भारतीय सेवाएँ) को अनुच्छेद 315 (लोक सेवा आयोग) के साथ मिला देते हैं।<br><b>सत्य:</b> अनुच्छेद 312 राज्यसभा के प्रस्ताव द्वारा अखिल भारतीय सेवाओं (IAS/IPS/IFoS) के <i>सृजन</i> के लिए है, जबकि अनुच्छेद 315 UPSC और राज्य PSC की <i>स्थापना</i> से संबंधित है।<br><b>ट्रैप 2: राष्ट्रपति शासन बनाम वित्तीय आपातकाल</b> [SSC / RRB]<br><b>भ्रम:</b> छात्र मान लेते हैं कि राष्ट्रपति शासन ही एकमात्र आपातकाल है।<br><b>सत्य:</b> अनुच्छेद 356 राज्य आपातकाल (राष्ट्रपति शासन) है, जबकि अनुच्छेद 360 वित्तीय आपातकाल है (भारत में कभी लागू नहीं हुआ)।"
+    },
+    "didYouKnow": {
+      "en": "The Indian Constitution is the longest written constitution in the world. Interestingly, the original document was not printed but calligraphed by Prem Behari Narain Raizada, with each page decorated by artists from Shantiniketan, including Nandalal Bose.",
+      "hi": "भारतीय संविधान दुनिया का सबसे लंबा लिखित संविधान है। दिलचस्प बात यह है कि मूल दस्तावेज़ मुद्रित नहीं था, बल्कि प्रेम बिहारी नारायण रायज़ादा द्वारा सुलेख (Calligraphy) में लिखा गया था, जिसके प्रत्येक पृष्ठ को नंदलाल बोस सहित शांतिनिकेतन के कलाकारों द्वारा सजाया गया था।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_37",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments (93rd Amendment)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "The 93rd Amendment of the Constitution relates to:",
+      "hi": "संविधान का 93वाँ संशोधन निम्नलिखित में से किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Panchayati Raj Institutions",
+        "Reservation for women in legislative assemblies",
+        "Reservation for Other Backward Classes in educational institutions",
+        "Fundamental Duties"
+      ],
+      "hi": [
+        "पंचायती राज संस्थाएँ",
+        "विधानसभाओं में महिलाओं के लिए आरक्षण",
+        "शैक्षणिक संस्थानों में अन्य पिछड़ा वर्ग (OBC) के लिए आरक्षण",
+        "मौलिक कर्तव्य"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The 93rd Constitutional Amendment Act, 2005, is a landmark legislation that added Clause (5) to Article 15 of the Indian Constitution.<br>• <b>Mechanism / Key Facts:</b> This amendment empowers the State to make special provisions, including reservation, for the advancement of any socially and educationally backward classes of citizens, or for the Scheduled Castes (SCs) and Scheduled Tribes (STs), in matters of admission to educational institutions, including private unaided institutions (excluding minority educational institutions).<br>• <b>Exam Application:</b> This amendment was enacted to overcome the Supreme Court's judgment in the <i>Inamdar</i> case (2005), which held that the State cannot impose reservation policies on private unaided educational institutions.",
+      "hi": "• <b>अवधारणा:</b> 93वाँ संविधान संशोधन अधिनियम, 2005 एक ऐतिहासिक कानून है जिसने भारतीय संविधान के अनुच्छेद 15 में खंड (5) जोड़ा।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह संशोधन राज्य को शैक्षणिक संस्थानों में प्रवेश के लिए सामाजिक और शैक्षिक रूप से पिछड़े वर्गों (OBC), अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के लिए आरक्षण सहित विशेष प्रावधान करने का अधिकार देता है। इसमें निजी गैर-सहायता प्राप्त संस्थान भी शामिल हैं (अल्पसंख्यक शैक्षणिक संस्थानों को छोड़कर)।<br>• <b>परीक्षा अनुप्रयोग:</b> यह संशोधन 2005 के <i>इनामदार</i> मामले में सुप्रीम कोर्ट के फैसले को निष्प्रभावी करने के लिए लाया गया था, जिसमें कोर्ट ने कहा था कि राज्य निजी गैर-सहायता प्राप्त संस्थानों पर आरक्षण नीति थोप नहीं सकता।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Panchayati Raj):</b> This is governed by the 73rd Constitutional Amendment Act, 1992, which gave constitutional status to Panchayati Raj Institutions.<br>• <b>Option B (Women's Reservation):</b> This relates to the 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam), which provides 33% reservation for women in the Lok Sabha and State Legislative Assemblies.<br>• <b>Option D (Fundamental Duties):</b> These were incorporated into the Constitution by the 42nd Constitutional Amendment Act, 1976, upon the recommendation of the Swaran Singh Committee.",
+      "hi": "• <b>विकल्प A (पंचायती राज):</b> यह 73वें संविधान संशोधन अधिनियम, 1992 द्वारा शासित है, जिसने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया।<br>• <b>विकल्प B (महिलाओं के लिए आरक्षण):</b> यह 106वें संविधान संशोधन अधिनियम, 2023 (नारी शक्ति वंदन अधिनियम) से संबंधित है, जो लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए 33% आरक्षण प्रदान करता है।<br>• <b>विकल्प D (मौलिक कर्तव्य):</b> इन्हें स्वर्ण सिंह समिति की सिफारिश पर 42वें संविधान संशोधन अधिनियम, 1976 द्वारा संविधान में जोड़ा गया था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 15(5) Scope:</b> It specifically targets 'admission' to educational institutions. It does not apply to minority educational institutions as defined under Article 30(1).<br>• <b>Legal Context:</b> The amendment was a direct legislative response to the T.M.A. Pai Foundation and P.A. Inamdar cases, ensuring that private institutions could not claim absolute autonomy to exclude backward classes from admissions.<br>• <b>Constitutional Balance:</b> It balances the right to equality (Article 14) with the state's duty to provide affirmative action for marginalized sections.<br><b>Confusion Killer:</b><br>• <b>93rd Amendment (2005)</b> vs <b>92nd Amendment (2003)</b>: The 92nd Amendment added Bodo, Dogri, Maithili, and Santhali to the 8th Schedule, while the 93rd deals with OBC/SC/ST reservation in education.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Minority Institution Exemption</b> [BPSC / UPSC]<br><b>Myth:</b> Students often believe the 93rd Amendment applies to ALL educational institutions without exception.<br><b>Reality:</b> The amendment explicitly excludes <b>minority educational institutions</b> (Article 30(1)) from the purview of reservation mandates.<br><b>Trap 2: 93rd vs 103rd Amendment</b> [BPSC / SSC]<br><b>Myth:</b> Confusing the 93rd (OBC/SC/ST in education) with the 103rd (EWS reservation).<br><b>Reality:</b> The 103rd Amendment (2019) introduced 10% reservation for Economically Weaker Sections (EWS) in both jobs and education, whereas the 93rd is specific to OBC/SC/ST admissions.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 15(5) का दायरा:</b> यह विशेष रूप से शैक्षणिक संस्थानों में 'प्रवेश' से संबंधित है। यह अनुच्छेद 30(1) के तहत परिभाषित अल्पसंख्यक शैक्षणिक संस्थानों पर लागू नहीं होता है।<br>• <b>कानूनी संदर्भ:</b> यह संशोधन टी.एम.ए. पाई फाउंडेशन और पी.ए. इनामदार मामलों के जवाब में लाया गया था, ताकि निजी संस्थान पिछड़े वर्गों को प्रवेश से वंचित न कर सकें।<br>• <b>संवैधानिक संतुलन:</b> यह समानता के अधिकार (अनुच्छेद 14) और हाशिए पर मौजूद वर्गों के लिए सकारात्मक कार्रवाई करने के राज्य के कर्तव्य के बीच संतुलन बनाता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>93वाँ संशोधन (2005)</b> बनाम <b>92वाँ संशोधन (2003)</b>: 92वें संशोधन ने आठवीं अनुसूची में बोडो, डोगरी, मैथिली और संथाली भाषाओं को जोड़ा, जबकि 93वाँ संशोधन शिक्षा में आरक्षण से संबंधित है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अल्पसंख्यक संस्थान छूट</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर मानते हैं कि 93वाँ संशोधन बिना किसी अपवाद के सभी शैक्षणिक संस्थानों पर लागू होता है।<br><b>सत्य:</b> यह संशोधन स्पष्ट रूप से <b>अल्पसंख्यक शैक्षणिक संस्थानों</b> (अनुच्छेद 30(1)) को आरक्षण के दायरे से बाहर रखता है।<br><b>ट्रैप 2: 93वाँ बनाम 103वाँ संशोधन</b> [BPSC / SSC]<br><b>भ्रम:</b> 93वें (शिक्षा में OBC/SC/ST) और 103वें (EWS आरक्षण) संशोधन को लेकर भ्रमित होना।<br><b>सत्य:</b> 103वाँ संशोधन (2019) नौकरियों और शिक्षा दोनों में आर्थिक रूप से कमजोर वर्गों (EWS) के लिए 10% आरक्षण लाता है, जबकि 93वाँ केवल OBC/SC/ST के प्रवेश से संबंधित है।"
+    },
+    "didYouKnow": {
+      "en": "The 93rd Amendment was challenged in the Supreme Court in the <i>Ashoka Kumar Thakur v. Union of India</i> (2008) case. The Court upheld the validity of the amendment but clarified that the 'creamy layer' principle must be applied to exclude the affluent sections of the OBCs from the benefits of this reservation.",
+      "hi": "93वें संशोधन को सुप्रीम कोर्ट में <i>अशोक कुमार ठाकुर बनाम भारत संघ</i> (2008) मामले में चुनौती दी गई थी। कोर्ट ने संशोधन की वैधता को बरकरार रखा, लेकिन यह स्पष्ट किया कि OBC के संपन्न वर्गों को इस आरक्षण के लाभ से बाहर रखने के लिए 'क्रीमी लेयर' सिद्धांत को लागू किया जाना चाहिए।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_38",
+    "subject": "Polity",
+    "topic": "Constitutional Bodies & Articles",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Consider the following provisions given in the Indian Constitution:\n1. Article 280 — Election Commission of India\n2. Article 315 — Union Public Service Commission\n3. Article 324 — Finance Commission\nWhich of the above statements is/are NOT correct?",
+      "hi": "भारतीय संविधान में दिए गए निम्नलिखित प्रावधानों पर विचार कीजिए:\n1. अनुच्छेद 280 — भारत का निर्वाचन आयोग\n2. अनुच्छेद 315 — संघ लोक सेवा आयोग\n3. अनुच्छेद 324 — वित्त आयोग\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Only one",
+        "Only one and three",
+        "All three",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल एक",
+        "केवल एक और तीन",
+        "तीनों",
+        "उपरोक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The question asks for incorrect statements. Statements 1 and 3 are factually incorrect because the constitutional articles are swapped. Article 280 pertains to the Finance Commission, while Article 324 pertains to the Election Commission of India.<br>• <b>Mechanism / Key Facts:</b> Article 280 mandates the President to constitute a Finance Commission every five years (or earlier) to recommend the distribution of net tax proceeds between the Centre and States. Article 324 vests the power of superintendence, direction, and control of elections to Parliament, State Legislatures, and the offices of President and Vice-President in the Election Commission.<br>• <b>Exam Application:</b> In BPSC and other state PCS exams, matching constitutional bodies with their respective articles is a high-yield area. Since both 1 and 3 are incorrectly mapped, 'Only one and three' is the correct answer.",
+      "hi": "• <b>अवधारणा:</b> प्रश्न में गलत कथनों की पहचान करनी है। कथन 1 और 3 तथ्यात्मक रूप से गलत हैं क्योंकि इनके संवैधानिक अनुच्छेदों को आपस में बदल दिया गया है। अनुच्छेद 280 वित्त आयोग से संबंधित है, जबकि अनुच्छेद 324 भारत के निर्वाचन आयोग से संबंधित है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> अनुच्छेद 280 राष्ट्रपति को हर पांच साल (या उससे पहले) में केंद्र और राज्यों के बीच करों के वितरण की सिफारिश करने के लिए वित्त आयोग गठित करने का अधिकार देता है। अनुच्छेद 324 संसद, राज्य विधानमंडलों, राष्ट्रपति और उपराष्ट्रपति के चुनावों के अधीक्षण, निर्देशन और नियंत्रण की शक्ति निर्वाचन आयोग में निहित करता है।<br>• <b>परीक्षा अनुप्रयोग:</b> BPSC और अन्य राज्य PCS परीक्षाओं में संवैधानिक निकायों को उनके अनुच्छेदों के साथ सुमेलित करना एक महत्वपूर्ण विषय है। चूंकि कथन 1 और 3 दोनों गलत तरीके से मेल खाते हैं, इसलिए 'केवल एक और तीन' सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Only one):</b> This is wrong because it ignores statement 3, which is also factually incorrect (Article 324 is not Finance Commission).<br>• <b>Option C (All three):</b> This is wrong because statement 2 (Article 315 — UPSC) is a correct constitutional provision, so it cannot be included in the 'not correct' list.<br>• <b>Option D (None of the above):</b> This is wrong because statements 1 and 3 are clearly incorrect, making the 'not correct' option valid.",
+      "hi": "• <b>विकल्प A (केवल एक):</b> यह गलत है क्योंकि यह कथन 3 की उपेक्षा करता है, जो तथ्यात्मक रूप से गलत है (अनुच्छेद 324 वित्त आयोग नहीं है)।<br>• <b>विकल्प C (तीनों):</b> यह गलत है क्योंकि कथन 2 (अनुच्छेद 315 — UPSC) एक सही संवैधानिक प्रावधान है, इसलिए इसे 'सही नहीं' की सूची में शामिल नहीं किया जा सकता है।<br>• <b>विकल्प D (उपरोक्त में से कोई नहीं):</b> यह गलत है क्योंकि कथन 1 और 3 स्पष्ट रूप से गलत हैं, जिससे 'सही नहीं' वाला विकल्प मान्य हो जाता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Finance Commission (Art 280):</b> A quasi-judicial body constituted by the President every 5 years. It recommends tax devolution and grants-in-aid to states.<br>• <b>Election Commission (Art 324):</b> A permanent, independent constitutional body responsible for free and fair elections. It is a multi-member body (1 CEC + 2 ECs).<br>• <b>UPSC (Art 315):</b> The central recruiting agency in India, responsible for conducting examinations for appointments to the services of the Union and All-India Services.<br><b>Confusion Killer:</b><br>• <b>Art 280 (Finance Commission) vs Art 263 (Inter-State Council) vs Art 324 (Election Commission):</b> Students often confuse these. Remember: 280 = Money/Finance, 324 = Voting/Elections, 263 = Coordination/Disputes between states.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Composition of Finance Commission</b> [BPSC / CDS]<br><b>Myth:</b> Students think the Finance Commission is a permanent body like the UPSC.<br><b>Reality:</b> It is a <b>quasi-judicial body</b> constituted every 5 years by the President, not a permanent constitutional body.<br><b>Trap 2: Election Commission Jurisdiction</b> [SSC / RRB]<br><b>Myth:</b> Students believe the Election Commission conducts Panchayat and Municipal elections.<br><b>Reality:</b> The ECI conducts elections for Parliament, State Legislatures, President, and VP. <b>Panchayat/Municipal elections</b> are conducted by the <b>State Election Commission</b> (Art 243K/243ZA).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वित्त आयोग (अनुच्छेद 280):</b> राष्ट्रपति द्वारा हर 5 साल में गठित एक अर्ध-न्यायिक निकाय। यह केंद्र और राज्यों के बीच करों के हस्तांतरण और सहायता अनुदान की सिफारिश करता है।<br>• <b>निर्वाचन आयोग (अनुच्छेद 324):</b> स्वतंत्र और निष्पक्ष चुनावों के लिए जिम्मेदार एक स्थायी संवैधानिक निकाय। यह बहु-सदस्यीय निकाय है (1 मुख्य चुनाव आयुक्त + 2 चुनाव आयुक्त)।<br>• <b>UPSC (अनुच्छेद 315):</b> भारत की केंद्रीय भर्ती एजेंसी, जो संघ की सेवाओं और अखिल भारतीय सेवाओं के लिए परीक्षाओं के आयोजन के लिए जिम्मेदार है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 280 (वित्त आयोग) बनाम अनुच्छेद 263 (अंतर-राज्य परिषद) बनाम अनुच्छेद 324 (निर्वाचन आयोग):</b> छात्र अक्सर इनमें भ्रमित होते हैं। याद रखें: 280 = पैसा/वित्त, 324 = मतदान/चुनाव, 263 = राज्यों के बीच समन्वय/विवाद।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वित्त आयोग की संरचना</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सोचते हैं कि वित्त आयोग UPSC की तरह एक स्थायी निकाय है।<br><b>सत्य:</b> यह राष्ट्रपति द्वारा हर 5 साल में गठित एक <b>अर्ध-न्यायिक निकाय</b> है, न कि स्थायी संवैधानिक निकाय।<br><b>ट्रैप 2: निर्वाचन आयोग का अधिकार क्षेत्र</b> [SSC / RRB]<br><b>भ्रम:</b> छात्र मानते हैं कि निर्वाचन आयोग पंचायत और नगर पालिका चुनाव भी कराता है।<br><b>सत्य:</b> ECI संसद, राज्य विधानमंडलों, राष्ट्रपति और उपराष्ट्रपति के चुनाव कराता है। <b>पंचायत/नगर पालिका चुनाव</b> <b>राज्य निर्वाचन आयोग</b> (अनुच्छेद 243K/243ZA) द्वारा कराए जाते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The first Finance Commission was constituted in 1951 under the chairmanship of K.C. Neogy. Interestingly, the Election Commission of India was established on 25th January 1950, a day before India became a Republic, which is why 25th January is celebrated as National Voters' Day.",
+      "hi": "पहला वित्त आयोग 1951 में के.सी. नियोगी की अध्यक्षता में गठित किया गया था। दिलचस्प बात यह है कि भारत का निर्वाचन आयोग 25 जनवरी 1950 को स्थापित किया गया था, भारत के गणतंत्र बनने से एक दिन पहले, इसीलिए 25 जनवरी को राष्ट्रीय मतदाता दिवस के रूप में मनाया जाता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_39",
+    "subject": "Polity",
+    "topic": "Political Thinkers & Books",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Who is the author of 'Rethinking Democracy'?",
+      "hi": "'रीथिंकिंग डेमोक्रेसी' (Rethinking Democracy) पुस्तक के लेखक कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Sunil Khilnani",
+        "Granville Austin",
+        "A.P.J. Abdul Kalam",
+        "Rajni Kothari"
+      ],
+      "hi": [
+        "सुनील खिलनानी",
+        "ग्रैनविल ऑस्टिन",
+        "ए.पी.जे. अब्दुल कलाम",
+        "रजनी कोठारी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> 'Rethinking Democracy' (2005) is a seminal work by the eminent Indian political scientist Rajni Kothari, who critically analyzed the state of Indian democracy.<br>• <b>Mechanism / Key Facts:</b> Kothari argues that the formal structures of democracy in India have become increasingly centralized and detached from the grassroots, leading to the marginalization of the poor and the erosion of institutional accountability.<br>• <b>Exam Application:</b> Rajni Kothari is a foundational figure in Indian political studies, particularly known for his 'Congress System' theory. His works are frequently cited in BPSC and UPSC Mains papers regarding the evolution of the Indian party system and democratic decentralization.",
+      "hi": "• <b>अवधारणा:</b> 'रीथिंकिंग डेमोक्रेसी' (2005) प्रख्यात भारतीय राजनीति वैज्ञानिक रजनी कोठारी द्वारा लिखित एक महत्वपूर्ण पुस्तक है, जिसमें उन्होंने भारतीय लोकतंत्र की स्थिति का आलोचनात्मक विश्लेषण किया है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कोठारी का तर्क है कि भारत में लोकतंत्र के औपचारिक ढांचे तेजी से केंद्रीकृत हो गए हैं और जमीनी स्तर से कट गए हैं, जिससे गरीबों का हाशिए पर जाना और संस्थागत जवाबदेही का क्षरण हुआ है।<br>• <b>परीक्षा अनुप्रयोग:</b> रजनी कोठारी भारतीय राजनीति विज्ञान के एक आधारभूत स्तंभ हैं, जो विशेष रूप से 'कांग्रेस सिस्टम' सिद्धांत के लिए जाने जाते हैं। उनके कार्य अक्सर BPSC और UPSC मेन्स में भारतीय दलीय प्रणाली और लोकतांत्रिक विकेंद्रीकरण के विकास से संबंधित प्रश्नों में उद्धृत किए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Sunil Khilnani):</b> A noted historian and author of 'The Idea of India', which explores the intellectual history of modern India, but he did not write 'Rethinking Democracy'.<br>• <b>Option B (Granville Austin):</b> A renowned constitutional historian known for 'The Indian Constitution: Cornerstone of a Nation', which remains the definitive text on the framing of the Indian Constitution.<br>• <b>Option C (A.P.J. Abdul Kalam):</b> The 11th President of India, famous for books like 'Wings of Fire' and 'India 2020', which focus on science, technology, and national vision rather than political theory.",
+      "hi": "• <b>विकल्प A (सुनील खिलनानी):</b> एक प्रसिद्ध इतिहासकार और 'द आइडिया ऑफ इंडिया' के लेखक, जो आधुनिक भारत के बौद्धिक इतिहास की पड़ताल करती है, लेकिन उन्होंने 'रीथिंकिंग डेमोक्रेसी' नहीं लिखी है।<br>• <b>विकल्प B (ग्रैनविल ऑस्टिन):</b> एक प्रसिद्ध संवैधानिक इतिहासकार जो 'द इंडियन कॉन्स्टिट्यूशन: कॉर्नरस्टोन ऑफ ए नेशन' के लिए जाने जाते हैं, जो भारतीय संविधान के निर्माण पर सबसे प्रामाणिक पाठ है।<br>• <b>विकल्प C (ए.पी.जे. अब्दुल कलाम):</b> भारत के 11वें राष्ट्रपति, जो 'विंग्स ऑफ फायर' और 'इंडिया 2020' जैसी पुस्तकों के लिए प्रसिद्ध हैं, जो राजनीतिक सिद्धांत के बजाय विज्ञान, प्रौद्योगिकी और राष्ट्रीय दृष्टिकोण पर केंद्रित हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Rajni Kothari's Legacy:</b> Founder of CSDS (Centre for the Study of Developing Societies) in 1963 and the 'Lokayan' movement, which focused on grassroots activism and non-party political processes.<br>• <b>The Congress System:</b> Kothari coined this term to describe the dominance of the Congress party in the early decades of Indian independence, where it acted as an 'umbrella' organization encompassing diverse ideological factions.<br>• <b>Key Works:</b> Besides 'Rethinking Democracy', his other essential books include 'Politics in India' (1970) and 'Democratic Polity and Social Change in India'.<br><b>Confusion Killer:</b><br>• <b>Rajni Kothari vs Granville Austin:</b> Kothari focuses on the <i>sociological and political dynamics</i> of democracy (how it functions on the ground), whereas Austin focuses on the <i>legal and historical evolution</i> of the Constitution (how it was drafted and interpreted).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: The 'Idea of India' Confusion</b> [BPSC / UPSC]<br><b>Myth:</b> Students often confuse the authors of books on Indian democracy like Sunil Khilnani ('The Idea of India') and Rajni Kothari ('Rethinking Democracy').<br><b>Reality:</b> Always associate Khilnani with the intellectual history of the Indian state and Kothari with the critical analysis of democratic institutions and party systems.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>रजनी कोठारी की विरासत:</b> 1963 में CSDS (सेंटर फॉर द स्टडी ऑफ डेवलपिंग सोसाइटीज) और 'लोकयन' आंदोलन के संस्थापक, जो जमीनी सक्रियता और गैर-दलीय राजनीतिक प्रक्रियाओं पर केंद्रित था।<br>• <b>कांग्रेस सिस्टम:</b> कोठारी ने इस शब्द का प्रयोग भारतीय स्वतंत्रता के शुरुआती दशकों में कांग्रेस पार्टी के प्रभुत्व का वर्णन करने के लिए किया था, जहाँ यह विभिन्न वैचारिक गुटों को शामिल करने वाली एक 'छाता' संस्था के रूप में कार्य करती थी।<br>• <b>प्रमुख पुस्तकें:</b> 'रीथिंकिंग डेमोक्रेसी' के अलावा, उनकी अन्य आवश्यक पुस्तकों में 'पॉलिटिक्स इन इंडिया' (1970) और 'डेमोक्रेटिक पॉलिटी एंड सोशल चेंज इन इंडिया' शामिल हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>रजनी कोठारी बनाम ग्रैनविल ऑस्टिन:</b> कोठारी लोकतंत्र की <i>समाजशास्त्रीय और राजनीतिक गतिशीलता</i> (यह जमीन पर कैसे काम करता है) पर ध्यान केंद्रित करते हैं, जबकि ऑस्टिन संविधान के <i>कानूनी और ऐतिहासिक विकास</i> (इसे कैसे तैयार और व्याख्यायित किया गया) पर ध्यान केंद्रित करते हैं।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'आइडिया ऑफ इंडिया' का भ्रम</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर भारतीय लोकतंत्र पर पुस्तकों के लेखकों जैसे सुनील खिलनानी ('द आइडिया ऑफ इंडिया') और रजनी कोठारी ('रीथिंकिंग डेमोक्रेसी') के बीच भ्रमित हो जाते हैं।<br><b>सत्य:</b> हमेशा खिलनानी को भारतीय राज्य के बौद्धिक इतिहास और कोठारी को लोकतांत्रिक संस्थाओं और दलीय प्रणालियों के आलोचनात्मक विश्लेषण के साथ जोड़ें।"
+    },
+    "didYouKnow": {
+      "en": "Rajni Kothari was a pioneer in moving Indian political science away from purely Western-centric models. He emphasized that Indian democracy must be understood through its unique social diversity and the 'caste-politics' interface, rather than just formal electoral procedures.",
+      "hi": "रजनी कोठारी ने भारतीय राजनीति विज्ञान को पूरी तरह से पश्चिमी-केंद्रित मॉडलों से दूर ले जाने में अग्रणी भूमिका निभाई। उन्होंने जोर दिया कि भारतीय लोकतंत्र को केवल औपचारिक चुनावी प्रक्रियाओं के बजाय इसकी अनूठी सामाजिक विविधता और 'जाति-राजनीति' के अंतर्संबंधों के माध्यम से समझा जाना चाहिए।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_40",
+    "subject": "Polity",
+    "topic": "Constitutional Review Commissions",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "During which Prime Minister's tenure was the National Commission to Review the Working of the Constitution formed?",
+      "hi": "किस प्रधानमंत्री के कार्यकाल के दौरान 'संविधान की कार्यप्रणाली की समीक्षा के लिए राष्ट्रीय आयोग' (NCRWC) का गठन किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Morarji Desai",
+        "V.P. Singh",
+        "Atal Bihari Vajpayee",
+        "Manmohan Singh"
+      ],
+      "hi": [
+        "मोरारजी देसाई",
+        "वी.पी. सिंह",
+        "अटल बिहारी वाजपेयी",
+        "मनमोहन सिंह"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> The National Commission to Review the Working of the Constitution (NCRWC) was established to evaluate the efficacy of the Constitution after 50 years of its adoption.<br>• <b>Mechanism / Key Facts:</b> Formed on 22 February 2000 via an executive resolution, this 11-member commission was chaired by Justice M.N. Venkatachaliah (former Chief Justice of India). It was tasked with suggesting constitutional reforms while ensuring the basic structure of the Constitution remained intact.<br>• <b>Exam Application:</b> The commission submitted its report in 2002. In BPSC and other state exams, it is frequently asked as the 'Venkatachaliah Commission' to distinguish it from other constitutional bodies.",
+      "hi": "• <b>अवधारणा:</b> 'संविधान की कार्यप्रणाली की समीक्षा के लिए राष्ट्रीय आयोग' (NCRWC) का गठन संविधान को अपनाने के 50 वर्षों के बाद उसकी प्रभावशीलता का मूल्यांकन करने के लिए किया गया था।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 22 फरवरी 2000 को एक कार्यकारी संकल्प द्वारा गठित, इस 11-सदस्यीय आयोग की अध्यक्षता भारत के पूर्व मुख्य न्यायाधीश न्यायमूर्ति एम.एन. वेंकटचलैया ने की थी। इसे संविधान के मूल ढांचे को अक्षुण्ण रखते हुए संवैधानिक सुधारों का सुझाव देने का कार्य सौंपा गया था।<br>• <b>परीक्षा अनुप्रयोग:</b> आयोग ने 2002 में अपनी रिपोर्ट सौंपी। BPSC और अन्य राज्य परीक्षाओं में इसे अक्सर 'वेंकटचलैया आयोग' के रूप में पूछा जाता है ताकि अन्य संवैधानिक निकायों से अंतर स्पष्ट रहे।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Morarji Desai):</b> He served as PM from 1977-1979. During his tenure, the 44th Constitutional Amendment Act (1978) was passed to undo the excesses of the Emergency, but no review commission of this nature was formed.<br>• <b>Option B (V.P. Singh):</b> He served as PM from 1989-1990. His tenure is primarily associated with the implementation of the Mandal Commission report, not a constitutional review commission.<br>• <b>Option D (Manmohan Singh):</b> He served as PM from 2004-2014. By this time, the NCRWC had already submitted its report (2002) under the previous government.",
+      "hi": "• <b>विकल्प A (मोरारजी देसाई):</b> इन्होंने 1977-1979 तक प्रधानमंत्री के रूप में कार्य किया। इनके कार्यकाल में आपातकाल की ज्यादतियों को ठीक करने के लिए 44वां संविधान संशोधन अधिनियम (1978) पारित किया गया था, लेकिन इस प्रकार का कोई समीक्षा आयोग नहीं बनाया गया था।<br>• <b>विकल्प B (वी.पी. सिंह):</b> इन्होंने 1989-1990 तक प्रधानमंत्री के रूप में कार्य किया। इनका कार्यकाल मुख्य रूप से मंडल आयोग की रिपोर्ट को लागू करने के लिए जाना जाता है, न कि संवैधानिक समीक्षा आयोग के लिए।<br>• <b>विकल्प D (मनमोहन सिंह):</b> इन्होंने 2004-2014 तक प्रधानमंत्री के रूप में कार्य किया। तब तक NCRWC अपनी रिपोर्ट (2002) पिछली सरकार के तहत सौंप चुका था।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Mandate:</b> The NCRWC was not empowered to rewrite the Constitution but to suggest specific amendments to improve governance and judicial processes.<br>• <b>Key Recommendation:</b> It recommended the inclusion of the 'Right to Education' as a fundamental right, which later materialized through the 86th Amendment Act, 2002.<br>• <b>Composition:</b> It was an 11-member body including legal experts and former bureaucrats, ensuring a multi-disciplinary approach to constitutional law.<br><b>Confusion Killer:</b><br>• <b>NCRWC (2000)</b> vs <b>Sarkaria Commission (1983)</b>: The former focused on the entire Constitution's working, while the latter was specifically mandated to examine Centre-State relations.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Statutory vs Executive Body</b> [BPSC / UPSC]<br><b>Myth:</b> Students often assume the NCRWC was a statutory body created by an Act of Parliament.<br><b>Reality:</b> It was created by an <b>executive resolution</b> of the NDA government, not by a specific Parliamentary Act.<br><b>Trap 2: Review vs Rewrite</b> [CDS / NDA]<br><b>Myth:</b> The commission was formed to 'rewrite' the Constitution.<br><b>Reality:</b> The mandate was strictly to 'review' the working, with a clear instruction to respect the 'Basic Structure' doctrine established in the Kesavananda Bharati case.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जनादेश:</b> NCRWC को संविधान को फिर से लिखने का अधिकार नहीं था, बल्कि शासन और न्यायिक प्रक्रियाओं को बेहतर बनाने के लिए विशिष्ट संशोधनों का सुझाव देना था।<br>• <b>मुख्य सिफारिश:</b> इसने 'शिक्षा के अधिकार' को मौलिक अधिकार के रूप में शामिल करने की सिफारिश की, जो बाद में 86वें संशोधन अधिनियम, 2002 के माध्यम से लागू हुआ।<br>• <b>संरचना:</b> यह 11-सदस्यीय निकाय था जिसमें कानूनी विशेषज्ञ और पूर्व नौकरशाह शामिल थे, जिसने संवैधानिक कानून के लिए बहु-विषयक दृष्टिकोण सुनिश्चित किया।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>NCRWC (2000)</b> बनाम <b>सरकारिया आयोग (1983)</b>: पहला पूरे संविधान की कार्यप्रणाली पर केंद्रित था, जबकि दूसरा विशेष रूप से केंद्र-राज्य संबंधों की जांच करने के लिए अनिवार्य था।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: वैधानिक बनाम कार्यकारी निकाय</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र अक्सर मानते हैं कि NCRWC संसद के एक अधिनियम द्वारा बनाया गया वैधानिक निकाय था।<br><b>सत्य:</b> इसका गठन NDA सरकार के एक <b>कार्यकारी संकल्प</b> द्वारा किया गया था, न कि किसी संसदीय अधिनियम द्वारा।<br><b>ट्रैप 2: समीक्षा बनाम पुनर्लेखन</b> [CDS / NDA]<br><b>भ्रम:</b> आयोग का गठन संविधान को 'फिर से लिखने' के लिए किया गया था।<br><b>सत्य:</b> जनादेश केवल कार्यप्रणाली की 'समीक्षा' करने का था, जिसमें केशवानंद भारती मामले में स्थापित 'मूल संरचना' सिद्धांत का सम्मान करने का स्पष्ट निर्देश था।"
+    },
+    "didYouKnow": {
+      "en": "The NCRWC is famously known as the 'Venkatachaliah Commission' after its chairman, Justice M.N. Venkatachaliah. Interestingly, the commission's report was so extensive that it suggested over 85 specific amendments to the Constitution, many of which have influenced subsequent legislative debates on electoral and judicial reforms.",
+      "hi": "NCRWC को इसके अध्यक्ष न्यायमूर्ति एम.एन. वेंकटचलैया के नाम पर 'वेंकटचलैया आयोग' के रूप में जाना जाता है। दिलचस्प बात यह है कि आयोग की रिपोर्ट इतनी व्यापक थी कि इसने संविधान में 85 से अधिक विशिष्ट संशोधनों का सुझाव दिया, जिनमें से कई ने बाद में चुनावी और न्यायिक सुधारों पर विधायी बहसों को प्रभावित किया है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_41",
+    "subject": "Polity",
+    "topic": "Supreme Court & Article 21 (Procedure Established by Law)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Hard",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Assertion (A): The Supreme Court of India cannot declare a bad law valid.\nReason (R): The Supreme Court of India follows the procedure established by law.",
+      "hi": "अभिकथन (A): भारत का सर्वोच्च न्यायालय किसी बुरे कानून को वैध घोषित नहीं कर सकता।\nकारण (R): भारत का सर्वोच्च न्यायालय 'विधि द्वारा स्थापित प्रक्रिया' (Procedure established by law) का पालन करता है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are correct; but (R) is not the correct explanation of (A)",
+        "(A) is correct but (R) is wrong",
+        "(A) is wrong but (R) is correct"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) सही है लेकिन (R) गलत है",
+        "(A) गलत है लेकिन (R) सही है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Assertion (A) is wrong because the Supreme Court, under the doctrine of 'Due Process of Law' (evolved post-Maneka Gandhi case), can indeed strike down laws that are arbitrary, unjust, or unfair, even if they follow the correct legislative procedure. The Court does not just check if a law is 'bad' or 'good' in a moral sense, but whether it violates the fundamental rights or the basic structure of the Constitution.<br>• <b>Mechanism / Key Facts:</b> Reason (R) is correct because Article 21 explicitly mentions 'Procedure established by law' (borrowed from the Japanese Constitution). However, the judiciary has expanded this to include 'Due Process of Law' (American concept), meaning the procedure must also be fair, just, and reasonable.<br>• <b>Exam Application:</b> In the <i>A.K. Gopalan v. State of Madras (1950)</i> case, the SC initially took a narrow view of 'Procedure established by law'. However, in <i>Maneka Gandhi v. Union of India (1978)</i>, the Court overruled this, holding that any procedure must be 'fair, just, and reasonable', effectively merging 'Due Process' into Article 21.",
+      "hi": "• <b>अवधारणा:</b> अभिकथन (A) गलत है क्योंकि 'विधि की उचित प्रक्रिया' (Due Process of Law) के सिद्धांत के तहत, सर्वोच्च न्यायालय उन कानूनों को रद्द कर सकता है जो मनमाने, अन्यायपूर्ण या अनुचित हैं, भले ही वे विधायी प्रक्रिया का पालन करके बनाए गए हों। न्यायालय केवल यह नहीं देखता कि कानून 'बुरा' है या 'अच्छा', बल्कि यह देखता है कि क्या वह मौलिक अधिकारों या संविधान के मूल ढांचे का उल्लंघन करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> कारण (R) सही है क्योंकि अनुच्छेद 21 में स्पष्ट रूप से 'विधि द्वारा स्थापित प्रक्रिया' (जापानी संविधान से प्रेरित) का उल्लेख है। हालाँकि, न्यायपालिका ने इसे 'विधि की उचित प्रक्रिया' (अमेरिकी अवधारणा) तक विस्तारित किया है, जिसका अर्थ है कि प्रक्रिया निष्पक्ष, न्यायसंगत और तर्कसंगत होनी चाहिए।<br>• <b>परीक्षा अनुप्रयोग:</b> <i>ए.के. गोपालन बनाम मद्रास राज्य (1950)</i> मामले में, SC ने 'विधि द्वारा स्थापित प्रक्रिया' का संकीर्ण अर्थ लिया था। लेकिन <i>मेनका गांधी बनाम भारत संघ (1978)</i> में, न्यायालय ने इसे पलटते हुए कहा कि प्रक्रिया 'निष्पक्ष, न्यायसंगत और तर्कसंगत' होनी चाहिए, जिससे अनुच्छेद 21 में 'उचित प्रक्रिया' का समावेश हो गया।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Both correct, R explains A):</b> Incorrect because (A) is factually wrong; the Court can and does strike down laws that are unconstitutional or arbitrary.<br>• <b>Option B (Both correct, R not explanation):</b> Incorrect because (A) is false. The assertion claims the Court cannot declare a bad law invalid, which contradicts the power of Judicial Review.<br>• <b>Option C (A correct, R wrong):</b> Incorrect because (A) is false and (R) is a correct statement regarding the literal text of Article 21.",
+      "hi": "• <b>विकल्प A (दोनों सही, R व्याख्या है):</b> गलत है क्योंकि (A) तथ्यात्मक रूप से गलत है; न्यायालय असंवैधानिक या मनमाने कानूनों को रद्द कर सकता है और करता है।<br>• <b>विकल्प B (दोनों सही, R व्याख्या नहीं):</b> गलत है क्योंकि (A) असत्य है। अभिकथन दावा करता है कि न्यायालय बुरे कानून को अवैध घोषित नहीं कर सकता, जो न्यायिक समीक्षा की शक्ति के विपरीत है।<br>• <b>विकल्प C (A सही, R गलत):</b> गलत है क्योंकि (A) असत्य है और (R) अनुच्छेद 21 के शाब्दिक पाठ के संबंध में एक सही कथन है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Procedure Established by Law:</b> Literal interpretation (Article 21). If a law is passed by a competent legislature following the correct procedure, the Court cannot question its wisdom.<br>• <b>Due Process of Law:</b> Judicial interpretation (Post-1978). The Court examines if the law itself is fair, just, and reasonable, not just the procedure of its enactment.<br>• <b>Judicial Review:</b> The power of the SC (Article 13, 32, 131-136) to declare any law unconstitutional if it violates Fundamental Rights.<br><b>Confusion Killer:</b><br>• <b>Procedure Established by Law (Japan)</b> vs <b>Due Process of Law (USA):</b> The former is narrow (focuses on the 'how' of enactment), while the latter is broad (focuses on the 'substance' and 'fairness' of the law). India now follows a synthesis of both under Article 21.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Literalism in Article 21</b> [BPSC / CDS]<br><b>Myth:</b> Students believe Article 21 only contains 'Procedure established by law'.<br><b>Reality:</b> While the text says 'Procedure established by law', the <i>Maneka Gandhi</i> judgment expanded it to include 'Due Process'. Always check if the question asks for the 'literal text' or the 'current judicial interpretation'.<br><b>Trap 2: Judicial Review vs Judicial Activism</b> [BPSC / UPSC]<br><b>Myth:</b> Confusing Judicial Review (power to check constitutionality) with Judicial Activism (proactive role in policy).<br><b>Reality:</b> Judicial Review is a constitutional mandate; Judicial Activism is a practice where the court steps into the domain of the executive/legislature to protect rights.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>विधि द्वारा स्थापित प्रक्रिया:</b> शाब्दिक व्याख्या (अनुच्छेद 21)। यदि कोई कानून सक्षम विधायिका द्वारा सही प्रक्रिया का पालन करके पारित किया गया है, तो न्यायालय उसके औचित्य पर सवाल नहीं उठा सकता।<br>• <b>विधि की उचित प्रक्रिया:</b> न्यायिक व्याख्या (1978 के बाद)। न्यायालय यह देखता है कि क्या कानून स्वयं निष्पक्ष, न्यायसंगत और तर्कसंगत है, न कि केवल उसके अधिनियमन की प्रक्रिया।<br>• <b>न्यायिक समीक्षा:</b> सर्वोच्च न्यायालय की शक्ति (अनुच्छेद 13, 32, 131-136) किसी भी कानून को असंवैधानिक घोषित करने की, यदि वह मौलिक अधिकारों का उल्लंघन करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>विधि द्वारा स्थापित प्रक्रिया (जापान)</b> बनाम <b>विधि की उचित प्रक्रिया (यूएसए):</b> पहली संकीर्ण है (अधिनियमन के 'कैसे' पर केंद्रित), जबकि दूसरी व्यापक है (कानून के 'तत्व' और 'निष्पक्षता' पर केंद्रित)। भारत अब अनुच्छेद 21 के तहत दोनों का संश्लेषण अपनाता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: अनुच्छेद 21 में शाब्दिक अर्थ</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि अनुच्छेद 21 में केवल 'विधि द्वारा स्थापित प्रक्रिया' है।<br><b>सत्य:</b> हालाँकि पाठ में 'विधि द्वारा स्थापित प्रक्रिया' लिखा है, लेकिन <i>मेनका गांधी</i> फैसले ने इसे 'उचित प्रक्रिया' तक विस्तारित कर दिया। हमेशा देखें कि प्रश्न 'शाब्दिक पाठ' पूछ रहा है या 'वर्तमान न्यायिक व्याख्या'।<br><b>ट्रैप 2: न्यायिक समीक्षा बनाम न्यायिक सक्रियता</b> [BPSC / UPSC]<br><b>भ्रम:</b> न्यायिक समीक्षा (संवैधानिकता जाँचने की शक्ति) और न्यायिक सक्रियता (नीति में सक्रिय भूमिका) को मिला देना।<br><b>सत्य:</b> न्यायिक समीक्षा एक संवैधानिक जनादेश है; न्यायिक सक्रियता एक अभ्यास है जहाँ न्यायालय अधिकारों की रक्षा के लिए कार्यपालिका/विधायिका के क्षेत्र में कदम रखता है।"
+    },
+    "didYouKnow": {
+      "en": "The landmark 1978 Maneka Gandhi case is often called the 'Magna Carta' of Indian personal liberty. It transformed Article 21 from a mere procedural safeguard into a substantive guarantee, effectively importing the American 'Due Process' doctrine into the Indian legal system.",
+      "hi": "1978 का ऐतिहासिक मेनका गांधी मामला अक्सर भारतीय व्यक्तिगत स्वतंत्रता का 'मैग्ना कार्टा' कहलाता है। इसने अनुच्छेद 21 को केवल एक प्रक्रियात्मक सुरक्षा कवच से बदलकर एक ठोस गारंटी बना दिया, जिससे अमेरिकी 'उचित प्रक्रिया' सिद्धांत प्रभावी रूप से भारतीय कानूनी प्रणाली में शामिल हो गया।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_42",
+    "subject": "Polity",
+    "topic": "Parliamentary Committees",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Match List-I with List-II:\n(a) Estimates Committee | (i) Examination of Appropriation Accounts\n(b) Public Accounts Committee | (ii) Suggestions for Economy in Expenditure\n(c) Subordinate Legislation Committee | (iii) Examination of rules made by executive departments under laws passed by the legislature\n(d) Public Sector Undertakings Committee | (iv) Review of the performance of public sector undertakings",
+      "hi": "सूची-I को सूची-II से सुमेलित कीजिए:\n(a) प्राक्कलन समिति | (i) विनियोग लेखाओं की जाँच\n(b) लोक लेखा समिति | (ii) व्यय में मितव्ययिता के सुझाव\n(c) अधीनस्थ विधान समिति | (iii) विधायिका द्वारा पारित कानूनों के अधीन कार्यपालिका विभागों द्वारा बनाए गए नियमों की जाँच\n(d) सार्वजनिक उपक्रम समिति | (iv) सार्वजनिक क्षेत्र के उपक्रमों के प्रदर्शन की समीक्षा"
+    },
+    "options": {
+      "en": [
+        "a-(i), b-(ii), c-(iv), d-(iii)",
+        "a-(ii), b-(i), c-(iii), d-(iv)",
+        "a-(iii), b-(iv), c-(i), d-(ii)",
+        "a-(iv), b-(iii), c-(ii), d-(i)"
+      ],
+      "hi": [
+        "a-(i), b-(ii), c-(iv), d-(iii)",
+        "a-(ii), b-(i), c-(iii), d-(iv)",
+        "a-(iii), b-(iv), c-(i), d-(ii)",
+        "a-(iv), b-(iii), c-(ii), d-(i)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Parliamentary committees are specialized groups formed to assist the legislature in detailed scrutiny of government functioning, ensuring accountability and efficiency.<br>• <b>Mechanism / Key Facts:</b> The Estimates Committee (a-ii) focuses on economy in expenditure; the Public Accounts Committee (b-i) audits the Appropriation Accounts and Finance Accounts; the Subordinate Legislation Committee (c-iii) checks if executive rule-making stays within the parent Act; and the Committee on Public Undertakings (d-iv) reviews the performance of PSUs.<br>• <b>Exam Application:</b> These committees are the backbone of parliamentary oversight. The Estimates Committee is the largest (30 members, all from Lok Sabha), while the PAC is the oldest (established 1921) and is chaired by an Opposition member to ensure impartial scrutiny of government spending.",
+      "hi": "• <b>अवधारणा:</b> संसदीय समितियाँ विशेष समूह हैं जो सरकार के कामकाज की विस्तृत जाँच, जवाबदेही और दक्षता सुनिश्चित करने के लिए विधायिका की सहायता करती हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> प्राक्कलन समिति (a-ii) व्यय में मितव्ययिता पर ध्यान केंद्रित करती है; लोक लेखा समिति (b-i) विनियोग और वित्त लेखाओं का ऑडिट करती है; अधीनस्थ विधान समिति (c-iii) यह जाँचती है कि कार्यपालिका द्वारा बनाए गए नियम मूल अधिनियम के दायरे में हैं या नहीं; और सार्वजनिक उपक्रम समिति (d-iv) PSUs के प्रदर्शन की समीक्षा करती है।<br>• <b>परीक्षा अनुप्रयोग:</b> ये समितियाँ संसदीय निगरानी की रीढ़ हैं। प्राक्कलन समिति सबसे बड़ी (30 सदस्य, सभी लोकसभा से) है, जबकि लोक लेखा समिति सबसे पुरानी (1921 में स्थापित) है और इसकी अध्यक्षता विपक्ष के सदस्य द्वारा की जाती है ताकि सरकारी खर्च की निष्पक्ष जाँच हो सके।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (a-i, b-ii, c-iv, d-iii):</b> Incorrectly swaps the mandates of the Estimates Committee and PAC, and misaligns the Subordinate Legislation and PSU committees.<br>• <b>Option C (a-iii, b-iv, c-i, d-ii):</b> Completely misattributes the functions of all committees, failing to recognize the specific oversight roles of the PAC and Estimates Committee.<br>• <b>Option D (a-iv, b-iii, c-ii, d-i):</b> Incorrectly assigns the PSU review to the Estimates Committee and misplaces the rule-scrutiny function of the Subordinate Legislation Committee.",
+      "hi": "• <b>विकल्प A (a-i, b-ii, c-iv, d-iii):</b> यह प्राक्कलन समिति और लोक लेखा समिति के कार्यों को गलत तरीके से बदल देता है और अन्य समितियों के कार्यों का भी गलत मिलान करता है।<br>• <b>विकल्प C (a-iii, b-iv, c-i, d-ii):</b> यह सभी समितियों के कार्यों को पूरी तरह से गलत बताता है और PAC व प्राक्कलन समिति की विशिष्ट भूमिकाओं को पहचानने में विफल रहता है।<br>• <b>विकल्प D (a-iv, b-iii, c-ii, d-i):</b> यह PSU समीक्षा को प्राक्कलन समिति को सौंपता है और अधीनस्थ विधान समिति के नियम-जाँच कार्य को गलत जगह रखता है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Estimates Committee:</b> Known as the 'Continuous Economy Committee', it has 30 members from Lok Sabha only. It suggests alternative policies to bring about efficiency in administration.<br>• <b>Public Accounts Committee (PAC):</b> It examines the Audit Report of the CAG. It has 22 members (15 LS + 7 RS). Since 1967, the convention is to appoint an Opposition member as its Chairman.<br>• <b>Subordinate Legislation Committee:</b> It examines whether the powers to make regulations, rules, and bye-laws conferred by the Constitution or delegated by Parliament are being properly exercised.<br><b>Confusion Killer:</b><br>• <b>Estimates Committee vs PAC:</b> Estimates Committee examines 'budget estimates' (future-oriented/economy) while PAC examines 'appropriation accounts' (past-oriented/audit).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Membership Composition</b> [BPSC / UPSC]<br><b>Myth:</b> Students assume all standing committees have members from both houses.<br><b>Reality:</b> The Estimates Committee is unique as it consists <b>only</b> of members from the Lok Sabha. The PAC and Committee on Public Undertakings have members from both houses (15 LS + 7 RS).<br><b>Trap 2: PAC Chairman Appointment</b> [CDS / SSC]<br><b>Myth:</b> The Speaker appoints the PAC Chairman from the ruling party to ensure smooth functioning.<br><b>Reality:</b> By convention, the Chairman of the PAC is appointed by the Speaker from the <b>Opposition</b> to ensure transparency in auditing government expenditure.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>प्राक्कलन समिति:</b> इसे 'सतत मितव्ययिता समिति' कहा जाता है, इसमें केवल लोकसभा के 30 सदस्य होते हैं। यह प्रशासन में दक्षता लाने के लिए वैकल्पिक नीतियों का सुझाव देती है।<br>• <b>लोक लेखा समिति (PAC):</b> यह CAG की ऑडिट रिपोर्ट की जाँच करती है। इसमें 22 सदस्य (15 LS + 7 RS) होते हैं। 1967 से, विपक्ष के सदस्य को अध्यक्ष नियुक्त करने की परंपरा है।<br>• <b>अधीनस्थ विधान समिति:</b> यह जाँचती है कि संविधान या संसद द्वारा प्रदत्त नियमों और उप-नियमों को बनाने की शक्तियों का उचित प्रयोग किया जा रहा है या नहीं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>प्राक्कलन समिति बनाम PAC:</b> प्राक्कलन समिति 'बजट अनुमानों' (भविष्योन्मुखी/मितव्ययिता) की जाँच करती है जबकि PAC 'विनियोग लेखाओं' (भूतकाल-उन्मुखी/ऑडिट) की जाँच करती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सदस्यता संरचना</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि सभी स्थायी समितियों में दोनों सदनों के सदस्य होते हैं।<br><b>सत्य:</b> प्राक्कलन समिति अद्वितीय है क्योंकि इसमें <b>केवल</b> लोकसभा के सदस्य होते हैं। PAC और सार्वजनिक उपक्रम समिति में दोनों सदनों के सदस्य (15 LS + 7 RS) होते हैं।<br><b>ट्रैप 2: PAC अध्यक्ष की नियुक्ति</b> [CDS / SSC]<br><b>भ्रम:</b> अध्यक्ष सुचारू कामकाज के लिए सत्ताधारी दल से PAC अध्यक्ष नियुक्त करता है।<br><b>सत्य:</b> परंपरा के अनुसार, सरकारी खर्च के ऑडिट में पारदर्शिता सुनिश्चित करने के लिए अध्यक्ष द्वारा PAC का अध्यक्ष <b>विपक्ष</b> से नियुक्त किया जाता है।"
+    },
+    "didYouKnow": {
+      "en": "The Public Accounts Committee (PAC) is the oldest parliamentary committee in India, established in 1921 under the Government of India Act 1919. It acts as the 'watchdog' of the public purse, ensuring that the money sanctioned by Parliament is spent for the intended purposes.",
+      "hi": "लोक लेखा समिति (PAC) भारत की सबसे पुरानी संसदीय समिति है, जिसकी स्थापना 1921 में भारत सरकार अधिनियम 1919 के तहत हुई थी। यह सार्वजनिक धन के 'प्रहरी' के रूप में कार्य करती है, यह सुनिश्चित करते हुए कि संसद द्वारा स्वीकृत धन का उपयोग निर्धारित उद्देश्यों के लिए ही किया जाए।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_43",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Moderate",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "Assertion (A): According to Article 312 of the Indian Constitution, the Rajya Sabha can create new All-India Services in the national interest.\nReason (R): The Rajya Sabha can define national interest in a comprehensive manner.",
+      "hi": "अभिकथन (A): भारतीय संविधान के अनुच्छेद 312 के अनुसार, राज्यसभा राष्ट्रीय हित में नई अखिल भारतीय सेवाओं का सृजन कर सकती है।\nकारण (R): राज्यसभा राष्ट्रीय हित को व्यापक रूप से परिभाषित कर सकती है।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true; but (R) is not the correct explanation of (A)",
+        "(A) is true but (R) is false",
+        "(A) is false but (R) is true"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सत्य हैं, लेकिन (R), (A) की सही व्याख्या नहीं है",
+        "(A) सत्य है लेकिन (R) असत्य है",
+        "(A) असत्य है लेकिन (R) सत्य है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "• <b>Concept (Article 312):</b> Article 312 empowers the Rajya Sabha to initiate the creation of new All-India Services (AIS) common to both the Union and the States. This is an exclusive power of the Upper House, requiring a resolution supported by a special majority (not less than two-thirds of members present and voting).<br>• <b>Mechanism:</b> The Rajya Sabha acts as the representative of the States in Parliament. Since AIS officers serve both the Centre and the States, the Constitution grants this power to the Rajya Sabha to ensure federal balance and national integration.<br>• <b>Exam Application:</b> Assertion (A) is correct as per the constitutional provision. However, Reason (R) is false because the term 'national interest' is not defined in the Constitution, nor does the Rajya Sabha have the authority to unilaterally define it in a 'comprehensive manner' to justify its actions; it is a subjective political and legislative judgment.",
+      "hi": "• <b>अवधारणा (अनुच्छेद 312):</b> अनुच्छेद 312 राज्यसभा को केंद्र और राज्यों के लिए सामान्य नई अखिल भारतीय सेवाओं (AIS) के सृजन की पहल करने का अधिकार देता है। यह उच्च सदन की एक अनन्य शक्ति है, जिसके लिए उपस्थित और मतदान करने वाले सदस्यों के कम से कम दो-तिहाई बहुमत से प्रस्ताव पारित करना आवश्यक है।<br>• <b>प्रक्रिया:</b> राज्यसभा संसद में राज्यों की प्रतिनिधि है। चूंकि AIS अधिकारी केंद्र और राज्य दोनों के लिए कार्य करते हैं, इसलिए संविधान राज्यसभा को यह शक्ति देता है ताकि संघीय संतुलन और राष्ट्रीय एकता बनी रहे।<br>• <b>परीक्षा अनुप्रयोग:</b> अभिकथन (A) संवैधानिक प्रावधान के अनुसार सही है। हालाँकि, कारण (R) गलत है क्योंकि 'राष्ट्रीय हित' शब्द को संविधान में परिभाषित नहीं किया गया है, और न ही राज्यसभा के पास इसे 'व्यापक रूप से परिभाषित' करने की कोई विशेष संवैधानिक शक्ति है; यह एक राजनीतिक और विधायी निर्णय है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Both true, R explains A):</b> Incorrect because Reason (R) is factually false; the Rajya Sabha does not have the constitutional authority to define 'national interest' in a comprehensive manner.<br>• <b>Option B (Both true, R does not explain A):</b> Incorrect because Reason (R) is false. The Rajya Sabha's power under Article 312 is a specific legislative procedure, not based on a definition of national interest.<br>• <b>Option D (A is false, R is true):</b> Incorrect because Assertion (A) is a verbatim statement of the constitutional power granted to the Rajya Sabha under Article 312.",
+      "hi": "• <b>विकल्प A (दोनों सत्य, R सही व्याख्या है):</b> गलत है क्योंकि कारण (R) तथ्यात्मक रूप से असत्य है; राज्यसभा के पास 'राष्ट्रीय हित' को व्यापक रूप से परिभाषित करने का कोई संवैधानिक अधिकार नहीं है।<br>• <b>विकल्प B (दोनों सत्य, R सही व्याख्या नहीं है):</b> गलत है क्योंकि कारण (R) ही गलत है। अनुच्छेद 312 के तहत राज्यसभा की शक्ति एक विशिष्ट विधायी प्रक्रिया है, न कि 'राष्ट्रीय हित' की परिभाषा पर आधारित।<br>• <b>विकल्प D (A असत्य, R सत्य है):</b> गलत है क्योंकि अभिकथन (A) अनुच्छेद 312 के तहत राज्यसभा को दी गई संवैधानिक शक्ति का सटीक विवरण है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Exclusive Power:</b> The power to create new AIS is the only exclusive power of the Rajya Sabha (along with Article 249 regarding State List subjects).<br>• <b>Special Majority:</b> The resolution must be passed by a majority of not less than two-thirds of the members present and voting. This is different from the absolute majority or simple majority.<br>• <b>Current AIS:</b> Currently, there are three All-India Services: IAS, IPS, and IFoS (Indian Forest Service). IFoS was added in 1966.<br><b>Confusion Killer:</b><br>• <b>Article 312 (New AIS) vs Article 249 (State List):</b> Both are exclusive powers of the Rajya Sabha. Article 312 allows Parliament to create new services, while Article 249 allows Parliament to legislate on a subject in the State List in the national interest.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Definition of National Interest</b> [BPSC / UPSC]<br><b>Myth:</b> Students believe the Rajya Sabha has a legal definition for 'national interest'.<br><b>Reality:</b> 'National interest' is a political term, not a legal one. The Constitution does not define it, and the Rajya Sabha's resolution is the final word on what constitutes national interest for that specific purpose.<br><b>Trap 2: Majority Requirement</b> [SSC / RRB]<br><b>Myth:</b> Students confuse the special majority (2/3 of present and voting) with the total strength of the house.<br><b>Reality:</b> It is 2/3 of those <i>present and voting</i>, not 2/3 of the total membership of the Rajya Sabha.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनन्य शक्ति:</b> नई AIS बनाने की शक्ति राज्यसभा की एकमात्र अनन्य शक्ति है (अनुच्छेद 249 के साथ, जो राज्य सूची के विषयों से संबंधित है)।<br>• <b>विशेष बहुमत:</b> प्रस्ताव को उपस्थित और मतदान करने वाले सदस्यों के कम से कम दो-तिहाई बहुमत से पारित होना चाहिए। यह पूर्ण बहुमत या साधारण बहुमत से भिन्न है।<br>• <b>वर्तमान AIS:</b> वर्तमान में तीन अखिल भारतीय सेवाएँ हैं: IAS, IPS और IFoS (भारतीय वन सेवा)। IFoS को 1966 में जोड़ा गया था।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 312 (नई AIS) बनाम अनुच्छेद 249 (राज्य सूची):</b> दोनों राज्यसभा की अनन्य शक्तियाँ हैं। अनुच्छेद 312 संसद को नई सेवाएँ बनाने की अनुमति देता है, जबकि अनुच्छेद 249 संसद को राष्ट्रीय हित में राज्य सूची के विषय पर कानून बनाने की अनुमति देता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: राष्ट्रीय हित की परिभाषा</b> [BPSC / UPSC]<br><b>भ्रम:</b> छात्र मानते हैं कि राज्यसभा के पास 'राष्ट्रीय हित' की कोई कानूनी परिभाषा है।<br><b>सत्य:</b> 'राष्ट्रीय हित' एक राजनीतिक शब्द है, कानूनी नहीं। संविधान इसे परिभाषित नहीं करता है, और राज्यसभा का प्रस्ताव ही अंतिम होता है।<br><b>ट्रैप 2: बहुमत की आवश्यकता</b> [SSC / RRB]<br><b>भ्रम:</b> छात्र विशेष बहुमत (उपस्थित और मतदान करने वालों का 2/3) को सदन की कुल संख्या से जोड़ देते हैं।<br><b>सत्य:</b> यह <i>उपस्थित और मतदान करने वालों</i> का 2/3 है, न कि राज्यसभा की कुल सदस्यता का 2/3।"
+    },
+    "didYouKnow": {
+      "en": "The Indian Forest Service (IFoS) was not part of the original All-India Services at the time of independence. It was constituted in 1966 under the All-India Services Act, 1951, making it the third and latest addition to the AIS cadre.",
+      "hi": "भारतीय वन सेवा (IFoS) स्वतंत्रता के समय मूल अखिल भारतीय सेवाओं का हिस्सा नहीं थी। इसे 1951 के अखिल भारतीय सेवा अधिनियम के तहत 1966 में गठित किया गया था, जो इसे AIS कैडर में तीसरा और नवीनतम जोड़ बनाता है।"
+    }
+  },
+  {
+    "id": "bpsc_aedo_p3_2026_45",
+    "subject": "Polity",
+    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-III",
+      "date": "20 Apr 2026",
+      "shift": "Series Q"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-III",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Series Q",
+    "q": {
+      "en": "In which Article is the provision on reservation of Scheduled Castes and Scheduled Tribes in Panchayats given?",
+      "hi": "पंचायतों में अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के आरक्षण का प्रावधान किस अनुच्छेद में दिया गया है?"
+    },
+    "options": {
+      "en": [
+        "243 A",
+        "243 B",
+        "243 C",
+        "243 D"
+      ],
+      "hi": [
+        "243 A",
+        "243 B",
+        "243 C",
+        "243 D"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "• <b>Concept (Article 243D):</b> This article mandates the reservation of seats for Scheduled Castes (SCs) and Scheduled Tribes (STs) in every Panchayat at all three levels (Gram, Intermediate, and District) in direct proportion to their population in that specific area.<br>• <b>Mechanism / Key Facts:</b> Beyond SC/ST quotas, Article 243D also mandates that not less than one-third (33%) of the total number of seats and offices of chairpersons at all levels must be reserved for women. The state legislature may also provide for reservation in favor of backward classes (OBCs) if it deems fit.<br>• <b>Exam Application:</b> This is a high-yield article for BPSC and state PCS exams. Note that the reservation of seats for SCs and STs is based on their population ratio, whereas the one-third reservation for women is a fixed constitutional minimum.",
+      "hi": "• <b>अवधारणा (अनुच्छेद 243D):</b> यह अनुच्छेद पंचायतों के तीनों स्तरों (ग्राम, मध्यवर्ती और जिला) पर अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के लिए उनकी जनसंख्या के अनुपात में सीटों के आरक्षण का अनिवार्य प्रावधान करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> SC/ST कोटा के अलावा, अनुच्छेद 243D यह भी अनिवार्य करता है कि सभी स्तरों पर कुल सीटों और अध्यक्षों के पदों का कम से कम एक-तिहाई (33%) महिलाओं के लिए आरक्षित होना चाहिए। राज्य विधानमंडल चाहे तो पिछड़े वर्गों (OBC) के लिए भी आरक्षण का प्रावधान कर सकता है।<br>• <b>परीक्षा अनुप्रयोग:</b> यह BPSC और राज्य PCS परीक्षाओं के लिए अत्यंत महत्वपूर्ण अनुच्छेद है। ध्यान दें कि SC/ST के लिए सीटों का आरक्षण उनकी जनसंख्या के अनुपात पर आधारित है, जबकि महिलाओं के लिए एक-तिहाई आरक्षण एक निश्चित संवैधानिक न्यूनतम सीमा है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Article 243A):</b> This article deals with the 'Gram Sabha' and its powers, not reservation. It empowers the Gram Sabha to exercise such powers and perform such functions at the village level as the Legislature of a State may provide.<br>• <b>Option B (Article 243B):</b> This article mandates the 'Constitution of Panchayats' in every state at the village, intermediate, and district levels, except in states with a population not exceeding 20 lakhs.<br>• <b>Option C (Article 243C):</b> This article outlines the 'Composition of Panchayats', detailing how members are elected (direct election) and how the chairpersons are chosen, but it does not contain the reservation clauses.",
+      "hi": "• <b>विकल्प A (अनुच्छेद 243A):</b> यह अनुच्छेद 'ग्राम सभा' और उसकी शक्तियों से संबंधित है, आरक्षण से नहीं। यह ग्राम सभा को उन शक्तियों का प्रयोग करने का अधिकार देता है जो राज्य विधानमंडल द्वारा निर्धारित की जाती हैं।<br>• <b>विकल्प B (अनुच्छेद 243B):</b> यह अनुच्छेद प्रत्येक राज्य में ग्राम, मध्यवर्ती और जिला स्तर पर 'पंचायतों के गठन' का प्रावधान करता है, उन राज्यों को छोड़कर जिनकी जनसंख्या 20 लाख से अधिक नहीं है।<br>• <b>विकल्प C (अनुच्छेद 243C):</b> यह अनुच्छेद 'पंचायतों की संरचना' को रेखांकित करता है, जिसमें सदस्यों के चुनाव (प्रत्यक्ष चुनाव) और अध्यक्षों के चयन की प्रक्रिया दी गई है, लेकिन इसमें आरक्षण के खंड शामिल नहीं हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Article 243D Scope:</b> It covers reservation for SCs, STs, and Women. It is the bedrock of inclusive local governance in India.<br>• <b>Women's Reservation:</b> The 33% reservation for women applies to both the total number of seats and the offices of chairpersons at all three levels.<br>• <b>State Discretion:</b> While SC/ST and Women reservation is mandatory, reservation for Backward Classes (OBC) is left to the discretion of the State Legislature.<br><b>Confusion Killer:</b><br>• <b>Article 243C (Composition) vs 243D (Reservation):</b> 243C defines the 'how' of Panchayat structure (e.g., direct elections, territorial constituencies), whereas 243D defines the 'who' (social representation via reservation).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Women's Reservation Percentage</b> [BPSC / SSC]<br><b>Myth:</b> Students often confuse the 33% (one-third) reservation with 50%.<br><b>Reality:</b> The Constitution mandates a minimum of 33%. However, several states (like Bihar) have independently increased this to 50% through their own state laws.<br><b>Trap 2: SC/ST Reservation Basis</b> [CDS / NDA]<br><b>Myth:</b> Students assume SC/ST reservation in Panchayats is a fixed percentage like in Parliament.<br><b>Reality:</b> Unlike the fixed reservation in the Lok Sabha, Panchayat reservation for SC/ST is strictly proportional to their population in the respective Panchayat area.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>अनुच्छेद 243D का दायरा:</b> यह SC, ST और महिलाओं के लिए आरक्षण को कवर करता है। यह भारत में समावेशी स्थानीय शासन की नींव है।<br>• <b>महिला आरक्षण:</b> महिलाओं के लिए 33% आरक्षण कुल सीटों और तीनों स्तरों पर अध्यक्षों के पदों, दोनों पर लागू होता है।<br>• <b>राज्य का विवेक:</b> SC/ST और महिलाओं का आरक्षण अनिवार्य है, जबकि पिछड़े वर्गों (OBC) के लिए आरक्षण राज्य विधानमंडल के विवेक पर छोड़ दिया गया है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>अनुच्छेद 243C (संरचना) बनाम 243D (आरक्षण):</b> 243C पंचायत की संरचना के 'कैसे' (जैसे प्रत्यक्ष चुनाव, निर्वाचन क्षेत्र) को परिभाषित करता है, जबकि 243D 'कौन' (आरक्षण के माध्यम से सामाजिक प्रतिनिधित्व) को परिभाषित करता है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: महिला आरक्षण प्रतिशत</b> [BPSC / SSC]<br><b>भ्रम:</b> छात्र अक्सर 33% (एक-तिहाई) आरक्षण को 50% समझ लेते हैं।<br><b>सत्य:</b> संविधान कम से कम 33% अनिवार्य करता है। हालाँकि, बिहार जैसे कई राज्यों ने अपने स्वयं के कानूनों के माध्यम से इसे बढ़ाकर 50% कर दिया है।<br><b>ट्रैप 2: SC/ST आरक्षण का आधार</b> [CDS / NDA]<br><b>भ्रम:</b> छात्र मानते हैं कि पंचायतों में SC/ST आरक्षण संसद की तरह एक निश्चित प्रतिशत है।<br><b>सत्य:</b> लोकसभा में निश्चित आरक्षण के विपरीत, पंचायतों में SC/ST आरक्षण संबंधित पंचायत क्षेत्र में उनकी जनसंख्या के अनुपात में होता है।"
+    },
+    "didYouKnow": {
+      "en": "The 73rd Constitutional Amendment Act, 1992, gave constitutional status to Panchayati Raj Institutions (PRIs) and added Part IX and Schedule 11 to the Constitution. Bihar was the first state in India to provide 50% reservation for women in Panchayati Raj Institutions, going beyond the constitutional minimum of 33%.",
+      "hi": "73वें संविधान संशोधन अधिनियम, 1992 ने पंचायती राज संस्थाओं (PRIs) को संवैधानिक दर्जा दिया और संविधान में भाग IX और 11वीं अनुसूची जोड़ी। बिहार भारत का पहला राज्य था जिसने पंचायती राज संस्थाओं में महिलाओं के लिए 50% आरक्षण प्रदान किया, जो कि 33% की संवैधानिक न्यूनतम सीमा से अधिक है।"
+    }
+  }
+];

@@ -1,0 +1,174 @@
+window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
+window.STUDYHUB_SHARDS["geography_physical.js"] = [
+  {
+    "id": "bpsc_aso_65",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "exams": [
+      "BPSC",
+      "BPSC ASO",
+      "SSC CGL"
+    ],
+    "stage": "Prelims",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "Set-A",
+    "q": {
+      "en": "Which climatic zone is located around 40°–60° latitude?",
+      "hi": "निम्नलिखित में से कौन-सा जलवायु क्षेत्र 40°–60° अक्षांश के आसपास स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Tropical",
+        "Arctic",
+        "Subtropical",
+        "Temperate"
+      ],
+      "hi": [
+        "उष्णकटिबंधीय",
+        "आर्कटिक",
+        "उपोष्णकटिबंधीय",
+        "शीतोष्ण"
+      ]
+    },
+    "correct": 3,
+    "explanation": {
+      "en": "The Temperate zone lies between 40° and 60° latitudes.",
+      "hi": "शीतोष्ण (Temperate) जलवायु क्षेत्र 40°–60° अक्षांश के आसपास स्थित है।"
+    },
+    "source": {
+      "exam": "BPSC ASO",
+      "stage": "Prelims",
+      "date": "2025",
+      "shift": "Set-A"
+    },
+    "whyCorrect": {
+      "en": "• <b>Concept (Temperate Zone):</b> In Earth's latitudinal heat-zone division, the <b>Temperate Zone</b> spans the mid-latitudes broadly between 23.5° and 66.5° in both hemispheres, with its core <b>cool-temperate belt lying around 40°–60° N/S</b>. Because this belt sits between hot tropical air and icy polar air, it experiences moderate annual temperatures and four well-defined seasons—spring, summer, autumn, and winter.<br>• <b>Mechanism / Key Facts:</b> The 40°–60° belt is permanently swept by the <b>Westerlies</b> (winds blowing from the subtropical high-pressure belt toward the subpolar low-pressure belt, moving west-to-east). Where warm tropical air masses collide with cold polar air masses along the polar front, <b>temperate (extratropical) cyclones</b> form, delivering widespread frontal rainfall across Western Europe (British type), southern Chile, and New Zealand.<br>• <b>Exam Application:</b> Exams routinely test both the broad astronomical boundary (23.5°–66.5° N/S) and the functional climatic belt (40°–60° N/S). This mid-latitude band encompasses British type (cool temperate western margin), Laurentian type (cool temperate eastern margin), and parts of Siberian/Taiga and Steppe climates—making <b>D) Temperate</b> the unambiguous correct answer.",
+      "hi": "• <b>अवधारणा (शीतोष्ण क्षेत्र):</b> पृथ्वी के अक्षांशीय ताप कटिबंधों में <b>शीतोष्ण कटिबंध (Temperate Zone)</b> व्यापक रूप से दोनों गोलार्धों में 23.5° से 66.5° अक्षांश के बीच फैला है, जबकि इसकी मुख्य <b>शीत-शीतोष्ण पेटी 40°–60° उत्तरी/दक्षिणी अक्षांश</b> के आसपास स्थित है। उष्णकटिबंधीय गर्म हवा और ध्रुवीय ठंडी हवा के बीच स्थित होने के कारण यहाँ तापमान मध्यम रहता है और चार स्पष्ट ऋतुएँ (वसंत, ग्रीष्म, शरद, शीत) पाई जाती हैं।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> 40°–60° अक्षांशों पर <b>पछुआ पवनें (Westerlies)</b> चलती हैं, जो उपोष्णकटिबंधीय उच्च दाब से उपध्रुवीय निम्न दाब की ओर पश्चिम से पूर्व दिशा में बहती हैं। यहाँ गर्म उष्णकटिबंधीय और ठंडी ध्रुवीय वायुराशियों के टकराव (ध्रुवीय वाताग्र) से <b>शीतोष्ण चक्रवात (Temperate Cyclones)</b> बनते हैं, जो पश्चिमी यूरोप, दक्षिणी चिली और न्यूज़ीलैंड में वर्ष भर वर्षा कराते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> प्रतियोगी परीक्षाओं में व्यापक खगोलीय सीमा (23.5°–66.5°) के साथ-साथ 40°–60° की मध्य-अक्षांशीय शीत-शीतोष्ण पेटी भी पूछी जाती है। इसमें ब्रिटिश-तुल्य (पश्चिमी सीमांत), लॉरेंशियन-तुल्य (पूर्वी सीमांत) और स्टेपी/टैगा संक्रमण जलवायु शामिल हैं, इसलिए <b>D) शीतोष्ण</b> पूर्णतः सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Tropical):</b> The Tropical (Torrid) Zone lies between <b>23.5° N (Tropic of Cancer) and 23.5° S (Tropic of Capricorn)</b>, where the sun's rays fall vertically at least once a year, causing high year-round temperatures. <b>PYQ Examples:</b> Equatorial rainforests of the Amazon and Congo basins (0°–10°) and the Indian Monsoon belt.<br>• <b>Option B (Arctic):</b> The Arctic (North Frigid) Zone lies poleward of the <b>Arctic Circle (66.5° N to 90° N)</b>, with the Antarctic Zone mirror-imaged south of 66.5° S. It receives highly slanting sun rays, stays frozen most of the year, and experiences the <b>Midnight Sun</b> and Polar Night (tundra and ice-cap climates with permafrost).<br>• <b>Option C (Subtropical):</b> The Subtropical belt spans roughly <b>23.5°–35° N/S</b> (occasionally up to ~40°), dominated by the sinking dry air of the <b>Hadley Cell</b>. This creates the <b>Subtropical High-Pressure Belt (Horse Latitudes)</b> around 30°–35°, driving great hot deserts like the Sahara, Thar, and Atacama on western continental margins.",
+      "hi": "• <b>विकल्प A (उष्णकटिबंधीय):</b> उष्ण कटिबंध (Torrid Zone) <b>23.5° उत्तर (कर्क रेखा) से 23.5° दक्षिण (मकर रेखा)</b> के बीच स्थित है, जहाँ सूर्य की किरणें वर्ष में कम-से-कम एक बार लंबवत पड़ती हैं और वर्ष भर उच्च तापमान रहता है। <b>PYQ उदाहरण:</b> अमेज़न व कांगो के भूमध्यरेखीय वर्षावन (0°–10°) और भारतीय मानसून क्षेत्र।<br>• <b>विकल्प B (आर्कटिक):</b> आर्कटिक (उत्तरी शीत) क्षेत्र <b>आर्कटिक वृत्त के उत्तर (66.5° उ. से 90° उ.)</b> में स्थित है (इसी के अनुरूप 66.5° द. से 90° द. अंटार्कटिक क्षेत्र है)। यहाँ सूर्य की किरणें अत्यंत तिरछी पड़ती हैं, वर्ष भर भारी हिमपात रहता है, तथा <b>मध्यरात्रि का सूर्य</b> व ध्रुवीय रात्रि की घटना होती है।<br>• <b>विकल्प C (उपोष्णकटिबंधीय):</b> उपोष्णकटिबंधीय पेटी लगभग <b>23.5°–35° उत्तरी/दक्षिणी अक्षांश</b> के बीच स्थित है, जहाँ <b>हैडली सेल (Hadley Cell)</b> की शुष्क हवा नीचे उतरती है। इसी कारण 30°–35° पर <b>अश्व अक्षांश (Horse Latitudes)</b> बनते हैं और महाद्वीपों के पश्चिमी किनारों पर सहारा, थार व अटाकामा जैसे गर्म मरुस्थल पाए जाते हैं।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Three Classical Heat Zones (Greek System):</b> Torrid/Tropical (23.5° N–23.5° S, maximum insolation) → Temperate (23.5°–66.5° N/S, moderate heat and four distinct seasons; core cool-temperate belt around 40°–60°) → Frigid/Polar (66.5°–90° N/S, lowest insolation and extreme cold).<br>• <b>British-Type Climate (40°–60°/65° Western Margins):</b> Influenced year-round by onshore Westerlies and temperate cyclones; receives rainfall in all seasons with mild winters and cool summers (e.g., UK, Western Europe, British Columbia, New Zealand).<br>• <b>Laurentian-Type Climate (45°–60° Eastern Margins):</b> Found only in the Northern Hemisphere (NE USA, Eastern Canada, Northern Japan, NE China) because the Southern Hemisphere has negligible landmass at these latitudes; features cold winters and warm, wet summers.<br><b>Confusion Killer:</b><br>• <b>Mediterranean Climate (30°–45° Western Margins)</b> vs <b>British-Type Climate (40°–60°/65° Western Margins)</b> vs <b>China/Humid Subtropical (25°–40° Eastern Margins)</b>: Mediterranean gets <b>winter rain and dry summers</b> (because the Westerlies shift equatorward in winter and the Subtropical High shifts poleward in summer). British type gets <b>year-round rain</b> (permanently under Westerlies). China type gets <b>mainly summer monsoon/convectional rain</b>.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Winter Rainfall Belongs to Mediterranean (30°–45°), NOT Core British Type (40°–60°)</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants club every coastal temperate climate together and mark winter rainfall for Western Europe/UK or summer rainfall for Mediterranean regions (Italy, California, Perth).<br><b>Reality:</b> <b>Mediterranean climates (30°–45°)</b> receive dry summers and <b>wet winters</b>, while <b>British-type cool-temperate climates (40°–60°)</b> receive <b>rainfall throughout the year</b> (with a slight autumn/winter maximum).<br><b>Trap 2: Why Winds Are Fierce at 40°–60° South</b> [BPSC / State PCS]<br><b>Myth:</b> Students assume the Southern Hemisphere gets stronger winds at 40°–60° because it is closer to the Sun.<br><b>Reality:</b> The 40°–60° S latitude belt is almost completely <b>unbroken ocean</b> with minimal land friction, allowing Westerlies to roar uninterrupted—earning the sailor names <b>Roaring Forties (40°S), Furious Fifties (50°S), and Shrieking Sixties (60°S)</b>.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>तीन मुख्य ताप कटिबंध:</b> उष्ण कटिबंध (23.5° उ.–23.5° द., सर्वाधिक सूर्यातप) → शीतोष्ण कटिबंध (23.5°–66.5° उ./द., मध्यम तापमान व चार ऋतुएँ; मुख्य शीत-शीतोष्ण पेटी 40°–60°) → शीत कटिबंध (66.5°–90° उ./द., न्यूनतम सूर्यातप व अत्यधिक ठंड)।<br>• <b>ब्रिटिश-तुल्य जलवायु (40°–60°/65° पश्चिमी किनारा):</b> वर्ष भर पछुआ पवनों और शीतोष्ण चक्रवातों के प्रभाव में रहती है, इसलिए यहाँ सभी ऋतुओं में वर्षा होती है तथा सर्दियाँ सौम्य और गर्मियाँ शीतल रहती हैं (जैसे ब्रिटेन, पश्चिमी यूरोप, न्यूज़ीलैंड)।<br>• <b>लॉरेंशियन-तुल्य जलवायु (45°–60° पूर्वी किनारा):</b> यह केवल उत्तरी गोलार्ध (पूर्वोत्तर अमेरिका, पूर्वी कनाडा, उत्तरी जापान) में मिलती है, क्योंकि दक्षिणी गोलार्ध में इन अक्षांशों पर लगभग कोई बड़ा स्थलीय भाग नहीं है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>भूमध्यसागरीय जलवायु (30°–45° पश्चिमी किनारा)</b> बनाम <b>ब्रिटिश-तुल्य जलवायु (40°–60° पश्चिमी किनारा)</b> बनाम <b>चीन-तुल्य आर्द्र उपोष्णकटिबंधीय (25°–40° पूर्वी किनारा)</b>: भूमध्यसागरीय क्षेत्र में <b>शीतकाल में वर्षा और शुष्क ग्रीष्मकाल</b> होता है (पवनों की पेटियों के खिसकने से); ब्रिटिश-तुल्य में <b>वर्ष भर वर्षा</b> होती है; जबकि चीन-तुल्य में <b>मुख्यतः ग्रीष्मकालीन मानसूनी वर्षा</b> होती है।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: शीतकालीन वर्षा भूमध्यसागरीय (30°–45°) की पहचान है, ब्रिटिश-तुल्य (40°–60°) की नहीं</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र सभी तटीय शीतोष्ण जलवायु को एक जैसा मानकर इटली/कैलिफ़ोर्निया में ग्रीष्म वर्षा या ब्रिटेन में केवल शीत वर्षा चुन लेते हैं।<br><b>सत्य:</b> <b>भूमध्यसागरीय जलवायु (30°–45°)</b> में <b>ग्रीष्मकाल शुष्क और शीतकाल वर्षा वाला</b> होता है, जबकि <b>ब्रिटिश-तुल्य जलवायु (40°–60°)</b> में <b>वर्ष भर वर्षा</b> होती है।<br><b>ट्रैप 2: 40°–60° दक्षिणी अक्षांश में प्रचंड पवनों का कारण</b> [BPSC / State PCS]<br><b>भ्रम:</b> छात्र सोचते हैं कि दक्षिणी गोलार्ध में सूर्य के निकट होने से पवनें तेज़ चलती हैं।<br><b>सत्य:</b> 40°–60° दक्षिण में लगभग पूरा क्षेत्र <b>खुला महासागर</b> है जिससे घर्षण बहुत कम होता है; इसलिए पछुआ पवनें अत्यंत प्रचंड हो जाती हैं और इन्हें <b>गरजता चालीसा (40°S), प्रचंड पचासा (50°S) और चीखता साठा (60°S)</b> कहा जाता है।"
+    },
+    "didYouKnow": {
+      "en": "In the Southern Hemisphere, the 40°–60° latitude belt encircles nearly the entire globe without hitting a major continent except the narrow southern tip of South America and New Zealand. Historic windjammer ships sailing around Cape Horn used these blazing Westerlies—the Roaring Forties, Furious Fifties, and Shrieking Sixties—to dramatically cut voyage times between Europe and Australia.",
+      "hi": "दक्षिणी गोलार्ध में 40°–60° अक्षांश पेटी दक्षिण अमेरिका के संकरे सिरे और न्यूज़ीलैंड को छोड़कर लगभग पूरी पृथ्वी पर खुले महासागर से होकर गुज़रती है। प्राचीन पाल वाले जहाज़ यूरोप से ऑस्ट्रेलिया की यात्रा का समय कम करने के लिए केप हॉर्न के पास बहने वाली इन प्रचंड पछुआ पवनों (गरजता चालीसा, प्रचंड पचासा और चीखता साठा) का उपयोग करते थे।"
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "q_1796741744223_27",
+    "subject": "Geography",
+    "topic": "Atmosphere & Winds",
+    "source": {
+      "exam": "BPSC AEDO",
+      "stage": "Phase-I",
+      "date": "14 Apr 2026",
+      "shift": "Shift-I"
+    },
+    "exams": [
+      "BPSC AEDO"
+    ],
+    "stage": "Phase-I",
+    "difficulty": "Easy",
+    "year": "2026",
+    "shift": "Shift-I",
+    "q": {
+      "en": "Which layer of the Earth's atmosphere contains the ozone layer?",
+      "hi": "पृथ्वी के वायुमंडल की किस परत में ओजोन परत पाई जाती है?"
+    },
+    "options": {
+      "en": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "hi": [
+        "क्षोभमंडल (Troposphere)",
+        "समतापमंडल (Stratosphere)",
+        "मध्यमंडल (Mesosphere)",
+        "तापमंडल (Thermosphere)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "• <b>Concept (Stratosphere):</b> The Stratosphere is the second major layer of Earth's atmosphere, lying directly above the Troposphere and extending from about 12 km to 50 km above Earth's surface.<br>• <b>Mechanism / Key Facts:</b> This layer houses the highest concentration of ozone molecules (O₃), commonly called the ozone layer or ozonosphere (concentrated mostly between 15–35 km). Unlike the troposphere, the stratosphere features a temperature increase with altitude because ozone absorbs harmful ultraviolet (UV-B and UV-C) radiation from the Sun and converts it into heat.<br>• <b>Exam Application:</b> Commercial jet aircraft routinely fly in the lower stratosphere to avoid the severe turbulence and weather disruptions of the turbulent troposphere below, making this layer a frequent factual focus in BPSC and SSC exams.",
+      "hi": "• <b>अवधारणा (समतापमंडल):</b> समतापमंडल पृथ्वी के वायुमंडल की दूसरी मुख्य परत है, जो क्षोभमंडल के ठीक ऊपर पृथ्वी की सतह से लगभग 12 किमी से 50 किमी की ऊँचाई तक फैली हुई है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> इस परत में ओजोन अणुओं (O₃) की सबसे अधिक सांद्रता होती है, जिसे सामान्यतः ओजोन परत या ओजोनोस्फीयर कहा जाता है (यह मुख्य रूप से 15 से 35 किमी के बीच केंद्रित है)। क्षोभमंडल के विपरीत, समतापमंडल में ऊँचाई के साथ तापमान बढ़ता है क्योंकि ओजोन सूर्य से आने वाली हानिकारक पराबैंगनी (UV-B और UV-C) विकिरण को अवशोषित करके उसे ऊष्मा में बदल देती है।<br>• <b>परीक्षा अनुप्रयोग:</b> वाणिज्यिक जेट विमान अक्सर क्षोभमंडल के अशांत मौसम और हलचल से बचने के लिए निचले समतापमंडल में उड़ान भरते हैं, जिस कारण यह परत BPSC और SSC परीक्षाओं का एक अत्यधिक महत्वपूर्ण तथ्य है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option A (Troposphere):</b> The lowest layer of the atmosphere (0–12 km) containing 75% of atmospheric mass and weather phenomena, but very little ozone (which acts as a harmful pollutant and greenhouse gas at ground level).<br>• <b>Option C (Mesosphere):</b> The layer above the stratosphere (50–85 km) where temperatures drop sharply with altitude, reaching the coldest points in the atmosphere; meteors burn up here, but it lacks the ozone layer.<br>• <b>Option D (Thermosphere):</b> The upper layer (85–600 km) where UV rays cause ionization (forming the ionosphere), reflecting radio waves, but ozone is virtually absent due to high solar dissociation.",
+      "hi": "• <b>विकल्प A (क्षोभमंडल - Troposphere):</b> यह वायुमंडल की सबसे निचली परत (0-12 किमी) है जिसमें वायुमंडलीय द्रव्यमान का 75% हिस्सा और सभी मौसम संबंधी घटनाएँ होती हैं, लेकिन इसमें ओजोन बहुत कम होती है (जो भूतल पर एक हानिकारक प्रदूषक और ग्रीनहाउस गैस है)।<br>• <b>विकल्प C (मध्यमंडल - Mesosphere):</b> यह समतापमंडल के ऊपर (50-85 किमी) की परत है जहाँ ऊँचाई के साथ तापमान तेजी से गिरता है और यह वायुमंडल का सबसे ठंडा क्षेत्र बनता है; यहाँ उल्कापिंड जलकर नष्ट होते हैं, लेकिन इसमें ओजोन परत नहीं पाई जाती।<br>• <b>विकल्प D (तापमंडल - Thermosphere):</b> यह ऊपरी परत (85-600 किमी) है जहाँ सूर्य की किरणें आयनीकरण करती हैं (आयनमंडल बनाती हैं) और रेडियो तरंगों को परावर्तित करती हैं, लेकिन अत्यधिक सौर विघटन के कारण यहाँ ओजोन लगभग नगण्य होती है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Temperature Inversion:</b> Unlike the troposphere where temperature drops with height (normal lapse rate), the stratosphere shows a positive temperature gradient (temperature rises with altitude) because ozone absorbs UV rays.<br>• <b>Ozone Measurement Unit:</b> Atmospheric ozone thickness is measured in <b>Dobson Units (DU)</b>, where 300 DU equals a 3 mm thick ozone layer under standard pressure.<br>• <b>Ozone Depletion Catalysts:</b> Chlorofluorocarbons (CFCs), halons, and methyl chloroform release chlorine/bromine free radicals in the stratosphere, catalytically destroying ozone molecules.<br><b>Confusion Killer:</b><br>• <b>Troposphere</b> (weather takes place, temperature decreases with height, 0-12 km) vs <b>Stratosphere</b> (ozone layer present, smooth flying conditions, temperature increases with height, 12-50 km). Do not confuse the cooling troposphere with the warming stratosphere.<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Ground-level Ozone vs Stratospheric Ozone</b> [BPSC / UPSC / CDS]<br><b>Myth:</b> Students assume ozone is universally beneficial everywhere in the atmosphere.<br><b>Reality:</b> Stratospheric ozone is 'good ozone' shielding life from UV rays, while tropospheric (ground-level) ozone is 'bad ozone' created by photochemical smog, acting as a toxic air pollutant.<br><b>Trap 2: Altitude Range of Stratosphere</b> [SSC / RRB NTPC]<br><b>Myth:</b> Aspirants rigidly memorize fixed heights like exactly 10 to 50 km everywhere.<br><b>Reality:</b> Atmospheric layers vary by latitude; the tropopause and stratosphere start much higher at the equator (~18 km) and lower at the poles (~8 km) due to thermal expansion.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>तापमान व्युत्क्रमण (Temperature Inversion):</b> क्षोभमंडल के विपरीत जहाँ ऊँचाई के साथ तापमान घटता है, समतापमंडल में तापमान ऊँचाई के साथ बढ़ता है क्योंकि ओजोन UV किरणों को सोखती है।<br>• <b>ओजोन मापन इकाई:</b> वायुमंडलीय ओजोन की मोटाई <b>डब्सन यूनिट (Dobson Units - DU)</b> में मापी जाती है, जहाँ 300 DU का मतलब मानक दबाव पर 3 मिमी मोटी ओजोन परत है।<br>• <b>ओजोन क्षरण उत्प्रेरक:</b> क्लोरोफ्लोरोकार्बन (CFCs), हलोजन और मिथाइल क्लोरोफॉर्म समतापमंडल में क्लोरीन/ब्रोमीन मुक्त मूलक छोड़ते हैं, जो ओजोन अणुओं को उत्प्रेरक रूप से नष्ट करते हैं।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>क्षोभमंडल</b> (मौसम संबंधी घटनाएँ, ऊँचाई के साथ तापमान कम होना, 0-12 किमी) बनाम <b>समतापमंडल</b> (ओजोन परत, उड़ान के अनुकूल शांत दशाएँ, ऊँचाई के साथ तापमान बढ़ना, 12-50 किमी)। ठंडे होने वाले क्षोभमंडल और गर्म होने वाले समतापमंडल में भ्रमित न हों।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: भूतल की ओजोन बनाम समतापमंडल की ओजोन</b> [BPSC / UPSC / CDS]<br><b>भ्रम:</b> छात्र मानते हैं कि ओजोन वायुमंडल में हर जगह समान रूप से फायदेमंद होती है।<br><b>सत्य:</b> समतापमंडल की ओजोन 'अच्छी ओजोन' है जो UV किरणों से बचाती है, जबकि क्षोभमंडल (धरातल) की ओजोन फोटोकैमिकल स्मॉग द्वारा बनाई गई 'बुरी ओजोन' है, जो एक विषैला वायु प्रदूषक है।<br><b>ट्रैप 2: समतापमंडल की ऊँचाई सीमा</b> [SSC / RRB NTPC]<br><b>भ्रम:</b> अभ्यर्थी हर जगह ठीक 10 से 50 किमी जैसी निश्चित ऊँचाई रट लेते हैं।<br><b>सत्य:</b> वायुमंडल की परतें अक्षांश के अनुसार बदलती हैं; भूमध्य रेखा पर क्षोभसीमा और समतापमंडल अधिक ऊँचाई (~18 किमी) पर और ध्रुवों पर कम (~8 किमी) पर शुरू होते हैं।"
+    },
+    "didYouKnow": {
+      "en": "The Antarctic ozone hole was discovered in 1985 by British Antarctic Survey scientists using ground-based instruments, prompting the historic 1987 Montreal Protocol—widely considered the world's most successful environmental treaty, which phased out nearly 99% of ozone-depleting substances.",
+      "hi": "अंटार्कटिक ओजोन छिद्र की खोज 1985 में ब्रिटिश अंटार्कटिक सर्वे के वैज्ञानिकों द्वारा जमीनी उपकरणों का उपयोग करके की गई थी, जिसके कारण 1987 का ऐतिहासिक मॉट्रियल प्रोटोकॉल अस्तित्व में आया—जिसे दुनिया की सबसे सफल पर्यावरण संधि माना जाता है, जिसने ओजोन क्षयकारी पदार्थों का लगभग 99% उपयोग बंद कर दिया।"
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "bpsc_tre3_11_12_gs_2024_55",
+    "subject": "Geography",
+    "topic": "Solar System",
+    "source": {
+      "exam": "BPSC TRE 3.0 (11-12)",
+      "stage": "Class 11-12 (PGT) • Part-II GS",
+      "date": "2024",
+      "shift": "Series E"
+    },
+    "exams": [
+      "BPSC TRE 3.0",
+      "BPSC TRE 3.0 (11-12)"
+    ],
+    "stage": "Class 11-12 (PGT)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Series E",
+    "q": {
+      "en": "Which is the moon-like planet?",
+      "hi": "चन्द्रमा सदृश ग्रह कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Mercury",
+        "Mars",
+        "Earth",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बुध",
+        "मंगल",
+        "पृथ्वी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "• <b>Concept:</b> Mercury is termed the <b>moon-like planet</b> because its physical surface, lack of a protective atmosphere, and extreme thermal swings closely mirror Earth's Moon rather than other terrestrial planets like Earth or Mars.<br>• <b>Mechanism / Key Facts:</b> Like the Moon, Mercury has a <b>heavily cratered grey silicate crust</b> (marked by giant impact scars such as the 1,550 km wide Caloris Basin), virtually <b>no atmosphere</b> (only a trace exosphere swept by solar wind), <b>zero natural satellites</b>, low albedo (~0.07–0.12), and massive day-night temperature extremes ranging from about <b>430 °C</b> in daylight to <b>−180 °C</b> at night (a swing of ~600 °C).<br>• <b>Exam Application:</b> Mercury is both the <b>smallest</b> and <b>closest</b> planet to the Sun (~57.9 million km), completing one revolution in just <b>88 Earth days</b>—making it the fastest-orbiting planet, yet exams frequently test its Moon-like surface alongside its surprisingly dense iron interior.",
+      "hi": "• <b>अवधारणा:</b> बुध (Mercury) को <b>चन्द्रमा सदृश ग्रह</b> कहा जाता है क्योंकि इसकी सतह की बनावट, वायुमंडल की लगभग अनुपस्थिति और दिन-रात के तापमान का अत्यधिक अंतर पृथ्वी या मंगल की तुलना में पृथ्वी के चन्द्रमा से सर्वाधिक मेल खाता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> चन्द्रमा की ही तरह बुध पर <b>गहरे गड्ढों (क्रेटर्स) से भरी धूसर चट्टानी सतह</b> (जैसे लगभग 1,550 किमी चौड़ा कैलोरिस बेसिन), लगभग <b>वायुमंडल का अभाव</b> (केवल अत्यल्प बहिर्मंडल), <b>कोई प्राकृतिक उपग्रह नहीं</b>, कम परावर्तन क्षमता (एल्बीडो ~0.07–0.12) तथा दिन में लगभग <b>430 °C</b> से रात में <b>−180 °C</b> तक का प्रचंड तापांतर (~600 °C) पाया जाता है।<br>• <b>परीक्षा अनुप्रयोग:</b> बुध सौरमंडल का <b>सबसे छोटा</b> और सूर्य के <b>सबसे निकटतम</b> ग्रह (~5.79 करोड़ किमी) है। यह मात्र <b>88 पृथ्वी दिनों</b> में सूर्य की एक परिक्रमा पूरी करके सबसे तेज़ परिक्रमण करने वाला ग्रह है, जिसे परीक्षाओं में बार-बार इसके चन्द्रमा जैसे बाहरी रूप और सघन लौह क्रोड के कारण पूछा जाता है।"
+    },
+    "whyWrong": {
+      "en": "• <b>Option B (Mars):</b> Known as the <b>Red Planet</b> because iron oxide (rust) dust coats its surface. It possesses a thin CO₂ atmosphere (~95%), two small moons (<b>Phobos</b> and <b>Deimos</b>), and the Solar System's tallest volcano (<b>Olympus Mons</b>).<br>• <b>Option C (Earth):</b> Known as the <b>Blue Planet</b> because ~71% of its surface is covered by liquid water. It has a dense nitrogen-oxygen atmosphere (~78% N₂, ~21% O₂), one large moon, and the <b>highest mean density</b> (~5.51 g/cm³) among all planets.<br>• <b>Option D (More than one of the above):</b> Incorrect because only Mercury shares the classic combination of cratered surface, virtual lack of atmosphere, extreme diurnal range, and no satellites.<br>• <b>Option E (None of the above):</b> Incorrect because Option A (Mercury) directly and accurately matches the definition of the moon-like planet.",
+      "hi": "• <b>विकल्प B (मंगल):</b> इसे सतह पर मौजूद आयरन ऑक्साइड (जंग) की धूल के कारण <b>लाल ग्रह</b> कहा जाता है। इसमें पतला CO₂ वायुमंडल (~95%), दो प्राकृतिक उपग्रह (<b>फोबोस</b> और <b>डीमोस</b>) तथा सौरमंडल का सबसे ऊँचा ज्वालामुखी (<b>ओलंपस मॉन्स</b>) स्थित है।<br>• <b>विकल्प C (पृथ्वी):</b> लगभग 71% जल आवरण के कारण इसे <b>नीला ग्रह</b> कहा जाता है। इसमें नाइट्रोजन-ऑक्सीजन युक्त सघन वायुमंडल (~78% N₂, ~21% O₂), एक प्राकृतिक उपग्रह (चन्द्रमा) तथा सौरमंडल के सभी ग्रहों में <b>सर्वाधिक औसत घनत्व</b> (~5.51 g/cm³) है।<br>• <b>विकल्प D (उपर्युक्त में से एक से अधिक):</b> गलत है, क्योंकि केवल बुध में ही क्रेटरयुक्त धूसर सतह, वायुमंडल का अभाव, प्रचंड तापांतर और उपग्रह-विहीनता जैसे चन्द्रमा सदृश गुण एक साथ मिलते हैं।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं):</b> गलत है, क्योंकि विकल्प A (बुध) ही इस प्रश्न का सही और सर्वमान्य उत्तर है।"
+    },
+    "keyTakeaway": {
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Why No Atmosphere Means Extreme Heat &amp; Cold:</b> Without a thick blanket of gases to scatter light, trap infrared heat at night, or burn up incoming rocks, Mercury suffers intense cratering and the largest day-night temperature gap (~600 °C) in the Solar System.<br>• <b>Planets Without Natural Satellites:</b> Only <b>two planets</b>—<b>Mercury</b> and <b>Venus</b>—have zero moons. Earth has 1, Mars has 2 (Phobos, Deimos), and gas/ice giants hold dozens.<br>• <b>Rotation vs Revolution Timing:</b> Mercury orbits the Sun in ~88 Earth days (fastest orbit) and rotates once on its axis in ~58.6 Earth days (3:2 spin-orbit resonance), making one sunrise-to-sunrise solar day last ~176 Earth days.<br>• <b>High Density Paradox:</b> Despite its Moon-like crust, Mercury holds a huge metallic <b>iron core</b> occupying ~85% of its radius, giving it a density of ~5.43 g/cm³ (2nd highest after Earth's ~5.51 g/cm³), whereas the Moon's density is only ~3.34 g/cm³.<br><b>Confusion Killer:</b><br>• <b>Mercury</b> (Moon-like planet; closest to Sun; ~88-day orbit; extreme day-night swing +430 °C to −180 °C; no thick atmosphere) vs <b>Venus</b> (Earth's twin / Morning &amp; Evening Star; <b>hottest planet</b> at ~465 °C due to dense CO₂ runaway greenhouse effect; rotates east-to-west/retrograde) vs <b>Mars</b> (Red planet; iron oxide crust; 2 moons; thin CO₂ air).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Closest to the Sun vs Hottest Planet</b> [BPSC / SSC / RRB]<br><b>Myth:</b> Students automatically assume Mercury is the hottest planet because it sits closest to the Sun.<br><b>Reality:</b> <b>Venus</b> is hotter than Mercury (~465 °C surface vs ~430 °C daytime peak on Mercury) and stays hot even at night because its thick CO₂ and sulphuric acid cloud cover traps heat via a <b>runaway greenhouse effect</b>.<br><b>Trap 2: Moon-like Exterior vs Internal Density</b> [CDS / NDA / State PCS]<br><b>Myth:</b> Because Mercury looks grey and cratered like the Moon, aspirants assume it is composed mostly of light silicate rock with low density.<br><b>Reality:</b> Mercury is the <b>second densest planet</b> in the Solar System (~5.43 g/cm³) due to its disproportionately massive iron core, far denser than the Moon (~3.34 g/cm³) and even Mars (~3.93 g/cm³).",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>वायुमंडल न होने का परिणाम:</b> गैसों के मोटे आवरण के बिना उल्कापिंड जलकर नष्ट नहीं होते और रात में ऊष्मा भी सुरक्षित नहीं रहती; इसी कारण बुध पर असंख्य क्रेटर और सौरमंडल का सर्वाधिक दैनिक तापांतर (~600 °C) पाया जाता है।<br>• <b>बिना उपग्रह वाले ग्रह:</b> सौरमंडल में केवल <b>दो ग्रहों</b>—<b>बुध</b> और <b>शुक्र</b>—का कोई प्राकृतिक उपग्रह नहीं है। पृथ्वी के 1, मंगल के 2 (फोबोस, डीमोस) और बाहरी विशाल ग्रहों के दर्जनों उपग्रह हैं।<br>• <b>परिक्रमण व घूर्णन काल:</b> बुध ~88 पृथ्वी दिनों में सूर्य की परिक्रमा (सबसे तेज़) और ~58.6 दिनों में अपनी धुरी पर घूर्णन करता है; 3:2 स्पिन-ऑर्बिट अनुनाद के कारण वहाँ एक सौर दिन (सूर्योदय से सूर्योदय) ~176 पृथ्वी दिनों का होता है।<br>• <b>उच्च घनत्व का विरोधाभास:</b> बाहरी सतह चन्द्रमा जैसी होने के बावजूद बुध की त्रिज्या का लगभग 85% भाग विशाल <b>लौह क्रोड</b> से बना है। इसलिए इसका घनत्व ~5.43 g/cm³ (पृथ्वी के ~5.51 g/cm³ के बाद दूसरा सर्वाधिक) है, जबकि चन्द्रमा का घनत्व केवल ~3.34 g/cm³ है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>बुध</b> (चन्द्रमा सदृश ग्रह; सूर्य के निकटतम; ~88 दिन परिक्रमण; सर्वाधिक दैनिक तापांतर +430 °C से −180 °C; वायुमंडल लगभग नहीं) बनाम <b>शुक्र</b> (पृथ्वी की जुड़वाँ बहन / भोर व सांझ का तारा; सघन CO₂ हरितगृह प्रभाव से ~465 °C के साथ <b>सबसे गर्म ग्रह</b>; पूर्व से पश्चिम प्रतिगामी घूर्णन) बनाम <b>मंगल</b> (लाल ग्रह; आयरन ऑक्साइड सतह; 2 उपग्रह; पतला CO₂ वायुमंडल)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: सूर्य से निकटतम बनाम सबसे गर्म ग्रह</b> [BPSC / SSC / RRB]<br><b>भ्रम:</b> छात्र यह मानकर बुध को सबसे गर्म ग्रह टिक कर देते हैं कि वह सूर्य के सबसे नज़दीक है।<br><b>सत्य:</b> <b>शुक्र</b> अपने सघन CO₂ वायुमंडल और सल्फ़्यूरिक अम्ल के बादलों द्वारा उत्पन्न <b>अत्यधिक हरितगृह प्रभाव</b> के कारण बुध से भी अधिक गर्म (~465 °C) रहता है—यहाँ तक कि रात में भी।<br><b>ट्रैप 2: चन्द्रमा जैसा बाहरी रूप बनाम आंतरिक घनत्व</b> [CDS / NDA / State PCS]<br><b>भ्रम:</b> धूसर और गड्ढों भरी सतह देखकर छात्र बुध को हल्की चट्टानों से बना कम घनत्व वाला पिंड समझ लेते हैं।<br><b>सत्य:</b> अपने विशाल लौह क्रोड के कारण बुध सौरमंडल का <b>दूसरा सबसे सघन ग्रह</b> (~5.43 g/cm³) है—यह चन्द्रमा (~3.34 g/cm³) और मंगल (~3.93 g/cm³) दोनों से कहीं अधिक सघन है।"
+    },
+    "didYouKnow": {
+      "en": "NASA's <i>Mariner 10</i> spacecraft photographed Mercury's giant <b>Caloris Basin</b> (~1,550 km wide) in 1974–75—an impact so violent that seismic shockwaves focused on the opposite side of the planet and jumbled it into 'chaotic terrain'. Later, Mercury's anomalous orbital shift (perihelion precession) also gave Albert Einstein a crucial early triumph when his 1915 General Theory of Relativity explained it precisely.",
+      "hi": "नासा के <i>मैरीनर 10</i> अंतरिक्ष यान ने 1974–75 में बुध के विशाल <b>कैलोरिस बेसिन</b> (~1,550 किमी चौड़ा) की तस्वीर ली—यह टक्कर इतनी भीषण थी कि भूकंपीय तरंगें ग्रह के ठीक विपरीत हिस्से पर केंद्रित होकर वहाँ ऊबड़-खाबड़ 'केओटिक टेरेन' बना गईं। साथ ही, बुध की कक्षा के सूक्ष्म विचलन (पेरीहिलियन प्रीसेशन) की सटीक व्याख्या करके 1915 में अल्बर्ट आइंस्टीन के सामान्य सापेक्षता सिद्धांत ने अपनी पहली बड़ी वैज्ञानिक पुष्टि प्राप्त की थी।"
+    },
+    "subSubject": "Physical & Env"
+  }
+];
