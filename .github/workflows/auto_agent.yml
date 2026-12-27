@@ -7,11 +7,12 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Mode: auto_hybrid (High -> Lite after daily quota), full_power, or lite_micro"
+        description: "Mode: smart_route (Best: Agent 1=Lite, Agent 2=High for Deep Qs & Lite for Factual), auto_hybrid, full_power, or lite_micro"
         required: true
         type: choice
-        default: "auto_hybrid"
+        default: "smart_route"
         options:
+          - smart_route
           - auto_hybrid
           - full_power
           - lite_micro
@@ -58,7 +59,7 @@ jobs:
       - name: Run Agent 1 (Precision PDF Extractor)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          AGENT_MODE: ${{ github.event.inputs.mode || 'auto_hybrid' }}
+          AGENT_MODE: ${{ github.event.inputs.mode || 'smart_route' }}
           MAX_PAGES: ${{ github.event.inputs.max_pages || '15' }}
         run: python scripts/agent.py
 
@@ -70,7 +71,7 @@ jobs:
           git add -A data/ raw_pdfs/ done_pdfs/
           if [ -f scripts/progress.json ]; then git add scripts/progress.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-Agent (${{ github.event.inputs.mode || 'auto_hybrid' }}): Extracted PDF & updated sharded data/"
+            git commit -m "Auto-Agent (${{ github.event.inputs.mode || 'smart_route' }}): Extracted PDF & updated sharded data/"
             git push
           else
             echo "No new changes to commit."
@@ -96,10 +97,10 @@ jobs:
       - name: Install required packages
         run: pip install --upgrade google-genai pydantic
 
-      - name: Run Agent 2 (360° Deep Mentor Auto-Enricher)
+      - name: Run Agent 2 (360° Smart-Route Auto-Enricher)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ENRICH_MODE: ${{ github.event.inputs.mode || 'auto_hybrid' }}
+          ENRICH_MODE: ${{ github.event.inputs.mode || 'smart_route' }}
           MAX_QUESTIONS: ${{ github.event.inputs.max_enrich || '100' }}
           ENRICH_ORDER: "newest_first"
         run: python scripts/enrich.py
@@ -112,7 +113,7 @@ jobs:
           git add -A data/
           if [ -f scripts/enrich_progress.json ]; then git add scripts/enrich_progress.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-Enricher (${{ github.event.inputs.mode || 'auto_hybrid' }}): Upgraded new Qs to 360° + Trap Zone"
+            git commit -m "Auto-Enricher (${{ github.event.inputs.mode || 'smart_route' }}): Upgraded new Qs to 360° + Trap Zone"
             git push
           else
             echo "No new changes to commit."
