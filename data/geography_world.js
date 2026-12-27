@@ -4832,5 +4832,2857 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
       "hi": "होर्मुज जलडमरूमध्य का नाम पास ही स्थित प्राचीन द्वीप राज्य होर्मुज के नाम पर रखा गया है, जो 13वीं शताब्दी में प्रसिद्ध वेनिस के खोजकर्ता मार्को पोलो द्वारा देखा गया एक समृद्ध व्यापारिक केंद्र था।"
     },
     "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p61_1_2",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an isthmus known as the 'Devil's Neck'?",
+      "hi": "निम्नलिखित में से कौन-सा स्थलडमरूमध्य है जो कि 'डेविल्स नेक' के नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Panama Isthmus",
+        "Kra Isthmus",
+        "Karelia Isthmus",
+        "Corinth Isthmus"
+      ],
+      "hi": [
+        "पनामा स्थलडमरूमध्य",
+        "क्रा स्थलडमरूमध्य",
+        "कारेलियान स्थलडमरूमध्य",
+        "कोरिन्ध स्थलडमरूमध्य"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Kra Isthmus is located in Southeast Asia, forming the narrow land strip between the Malay Peninsula and the mainland. Due to its narrowness and being an obstacle to maritime shipping, it came to be known as the 'Devil's Neck'.",
+      "hi": "क्रा स्थलडमरूमध्य दक्षिण-पूर्व एशिया में थाईलैंड के हिस्से में स्थित मलय प्रायद्वीप और दक्षिण-पूर्व एशियाई मुख्य-भूमि के बीच की संकीर्ण भू-पट्टी के रूप में है। इसके संकरा होने और जहाजों के मार्ग में बाधा बनने के कारण इसे 'शैतान की गर्दन' (Devil's Neck) जैसा नाम मिला।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p61_2_3",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which strait connects the Indian Ocean and the Red Sea?",
+      "hi": "हिंद महासागर और लाल सागर को कौन-सी जलसंधि जोड़ती है?"
+    },
+    "options": {
+      "en": [
+        "Bab-el-Mandeb",
+        "Hormuz",
+        "Bosporus",
+        "Malacca"
+      ],
+      "hi": [
+        "बाब-अल-मनदेब",
+        "हॉरमुज",
+        "बोसपोरस",
+        "मलक्‍का"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Bab-el-Mandeb strait connects the Indian Ocean (Gulf of Aden) with the Red Sea. Hormuz connects the Persian Gulf and Gulf of Oman, Bosporus connects the Black Sea and Sea of Marmara, and Malacca connects the Andaman Sea and South China Sea.",
+      "hi": "हिंद महासागर (अदन की खाड़ी) और लाल सागर को बाब-अल-मनदेब जलसंधि जोड़ती है। हॉरमुज जलसंधि फारस की खाड़ी एवं ओमान की खाड़ी को, बोसपोरस काला सागर एवं मरमरा सागर को तथा मलक्‍का जलसंधि अंडमान सागर एवं दक्षिण चीन सागर को जोड़ती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p61_3_4",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The Strait of Malacca facilitates navigation between:",
+      "hi": "मलक्‍का जल संयोजक में आने-जाने की सुविधाएं हैं—"
+    },
+    "options": {
+      "en": [
+        "Indian Ocean to China Sea",
+        "Red Sea to Mediterranean Sea",
+        "Atlantic Ocean to Pacific Ocean",
+        "Mediterranean Sea to Black Sea"
+      ],
+      "hi": [
+        "हिंद महासागर से चीन सागर तक",
+        "लाल सागर से भूमध्य सागर तक",
+        "अटलांटिक महासागर से प्रशांत महासागर तक",
+        "भूमध्य सागर से काला सागर तक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Strait of Malacca separates Sumatra island of Indonesia from the Malay Peninsula, connecting the Andaman Sea (Indian Ocean) and South China Sea (Pacific Ocean), thereby facilitating navigation from the Indian Ocean to the South China Sea.",
+      "hi": "मलक्‍का जलसंधि इंडोनेशिया के सुमात्रा द्वीप को मलय प्रायद्वीप से अलग करती है। यह अंडमान सागर (हिंद महासागर) एवं दक्षिण चीन सागर (प्रशांत महासागर) को जोड़ती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p61_4_1",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The Suez Canal connects which of the following?",
+      "hi": "स्वेज नहर (Suez Canal) जिनको जोड़ती है‚ वे हैं-"
+    },
+    "options": {
+      "en": [
+        "Black Sea - Red Sea",
+        "Black Sea - Mediterranean Sea",
+        "Red Sea - Mediterranean Sea",
+        "Black Sea - Gulf of Suez"
+      ],
+      "hi": [
+        "काला सागर-लाल सागर",
+        "काला सागर-भूमध्य सागर",
+        "लाल सागर-भूमध्य सागर",
+        "काला सागर-स्वेज की खाड़ी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Suez Canal is the world's largest artificial canal situated across the Isthmus of Suez in Egypt. It connects the Mediterranean Sea and the Red Sea, drastically reducing the travel distance between Europe and Asia.",
+      "hi": "स्वेज नहर मिस्र के स्वेज स्थलडमरूमध्य में बनाई गई विश्व की सबसे बड़ी कृत्रिम नहर है। यह भूमध्य सागर और लाल सागर को जोड़ने का कार्य करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p61_5_2",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Panama Canal connects:",
+      "hi": "पनामा नहर जोड़ती है-"
+    },
+    "options": {
+      "en": [
+        "North America and South America",
+        "Pacific Ocean and Atlantic Ocean",
+        "Red Sea and Mediterranean Sea",
+        "Indian Ocean and Pacific Ocean"
+      ],
+      "hi": [
+        "उत्तरी अमेरिका एवं दक्षिणी अमेरिका को",
+        "प्रशांत महासागर एवं अंध महासागर को",
+        "लाल सागर एवं भूमध्य सागर को",
+        "हिंद महासागर एवं प्रशांत महासागर को"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Panama Canal is a major ship canal cut across the Isthmus of Panama in Central America, connecting the Atlantic Ocean (Aandh Mahasagar) to the Pacific Ocean.",
+      "hi": "पनामा नहर मध्य अमेरिका में पनामा के स्थलडमरूमध्य को काटकर बनाई गई प्रमुख जहाजी नहर है। यह अटलांटिक (अंध) महासागर को प्रशांत महासागर से जोड़ती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p61_6_1",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Addu Atoll is located in which ocean?",
+      "hi": "अड्डू प्रवालद्वीप किस महासागर में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अटलांटिक महासागर",
+        "आर्कटिक महासागर",
+        "भारतीय महासागर",
+        "पैसिफिक महासागर",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Addu Atoll is located in the Indian Ocean and forms the southernmost atoll of the Maldives.",
+      "hi": "अड्डू प्रवालद्वीप/एटॉल भारतीय (हिंद) महासागर में स्थित है। यह मालदीव का दक्षिणतम एटॉल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p63_5_1",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Afrikaners refers to which people?<br>(a) Indo-African origin people in America<br>(b) Indigenous community in Africa<br>(c) White minority group in South Africa<br>(d) More than one of the above",
+      "hi": "अफ्रीकानर्स से अभिप्राय किन लोगों से है?<br>(a) अमेरिका में इंडो-अफ्रीकी मूल के लोग<br>(b) अफ्रीका में आदिवासी समुदाय<br>(c) दक्षिण अफ्रीका में श्वेत अल्पसंख्यक समूह<br>(d) उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Indo-African origin people in America",
+        "Indigenous community in Africa",
+        "White minority group in South Africa",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अमेरिका में इंडो-अफ्रीकी मूल के लोग",
+        "अफ्रीका में आदिवासी समुदाय",
+        "दक्षिण अफ्रीका में श्वेत अल्पसंख्यक समूह",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Afrikaners is a term used for the white minority community who are mainly descendants of Dutch, German, and French (Huguenot) origins and settled in South Africa. They generally speak the Afrikaans language, which evolved from the Dutch language.",
+      "hi": "‘‘अफ्रीकानर्स’’ उन श्वेत अल्पसंख्यक समुदाय के लिए प्रयुक्त शब्द है, जो मुख्यत: डच, जर्मन और फ्रांसीसी (ह्यूगेनॉट) मूल के वंशज हैं और दक्षिण अफ्रीका में बसे हुए हैं। ये लोग सामान्यत: अफ्रीकान्स भाषा बोलते हैं, जो डच भाषा से विकसित हुई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p63_6_2",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "In which river valley is the native tribe of Africa 'Pygmy' found?<br>(a) Niger<br>(b) Congo<br>(c) Nile<br>(d) Zambezi",
+      "hi": "अफ्रीका की मूलभूत जनजाति ‘पिग्मी’ किस नदी घाटी में पाई जाती है?<br>(a) नाइजर<br>(b) कांगो<br>(c) नील<br>(d) जाम्बेजी"
+    },
+    "options": {
+      "en": [
+        "Niger",
+        "Congo",
+        "Nile",
+        "Zambezi"
+      ],
+      "hi": [
+        "नाइजर",
+        "कांगो",
+        "नील",
+        "जाम्बेजी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Pygmy tribe is a hunter-gatherer community residing in the rainforests of the Congo Basin in equatorial Africa. Pygmies live in huts built on the ground called 'Mongulu'.",
+      "hi": "पिग्मी जनजाति (Pygmy tribe) विषुवत रेखीय अफ्रीका के कांगो बेसिन के वर्षावनों में रहने वाली जनजाति है। यह शिकारी जनजाति है। पिग्मी जनजाति का निवास भूमि पर बनाई गई झोपड़ियों में होता है, जिन्हें ‘मोंगुलू’ कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p63_7_3",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "'Pygmies' are residents of -<br>(a) Africa<br>(b) Asia<br>(c) Australia<br>(d) South America",
+      "hi": "‘पिग्मी’ निवासी हैं -<br>(a) अफ्रीका<br>(b) एशिया<br>(c) ऑस्ट्रेलिया<br>(d) दक्षिण अमेरिका"
+    },
+    "options": {
+      "en": [
+        "Africa",
+        "Asia",
+        "Australia",
+        "South America"
+      ],
+      "hi": [
+        "अफ्रीका",
+        "एशिया",
+        "ऑस्ट्रेलिया",
+        "दक्षिण अमेरिका"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Pygmies are indigenous hunter-gatherer people primarily residing in the equatorial rainforests of Africa, notably the Congo Basin.",
+      "hi": "पिग्मी जनजाति मुख्य रूप से अफ्रीका के विषुवत रेखीय वर्षावनों (कांगो बेसिन) में निवास करने वाली शिकारी जनजाति है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p63_8_4",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Eskimos are residents of-<br>(a) Canada<br>(b) Mongolia<br>(c) Malaya<br>(d) Sri Lanka",
+      "hi": "एस्किमो (Eskimo) निवासी हैं-<br>(a) कनाडा के<br>(b) मंगोलिया के<br>(c) मलाया के<br>(d) श्रीलंका के"
+    },
+    "options": {
+      "en": [
+        "Canada",
+        "Mongolia",
+        "Malaya",
+        "Sri Lanka"
+      ],
+      "hi": [
+        "कनाडा के",
+        "मंगोलिया के",
+        "मलाया के",
+        "श्रीलंका के"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Eskimos (Inuit/Yupik) are indigenous Arctic peoples native to the circumpolar region, including the northern parts of Canada, Alaska, Greenland, and eastern Siberia.",
+      "hi": "एस्किमो आर्कटिक क्षेत्र के मूल निवासी हैं, जो मुख्य रूप से कनाडा के उत्तरी भागों, अलास्का, ग्रीनलैंड और साइबेरिया के टुंड्रा प्रदेशों में निवास करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p64_1_5",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following indigenous communities belongs to the Negrito race?",
+      "hi": "निम्नलिखित आदिवासी समुदायों में से कौन-सा नीग्रिटो प्रजाति का है?"
+    },
+    "options": {
+      "en": [
+        "Bahu",
+        "Kirghiz",
+        "Semang",
+        "Maasai"
+      ],
+      "hi": [
+        "बहू",
+        "खिरगीज",
+        "सेमांग",
+        "मसाई"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Negrito race is among the oldest human races. In India, some tribes of this race live in South India, including the Great Andamanese, Onge, and Sentinelese of the Andaman and Nicobar Islands, while Semang is found in Southeast Asia.",
+      "hi": "नीग्रिटो प्रजाति सबसे प्राचीन प्रजातियों की श्रेणी में आती है। भारत में इस प्रजाति की कुछ जनजातियां दक्षिण भारत में निवास करती हैं तथा अंडमान एवं निकोबार द्वीपसमूह के ग्रेट अंडमानी, ओंगे, सेंटिनलीज इस प्रजाति में शामिल हैं, जबकि सेमांग दक्षिण-पूर्व एशिया में पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p64_2_6",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following pairs is incorrectly matched?",
+      "hi": "निम्नलिखित में से कौन-सा जोड़ा बेमेल है?"
+    },
+    "options": {
+      "en": [
+        "Maasai - East-Central Africa",
+        "Sakai - Malaysia",
+        "Bedouin - Arabian Peninsula",
+        "Kirghiz - Central Asia",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मसाई - मध्य पूर्वी अफ्रीका",
+        "सकाई - मलेशिया",
+        "बेडौइन - अरबी प्रायद्वीप",
+        "किरगिज - मध्य एशिया",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Maasai tribe people live in the plateau regions of Kenya and Tanzania in East Africa. Sakai are found in the Malay Peninsula (Malaysia) and Indonesia. Kirghiz are found in Central Asia, and Bedouin are found in the Arabian Peninsula and desert regions.",
+      "hi": "मसाई जनजाति के लोग पूर्वी अफ्रीका के केन्या तथा तंजानिया के पठारी प्रदेशों में रहते हैं। सकाई मलय प्रायद्वीप (मलेशिया) एवं इंडोनेशिया में पाए जाते हैं। किरगिज मध्य एशिया में तथा बेडौइन या बद्दू जनजाति अरब प्रायद्वीप एवं अरब मरुस्थलीय क्षेत्र में पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p64_3_7",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following human races inhabit China, Mongolia, and Japan?",
+      "hi": "चीन, मंगोलिया एवं जापान में निम्नलिखित मानव प्रजातियों में से कौन निवासरत हैं?"
+    },
+    "options": {
+      "en": [
+        "Australoid",
+        "Negro",
+        "Mongoloid",
+        "Nordic"
+      ],
+      "hi": [
+        "ऑस्ट्रेलॉयड",
+        "नीग्रो",
+        "मंगोलायड",
+        "नारडिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "People of the Mongoloid race are primarily found in China, Mongolia, and Japan. Australoid race is native to Melanesia and Australia, while the Negro race is native to Africa.",
+      "hi": "चीन, मंगोलिया एवं जापान में मूलतः मंगोलायड प्रजाति के लोग पाए जाते हैं। ऑस्ट्रेलॉयड प्रजाति मेलानेशिया और ऑस्ट्रेलिया की मूल निवासी है, तथा नीग्रो प्रजाति अफ्रीका महाद्वीप की मूल निवासी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p64_6_1",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Ladang refers to:",
+      "hi": "लडांग संदर्भित करता है:"
+    },
+    "options": {
+      "en": [
+        "Shifting agriculture",
+        "Plantation agriculture",
+        "Type of agricultural produce",
+        "Dry farming"
+      ],
+      "hi": [
+        "स्थानान्तरित कृषि",
+        "वृक्षारोपण कृषि",
+        "कृषि का पदार्थ प्रकार",
+        "शुष्क कृषि"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In physical and human geography, the term 'Ladang' is commonly used as a local name for shifting cultivation practiced in Malaysia, Indonesia, and generally in some other Southeast Asian countries.",
+      "hi": "भौतिक एवं मानव भूगोल में 'लडांग (Ladang)' शब्द प्रायः मलेशिया, इंडोनेशिया तथा सामान्यतः दक्षिण-पूर्वी एशिया के कुछ अन्य देशों में प्रचलित स्थानान्तरित कृषि (Shifting Cultivation) के लिए प्रयुक्त स्थानीय नाम है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p64_7_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The country which is the largest producer of silk in the world is -",
+      "hi": "वह देश, जो विश्व में रेशम का सबसे बड़ा उत्पादक है-"
+    },
+    "options": {
+      "en": [
+        "India",
+        "China",
+        "Brazil",
+        "Japan",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भारत",
+        "चीन",
+        "ब्राजील",
+        "जापान",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to FAO 2023 data, India ranks second in the world in raw silk production. The largest producer of raw silk in the world is China.",
+      "hi": "FAO के वर्ष 2023 के आंकड़ों के अनुसार, कच्चे रेशम उत्पादन में भारत का विश्व में दूसरा स्थान है। विश्व में कच्चा रेशम का सबसे बड़ा उत्पादक देश चीन है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_1_3",
+    "subject": "Geography",
+    "topic": "Agriculture in Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following country is the largest producer of saffron in the world?",
+      "hi": "निम्नलिखित में से कौन-सा देश विश्व का सबसे अधिक केसर उत्पादन करने वाला देश है?"
+    },
+    "options": {
+      "en": [
+        "Spain",
+        "Greece",
+        "New Zealand",
+        "Iran",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "स्पेन",
+        "ग्रीस",
+        "न्यूजीलैंड",
+        "ईरान",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to FAO data, Iran is the largest producer of saffron in the world. In India, Jammu and Kashmir produces the highest amount of saffron.",
+      "hi": "FAO के आंकड़ों के अनुसार, ईरान विश्व का सर्वाधिक केसर उत्पादन करने वाला देश है। भारत में जम्मू और कश्मीर में सर्वाधिक केसर का उत्पादन होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_2_4",
+    "subject": "Geography",
+    "topic": "Agriculture in Bihar",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries was the largest producer of wheat in 2020?",
+      "hi": "निम्नलिखित देशों में से कौन 2020 में गेहूं का सबसे बड़ा उत्पादक था?"
+    },
+    "options": {
+      "en": [
+        "India",
+        "Russia",
+        "United States of America",
+        "China",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भारत",
+        "रूस",
+        "संयुक्त राज्य अमेरिका",
+        "चीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "China was the largest producer of wheat in 2020, followed by India, Russia, the United States, and Canada respectively.",
+      "hi": "वर्ष 2020 में गेहूं का सबसे बड़ा उत्पादक चीन था, इसके बाद क्रमशः भारत, रूस, संयुक्त राज्य अमेरिका एवं कनाडा का स्थान था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_3_5",
+    "subject": "Geography",
+    "topic": "Agriculture in Bihar",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "More than half of the world's coffee is produced in-",
+      "hi": "विश्व में आधे से अधिक कहवा का उत्पादन होता है-"
+    },
+    "options": {
+      "en": [
+        "Brazil",
+        "Colombia",
+        "Uganda",
+        "Venezuela",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "ब्राजील में",
+        "कोलंबिया में",
+        "यूगांडा में",
+        "वेनेजुएला में",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Brazil is the largest producer of coffee in the world, with its share being around 32% in 2005. The question is marked starred by BPSC due to data inaccuracies in options.",
+      "hi": "ब्राजील विश्व में कॉफी का सबसे बड़ा उत्पादक देश है। वर्ष 2005 में वैश्विक कॉफी उत्पादन में ब्राजील की हिस्सेदारी लगभग 32 प्रतिशत थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_4_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The common variety of coal is -",
+      "hi": "कोयले का सामान्य प्रकार है -"
+    },
+    "options": {
+      "en": [
+        "Bituminous",
+        "Sub-bituminous",
+        "Anthracite",
+        "Coke",
+        "None of the above"
+      ],
+      "hi": [
+        "बिटुमिनस",
+        "अर्ध-बिटुमेनी",
+        "एंथ्रेसाइट",
+        "कोक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bituminous is considered the most common variety of coal among the four main types. Anthracite is the highest quality coal.",
+      "hi": "उपर्युक्त चारों प्रकार के कोयले में बिटुमिनस सामान्य किस्म का कोयला माना जाता है। एंथ्रेसाइट अत्यंत उत्तम कोटि का कोयला होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_5_2",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which country is the leading producer/holder in the world in the reserves of 'hard coal'?",
+      "hi": "‘पत्थर के कोयले’ के भंडार में कौन देश, संसार में अग्रणी है?"
+    },
+    "options": {
+      "en": [
+        "Nepal",
+        "China",
+        "New Zealand",
+        "India",
+        "None of the above"
+      ],
+      "hi": [
+        "नेपाल",
+        "चीन",
+        "न्यूजीलैंड",
+        "भारत",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to recent data, the USA ranks first in hard coal reserves followed by China and India.",
+      "hi": "वर्ष 2023 के आंकड़ों के अनुसार, पत्थर के कोयले (Hard Coal) के भंडार में सं. रा. अमेरिका का प्रथम स्थान है, इसके बाद क्रमशः चीन एवं भारत का स्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_6_3",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries has the largest proven reserves of coal?",
+      "hi": "निम्नलिखित देशों में से किसमें कोयले का सबसे बड़ा संचित भंडार है?"
+    },
+    "options": {
+      "en": [
+        "United States of America",
+        "China",
+        "South Africa",
+        "India",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "संयुक्त राज्य अमेरिका",
+        "चीन",
+        "दक्षिण अफ्रीका",
+        "भारत",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The United States has the largest coal reserves in the world, followed by Russia, China, Australia, and India.",
+      "hi": "कोयले का सबसे बड़ा संचित भंडार (वर्ष 2023) संयुक्त राज्य अमेरिका के पास है। इसके बाद क्रमशः रूस, चीन, ऑस्ट्रेलिया और भारत के पास कोयले का सर्वाधिक संचित भंडार है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_7_4",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest coal producing country in the world?",
+      "hi": "विश्व में सबसे अधिक कोयला उत्पादन करने वाला देश है-"
+    },
+    "options": {
+      "en": [
+        "India",
+        "United States of America",
+        "China",
+        "Russia",
+        "None of the above"
+      ],
+      "hi": [
+        "भारत",
+        "संयुक्त राज्य अमेरिका",
+        "चीन",
+        "रूस",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to World Mineral Production data, China ranks first in coal production.",
+      "hi": "वर्ल्ड मिनरल प्रोडक्शन, 2019-2023 के अनुसार, वर्ष 2023 में सर्वाधिक कोयला उत्पादन में चीन का स्थान प्रथम है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p65_8_5",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a coal region of Germany?",
+      "hi": "निम्नलिखित में से कौन-सा एक जर्मनी का कोयला क्षेत्र नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Ruhr Valley",
+        "Lorraine Basin",
+        "Saar Basin",
+        "Aachen Basin",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "रूर घाटी",
+        "लॉरेन बेसिन",
+        "सार बेसिन",
+        "अचेन बेसिन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lorraine Basin is a major coal mining region located in France, not Germany. Ruhr, Saar, and Aachen basins are located in Germany.",
+      "hi": "लॉरेन बेसिन फ्रांस में स्थित एक प्रमुख कोयला क्षेत्र है, जबकि रूर, सार और अचेन बेसिन जर्मनी के प्रसिद्ध कोयला क्षेत्र हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p66_1_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The world-famous iron ore deposit named Kryvyi Rih is located in which country?",
+      "hi": "लौह अयस्क का क्रिवॉय रोग नामक विश्व प्रसिद्ध भंडार-स्थल किस देश में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Ukraine",
+        "Sweden",
+        "Belarus",
+        "None of the above"
+      ],
+      "hi": [
+        "यूक्रेन",
+        "स्वीडन",
+        "बेलारूस",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The world-famous iron ore deposit area named Kryvyi Rih is located in Ukraine. Iron ore was discovered in this region in the 18th century.",
+      "hi": "लौह अयस्क का क्रिवॉय रोग नामक विश्व प्रसिद्ध भंडार क्षेत्र यूक्रेन में स्थित है। इस क्षेत्र में लौह अयस्क की खोज 18वीं सदी में हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p66_2_2",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an iron ore?",
+      "hi": "निम्नलिखित में से कौन-सा लोहे का अयस्क है?"
+    },
+    "options": {
+      "en": [
+        "Cinnabar",
+        "Bauxite",
+        "Limonite",
+        "Chromite"
+      ],
+      "hi": [
+        "सिनेबार",
+        "बॉक्साइट",
+        "लिमोनाइट",
+        "क्रोमाइट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Among the given options, Limonite is an iron ore with the chemical formula FeO(OH).nH2O. Magnetite, Hematite, and Siderite are also major iron ores, while Cinnabar is an ore of mercury and Bauxite is an ore of aluminium.",
+      "hi": "प्रश्नगत विकल्पों में लिमोनाइट लोहे का अयस्क है। इसका रासायनिक सूत्र FeO(OH).nH2O है। मैग्नेटाइट, हेमेटाइट आदि लोहे के अन्य प्रमुख अयस्क हैं, जबकि सिनेबार मरकरी का और बॉक्साइट एल्युमीनियम का अयस्क है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p66_3_3",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The 'Rust Bowl' of the United States of America is related to which of the following regions?",
+      "hi": "संयुक्त राज्य अमेरिका का 'रस्ट बाउल' निम्नलिखित में से किस प्रदेश से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Great Lakes region",
+        "Alabama region",
+        "California region",
+        "Pittsburgh region",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ग्रेट लेक्स प्रदेश",
+        "अलाबामा प्रदेश",
+        "कैलिफोर्निया प्रदेश",
+        "पिट्सबर्ग प्रदेश",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Rust Bowl or Rust Belt is an economic region in the northeastern and midwestern US producing iron, including states like Illinois, Indiana, Michigan, Ohio, and Pennsylvania, which encompass the Great Lakes and Pittsburgh regions.",
+      "hi": "रस्ट बाउल या रस्ट बेल्ट संयुक्त राज्य अमेरिका का उत्तर-पूर्वी तथा मध्य-पश्चिमी लौह उत्पादन करनेवाला आर्थिक क्षेत्र है जिसमें ग्रेट लेक्स तथा पिट्सबर्ग प्रदेश आदि शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p66_4_4",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following minerals is found in Minas Gerais province of Brazil?",
+      "hi": "ब्राजील के मिनास गरेस प्रांत में निम्नलिखित में से कौन-सा खनिज मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Bauxite",
+        "Iron ore",
+        "Mica",
+        "Coal"
+      ],
+      "hi": [
+        "बॉक्साइट",
+        "लौह अयस्क",
+        "अभ्रक",
+        "कोयला"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Minas Gerais is a state in southeastern Brazil primarily known for its high-grade iron ore deposits, along with mining of bauxite, manganese, tin, gold, and gemstones.",
+      "hi": "मिनास गरेस ब्राजील के दक्षिण-पूर्वी क्षेत्र में स्थित राज्य है जो अपने उच्च स्तरीय लौह अयस्क भंडारों के लिए मुख्य रूप से जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p66_5_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which of the following countries was the annual production of gold highest in 2019 (in tonnes)?",
+      "hi": "निम्न देशों में से किस देश में 2019 में सालाना सबसे अधिक सोने का उत्पादन (टन में) हुआ?"
+    },
+    "options": {
+      "en": [
+        "Russia",
+        "Australia",
+        "China",
+        "United States of America",
+        "More than one of the above"
+      ],
+      "hi": [
+        "रूस",
+        "ऑस्ट्रेलिया",
+        "चीन",
+        "संयुक्त राज्य अमेरिका",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "China has been the top producer of gold globally. According to World Mineral Production statistics, China, Russia, Australia, and Canada are among the top gold producers.",
+      "hi": "प्रश्नकाल तथा वर्तमान में भी सोने का शीर्ष उत्पादक देश चीन है। वर्ल्ड मिनरल्स प्रोडक्शन के आंकड़ों के अनुसार शीर्ष उत्पादक देश चीन, रूस, ऑस्ट्रेलिया तथा कनाडा हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p66_6_2",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which activity takes place in Coolgardie, located in Western Australia?",
+      "hi": "निम्नलिखित में से कूलगार्डी में कौन-सी क्रिया संपन्न होती है?"
+    },
+    "options": {
+      "en": [
+        "Coal mining",
+        "Copper mining",
+        "Gold mining",
+        "Forestry",
+        "More than one of the above"
+      ],
+      "hi": [
+        "कोयला खनन",
+        "तांबा खनन",
+        "सोना खनन",
+        "वानिकी",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Coolgardie in Western Australia is famous for gold mining. Currently, it is popular among tourists as a 'Mining Ghost Town'.",
+      "hi": "पश्चिमी ऑस्ट्रेलिया में स्थित कूलगार्डी सोना खनन के लिए प्रसिद्ध है। वर्तमान में यह पर्यटकों के बीच 'Mining Ghost Town' के रूप में प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p66_7_3",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Johannesburg is famous for -",
+      "hi": "जोहॉन्सबर्ग विख्यात है-"
+    },
+    "options": {
+      "en": [
+        "Gold mining",
+        "Tin mining",
+        "Mica mining",
+        "Iron-ore mining"
+      ],
+      "hi": [
+        "स्वर्ण खनन हेतु",
+        "टिन खनन हेतु",
+        "अभ्रक खनन हेतु",
+        "लौह-अयस्क खनन हेतु"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Johannesburg is the capital of Gauteng province in South Africa and is world-famous for gold mining.",
+      "hi": "जोहॉन्सबर्ग दक्षिण अफ्रीका के गौटेंग प्रांत की राजधानी है। यह सोना खनन के लिए विश्व प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p67_1_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest producer of aluminium in the world?",
+      "hi": "विश्व में एल्युमीनियम का सबसे बड़ा उत्पादक है-"
+    },
+    "options": {
+      "en": [
+        "France",
+        "India",
+        "U.S.A.",
+        "Italy"
+      ],
+      "hi": [
+        "फ्रांस",
+        "भारत",
+        "यू.एस.ए.",
+        "इटली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to World Mineral Production data for 2019-2023, China is the top producer of primary aluminium, followed by Russia, India, Canada, and UAE.",
+      "hi": "वर्ल्ड मिनरल्स प्रोडक्शन 2019-2023 के आँकड़ों के अनुसार, चीन प्राथमिक एल्युमीनियम का शीर्ष उत्पादक है, उसके बाद रूस, भारत, कनाडा और यू.ए.ई. का स्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p67_2_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "'Tin' is found in-",
+      "hi": "'टिन' मिलता है-"
+    },
+    "options": {
+      "en": [
+        "Placer deposits",
+        "Metamorphic rocks",
+        "Felsic igneous rocks",
+        "All of the above"
+      ],
+      "hi": [
+        "प्लेसर निक्षेपों में",
+        "कायांतरित शैलों में",
+        "अल्पसिलिक आग्नेय शैलों में",
+        "इन सभी में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Tin obtained in the world is found in placer deposits, metamorphic rocks, and felsic/felsic-associated igneous rocks.",
+      "hi": "विश्व में प्राप्त होने वाला टिन (tin) प्लेसर निक्षेपों (Placer deposits), कायांतरित शैलों तथा अल्पसिलिक आग्नेय शैलों से प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p67_3_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Apart from the United States of America, which of the following is the next largest crude oil producer in the world?",
+      "hi": "संयुक्त राज्य अमेरिका के अतिरिक्त विश्व के निम्नलिखित देशों में से कौन-सा एक सबसे बड़ा कच्चा तेल उत्पादक है?"
+    },
+    "options": {
+      "en": [
+        "Russia",
+        "China",
+        "Saudi Arabia",
+        "Canada",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "रूस",
+        "चीन",
+        "सऊदी अरब",
+        "कनाडा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to World Mineral Production 2019-23 data, Russia and Saudi Arabia are the largest crude oil producers in the world after the USA.",
+      "hi": "वर्ल्ड मिनरल प्रोडक्शन वर्ष 2019-23 के अनुसार, वर्ष 2023 में USA के बाद क्रमशः रूस एवं सऊदी अरब कच्चे तेल के सबसे बड़े उत्पादक देश हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p67_4_2",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "In which country are oil reserves the largest?",
+      "hi": "तेल के कोश सबसे ज्यादा किस देश में हैं?"
+    },
+    "options": {
+      "en": [
+        "America",
+        "China",
+        "Russia",
+        "Venezuela",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अमेरिका",
+        "चीन",
+        "रूस",
+        "वेनेजुएला",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the 59th OPEC Annual Statistical Bulletin 2024, Venezuela holds the largest proven crude oil reserves (approx 303,008 million barrels), representing about 19.31% of the global total.",
+      "hi": "59वीं ओपेक वार्षिक सांख्यिकी बुलेटिन, 2024 के अनुसार वर्ष 2023 में कच्चे तेल के सबसे बड़े प्रमाणित भंडार वेनेजुएला (303008 मिलियन बैरल) में हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p67_5_3",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which is the highest oil exporting country?",
+      "hi": "सबसे अधिक तेल निर्यातक देश है-"
+    },
+    "options": {
+      "en": [
+        "Algeria",
+        "Iran",
+        "Nigeria",
+        "Saudi Arabia"
+      ],
+      "hi": [
+        "अल्जीरिया",
+        "ईरान",
+        "नाइजीरिया",
+        "सऊदी अरब"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the OPEC Annual Statistical Bulletin 2024, the top four crude petroleum exporting countries globally are Saudi Arabia, Russia, USA, and Iraq.",
+      "hi": "ओपेक वार्षिक सांख्यिकी बुलेटिन, 2024 के अनुसार, वर्ष 2023 में विश्व के शीर्ष चार क्रूड पेट्रोलियम निर्यातक देश क्रमशः सऊदी अरब, रूस, संयुक्त राज्य अमेरिका तथा इराक हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p67_7_2",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries is the largest producer of uranium in the world?",
+      "hi": "निम्नलिखित में से कौन-सा देश विश्व का सबसे अधिक यूरेनियम उत्पादन करने वाला देश है?"
+    },
+    "options": {
+      "en": [
+        "Kazakhstan",
+        "Canada",
+        "Australia",
+        "France",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कजाख्स्तान",
+        "कनाडा",
+        "ऑस्ट्रेलिया",
+        "फ्रांस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to World Nuclear Association data for 2024, Kazakhstan is the world's leading producer of uranium, followed by Canada and Namibia in second and third places.",
+      "hi": "वर्ल्ड न्यूक्लियर एसोसिएशन के वर्ष 2024 के आँकड़ों के अनुसार, विश्व में सर्वाधिक यूरेनियम का उत्पादन करने वाला देश कजाख्स्तान है। दूसरे एवं तीसरे स्थान पर क्रमशः कनाडा तथा नामीबिया हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p68_1_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following strictly comprise commercial sources of energy?<br>(a) Power, coal, oil, gas, hydroelectricity and uranium<br>(b) Coal, oil, firewood, vegetable waste and agricultural waste<br>(c) Power, coal, animal dung and firewood<br>(d) Coal, gas, oil and firewood",
+      "hi": "ऊर्जा के वाणिज्यिक स्रोतों में विशुद्धत: शामिल होते हैं-<br>(a) शक्ति‚ कोयला‚ तेल‚ गैस‚ जल-विद्युत और यूरेनियम<br>(b) कोयला‚ तेल‚ जलावन की लकड़ी‚ वनस्पति अवशेष और कृषि अवशेष<br>(c) शक्ति‚ कोयला‚ प्राणि-मल और जलावन की लकड़ी<br>(d) कोयला‚ गैस‚ तेल और जलावन की लकड़ी"
+    },
+    "options": {
+      "en": [
+        "Power, coal, oil, gas, hydroelectricity and uranium",
+        "Coal, oil, firewood, vegetable waste and agricultural waste",
+        "Power, coal, animal dung and firewood",
+        "Coal, gas, oil and firewood"
+      ],
+      "hi": [
+        "शक्ति‚ कोयला‚ तेल‚ गैस‚ जल-विद्युत और यूरेनियम",
+        "कोयला‚ तेल‚ जलावन की लकड़ी‚ वनस्पति अवशेष और कृषि अवशेष",
+        "शक्ति‚ कोयला‚ प्राणि-मल और जलावन की लकड़ी",
+        "कोयला‚ गैस‚ तेल और जलावन की लकड़ी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Commercial sources of energy strictly comprise power (electricity), coal, oil, gas, hydroelectricity and uranium, which are traded in the market. Traditional or non-commercial sources include firewood, animal dung and agricultural waste.",
+      "hi": "ऊर्जा के वाणिज्यिक स्रोतों में शक्ति (विद्युत), कोयला, तेल, गैस, जल-विद्युत और यूरेनियम शामिल हैं, जिनका व्यापार किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p68_2_1",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which of the following cities is the largest center for the trade of metals?",
+      "hi": "निम्नलिखित में से कौन-सा शहर धातु के व्यापार का सबसे बड़ा केंद्र है?"
+    },
+    "options": {
+      "en": [
+        "Johannesburg",
+        "New York",
+        "London",
+        "Singapore"
+      ],
+      "hi": [
+        "जोहॉन्सबर्ग",
+        "न्यू न्यूयॉर्क",
+        "लंदन",
+        "सिंगापुर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "London is the world's largest center for the trade of metals, hosting major international metal exchanges like the London Metal Exchange (LME).",
+      "hi": "लंदन, धातु के व्यापार का सबसे बड़ा केंद्र है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p68_3_1",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below the lists:<br>List-I (Railways)<br>A. European Trans-Continental Railway<br>B. Trans-Andean Railway<br>C. Trans-Siberian Railway<br>D. Orient Express<br>List-II (Route)<br>1. Paris to Istanbul<br>2. Leningrad to Vladivostok<br>3. Leningrad to Volgograd<br>4. Buenos Aires to Valparaiso<br>5. Paris to Warsaw",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग करके सही उत्तर का चयन कीजिए:<br>सूची-I (रेलवे)<br>A. यूरोपीय पार-महाद्वीपीय रेल<br>B. पार-एंडीज रेल<br>C. पार-साइबेरिया रेल<br>D. ओरिएंट एक्सप्रेस<br>सूची-II (मार्ग)<br>1. पेरिस से इस्तांबुल<br>2. लेनिनग्राद से व्लादिवोस्तोक<br>3. लेनिनग्राद से वोल्गोग्राद<br>4. ब्यूनस आयर्स से वालपरैजो<br>5. पेरिस से वारसॉ"
+    },
+    "options": {
+      "en": [
+        "A-5, B-4, C-2, D-1",
+        "A-1, B-4, C-3, D-2",
+        "A-5, B-1, C-2, D-3",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "hi": [
+        "A-5, B-4, C-2, D-1",
+        "A-1, B-4, C-3, D-2",
+        "A-5, B-1, C-2, D-3",
+        "A-1, B-2, C-3, D-4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "European Trans-Continental Railway runs from Paris to Warsaw, Trans-Andean Railway from Buenos Aires to Valparaiso, Trans-Siberian Railway from Leningrad to Vladivostok, and Orient Express from Paris to Istanbul.",
+      "hi": "सही सुमेलन इस प्रकार है: यूरोपीय पार-महाद्वीपीय रेल - पेरिस से वारसॉ, पार-एंडीज रेल - ब्यूनस आयर्स से वालपरैजो, पार साइबेरिया रेल - लेनिनग्राद से व्लादिवोस्तोक, ओरिएंट एक्सप्रेस - पेरिस से इस्तांबुल।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p68_4_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a port city?",
+      "hi": "निम्नलिखित में से कौन एक पत्तन नगर नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Tokyo",
+        "Canberra",
+        "New York",
+        "London"
+      ],
+      "hi": [
+        "टोक्यो",
+        "कैनबरा",
+        "न्यूयॉर्क",
+        "लंदन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Canberra is the inland capital city of Australia and is not a port city, whereas Tokyo, New York, and London are major coastal or tidal port cities.",
+      "hi": "कैनबरा (Canberra) जो ऑस्ट्रेलिया की वर्तमान राजधानी है, एक अंतर्देशीय शहर है और बंदरगाह नहीं है, जबकि अन्य सभी बंदरगाह नगर हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p68_5_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is known as the 'Coffee Port' of the world?",
+      "hi": "निम्नलिखित में से कौन-सा विश्व का ‘कहवा पत्तन’ के नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Sao Paulo",
+        "Santos",
+        "Rio de Janeiro",
+        "Buenos Aires",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "साओ पाउलो",
+        "सैंटोस",
+        "रियो डी जेनेरियो",
+        "ब्यूनस आयर्स",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Santos port in Brazil exports massive quantities of coffee, earning it the title of the world's coffee port or 'Coffee Port'.",
+      "hi": "सैंटोस (Santos) से अधिक मात्रा में कॉफी का निर्यात किए जाने के कारण इसे विश्व का कॉफी बंदरगाह या ‘कहवा पत्तन’ (Coffee Port) भी कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p68_6_1",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Where is 'Ground Zero' located?",
+      "hi": "‘ग्राउण्ड जीरो’ कहां है?"
+    },
+    "options": {
+      "en": [
+        "Greenwich",
+        "New York",
+        "Indira Point",
+        "Sriharikota"
+      ],
+      "hi": [
+        "ग्रीनविच",
+        "न्यूयार्क",
+        "इंदिरा प्वाइन्ट",
+        "श्रीहरिकोटा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Following the terrorist attacks on September 11, 2001, the site of the World Trade Center complex in New York City (including the Twin Towers) was designated as Ground Zero.",
+      "hi": "11 सितंबर, 2001 के आतंकवादी हमलों के बाद न्यूयॉर्क शहर के वर्ल्ड ट्रेड सेंटर परिसर की इमारतें ध्वस्त हो गईं थीं, जिसे 'ग्राउण्ड जीरो' नाम दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p69_2_4",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not visible?<br>(a) Moon<br>(b) Mars<br>(c) Venus<br>(d) Rahu",
+      "hi": "इनमें से कौन दिखता नहीं है?<br>(a) चंद्र<br>(b) मंगल<br>(c) शुक्र<br>(d) राहु"
+    },
+    "options": {
+      "en": [
+        "Moon",
+        "Mars",
+        "Venus",
+        "Rahu"
+      ],
+      "hi": [
+        "चंद्र",
+        "मंगल",
+        "शुक्र",
+        "राहु"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "We can see five planets from Earth: Mercury, Venus, Mars, Jupiter, and Saturn, along with the Moon. Rahu is not a celestial body, hence it cannot be seen.",
+      "hi": "पृथ्वी से पांच ग्रहों को हम देख सकते हैं; जैसे- बुध, शुक्र, मंगल, बृहस्पति और शनि, जबकि राहु कोई खगोलीय पिंड नहीं है, अतः राहु को नहीं देखा जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p69_5_7",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "'Kraal' is a type of built structure found in -<br>(a) South Africa<br>(b) South America<br>(c) Eastern Europe<br>(d) Western Australia<br>(e) None of the above / More than one of the above",
+      "hi": "‘क्राल’ एक प्रकार की निर्मित संरचना है-<br>(a) दक्षिणी अफ्रीका की<br>(b) दक्षिणी अमेरिका की<br>(c) पूर्वी यूरोप की<br>(d) पश्चिमी ऑस्ट्रेलिया की<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "South Africa",
+        "South America",
+        "Eastern Europe",
+        "Western Australia",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "दक्षिणी अफ्रीका की",
+        "दक्षिणी अमेरिका की",
+        "पूर्वी यूरोप की",
+        "पश्चिमी ऑस्ट्रेलिया की",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "'Kraal' refers to the hut-like structures generally built in circular shapes around cattle enclosures made of wood and bushes in South Africa.",
+      "hi": "‘क्राल’ (Kraal) दक्षिणी अफ्रीका में लकड़ियों एवं झाड़ियों आदि से मवेशियों के बाड़ों के चारों ओर सामान्यतः गोलाई में बनाई गई झोपड़ीनुमा संरचनाओं को कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p69_6_8",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Shoes / Fashion Accessories)<br>A. Beret<br>B. Stilettos<br>C. Aviators<br>D. Chignon<br>E. Brogue<br>List-II (Description)<br>1. A type of men's shoes<br>2. A type of sunglasses<br>3. A type of cap<br>4. A type of women's shoes<br>5. A type of hairstyle",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:<br>सूची-I (जूते/फैशन-सहायक सामग्री)<br>A. बेरेट<br>B. स्टिलेटोज<br>C. एविएटर्स<br>D. चिग्रोन<br>E. ब्रॉग<br>सूची-II (विवरण)<br>1. पुरुषों के जूते का एक प्रकार<br>2. एक प्रकार का धूप का चश्मा<br>3. एक प्रकार की टोपी<br>4. महिलाओं के जूते का एक प्रकार<br>5. एक प्रकार का केश-विन्यास"
+    },
+    "options": {
+      "en": [
+        "(a) 1 2 3 4 5",
+        "(b) 3 2 1 4 5",
+        "(c) 3 4 2 5 1",
+        "(d) 5 3 2 4 1"
+      ],
+      "hi": [
+        "(a) 1 2 3 4 5",
+        "(b) 3 2 1 4 5",
+        "(c) 3 4 2 5 1",
+        "(d) 5 3 2 4 1"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The correct matching is: Beret - A type of cap (3), Stilettos - A type of women's shoes (4), Aviators - A type of sunglasses (2), Chignon - A type of hairstyle (5), Brogue - A type of men's shoes (1). Hence, option (c) is correct.",
+      "hi": "सही सुमेलन इस प्रकार है: बेरेट - एक प्रकार की टोपी (3), स्टिलेटोज - महिलाओं के जूते का एक प्रकार (4), एविएटर्स - एक प्रकार का धूप का चश्मा (2), चिग्रोन - एक प्रकार का केश-विन्यास (5), ब्रॉग - पुरुषों के जूते का एक प्रकार (1)। अतः विकल्प (c) सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p70_1_9",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher Exam",
+      "date": "3 July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What are Mula, Marakat and Bolan?",
+      "hi": "मुला, मरकत और बोलन क्या हैं?"
+    },
+    "options": {
+      "en": [
+        "Cities of Kashmir",
+        "Mountain passes",
+        "Mountain peaks",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कश्मीर के शहर",
+        "पर्वतीय दर्रे",
+        "पर्वत चोटियां",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mula, Marakat and Bolan are mountain passes located in Pakistan. Swat Valley is also known as Marakat Valley, and Bolan Pass is situated in the Balochistan province of Pakistan.",
+      "hi": "मुला, मरकत और बोलन पर्वतीय दर्रे हैं जो पाकिस्तान में स्थित हैं। स्वात घाटी को मरकत घाटी भी कहा जाता है, तथा बोलन दर्रा पाकिस्तान के बलूचिस्तान प्रांत में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p70_2_10",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "65th Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "65th Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Approximately what fraction of the total number of large dams in the world is located in which country?",
+      "hi": "दुनिया के कुल बड़े बांधों की संख्या का लगभग आधा हिस्सा किस देश में है?"
+    },
+    "options": {
+      "en": [
+        "India",
+        "Russia",
+        "United States of America",
+        "Canada",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भारत",
+        "रूस",
+        "संयुक्त राज्य अमेरिका",
+        "कनाडा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the International Commission on Large Dams (ICOLD), approximately 40 percent of the world's total large dams are located in China, making none of the standard options (a to d) correct individually.",
+      "hi": "इंटरनेशनल कमीशन ऑन लार्ज डैम्स के अनुसार, दुनिया के कुल बड़े बांधों की संख्या का लगभग 40 प्रतिशत चीन में है, जिसके कारण विकल्प (a) से (d) में से कोई भी सही उत्तर नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p70_3_11",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a correct statement regarding the natural resources of Japan?",
+      "hi": "जापान के प्राकृतिक संसाधनों के बारे में एक सटीक कथन कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Japan has used the sea on a large scale for fishing.",
+        "Large reserves of petroleum are located in the northern part of Japan.",
+        "Japan has large fertile plains which are suitable for growing crops.",
+        "Large reserves of coal and iron ore are located in the mountainous region."
+      ],
+      "hi": [
+        "जापान ने बड़े पैमाने पर मछली पकड़ने के लिए समुद्र का इस्तेमाल किया है।",
+        "पेट्रोलियम के बड़े भंडार जापान के उत्तरी भाग में स्थित हैं।",
+        "जापान में बड़े उपजाऊ मैदान हैं, जो अनाज उगाने के लिए उपयुक्त हैं।",
+        "कोयले और लौह-अयस्क के बड़े भंडार पर्वतीय क्षेत्र में स्थित हैं।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Marine fish are among the most prominent natural resources of Japan, and fishing is an important economic activity there. Mineral resources are found in very small quantities.",
+      "hi": "जापान के प्राकृतिक संसाधनों में सर्वाधिक प्रमुख समुद्री मछलियां हैं तथा मत्स्यन वहां की महत्वपूर्ण आर्थिक गतिविधि है, जबकि खनिज संसाधन काफी कम मात्रा में पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p70_4_12",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not responsible for industrial development in Japan?",
+      "hi": "जापान में औद्योगिक विकास के लिए निम्नलिखित कारकों में से कौन-सा उत्तरदायी नहीं है?"
+    },
+    "options": {
+      "en": [
+        "High level of technology",
+        "Abundance of mineral resources",
+        "Skilled labor",
+        "Efficient transport system"
+      ],
+      "hi": [
+        "उच्‍च स्तर की प्रौद्योगिकी",
+        "खनिज संसाधनों की बहुलता",
+        "कुशल श्रम",
+        "दक्ष परिवहन प्रणाली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Japan lacks mineral resources, though it has high technology, skilled labor, and an efficient transport system that drove its industrial development.",
+      "hi": "जापान में उद्योगों का विकास कुशल श्रम और दक्ष परिवहन प्रणाली के कारण हुआ है, परंतु वहां खनिज संसाधनों की बहुलता का अभाव है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p70_5_13",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which country is Oymyakon, generally considered the coldest human inhabited area in the world, located?",
+      "hi": "सामान्यत: विश्व का सबसे सर्द मानव निवास क्षेत्र ओयमयाकोन किस देश में है?"
+    },
+    "options": {
+      "en": [
+        "Mongolia",
+        "Russia",
+        "Greenland",
+        "Iceland"
+      ],
+      "hi": [
+        "मंगोलिया",
+        "रूस",
+        "ग्रीनलैंड",
+        "आइसलैंड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Oymyakon, the world's coldest permanently inhabited human settlement, is located in Russia along the Indigirka River in the Sakha (Yakutiya) Republic.",
+      "hi": "विश्व का सबसे सर्द मानव निवास क्षेत्र ओयमयाकोन रूस के साखा/याकूतिया गणराज्य में इंडिगिर्का नदी के तट पर अवस्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p71_2_16",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The first man to set foot on the moon was-<br>(a) Leonov<br>(b) Neil Armstrong<br>(c) Michael Collins<br>(d) James Van Allen<br>(e) None of the above / More than one of the above",
+      "hi": "पहला आदमी, जिसने चांद पर अपना पैर रखा था, है-<br>(a) लीओनोव<br>(b) नील आर्मस्ट्रॉन्ग<br>(c) माइकेल कॉलिंस<br>(d) जेम्स वैन ऐलन<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Leonov",
+        "Neil Armstrong",
+        "Michael Collins",
+        "James Van Allen",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लीओनोव",
+        "नील आर्मस्ट्रॉन्ग",
+        "माइकेल कॉलिंस",
+        "जेम्स वैन ऐलन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "American astronaut Neil Armstrong became the first man to land on the Moon on July 20, 1969, during the Apollo 11 mission.",
+      "hi": "20 जुलाई, 1969 को नील आर्मस्ट्रॉन्ग चांद पर उतरने वाले पहले आदमी थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p71_5_19",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "'Golden Triangle' refers to-<br>(a) A federation of gold-producing countries<br>(b) Bermuda Triangle where the sea glow is golden<br>(c) The opium-producing region of Thailand, Myanmar, etc.<br>(d) A smuggling trio based on Afghanistan, Iran, and Pakistan",
+      "hi": "‘स्वर्णिम त्रिकोण’ का तात्पर्य है-<br>(a) स्वर्ण-उत्पादक देशों का एक संघ<br>(b) बरमूडा त्रिकोण जहां समुद्र की आभा स्वर्णिम है<br>(c) थाईलैंड, म्यांमार आदि के नशीले पदार्थों का उत्पादन करने वाले क्षेत्र से<br>(d) अफगानिस्तान, ईरान तथा पाकिस्तान पर आधारित तस्कर तिकड़ी"
+    },
+    "options": {
+      "en": [
+        "A federation of gold-producing countries",
+        "Bermuda Triangle where the sea glow is golden",
+        "The opium-producing region of Thailand, Myanmar, etc.",
+        "A smuggling trio based on Afghanistan, Iran, and Pakistan"
+      ],
+      "hi": [
+        "स्वर्ण-उत्पादक देशों का एक संघ",
+        "बरमूडा त्रिकोण जहां समुद्र की आभा स्वर्णिम है",
+        "थailand, म्यांमार आदि के नशीले पदार्थों का उत्पादन करने वाले क्षेत्र से",
+        "अफगानिस्तान, ईरान तथा पाकिस्तान पर आधारित तस्कर तिकड़ी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Golden Triangle is a mountainous region in Southeast Asia where the borders of Thailand, Laos, and Myanmar meet. The term was coined in 1971 by US Deputy Assistant Secretary of State Marshall Green due to its association with opium production and trafficking.",
+      "hi": "स्वर्णिम त्रिकोण दक्षिण-पूर्वी एशिया का एक पर्वतीय क्षेत्र है, जहां थाईलैंड, लाओस तथा म्यांमार की सीमाएं मिलती हैं। अवैध अफीम की खेती और व्यापार से जुड़े इस क्षेत्र को 'स्वर्णिम त्रिकोण' नाम वर्ष 1971 में अमेरिकी विदेश उप-सचिव मार्शल ग्रीन ने दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
   }
 ];

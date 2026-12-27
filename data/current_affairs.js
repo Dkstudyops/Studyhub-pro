@@ -3217,5 +3217,58 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
       "en": "India's Avahan program committed over 338 million between 2003 and 2014, preventing an estimated 600,000 new HIV infections, making it one of the largest private health interventions in global history!",
       "hi": "भारत के 'आवाहन' कार्यक्रम में 2003 से 2014 के बीच 338 मिलियन डॉलर से अधिक का निवेश किया गया, जिसने अनुमानित 6 लाख से अधिक नए एचआईवी संक्रमणों को रोका!"
     }
+  },
+  {
+    "id": "gc_geography_p71_3_17",
+    "subject": "Current Affairs",
+    "topic": "Defence & International",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries is the largest buyer of American arms?<br>(a) Israel<br>(b) Saudi Arabia<br>(c) Taiwan<br>(d) Pakistan",
+      "hi": "निम्नलिखित देशों में कौन अमेरिकी शस्त्रों का सबसे बड़ा खरीददार है?<br>(a) इस्राइल<br>(b) सऊदी अरब<br>(c) ताइवान<br>(d) पाकिस्तान"
+    },
+    "options": {
+      "en": [
+        "Israel",
+        "Saudi Arabia",
+        "Taiwan",
+        "Pakistan"
+      ],
+      "hi": [
+        "इस्राइल",
+        "सऊदी अरब",
+        "ताइवान",
+        "पाकिस्तान"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "At the time of the original exam, option (b) Saudi Arabia was the correct answer. According to SIPRI Yearbook 2025, the top three major arms exporters during 2020-24 are the USA, France, and Russia, while the top three importers are Ukraine, India, and Qatar.",
+      "hi": "प्रश्नकाल में विकल्प (b) सही उत्तर था। SIPRI YearBook, 2025 के अनुसार, वर्ष 2020-24 के मध्य विश्व के तीन बड़े हथियार निर्यातक देश संयुक्त राज्य अमेरिका, फ्रांस और रूस हैं, जबकि 3 बड़े आयातक देश क्रमशः यूक्रेन, भारत और कतर हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];

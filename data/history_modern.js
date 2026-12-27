@@ -1531,5 +1531,59 @@ window.STUDYHUB_SHARDS["history_modern.js"] = [
       "hi": "'तिलक स्वराज फंड' एक बड़ी सफलता थी, जिसने जून 1921 तक 1 करोड़ रुपये से अधिक एकत्र किए, जो उस समय एक बहुत बड़ी राशि थी। यह फंड असहयोग आंदोलन के लिए वित्तीय आधार प्रदान करने में सहायक था, जिसने साबित किया कि भारतीय जनता आर्थिक रूप से संघर्ष का समर्थन करने के लिए तैयार थी।"
     },
     "subSubject": "Modern"
+  },
+  {
+    "id": "gc_geography_p71_4_18",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which was the first republic of the former Soviet Union to declare itself independent?<br>(a) Russia<br>(b) Estonia<br>(c) Lithuania<br>(d) Ukraine",
+      "hi": "पूर्व सोवियत संघ का कौन-सा पहला गणराज्य था, जिसने अपने को स्वतंत्र घोषित किया?<br>(a) रूस<br>(b) एस्टोनिया<br>(c) लिथुआनिया<br>(d) यूक्रेन"
+    },
+    "options": {
+      "en": [
+        "Russia",
+        "Estonia",
+        "Lithuania",
+        "Ukraine"
+      ],
+      "hi": [
+        "रूस",
+        "एस्टोनिया",
+        "लिथुआनिया",
+        "यूक्रेन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lithuania was the first republic to declare independence from the Soviet Union (USSR) on March 11, 1990.",
+      "hi": "पूर्व सोवियत संघ (USSR) से स्वयं को सर्वप्रथम स्वतंत्र घोषित करने वाला गणराज्य लिथुआनिया था, जिसने 11 मार्च, 1990 को स्वतंत्रता की घोषणा की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
   }
 ];

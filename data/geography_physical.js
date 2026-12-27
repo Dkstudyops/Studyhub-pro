@@ -2580,5 +2580,829 @@ window.STUDYHUB_SHARDS["geography_physical.js"] = [
       "hi": ""
     },
     "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p61_7_1",
+    "subject": "Geography",
+    "topic": "Atmosphere & Winds",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The 'Ozone Layer' refers to:",
+      "hi": "‘ओजोन परत’ बताती है-"
+    },
+    "options": {
+      "en": [
+        "Atmospheric condition of Antarctica",
+        "A modern discovery made on Saturn",
+        "A layer about 10-20 km below the Earth's surface",
+        "A layer of atmosphere 15-20 kilometers above the Earth's surface",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "अंटार्कटिका की वायुमंडलीय स्थिति",
+        "शनि ग्रह पर की गई एक आधुनिक खोज",
+        "पृथ्वी की सतह से लगभग 10-20 किमी. नीचे की परत",
+        "पृथ्वी की सतह से 15-20 किलोमीटर ऊपर वायुमंडल की परत",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "This question was starred by BPSC due to inadequate or flawed option specifications regarding the exact height and atmospheric layers of the ozone layer (which primarily resides in the stratosphere between 15-35 km).",
+      "hi": "यह प्रश्न BPSC द्वारा विकल्पों की त्रुटिपूर्ण या अपर्याप्त संरचना के कारण स्टार-चिह्नित किया गया था, क्योंकि ओजोन परत मुख्य रूप से समताप मंडल में लगभग 15 से 35 किमी की ऊँचाई पर पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p62_1_2",
+    "subject": "Geography",
+    "topic": "Atmosphere & Winds",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Height of the ozone layer above the Earth's surface -",
+      "hi": "पृथ्वी की सतह के ऊपर ओजोन परत की ऊंचाई -"
+    },
+    "options": {
+      "en": [
+        "15-20 km.",
+        "40-50 km.",
+        "70-80 km.",
+        "110-120 km.",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "15-20 किमी.",
+        "40-50 किमी.",
+        "70-80 किमी.",
+        "110-120 किमी.",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The ozone layer is predominantly found in the lower part of the stratosphere at an altitude of 15-35 km. Since the printed options do not contain the precise range 15-35 km as a single clean option matching standard textbook facts, this question was starred by BPSC.",
+      "hi": "ओजोन परत मुख्य रूप से समतापमंडल के निचले भाग में 15-35 किमी. की ऊंचाई पर पाई जाती है। चूंकि मुद्रित विकल्पों में सही सीमा स्पष्ट रूप से नहीं दी गई है, इसलिए इसे BPSC द्वारा स्टार-चिह्नित किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p62_2_1",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Clear nights are colder than cloudy nights because of -",
+      "hi": "साफ रातें, मेघीय रातों की अपेक्षा अधिक ठंडी होती हैं-"
+    },
+    "options": {
+      "en": [
+        "Condensation",
+        "Radiation",
+        "Insolation",
+        "Conduction"
+      ],
+      "hi": [
+        "संघनन के कारण",
+        "विकिरण के कारण",
+        "आपतन के कारण",
+        "चालन के कारण"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Water vapor present in the atmosphere absorbs outgoing terrestrial radiation during cloudy nights, making them warmer. On clear nights, due to lack of water vapor, terrestrial radiation easily escapes into space, making clear nights colder.",
+      "hi": "मेघीय रातों में वायुमंडल में जलवाष्प बहिर्गामी पार्थिव विकिरण को अवशोषित कर लेती है जिससे रातें गर्म महसूस होती हैं। साफ रातों में जलवाष्प की कमी के कारण पार्थिव विकिरण आसानी से अंतरिक्ष में चला जाता है जिससे रातें ठंडी होती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p62_3_1",
+    "subject": "Geography",
+    "topic": "Atmosphere & Winds",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Roaring Forties, Furious Fifties, and Shrieking Sixties winds blow in which hemisphere of the Earth?",
+      "hi": "गरजने वाली चालीसा, क्रुद्ध पचासा, चीखने वाली साठा पवनें पृथ्वी के किस गोलार्द्ध में चलती हैं?"
+    },
+    "options": {
+      "en": [
+        "Northern Hemisphere",
+        "Southern Hemisphere",
+        "Eastern Hemisphere",
+        "Western Hemisphere",
+        "More than one of the above"
+      ],
+      "hi": [
+        "उत्तरी गोलार्द्ध",
+        "दक्षिणी गोलार्द्ध",
+        "पूर्वी गोलार्द्ध",
+        "पश्चिमी गोलार्द्ध",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Roaring Forties, Furious Fifties, and Shrieking Sixties are strong westerly winds found in the Southern Hemisphere. They are named based on their extreme velocity and uninterrupted path over vast oceans in the south.",
+      "hi": "गरजने वाली चालीसा, क्रुद्ध पचासा, चीखने वाली साठा पवनें पृथ्वी के दक्षिणी गोलार्द्ध में चलती हैं। दक्षिणी गोलार्द्ध में पछुवा पवनों की प्रचंडता के आधार पर इन्हें यह नाम प्रदान किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p62_4_1",
+    "subject": "Geography",
+    "topic": "Forest & Wildlife Conservation",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Dense forests on Earth are mostly found near -",
+      "hi": "पृथ्वी पर घने (Dense) वन अधिकतर मिलते हैं-"
+    },
+    "options": {
+      "en": [
+        "Equator",
+        "Tropic of Cancer",
+        "Tropic of Capricorn",
+        "Poles"
+      ],
+      "hi": [
+        "विषुवत रेखा के पास",
+        "कर्क रेखा के पास",
+        "मकर रेखा के पास",
+        "ध्रुवों के पास"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Dense tropical evergreen rainforests are primarily found near the equator between 10 degree North and 10 degree South latitudes. Major regions include the Amazon Basin, Congo Basin, and Southeast Asia Basin.",
+      "hi": "पृथ्वी पर घने वन मुख्यतः विषुवत रेखा के पास मिलते हैं। उष्णकटिबंधीय सदाबहार वर्षावनों का विस्तार विषुवत रेखा के पास 10 डिग्री उत्तर से 10 डिग्री दक्षिण अक्षांशों के मध्य पाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p62_5_2",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The main soil developed in the coniferous forest regions of Taiga is -",
+      "hi": "टैगा के कोणधारी वन प्रदेशों में विकसित होने वाली मुख्य मृदा है -"
+    },
+    "options": {
+      "en": [
+        "Chernozem",
+        "Podzol",
+        "Chestnut",
+        "None of the above"
+      ],
+      "hi": [
+        "चेरनोजेम",
+        "पॉडजोल",
+        "चेस्टनट",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The soil developed in the coniferous forest regions of Taiga is known as Podzol. This soil is formed by the process of podzolization and is found in most regions of Canada, Alaska, and the former Soviet Union.",
+      "hi": "टैगा के कोणधारी वन प्रदेशों में विकसित होने वाली मृदा को पॉडजोल मृदा कहते हैं। इस मृदा का निर्माण पॉडजोलीकरण द्वारा होता है तथा यह कनाडा, अलास्का और पूर्व सोवियत संघ के अधिकांश क्षेत्रों में पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p62_6_3",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which country in the world is the largest producer and exporter of softwood and wood pulp?",
+      "hi": "विश्व का कौन-सा देश मुलायम लड़की एवं लड़की की लुगदी का सबसे बड़ा उत्पादक एवं निर्यातक है?"
+    },
+    "options": {
+      "en": [
+        "U.S.A.",
+        "Norway",
+        "Sweden",
+        "Canada"
+      ],
+      "hi": [
+        "यू.एस.ए.",
+        "नॉर्वे",
+        "स्वीडन",
+        "कनाडा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to FAO World Food and Agriculture Statistical Yearbook data, the United States and Canada rank among the leading global producers of wood pulp and forest products, with historical context identifying Canada as a primary softwood producer.",
+      "hi": "प्रश्नकाल के दौरान कनाडा सही उत्तर था, हालांकि हालिया एफएओ (FAO) आँकड़ों के अनुसार संयुक्त राज्य अमेरिका भी शीर्ष उत्पादकों में शामिल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p63_1_1",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which of the following regions is Mediterranean climate not prevalent?<br>(a) Central Chile<br>(b) Cape Town<br>(c) Adelaide<br>(d) Pampas<br>(e) None of the above / More than one of the above",
+      "hi": "निम्न में से किस क्षेत्र में भूमध्य सागरीय जलवायु प्रचलित नहीं है?<br>(a) मध्य चिली<br>(b) केप टाउन<br>(c) एडिलेड<br>(d) पम्पाज<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Central Chile",
+        "Cape Town",
+        "Adelaide",
+        "Pampas",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मध्य चिली",
+        "केप टाउन",
+        "एडिलेड",
+        "पम्पाज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mediterranean climate (Csa and Csb according to Köppen) is found in Central Chile, Cape Town (South Africa), and Adelaide (Australia). On the other hand, the Pampas region is a temperate grassland.",
+      "hi": "मध्य चिली, केप टाउन (दक्षिण अफ्रीका) तथा एडिलेड (ऑस्ट्रेलिया) में भूमध्य सागरीय जलवायु (कोपेन के अनुसार Csa तथा Csb) पाई जाती है, जबकि पम्पाज क्षेत्र समशीतोष्ण का क्षेत्र है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p63_2_2",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Match the following:<br>List-I (Climate Condition)<br>A. Extremely Hot<br>B. Extremely Cold<br>C. Extremely Rainy<br>D. Extremely Dry<br>List-II (Place)<br>1. Chile<br>2. Cherrapunji<br>3. Antarctica<br>4. Sahara<br>Code:<br>A B C D<br>(a) 1 2 3 4<br>(b) 4 3 2 1<br>(c) 2 3 1 4<br>(d) 3 2 4 1",
+      "hi": "सुमेलित करिए-<br>सूची-I (जलवायु परिस्थिति)<br>A. अत्यधिक गर्म<br>B. अत्यधिक ठंडा<br>C. अत्यधिक वर्षा<br>D. अत्यधिक सूखा<br>सूची-II (स्थान)<br>1. चिली<br>2. चेरापूंजी<br>3. अंटार्कटिका<br>4. सहारा<br>कूट:<br>A B C D<br>(a) 1 2 3 4<br>(b) 4 3 2 1<br>(c) 2 3 1 4<br>(d) 3 2 4 1"
+    },
+    "options": {
+      "en": [
+        "(a) 1 2 3 4",
+        "(b) 4 3 2 1",
+        "(c) 2 3 1 4",
+        "(d) 3 2 4 1"
+      ],
+      "hi": [
+        "(a) 1 2 3 4",
+        "(b) 4 3 2 1",
+        "(c) 2 3 1 4",
+        "(d) 3 2 4 1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct matching is: Extremely Hot - Sahara Desert, Extremely Cold - Antarctica, Extremely Rainy - Cherrapunji, Extremely Dry - Chile. Currently, Mawsynram in Meghalaya is the wettest place in the world.",
+      "hi": "प्रश्नगत जलवायु परिस्थितियों एवं दिए गए स्थानों का सही सुमेलन इस प्रकार है: अत्यधिक गर्म - सहारा मरुस्थल, अत्यधिक ठंडा - अंटार्कटिका, अत्यधिक वर्षा - चेरापूंजी, अत्यधिक सूखा - चिली। वर्तमान में विश्व में सर्वाधिक वर्षावाला स्थान मेघालय राज्य में स्थित मॉसिनराम है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p63_3_1",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The process of 'Leaching' is related to?<br>(a) Heavy rainfall regions<br>(b) Minerals and soil<br>(c) Plant roots<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "‘निक्षालन’ प्रक्रिया संबंधित है?<br>(a) भारी वर्षा क्षेत्र से<br>(b) खनिज और मिट्टी से<br>(c) पौधों की जड़ों से<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Heavy rainfall regions",
+        "Minerals and soil",
+        "Plant roots",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भारी वर्षा क्षेत्र से",
+        "खनिज और मिट्टी से",
+        "पौधों की जड़ों से",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Through the process of leaching, soluble nutrients present in the soil dissolve in water and percolate down into lower layers along with seeping water. This phenomenon is more prominent in high rainfall areas of India.",
+      "hi": "निक्षालन प्रक्रिया के द्वारा मिट्टी में विद्यमान घुलनशील पोषक तत्व पानी में घुल जाते हैं और पानी के साथ रिसते हुए मिट्टी में से होकर नीचे के स्तरों में पहुंच जाते हैं। भारत के अधिक वर्षा वाले क्षेत्रों में यह घटना अधिक होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p63_4_2",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Typical development of Terra Rossa takes place in that region which contains-<br>(a) Limestone<br>(b) Syenite<br>(c) Granite<br>(d) Sandstone",
+      "hi": "टेरारोसा का प्रारूपिक विकास उस भू-भाग में होता है, जिसमें-<br>(a) चूना पत्थर होता है।<br>(b) साइनाइट होता है।<br>(c) ग्रेनाइट होता है।<br>(d) बलुआ पत्थर होता है।"
+    },
+    "options": {
+      "en": [
+        "Limestone",
+        "Syenite",
+        "Granite",
+        "Sandstone"
+      ],
+      "hi": [
+        "चूना पत्थर होता है।",
+        "साइनाइट होता है।",
+        "ग्रेनाइट होता है।",
+        "बलुआ पत्थर होता है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Terra Rossa is a type of red clay soil formed by the weathering of limestone and dolomite rocks. It contains a mixture of clay and sand along with iron oxide.",
+      "hi": "टेरारोसा एक प्रकार की लाल चिकनी मृदा है, जिसका निर्माण चूना पत्थर एवं डोलोमाइट वाली चट्टानों के अपक्षय से होता है। इसमें क्ले एवं सैंड के मिश्रण होते हैं, जिसमें लौह ऑक्साइड होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p69_1_3",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Geodesy is the science related to -<br>(a) Dating of terrestrial rocks<br>(b) Measurement of the dimensions of the Earth<br>(c) Measurement of the height and depression of the Earth<br>(d) Recording of changes made by the crust<br>(e) None of the above / More than one of the above",
+      "hi": "जियोडेसी वह विज्ञान है, जो संबंधित है-<br>(a) स्थलीय चट्टान की डेटिंग से<br>(b) पृथ्वी के आयाम की माप से<br>(c) पृथ्वी की ऊंचाई और डिप्रेशन की माप से<br>(d) क्रस्ट द्वारा किए गए परिवर्तनों की रिकॉर्डिंग से<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Dating of terrestrial rocks",
+        "Measurement of the dimensions of the Earth",
+        "Measurement of the height and depression of the Earth",
+        "Recording of changes made by the crust",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "स्थलीय चट्टान की डेटिंग से",
+        "पृथ्वी के आयाम की माप से",
+        "पृथ्वी की ऊंचाई और डिप्रेशन की माप से",
+        "क्रस्ट द्वारा किए गए परिवर्तनों की रिकॉर्डिंग से",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Geodesy is the science of accurately measuring and understanding the Earth's three fundamental properties: its geometric shape, its orientation in space, and its gravity field. Thus, it is related to the measurement of the dimensions of the Earth.",
+      "hi": "जियोडेसी पृथ्वी के तीन मूलभूत गुणों को सटीक रूप से मापने और समझने का विज्ञान है: पृथ्वी का ज्यामितीय आकार, अंतरिक्ष में पृथ्वी का अभिविन्यास और पृथ्वी का गुरुत्वाकर्षण क्षेत्र। इस प्रकार जियोडेसी वह विज्ञान है, जो पृथ्वी के आयामों की माप से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p69_3_5",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Stalactite and stalagmite landforms are formed by -<br>(a) Wind<br>(b) Underground water<br>(c) Ice<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "स्टैलेक्टाइट एवं स्टैलेग्माइट स्थलाकृतियां बनती हैं-<br>(a) पवन द्वारा<br>(b) भूमिगत जल द्वारा<br>(c) बर्फ द्वारा<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Wind",
+        "Underground water",
+        "Ice",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पवन द्वारा",
+        "भूमिगत जल द्वारा",
+        "बर्फ द्वारा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Stalactites and stalagmites are cave formations created by underground water. Stalactites hang down from the cave ceiling like icicles, tapering at the bottom, while stalagmites grow upwards from the cave floor from dripping lime-mixed water.",
+      "hi": "स्टैलेक्टाइट एवं स्टैलेग्माइट गुफा संरचना भूमिगत जल द्वारा निर्मित होती हैं। स्टैलेक्टाइट विभिन्न मोटाइयों के लटकते हुए हिमस्तंभ जैसे होते हैं, जबकि स्टैलेग्माइट कंदराओं के फर्श से ऊपर की तरफ बढ़ते हैं जो चूना मिश्रित जल से बनते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p69_4_6",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the process of continuously adding new layers?<br>(a) Convection<br>(b) Subduction<br>(c) Earthquake<br>(d) Seafloor spreading",
+      "hi": "लगातार नई परत जोड़ने वाली प्रक्रिया निम्नलिखित में से कौन-सी है?<br>(a) संवहन<br>(b) निम्नस्खलन (सबडक्शन)<br>(c) भूकंप<br>(d) समुद्रतल का फैलाव"
+    },
+    "options": {
+      "en": [
+        "Convection",
+        "Subduction",
+        "Earthquake",
+        "Seafloor spreading"
+      ],
+      "hi": [
+        "संवहन",
+        "निम्नस्खलन (सबडक्शन)",
+        "भूकंप",
+        "समुद्रतल का फैलाव"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Seafloor spreading is the continuous process of adding new layers to the ocean floor. This hypothesis was proposed by Harry H. Hess in the 1960s and published in 1962 in a research paper titled 'History of Ocean Basins'.",
+      "hi": "लगातार नई परत जोड़ने वाली प्रक्रिया समुद्रतल का फैलाव (Seafloor spreading) है। इस परिकल्पना का प्रतिपादन हैरी एच. हेस (1960s) ने किया था और इसे 1962 में 'हिस्ट्री ऑफ ओशन बेसिनस' शीर्षक से शोध पत्र में प्रकाशित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p71_1_15",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Dalmatian coast is-<br>(a) Intermontane<br>(b) Piedmont<br>(c) Karst-type piedmont<br>(d) River depositional",
+      "hi": "डालमेटियन तट है-<br>(a) अंतरपर्वतीय<br>(b) पर्वत-पदीय<br>(c) कार्स्टजन्य पर्वत-पदीय<br>(d) नदी निक्षेपजन्य"
+    },
+    "options": {
+      "en": [
+        "Intermontane",
+        "Piedmont",
+        "Karst-type piedmont",
+        "River depositional"
+      ],
+      "hi": [
+        "Intermontane",
+        "Piedmont",
+        "Karst-type piedmont",
+        "River depositional"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Dalmatian coast is primarily located along the Adriatic Sea in Croatia, Southern Europe, and is a classic example of a karst-type piedmont coast. It was formed due to tectonic faulting and rising sea levels following the end of the ice age.",
+      "hi": "डालमेटियन तट मुख्य रूप से दक्षिणी यूरोप के क्रोएशिया में एड्रियाटिक सागर के किनारे स्थित है और यह एक कार्स्टजन्य पर्वत-पदीय तट का उदाहरण है। इसका निर्माण हिमयुग के अंत के बाद विवर्तनिक गतिविधियों (Fault) और समुद्र के स्तर में वृद्धि के परिणामस्वरूप हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
   }
 ];

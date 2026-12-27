@@ -163,5 +163,113 @@ window.STUDYHUB_SHARDS["geography_indian_2.js"] = [
       "hi": ""
     },
     "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p64_4_1",
+    "subject": "Geography",
+    "topic": "Linguistic Diversity of India",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Esperanto is -",
+      "hi": "एस्पेरांटो (Esperanto) है-"
+    },
+    "options": {
+      "en": [
+        "Highest mountain in Latin America",
+        "Port city of Spain",
+        "Name of a sport",
+        "An artificial language created to serve as a world language"
+      ],
+      "hi": [
+        "लैटिन अमेरिका का सर्वोच्च पर्वत",
+        "स्पेन का बंदरगाह नगर",
+        "एक खेल का नाम",
+        "विश्व भाषा के रूप में कार्य करने के लिए बनाई गई एक कृत्रिम भाषा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Esperanto language was developed by L.L. Zamenhof as an auxiliary language for international communication.",
+      "hi": "अंतरराष्ट्रीय संपर्क हेतु सहायक भाषा के रूप में एस्पेरांटो भाषा का विकास एल.एल. जामेनहॉफ ने किया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p64_5_2",
+    "subject": "Geography",
+    "topic": "Linguistic Diversity of India",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The dominant languages spoken in Switzerland are -",
+      "hi": "स्विट्जरलैंड में बोली जाने वाली प्रधान भाषाएं हैं-"
+    },
+    "options": {
+      "en": [
+        "German only",
+        "French only",
+        "German and French only",
+        "German, French and Italian"
+      ],
+      "hi": [
+        "केवल जर्मन",
+        "केवल फ्रेंच",
+        "जर्मन और फ्रेंच केवल",
+        "जर्मन, फ्रेंच और इटालियन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The four official national languages of Switzerland are German, French, Romansh, and Italian.",
+      "hi": "स्विट्जरलैंड की चार आधिकारिक राष्ट्रीय भाषाएं- जर्मन, फ्रेंच, रोमांश तथा इटालियन हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
   }
 ];

@@ -345,5 +345,59 @@ window.STUDYHUB_SHARDS["geography_general.js"] = [
       "hi": "मोहो की खोज 1909 में हुई थी जब एंड्रिया मोहोरोविचिक ने ज़ाग्रेब में आए एक स्थानीय भूकंप के भूकंपीय डेटा का विश्लेषण किया था। उन्होंने देखा कि सिस्मोग्राम में P-तरंगों के दो अलग-अलग सेट दिखाई दे रहे थे, जिससे यह साबित हुआ कि पृथ्वी का आंतरिक भाग एक समान (homogeneous) होने के बजाय परतों में विभाजित है।"
     },
     "subSubject": "General"
+  },
+  {
+    "id": "gc_geography_p68_7_2",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Space Mission) with<br>List-II (Discovery/Target) and select the correct answer using the code given below:<br>List-I<br>a. Cassini-Huygens<br>b. Juno<br>c. Artemis<br>d. Veritas<br>List-II<br>1. Jupiter<br>2. Saturn and its rings<br>3. Venus<br>4. Human spaceflight - Moon to Mars",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए:<br>सूची-I (अंतरिक्ष मिशन)<br>a. कैसिनी-ह्यूजेंस<br>b. जूनो<br>c. आर्टेमिस<br>d. वेरिटास<br>सूची-II (खोज)<br>1. बृहस्पति<br>2. शनि और उसके वलय<br>3. शुक्र<br>4. मानव अंतरिक्ष उड़ान- चंद्रमा से मंगल ग्रह तक"
+    },
+    "options": {
+      "en": [
+        "(a) 3, (b) 1, (c) 2, (d) 4",
+        "(a) 2, (b) 1, (c) 4, (d) 3",
+        "(a) 1, (b) 2, (c) 3, (d) 4",
+        "(a) 4, (b) 3, (c) 1, (d) 2"
+      ],
+      "hi": [
+        "(a) 3, (b) 1, (c) 2, (d) 4",
+        "(a) 2, (b) 1, (c) 4, (d) 3",
+        "(a) 1, (b) 2, (c) 3, (d) 4",
+        "(a) 4, (b) 3, (c) 1, (d) 2"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Cassini-Huygens explored Saturn and its rings, Juno explores Jupiter, Artemis is NASA's program for human spaceflight to the Moon and onwards to Mars, and Veritas is a mission to study Venus.",
+      "hi": "कैसिनी-ह्यूजेंस शनि और उसके वलय से संबंधित है, जूनो बृहस्पति का अध्ययन करता है, आर्टेमिस चंद्रमा से मंगल तक मानव अंतरिक्ष उड़ान कार्यक्रम है, और वेरिटास शुक्र ग्रह से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "General"
   }
 ];
