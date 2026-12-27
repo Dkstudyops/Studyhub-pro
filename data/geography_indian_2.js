@@ -109,5 +109,59 @@ window.STUDYHUB_SHARDS["geography_indian_2.js"] = [
       "hi": "1971 में पत्रकार डॉन होएफ़र द्वारा 'सिलिकॉन वैली' शब्द गढ़ा गया था, जो आधार सामग्री के रूप में सिलिकॉन का उपयोग करने वाली सेमीकंडक्टर कंपनियों की उच्च सांद्रता का वर्णन करने के लिए था—जिसने विडंबना यह है कि बागों से भरी कृषि घाटी को दुनिया का डिजिटल केंद्र बना दिया।"
     },
     "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p50_3_1",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "BPSC",
+      "stage": "71st Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "71st Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "There are two volcanic islands in the Indian territory:",
+      "hi": "भारतीय क्षेत्र में दो ज्वालामुखी द्वीप है :"
+    },
+    "options": {
+      "en": [
+        "Kavaratti and New Moore",
+        "Bitra and Kavaratti",
+        "Pamban and Barren",
+        "Narcondam and Barren"
+      ],
+      "hi": [
+        "कावारत्ती एवं न्यु मूर",
+        "बितरा एवं कावारत्ती",
+        "पम्बन एवं बैरन",
+        "नारकोण्डम एवं बैरन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Barren Island and Narcondam Island are the two recognized volcanic islands in India, both located in the Andaman Sea. Barren Island is India's only active volcano.",
+      "hi": "भारत में केवल दो ज्वालामुखीय द्वीप माने जाते हैं- बैरन द्वीप और नारकोण्डम द्वीप। बैरन द्वीप भारत का एकमात्र सक्रिय ज्वालामुखी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
   }
 ];

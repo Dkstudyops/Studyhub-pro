@@ -444,5 +444,2141 @@ window.STUDYHUB_SHARDS["geography_physical.js"] = [
       "hi": "पृथ्वी को सूर्य से केवल एक घंटे में इतनी ऊर्जा (लगभग 4.3 x 10²⁰ जूल) प्राप्त होती है, जितनी पूरी मानव आबादी एक वर्ष में वैश्विक स्तर पर खपत करती है, जो यह रेखांकित करता है कि सौर विकिरण के एक छोटे से अंश का उपयोग करना भी वैश्विक ऊर्जा संकट को स्थायी रूप से हल कर सकता है।"
     },
     "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p48_2_1",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The longest day in the Southern Hemisphere is-",
+      "hi": "दक्षिणी गोलार्द्ध में सबसे बड़ा दिन है-"
+    },
+    "options": {
+      "en": [
+        "22 June",
+        "22 December",
+        "21 March",
+        "22 September"
+      ],
+      "hi": [
+        "22 जून",
+        "22 दिसंबर",
+        "21 मार्च",
+        "22 सितंबर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the Northern Hemisphere, 21-22 December is the shortest day and 20-21 June is the longest day. Conversely, in the Southern Hemisphere, 22 December is the longest day and 21 June is the shortest day.",
+      "hi": "उत्तरी गोलार्द्ध में 21/22 दिसंबर को वर्ष का सबसे छोटा दिन तथा 20/21 जून को सबसे लंबा दिन होता है। इसके विपरीत दक्षिणी गोलार्द्ध में 22 दिसंबर को सबसे बड़ा दिन तथा 21 जून को सबसे छोटा दिन होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p48_3_2",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The shortest day of the year in the Northern Hemisphere is-",
+      "hi": "उत्तरी गोलार्द्ध में वर्ष का सबसे छोटा दिन होता है-"
+    },
+    "options": {
+      "en": [
+        "21 December",
+        "22 December",
+        "21 June",
+        "22 June"
+      ],
+      "hi": [
+        "21 दिसंबर",
+        "22 दिसंबर",
+        "21 जून",
+        "22 जून"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "December 22 experiences the winter solstice in the Northern Hemisphere, marking the shortest day of the year.",
+      "hi": "उत्तरी गोलार्द्ध में 22 दिसंबर को वर्ष का सबसे छोटा दिन (शीतकालीन अयनांत) होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p48_4_1",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "\"The pieces of the crust constantly and slowly flow due to movement in the mantle.\" What is this theory called?",
+      "hi": "‘‘भूपटल के टुकड़े मेंटल में गति द्वारा निरंतर, धीमी गति से प्रवाहित होते हैं।’’ इस सिद्धांत को क्या कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Plate boundary theory",
+        "Continental drift theory",
+        "Pangaea theory",
+        "Plate tectonics theory"
+      ],
+      "hi": [
+        "प्लेट सीमा सिद्धांत",
+        "महाद्वीपीय बहाव सिद्धांत",
+        "पैंजिया सिद्धांत",
+        "प्लेट टेक्टॉनिक्स सिद्धांत"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the plate tectonics theory, the Earth's crust is divided into several major and minor plates that float and move independently over the asthenosphere.",
+      "hi": "प्लेट टेक्टॉनिक्स सिद्धांत के अनुसार, पृथ्वी की भू-पर्पटी अनेक छोटी-बड़ी प्लेटों में विभक्त है जो दुर्बलमंडल पर स्वतंत्र रूप से संचलन करती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p48_5_2",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who developed the Continental Drift Theory?",
+      "hi": "महाद्वीपीय बहाव का सिद्धांत किसके द्वारा विकसित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "J.J. Wilson",
+        "A. Wegener",
+        "Du Toit",
+        "H. Hess",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "जे.जे. विल्सन",
+        "ए. वेगेनर",
+        "डु टोइट",
+        "एच. हेस",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Continental Drift Theory was developed by Alfred Wegener. He proposed that around 200 million years ago, Pangaea began to break up into Laurasia and Gondwanaland.",
+      "hi": "महाद्वीपीय बहाव का सिद्धांत (Continental drift theory) एल्फ्रेड वेगेनर द्वारा विकसित किया गया था। उनके अनुसार लगभग 20 करोड़ वर्ष पहले पैंजिया का विभाजन हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p48_6_3",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the southern continent broken from Pangaea called?",
+      "hi": "पैंजिया से टूटे हुए दक्षिणी महाद्वीप को क्या कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Pacific Ocean",
+        "Laurasia",
+        "Gondwanaland",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रशांत महासागर",
+        "लॉरेशिया",
+        "गोंडवानालैंड",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Pangaea first broke into two large continental masses: Laurasia (northern landmass) and Gondwanaland (southern landmass).",
+      "hi": "पैंजिया पहले दो बड़े महाद्वीपीय पिंडों लॉरेशिया (उत्तरी भूखंड) और गोंडवानालैंड (दक्षिणी भूखंड) के रूप में विभक्त हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p48_7_4",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "How did the continents drift apart?",
+      "hi": "महाद्वीप अलग कैसे हुए?"
+    },
+    "options": {
+      "en": [
+        "Due to volcanic eruption",
+        "Due to tectonic activity",
+        "Due to folding and faulting of rocks",
+        "All of the above"
+      ],
+      "hi": [
+        "ज्वालामुखी फूटने से",
+        "विवर्तनिक क्रिया से",
+        "चट्टानों के वलन और भ्रंशन से",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Continents drifted apart as a result of tectonic activities and plate movements driven by forces within the Earth's interior.",
+      "hi": "महाद्वीपों का विस्थापन विवर्तनिक क्रियाओं (Tectonic activities) और पृथ्वी के आंतरिक बलों के प्रभाव के परिणामस्वरुप हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p49_1_5",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which elements are predominant in the formation of the earth's internal layer 'Nife'?",
+      "hi": "पृथ्वी की आंतरिक परत 'नीफे' के निर्माण में किन तत्वों की प्रचुरता है?"
+    },
+    "options": {
+      "en": [
+        "Silica and Aluminium",
+        "Silica and Magnesium",
+        "Basalt and Silica",
+        "Nickel and Ferrum",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सिलिका और एल्युमीनियम",
+        "सिलिका और मैग्नीशियम",
+        "बेसाल्ट और सिलिका",
+        "निकेल और फेरम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The internal layer of the earth known as Nife is predominantly composed of nickel and iron (ferrum). The word NIFE is an abbreviation formed from Ni (Nickel) and Fe (Ferrous / Iron).",
+      "hi": "पृथ्वी की आंतरिक परत 'नीफे' के निर्माण में निकेल और फेरम (लौह) तत्वों की प्रचुरता है। नीफे, निकेल और फेरम (लोहा) का संक्षिप्राक्षर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p49_2_6",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who among the following presented the concept of geographical cycle of erosion?",
+      "hi": "भौगोलिक अपरदन चक्र की संकल्पना इनमें से किसने प्रस्तुत की है?"
+    },
+    "options": {
+      "en": [
+        "A. Holmes",
+        "W.M. Davis",
+        "S.W. Wooldridge",
+        "Kober",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ए. होल्म",
+        "डब्ल्यू.एम. डेविस",
+        "एस.डब्ल्यू. वूल्ड्रिज",
+        "कोबर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "W.M. Davis (William Morris Davis) propounded the geographical cycle of erosion. Walther Penck presented a critical-alternative model to Davis's theory, naming it 'Morphological Analysis'.",
+      "hi": "डब्ल्यू.एम. डेविस (विलियम मोरिस डेविस) ने भौगोलिक अपरदन चक्र की संकल्पना प्रस्तुत की है, वहीं वाल्टर पेंक ने डेविस के सिद्धांत का आलोचनात्मक-वैकल्पिक दृष्टिकोण प्रस्तुत करते हुए एक मॉडल प्रस्तुत किया, जिसे उन्होंने नाम दिया 'मॉर्फोलॉजिकल एनालिसिस'."
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p49_3_7",
+    "subject": "Geography",
+    "topic": "Indian Physiography",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Cocos Plate is found between which of the following?",
+      "hi": "कोकोस प्लेट किनके मध्य पायी जाती है?"
+    },
+    "options": {
+      "en": [
+        "Central America and Pacific Plate",
+        "South America and Pacific Plate",
+        "Red Sea and Persian Gulf",
+        "Asian Plate and Pacific Plate",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मध्य अमेरिका तथा प्रशांत प्लेट",
+        "दक्षिणी अमेरिका तथा प्रशांत प्लेट",
+        "लाल सागर तथा फारस की खाड़ी",
+        "एशियाई प्लेट तथा प्रशांत प्लेट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Cocos Plate is an oceanic tectonic plate beneath the Pacific Ocean off the west coast of Central America, bounded by the Cocos Ridge and the Pacific Plate.",
+      "hi": "'कोकोस प्लेट' मध्य अमेरिका तथा प्रशांत प्लेट के मध्य पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p49_4_8",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Folding process is a result of which of the following?",
+      "hi": "वलन-क्रिया किसका परिणाम है?"
+    },
+    "options": {
+      "en": [
+        "Epeirogenic force",
+        "Geostrophic (Coriolis) force",
+        "Mountain-building force",
+        "Exogenic force"
+      ],
+      "hi": [
+        "महादेशजनक बल",
+        "भू-विक्षेपीय (कोरिऑलिस) बल",
+        "पर्वत-निर्माणकारी बल",
+        "बहिर्जात बल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mountain-building forces (horizontal movements) act under endogenic forces of the earth. These include compressive and tensile forces, where compressive forces bend rock strata, forming anticlines and synclines.",
+      "hi": "पृथ्वी के अंतर्जात बलों के अंतर्गत पर्वत-निर्माणकारी बल (क्षैतिज संचलन) भी आता है। इसके तहत दो प्रकार के बल कार्य करते हैं- संपीडन बल व तनाव बल। संपीडन बल से चट्टानों की परतें मुड़ जाती हैं, जिसे 'वलन' कहते हैं। ऊपर उठे भाग को 'अपनति' और नीचे धंसे हुए भाग को 'अभिनति' कहते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p49_5_1",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is true for sedimentary rocks?",
+      "hi": "अवसादी शैलों के लिए निम्नलिखित में से कौन-सा कथन सत्य है?"
+    },
+    "options": {
+      "en": [
+        "These are rocks whose structure depends on temperature and pressure",
+        "These rocks are crystalline",
+        "These rocks are deposited in strata",
+        "These rocks cannot be formed in water"
+      ],
+      "hi": [
+        "ये वे शैलें हैं जिनकी संरचना ताप तथा दाब पर निर्भर करती हैं",
+        "ये शैलें क्रिस्टलीय हैं",
+        "ये शैलें स्तरों में निक्षेपित हैं",
+        "ये शैलें जल में नहीं निर्मित हो सकती हैं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sedimentary rocks are formed by the accumulation and deposition of debris obtained from the weathering and erosion of rocks in water bodies or by wind and glaciers. They are characterized by distinct layers or strata containing fossils.",
+      "hi": "परतदार या अवसादी चट्टानों (Sedimentary Rocks) का निर्माण चट्टानों की टूट-फूट से प्राप्त मलबे (Debris) के जल में जमा होते रहने से होता है। भूपृष्ठ पर फैली अवसादी शैलों में परतें पाई जाती हैं; अर्थात ये स्तरों में निक्षेपित होती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p49_6_2",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rocks is not a metamorphic rock?",
+      "hi": "निम्नलिखित चट्टानों में से कौन-सा एक कायान्तरित चट्टान नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Quartzite",
+        "Gneiss",
+        "Dolomite",
+        "None of the above"
+      ],
+      "hi": [
+        "क्वाटर्जाइट",
+        "नीस",
+        "डोलोमाइट",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Among the given options, dolomite is a sedimentary rock (composed of calcium magnesium carbonate). Gneiss is formed by the metamorphism of granite, and quartzite is formed from quartz-rich sandstone.",
+      "hi": "दिए गए विकल्पों में डोलोमाइट परतदार चट्टान है। नीस, ग्रेनाइट के तथा क्वाट्र्जाइट क्वार्ट्ज समृद्ध सैंडस्टोन के रूपांतरण से बनता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p49_7_3",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is true for igneous rocks?",
+      "hi": "आग्नेय चट्टानों के लिए निम्नलिखित में कौन-सा कथन सत्य है?"
+    },
+    "options": {
+      "en": [
+        "They contain very few fossils",
+        "They are porous for water",
+        "They are both crystalline and non-crystalline",
+        "These rocks do not contain silica"
+      ],
+      "hi": [
+        "इनमें पुराजीवाश्म बहुत कम होते हैं",
+        "वे जल के लिए सरंध्र होती हैं",
+        "वे क्रिस्टलीय तथा अक्रिस्टलीय दोनों ही होती हैं",
+        "इन चट्टानों में सिलिका नहीं होती है"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Igneous rocks are formed by the cooling and solidification of molten magma or lava. They can exhibit both crystalline structures (when cooled slowly inside the earth) and non-crystalline or glassy structures (when cooled rapidly on the surface).",
+      "hi": "आग्नेय चट्टानों का निर्माण पिघले हुए मैग्मा या लावा के ठंडा होने से होता है और ये क्रिस्टलीय तथा अक्रिस्टलीय दोनों रूप में पाई जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p50_1_4",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Igneous rocks are formed by the cooling and solidification of molten magma in the interior of the earth and lava in the exterior part. Which type of rock is formed by the cooling and solidification of lava?",
+      "hi": "लावा के ठंडा होने और ठोस होने से किस प्रकार की चट्टान बनती है?"
+    },
+    "options": {
+      "en": [
+        "Igneous",
+        "Sedimentary",
+        "Crystal",
+        "Metamorphic"
+      ],
+      "hi": [
+        "इग्नियस",
+        "तलछटी",
+        "क्रिस्टल",
+        "रूपांतरित"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Igneous rocks are formed by the cooling and solidification of magma inside the earth or lava on the surface. These rocks lack strata and fossils, and can be both crystalline and non-crystalline.",
+      "hi": "आग्नेय चट्टानें पृथ्वी के आंतरिक भाग में पिघले मैग्मा एवं बाह्य भाग में लावा के ठंडा एवं ठोस होने से बनती हैं। इनमें परतें और पुराजीवाश्म नहीं पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p50_2_5",
+    "subject": "Geography",
+    "topic": "Minerals & Ores",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Minerals are deposited in the strata of which of the following rocks?",
+      "hi": "खनिज निम्नलिखित में से किस चट्टान के स्तर में जमा होता है?"
+    },
+    "options": {
+      "en": [
+        "Sedimentary rock",
+        "Metamorphic rock",
+        "Igneous rock",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अवसादी चट्टान",
+        "रूपांतरित चट्टान",
+        "आग्नेय चट्टान",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Minerals are found deposited in sedimentary or layered rocks. Sedimentary rocks are formed by the accumulation of debris resulting from the weathering and breakdown of rocks in water bodies.",
+      "hi": "अवसादी चट्टान या परतदार चट्टानों में खनिज जमा होता है। अवसादी चट्टानों का निर्माण चट्टानों की टूट-फूट से प्राप्त मलबे के जल में जमा रहने से होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p50_8_1",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher / Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher / Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is used to measure the intensity of an earthquake?",
+      "hi": "निम्नलिखित में से कौन-सा भूकंप की गहनता नापने हेतु उपयोग में लाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Richter scale",
+        "Mercalli scale",
+        "Great Harbor wave",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "रिक्टर पैमाना",
+        "मरकेली पैमाना",
+        "महान हार्बर तरंग",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Mercalli scale is used to measure the intensity of an earthquake, whereas the Richter scale is used to measure its magnitude.",
+      "hi": "भूकंप की तीव्रता/गहनता मापने के लिए मरकेली पैमाना का प्रयोग किया जाता है, जबकि भूकंप का परिमाण मापने के लिए रिक्टर पैमाने का उपयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p51_5_5",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The Arctic region and the Antarctic continent are located close to which of the following?<br>(a) Amazon Basin<br>(b) Sahara Desert<br>(c) North and South Poles<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "आर्कटिक क्षेत्र और अंटार्कटिका महाद्वीप किसके निकट स्थित हैं?<br>(a) अमेजन बेसिन<br>(b) सहारा रेगिस्तान<br>(c) उत्तरी और दक्षिणी ध्रुव<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Amazon Basin",
+        "Sahara Desert",
+        "North and South Poles",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अमेजन बेसिन",
+        "सहारा रेगिस्तान",
+        "उत्तरी और दक्षिणी ध्रुव",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Arctic region and the Antarctic continent are located near the North and South Poles respectively. The Arctic region is primarily an oceanic area, while Antarctica is the fifth largest continent.",
+      "hi": "आर्कटिक क्षेत्र और अंटार्कटिका महाद्वीप क्रमशः उत्तरी और दक्षिणी ध्रुव के निकट स्थित हैं। आर्कटिक क्षेत्र महासागरीय भाग है, जबकि अंटार्कटिका पाँचवाँ बड़ा महाद्वीप है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p51_7_2",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The highest peaks of the world are found in which type of mountains?<br>(a) Old fold mountains<br>(b) Young fold mountains<br>(c) Relict mountains<br>(d) Block mountains",
+      "hi": "विश्व की सबसे ऊंची चोटियां किस प्रकार के पर्वतों में पाई जाती हैं?<br>(a) प्राचीन मोड़दार पर्वत<br>(b) नवीन मोड़दार पर्वत<br>(c) अवशिष्ट पर्वत<br>(d) ब्लॉक पर्वत"
+    },
+    "options": {
+      "en": [
+        "Old fold mountains",
+        "Young fold mountains",
+        "Relict mountains",
+        "Block mountains"
+      ],
+      "hi": [
+        "प्राचीन मोड़दार पर्वत",
+        "नवीन मोड़दार पर्वत",
+        "अवशिष्ट पर्वत",
+        "ब्लॉक पर्वत"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Young fold mountains (such as the Himalayas, Alps, Andes, Rockies) contain the highest mountain peaks in the world due to ongoing tectonic uplift.",
+      "hi": "विश्व की सबसे ऊंची चोटियां नवीन मोड़दार पर्वतों (जैसे हिमालय, रॉकीज, एंडीज आदि) में पाई जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p52_1_3",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a young fold mountain?",
+      "hi": "निम्नलिखित में से कौन-सा युवा वलित पर्वत नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Aravalli",
+        "Andes",
+        "Appalachian",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अरावली",
+        "एंडीज",
+        "अप्लेशियन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Fold mountains are formed due to folding in the upper layers of the Earth's crust. Young fold mountains include the Himalayas and the Alps, whereas ancient fold mountains include the Aravalli (India), Appalachian (North America), and Ural mountains (Russia). Therefore, both Aravalli and Appalachian are old fold mountains, making the correct option 'More than one of the above' (d).",
+      "hi": "वलित पर्वत वे पर्वत हैं, जो पृथ्वी की परत के ऊपरी भागों में वलन के फलस्वरूप बनते हैं। नवीन वलित पर्वत - हिमालय, आल्प्स आदि हैं, जबकि प्राचीन वलित पर्वत - अरावली (भारत), अप्लेशियन (उत्तरी अमेरिका) और यूराल पर्वत (रूस) आदि हैं। इस प्रकार अरावली और अप्लेशियन दोनों प्राचीन पर्वत हैं, अतः विकल्प (d) 'उपर्युक्त में से एक से अधिक' सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p52_5_7",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Pennines (Europe), Appalachians (America), and Aravalli (India) are examples of:",
+      "hi": "पेन्नाइन (यूरोप), अप्लेशियन (अमेरिका) और अरावली (भारत) उदाहरण हैं-"
+    },
+    "options": {
+      "en": [
+        "Young mountain ranges",
+        "Old mountain ranges",
+        "Block mountain ranges",
+        "Fold mountain ranges"
+      ],
+      "hi": [
+        "युवा पर्वत श्रृंखला के",
+        "पुरानी पर्वत श्रृंखला के",
+        "ब्लॉक पर्वत श्रृंखला के",
+        "फोल्ड पर्वत श्रृंखला के"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Pennines in Europe, the Appalachians in North America, and the Aravalli in India are classic examples of old or ancient fold mountain ranges.",
+      "hi": "पेन्नाइन (यूरोप), अप्लेशियन (अमेरिका) और अरावली (भारत) प्राचीन पर्वत श्रृंखलाओं के उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p53_1_1",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The probability of having a desert on Earth is highest near-<br>(a) Zero degree latitude<br>(b) 23 degree latitude<br>(c) 50 degree latitude<br>(d) 70 degree latitude",
+      "hi": "पृथ्वी पर मरुभूमि होने की संभावना अधिक रहती है-<br>(a) शून्य अंश अक्षांश के पास<br>(b) 23º अक्षांश के पास<br>(c) 50º अक्षांश के पास<br>(d) 70º अक्षांश के पास"
+    },
+    "options": {
+      "en": [
+        "Zero degree latitude",
+        "23 degree latitude",
+        "50 degree latitude",
+        "70 degree latitude"
+      ],
+      "hi": [
+        "शून्य अंश अक्षांश के पास",
+        "23º अक्षांश के पास",
+        "50º अक्षांश के पास",
+        "70º अक्षांश के पास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Tropical desert climate on Earth extends between 15 degree to 30 degree latitudes. High air pressure near 30 degree latitudes causes descending air and clear weather year-round, which is conducive to desert formation.",
+      "hi": "पृथ्वी पर उष्ण शुष्क मरुस्थलीय जलवायु का विस्तार 15º-30º अक्षांशों के बीच मिलता है। 30º अक्षांशों के आस-पास उच्च वायु दाब पाए जाने के कारण हवाएं ऊपर से नीचे उतरती रहती हैं, जिससे वर्षभर मौसम साफ बना रहता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p53_5_5",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In desert regions, the formation of 'Mushroom Rock' is an example of-<br>(a) Abrasion<br>(b) Soil erosion<br>(c) Deflation<br>(d) Friction<br>(e) None of the above / More than one of the above",
+      "hi": "रेगिस्तानी क्षेत्र में 'मशरूम शैल' का निर्माण किसका उदाहरण है?<br>(a) अपघर्षण<br>(b) भूक्षरण<br>(c) अपस्फीति<br>(d) रगड़<br>(e) उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Abrasion",
+        "Soil erosion",
+        "Deflation",
+        "Friction",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अपघर्षण",
+        "भूक्षरण",
+        "अपस्फीति",
+        "रगड़",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mushroom rock formation in desert regions is an example of abrasion. It is an erosional landform created when wind-borne particles cause greater erosion on the lower parts of rock formations.",
+      "hi": "रेगिस्तानी क्षेत्र में 'मशरूम शैल' (छत्रक शैल) का निर्माण अपघर्षण का उदाहरण है। यह एक अपरदनात्मक स्थलाकृति है जिसमें चट्टानों के निचले भागों में अधिक कटाव होने के कारण ऐसी आकृति बनती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p55_7_1",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The part of the Earth's surface covered by water is approximately -",
+      "hi": "पृथ्वी की सतह का वह भाग जो पानी से ढका है, लगभग -"
+    },
+    "options": {
+      "en": [
+        "One-fourth",
+        "Half",
+        "Two-thirds",
+        "Three-fifths (3/5)",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एक-चौथाई है",
+        "आधा है",
+        "दो-तिहाई है",
+        "तीन-पांचवां (3/5) है",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Approximately more than two-thirds of the Earth's surface is covered by water.",
+      "hi": "पृथ्वी की सतह पर पानी से ढका भाग लगभग दो-तिहाई से अधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p56_1_2",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "A ridge with a length of 64,000 km and a width of 2,000 km to 2,400 km passes through the middle of the North and South Atlantic Ocean basins, enters the Indian Ocean basin, and then enters the South Pacific Ocean basin between Australia and Antarctica. This ridge is-<br>(a) Socotra-Lakshadweep - Chagos Ridge<br>(b) Pacific - Antarctica Ridge<br>(c) Dolphin - Challenger Ridge<br>(d) Mid - Oceanic Ridge",
+      "hi": "64,000 किमी. लंबाई एवं 2,000 किमी. से 2,400 किमी. चौड़ाई वाला एक कटक उत्तरी एवं दक्षिणी अटलांटिक महासागरीय द्रोणियों के मध्य से गुजरता हुआ हिंद महासागरीय द्रोणी और फिर ऑस्ट्रेलि या तथा अंटारटि्क का के बीच से दक्षिणी प्रशांत महासागरीय द्रोणी में प्रवेश करता है। यह कटक है-<br>(a) सोकोत्रा लक्षद्वीप - चैगोस कटक<br>(b) प्रशांत - अंटार्कटिका कटक<br>(c) डॉल्फिन - चैलेंजर कटक<br>(d) मध्य - महासागरीय कटक"
+    },
+    "options": {
+      "en": [
+        "Socotra-Lakshadweep - Chagos Ridge",
+        "Pacific - Antarctica Ridge",
+        "Dolphin - Challenger Ridge",
+        "Mid - Oceanic Ridge"
+      ],
+      "hi": [
+        "सोकोत्रा लक्षद्वीप - चैगोस कटक",
+        "प्रशांत - अंटार्कटिका कटक",
+        "डॉल्फिन - चैलेंजर कटक",
+        "मध्य - महासागरीय कटक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Mid-Oceanic Ridge is a continuous underwater mountain system that extends for approximately 65,000 km across the Arctic, Atlantic, Indian, and Pacific Oceans. It is the single largest geological feature on the Earth's surface.",
+      "hi": "मध्य महासागरीय कटक ग्लोब के चारों ओर लगभग 65000 किमी. की लंबाई में आर्कटिक, अटलांटिक, हिंद महासागर और प्रशांत महासागर में फैला है। यह पृथ्वी की सतह का अकेला सबसे विशाल भूगर्भिक लक्षण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p56_2_3",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Where is the 'Ninety East Ridge' located?<br>(a) Pacific Ocean<br>(b) Indian Ocean<br>(c) Atlantic Ocean<br>(d) Arctic Ocean",
+      "hi": "‘नाइंटी ईस्ट रिज’ कहां पर स्थित है?<br>(a) प्रशांत महासागर<br>(b) हिंद महासागर<br>(c) अंध महासागर<br>(d) आर्कटिक महासागर"
+    },
+    "options": {
+      "en": [
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean"
+      ],
+      "hi": [
+        "प्रशांत महासागर",
+        "हिंद महासागर",
+        "अंध महासागर",
+        "आर्कटिक महासागर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Ninety East Ridge (90 degrees East Ridge) is a aseismic ridge located in the Indian Ocean, named so because it runs nearly along the 90th meridian east.",
+      "hi": "नाइंटी ईस्ट रिज (90º East Ridge) हिंद महासागर में स्थित एक कटक का नाम है, जो लगभग 90वें पूर्वी देशांतर के सहारे स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p56_3_4",
+    "subject": "Geography",
+    "topic": "Earth's Interior & Discontinuities",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The Sunda Trench is located parallel to which island?<br>(a) Java<br>(b) Maldives<br>(c) Sumatra<br>(d) Mauritius<br>(e) None of the above / More than one of the above",
+      "hi": "सुंडा ट्रेंच किस द्वीप के समांतर स्थित है?<br>(a) जावा<br>(b) मालदीव<br>(c) सुमात्रा<br>(d) मॉरीशस<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Java",
+        "Maldives",
+        "Sumatra",
+        "Mauritius",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जावा",
+        "मालदीव",
+        "सुमात्रा",
+        "मॉरीशस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Sunda Trench is located in the Indian Ocean, and its extension is mainly parallel to both Sumatra and Java islands of the Indonesian archipelago. Since multiple correct islands (Java and Sumatra) are involved, option (e) is correct.",
+      "hi": "सुंडा ट्रेंच हिंद महासागर में अवस्थित है। इसका विस्तार मुख्यत: इंडोनेशिया द्वीपसमूह के सुमात्रा एवं जावा द्वीपों के समांतर है। एक से अधिक सही विकल्प होने के कारण (e) सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p56_4_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The Mississippi Delta is an example of-<br>(a) Arcuate Delta<br>(b) Bird-Foot Delta<br>(c) Estuarine Delta<br>(d) Truncated Delta",
+      "hi": "मिसीसिपी डेल्टा उदाहरण है-<br>(a) चापाकर डेल्टा का<br>(b) अंगुलित या पंजक (Bird-Foot) डेल्टा का<br>(c) ज्वारनदमुखी (Estuarine) डेल्टा का<br>(d) रूढ़ित (Truncated) डेल्टा का"
+    },
+    "options": {
+      "en": [
+        "Arcuate Delta",
+        "Bird-Foot Delta",
+        "Estuarine Delta",
+        "Truncated Delta"
+      ],
+      "hi": [
+        "चापाकर डेल्टा का",
+        "अंगुलित या पंजक (Bird-Foot) डेल्टा का",
+        "ज्वारनदमुखी (Estuarine) डेल्टा का",
+        "रूढ़ित (Truncated) डेल्टा का"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Mississippi River delta is a classic example of a bird's-foot delta, formed due to the strong influence of river sediment deposition compared to weak wave and tide action.",
+      "hi": "मिसीसिपी डेल्टा, पक्षी पंजाकर (Bird-Foot) डेल्टा का प्रमुख उदाहरण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p56_6_1",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Gulf Stream is-<br>(a) A river in a gulf<br>(b) An ocean current<br>(c) Another name for Jet Stream<br>(d) A surface current",
+      "hi": "गल्फ स्ट्रीम है-<br>(a) खाड़ी में एक नदी<br>(b) एक महासागरीय धारा<br>(c) जेट स्ट्रीम का दूसरा नाम<br>(d) एक धरातलीय धारा"
+    },
+    "options": {
+      "en": [
+        "A river in a gulf",
+        "An ocean current",
+        "Another name for Jet Stream",
+        "A surface current"
+      ],
+      "hi": [
+        "खाड़ी में एक नदी",
+        "एक महासागरीय धारा",
+        "जेट स्ट्रीम का दूसरा नाम",
+        "एक धरातलीय धारा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Gulf Stream is a warm ocean current in the Atlantic Ocean that originates in the Gulf of Mexico and stretches up to the eastern coast of the United States.",
+      "hi": "गल्फ स्ट्रीम एक गर्म महासागरीय जलधारा है जो संयुक्त राज्य अमेरिका के पूर्वी तट के सहारे प्रवाहित होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p56_7_2",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Benguela Current is-<br>(a) A cold ocean current flowing along the western coast of North Africa<br>(b) A warm ocean current flowing along the eastern coast of Australia<br>(c) A cold ocean current flowing along the western coast of South America<br>(d) A cold ocean current flowing along the western coast of Southern Africa",
+      "hi": "बेंगुएला जलधारा (Current) है-<br>(a) उत्तरी अफ्रीका में पश्चिमी तट पर प्रवाहित होने वाली ठंडी जलधारा<br>(b) ऑस्ट्रेलिया के पूर्वी तट पर प्रवाहित होने वाली गर्म जलधारा<br>(c) दक्षिणी अमेरिका के पश्चिमी तट पर प्रवाहित होने वाली ठंडी जलधारा<br>(d) दक्षिणी अफ्रीका के पश्चिमी तट पर प्रवाहित होने वाली ठंडी जलधारा"
+    },
+    "options": {
+      "en": [
+        "A cold ocean current flowing along the western coast of North Africa",
+        "A warm ocean current flowing along the eastern coast of Australia",
+        "A cold ocean current flowing along the western coast of South America",
+        "A cold ocean current flowing along the western coast of Southern Africa"
+      ],
+      "hi": [
+        "उत्तरी अफ्रीका में पश्चिमी तट पर प्रवाहित होने वाली ठंडी जलधारा",
+        "ऑस्ट्रेलिया के पूर्वी तट पर प्रवाहित होने वाली गर्म जलधारा",
+        "दक्षिणी अमेरिका के पश्चिमी तट पर प्रवाहित होने वाली ठंडी जलधारा",
+        "दक्षिणी अफ्रीका के पश्चिमी तट पर प्रवाहित होने वाली ठंडी जलधारा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Benguela Current is a cold ocean current that flows northward along the western coast of Southern Africa in the South Atlantic Ocean.",
+      "hi": "बेंगुएला धारा दक्षिणी अटलांटिक महासागर में बहने वाली एक ठंडी महासागरीय धारा है, जो दक्षिण अफ्रीका के पश्चिमी तट से टकराकर उत्तर दिशा में प्रवाहित होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p57_1_3",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the name of the cold ocean current flowing along the coast of Namibia?",
+      "hi": "नामीबिया तट के साथ बहने वाली ठंडी जलधारा का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Agulhas current",
+        "Benguela current",
+        "Humboldt current",
+        "Kuroshio current",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अगुल्हास धारा",
+        "बेंगुएला धारा",
+        "हम्बोल्ट धारा",
+        "कुरोशिओ धारा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Benguela current is a cold ocean current that flows along the western coast of Southern Africa (Namibia). Due to its cooling effect, the climate of the region remains cool and pleasant throughout the year.",
+      "hi": "नामीबिया के तट के साथ बेंगुएला ठंडी जलधारा बहती है। बेंगुएला धारा के अच्छे प्रभाव के कारण यहाँ का मौसम सालभर ठंडा तथा सुहावना रहता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p57_2_4",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": "69th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "69th",
+    "q": {
+      "en": "Where does the El Nino current flow?",
+      "hi": "एल नीनो धारा कहाँ प्रवाहित होती है?"
+    },
+    "options": {
+      "en": [
+        "Bay of Bengal",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "None of the above"
+      ],
+      "hi": [
+        "बंगाल की खाड़ी",
+        "प्रशांत महासागर",
+        "हिंद महासागर",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "El Nino is a naturally occurring climate pattern associated with warming of ocean surface temperatures in the central and eastern tropical Pacific Ocean, which impacts Indian monsoon rainfall.",
+      "hi": "एल नीनो यह प्राकृतिक रूप से घटित जलवायु पैटर्न है जो मध्य एवं पूर्वी उष्ण कटिबंधीय प्रशांत महासागर में महासागर की सतह के तापमान में वृद्धि से जुड़ा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p57_3_5",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following currents is NOT a warm current?",
+      "hi": "निम्नलिखित धाराओं में से कौन-सी एक गर्म जलधारा नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Alaska current",
+        "Mozambique current",
+        "Antilles current",
+        "None of the above"
+      ],
+      "hi": [
+        "अलास्का की धारा",
+        "मोजाम्बिक की धारा",
+        "एंटिलीस की धारा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Alaska, Mozambique, and Antilles currents are all warm ocean currents. Therefore, the correct option is that none of the listed options is a cold current (since all three are warm).",
+      "hi": "अलास्का, मोजांबिक और एंटिलीस सभी गर्म जलधाराएं हैं। अतः उपर्युक्त में से कोई नहीं सही विकल्प होगा क्योंकि सभी विकल्प गर्म जलधाराओं के हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p57_4_1",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": "53rd to 55th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "53rd to 55th",
+    "q": {
+      "en": "The main source of oceanic salinity is -",
+      "hi": "सागरीय लवणता का मुख्य स्रोत है-"
+    },
+    "options": {
+      "en": [
+        "Rivers",
+        "Land",
+        "Wind",
+        "Volcanic ash"
+      ],
+      "hi": [
+        "नदियाँ",
+        "भूमि",
+        "पवन",
+        "ज्वालामुखी से निःसृत राख"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The primary source of oceanic salinity is the land, whereas rivers act as agents transporting salts from land to the oceans.",
+      "hi": "सागरीय लवणता का मुख्य स्रोत भूमि है, जबकि नदियाँ लवणता को सागर तक पहुँचाने वाली कारक हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p57_5_2",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": "53rd to 55th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "53rd to 55th",
+    "q": {
+      "en": "The average salinity of the Arabian Sea water is -",
+      "hi": "अरब सागर के पानी का औसतन खारापन है-"
+    },
+    "options": {
+      "en": [
+        "25 ppt",
+        "35 ppt",
+        "45 ppt",
+        "55 ppt"
+      ],
+      "hi": [
+        "25 ppt",
+        "35 ppt",
+        "45 ppt",
+        "55 ppt"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The average salinity in the Indian Ocean between 0 and 10 degrees latitudes is 35-36 ppt. In the Arabian Sea it is around 36 ppt, making 35 ppt the closest and correct option.",
+      "hi": "हिंद महासागर में 0 डिग्री - 10 डिग्री अक्षांशों के मध्य 35-36 प्रति हजार लवणता पाई जाती है, वहीं अरब सागर में 36 प्रति हजार लवणता पाई जाती है। अतः 35 ppt निकटतम विकल्प है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p57_6_3",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": "60th to 62nd"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "60th to 62nd",
+    "q": {
+      "en": "Which of the following seas has the highest average salinity?",
+      "hi": "निम्नलिखित सागरों में किसमें औसत लवणता सर्वाधिक है?"
+    },
+    "options": {
+      "en": [
+        "Black Sea",
+        "Yellow Sea",
+        "Mediterranean Sea",
+        "Dead Sea",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "काला सागर",
+        "पीला सागर",
+        "भूमध्य सागर",
+        "मृत सागर",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Among the given options, the Dead Sea has the highest salinity (around 238 per thousand). Globally, Lake Assal in Djibouti has the highest salinity outside polar regions.",
+      "hi": "प्रश्नानुसार दिए गए विकल्पों में मृत सागर में सर्वाधिक लवणता (238‰) पाई जाती है। ध्रुवीय क्षेत्र के बाहर वैश्विक स्तर पर सर्वाधिक लवणता असल झील (जिबूती) में पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p57_7_1",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": "47th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "47th",
+    "q": {
+      "en": "How are high water waves (tides) caused in the ocean?",
+      "hi": "महासागर में ऊँची जलतरंगें कैसे आती हैं?"
+    },
+    "options": {
+      "en": [
+        "Earthquakes",
+        "Sun",
+        "Stars",
+        "Moon"
+      ],
+      "hi": [
+        "भूकंप से",
+        "सूर्य से",
+        "तारों से",
+        "चंद्रमा से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Tides are primarily caused by the gravitational pull of the moon. Since the moon is much closer to the earth than the sun, its tide-generating force is about 2.17 times greater than that of the sun.",
+      "hi": "महासागर में ऊँची जलतरंगें मुख्य रूप से चंद्रमा के गुरुत्वाकर्षण बल का परिणाम हैं। चंद्रमा, पृथ्वी से सूर्य की तुलना में अधिक नजदीक है और उसकी ज्वारोत्पादक शक्ति सूर्य की तुलना में 2.17 गुना अधिक होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p58_4_4",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Auditor",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Auditor",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What is the specific area from which a river brings down its water called?",
+      "hi": "एक नदी विशिष्ट क्षेत्र से अपना जल बहा के लाती है, उस क्षेत्र को क्या कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Catchment area",
+        "Dendritic pattern",
+        "Watershed",
+        "Drainage basin"
+      ],
+      "hi": [
+        "(a) जलग्रहण क्षेत्र",
+        "(b) वृक्षाकार क्षेत्र",
+        "(c) जल संभर",
+        "(d) अपवाह द्रोणी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The specific area from which a river carries its water is called the catchment area. The area drained by a river and its tributaries is known as the drainage basin.",
+      "hi": "एक नदी जिस विशिष्ट क्षेत्र से अपना जल बहाकर लाती है, उस क्षेत्र को जलग्रहण क्षेत्र कहते हैं। नदी और उसकी सहायक नदियों द्वारा बहाया जाने वाला क्षेत्र जल निकासी क्षेत्र कहलाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p59_1_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The largest delta of the world is formed by-",
+      "hi": "विश्व का वृहत्तम डेल्टा निर्मित होता है-"
+    },
+    "options": {
+      "en": [
+        "Ganga-Brahmaputra",
+        "Mississippi-Missouri",
+        "Yangtze-Kiang",
+        "Hwang-Ho"
+      ],
+      "hi": [
+        "गंगा-ब्रह्मपुत्र द्वारा",
+        "सिसीसिपी-मिसौरी द्वारा",
+        "यांग्त्सी-क्यांग द्वारा",
+        "ह्वांग-हो द्वारा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The delta formed by the Ganga, Brahmaputra, and Meghna rivers is the largest delta in the world. Located in the Bay of Bengal, it is also known as the Sundarbans Delta.",
+      "hi": "गंगा ब्रह्मपुत्र तथा मेघना द्वारा निर्मित डेल्टा विश्व का वृहत्तम डेल्टा है। यह बंगाल की खाड़ी में स्थित है और इसे सुंदरबन डेल्टा के नाम से भी जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p59_3_3",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements are related to eskers and drumlins?<br>1. Eskers are ridges of crudely bedded gravel and sand.<br>2. Drumlins are mostly made of boulders and clay.<br>3. Basket of eggs topography is a feature of esker-rich regions.<br>4. While eskers are formed by streams of glaciers, drumlins are produced by glacial activity.<br>Select the correct answer using the options given below:",
+      "hi": "निम्नलिखित में से कौन-से कथन एस्कर और ड्रमलिन के संबंध में हैं?<br>1. एस्कर क्रूड बेडेड बजरी और रेत की लकीरें हैं।<br>2. ड्रमलिन ज्यादातर बोल्डर और मिट्टी के बने होते हैं।<br>3. अंडे की टोकरी स्थलाकृति एस्करयुक्त इलाकों की विशेषता है।<br>4. जबकि एस्कर ग्लेशियरों की धाराओं द्वारा निर्मित होते हैं, ड्रमलिन ग्लेशियर की क्रिया से उत्पन्न होते हैं।<br>नीचे दिए गए विकल्पों में से सही उत्तर का चयन करें।"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "1, 2 and 4",
+        "Only 3 and 4",
+        "Only 1 and 2",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "1, 2 और 4",
+        "केवल 3 और 4",
+        "केवल 1 और 2",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Eskers are long, narrow ridges formed by deposition from glacial meltwater streams, composed of gravel and sand. Drumlins are glacial landforms composed of boulder clay shaped like an inverted boat or half-cut egg. The basket of eggs topography is a characteristic of drumlin-rich regions, making statements 1, 2, and 4 correct.",
+      "hi": "एस्कर लंबे, संकरे, कटक होते हैं जो बजरी, रेत तथा कंकड़-पत्थर द्वारा बनते हैं। ड्रमलिन गोलाश्म मृत्तिका द्वारा निर्मित टीले होते हैं जिनका आकार उल्टे अंडे के समान होता है और 'अंडों की टोकरी' स्थलाकृति ड्रमलिनयुक्त इलाकों की विशेषता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
   }
 ];

@@ -982,5 +982,3855 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
       "hi": "चूँकि प्रकाश एक निश्चित गति से यात्रा करता है, हम कभी भी सूर्य को वैसा नहीं देखते जैसा वह इस समय है, बल्कि उसे वैसे देखते हैं जैसा वह लगभग 8 मिनट 20 सेकंड पहले था। इसी प्रकार, जब हम दूर के तारों या आकाशगंगाओं को देखते हैं, तो हम शाब्दिक रूप से समय में पीछे देख रहे होते हैं।"
     },
     "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_1_4",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Light from the Sun reaches the Earth in-",
+      "hi": "सूर्य का प्रकाश पृथ्वी पर पहुंचता है-"
+    },
+    "options": {
+      "en": [
+        "In 5 minutes",
+        "In 6 minutes",
+        "In 8 minutes",
+        "In 10 minutes",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "5 मिनट में",
+        "6 मिनट में",
+        "8 मिनट में",
+        "10 मिनट में",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sunlight takes about 8 minutes and 20 seconds (500 seconds) to reach the Earth. Hence, option (c) is the closest correct answer.",
+      "hi": "सूर्य से प्रकाश को पृथ्वी तक पहुँचने में 8 मिनट 20 सेकंड (500 सेकंड) का समय लगता है। अतः निकटतम उत्तर के रूप में विकल्प (c) का चयन किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_2_5",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "42nd Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "42nd Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The approximate time taken by sunlight to reach the surface of the Earth is-",
+      "hi": "सूर्य के प्रकाश का धरती की सतह पर पहुँचने में लगने वाला समय है, लगभग-"
+    },
+    "options": {
+      "en": [
+        "4.2 seconds",
+        "4.8 seconds",
+        "8.5 minutes",
+        "3.6 hours",
+        "None of the above"
+      ],
+      "hi": [
+        "4.2 सेकंड",
+        "4.8 सेकंड",
+        "8.5 मिनट",
+        "3.6 घंटे",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sunlight takes approximately 8 minutes and 20 seconds (or about 8.5 minutes) to reach the Earth's surface.",
+      "hi": "सूर्य के प्रकाश को पृथ्वी की सतह तक पहुँचने में लगभग 8 मिनट 20 सेकंड (या लगभग 8.5 मिनट) का समय लगता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_3_6",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "41st Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "41st Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The time taken by the Earth to revolve around the Sun is approximately-",
+      "hi": "पृथ्वी को सूर्य की परिक्रमा करने में लगते हैं, लगभग-"
+    },
+    "options": {
+      "en": [
+        "365 days",
+        "365.25 days",
+        "365.50 days",
+        "365.75 days",
+        "None of the above"
+      ],
+      "hi": [
+        "365 दिन",
+        "365.25 दिन",
+        "365.50 दिन",
+        "365.75 दिन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Earth takes 365.25636 days, or 365 days, 6 hours, 9 minutes and 9.51 seconds to complete one revolution around the Sun. This period is known as a solar year.",
+      "hi": "पृथ्वी को सूर्य की परिक्रमा करने में 365.25636 दिन या 365 दिन, 6 घंटे 9 मिनट 9.51 सेकंड का समय लगता है। इसे सौर वर्ष कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_4_7",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "44th Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "44th Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "While rotating on its axis, approximately how much distance does the Earth cover per minute?",
+      "hi": "पृथ्वी परिभ्रमण करती हुई प्रति मिनट करीब-करीब कितनी दूरी तय कर लेती है?"
+    },
+    "options": {
+      "en": [
+        "49 km",
+        "59 km",
+        "69 km",
+        "79 km",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "49 किमी.",
+        "59 किमी.",
+        "69 किमी.",
+        "79 किमी.",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The circumference of Earth's equator is about 40090.28 km, covered in 24 hours. The rotational speed is ~1670 km/h, which equals ~27.8 km/min. Since none of the options matched, it was marked as a starred question.",
+      "hi": "पृथ्वी की विषुवत रेखा की परिधि लगभग 40090.28 किमी. है जिसे 24 घंटे में तय किया जाता है। घूर्णन गति = 1670 किमी./घंटा या 27.8 किमी./मिनट है। किसी भी विकल्प में सही उत्तर न होने के कारण यह प्रश्न स्टार-चिह्नित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_5_8",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher Exam",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The maximum distance between the Earth and the Sun occurs in-",
+      "hi": "पृथ्वी एवं सूर्य के बीच अधिकतम दूरी होती है-"
+    },
+    "options": {
+      "en": [
+        "Aphelion",
+        "Perihelion",
+        "Summer Solstice",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अपसौर में",
+        "उपसौर में",
+        "ग्रीष्म संक्रांति में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The maximum distance between the Earth and the Sun occurs at Aphelion, which normally happens around July 4th each year with a distance of about 152.1 million kilometers.",
+      "hi": "पृथ्वी और सूर्य के बीच अधिकतम दूरी अपसौर में होती है, जो प्रत्येक वर्ष सामान्यतः 4 जुलाई या उसके आस-पास होती है, जब दूरी लगभग 152.1 मिलियन किमी. होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_6_9",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher Exam",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "How much greater is the equatorial diameter of the Earth than its polar diameter?",
+      "hi": "विषुवृत्तीय व्यास ध्रुवीय व्यास से कितना अधिक है?"
+    },
+    "options": {
+      "en": [
+        "43 km",
+        "36 km",
+        "49 km",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "43 किमी.",
+        "36 किमी.",
+        "49 किमी.",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The equatorial diameter of the Earth (12756 km) is about 43 km greater than its polar diameter (12714 km).",
+      "hi": "पृथ्वी का विषुवत रेखीय व्यास (12756 किमी.) ध्रुवीय व्यास (12714 किमी.) से लगभग 43 किमी. अधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_7_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "41st Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "41st Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest planet in the solar system?",
+      "hi": "सौरमंडल में सबसे बड़ा ग्रह कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Jupiter",
+        "Neptune",
+        "Venus",
+        "Saturn",
+        "None of the above"
+      ],
+      "hi": [
+        "बृहस्पति",
+        "वरुण",
+        "शुक्र",
+        "शनि",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Jupiter is the largest planet in the solar system by size, having the maximum diameter of approximately 1,42,984 km.",
+      "hi": "आकार की दृष्टि से सौरमंडल का सबसे बड़ा ग्रह बृहस्पति (Jupiter) है, जिसका व्यास सर्वाधिक 1,42,984 किमी. है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p46_8_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "44th Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "44th Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Saturn takes ............... to complete one revolution around the Sun.",
+      "hi": "शनि सूर्य के चारों ओर एक चक्‍कर लगाने में ............... लेता है।"
+    },
+    "options": {
+      "en": [
+        "18.5 years",
+        "36 years",
+        "29.5 years",
+        "84 years",
+        "None of the above"
+      ],
+      "hi": [
+        "18.5 वर्ष",
+        "36 वर्ष",
+        "29.5 वर्ष",
+        "84 वर्ष",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Saturn takes approximately 29.5 years to complete one orbit around the Sun.",
+      "hi": "शनि (Saturn) सूर्य के चारों ओर एक परिक्रमा लगाने में लगभग 29.5 वर्षों के बराबर समय लेता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_1_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Uranus takes .... to complete one revolution around the Sun.",
+      "hi": "यूरेनस सूर्य के चारों ओर एक परिक्रमा में....लेता है।"
+    },
+    "options": {
+      "en": [
+        "84 years",
+        "36 years",
+        "18 years",
+        "48 years"
+      ],
+      "hi": [
+        "84 वर्ष",
+        "36 वर्ष",
+        "18 वर्ष",
+        "48 वर्ष"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Uranus takes 84 years to complete one revolution around the Sun, while it completes one rotation on its axis in 17 hours and 14 minutes.",
+      "hi": "अरुण ग्रह सूर्य के चारों ओर एक परिक्रमा करने में 84 वर्षों का समय लेता है, जबकि अपने अक्ष पर 17 घंटा 14 मिनट में एक चक्कर पूरा करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_2_2",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The longest year is on-",
+      "hi": "वर्ष दीर्घतम होता है-"
+    },
+    "options": {
+      "en": [
+        "Pluto",
+        "Jupiter",
+        "Neptune",
+        "Earth"
+      ],
+      "hi": [
+        "प्लूटो पर",
+        "गुरु पर",
+        "नेप्च्यून पर",
+        "पृथ्वी पर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Pluto takes the longest time (247.94 Earth years) to complete one revolution around the Sun.",
+      "hi": "प्लूटो सूर्य की एक परिक्रमा पूरा करने में सबसे अधिक समय (247.94 पृथ्वी वर्ष) लगाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_3_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The country with the maximum north-south (latitudinal) length/boundary is-",
+      "hi": "सर्वाधिक उत्तरी-दक्षिणी (अक्षांशीय) लंबाई वाली सीमा वाला देश है-"
+    },
+    "options": {
+      "en": [
+        "Russia",
+        "Chile",
+        "China",
+        "Brazil",
+        "More than one of the above"
+      ],
+      "hi": [
+        "रूस",
+        "चिली",
+        "चीन",
+        "ब्राजील",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Among the given options, Brazil has the longest north-south latitudinal extent. However, the Bihar Public Service Commission accepted option (a) in its final answer key.",
+      "hi": "प्रश्नगत विकल्पों में ब्राजील देश का सबसे लंबा उत्तर-दक्षिण (अक्षांशीय) विस्तार है। बिहार लोक सेवा आयोग ने अपनी अंतिम उत्तर कुंजी में इसका उत्तर विकल्प (a) को सही माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_4_2",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How many latitude lines are drawn on a globe at an interval of 1 degree?",
+      "hi": "ग्लोब पर 1 डिग्री के अंतराल पर खींची गई अक्षांश रेखाएं कितनी हैं?"
+    },
+    "options": {
+      "en": [
+        "179",
+        "180",
+        "178",
+        "None of the above"
+      ],
+      "hi": [
+        "179",
+        "180",
+        "178",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "On a standard globe, there are a total of 179 latitude lines drawn at 1-degree intervals, which include 89 lines towards the North Pole, 89 towards the South Pole, and 1 Equator.",
+      "hi": "एक मानक ग्लोब पर 1 अंश के अंतराल पर कुल 179 रेखाएं हैं, जिसमें उत्तरी ध्रुव तथा दक्षिणी ध्रुव की ओर क्रमशः 89-89 रेखाएं तथा 1 भूमध्य रेखा होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_5_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Determine the local time of Thimphu (Bhutan), located at 90° East longitude, when it is 12:00 noon at Greenwich (0°):",
+      "hi": "90° पूर्वी देशांतर पर स्थित थिम्पू (भूटान) का स्थानीय समय निर्धारित कीजिए, जब ग्रीनविच (0°) में दोपहर 12:00 बजे का समय है-"
+    },
+    "options": {
+      "en": [
+        "6:00 a.m.",
+        "6:00 p.m.",
+        "4:00 p.m.",
+        "7:00 p.m."
+      ],
+      "hi": [
+        "6 : 00 a.m.",
+        "6 : 00 p.m.",
+        "4 : 00 p.m.",
+        "7 : 00 p.m."
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Generally, there is a difference of 4 minutes for every 1° longitude. Therefore, for 90°, the time difference will be 90 × 4 = 360 minutes or 6 hours. Thus, the local time at 90° E longitude will be 6:00 p.m. when it is 12:00 noon at Greenwich.",
+      "hi": "सामान्यतः 1° देशांतर पर 4 मिनट का अंतर होता है। अतः 90° देशांतर पर 90 × 4 = 360 मिनट या 6 घंटे का अंतर होगा। इसलिए 90° पूर्वी देशांतर पर स्थित थिम्पू का स्थानीय समय 6:00 p.m. होगा, जब ग्रीनविच (0°) में दोपहर के 12:00 बज रहे होंगे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_6_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which longitude separates Canada and Alaska?",
+      "hi": "कौन-सा देशांतर कनाडा तथा अलास्का को अलग करता है?"
+    },
+    "options": {
+      "en": [
+        "131° W",
+        "161° W",
+        "151° W",
+        "141° W"
+      ],
+      "hi": [
+        "131° प.",
+        "161° प.",
+        "151° प.",
+        "141° प."
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 141° West longitude line determines the boundary between Canada and Alaska (USA).",
+      "hi": "141° प. देशांतर रेखा कनाडा तथा अलास्का (सं.रा. अमेरिका) के मध्य सीमा का निर्धारण करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_7_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "International Date Line passes through-",
+      "hi": "अंतरराष्ट्रीय दिनांक रेखा (International Date Line) खींची जाती है-"
+    },
+    "options": {
+      "en": [
+        "Africa",
+        "Asia",
+        "Pacific Ocean",
+        "Atlantic Ocean"
+      ],
+      "hi": [
+        "अफ्रीका से होकर",
+        "एशिया से होकर",
+        "प्रशांत महासागर से होकर",
+        "अटलांटिक महासागर से होकर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The International Date Line is an imaginary line on Earth that separates two consecutive calendar days. It passes through the Pacific Ocean 180° opposite to Greenwich (England).",
+      "hi": "अंतरराष्ट्रीय तिथि रेखा पृथ्वी पर ऐसी काल्पनिक रेखा है, जो दो क्रमागत कैलेंडर दिनों को अलग करती है। यह ग्रीनविच (इंग्लैंड) से 180° विपरीत दिशा में प्रशांत महासागर से होकर गुजरती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p47_8_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The basis for determining the standard time of any place is-",
+      "hi": "किसी स्थान का मानक समय (Standard time) निर्धारित करने का आधार होता है-"
+    },
+    "options": {
+      "en": [
+        "Longitude",
+        "Latitude",
+        "International Date Line",
+        "Prime Meridian"
+      ],
+      "hi": [
+        "देशांतर रेखा (Longitude)",
+        "अक्षांश रेखा (Latitude)",
+        "अंतरराष्ट्रीय तिथि रेखा",
+        "प्रधान मध्याह्न रेखा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Prime Meridian (0° longitude) serves as the primary reference line for establishing standard time across various global zones.",
+      "hi": "प्रधान मध्याह्न रेखा (Prime Meridian) किसी स्थान का मानक समय निर्धारित करने का प्रमुख आधार होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p48_1_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Cairo time is two hours ahead of Greenwich, so it is situated at-",
+      "hi": "काहिरा का समय ग्रीनविच से दो घंटे आगे है, अत: यह स्थित है-"
+    },
+    "options": {
+      "en": [
+        "30º West longitude",
+        "30º East longitude",
+        "28º East longitude",
+        "28º West longitude"
+      ],
+      "hi": [
+        "30º पश्चिम देशांतर पर",
+        "30º पूर्व देशांतर पर",
+        "28º पूर्व देशांतर पर",
+        "28º पश्चिम देशांतर पर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Cairo is located at 31° 14' E longitude. Since the Earth rotates 360 degrees in 24 hours (4 minutes per degree), a time difference of 2 hours (120 minutes) corresponds to 30 degrees of longitude east of Greenwich.",
+      "hi": "काहिरा की स्थिति 31° 14' पूर्व देशांतर पर है। चूंकि पृथ्वी 24 घंटे में 360° घूमती है (अर्थात 1° देशांतर तय करने में 4 मिनट लगते हैं), इसलिए 2 घंटे या 120 मिनट आगे होने का अर्थ है कि यह 30° पूर्व देशांतर पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p50_4_2",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "43rd Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "43rd Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Mount Etna is-",
+      "hi": "माउंट एटना है-"
+    },
+    "options": {
+      "en": [
+        "A mountain",
+        "A mountain peak",
+        "A volcano",
+        "A plateau"
+      ],
+      "hi": [
+        "एक पर्वत",
+        "एक पर्वत शिखर",
+        "एक ज्वालामुखी",
+        "एक पठार"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mount Etna is an active volcano located on the eastern coast of Sicily, an island in Italy.",
+      "hi": "माउंट एटना ज्वालामुखी इटली के सिसिली द्वीप पर स्थित है। सिसिली द्वीप के पूर्वी तट पर स्थित यह एक सक्रिय ज्वालामुखी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p50_5_3",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "39th Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "39th Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "'Mauna Loa' is an example of -",
+      "hi": "'मौना लोआ' उदाहरण है -"
+    },
+    "options": {
+      "en": [
+        "Active volcano",
+        "Dormant volcano",
+        "Extinct volcano",
+        "Plateau in a volcanic region"
+      ],
+      "hi": [
+        "सक्रिय ज्वालामुखी का",
+        "प्रसुप्त ज्वालामुखी का",
+        "शांत ज्वालामुखी का",
+        "ज्वालामुखी क्षेत्र में पठार का"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mauna Loa is a classic example of an active shield volcano located in Hawaii, USA.",
+      "hi": "मौना लोआ सक्रिय ज्वालामुखी का एक प्रमुख उदाहरण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p50_6_4",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "44th Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "44th Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Kilimanjaro is a -",
+      "hi": "किलिमंजारो (Kilimanjaro) है, एक -"
+    },
+    "options": {
+      "en": [
+        "Volcano",
+        "Island",
+        "Peak",
+        "River"
+      ],
+      "hi": [
+        "आग्नेयगिरि (Volcano)",
+        "द्वीप",
+        "शृंग (Peak)",
+        "नदी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Kilimanjaro, located in Tanzania, is a dormant volcanic mountain. Aconcagua is the highest mountain peak in South America.",
+      "hi": "किलिमंजारो तंजानिया में स्थित एक प्रसुप्त ज्वालामुखी है। अकांकागुआ दक्षिण अमेरिका महाद्वीप का उच्चतम पर्वत शिखर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p50_7_5",
+    "subject": "Geography",
+    "topic": "Asian Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "68th Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "68th Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the world's largest volcano, which erupted for the first time in the last 38 years?",
+      "hi": "निम्नलिखित में से कौन-सा विश्व का सबसे बड़ा ज्वालामुखी है, जो पिछले 38 वर्षों में पहली बार फूटा था?"
+    },
+    "options": {
+      "en": [
+        "Haleakala",
+        "Mount St. Helens",
+        "Mauna Loa",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "हलेअकाला",
+        "माउंट सेंट हेलेंस",
+        "मौना लोआ",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mauna Loa, located on the island of Hawaii in the United States and recognized as the world's largest active volcano, erupted in 2022 38 years after its previous eruption in 1984.",
+      "hi": "संयुक्त राज्य अमेरिका के हवाई द्वीप पर स्थित विश्व के सबसे बड़े सक्रिय ज्वालामुखी मौना लोआ में विस्फोट वर्ष 2022 में हुआ, जो इसके पूर्व वर्ष 1984 के 38 वर्ष उपरांत हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p51_1_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following continents has the highest number of countries?<br>(a) Europe<br>(b) Asia<br>(c) Africa<br>(d) North America<br>(e) None of the above / More than one of the above",
+      "hi": "निम्न में से किस महाद्वीप में सबसे अधिक देश हैं?<br>(a) यूरोप<br>(b) एशिया<br>(c) अफ्रीका<br>(d) उत्तरी अमेरिका<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Europe",
+        "Asia",
+        "Africa",
+        "North America",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "यूरोप",
+        "एशिया",
+        "अफ्रीका",
+        "उत्तरी अमेरिका",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the CIA World Factbook, Africa has the highest number of countries among the given options (though globally Africa has 54 recognized countries, and options list Europe with 49, Asia with 48, and North America with 23). Therefore, option (c) is correct.",
+      "hi": "CIA वर्ल्डफैक्टबुक के अनुसार, दिए गए विकल्पों में अफ्रीका महाद्वीप में देशों की संख्या सबसे अधिक है (यूरोप में 49, एशिया में 48, उत्तरी अमेरिका में 23)। अतः विकल्प (c) सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p51_2_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following continents has the smallest land area?<br>(a) Europe<br>(b) Africa<br>(c) Australia<br>(d) South America",
+      "hi": "निम्नलिखित में से किस महाद्वीप का भू-भाग सबसे कम है?<br>(a) यूरोप<br>(b) अफ्रीका<br>(c) ऑस्ट्रेलिया<br>(d) दक्षिण अमेरिका"
+    },
+    "options": {
+      "en": [
+        "Europe",
+        "Africa",
+        "Australia",
+        "South America"
+      ],
+      "hi": [
+        "यूरोप",
+        "अफ्रीका",
+        "ऑस्ट्रेलिया",
+        "दक्षिण अमेरिका"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Among the seven continents of the world, Asia has the largest area, while Australia has the smallest land area (minimum area).",
+      "hi": "विश्व के 7 महाद्वीपों में सर्वाधिक क्षेत्रफल एशिया का है, जबकि ऑस्ट्रेलिया का भू-भाग सबसे कम (न्यूनतम क्षेत्रफल) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p51_3_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which of the following continents is the largest in terms of area?<br>(a) Europe<br>(b) Africa<br>(c) North America<br>(d) South America",
+      "hi": "निम्नलिखित में से कौन महाद्वीप क्षेत्रफल के अनुसार सबसे बड़ा है?<br>(a) यूरोप<br>(b) अफ्रीका<br>(c) उत्तरी अमेरिका<br>(d) दक्षिणी अमेरिका"
+    },
+    "options": {
+      "en": [
+        "Europe",
+        "Africa",
+        "North America",
+        "South America"
+      ],
+      "hi": [
+        "यूरोप",
+        "अफ्रीका",
+        "उत्तरी अमेरिका",
+        "दक्षिणी अमेरिका"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Asia is the largest continent in the world by area. According to the CIA World Factbook, since Asia is not given among the given options, Africa (30,065,000 sq km) is the largest among the choices provided, making option (b) correct.",
+      "hi": "विश्व में कुल सात महाद्वीप हैं, जिनमें से एशिया क्षेत्रफल की दृष्टि से सबसे बड़ा है। चूंकि विकल्पों में एशिया नहीं दिया गया है, इसलिए अफ्रीका सही उत्तर होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p51_4_4",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not related to the Australian continent?<br>(a) Eyre Lake<br>(b) Nullarbor Plain<br>(c) Salween Mountain<br>(d) Salween Valley<br>(e) None of the above [BPSC Starred (*) — Flawed Options]",
+      "hi": "निम्नलिखित में से कौन ऑस्ट्रेलिया महाद्वीप से संबंधित नहीं है?<br>(a) आयर झील<br>(b) नल्लारबार मैदान<br>(c) साल्विन पर्वत<br>(d) सेल्विन घाटी<br>(e) उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+    },
+    "options": {
+      "en": [
+        "Eyre Lake",
+        "Nullarbor Plain",
+        "Salween Mountain",
+        "Salween Valley",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "आयर झील",
+        "नल्लारबार मैदान",
+        "साल्विन पर्वत",
+        "सेल्विन घाटी",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Lake Eyre Basin is Australia's largest internal drainage system. Nullarbor Plain is on Australia's southern coast. Salween Mountain and Salween Valley are primarily located in Southeast Asia (Myanmar, China, Thailand), not Australia. BPSC considered option (d) in its official answer key.",
+      "hi": "आयर झील बेसिन ऑस्ट्रेलिया का सबसे बड़ा आंतरिक अपवाह प्रणाली क्षेत्र है। नल्लारबार मैदान दक्षिणी तट पर है। सेल्विन पर्वत एवं सेल्विन घाटी दक्षिण-पूर्व एशिया (म्यांमार) में स्थित हैं, ऑस्ट्रेलिया में नहीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p51_6_1",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which is the oldest mountain of the South American continent?<br>(a) Pacaraima<br>(b) Tumuc-Humac<br>(c) Andes Mountains<br>(d) Brazil Mountains",
+      "hi": "दक्षिण अमेरिका महाद्वीप का सबसे प्राचीन पर्वत कौन-सा है?<br>(a) पैकारैमा<br>(b) टुमक-हूमक<br>(c) एंडीज पर्वत<br>(d) ब्राजील पर्वत"
+    },
+    "options": {
+      "en": [
+        "Pacaraima",
+        "Tumuc-Humac",
+        "Andes Mountains",
+        "Brazil Mountains"
+      ],
+      "hi": [
+        "पैकारैमा",
+        "टुमक-हूमक",
+        "एंडीज पर्वत",
+        "ब्राजील पर्वत"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The topography of South America is divided into the Andes in the west, lowlands in the center, and the Guiana and Brazilian highlands in the east. The eastern highlands are the oldest landmass, featuring shields like the Guiana Shield. The Pacaraima mountains are part of the Guiana Shield, making option (a) correct.",
+      "hi": "दक्षिण अमेरिका की स्थलाकृति में पूर्वी उच्च भूमियों को सबसे पुराना भू-प्रदेश माना जाता है, जिसमें गुयाना शील्ड और ब्राजील क्रेटन शामिल हैं। पैकारैमा पर्वत गुयाना शील्ड का ही भाग है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p52_2_4",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which is the longest mountain range in the world?",
+      "hi": "विश्व की सर्वाधिक लंबी पर्वत श्रृंखला है-"
+    },
+    "options": {
+      "en": [
+        "Himalayas",
+        "Andes",
+        "Rockies",
+        "Alps"
+      ],
+      "hi": [
+        "हिमालय",
+        "एंडीज",
+        "रॉकीज",
+        "आल्प्स"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Andes is South America's major and the world's longest continental mountain range. It runs along the western coast of South America, with a length estimated between 7,000 km to 8,900 km. The longest mountain range on Earth overall is the Mid-ocean Ridge (65,000 km).",
+      "hi": "एंडीज दक्षिण अमेरिका की प्रमुख एवं विश्व की सबसे लंबी स्थलगत पर्वत श्रेणी है। यह श्रृंखला दक्षिण अमेरिका के पश्चिमी तट के सहारे लगी हुई है, जिसकी लंबाई 7000 किमी. से 8900 किमी. तक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p52_3_5",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Along which of the following does the Andes spread?",
+      "hi": "निम्नलिखित में से किसके साथ-साथ एंडीज फैला हुआ है?"
+    },
+    "options": {
+      "en": [
+        "Western coast of India",
+        "Western coast of North America",
+        "Eastern coast of Australia",
+        "Western coast of South America"
+      ],
+      "hi": [
+        "भारत का पश्चिमी तट",
+        "उत्तर अमेरिका का पश्चिमी तट",
+        "ऑस्ट्रेलिया का पूर्वी तट",
+        "दक्षिण अमेरिका का पश्चिमी तट"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Andes mountain range stretches continuously along the western coast of the South American continent.",
+      "hi": "एंडीज पर्वत श्रृंखला दक्षिण अमेरिका महाद्वीप के पश्चिमी तट के सहारे लगातार फैली हुई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p52_4_6",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a mountain range in Europe?",
+      "hi": "यूरोप की एक पर्वत श्रृंखला है-"
+    },
+    "options": {
+      "en": [
+        "Alps",
+        "Himalayas",
+        "Andes",
+        "Rockies"
+      ],
+      "hi": [
+        "आल्प्स",
+        "हिमालय",
+        "एंडीज",
+        "रॉकी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Alps mountain range is situated in central Europe. It spans across Italy, Monaco, Slovenia, Liechtenstein, France, Austria, Germany, and Switzerland, with Mont Blanc as its highest peak.",
+      "hi": "आल्प्स पर्वत श्रेणी मध्यवर्ती यूरोप में स्थित है। इसका विस्तार इटली, मोनाको, स्लोवेनिया, लिकटेंस्टीन, फ्रांस, ऑस्ट्रिया, जर्मनी एवं स्विट्जरलैंड में है तथा इसका सर्वोच्च बिंदु मोंट ब्लैंक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p52_6_8",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which two countries are separated by the Pyrenees mountain range in Europe?",
+      "hi": "यूरोप में पिरेनीज पर्वत श्रृंखला किन दो देशों को अलग करती है?"
+    },
+    "options": {
+      "en": [
+        "Spain and France",
+        "Spain and Portugal",
+        "France and Germany",
+        "Germany and Switzerland",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "स्पेन और फ्रांस",
+        "स्पेन और पुर्तगाल",
+        "फ्रांस और जर्मनी",
+        "जर्मनी और स्विट्जरलैंड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Pyrenees mountains form a natural border between Spain and France, separating the Iberian Peninsula from the rest of continental Europe.",
+      "hi": "स्पेन और फ्रांस के मध्य पिरेनीज पर्वत सीमा बनाता है। यह पर्वत आइबेरियन प्रायद्वीप को शेष यूरोप महाद्वीप से अलग करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p52_7_9",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following is the longest mountain range?",
+      "hi": "निम्न में से सबसे लंबी पर्वत श्रृंखला है-"
+    },
+    "options": {
+      "en": [
+        "Himalayas",
+        "Alps",
+        "Rockies",
+        "Hindu Kush",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हिमालय",
+        "आल्प्स",
+        "रॉकी",
+        "हिंदुकुश",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The world's longest continental mountain range is the Andes in South America, which is not listed in the options. Among the given choices, the Rockies (North America) is the longest. Globally, the Mid-ocean Ridge is the longest mountain system.",
+      "hi": "विश्व की सबसे लंबी स्थलगत पर्वत श्रृंखला दक्षिण America महाद्वीप स्थित एंडीज है। हालांकि, प्रश्नगत विकल्पों में सबसे लंबी पर्वत श्रृंखला रॉकी है, जो कि उत्तरी अमेरिका महाद्वीप में अवस्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p52_8_1",
+    "subject": "Geography",
+    "topic": "Indian Mountain Ranges",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is known as the 'Roof of the World'?",
+      "hi": "'संसार की छत' (Roof of the World) किसे कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Aravalli",
+        "Satpura",
+        "Pamir",
+        "Myanmar"
+      ],
+      "hi": [
+        "अरावली",
+        "सतपुड़ा",
+        "पामीर",
+        "म्यांमार"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Pamir Knot or Pamir Plateau is known as the 'Roof of the World' because it serves as a major node where several high mountain ranges converge. The Plateau of Tibet is also sometimes referred to by this term.",
+      "hi": "'संसार की छत' पामीर पठार को कहा जाता है। यह कई पर्वतों का मिलन बिंदु है तथा तिब्बत के पठार हेतु भी इस उपमा का प्रयोग किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p53_2_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "In which country is the Gobi Desert located?<br>(a) Mexico<br>(b) Somalia<br>(c) Mongolia<br>(d) Egypt",
+      "hi": "गोबी (Gobi) मरुस्थल किस देश में स्थित है?<br>(a) मेक्सिको<br>(b) सोमालिया<br>(c) मंगोलिया<br>(d) मिस्र"
+    },
+    "options": {
+      "en": [
+        "Mexico",
+        "Somalia",
+        "Mongolia",
+        "Egypt"
+      ],
+      "hi": [
+        "मेक्सिको",
+        "सोमालिया",
+        "मंगोलिया",
+        "मिस्र"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Gobi Desert is a vast desert region in Asia, located in parts of northern and northwestern China and of southern Mongolia.",
+      "hi": "गोबी मरुस्थल एशिया के एक विशाल मरुक्षेत्र में स्थित है जो चीन एवं मंगोलिया देशों में फैला हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p53_3_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Where is the Great Victorian Desert located?<br>(a) Australia<br>(b) India<br>(c) Egypt<br>(d) North Africa<br>(e) None of the above / More than one of the above",
+      "hi": "ग्रेट विक्टोरियन मरुस्थल कहां स्थित है?<br>(a) ऑस्ट्रेलिया<br>(b) भारत<br>(c) मिस्र<br>(d) उत्तर अफ्रीका<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Australia",
+        "India",
+        "Egypt",
+        "North Africa",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ऑस्ट्रेलिया",
+        "भारत",
+        "मिस्र",
+        "उत्तर अफ्रीका",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Great Victorian Desert is located in South Australia and Western Australia. It is Australia's largest desert, spanning an area of approximately 3,48,750 square kilometers.",
+      "hi": "ग्रेट विक्टोरियन मरुस्थल दक्षिण ऑस्ट्रेलिया एवं पश्चिमी ऑस्ट्रेलिया राज्य में स्थित है। यह ऑस्ट्रेलिया का सबसे बड़ा मरुस्थल है जिसका विस्तार लगभग 3,48,750 वर्ग किमी. क्षेत्र में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p53_4_4",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The Taklamakan Desert is located in-<br>(a) Afghanistan<br>(b) China<br>(c) Kazakhstan<br>(d) Mongolia",
+      "hi": "तकला मकान मरुस्थल अवस्थित है-<br>(a) अफगानिस्तान में<br>(b) चीन में<br>(c) कजाख्स्तान में<br>(d) मंगोलिया में"
+    },
+    "options": {
+      "en": [
+        "Afghanistan",
+        "China",
+        "Kazakhstan",
+        "Mongolia"
+      ],
+      "hi": [
+        "अफगानिस्तान में",
+        "चीन में",
+        "कजाख्स्तान में",
+        "मंगोलिया में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Taklamakan Desert is located in the Xinjiang region of northwest China. It is bounded by the Kunlun Mountains to the south, the Pamir Mountains to the west, and the Tian Shan mountains to the north.",
+      "hi": "तकला मकान मरुस्थल मुख्यत: उत्तर-पश्चिम चीन के झिजियांग क्षेत्र में विस्तारित है। यह दक्षिण में कुनलुन पर्वत तथा पश्चिम में पामीर का पठार और उत्तर में तियानशान पर्वत से घिरा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p53_6_6",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The driest desert in the world is-<br>(a) Sahara<br>(b) Sonoran<br>(c) Taklamakan<br>(d) Atacama<br>(e) None of the above / More than one of the above",
+      "hi": "विश्व का सबसे शुष्क रेगिस्तान है-<br>(a) सहारा<br>(b) सोनोरान<br>(c) तकला मकान<br>(d) अटाकामा<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Sahara",
+        "Sonoran",
+        "Taklamakan",
+        "Atacama",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सहारा",
+        "सोनोरान",
+        "तकला मकान",
+        "अटाकामा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Atacama Desert is the world's driest non-polar desert, located in the South American continent.",
+      "hi": "विश्व का सबसे गैर-ध्रुवीय शुष्क रेगिस्तान अटाकामा मरुस्थल है, जो दक्षिण अमेरिका महाद्वीप में अवस्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p53_7_7",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Choose the mismatched pair from the following options:<br>(a) Gobi : Mongolia<br>(b) Kalahari : America<br>(c) Thar : India<br>(d) Sahara : Africa",
+      "hi": "निम्नलिखित विकल्पों में से बेजोड़ जोड़ी का चयन करें -<br>(a) गोबी : मंगोलिया<br>(b) कालाहारी : अमेरिका<br>(c) थार : भारत<br>(d) सहारा : अफ्रीका"
+    },
+    "options": {
+      "en": [
+        "Gobi : Mongolia",
+        "Kalahari : America",
+        "Thar : India",
+        "Sahara : Africa"
+      ],
+      "hi": [
+        "गोबी : मंगोलिया",
+        "कालाहारी : अमेरिका",
+        "थार : भारत",
+        "सहारा : अफ्रीका"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Kalahari Desert is located on the African continent, making option (b) the incorrectly matched pair while all other pairs are correctly matched.",
+      "hi": "कालाहारी मरुस्थल अफ्रीका महाद्वीप में स्थित है, इसलिए विकल्प (b) गलत सुमेलित है जबकि शेष सभी विकल्प सही सुमेलित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_1_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "What is the name of the mid-latitude grassland in South America?",
+      "hi": "दक्षिण अमेरिका में मध्य अक्षांशीय घास के मैदान का क्या नाम है?"
+    },
+    "options": {
+      "en": [
+        "Prairies",
+        "Pampas",
+        "Veld",
+        "Steppes",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "प्रेयरी",
+        "पम्पास",
+        "वेल्ड",
+        "स्टेपीज",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The mid-latitude or temperate grassland in the South American continent is known as the Pampas. It is mainly spread across Argentina, Uruguay, and the southern parts of Brazil.",
+      "hi": "दक्षिण अमेरिका महाद्वीप में मध्य अक्षांशीय या शीतोष्ण कटिबंधीय घास के मैदान को पम्पास कहते हैं। इस घास के मैदान का विस्तार मुख्यतः अर्जेंटीना एवं उरुग्वे तथा ब्राजील के दक्षिणी भागों में भी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_2_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a tropical grassland?",
+      "hi": "निम्नलिखित में से कौन उष्णकटिबंधीय घास का मैदान है?"
+    },
+    "options": {
+      "en": [
+        "Taiga",
+        "Savanna",
+        "Pampas",
+        "Prairies"
+      ],
+      "hi": [
+        "टैगा",
+        "सवाना",
+        "पम्पास",
+        "प्रेयरीज"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Among the given options, the Savanna grassland of Africa is a tropical grassland. The grasslands of North America are called Prairies and those of South America are called Pampas.",
+      "hi": "प्रश्नगत विकल्पों में अफ्रीका का सवाना घास का मैदान एक उष्णकटिबंधीय घास का मैदान है। उत्तरी अमेरिका के घास मैदानों को प्रेयरी और दक्षिण अमेरिका के घास मैदानों को पम्पास कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_3_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What are the grasslands near the Brazilian Plateau called?",
+      "hi": "ब्राजील के पठार के पास के मैदानों को कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Pampas",
+        "Campos",
+        "Velds",
+        "Downs",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पम्पास",
+        "कम्पोस",
+        "वेल्ड्‌स",
+        "डाउंस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The tropical grasslands near the Brazilian Plateau are called Campos. Pampas are temperate grasslands found in Argentina, Uruguay, and southern Brazil, Downs in Australia, and Velds in South Africa.",
+      "hi": "ब्राजील के पठार के पास उष्णकटिबंधीय घास के मैदान को कम्पोस कहते हैं। पम्पास शीतोष्ण घास के मैदान का विस्तार अर्जेंटीना, उरुग्वे तथा ब्राजील के दक्षिणी भाग में, डाउंस शीतोष्ण घास के मैदान ऑस्ट्रेलिया में तथा वेल्ड्‌स घास के मैदान दक्षिण अफ्रीका में पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_4_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The Maginot Line exists between which countries?",
+      "hi": "मैजिनाट रेखा किन देशों के बीच विद्यमान है?"
+    },
+    "options": {
+      "en": [
+        "USA and Canada",
+        "France and Germany",
+        "Namibia and Angola",
+        "South Korea and North Korea"
+      ],
+      "hi": [
+        "यू. एस. ए. एवं कनाडा",
+        "फ्रांस एवं जर्मनी",
+        "नामीबिया एवं अंगोला",
+        "साउथ कोरिया एवं नार्थ कोरिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Maginot Line was a vast fortification line built by France to prevent a potential German attack before World War II. It was built mainly along France's eastern border facing Germany and partly Luxembourg.",
+      "hi": "मैजिनाट रेखा (Maginot Line) फ्रांस द्वारा द्वितीय विश्वयुद्ध से पहले जर्मनी के संभावित हमले को रोकने के लिए बनाई गई एक विशाल किलेबंदी रेखा थी। यह मुख्यत: फ्रांस की पूर्वी सीमा पर जर्मनी (और आंशिक रूप से लक्जमबर्ग) की ओर बनाई गई स्थिर रक्षा पंक्ति थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_5_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which country has the longest coastline?",
+      "hi": "सबसे बड़ी तटीय रेखा किस देश की है?"
+    },
+    "options": {
+      "en": [
+        "USA",
+        "Australia",
+        "Canada",
+        "India"
+      ],
+      "hi": [
+        "यू.एस.ए.",
+        "ऑस्ट्रेलिया",
+        "कनाडा",
+        "भारत"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Among the given options, Canada has the longest coastline measuring approximately 2,02,080 km.",
+      "hi": "दिए गए विकल्पों में से कनाडा की समुद्र तट रेखा सर्वाधिक लंबी (2,02,080 किमी.) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_6_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The common boundaries of Israel are with —",
+      "hi": "इस्राइल की उभयनिष्ठ सीमाएं हैं—"
+    },
+    "options": {
+      "en": [
+        "Lebanon, Syria, Jordan and Egypt",
+        "Lebanon, Syria, Turkey and Jordan",
+        "Lebanon, Turkey, Jordan and Egypt",
+        "Lebanon, Syria, Iraq and Egypt"
+      ],
+      "hi": [
+        "लेबनान, सीरिया, जॉर्डन तथा मिस्र के साथ",
+        "लेबनान, सीरिया, टर्की तथा जॉर्डन के साथ",
+        "लेबनान, टर्की, जॉर्डन तथा मिस्र के साथ",
+        "लेबनान, सीरिया, इराक तथा मिस्र के साथ"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Israel is a Mediterranean coastal country in Western Asia/Middle East. Its western border is the Mediterranean Sea, northern border is Lebanon, north-eastern border is Syria, eastern border is Jordan, and south-western border is Egypt. Thus, option (a) is correct.",
+      "hi": "इस्राइल (Israel) पश्चिम एशिया में मध्य-पूर्व का भूमध्य सागर तटीय देश है। इसकी पश्चिमी सीमा भूमध्य सागर से, उत्तरी सीमा लेबनान से, उत्तर-पूर्वी सीमा सीरिया से, पूर्वी सीमा जॉर्डन से तथा दक्षिण-पश्चिम सीमा मिस्र (Egypt) से लगी हुई है। अत: विकल्प (a) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_7_4",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries does not have a land boundary with the Dead Sea?",
+      "hi": "निम्नलिखित में से किस देश की मृत सागर के साथ भूमि-सीमा नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Lebanon",
+        "Jordan",
+        "Israel",
+        "Palestine",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लेबनान",
+        "जॉर्डन",
+        "इस्राइल",
+        "फिलिस्तीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Among the given options, Lebanon does not have a land boundary with the Dead Sea. The Dead Sea extends along Jordan, Israel, and the West Bank. Therefore, option (e) is correct as multiple valid entities share proximity or option nuances.",
+      "hi": "दिए गए विकल्पों में से लेबनान की मृत सागर के साथ भूमि-सीमा नहीं है। मृत सागर का विस्तार जॉर्डन, इस्राइल और वेस्ट बैंक क्षेत्र में है। अतः विकल्प (e) सही होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p54_8_5",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the largest land-boundary-free (island) country in terms of geographical area?",
+      "hi": "निम्नलिखित में से कौन-सा देश भौगोलिक क्षेत्र की दृष्टि से सीमा रहित सबसे बड़ा देश है?"
+    },
+    "options": {
+      "en": [
+        "New Zealand",
+        "Philippines",
+        "Japan",
+        "Cuba",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "न्यूजीलैंड",
+        "फिलीपींस",
+        "जापान",
+        "क्यूबा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Japan is an island nation in East Asia with no land boundaries, and among the choices given, it is the largest in geographical area.",
+      "hi": "जापान भौगोलिक क्षेत्र की दृष्टि से सीमा रहित सबसे बड़ा द्वीप देश है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p55_1_6",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The constituent states of the UAE are -",
+      "hi": "यू.ए.ई. के रियासती राज्य हैं -"
+    },
+    "options": {
+      "en": [
+        "Sharjah, Abu Dhabi, Ajman, Fujairah, Dubai, Bahrain, Kuwait",
+        "Abu Dhabi, Dubai, Sharjah, Ajman, Umm al-Quwain, Fujairah, Ras al-Khaimah",
+        "Dubai, Sharjah, Ajman, Jeddah, Kuwait, Bahrain, Umm al-Quwain",
+        "Umm al-Quwain, Fujairah, Ras al-Khaimah, Riyadh, Dammam, Taif, Dubai",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "शारजाह, अबू धाबी, अजमान, फुजैराह, दुबई, बहरीन, कुवैत",
+        "अबू धाबी, दुबई, शारजाह, अजमान, उम्म अल-क्वैन्, फुजैराह, रास अल-खैमाह",
+        "दुबई, शारजाह, अजमान, जेद्दा, कुवैत, बहरीन, उम्म अल-क्वैन्",
+        "उम्म अल-क्वैन्, फुजैराह, रास अल-खैमाह, रियाद, दम्मम, ताइफ, दुबई",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The United Arab Emirates (UAE) consists of seven emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm al-Quwain, Fujairah, and Ras al-Khaimah.",
+      "hi": "संयुक्त अरब अमीरात (यू.ए.ई.) सात रियासती राज्यों (अमीरात) से मिलकर बना है: अबू धाबी, दुबई, शारजाह, अजमान, उम्म अल-क्वैन्, फुजैराह और रास अल-खैमाह।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p55_2_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a landlocked country?",
+      "hi": "निम्न में से कौन-सा एक स्थलरुद्ध देश है?"
+    },
+    "options": {
+      "en": [
+        "Belgium",
+        "Hungary",
+        "Romania",
+        "Ukraine",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बेल्जियम",
+        "हंगरी",
+        "रोमानिया",
+        "यूक्रेन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Hungary is a landlocked country surrounded by Ukraine, Romania, Serbia, Croatia, Slovenia, Austria, and Slovakia. Belgium, Romania, and Ukraine have coastlines.",
+      "hi": "हंगरी एक स्थलरुद्ध देश है जो यूक्रेन, रोमानिया, सर्बिया, क्रोएशिया, स्लोवेनिया, ऑस्ट्रिया और स्लोवाकिया से घिरा हुआ है। बेल्जियम, रोमानिया और यूक्रेन की सीमाएं समुद्र से मिलती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p55_3_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following cities is not the capital of any country?",
+      "hi": "निम्नलिखित में से कौन-सा शहर किसी देश की राजधानी नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Canberra",
+        "Sydney",
+        "Wellington",
+        "Riyadh",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कैनबरा",
+        "सिडनी",
+        "वेलिंगटन",
+        "रियाद",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Sydney is not a capital city, but rather a major port city in Australia. Canberra is the capital of Australia, Wellington of New Zealand, and Riyadh of Saudi Arabia.",
+      "hi": "सिडनी किसी देश की राजधानी नहीं है, बल्कि यह ऑस्ट्रेलिया का एक बंदरगाह नगर है। कैनबरा ऑस्ट्रेलिया की, वेलिंगटन न्यूजीलैंड की तथा रियाद सऊदी अरब की राजधानी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p55_4_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which city of Russia is known as the 'Venice of the North'?",
+      "hi": "रूस के किस शहर को ‘उत्तर का वेनिस’ कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Vladivostok",
+        "Saint Petersburg",
+        "Novosibirsk",
+        "Moscow",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "व्लादिवोस्तोक",
+        "सेंट पीटर्सबर्ग",
+        "नोवोसिबिर्स्क",
+        "मॉस्को",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Saint Petersburg in Russia is known as the 'Venice of the North'. It was formerly known as Petrograd and Leningrad, and is an important historical, cultural, and port city.",
+      "hi": "रूस के सेंट पीटर्सबर्ग शहर को ‘उत्तर का वेनिस’ कहा जाता है। पहले इसे पेट्रोग्राद एवं लेनिनग्राद के नाम से जाना जाता था तथा यह एक महत्वपूर्ण ऐतिहासिक, सांस्कृतिक और बंदरगाह शहर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p55_5_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What is the name given to the 'Mistress of the Eastern Seas'?",
+      "hi": "‘पूर्वी समुद्र की स्वामिनी’ का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Sri Lanka",
+        "Pakistan",
+        "Burma",
+        "India",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "श्रीलंका",
+        "पाकिस्तान",
+        "बर्मा",
+        "भारत",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "'Mistress of the Eastern Seas' is a title given to India due to its strategic location in the Indian Ocean, though some sources have also attributed this title to Sri Lanka.",
+      "hi": "‘पूर्वी समुद्र की स्वामिनी’ (Mistress of the Eastern Seas) भारत को दी जाने वाली संज्ञा है। हालांकि कुछ स्रोतों में यह उपाधि श्रीलंका को भी प्रदान की गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p55_6_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following is known as the playground of Europe?",
+      "hi": "निम्न में से कौन यूरोप का खेल का मैदान कहलाता है?"
+    },
+    "options": {
+      "en": [
+        "Germany",
+        "Switzerland",
+        "Italy",
+        "France",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जर्मनी",
+        "स्विट्जरलैंड",
+        "इटली",
+        "फ्रांस",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Switzerland is called the playground of Europe primarily due to its natural beauty, outdoor sports, and tourism activities.",
+      "hi": "स्विट्जरलैंड को यूरोप का खेल का मैदान कहते हैं। इसे यह उपमा इसकी प्राकृतिक सुंदरता, आउटडोर खेलों और पर्यटन गतिविधियों के कारण मिली है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p56_5_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The Sargasso Sea is a part of-<br>(a) Indian Ocean<br>(b) Arctic Ocean<br>(c) North Atlantic Ocean<br>(d) South Atlantic Ocean<br>(e) None of the above / More than one of the above",
+      "hi": "सारगैसो सागर एक हिस्सा है-<br>(a) हिंद महासागर का<br>(b) आर्कटिक महासागर का<br>(c) उत्तरी अटलांटिक महासागर का<br>(d) दक्षिणी अटलांटिक महासागर का<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Indian Ocean",
+        "Arctic Ocean",
+        "North Atlantic Ocean",
+        "South Atlantic Ocean",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हिंद महासागर का",
+        "आर्कटिक महासागर का",
+        "उत्तरी अटलांटिक महासागर का",
+        "दक्षिणी अटलांटिक महासागर का",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Sargasso Sea is a region in the middle of the North Atlantic Ocean. It is characterized by the presence of a large abundance of Sargassum seaweed floating on its surface.",
+      "hi": "सारगैसो सागर, उत्तरी अटलांटिक महासागर में स्थित एक जलीय क्षेत्र है। इस क्षेत्र में सारगैसम नाम की वनस्पति (Seaweed) बहुतायत में पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p58_1_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest river in South America?",
+      "hi": "दक्षिण अमेरिका की सबसे बड़ी नदी है-"
+    },
+    "options": {
+      "en": [
+        "Nile",
+        "Amazon",
+        "Mississippi",
+        "Ganga"
+      ],
+      "hi": [
+        "(a) नील",
+        "(b) अमेजन",
+        "(c) मिसीसिपी",
+        "(d) गंगा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Amazon is the longest river in South America and the largest river in the world by water discharge volume.",
+      "hi": "अमेजन, दक्षिण अमेरिका की सबसे लंबी तथा अपवाह क्षेत्र की दृष्टि से संसार की सबसे बड़ी नदी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p58_2_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "At the end of its mountainous journey at Attock, with which river of Afghanistan does the Indus River join?",
+      "hi": "अटक में अपनी पहाड़ी यात्रा के अंत में सिंधु नदी अफगानिस्तान की किस नदी से जुड़ती है?"
+    },
+    "options": {
+      "en": [
+        "Helmand River",
+        "Amu Darya",
+        "Kabul River",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "(a) हेलमंद नदी",
+        "(b) अमु दरिया",
+        "(c) काबुल नदी",
+        "(d) उपर्युक्त में से एक से अधिक",
+        "(e) उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indus River emerges from the hills near Attock where the Kabul River, coming from Afghanistan, joins it on its right bank.",
+      "hi": "सिंधु नदी अटक के निकट पहाड़ियों से बाहर निकलती है, जहां दाहिने तट पर अफगानिस्तान से आने वाली काबुल नदी इसमें मिलती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p58_3_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following are rivers?<br>1. Victoria and Chad<br>2. Murray and Darling<br>3. Suez and Panama<br>4. Erie and Huron<br>Select the correct answer:",
+      "hi": "निम्नलिखित में से कौन-सी नदियां हैं?<br>1. विक्टोरिया एवं चाड<br>2. मर्रे एवं डार्लिंग<br>3. स्वेज एवं पनामा<br>4. इरी एवं ह्यूरन<br>सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Victoria and Chad",
+        "Murray and Darling",
+        "Suez and Panama",
+        "Erie and Huron",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) विक्टोरिया एवं चाड",
+        "(b) मर्रे एवं डार्लिंग",
+        "(c) स्वेज एवं पनामा",
+        "(d) इरी एवं ह्यूरन",
+        "(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Murray and Darling are major rivers of Australia. Victoria and Chad are lakes in Africa, Erie and Huron are great lakes in North America, and Suez and Panama are canals.",
+      "hi": "मर्रे और डार्लिंग ऑस्ट्रेलिया महाद्वीप की सबसे प्रमुख नदियां हैं। विक्टोरिया एवं चाड अफ्रीका की झीलें हैं, इरी एवं ह्यूरन उत्तरी अमेरिका की झीलें हैं तथा स्वेज एवं पनामा नहरें हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p58_5_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Russia's city of Saint Petersburg is situated on the coast of which of the following?",
+      "hi": "रूस का सेंट पीटर्सबर्ग शहर किसके तट पर स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Black Sea",
+        "Caspian Sea",
+        "Baltic Sea",
+        "North Sea",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) काला सागर",
+        "(b) कैस्पियन सागर",
+        "(c) बाल्टिक सागर",
+        "(d) उत्तरी सागर",
+        "(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Saint Petersburg is a port city located on the Baltic Sea. It is the second largest city in Russia and was the capital of Russia for over two centuries.",
+      "hi": "बाल्टिक सागर के किनारे स्थित, सेंट पीटर्सबर्ग एक बंदरगाह शहर है। यह देश में आबादी के हिसाब से दूसरा सबसे बड़ा शहर है और दो शताब्दियों से अधिक समय तक रूस की राजधानी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p58_6_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following cities is situated on the bank of the Seine River?",
+      "hi": "निम्नलिखित शहरों में से कौन सीन नदी के किनारे स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Paris",
+        "Belgrade",
+        "Lisbon",
+        "Budapest"
+      ],
+      "hi": [
+        "(a) पेरिस",
+        "(b) बेलग्रेड",
+        "(c) लिस्बन",
+        "(d) बुडापेस्ट"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Paris is situated on the banks of the Seine River. Belgrade is on the Danube and Sava rivers, Lisbon is at the mouth of the Tagus River, and Budapest is on the Danube River.",
+      "hi": "पेरिस सीन नदी के किनारे स्थित है। बेलग्रेड डेन्यूब एवं सावा नदियों के किनारे, लिस्बन टैगस नदी के मुहाने पर और बुडापेस्ट डेन्यूब नदी के किनारे स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p58_7_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The Seine River flows through which city?",
+      "hi": "सीन नदी किस नगर से होकर बहती है?"
+    },
+    "options": {
+      "en": [
+        "London",
+        "Paris",
+        "Rome",
+        "Frankfurt"
+      ],
+      "hi": [
+        "(a) लंदन से",
+        "(b) पेरिस से",
+        "(c) रोम से",
+        "(d) फ्रैंकफर्ट से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Seine is the second longest river in France, which flows through Paris, the capital of France.",
+      "hi": "सीन नदी फ्रांस की दूसरी सबसे लंबी नदी है, जो फ्रांस की राजधानी पेरिस से होकर बहती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p58_8_4",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Match the following rivers with the cities they flow through and select the correct answer using the code given below:<br>List-I (City) —<br>List-II (River)<br>A. Rotterdam —<br>(1) Seine<br>B. Paris —<br>(2) Potomac<br>C. Budapest —<br>(3) Rhine<br>D. Washington —<br>(4) Danube",
+      "hi": "निम्नलिखित नदियों और उन शहरों का मेल मिलाइए, जिनसे होकर ये नदियां बह रही हैं और नीचे दिए गए कूट की सहायता से सही उत्तर का चयन कीजिए:<br>सूची-I (शहर) —<br>सूची-II (नदी)<br>A. रॉटरडैम —<br>(1) सीन<br>B. पेरिस —<br>(2) पोटोमैक<br>C. बुडापेस्ट —<br>(3) राइन<br>D. वाशिंगटन —<br>(4) डेन्यूब"
+    },
+    "options": {
+      "en": [
+        "A-2, B-3, C-1, D-4",
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-4, D-2",
+        "A-4, B-3, C-2, D-1"
+      ],
+      "hi": [
+        "(a) 2 3 1 4",
+        "(b) 1 3 4 2",
+        "(c) 3 1 4 2",
+        "(d) 4 3 2 1"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Rotterdam is on the Rhine, Paris is on the Seine, Budapest is on the Danube, and Washington D.C. is on the Potomac River.",
+      "hi": "रॉटरडैम राइन नदी के किनारे, पेरिस सीन नदी के किनारे, बुडापेस्ट डेन्यूब नदी के किनारे तथा वाशिंगटन पोटोमैक नदी के किनारे स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p59_2_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Grand Canyon is-",
+      "hi": "ग्रांड कैनियन है-"
+    },
+    "options": {
+      "en": [
+        "A trench",
+        "A big cannon",
+        "A river",
+        "An old cannon"
+      ],
+      "hi": [
+        "एक खड्‌ड",
+        "एक बड़ा तोप",
+        "एक नदी",
+        "एक पुराना तोप"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Grand Canyon is a massive gorge formed by the Colorado River in the state of Arizona, USA. A canyon is an extended form of a gorge.",
+      "hi": "ग्रांड कैनियन संयुक्त राज्य अमेरिका के एरिजोना प्रांत में कोलोराडो नदी द्वारा निर्मित एक बड़ा खड्ड है। कैनियन गॉर्ज का विस्तृत रूप होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p59_4_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which is the second largest island in the world?",
+      "hi": "विश्व का दूसरा सबसे बड़ा द्वीप है?"
+    },
+    "options": {
+      "en": [
+        "Borneo",
+        "Madagascar",
+        "New Guinea",
+        "None of the above"
+      ],
+      "hi": [
+        "बोर्नियो",
+        "मेडागास्कर",
+        "न्यू गिनी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The top three largest islands in the world are (1) Greenland (Denmark), (2) New Guinea (Indonesia and Papua New Guinea), and (3) Borneo (Indonesia, Malaysia, and Brunei).",
+      "hi": "विश्व के तीन सबसे बड़े द्वीप क्रमशः (1) ग्रीनलैंड (डेनमार्क), (2) न्यू गिनी (इंडोनेशिया तथा पापुआ न्यू गिनी) तथा (3) बोर्नियो हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p59_5_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Greenland is a part of which of the following countries?",
+      "hi": "ग्रीनलैंड निम्न देशों में से किस देश का भाग है?"
+    },
+    "options": {
+      "en": [
+        "Denmark",
+        "Finland",
+        "Canada",
+        "United Kingdom",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "डेनमार्क",
+        "फिनलैंड",
+        "कनाडा",
+        "यूनाइटेड किंगडम",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Greenland is the largest island in the world by area and is an autonomous territory under the Kingdom of Denmark. Nuuk is its largest and capital city.",
+      "hi": "ग्रीनलैंड क्षेत्रफल की दृष्टि से विश्व का बृहत्तम द्वीप है जो डेनमार्क के अधीन है। नूक ग्रीनलैंड का सबसे बड़ा एवं राजधानी नगर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p59_6_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following islands is the largest in area?",
+      "hi": "निम्न में से कौन-सा द्वीप क्षेत्रफल में सबसे बड़ा है?"
+    },
+    "options": {
+      "en": [
+        "Borneo",
+        "Great Britain",
+        "Madagascar",
+        "Sumatra",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बोर्नियो",
+        "ग्रेट ब्रिटेन",
+        "मेडागास्कर",
+        "सुमात्रा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Among the given options, Borneo has the largest area (approx. 751929 sq km), followed by Madagascar (587713 sq km), Sumatra (472784 sq km), and Great Britain (209331 sq km).",
+      "hi": "दिए गए विकल्पों में बोर्नियो का क्षेत्रफल सर्वाधिक (751929 वर्ग किमी.), मेडागास्कर (587713 वर्ग किमी.), सुमात्रा तथा ग्रेट ब्रिटेन से अधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p60_1_4",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Fiji Islands are located in-<br>(a) Atlantic Ocean<br>(b) Pacific Ocean<br>(c) Indian Ocean<br>(d) Arabian Sea",
+      "hi": "फिजी द्वीप अवस्थित है-<br>(a) अटलांटिक महासागर में<br>(b) प्रशांत महासागर में<br>(c) हिंद महासागर में<br>(d) अरब सागर में"
+    },
+    "options": {
+      "en": [
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Arabian Sea"
+      ],
+      "hi": [
+        "अटलांटिक महासागर में",
+        "प्रशांत महासागर में",
+        "हिंद महासागर में",
+        "अरब सागर में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Fiji is an island nation located in the South Pacific Ocean. It is an island country of Melanesia situated in Oceania.",
+      "hi": "फिजी दक्षिणी प्रशांत महासागर का एक द्वीपीय राष्ट्र है। ओशिनिया में स्थित मेलानेशिया का एक द्वीपीय देश है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p60_2_5",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "From the point of view of geographical area, the largest island of Japan is-<br>(a) Hokkaido<br>(b) Honshu<br>(c) Shikoku<br>(d) Kyushu<br>(e) None of the above / More than one of the above",
+      "hi": "भौगोलिक क्षेत्र की दृष्टि से जापान का सबसे बड़ा द्वीप है-<br>(a) होकैडो<br>(b) होन्शू<br>(c) शिकोकू<br>(d) क्यूशू<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Hokkaido",
+        "Honshu",
+        "Shikoku",
+        "Kyushu",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हॉकैडो",
+        "होन्शू",
+        "शिकोकू",
+        "क्यूशू",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Japan is mainly a group of four islands: Hokkaido, Honshu, Shikoku, and Kyushu. Honshu is the largest among these four islands, and Japan's capital Tokyo is located on this island.",
+      "hi": "जापान मुख्यत: चार द्वीपों होकैडो, होन्शू, शिकोकू और क्यूशू का समूह है। उपर्युक्त चारों द्वीपों में होन्शू सबसे बड़ा है। जापान की राजधानी टोक्यो इसी द्वीप पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p60_3_6",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries has the maximum number of islands?<br>(a) Philippines<br>(b) Indonesia<br>(c) Maldives<br>(d) Cuba<br>(e) None of the above / More than one of the above",
+      "hi": "निम्नलिखित में से किस देश में सर्वाधिक द्वीप हैं?<br>(a) फिलीपींस<br>(b) इंडोनेशिया<br>(c) मालदीव<br>(d) क्यूबा<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Philippines",
+        "Indonesia",
+        "Maldives",
+        "Cuba",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "फिलीपींस",
+        "इंडोनेशिया",
+        "मालदीव",
+        "क्यूबा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the Naval Hydro-Oceanographic Office of Indonesia, the Indonesian archipelago consists of 17,508 islands, of which about 6,000 are inhabited.",
+      "hi": "इंडोनेशिया के नेवल हाइड्रो-ओशनोग्राफिक ऑफिस के अनुसार, इंडोनेशिया द्वीपसमूह में 17,508 द्वीप हैं, जिनमें से लगभग 6000 बसे हुए हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p60_4_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In North America, 'Niagara Falls' is located between which two lakes?<br>(a) Superior Lake and Michigan Lake<br>(b) Michigan Lake and Huron Lake<br>(c) Huron Lake and Ontario Lake<br>(d) Ontario Lake and Erie Lake<br>(e) None of the above / More than one of the above",
+      "hi": "उत्तरी अमेरिका में ‘नियाग्रा जलप्रपात’ किन दो झीलों के बीच स्थित है?<br>(a) सुपीरियर झील और मिशिगन झील<br>(b) मिशिगन झील और ह्यूरॉन झील<br>(c) ह्यूरॉन झील और ओंटेरियो झील<br>(d) ओंटेरियो झील और ईरी झील<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Superior Lake and Michigan Lake",
+        "Michigan Lake and Huron Lake",
+        "Huron Lake and Ontario Lake",
+        "Ontario Lake and Erie Lake",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सुपीरियर झील और मिशिगन झील",
+        "मिशिगन झील और ह्यूरॉन झील",
+        "ह्यूरॉन झील और ओंटेरियो झील",
+        "ओंटेरियो झील और ईरी झील",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Niagara Falls in North America is situated between Lake Ontario and Lake Erie on the border of the USA and Canada. The Niagara River connects Lake Erie and Lake Ontario.",
+      "hi": "उत्तरी अमेरिका में ‘नियाग्रा जलप्रपात’ ओंटेरियो झील और ईरी झील के बीच स्थित है। यह जलप्रपात संयुक्त राज्य अमेरिका और कनाडा की सीमा पर स्थित है। ‘नियाग्रा नदी’, ईरी झील एवं ओंटेरियो झील को आपस में जोड़ती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p60_5_2",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In which country is Lake Taupo located?<br>(a) Fiji<br>(b) New Zealand<br>(c) Japan<br>(d) None of the above",
+      "hi": "ताऊपो झील किस देश में स्थित है?<br>(a) फिजी<br>(b) न्यूजीलैंड<br>(c) जापान<br>(d) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Fiji",
+        "New Zealand",
+        "Japan",
+        "None of the above"
+      ],
+      "hi": [
+        "फिजी",
+        "न्यूजीलैंड",
+        "जापान",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lake Taupo is a large caldera lake situated in the North Island of New Zealand.",
+      "hi": "ताऊपो झील (जिसे ताऊपो भी कहा जाता है) न्यूजीलैंड के उत्तरी द्वीप में स्थित एक बड़ी काल्डेरा झील है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p60_6_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>1. In terms of surface area, Lake Victoria is the third largest freshwater lake in the world.<br>2. It is one of the African Great Lakes.<br>3. Its border touches four countries - Tanzania, Uganda, Rwanda, and Kenya.<br>4. The only outflow river from Lake Victoria is the Nile River, which exits the lake near Jinja in Uganda.<br>Which of the above statements are incorrect?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:<br>1. सतह क्षेत्रफल के हिसाब से विक्टोरिया झील दुनिया की तीसरी सबसे बड़ी मीठे पानी की झील है।<br>2. यह अफ्रीका की महान झीलों में से एक है।<br>3. इसकी सीमा चार देशों - तंजानिया, युगांडा, रवांडा और केन्या से लगती है।<br>4. विक्टोरिया झील से निकलने वाली एकमात्र धारा नील नदी है, जो युगांडा के जिंजा के पास झील से बाहर निकलती है।<br>उपर्युक्त में से कौन-से कथन गलत हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 3",
+        "1 and 2",
+        "2 and 4",
+        "3 and 4"
+      ],
+      "hi": [
+        "1 और 3",
+        "1 और 2",
+        "2 और 4",
+        "3 और 4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Lake Victoria is the second largest freshwater lake in the world by surface area (after Lake Superior). Its borders touch Tanzania, Uganda, and Kenya, but not Rwanda directly.",
+      "hi": "सतह क्षेत्रफल के हिसाब से विक्टोरिया झील सुपीरियर झील के बाद दुनिया की दूसरी सबसे बड़ी मीठे पानी की झील है। इसकी सीमा तंजानिया, युगांडा और केन्या से लगती है, रवांडा से सीधी नहीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p60_7_1",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Strait of Hormuz connects:<br>(a) Persian Gulf to Gulf of Oman<br>(b) Red Sea to Gulf of Aden<br>(c) Red Sea to Indian Ocean<br>(d) Mediterranean Sea to Red Sea",
+      "hi": "होर्मुज जलडमरूमध्य जोड़ता है:<br>(a) पर्शिया की खाड़ी से ओमान की खाड़ी<br>(b) लाल सागर से अदन की खाड़ी<br>(c) लाल सागर से हिन्द महासागर<br>(d) मेडीटरेनियन सागर से लाल सागर"
+    },
+    "options": {
+      "en": [
+        "Persian Gulf to Gulf of Oman",
+        "Red Sea to Gulf of Aden",
+        "Red Sea to Indian Ocean",
+        "Mediterranean Sea to Red Sea"
+      ],
+      "hi": [
+        "पर्शिया की खाड़ी से ओमान की खाड़ी",
+        "लाल सागर से अदन की खाड़ी",
+        "लाल सागर से हिन्द महासागर",
+        "मेडीटरेनियन सागर से लाल सागर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman. It is a vital maritime route connecting the oil-rich region of West Asia to the rest of the world.",
+      "hi": "होर्मुज जलडमरूमध्य (Strait of Hormuz) फ़ारस की खाड़ी (Persian Gulf) को ओमान की खाड़ी (Gulf of Oman) से जोड़ता है। यह पश्चिम एशिया के तेल-समृद्ध क्षेत्र को विश्व के अन्य भागों से जोड़ने वाला अत्यंत महत्वपूर्ण सामुद्रिक मार्ग है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
   }
 ];
