@@ -272,5 +272,715 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
       "hi": "एलबुर्ज पर्वत के कैस्पियन सागर की ओर वाले उत्तरी ढलानों पर 'हिरकेनियन वन' (Hyrcanian Forests) स्थित हैं, जो 2.5 से 5 करोड़ वर्ष पुराने हैं और यूनेस्को की विश्व धरोहर सूची में शामिल हैं। इस हरे-भरे वर्षावन से सिर्फ़ एक पर्वत-शृंखला पार करते ही शुष्क तेहरान आ जाता है, जो पर्वतीय वर्षा और वृष्टि-छाया प्रभाव का सबसे जीवंत उदाहरण है।"
     },
     "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_1_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "How much time does the Sun take to revolve around the center of our galaxy?",
+      "hi": "हमारी आकाशगंगा के केंद्र की परिक्रमा करने में सूर्य को समय लगता है-"
+    },
+    "options": {
+      "en": [
+        "2.5 crore years",
+        "10 crore years",
+        "25 crore years",
+        "50 crore years"
+      ],
+      "hi": [
+        "2.5 करोड़ वर्ष",
+        "10 करोड़ वर्ष",
+        "25 करोड़ वर्ष",
+        "50 करोड़ वर्ष"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Sun takes approximately 22.5 to 25 crore years to complete one revolution around the Galactic center, moving at an average speed of 720,000 km/h. This period is known as a Cosmic Year.",
+      "hi": "गैलेक्टिक केंद्र से लगभग 7.94 KPC की औसत दूरी तथा लगभग 720 हजार किमी./घंटा औसत गति के कारण सूर्य को एक परिक्रमा करने में लगभग 22.5 से 25 करोड़ वर्ष लगते हैं। परिक्रमा की यह अवधि ब्रह्मांड वर्ष (Cosmic Year) कहलाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_2_2",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "How many constellations are there in our space?",
+      "hi": "हमारे अंतरिक्ष में कितने तारामंडल (Constellations) हैं?"
+    },
+    "options": {
+      "en": [
+        "87",
+        "88",
+        "89",
+        "90"
+      ],
+      "hi": [
+        "87",
+        "88",
+        "89",
+        "90"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the International Astronomical Union (IAU), there are a total of 88 constellations in the sky, most of which are located in the Southern Celestial Hemisphere.",
+      "hi": "इंटरनेशनल एस्ट्रोनॉमिकल यूनियन (IAU) के अनुसार, आकाश में कुल 88 तारामंडल (Constellations) हैं, जिसमें से अधिकांशतः दक्षिणी खगोलीय गोलार्द्ध में स्थित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_3_3",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The stars of which constellation point towards the Pole Star?",
+      "hi": "जिस तारामंडल के तारे ध्रुव तारे की ओर संकेत करते हैं, वह है-"
+    },
+    "options": {
+      "en": [
+        "Saptarishi (Ursa Major)",
+        "Mrig (Orion)",
+        "Vrishchik (Scorpius)",
+        "Vrish (Taurus)"
+      ],
+      "hi": [
+        "सप्तऋषि",
+        "मृग",
+        "वृश्चिक",
+        "वृष"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Pole Star (Polaris) is indicated by the Saptarishi constellation (Ursa Major). It is a group of seven stars that forms part of the Ursa Major constellation.",
+      "hi": "ध्रुव तारे (Polaris) का संकेत सप्तऋषि मंडल से प्राप्त होता है। यह सात तारों का समूह है जो कि नक्षत्रमंडल अर्सा मेजर का भाग है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_4_4",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What are pulsars in the universe?",
+      "hi": "ब्रह्मांड में, पल्सर क्या हैं?"
+    },
+    "options": {
+      "en": [
+        "Radio waves emitted by a star",
+        "A group of stars",
+        "Rotating neutron stars",
+        "Explosion of a star"
+      ],
+      "hi": [
+        "किसी तारे द्वारा उत्सर्जित रेडियो तरंगें",
+        "तारों का एक समूह",
+        "घूमते न्यूट्रॉन तारे",
+        "किसी तारे का विस्फोट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Pulsars in the universe are rapidly rotating neutron stars that emit electromagnetic radiation.",
+      "hi": "ब्रह्मांड में पल्सर तेजी से घूमने वाले न्यूट्रॉन तारे होते हैं, जो विद्युत चुंबकीय विकिरण उत्पन्न करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_5_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a part of the solar system?",
+      "hi": "निम्नलिखित में से कौन-सा सौरमंडल का भाग नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Asteroids",
+        "Comets",
+        "Planets",
+        "Nebula"
+      ],
+      "hi": [
+        "क्षुद्र ग्रह",
+        "धूमकेतु",
+        "ग्रह",
+        "निहारिका"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The solar system consists of the Sun, planets, dwarf planets, natural satellites, asteroids, meteoroids, comets, and cosmic dust. A nebula is not a part of the solar system.",
+      "hi": "सौरमंडल में सूर्य, ग्रह, बौने ग्रह, प्राकृतिक उपग्रह, क्षुद्र ग्रह, उल्कापिंड, धूमकेतु और खगोलीय धूल आदि शामिल हैं, जबकि निहारिका सौरमंडल का भाग नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_6_2",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "An astronomical unit is the average distance between which of the following?",
+      "hi": "निम्नलिखित में से किसके मध्य की औसत दूरी एक खगोलीय इकाई है?"
+    },
+    "options": {
+      "en": [
+        "Earth and Sun",
+        "Earth and Moon",
+        "Jupiter and Sun",
+        "Pluto and Sun",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पृथ्वी और सूर्य",
+        "पृथ्वी और चांद",
+        "बृहस्पति और सूर्य",
+        "प्लेटो और सूर्य",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "An Astronomical Unit (AU) is the average distance between the Earth and the Sun, approximately 1.496 × 10^11 meters.",
+      "hi": "खगोलीय इकाई (AU) पृथ्वी और सूर्य के बीच की औसत दूरी है, जिसका मान 1.496 × 10^11 मीटर होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_7_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which is the main celestial body of the solar system?",
+      "hi": "सौरमंडल का प्रधान आकाशीय पिंड कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Earth",
+        "Jupiter",
+        "Saturn",
+        "Sun",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पृथ्वी",
+        "बृहस्पति",
+        "शनि",
+        "सूर्य",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Sun is the main celestial body of the solar system and is located at its center.",
+      "hi": "सौरमंडल का प्रधान आकाशीय पिंड सूर्य है। सूर्य, सौरमंडल के केंद्र में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p44_8_2",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "When does a solar eclipse occur?",
+      "hi": "सूर्यग्रहण कब होता है?"
+    },
+    "options": {
+      "en": [
+        "When the Sun comes between the Moon and the Earth",
+        "When the Earth comes between the Sun and the Moon",
+        "When the Moon comes between the Sun and the Earth",
+        "None of the above"
+      ],
+      "hi": [
+        "सूर्य जब चंद्रमा व पृथ्वी के बीच आता है।",
+        "पृथ्वी जब सूर्य और चंद्रमा के बीच आती है।",
+        "चंद्रमा जब सूर्य व पृथ्वी के बीच आता है।",
+        "उपर्युक्त में से कोई भी नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "A solar eclipse occurs when the Moon passes between the Sun and the Earth, blocking the Sun's light.",
+      "hi": "सूर्यग्रहण तब होता है जब चंद्रमा सूर्य और पृथ्वी के बीच आ जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p45_3_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The hottest planet in the solar system is-",
+      "hi": "सौरमंडल का सर्वाधिक गर्म ग्रह है-"
+    },
+    "options": {
+      "en": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "hi": [
+        "बुध",
+        "शुक्र",
+        "मंगल",
+        "पृथ्वी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Venus is the hottest planet in the solar system with an average temperature of 737 K.",
+      "hi": "सौरमंडल का सर्वाधिक गर्म ग्रह शुक्र है। इसका औसत तापमान 737 K है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p45_4_2",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which planet is called the 'Evening Star'?",
+      "hi": "'Evening Star' किस ग्रह को कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "hi": [
+        "मंगल",
+        "बृहस्पति",
+        "शुक्र",
+        "शनि"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Venus is known as the 'Morning Star' or 'Evening Star'. Mars is known as the 'Red Planet'.",
+      "hi": "शुक्र ग्रह को 'सुबह का तारा' अथवा 'भोर का तारा' (Morning Star) और 'सायंकाल का तारा' (Evening Star) कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p45_5_3",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which is the brightest planet in the solar system?",
+      "hi": "सौरमंडल का सबसे चमकदार ग्रह कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Earth",
+        "Uranus",
+        "Neptune",
+        "Venus",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पृथ्वी",
+        "यूरेनस",
+        "नेप्च्यून",
+        "शुक्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Venus is the brightest planet in the solar system and is often called 'Earth's twin sister' due to its similar size and mass.",
+      "hi": "सौरमंडल का सबसे चमकदार ग्रह शुक्र है। आकार व द्रव्यमान में पृथ्वी के समान होने के कारण इसे 'पृथ्वी की जुड़वां बहन' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p45_6_1",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who among the following first explained that the daily sunrise and sunset occur due to the rotation of the Earth on its axis?",
+      "hi": "इनमें से किसने पहली बार यह व्याख्या की थी कि पृथ्वी के अपनी धुरी पर घूमने के कारण प्रतिदिन सूर्योदय एवं सूर्यास्त होता है?"
+    },
+    "options": {
+      "en": [
+        "Aryabhata",
+        "Bhaskara",
+        "Brahmagupta",
+        "Varahamihira",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आर्यभट्ट",
+        "भास्कर",
+        "ब्रह्मगुप्त",
+        "वराहमिहिर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Aryabhata was the first to explain that the Earth's rotation on its axis causes the daily rising and setting of the Sun. He authored the text 'Aryabhatiya'.",
+      "hi": "आर्यभट्ट ने सबसे पहले यह व्याख्या की थी कि पृथ्वी का अपनी धुरी पर घूमना सूर्य के दैनिक उदय एवं अस्त होने का कारण होता है। उन्होंने 'आर्यभटीयम्' नामक ग्रंथ की रचना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
+  },
+  {
+    "id": "gc_geography_p45_8_3",
+    "subject": "Geography",
+    "topic": "Astrophysics & Cosmology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The light from the Sun takes approximately how much time to reach the Earth?",
+      "hi": "पृथ्वी तक पहुंचने के लिए सूर्य से चला प्रकाश समय लेता है, लगभग-"
+    },
+    "options": {
+      "en": [
+        "2 minutes",
+        "4 minutes",
+        "8 minutes",
+        "16 minutes"
+      ],
+      "hi": [
+        "2 मिनट",
+        "4 मिनट",
+        "8 मिनट",
+        "16 मिनट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sunlight takes approximately 8 minutes and 20 seconds to reach the Earth.",
+      "hi": "सूर्य का प्रकाश पृथ्वी तक पहुँचने में लगभग 8 मिनट 20 सेकंड का समय लेता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "World"
   }
 ];

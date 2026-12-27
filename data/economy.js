@@ -2582,5 +2582,111 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "",
       "hi": ""
     }
+  },
+  {
+    "id": "gc_geography_p38_5_5",
+    "subject": "Economy",
+    "topic": "Indian Textile Industry",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In which industry are the maximum number of people employed in India?",
+      "hi": "भारत में किस उद्योग में सर्वाधिक लोग कार्यरत हैं?"
+    },
+    "options": {
+      "en": [
+        "Jute industry",
+        "Iron and Steel industry",
+        "Textile industry",
+        "Sugar industry"
+      ],
+      "hi": [
+        "जूट उद्योग में",
+        "लोहा तथा इस्पात उद्योग में",
+        "कपड़ा उद्योग में",
+        "शक्कर उद्योग में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The textile industry is one of the oldest and largest employers in India, providing direct employment to approximately 45 million people and supporting the livelihoods of about 100 million people indirectly.",
+      "hi": "कपड़ा उद्योग भारत के सबसे पुराने और सबसे बड़े नियोक्ताओं में से एक है, जो लगभग 4.5 करोड़ लोगों को प्रत्यक्ष रोजगार प्रदान करता है और अप्रत्यक्ष रूप से लगभग 10 करोड़ लोगों की आजीविका का समर्थन करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_geography_p38_6_6",
+    "subject": "Economy",
+    "topic": "Indian Textile Industry",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which is the oldest large-scale industry in India?",
+      "hi": "भारत में सबसे प्राचीन बृहत-स्तरीय उद्योग है-"
+    },
+    "options": {
+      "en": [
+        "Iron and Steel",
+        "Jute",
+        "Cotton",
+        "Paper"
+      ],
+      "hi": [
+        "लोहा एवं इस्पात",
+        "पटसन",
+        "कपास",
+        "कागज"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The textile industry, primarily based on cotton, is the oldest and largest industry in India, providing massive employment.",
+      "hi": "वस्त्र उद्योग, जो मुख्य रूप से कपास पर आधारित है, भारत का सबसे प्राचीन और सबसे बड़ा उद्योग है, जो बड़े पैमाने पर रोजगार प्रदान करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];

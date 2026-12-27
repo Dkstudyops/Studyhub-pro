@@ -336,5 +336,113 @@ window.STUDYHUB_SHARDS["geography_physical.js"] = [
       "hi": ""
     },
     "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p36_5_6",
+    "subject": "Geography",
+    "topic": "Climatology",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Solar energy is derived from which of the following?<br>(a) Moon<br>(b) Sea<br>(c) Sun<br>(d) Wind",
+      "hi": "सौर ऊर्जा निम्न में से किससे प्राप्त होती है?<br>(a) चंद्रमा<br>(b) समुद्र<br>(c) सूर्य<br>(d) हवा"
+    },
+    "options": {
+      "en": [
+        "Moon",
+        "Sea",
+        "Sun",
+        "Wind"
+      ],
+      "hi": [
+        "चंद्रमा",
+        "समुद्र",
+        "सूर्य",
+        "हवा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Solar energy is naturally produced by the Sun's core through continuous nuclear fusion reactions, radiating light and heat into space.",
+      "hi": "सौर ऊर्जा सूर्य के केंद्र में नाभिकीय संलयन (Nuclear Fusion) के कारण लगातार उत्पन्न होने वाली ऊर्जा है, जो अंतरिक्ष में सभी दिशाओं में विकीर्ण होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p37_1_7",
+    "subject": "Geography",
+    "topic": "Renewable Energy (Geothermal Policy 2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the largest storehouse of alternative energy?",
+      "hi": "निम्नलिखित में कौन वैकल्पिक ऊर्जा का सबसे बड़ा भंडार है?"
+    },
+    "options": {
+      "en": [
+        "Solar energy",
+        "Tidal energy",
+        "Nuclear energy",
+        "Geothermal energy"
+      ],
+      "hi": [
+        "सौर ऊर्जा",
+        "ज्वारीय ऊर्जा",
+        "परमाणु ऊर्जा",
+        "भू-ऊष्मीय ऊर्जा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Solar energy is considered the largest storehouse of alternative energy, while all other energy sources are limited.",
+      "hi": "‘सौर ऊर्जा’ वैकल्पिक ऊर्जा का सबसे बड़ा भंडार है, अन्य सभी ऊर्जा के स्रोत सीमित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
   }
 ];

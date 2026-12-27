@@ -1,5 +1,5 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
-window.STUDYHUB_SHARDS["geography_indian.js"] = [
+window.STUDYHUB_SHARDS["geography_indian_1.js"] = [
   {
     "id": "bpsc_aso_57",
     "subject": "Geography",
@@ -14407,6 +14407,4856 @@ window.STUDYHUB_SHARDS["geography_indian.js"] = [
     "didYouKnow": {
       "en": "The term 'Legume' comes from the Latin word 'legere', meaning 'to gather', referring to the way these crops are harvested. Interestingly, the <i>Rhizobium</i> bacteria are so efficient that they can fix up to 100-200 kg of nitrogen per hectare annually, significantly reducing the dependency on synthetic urea.",
       "hi": "'लेग्यूम' (Legume) शब्द लैटिन शब्द 'लेगेरे' (legere) से आया है, जिसका अर्थ है 'इकट्ठा करना', जो इन फसलों की कटाई के तरीके को दर्शाता है। दिलचस्प बात यह है कि <i>राइजोबियम</i> बैक्टीरिया इतने कुशल होते हैं कि वे प्रति हेक्टेयर सालाना 100-200 किलो तक नाइट्रोजन स्थिर कर सकते हैं, जिससे सिंथेटिक यूरिया पर निर्भरता काफी कम हो जाती है।"
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p31_2_7",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BSSC",
+      "stage": "School Teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BSSC"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a Zaid crop?",
+      "hi": "निम्नलिखित में से कौन-सी जायद फसल है?"
+    },
+    "options": {
+      "en": [
+        "Moong",
+        "Urad",
+        "Watermelon",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मूंग",
+        "उड़द",
+        "तरबूज",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Watermelon is a Zaid crop. Other Zaid crops include muskmelon, cucumber, vegetables, etc., cultivated during the summer months between Rabi and Kharif seasons.",
+      "hi": "तरबूज एक जायद फसल है। इसके अतिरिक्त खरबूजा, खीरा, ककड़ी आदि भी जायद फसलें हैं जिनकी खेती गर्मी के महीनों में की जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p31_3_8",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the cultivation of fruits and vegetables called?",
+      "hi": "फलों एवं सब्जियों की खेती क्‍या कहलाती है?"
+    },
+    "options": {
+      "en": [
+        "Floriculture",
+        "Agriculture",
+        "Horticulture",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "फूलों की खेती",
+        "कृषि",
+        "बागवानी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The cultivation of fruits and vegetables is known as Horticulture. Floriculture is the cultivation of flowers, and Viticulture is the cultivation of grapes.",
+      "hi": "फलों एवं सब्जियों की खेती बागवानी (Horticulture) कहलाती है। फूलों की खेती फ्लोरीकल्चर (Floriculture) और अंगूर की खेती विटीकल्चर (Viticulture) कहलाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p31_4_9",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a cash crop?",
+      "hi": "निम्न में से नकदी फसल कौन-सी नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Jute",
+        "Groundnut",
+        "Jowar",
+        "Sugarcane",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "जूट",
+        "मूंगफली",
+        "ज्वार",
+        "गन्‍ना",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Jowar is a food/coarse cereal crop and not a cash crop, whereas jute, groundnut, and sugarcane are examples of cash crops grown primarily for commercial value.",
+      "hi": "दिए गए विकल्पों में ज्वार एक खाद्य फसल है, जबकि जूट, मूंगफली तथा गन्‍ना नकदी (व्यापारिक) फसल के उदाहरण हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p31_5_10",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not included in cash crops?",
+      "hi": "नकदी फसल में सम्मिलित नहीं है-"
+    },
+    "options": {
+      "en": [
+        "Sugarcane",
+        "Cotton",
+        "Jute",
+        "Wheat"
+      ],
+      "hi": [
+        "गन्‍ना",
+        "कपास",
+        "जूट",
+        "गेहूं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Major cash crops include sugarcane, cotton, jute, tobacco, and oilseeds. Wheat and rice are food crops rather than cash crops.",
+      "hi": "नकदी फसलों (Cash Crops) के अंतर्गत गन्ना, कपास, जूट, तंबाकू, तिलहन आदि प्रमुख हैं। गेहूं एवं चावल की फसल नकदी फसल न होकर खाद्य फसल (Food Crop) हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p31_6_1",
+    "subject": "Geography",
+    "topic": "Bihar Wildlife & Sanctuaries",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following cattle breeds is not from Rajasthan?",
+      "hi": "निम्नलिखित में से कौन-सी मवेशी नस्ल राजस्थान की नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Tharparkar",
+        "Rathi",
+        "Hallikar",
+        "Mewati",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "थारपरकर",
+        "राठी",
+        "हल्‍लीकर",
+        "मेवाती",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hallikar is a cattle breed native to Karnataka. Tharparkar, Rathi, and Mewati are cattle breeds of Rajasthan.",
+      "hi": "‘हल्लीकर’ कर्नाटक की मवेशी नस्ल है। थारपरकर, राठी एवं मेवाती राजस्थान की मवेशी नस्लें हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p31_7_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Identify the state rich in mineral production in India:",
+      "hi": "भारत में खनिज उत्पादन में समृद्ध राज्य पहचानिए-"
+    },
+    "options": {
+      "en": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Bihar",
+        "Odisha"
+      ],
+      "hi": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "बिहार",
+        "ओडिशा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the annual report 2024-25 released by the Ministry of Mines, the top five mineral producing states in terms of value are Odisha, Rajasthan, Chhattisgarh, Karnataka, and Maharashtra.",
+      "hi": "खान मंत्रालय द्वारा जारी वार्षिक रिपोर्ट 2024-25 के अनुसार, मूल्य की दृष्टि से शीर्ष पांच खनिज उत्पादक राज्यों का क्रम ओडिशा, राजस्थान, छत्तीसगढ़, कर्नाटक और महाराष्ट्र है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p31_8_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which state of India is known as the 'State of Minerals' (Mineral Salts)?",
+      "hi": "भारत के किस राज्य को खनिज-लवणों का राज्य कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Odisha",
+        "West Bengal",
+        "Bihar",
+        "Jharkhand"
+      ],
+      "hi": [
+        "ओडिशा",
+        "पश्चिम बंगाल",
+        "बिहार",
+        "झारखंड"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Jharkhand is known as the 'State of Minerals' because it is a rich storehouse of various mineral resources such as coal, iron ore, bauxite, and chromite.",
+      "hi": "झारखंड को ‘खनिज लवणों का राज्य’ (State of Minerals) के नाम से जाना जाता है क्योंकि यह विभिन्न खनिज संसाधनों जैसे कोयला, लौह अयस्क, बॉक्साइट और क्रोमाइट का प्रमुख भंडार है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p32_1_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which two states of India are the largest producers of iron ore?",
+      "hi": "भारत के कौन-से दो राज्य सबसे बड़े पैमाने पर लौह अयस्क से संपन्न हैं?"
+    },
+    "options": {
+      "en": [
+        "Bihar and West Bengal",
+        "Madhya Pradesh and Odisha",
+        "Bihar and Odisha",
+        "Madhya Pradesh and West Bengal"
+      ],
+      "hi": [
+        "बिहार और पश्चिम बंगाल",
+        "मध्य प्रदेश और ओडिशा",
+        "बिहार और ओडिशा",
+        "मध्य प्रदेश और पश्चिम बंगाल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "As per Indian Minerals Yearbook, among the given options, Bihar and Odisha represent the correct pair of iron ore producing states. Major iron ore producing states in India include Karnataka, Odisha, Jharkhand, and Chhattisgarh.",
+      "hi": "इंडियन मिनरल्स ईयरबुक के अनुसार, दिए गए विकल्पों में बिहार और ओडिशा राज्य का युग्म सही उत्तर होगा। संपूर्ण भारत में लौह अयस्क से संपन्न प्रमुख राज्यों में कर्नाटक, ओडिशा, झारखंड तथा छत्तीसगढ़ शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p32_2_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Iron ore is not available in which of the following Indian states?",
+      "hi": "निम्नलिखित भारतीय राज्य में लौह अयस्क उपलब्ध नहीं है-"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Madhya Pradesh",
+        "Odisha",
+        "Punjab"
+      ],
+      "hi": [
+        "बिहार में",
+        "मध्य प्रदेश में",
+        "ओडिशा में",
+        "पंजाब में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Except for Punjab, iron ore deposits are present in all the given options among the listed states (Odisha, Bihar, Madhya Pradesh).",
+      "hi": "दिए गए विकल्पों में पंजाब को छोड़कर सभी राज्यों में लौह-अयस्क उपलब्ध है। ओडिशा, बिहार तथा मध्य प्रदेश में लौह-अयस्क के महत्वपूर्ण भंडार पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p32_3_3",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following iron ores is mined at Bailadila?",
+      "hi": "निम्नलिखित लौह अयस्कों में से बैलाडिला में किसका खनन होता है?"
+    },
+    "options": {
+      "en": [
+        "Hematite",
+        "Siderite",
+        "Limonite",
+        "Magnetite",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हेमेटाइट",
+        "सिडेराइट",
+        "लिमोनाइट",
+        "मैग्‍नेटाइट",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bailadila mines are located in the Dantewada district of Chhattisgarh where high-quality Hematite iron ore is mined. Hematite is the principal high-grade iron ore found in India.",
+      "hi": "बैलाडिला खान छत्तीसगढ़ के दंतेवाड़ा जिले में स्थित है जहाँ उच्च गुणवत्ता वाले हेमेटाइट लौह-अयस्क का खनन किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p32_4_4",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the most famous feature of the Kiriburu/Chiriya mine located in West Singhbhum?",
+      "hi": "पश्चिमी सिंहभूम में स्थित चिरिया खान की सबसे प्रसिद्ध विशेषता क्या है?"
+    },
+    "options": {
+      "en": [
+        "Iron ore mining",
+        "Dam",
+        "Bird sanctuary",
+        "National park",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लौह-अयस्क खनन",
+        "बांध",
+        "पक्षी अभयारण्य",
+        "राष्ट्रीय उद्यान",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Chiriya mine located in West Singhbhum district of Jharkhand is primarily and most famously known for its rich iron ore mining reserves.",
+      "hi": "पश्चिमी सिंहभूम (झारखंड) में स्थित चिरिया खान अपनी विशाल लौह-अयस्क खनन भंडारों के लिए सबसे अधिक प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p32_5_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following is the largest producer of copper in India?",
+      "hi": "निम्नलिखित में से भारत का कौन-सा राज्य तांबे का सबसे बड़ा उत्पादक है?"
+    },
+    "options": {
+      "en": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Jharkhand",
+        "Chhattisgarh",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मध्य प्रदेश",
+        "राजस्थान",
+        "झारखंड",
+        "छत्तीसगढ़",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Indian Minerals Yearbook, Madhya Pradesh is the largest producer of copper concentrate in India, with Malanjkhand (Balaghat) being the major copper-producing region.",
+      "hi": "इंडियन मिनरल्स ईयरबुक के अनुसार, भारत में तांबा सांद्र का सर्वाधिक उत्पादन मध्य प्रदेश राज्य से होता है तथा मलाजखंड (बालाघाट) इसका प्रमुख क्षेत्र है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p32_6_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states has the largest reserve of copper ore?",
+      "hi": "निम्नलिखित राज्यों में से किसमें तांबा अयस्क का सबसे बड़ा भंडार है?"
+    },
+    "options": {
+      "en": [
+        "Rajasthan",
+        "Jharkhand",
+        "Madhya Pradesh",
+        "Karnataka",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजस्थान",
+        "झारखंड",
+        "मध्य प्रदेश",
+        "कर्नाटक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "As per the Indian Minerals Yearbook, Rajasthan holds the largest reserves of copper ore in India, followed by Madhya Pradesh and Jharkhand.",
+      "hi": "इंडियन मिनरल्स ईयरबुक के अनुसार भारत में ताम्र अयस्क का सबसे बड़ा भंडार राजस्थान में है, इसके पश्चात मध्य प्रदेश एवं झारखंड का स्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p32_7_3",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The Khetri belt of Rajasthan state is famous for which of the following?",
+      "hi": "राजस्थान राज्य का खेतड़ी बेल्ट किसके लिए प्रसिद्ध है?"
+    },
+    "options": {
+      "en": [
+        "Copper mining",
+        "Gold mining",
+        "Mica mining",
+        "Iron ore mining",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "तांबा खनन",
+        "सोना खनन",
+        "अभ्रक खनन",
+        "लौह अयस्क खनन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Khetri region in Rajasthan is globally and nationally well-known for its extensive copper mining operations and rich copper deposits.",
+      "hi": "राजस्थान का खेतड़ी क्षेत्र प्रमुख रूप से तांबा खनन के लिए प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p33_1_4",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Khetri Mine located in Rajasthan is famous for which of the following?",
+      "hi": "राजस्थान में स्थित 'खेत्री खदान' किसके लिए प्रसिद्ध है?"
+    },
+    "options": {
+      "en": [
+        "Copper",
+        "Iron",
+        "Diamond",
+        "Coal",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "तांबा",
+        "लोहा",
+        "हीरा",
+        "कोयला",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Khetri is famous for copper production and is located in the Jhunjhunu district of Rajasthan. In addition to Khetri, major copper reserves are found in Kolihan, Banwas, Chandmari, and Dhani-Basari areas.",
+      "hi": "खेतड़ी तांबा उत्पादन के लिए प्रसिद्ध है और यह राजस्थान राज्य के झुंझुनू जिले में स्थित है। खेतड़ी के अतिरिक्त कोलिहान, बनवास, चांदमारी और धानी-बासरी क्षेत्रों में भी तांबे के प्रमुख भंडार पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p33_2_5",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": "60th to 62nd"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "60th to 62nd",
+    "q": {
+      "en": "At which of the following places is the copper industry established?",
+      "hi": "निम्नलिखित स्थानों में कहां तांबा उद्योग स्थापित है?"
+    },
+    "options": {
+      "en": [
+        "Tarapur",
+        "Titagarh",
+        "Ranchi",
+        "Khetri",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "तारापुर",
+        "टीटागढ़",
+        "रांची",
+        "खेतड़ी",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Khetri is located in the Jhunjhunu district of Rajasthan and is famous for the copper industry. Tarapur is known for atomic energy, Titagarh for the paper industry, and Ranchi for engineering industries.",
+      "hi": "खेतड़ी राजस्थान के झुंझुनू जिले में स्थित है और यह तांबा उद्योग के लिए प्रसिद्ध है। तारापुर परमाणु ऊर्जा, टीटागढ़ कागज उद्योग तथा रांची इंजीनियरिंग उद्योग के लिए प्रसिद्ध हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p33_3_6",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE 3.0",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Ghatsila in Jharkhand is famous for which mineral production?",
+      "hi": "झारखंड का घाटशिला किस खनिज उत्पादन के लिए प्रसिद्ध है?"
+    },
+    "options": {
+      "en": [
+        "Mica",
+        "Copper",
+        "Bauxite",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अभ्रक",
+        "तांबा",
+        "बॉक्साइट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Ghatsila in Jharkhand is famous for copper production. Ghatsila holds the distinction of being the world's second deepest mine and Asia's first copper mine.",
+      "hi": "झारखंड का घाटशिला तांबा उत्पादन के लिए प्रसिद्ध है। घाटशिला दुनिया की दूसरी सबसे गहरी खान तथा एशिया की पहली तांबे की खान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p33_4_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": "47th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "47th",
+    "q": {
+      "en": "Which of the following states of India is the largest producer of mica?",
+      "hi": "भारत के निम्नलिखित राज्यों में से कौन अभ्रक का सबसे बड़ा उत्पादक है?"
+    },
+    "options": {
+      "en": [
+        "Andhra Pradesh",
+        "Bihar",
+        "Jharkhand",
+        "Rajasthan"
+      ],
+      "hi": [
+        "आंध्र प्रदेश",
+        "बिहार",
+        "झारखंड",
+        "राजस्थान"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the relevant period, Andhra Pradesh was the largest producer of mica in India. State-wise production data for mica is currently not separately released in recent Indian Minerals Yearbooks.",
+      "hi": "प्रश्नकाल में अभ्रक का सबसे बड़ा उत्पादक राज्य आंध्र प्रदेश था। इंडियन मिनरल्स ईयरबुक में अभ्रक के उत्पादन से संबंधित राज्यवार आंकड़े वर्तमान में उपलब्ध नहीं हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p33_5_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "India is a leading producer in the world for the production of which of the following minerals?",
+      "hi": "निम्न खनिजों में से किस खनिज के उत्पादन में भारत, विश्व में अग्रणी है?"
+    },
+    "options": {
+      "en": [
+        "Sheet mica",
+        "Copper",
+        "Gypsum",
+        "Iron ore",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "चादरी अभ्रक",
+        "तांबा",
+        "जिप्सम",
+        "लौह अयस्क",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the relevant period, India was the top producer of sheet mica globally. According to recent World Mineral Production reports, China is the top producer of mica, Chile for copper, USA for gypsum, and Australia for iron ore.",
+      "hi": "प्रश्नकाल के दौरान भारत चादरी अभ्रक का शीर्ष उत्पादक देश था। वर्ल्ड मिनरल प्रोडक्शन के अनुसार, वर्ष 2023 में अभ्रक का सबसे बड़ा उत्पादक चीन, तांबा का चिली, जिप्सम का संयुक्त राज्य अमेरिका तथा लौह अयस्क का ऑस्ट्रेलिया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p33_6_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": "67th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "67th",
+    "q": {
+      "en": "Where was the first coal mine dug in India?",
+      "hi": "भारत में प्रथम कोयला खान कहां खोदी गई?"
+    },
+    "options": {
+      "en": [
+        "Jharia",
+        "Raniganj",
+        "Dhanbad",
+        "Asansol",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "झरिया",
+        "रानीगंज",
+        "धनबाद",
+        "आसनसोल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The first coal mine in India was dug on the banks of the Damodar River in Raniganj. This started as an exploration and initial work in 1774 AD, while regular mining is considered to have started from 1820.",
+      "hi": "भारत में प्रथम कोयला खान रानीगंज में दामोदर नदी के तट पर खोदी गई। यह कार्य 1774 ई. में आरंभ/खोज के रूप में हुआ, जबकि नियमित खनन 1820 से माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p33_7_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": "43rd"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "43rd",
+    "q": {
+      "en": "What is the descending order of states in terms of coal production?",
+      "hi": "कोयला उत्पादन में राज्यवार घटता क्रम है?"
+    },
+    "options": {
+      "en": [
+        "Bihar, Madhya Pradesh, West Bengal",
+        "Madhya Pradesh, West Bengal, Bihar",
+        "West Bengal, Madhya Pradesh, Bihar",
+        "Bihar, West Bengal, Madhya Pradesh",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "बिहार, मध्य प्रदेश, प. बंगाल",
+        "मध्य प्रदेश, प. बंगाल, बिहार",
+        "प. बंगाल, मध्य प्रदेश, बिहार",
+        "बिहार, प. बंगाल, मध्य प्रदेश",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the exam, undivided Bihar (including Jharkhand) had higher coal production than undivided Madhya Pradesh (including Chhattisgarh), making option (a) the intended answer then. As per recent Indian Minerals Yearbook data, the leading coal-producing states by quantity are Odisha, Chhattisgarh, and Madhya Pradesh.",
+      "hi": "प्रश्नकाल के दौरान संयुक्त बिहार (झारखंड सहित) में कोयले का उत्पादन संयुक्त मध्य प्रदेश राज्य से अधिक था, अतः अभीष्ट उत्तर विकल्प (a) था। वर्तमान इंडियन मिनरल्स ईयरबुक के अनुसार अग्रणी कोयला उत्पादक राज्य ओडिशा, छत्तीसगढ़ और मध्य प्रदेश हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_1_3",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Korba coal field is located in -",
+      "hi": "कोरबा कोयला क्षेत्र अवस्थित है -"
+    },
+    "options": {
+      "en": [
+        "Odisha",
+        "Chhattisgarh",
+        "West Bengal",
+        "Assam"
+      ],
+      "hi": [
+        "ओडिशा में",
+        "छत्तीसगढ़ में",
+        "प. बंगाल में",
+        "असम में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Korba coal field is located in the Hasdeo river basin in the Korba district of Chhattisgarh. It is a major coal field of the state with a nearby thermal power station.",
+      "hi": "कोरबा कोयला क्षेत्र छत्तीसगढ़ के कोरबा जिले में हसदेव नदी बेसिन क्षेत्र में अवस्थित है। इसके समीप ही कोरबा ताप विद्युत केंद्र भी अवस्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_2_4",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Coal mines are located in Jharkhand at -",
+      "hi": "झारखंड में कोयला की खानें स्थित हैं -"
+    },
+    "options": {
+      "en": [
+        "Jharia",
+        "Jamshedpur",
+        "Ranchi",
+        "Lohardaga"
+      ],
+      "hi": [
+        "झरिया में",
+        "जमशेदपुर में",
+        "रांची में",
+        "लोहरदगा में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Jharia coal field is situated in the Dhanbad district of Jharkhand, holding most of the country's coking coal reserves. Jamshedpur is famous for steel, Lohardaga for bauxite, and Ranchi for heavy machine building.",
+      "hi": "झरिया कोयला क्षेत्र झारखंड के धनबाद जिले में स्थित है। देश के अधिकांश कोकिंग कोयला का भंडार यहीं पर स्थित है, जबकि जमशेदपुर मुख्यत: इस्पात उद्योग के लिए, लोहरदगा बॉक्साइट उत्पादन के लिए तथा रांची भारी मशीनों के निर्माण के लिए प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_3_5",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "What is mainly found in the Jharia region of Jharkhand?",
+      "hi": "झारखंड के झरिया क्षेत्र में मुख्यत: क्या पाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Thorium",
+        "Silk",
+        "Gold",
+        "Coal"
+      ],
+      "hi": [
+        "थोरियम",
+        "रेशम",
+        "सोना",
+        "कोयला"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Jharia is primarily famous for its rich coal reserves and coal mining operations in Jharkhand.",
+      "hi": "झरिया क्षेत्र मुख्य रूप से अपने विशाल कोयला भंडारों और खनन के लिए प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_4_6",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Consider the following problems of the Indian coal industry:<br>I. Low grade coal and obstacles in coal movement<br>II. Decrease in utilization capacity of washeries<br>III. Increasing dependence on coking coal imports<br>IV. Operating costs<br>Which of the above statements are correct?",
+      "hi": "भारतीय कोयला उद्योग की निम्नलिखित समस्याओं पर विचार करें:<br>I. निम्न कोटि का कोयला एवं कोयला संचलन में बाधा<br>II. धुलाई संस्थानों की उपयोग क्षमता में कमी<br>III. कोकिंग कोयला के आयात पर बढ़ती निर्भरता<br>IV. कार्य संचालन कीमतें<br>उपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, III and IV",
+        "I, II and III"
+      ],
+      "hi": [
+        "II, III तथा IV",
+        "I, II, III तथा IV",
+        "I, III तथा IV",
+        "I, II तथा III"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Indian coal industry currently suffers from various problems including low-grade coal, under-utilization of washeries, rising imports of coking coal, transportation bottlenecks, and high operating costs.",
+      "hi": "भारतीय कोयला उद्योग वर्तमान में अनेक समस्याओं से ग्रस्त है, जिनमें प्रमुख हैं- निम्न कोटि का कोयला, धुलाई संस्थानों की उपयोग क्षमता में कमी, कोकिंग कोयले का बढ़ता आयात, कोयले के स्थानांतरण में आने वाली बाधा एवं कार्य संचालन कीमतें आदि।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_5_7",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Underground coal fire occurs in which state?",
+      "hi": "भूमिगत कोयले का दहन किस राज्य में होता है?"
+    },
+    "options": {
+      "en": [
+        "West Bengal",
+        "Bihar",
+        "Jharkhand",
+        "Odisha",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पश्चिम बंगाल",
+        "बिहार",
+        "झारखंड",
+        "ओडिशा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Underground coal fires have been occurring for decades in the Jharia coalfield region of Jharkhand state.",
+      "hi": "भूमिगत कोयले का दहन झारखंड राज्य के झरिया कोलफील्ड क्षेत्र में हो रहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_6_8",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following river valleys in India is rich in coal reserves?<br>(a) Mahanadi river valley<br>(b) Damodar river valley<br>(c) Son river valley<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "भारत में निम्नलिखित में से कौन-सी नदी घाटी कोयले के भंडारों से समृद्ध है?<br>(a) महानदी नदी घाटी<br>(b) दामोदर नदी घाटी<br>(c) सोन नदी घाटी<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Mahanadi river valley",
+        "Damodar river valley",
+        "Son river valley",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "महानदी नदी घाटी",
+        "दामोदर नदी घाटी",
+        "सोन नदी घाटी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Gondwana coalfields account for about 99.5 percent of India's total coal reserves. Major Gondwana coal regions include Damodar Valley, Son Valley, Mahanadi Valley, Godavari Valley, Wardha Valley, and Rajmahal Coalfield.",
+      "hi": "देश का लगभग 99.5 प्रतिशत कोयला भंडार में गोंडवाना कोयला क्षेत्र का योगदान है। गोंडवाना तंत्र के प्रमुख कोयला क्षेत्र - दामोदर घाटी कोयला क्षेत्र, सोन घाटी कोयला क्षेत्र, महानदी घाटी कोयला क्षेत्र आदि हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_7_9",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states of India has a major reserve of coal?",
+      "hi": "भारत के निम्नलिखित राज्यों में से किसमें कोयले का प्रमुख भंडार है?"
+    },
+    "options": {
+      "en": [
+        "Jharkhand",
+        "Chhattisgarh",
+        "Odisha",
+        "All of the above"
+      ],
+      "hi": [
+        "झारखंड",
+        "छत्तीसगढ़",
+        "ओडिशा",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Indian Minerals Yearbook 2022, the top states with the largest total coal reserves in India are Odisha, Jharkhand, and Chhattisgarh.",
+      "hi": "इंडियन मिनरल्स ईयरबुक, 2022 के अनुसार, भारत में कोयले के सर्वाधिक कुल भंडार वाले राज्य क्रमश: ओडिशा, झारखंड और छत्तीसगढ़ हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_8_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Where is the oldest oil reserve in India located?",
+      "hi": "भारत में सबसे पुराना तेल का भंडार कहां है?"
+    },
+    "options": {
+      "en": [
+        "Bombay High, Maharashtra",
+        "Ankleshwar, Gujarat",
+        "Navagam, Gujarat",
+        "Digboi, Assam"
+      ],
+      "hi": [
+        "बॉम्बे हाई, महाराष्ट्र",
+        "अंकलेश्वर, गुजरात",
+        "नवगांव, गुजरात",
+        "डिग्बोई, असम"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The oldest oil reserve in India is located in Digboi, Assam. It is part of the Brahmaputra valley oil field, which is the oldest oil valley in the country.",
+      "hi": "भारत में सबसे पुराना तेल का भंडार डिग्बोई, असम में है। यह ब्रह्मपुत्र घाटी का तेल भंडार है, जो देश की सबसे पुरानी तेल घाटी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p34_9_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is correct?",
+      "hi": "निम्नलिखित में से कौन-सा कथन सही है?"
+    },
+    "options": {
+      "en": [
+        "Petroleum reserves are found in Aravalli hills.",
+        "Natural gas is found in Dharwar rock system.",
+        "Mica is found in Kodarma.",
+        "Cuddapah series is famous for diamonds."
+      ],
+      "hi": [
+        "पेट्रोलियम भंडार अरावली पहाड़ियों में पाए जाते हैं।",
+        "धारवाड़ चट्टान संरचना में प्राकृतिक गैस पाई जाती है।",
+        "अभ्रक कोडरमा में पाया जाता है।",
+        "कडप्पा श्रृंखला हीरों के लिए प्रसिद्ध है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Kodarma in Jharkhand is globally renowned for its rich deposits of mica, earning it the title of the 'Mica Capital of India'.",
+      "hi": "झारखंड का कोडरमा अभ्रक के अपार भंडारों के लिए विश्व प्रसिद्ध है और इसे भारत की अभ्रक राजधानी कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p35_1_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states of India is the leading producer of thorium?",
+      "hi": "भारत का कौन-सा राज्य थोरियम उत्पादन में अग्रणी है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Bihar",
+        "Jharkhand",
+        "Madhya Pradesh",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केरल",
+        "बिहार",
+        "झारखंड",
+        "मध्य प्रदेश",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Among the given options, Kerala is the leading producer of thorium. Monazite is the primary source of thorium, found abundantly in beach sands of coastal states like Kerala. Indian Rare Earths Limited (IREL) processes monazite at its Aluva plant in Ernakulam district.",
+      "hi": "प्रश्नगत विकल्पों में केरल थोरियम उत्पादन में अग्रणी है। मोनाजाइट थोरियम का मुख्य स्रोत है। आईआरईएल (इंडिया) लि. एर्नाकुलम जिले में उद्योगमंडल (अलुवा) में स्थित संयंत्र में मोनाजाइट का रासायनिक उपचार कर थोरियम को अलग करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p35_2_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Arrange the following thermal power projects of India from east to west direction:<br>1. Kota<br>2. Namrup<br>3. Obra<br>4. Parichha<br>Select the correct answer using the code given below:",
+      "hi": "भारत के निम्नलिखित थर्मल पॉवर प्रोजेक्टों को पूर्व से पश्चिम दिशा में व्यवस्थित कीजिए:<br>1. कोटा<br>2. नामरूप<br>3. ओबरा<br>4. पारीछा<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए -"
+    },
+    "options": {
+      "en": [
+        "1, 2, 3, 4",
+        "2, 4, 1, 3",
+        "2, 3, 4, 1",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1, 2, 3, 4",
+        "2, 4, 1, 3",
+        "2, 3, 4, 1",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The correct sequence of the given thermal power projects from east to west is: Namrup (Assam) - Obra (Sonbhadra, Uttar Pradesh) - Parichha (Jhansi, Uttar Pradesh) - Kota (Rajasthan).",
+      "hi": "उपर्युक्त थर्मल पॉवर प्रोजेक्टों का पूर्व से पश्चिम दिशा में सही क्रम है- नामरूप (असम) - ओबरा (सोनभद्र, उत्तर प्रदेश) - पारीछा (झांसी, उत्तर प्रदेश) - कोटा (राजस्थान)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p35_3_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "From which of the following sources does India obtain maximum electricity?",
+      "hi": "निम्नलिखित स्रोतों में से किससे भारतवर्ष सबसे अधिक विद्युत प्राप्त करता है?"
+    },
+    "options": {
+      "en": [
+        "Hydro",
+        "Thermal",
+        "Nuclear",
+        "Non-conventional",
+        "None of the above"
+      ],
+      "hi": [
+        "जल",
+        "तापीय",
+        "नाभिकीय",
+        "गैर-पारंपरिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "India generates maximum electricity from thermal sources. Thermal power, particularly coal-based generation, forms the largest share of India's installed power capacity.",
+      "hi": "भारत तापीय (Thermal) स्रोत से सर्वाधिक विद्युत प्राप्त करता है। कुल संस्थापित विद्युत क्षमता में तापीय स्रोतों (विशेषकर कोयला) का हिस्सा सबसे अधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p35_4_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the contribution of hydropower in the total electricity production of the Government of India?",
+      "hi": "भारत सरकार के कुल विद्युत उत्पादन में जलविद्युत का योगदान कितना है?"
+    },
+    "options": {
+      "en": [
+        "10 percent",
+        "12 percent",
+        "20 percent",
+        "22 percent",
+        "None of the above / More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "10 प्रतिशत",
+        "12 प्रतिशत",
+        "20 प्रतिशत",
+        "22 प्रतिशत",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "During the question year (2016-17), the contribution of hydropower to total electricity production was around 10.6 percent. Due to varying data updates across official revisions, BPSC marked this question with a starred (*) asterisk.",
+      "hi": "प्रश्नकाल (2016-17) में जलविद्युत का कुल विद्युत उत्पादन में योगदान 10.6 प्रतिशत था। आंकड़ों में भिन्नता के कारण इस प्रश्न को आयोग द्वारा स्टार-चिह्नित (*) किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p35_5_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What percentage of renewable energy in total electricity generation in India increased from 6% in 2014-15 to in 2018-19?",
+      "hi": "भारत में कुल बिजली उत्पादन में नवीकरणीय ऊर्जा का हिस्सा 2014-15 में 6% से बढ़कर 2018-19 में कितना प्रतिशत हुआ है?"
+    },
+    "options": {
+      "en": [
+        "12%",
+        "14%",
+        "10%",
+        "7%",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "12%",
+        "14%",
+        "10%",
+        "7%",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the Economic Survey 2018-19, the share of renewable energy (excluding large hydro above 25 MW) in total electricity generation in India increased from 6 percent in 2014-15 to nearly 10 percent in 2018-19.",
+      "hi": "आर्थिक सर्वेक्षण 2018-19 के अनुसार, भारत में कुल बिजली उत्पादन में नवीकरणीय ऊर्जा (25 MW से अधिक की वृहद जल विद्युत को काटकर) का हिस्सा वर्ष 2014-15 के 6 प्रतिशत से बढ़कर वर्ष 2018-19 में लगभग 10 प्रतिशत तक हो गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p36_1_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements regarding energy production and consumption in India is not correct?<br>(a) A declining trend has been observed in energy production in India over the past decade.<br>(b) Per capita energy consumption in the world is lowest in India.<br>(c) The contribution of non-conventional energy sources to the total commercial energy produced in India is less than one percent.<br>(d) The primary sector consuming energy in India is industry.",
+      "hi": "भारत में ऊर्जा उत्पादन एवं उपभोग के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?<br>(a) गत दशक में भारत में ऊर्जा उत्पादन में ह्रासमान प्रवृत्ति लक्षित हुई है।<br>(b) विश्व में प्रति व्यक्ति ऊर्जा उपभोग भारत में न्यूनतम है।<br>(c) भारत में उत्पादित कुल व्यावसायिक ऊर्जा में गैर-पारंपरिक ऊर्जा स्रोतों का योगदान एक प्रतिशत से कम है।<br>(d) भारत में ऊर्जा का उपभोग करने वाला प्रमुखतम क्षेत्र उद्योग है।"
+    },
+    "options": {
+      "en": [
+        "A declining trend has been observed in energy production in India over the past decade.",
+        "Per capita energy consumption in the world is lowest in India.",
+        "The contribution of non-conventional energy sources to the total commercial energy produced in India is less than one percent.",
+        "The primary sector consuming energy in India is industry.",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "गत दशक में भारत में ऊर्जा उत्पादन में ह्रासमान प्रवृत्ति लक्षित हुई है।",
+        "विश्व में प्रति व्यक्ति ऊर्जा उपभोग भारत में न्यूनतम है।",
+        "भारत में उत्पादित कुल व्यावसायिक ऊर्जा में गैर-पारंपरिक ऊर्जा स्रोतों का योगदान एक प्रतिशत से कम है।",
+        "भारत में ऊर्जा का उपभोग करने वाला प्रमुखतम क्षेत्र उद्योग है।",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the question, statement (c) was factually incorrect as non-conventional sources contributed more than 1%, while statements (a) and (b) were also incorrect. Since multiple or all options were flawed, BPSC marked this question with a starred (*) designation.",
+      "hi": "प्रश्नकाल में कथन (c) तथ्यात्मक रूप से गलत था क्योंकि गैर-पारंपरिक स्रोतों का योगदान 1% से अधिक था, जबकि कथन (a) और (b) भी सही नहीं थे। चूँकि एक से अधिक विकल्प त्रुटिपूर्ण थे, इसलिए आयोग ने इसे स्टार-चिह्नित (*) किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p36_2_3",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Per capita energy consumption in India in the year 1994 was:",
+      "hi": "भारत में प्रति व्यक्ति ऊर्जा की खपत वर्ष 1994 में थी-"
+    },
+    "options": {
+      "en": [
+        "300 kg of oil equivalent",
+        "360 kg of oil equivalent",
+        "243 kg of oil equivalent",
+        "343 kg of oil equivalent"
+      ],
+      "hi": [
+        "300 किग्रा. तेल के बराबर",
+        "360 किग्रा. तेल के बराबर",
+        "243 किग्रा. तेल के बराबर",
+        "343 किग्रा. तेल के बराबर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "During the examination year, option (c) was the correct answer. According to recent updates, per capita electricity consumption in India has significantly increased over the years.",
+      "hi": "परीक्षा के दौरान विकल्प (c) सही उत्तर था। हालिया आंकड़ों के अनुसार, भारत में प्रति व्यक्ति विद्युत और ऊर्जा की खपत में लगातार वृद्धि हुई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p36_3_4",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Consider the following reasons for the financial sickness of State Electricity Boards in India:<br>I. Sale of electricity to agricultural and domestic consumers below cost of production.<br>II. Transmission and distribution losses are quite high.<br>III. Lack of commercial autonomy for State Electricity Boards.<br>IV. Implementation of social subsidy policies by state governments through State Electricity Boards.<br>Which of the above are correct?",
+      "hi": "भारत में राज्य विद्युत बोर्डों की वित्तीय रुग्णता के निम्नलिखित कारणों पर विचार करें:<br>I. कृषि एवं घरेलू उपभोक्ताओं को उत्पादन-लागत से कम पर बिजली का विक्रय।<br>II. प्रसारण एवं संवितरण हानियां काफी ज्यादा होती हैं।<br>III. राज्य विद्युत बोर्डों के लिए वाणिज्यिक स्वायत्तता में कमी।<br>IV. राज्य सरकारों ने राज्य विद्युत बोर्डों के माध्यम से सामाजिक परिदान नीतियों को क्रियान्वित किया है।<br>उपर्युक्त में से कौन-से सही हैं?"
+    },
+    "options": {
+      "en": [
+        "I, II and III",
+        "I, II, III and IV",
+        "I, III and IV",
+        "II, III and IV"
+      ],
+      "hi": [
+        "I, II तथा III",
+        "I, II, III तथा IV",
+        "I, III तथा IV",
+        "II, III तथा IV"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "All four statements are valid reasons contributing to the financial distress of State Electricity Boards, including heavy transmission losses, subsidized pricing for agriculture, and lack of commercial autonomy.",
+      "hi": "सभी चारों कथन राज्य विद्युत बोर्डों की वित्तीय घाटे और रुग्णता के सही कारण हैं, जिनमें अत्यधिक पारेषण हानि, कृषि को कम कीमत पर बिजली तथा वाणिज्यिक स्वायत्तता की कमी शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p36_4_5",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states is the largest producer of solar energy in India?<br>(a) Telangana<br>(b) Karnataka<br>(c) Andhra Pradesh<br>(d) Rajasthan<br>(e) None of the above / More than one of the above",
+      "hi": "निम्न राज्यों में से कौन-सा राज्य भारत में सर्वाधिक सौर ऊर्जा का उत्पादक है?<br>(a) तेलंगाना<br>(b) कर्नाटक<br>(c) आंध्र प्रदेश<br>(d) राजस्थान<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Telangana",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Rajasthan",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "तेलंगाना",
+        "कर्नाटक",
+        "आंध्र प्रदेश",
+        "राजस्थान",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to reports from the Ministry of New and Renewable Energy, Rajasthan leads the country in cumulative installed solar energy capacity.",
+      "hi": "नवीन और नवीकरणीय ऊर्जा मंत्रालय की रिपोर्ट के अनुसार, संचयी सौर ऊर्जा की संस्थापित क्षमता के मामले में राजस्थान शीर्ष स्थान पर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p37_2_8",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Kaiga -",
+      "hi": "कैगा -"
+    },
+    "options": {
+      "en": [
+        "is near Mangaluru, and has a nuclear power plant.",
+        "is a new industrial center in Tamil Nadu.",
+        "is in Maharashtra and is known for IT industry.",
+        "is on the Konkan coast and is known for scenic views."
+      ],
+      "hi": [
+        "मंगलुरू के निकट है, यहां न्यूक्लियर विद्युत संयंत्र है।",
+        "तमिलनाडु में एक नया औद्योगिक केंद्र है।",
+        "महाराष्ट्र में है तथा सूचना प्रौद्योगिकी उद्योग के लिए जाना जाता है।",
+        "कोंकण तट पर है और मनोहरी दृश्यों के लिए जाना जाता है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Kaiga Atomic Power Station is a nuclear power plant located near Kaiga village on the banks of Kali River in Uttara Kannada district of Karnataka, operational since 2000.",
+      "hi": "कैगा परमाणु शक्ति संयंत्र भारत के कर्नाटक राज्य के उत्तर कन्नड़ जिले के कैगा ग्राम के समीप काली नदी के किनारे स्थित नाभिकीय विद्युत संयंत्र है, जो वर्ष 2000 से क्रियाशील है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p37_3_9",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "When was the Oil and Natural Gas Commission (ONGC) established?",
+      "hi": "तेल एवं प्राकृतिक गैस आयोग (ONGC) कब स्थापित हुआ?"
+    },
+    "options": {
+      "en": [
+        "1856",
+        "1914",
+        "1936",
+        "1956",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "1856",
+        "1914",
+        "1936",
+        "1956",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "ONGC was originally established as the Oil and Natural Gas Directorate in 1955 and was renamed as the Oil and Natural Gas Commission in August 1956. It was made a public sector undertaking later.",
+      "hi": "वर्ष 1955 में ONGC की स्थापना तेल एवं प्राकृतिक गैस निदेशालय के रूप में की गई थी और अगस्त 1956 में इसका नाम बदलकर तेल एवं प्राकृतिक गैस आयोग कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p37_4_1",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Some iron and steel plants in India have been set up near the western coast. What is the primary reason for such locational shift of this industry?",
+      "hi": "भारत में कतिपय लौह इस्पात संयंत्र पश्चिमी तट में से होकर आयोजित किए गए हैं। इस उद्योग के ऐसे अवस्थितीय स्थित्यांतरण का प्रमुख कारण क्या है?"
+    },
+    "options": {
+      "en": [
+        "Excessive nuclear energy generation in the western coastal region.",
+        "Availability of high-grade iron ore deposits in parts of Goa and Madhya Pradesh along with comparative advantage of steel export from this region via ports.",
+        "Decrease in international demand for Indian iron ore from the western coastal region.",
+        "Adoption of sponge iron technology."
+      ],
+      "hi": [
+        "पश्चिमी तटीय क्षेत्र में अधिकाधिक नाभिकीय ऊर्जा जनन।",
+        "गोवा एवं मध्य प्रदेश के कुछ भागों में उत्तम श्रेणी के लौह अयस्क निक्षेपों का मिलना तथा इस क्षेत्र से इस्पात निर्यात की तुलनात्मक सुविधा।",
+        "पश्चिमी तटीय क्षेत्र से भारतीय लौह अयस्क की अंतरराष्ट्रीय मांग में कमी।",
+        "स्पंज लौह तकनीक का अपनाया जाना।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Proximity to high-grade iron ore deposits in Goa and Madhya Pradesh, presence of ports for export, and local consumption needs led to the establishment of iron and steel plants near the west coast.",
+      "hi": "गोवा एवं मध्य प्रदेश में स्थित उत्तम श्रेणी के लौह अयस्क निक्षेपों की निकटता के साथ ही इस्पात निर्यात के लिए बंदरगाहों की उपस्थिति पश्चिम तट के निकट लौह संयंत्रों की स्थापना का मुख्य कारण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p37_5_2",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The 'TISCO' plant is situated near:",
+      "hi": "‘टिस्को’ संयंत्र किसके नजदीक स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Patna",
+        "Darbhanga",
+        "Dhanbad",
+        "Tatanagar"
+      ],
+      "hi": [
+        "पटना",
+        "दरभंगा",
+        "धनबाद",
+        "टाटानगर"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "TISCO (Tata Iron and Steel Company Limited) is located in Tatanagar (Jamshedpur), established in 1907, and now known as Tata Steel Limited.",
+      "hi": "‘टिस्को’ (टाटा आयरन एंड स्टील कंपनी लिमिटेड) भारत की प्रमुख इस्पात कंपनी है। टाटानगर (जमशेदपुर) स्थित इस संयंत्र की स्थापना वर्ष 1907 में की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p37_6_3",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "2024",
+      "shift": "July 2024"
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "July 2024",
+    "q": {
+      "en": "In which year was the Tata Iron and Steel Company (TISCO) established, making it India's first large-scale steel producer?",
+      "hi": "टाटा आयरन एंड स्टील कंपनी (टिस्को) की स्थापना किस वर्ष हुई, जिससे यह भारत में पहली बड़े पैमाने पर स्टील उत्पादक बन गई?"
+    },
+    "options": {
+      "en": [
+        "1875",
+        "1907",
+        "1857",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1875",
+        "1907",
+        "1857",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "TISCO was established in the year 1907 at Jamshedpur (Tatanagar) by Dorabji Tata, laying the foundation of large-scale industrial steel production in India.",
+      "hi": "टाटा आयरन एंड स्टील कंपनी (टिस्को) की स्थापना वर्ष 1907 में की गई थी, जिससे यह भारत में पहली बड़े पैमाने पर स्टील उत्पादक कंपनी बनी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p37_7_4",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Iron ore is supplied to the Tata Iron and Steel Works from:",
+      "hi": "टाटा लौह इस्पात कारखाने में लौह अयस्क की पूर्ति होती है-"
+    },
+    "options": {
+      "en": [
+        "Bailadila",
+        "Keonjhar",
+        "Mayurbhanj",
+        "Singhbhum",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "बैलाडिला से",
+        "क्योंझर से",
+        "मयूरभंज से",
+        "सिंहभूम से",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Tata Steel receives its iron ore supplies primarily from Noamundi mines in West Singhbhum district of Jharkhand and Gurumahisani mines in Mayurbhanj district of Odisha.",
+      "hi": "टाटा लौह इस्पात कारखाने में लौह अयस्क की आपूर्ति झारखंड के पश्चिमी सिंहभूम जिले में स्थित नोआमुंडी तथा ओडिशा के मयूरभंज जिले में गुरुमहिसानी खान से होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p37_8_5",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Bhadravati Steel Centre is located on -",
+      "hi": "भद्रावती इस्पात केंद्र स्थित है-"
+    },
+    "options": {
+      "en": [
+        "Bhadravati river",
+        "Bhadra river",
+        "Tung river",
+        "Tungabhadra river"
+      ],
+      "hi": [
+        "भद्रावती नदी पर",
+        "भद्रा नदी पर",
+        "तुंग नदी पर",
+        "तुंगभद्रा नदी पर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhadravati Steel Plant (Visvesvaraya Iron and Steel Plant) is located in Karnataka near the Baba Budan range on the Bhadra River.",
+      "hi": "भद्रावती इस्पात केंद्र कर्नाटक राज्य में बाबा बूदन पहाड़ी श्रृंखला के समीप ‘भद्रा नदी’ पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p38_1_1",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statement(s) is/are correct regarding the Indian cement industry?<br>1. Approximately 87% of India's cement industry is concentrated in a few major states like Rajasthan, Andhra Pradesh, and Madhya Pradesh.<br>2. India is the largest producer of cement in the world.<br>3. Most cement plants in India are located far from raw material sources and near ports to support exports.<br>Choose the correct answer using the code given below:",
+      "hi": "भारतीय सीमेंट उद्योग के संबंध में निम्नलिखित में से कौन-सा कथन सही है/हैं?<br>1. भारत का लगभग 87% सीमेंट उद्योग राजस्थान, आंध्र प्रदेश और मध्य प्रदेश जैसे कुछ प्रमुख राज्यों में केंद्रित है।<br>2. भारत दुनिया में सीमेंट का सबसे बड़ा उत्पादक है।<br>3. भारत में अधिकांश सीमेंट संयंत्र कच्चे माल के स्रोतों से दूर और निर्यात का समर्थन करने के लिए बंदरगाहों के पास स्थित हैं।<br>नीचे दिए गए कोड का उपयोग करके सही उत्तर चुनें:"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "1 and 3",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1",
+        "2",
+        "1 और 3",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Most cement plants are located near raw material sources (especially limestone). India is the second-largest cement producer in the world after China, making only statement 1 correct.",
+      "hi": "अधिकांश सीमेंट संयंत्र कच्चे माल (विशेषकर चूना पत्थर) के स्रोतों के निकट स्थित हैं। भारत चीन के बाद विश्व का दूसरा सबसे बड़ा सीमेंट उत्पादक है, इसलिए केवल कथन 1 सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p38_2_2",
+    "subject": "Geography",
+    "topic": "Bihar Industries",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Where are the maximum number of cotton textile mills found in Tamil Nadu?",
+      "hi": "तमिलनाडु में सर्वाधिक सूती वस्त्र के कारखाने कहां पाए जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "Chennai",
+        "Coimbatore",
+        "Madurai",
+        "Salem",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चेन्नई",
+        "कोयंबटूर",
+        "मदुरै",
+        "सलेम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Coimbatore in Tamil Nadu has the highest number of cotton textile mills in India, followed by Maharashtra and Andhra Pradesh.",
+      "hi": "तमिलनाडु के कोयंबटूर में भारत में सर्वाधिक सूती वस्त्र के कारखाने हैं, जिसके बाद महाराष्ट्र और आंध्र प्रदेश का स्थान आता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p38_3_3",
+    "subject": "Geography",
+    "topic": "Bihar Industries",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "In which state of India are the most cotton mills located?",
+      "hi": "भारत के किस राज्य में सबसे अधिक सूती मिलें हैं?"
+    },
+    "options": {
+      "en": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Gujarat",
+        "West Bengal",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "गुजरात",
+        "पश्चिम बंगाल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "As per the data, Tamil Nadu has the highest number of cotton textile mills in India, followed by Maharashtra and Andhra Pradesh.",
+      "hi": "आंकड़ों के अनुसार, भारत में सर्वाधिक सूती वस्त्र के कारखाने तमिलनाडु में हैं, जिसके बाद महाराष्ट्र और आंध्र प्रदेश का स्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p38_4_4",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which industry in India was most severely affected by the partition?",
+      "hi": "विभाजन के कारण भारत का कौन-सा उद्योग सबसे बुरी तरह प्रभावित हुआ?"
+    },
+    "options": {
+      "en": [
+        "Cotton and Sugar industry",
+        "Engineering and Cement industry",
+        "Jute and Cotton industry",
+        "Paper and Iron industry"
+      ],
+      "hi": [
+        "रुई तथा शक्कर उद्योग",
+        "इंजीनियरिंग तथा सीमेंट उद्योग",
+        "जूट तथा रुई उद्योग",
+        "कागज तथा लोहा उद्योग"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The partition of 1947 severely affected the jute industry because most jute-producing areas went to East Pakistan (now Bangladesh), and the cotton industry faced a shortage of raw materials as cotton-growing areas went to West Pakistan.",
+      "hi": "1947 के विभाजन ने जूट उद्योग को बुरी तरह प्रभावित किया क्योंकि अधिकांश जूट उत्पादक क्षेत्र पूर्वी पाकिस्तान (वर्तमान बांग्लादेश) में चले गए, और कपास उद्योग को कच्चे माल की कमी का सामना करना पड़ा क्योंकि कपास उत्पादक क्षेत्र पश्चिमी पाकिस्तान में चले गए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p38_7_7",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The raw materials on which the cotton industry depends are:",
+      "hi": "कपास उद्योग जिन कच्चे मालों पर आश्रित है, वे हैं-"
+    },
+    "options": {
+      "en": [
+        "Weight-losing",
+        "Weight-gaining",
+        "Weight-neutral",
+        "None of the above"
+      ],
+      "hi": [
+        "भार-ह्रास मूलक",
+        "भार-वृद्धि मूलक",
+        "भार-सम मूलक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Cotton is considered a weight-losing raw material because the finished product (cloth) weighs less than the raw cotton used in the manufacturing process.",
+      "hi": "कपास को भार-ह्रास मूलक कच्चा माल माना जाता है क्योंकि निर्माण प्रक्रिया में उपयोग की जाने वाली कच्ची कपास की तुलना में तैयार उत्पाद (कपड़ा) का वजन कम होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_1_8",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a center of the textile industry?",
+      "hi": "निम्नलिखित में से कौन-सा वस्त्र उद्योग का केंद्र है?"
+    },
+    "options": {
+      "en": [
+        "Bokaro",
+        "Bhilwara",
+        "Sanand",
+        "Tarapur",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बोकारो",
+        "भीलवाड़ा",
+        "सानंद",
+        "तारापुर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhilwara is a well-known center for the textile industry located in the state of Rajasthan.",
+      "hi": "भीलवाड़ा राजस्थान राज्य में स्थित वस्त्र उद्योग का एक प्रसिद्ध केंद्र है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_2_9",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Muri is known for-",
+      "hi": "मूरी जाना जाता है-"
+    },
+    "options": {
+      "en": [
+        "Bauxite mining",
+        "Alumina plant",
+        "Alcohol plant",
+        "Sponge-iron plant"
+      ],
+      "hi": [
+        "बॉक्साइट खनन हेतु",
+        "एल्युमिना प्‍लांट हेतु",
+        "अल्कोहल प्‍लांट हेतु",
+        "स्पांज-लौह प्‍लांट हेतु"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Hindalco has established an alumina refining plant in Muri, Jharkhand. The primary industry here is the aluminum industry.",
+      "hi": "मूरी (झारखंड) में हिंडाल्को द्वारा एल्युमिना शोधन संयंत्र स्थापित किया गया है। यहाँ का प्रमुख उद्योग एल्युमीनियम उद्योग है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_3_10",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which major industry is established in Muri?",
+      "hi": "कौन-सा प्रमुख उद्योग मूरी में स्थापित है?"
+    },
+    "options": {
+      "en": [
+        "Aluminum industry",
+        "Copper industry",
+        "Steel industry",
+        "Chemical industry"
+      ],
+      "hi": [
+        "एल्युमीनियम उद्योग",
+        "तांबा उद्योग",
+        "इस्पात उद्योग",
+        "रसायन उद्योग"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Muri in Jharkhand is famous for its aluminum industry, specifically the alumina refining plant operated by Hindalco.",
+      "hi": "झारखंड का मूरी अपने एल्युमीनियम उद्योग के लिए प्रसिद्ध है, जहाँ हिंडाल्को का एल्युमिना शोधन संयंत्र स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_4_11",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Where was India's first fertilizer plant set up?",
+      "hi": "भारत का प्रथम उर्वरक संयंत्र कहां लगा था?"
+    },
+    "options": {
+      "en": [
+        "Nangal",
+        "Sindri",
+        "Alwaye",
+        "Trombay",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "नांगल",
+        "सिंदरी",
+        "आलवे",
+        "ट्राम्बे",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "India's first fertilizer plant in the public sector was established in 1951 at Sindri, Bihar (now Jharkhand). However, the very first fertilizer plant in India was set up in 1906 at Ranipet, Tamil Nadu.",
+      "hi": "भारत में सार्वजनिक क्षेत्र का प्रथम उर्वरक संयंत्र वर्ष 1951 में सिंदरी (बिहार, वर्तमान झारखंड) में स्थापित हुआ था। हालांकि, भारत का प्रथम उर्वरक संयंत्र वर्ष 1906 में रानीपेट, तमिलनाडु में लगाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_5_12",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The newsprint industry is located at which of the following places?",
+      "hi": "अखबारी कागज उद्योग निम्न में से किस स्थान पर अवस्थित है?"
+    },
+    "options": {
+      "en": [
+        "Satna",
+        "Durgapur",
+        "Nepanagar",
+        "Kanpur",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सतना",
+        "दुर्गापुर",
+        "नेपानगर",
+        "कानपुर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nepanagar is an industrial town located in the Burhanpur district of Madhya Pradesh, famous for its newsprint industry.",
+      "hi": "नेपानगर मध्य प्रदेश के बुरहानपुर जिले में स्थित एक औद्योगिक नगर है, जो अखबारी कागज उद्योग के लिए प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_6_13",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The cement industry is developed in Chhattisgarh because it has the main availability of-",
+      "hi": "छत्तीसगढ़ में सीमेंट उद्योग विकसित है, क्योंकि यहां मुख्य रूप से उपलब्ध है-"
+    },
+    "options": {
+      "en": [
+        "Limestone",
+        "Cheap labor",
+        "Cheap hydroelectricity",
+        "Cheap transport"
+      ],
+      "hi": [
+        "चूना पत्थर",
+        "सस्ता श्रम",
+        "सस्ती जल विद्युत",
+        "सस्ता परिवहन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The cement industry in Chhattisgarh has developed significantly due to the abundant availability of limestone in the state.",
+      "hi": "छत्तीसगढ़ में चूना पत्थर की प्रचुर उपलब्धता के कारण सीमेंट उद्योग का पर्याप्त विकास हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_7_14",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Match the following places with industries and select the correct answer using the code given below:<br>Place: Industry<br>a. Bengaluru:<br>1. Iron-Steel<br>b. Korba:<br>2. Copper<br>c. Jamshedpur:<br>3. Aircraft<br>d. Malajkhand:<br>4. Aluminum",
+      "hi": "निम्नलिखित स्थानों को उद्योगों से मिलाइए तथा नीचे दिए गए कूट की सहायता से सही उत्तर का चयन कीजिए:<br>स्थान: उद्योग<br>a. बंगलुरू:<br>1. लोहा-इस्पात<br>b. कोरबा:<br>2. तांबा<br>c. जमशेदपुर:<br>3. वायुयान<br>d. मलाजखंड:<br>4. एल्युमीनियम"
+    },
+    "options": {
+      "en": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-4, C-1, D-2",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-4, C-1, D-2",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Correct matches are: Bengaluru-Aircraft, Korba-Aluminum, Jamshedpur-Iron & Steel, and Malajkhand-Copper.",
+      "hi": "सही सुमेलन है: बंगलुरू-वायुयान, कोरबा-एल्युमीनियम, जमशेदपुर-लोहा-इस्पात, और मलाजखंड-तांबा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p39_8_15",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is correct regarding the sugar industry in India?",
+      "hi": "भारत में चीनी उद्योग के बारे में निम्नलिखित में से कौन-सा कथन सही है?"
+    },
+    "options": {
+      "en": [
+        "Uttar Pradesh is the second largest producer of sugar.",
+        "It is a weight-losing industry.",
+        "Maharashtra has emerged as the leading sugar producer in the country.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "उत्तर प्रदेश चीनी का दूसरा सबसे बड़ा उत्पादक है।",
+        "यह वजन कम करने वाला उद्योग है।",
+        "महाराष्ट्र देश में अग्रणी चीनी उत्पादक के रूप में उभरा है।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Sugar industry is a weight-losing industry because raw sugarcane loses weight during processing. Both statements (b) and (c) are factually correct in the context of the exam, leading to the choice 'More than one of the above'.",
+      "hi": "चीनी उद्योग एक वजन कम करने वाला (weight-losing) उद्योग है क्योंकि प्रसंस्करण के दौरान कच्चे गन्ने का वजन कम हो जाता है। कथन (b) और (c) दोनों सही हैं, इसलिए सही उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p40_1_16",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is 'Core Industry' in India?",
+      "hi": "भारत में ‘कोर उद्योग’ क्या है?"
+    },
+    "options": {
+      "en": [
+        "Electricity",
+        "Coal",
+        "Petroleum products",
+        "All of the above"
+      ],
+      "hi": [
+        "विद्युत",
+        "कोयला",
+        "पेट्रोलियम पदार्थ",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "There are 8 core industries in India: Coal, Crude Oil, Natural Gas, Refinery Products, Fertilizers, Steel, Cement, and Electricity.",
+      "hi": "भारत में 8 उद्योगों (कोयला, कच्चा तेल, प्राकृतिक गैस, परिशोधन उत्पाद, उर्वरक, स्टील, सीमेंट और विद्युत) को मुख्य उद्योग (Core sector) कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p40_2_1",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "As of 31 October 2024, which state had the highest length of roads constructed under the Bharatmala Pariyojana?",
+      "hi": "31 अक्टूबर, 2024 तक भारतमाला परियोजना के तहत किस राज्य में सबसे अधिक निर्मित सड़क की लंबाई थी?"
+    },
+    "options": {
+      "en": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Maharashtra",
+        "More than one of the above"
+      ],
+      "hi": [
+        "राजस्थान",
+        "उत्तर प्रदेश",
+        "महाराष्ट्र",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "As of 31 October 2024, Rajasthan had the highest constructed road length (2,241 km) under the Bharatmala Pariyojana, surpassing Uttar Pradesh (1,854 km) and Maharashtra (1,837 km).",
+      "hi": "31 अक्टूबर, 2024 तक भारतमाला परियोजना के अंतर्गत सबसे अधिक निर्मित सड़क लंबाई राजस्थान (2,241 किमी.) में थी, जो उत्तर प्रदेश (1,854 किमी.) और महाराष्ट्र (1,837 किमी.) दोनों से अधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p40_3_2",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which infrastructure sector of India is related to the Bharatmala Pariyojana?",
+      "hi": "भारतमाला परियोजना से भारत का निम्न में से कौन-सा इन्फ्रास्ट्रक्चर क्षेत्र संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Telecom sector",
+        "Railways",
+        "Road infrastructure",
+        "Port sector",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "दूरसंचार क्षेत्र",
+        "रेलवे",
+        "सड़क इन्फ्रास्ट्रक्चर",
+        "बंदरगाह क्षेत्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Bharatmala Pariyojana is related to India's road infrastructure. It is an umbrella program for the construction and upgradation of national highways.",
+      "hi": "भारतमाला परियोजना भारत के सड़क आधारभूत संरचना से संबंधित है। यह राष्ट्रीय राजमार्ग के निर्माण/उन्नयन हेतु राष्ट्रीय राजमार्ग छत्रक कार्यक्रम है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p40_4_3",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "How many national highways are there in India and what is their approximate total length?",
+      "hi": "भारत में कुल कितने राष्ट्रीय राजमार्ग हैं और उनकी कुल लंबाई तकरीबन कितनी है?"
+    },
+    "options": {
+      "en": [
+        "34 and 16,000 km",
+        "44 and 24,000 km",
+        "54 and 32,000 km",
+        "64 and 40,000 km"
+      ],
+      "hi": [
+        "34 और 16,000 किमी.",
+        "44 और 24,000 किमी.",
+        "54 और 32,000 किमी.",
+        "64 और 40,000 किमी."
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "As of 31 December 2024, the estimated total length of national highways in India is 146,195 km.",
+      "hi": "31 दिसंबर, 2024 की स्थिति के अनुसार, भारत में कुल राष्ट्रीय राजमार्ग की अनुमानित लंबाई 146195 किमी. है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p40_5_4",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "What is the Golden Quadrilateral?",
+      "hi": "स्वर्णिम चतुर्भुज क्या है?"
+    },
+    "options": {
+      "en": [
+        "Railway line connecting metropolitan cities",
+        "Major air route",
+        "National Highway Project",
+        "Gold trade route",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "महानगरों को जोड़ने वाला रेलमार्ग",
+        "प्रमुख वायु मार्ग",
+        "राष्ट्रीय राजमार्ग परियोजना",
+        "स्वर्ण व्यापार का मार्ग",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Golden Quadrilateral project connects Delhi, Mumbai, Kolkata, and Chennai with a total length of 5,846 km under the first phase of the National Highways Development Project.",
+      "hi": "राष्ट्रीय राजमार्ग विकास परियोजना के प्रथम चरण के अंतर्गत स्वर्णिम चतुर्भुज परियोजना दिल्ली, मुंबई, कोलकाता और चेन्नई को जोड़ती है, जिसकी कुल लंबाई 5,846 किमी. है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p40_6_5",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which two extreme places are connected by the East-West Corridor?",
+      "hi": "निम्नलिखित में से कौन-से दो चरम स्थान पूर्व-पश्चिमी गलियारे से जुड़े हैं?"
+    },
+    "options": {
+      "en": [
+        "Mumbai and Nagpur",
+        "Mumbai and Kolkata",
+        "Silchar and Porbandar",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मुंबई और नागपुर",
+        "मुंबई और कोलकाता",
+        "सिल्चर और पोरबंदर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The East-West Corridor connects Silchar (Assam) and Porbandar (Gujarat). The North-South Corridor connects Srinagar to Kanyakumari.",
+      "hi": "पूर्व-पश्चिमी गलियारा सिल्चर (असम) तथा पोरबंदर (गुजरात) को जोड़ता है। उत्तर-दक्षिण गलियारा श्रीनगर को कन्याकुमारी से जोड़ता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p40_7_6",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "40 percent of India's road transport is through-",
+      "hi": "भारत का 40 प्रतिशत सड़क परिवहन होता है-"
+    },
+    "options": {
+      "en": [
+        "National Highways",
+        "State Highways",
+        "District Roads",
+        "Rural Roads"
+      ],
+      "hi": [
+        "राष्ट्रीय राजमार्ग से",
+        "राजकीय मार्ग से",
+        "जिला मार्ग से",
+        "ग्रामीण सड़कों से"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "National Highways constitute a significant portion of India's road transport network, carrying about 40% of the total road traffic.",
+      "hi": "राष्ट्रीय राजमार्ग भारत के सड़क परिवहन नेटवर्क का एक महत्वपूर्ण हिस्सा है, जो कुल सड़क यातायात का लगभग 40% वहन करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_1_1",
+    "subject": "Geography",
+    "topic": "Indian Railways",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "In India, the first railway line was prepared in-",
+      "hi": "भारत में सबसे पहले रेल मार्ग तैयार हुआ था-"
+    },
+    "options": {
+      "en": [
+        "1853",
+        "1854",
+        "1855",
+        "1859"
+      ],
+      "hi": [
+        "1853 में",
+        "1854 में",
+        "1855 में",
+        "1859 में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The first railway line in India was completed in 1853 during the time of Lord Dalhousie. The first train ran between Mumbai (then Bombay) and Thane on April 16, 1853.",
+      "hi": "भारत में लॉर्ड डलहौजी के काल में सर्वप्रथम रेल मार्ग 1853 ई. में बनकर तैयार हुआ था, जिस पर 16 अप्रैल, 1853 को मुंबई (तत्कालीन बॉम्बे) से ठाणे के बीच पहली ट्रेन चलाई गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_2_2",
+    "subject": "Geography",
+    "topic": "Indian Railways",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The distance between the two tracks of 'Broad Gauge' is-",
+      "hi": "‘बड़ी लाइन’ की दो पटरियों के बीच की दूरी होती है-"
+    },
+    "options": {
+      "en": [
+        "6½ feet",
+        "5½ feet",
+        "5 feet",
+        "4½ feet"
+      ],
+      "hi": [
+        "6½ फीट",
+        "5½ फीट",
+        "5 फीट",
+        "4½ फीट"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Broad gauge (wide line) has a distance of 1.676 meters or 1676 mm or 5½ feet between the two tracks.",
+      "hi": "चौड़ी या बड़ी लाइन (Broad Gauge) में दोनों पटरियों के मध्य 1.676 मीटर या 1676 मिमी. या 5½ फीट की दूरी होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_3_3",
+    "subject": "Geography",
+    "topic": "Indian Railways",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The railway zone headquarters-Hajipur is located in-",
+      "hi": "रेलवे का जोन मुख्यालय-हाजीपुर स्थित है-"
+    },
+    "options": {
+      "en": [
+        "Chhattisgarh",
+        "Uttar Pradesh",
+        "Jharkhand",
+        "Bihar"
+      ],
+      "hi": [
+        "छत्तीसगढ़ में",
+        "उत्तर प्रदेश में",
+        "झारखंड में",
+        "बिहार में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The headquarters of the East Central Railway is located in Hajipur, Bihar. It started functioning effectively from October 1, 2002.",
+      "hi": "पूर्व-मध्य रेलवे का मुख्यालय बिहार के हाजीपुर में है। हाजीपुर मुख्यालय ने 1 अक्टूबर, 2002 से सुचारु रूप से कार्य करना प्रारंभ किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_4_4",
+    "subject": "Geography",
+    "topic": "Indian Railways",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following Rajdhani trains covers the maximum distance?",
+      "hi": "निम्नांकित नंबर की राजधानी ट्रेनों में से कौन-सी एक अधिकतम दूरी तय करती है?"
+    },
+    "options": {
+      "en": [
+        "12429 Bengaluru City Junction",
+        "12431 Trivandrum Central",
+        "12433 Chennai Central",
+        "12435 Dibrugarh Town"
+      ],
+      "hi": [
+        "12429 बंगलुरू सिटी जंक्शन",
+        "12431 त्रिवेंद्रम सेंट्रल",
+        "12433 चेन्‍नई सेंट्रल",
+        "12435 डिब्रूगढ़ टाउन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Trivandrum (Thiruvananthapuram) Central Rajdhani passenger train (Train No. 12431) covers the maximum distance of approximately 3149 km between Thiruvananthapuram Central and Hazrat Nizamuddin.",
+      "hi": "त्रिवेंद्रम (तिरुवनंतपुरम) सेंट्रल राजधानी यात्री ट्रेन (ट्रेन संख्या 12431) अधिकतम दूरी तय करती है। यह लगभग 3149 किमी. दूरी तिरुवनंतपुरम सेंट्रल से हजरत निजामुद्दीन के बीच तय करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_5_5",
+    "subject": "Geography",
+    "topic": "Indian Railways",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The states through which the Konkan Railway passes are-",
+      "hi": "कोंकण रेल जिन राज्यों से गुजरती है, वे हैं-"
+    },
+    "options": {
+      "en": [
+        "Maharashtra-Goa-Karnataka",
+        "Maharashtra-Karnataka-Kerala",
+        "Maharashtra-Goa-Kerala",
+        "Maharashtra-Goa-Karnataka-Kerala"
+      ],
+      "hi": [
+        "महाराष्ट्र-गोवा-कर्नाटक",
+        "महाराष्ट्र-कर्नाटक-केरल",
+        "महाराष्ट्र-गोवा-केरल",
+        "महाराष्ट्र-गोवा-कर्नाटक-केरल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Konkan Railway passes through the states of Maharashtra, Goa, and Karnataka. It starts from Roha station in Maharashtra and ends at Mangaluru station in Karnataka.",
+      "hi": "कोंकण रेल महाराष्ट्र-गोवा-कर्नाटक राज्यों से गुजरती है। यह महाराष्ट्र के रोहा स्टेशन से प्रारंभ होकर गोवा के मडगांव से गुजरते हुए कर्नाटक के मंगलुरू स्टेशन पर समाप्त होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_6_1",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which state of India is 'Rupsi Airport' located?",
+      "hi": "‘रूपसी हवाई अड्डा’ भारत के किस राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Arunachal Pradesh",
+        "Assam",
+        "Goa",
+        "Port Blair",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अरुणाचल प्रदेश",
+        "असम",
+        "गोवा",
+        "पोर्ट ब्लेयर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Rupsi Airport is located in the Kokrajhar district of Assam. It is operated by the Airports Authority of India (AAI).",
+      "hi": "रूपसी हवाई अड्डा असम के कोकराझार जिले में स्थित है। इसका संचालन भारतीय विमानपत्तन प्राधिकरण (AAI) द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_7_2",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Where is Paradip Port located?",
+      "hi": "पारादीप बंदरगाह कहां स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Karnataka",
+        "West Bengal",
+        "Odisha"
+      ],
+      "hi": [
+        "केरल",
+        "कर्नाटक",
+        "पश्चिम बंगाल",
+        "ओडिशा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Paradip Port was mainly developed near the Odisha coast for the export of iron ore. Various goods including iron ore are imported and exported here.",
+      "hi": "पारादीप बंदरगाह का विकास मुख्यत: लौह-अयस्क के निर्यात हेतु ओडिशा तट के पास किया गया था। यहां से लौह अयस्क सहित विभिन्न माल का आयात एवं निर्यात किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p41_8_3",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Mormugao Port is located in-",
+      "hi": "मर्मुगाओ पत्तन स्थित है-"
+    },
+    "options": {
+      "en": [
+        "Odisha",
+        "Tamil Nadu",
+        "Goa",
+        "Kerala"
+      ],
+      "hi": [
+        "ओडिशा में",
+        "तमिलनाडु में",
+        "गोवा में",
+        "केरल में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mormugao Port is a major port located in the state of Goa.",
+      "hi": "मर्मुगाओ पत्तन गोवा राज्य में स्थित एक प्रमुख बंदरगाह है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p42_1_4",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "27.12.2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which state is India's 13th major port going to be established?",
+      "hi": "भारत का 13वां प्रधान बंदरगाह किस राज्य में स्थापित किया जाने वाला है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Gujarat",
+        "Maharashtra",
+        "Tamil Nadu",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केरल",
+        "गुजरात",
+        "महाराष्ट्र",
+        "तमिलनाडु",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Union Cabinet decided on February 5, 2020, to establish India's 13th major port in Maharashtra. This port will be set up at Vadhavan near Dahanu in Maharashtra.",
+      "hi": "भारत का 13वां प्रधान बंदरगाह महाराष्ट्र राज्य में स्थापित किए जाने का निर्णय केंद्रीय मंत्रिमंडल ने 5 फरवरी, 2020 को लिया। यह बंदरगाह महाराष्ट्र में दहानू के निकट वधावन में स्थापित किया जाएगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p42_2_5",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "National Waterway-1 connects -",
+      "hi": "राष्ट्रीय जलमार्ग-1 जोड़ता है -"
+    },
+    "options": {
+      "en": [
+        "Kottapuram to Kollam",
+        "Sadiya to Dhubri",
+        "Haldia to Allahabad",
+        "Haldia to Kolkata",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कोट्टापुरम को कोल्लम से",
+        "सादिया को धुबरी से",
+        "हल्दिया को इलाहाबाद से",
+        "हल्दिया को कोलकाता से",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Ganga-Bhagirathi-Hooghly river system is National Waterway No. 1. It extends from Prayagraj (Allahabad) to Haldia.",
+      "hi": "गंगा-भागीरथी-हुगली नदी जलमार्ग राष्ट्रीय जलमार्ग नंबर 1 है। यह प्रयागराज (इलाहाबाद) से हल्दिया तक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p42_3_6",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "In which state is Jawaharlal Nehru Port located?",
+      "hi": "जवाहरलाल नेहरू बंदरगाह किस राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Goa",
+        "Gujarat",
+        "Andhra Pradesh",
+        "Maharashtra",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गोवा",
+        "गुजरात",
+        "आंध्र प्रदेश",
+        "महाराष्ट्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Jawaharlal Nehru Port (JNPA) is located in Navi Mumbai, Maharashtra. It is India's major container handling port.",
+      "hi": "जवाहरलाल नेहरू बंदरगाह (जवाहरलाल नेहरू पोर्ट अथॉरिटी : JNPA) नवी मुंबई, महाराष्ट्र में है। यह भारत का प्रमुख कंटेनर हैंडलिंग पोर्ट है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p42_4_7",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following ports is an artificial port?",
+      "hi": "निम्नलिखित बंदरगाहों में से कौन कृत्रिम बंदरगाह है?"
+    },
+    "options": {
+      "en": [
+        "Mormugao",
+        "Mumbai",
+        "Kochi",
+        "Chennai",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मर्मुगाओ",
+        "मुंबई",
+        "कोच्चि",
+        "चेन्नई",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Chennai port is an artificial port in India, which started its commercial operations in 1881. Mormugao, Mumbai, and Kochi are natural ports.",
+      "hi": "चेन्नई कृत्रिम बंदरगाह है। इसका वाणिज्यिक संचालन 1881 ई. में प्रारंभ हुआ था। मर्मुगाओ, मुंबई और कोच्चि प्राकृतिक बंदरगाह हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p42_5_8",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the changed name of Kandla Port?",
+      "hi": "कांडला पोर्ट का परिवर्तित नाम है-"
+    },
+    "options": {
+      "en": [
+        "Deendayal Port, Gujarat",
+        "Haldia Port, Kolkata",
+        "Jawaharlal Nehru Port, Mumbai",
+        "Kamarajar Port, Chennai",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "दीनदयाल पोर्ट, गुजरात",
+        "हल्दिया पोर्ट, कोलकाता",
+        "जवाहरलाल नेहरू पोर्ट, मुंबई",
+        "कामराजार पोर्ट, चेन्नई",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Kandla Port, located in the Kutch district of Gujarat, has been renamed as 'Deendayal Port'. It is a tidal port and India's first free trade zone.",
+      "hi": "कांडला बंदरगाह भारत के गुजरात राज्य में कच्छ जिले में स्थित है। इसका नाम परिवर्तित कर 'दीनदयाल पोर्ट' कर दिया गया है। यह एक ज्वारीय बंदरगाह है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p42_6_9",
+    "subject": "Geography",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Arrange the following ports of India from North to South direction:<br>1. Kakinada<br>2. Machilipatnam<br>3. Nagapattinam<br>4. Visakhapatnam<br>Select the correct answer using the code given below:",
+      "hi": "भारत के निम्नलिखित बंदरगाहों को उत्तर से दक्षिण दिशा में व्यवस्थित कीजिए:<br>1. काकीनाडा<br>2. मछलीपट्टनम<br>3. नागपट्टिनम<br>4. विशाखापत्तनम<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "1, 2, 3, 4",
+        "4, 1, 2, 3",
+        "1, 3, 2, 4",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1, 2, 3, 4",
+        "4, 1, 2, 3",
+        "1, 3, 2, 4",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct North to South order of these ports is: Visakhapatnam - Kakinada - Machilipatnam - Nagapattinam.",
+      "hi": "भारत के बंदरगाहों का उत्तर से दक्षिण दिशा में व्यवस्थापन इस प्रकार है: विशाखापत्तनम - काकीनाडा - मछलीपट्टनम - नागपट्टिनम।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p42_7_1",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which pass is located at the highest altitude?",
+      "hi": "वह दर्रा, जो सर्वाधिक ऊंचाई में अवस्थित है/हैं-"
+    },
+    "options": {
+      "en": [
+        "Zoji La",
+        "Rohtang",
+        "Nathu La",
+        "Khyber",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जोजि ला",
+        "रोहतांग",
+        "नाथू ला",
+        "खैबर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Among the given options, Nathu La is at the highest altitude (4310m). However, the highest pass in India is Yangzi Diwan (5890m). Since it is not in the options, the correct answer is (e).",
+      "hi": "दिए गए विकल्पों में नाथू ला सर्वाधिक ऊंचाई (4310 मीटर) पर है। भारत का सर्वाधिक ऊंचाई में अवस्थित दर्रा यांग्जी दीवान (5890 मीटर) है। विकल्प में न होने के कारण सही उत्तर (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_1_2",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which year did the first telephone service emerge in India?",
+      "hi": "भारतवर्ष में सर्वप्रथम दूरभाष का प्रादुर्भाव किस वर्ष हुआ?"
+    },
+    "options": {
+      "en": [
+        "1951",
+        "1981",
+        "1851",
+        "1861",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "1951",
+        "1981",
+        "1851",
+        "1861",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The first telephone service in India emerged in 1882. In 1881, the British government granted a license to the England-based Oriental Telephone Company Limited to open telephone exchanges in Calcutta, Bombay, Madras, Karachi, and Ahmedabad.",
+      "hi": "भारत में सर्वप्रथम दूरभाष का प्रादुर्भाव 1882 ई. में हुआ था। 1881 ई. में ब्रिटिश सरकार ने इंग्लैंड स्थित ओरिएंटल टेलीफोन कंपनी लिमिटेड को कलकत्ता, बॉम्बे, मद्रास, कराची और अहमदाबाद में टेलीफोन एक्सचेंज खोलने का लाइसेंस प्रदान किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_2_3",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "When did the Indian Postal Department start the 'Speed Post' service to compete with 'Courier Service'?",
+      "hi": "‘कूरियर सेवा’ से प्रतिस्पर्धा के लिए भारतीय डाक विभाग ने ‘द्रुत डाक सेवा’ का आरंभ कब किया?"
+    },
+    "options": {
+      "en": [
+        "1988",
+        "1987",
+        "1989",
+        "1986"
+      ],
+      "hi": [
+        "1988",
+        "1987",
+        "1989",
+        "1986"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 'Speed Post' service was started by the Indian Postal Department on August 1, 1986.",
+      "hi": "भारतीय डाक विभाग द्वारा ‘द्रुत डाक सेवा’ (Speed Post) 1 अगस्त, 1986 को प्रारंभ की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_3_4",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which organization creates the topographical map of India?",
+      "hi": "भारत का स्थलाकृतिक मानचित्र किस संगठन द्वारा बनाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Geological Survey of India",
+        "Survey of India",
+        "Zoological Survey of India",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भारतीय भूवैज्ञानिक सर्वेक्षण",
+        "भारतीय सर्वेक्षण",
+        "भारतीय प्राणि सर्वेक्षण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Topographical maps of India are created by the Survey of India. It works under the Department of Science and Technology and its headquarters is in Dehradun, Uttarakhand.",
+      "hi": "भारतीय सर्वेक्षण विभाग द्वारा भारत के स्थलाकृतिक मानचित्र बनाए जाते हैं। यह विज्ञान और प्रौद्योगिकी विभाग के अंतर्गत कार्य करता है और इसका मुख्यालय देहरादून, उत्तराखंड में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_4_5",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Hyderabad city is located in which of the following countries?",
+      "hi": "हैदराबाद शहर निम्नलिखित देशों में से किसमें स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Afghanistan",
+        "India",
+        "Pakistan",
+        "Turkmenistan",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अफगानिस्तान",
+        "भारत",
+        "पाकिस्तान",
+        "तुर्कमेनिस्तान",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Hyderabad is the capital of Telangana state in India. There is also a place named Hyderabad in Pakistan. Therefore, more than one option is correct.",
+      "hi": "हैदराबाद तेलंगाना राज्य की राजधानी है। हैदराबाद पाकिस्तान में भी है। इस प्रकार उपर्युक्त में से एक से अधिक विकल्प सही होने के कारण सही उत्तर विकल्प (e) होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_5_6",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "'Black Revolution' is related to-",
+      "hi": "‘काली क्रांति’ संबंधित है-"
+    },
+    "options": {
+      "en": [
+        "Fisheries production",
+        "Coal production",
+        "Crude oil production",
+        "Mustard production",
+        "More than one of the above"
+      ],
+      "hi": [
+        "मत्स्य उत्पादन",
+        "कोयला उत्पादन",
+        "कच्चा तेल उत्पादन",
+        "सरसों उत्पादन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Black Revolution is related to the production of petroleum (crude oil). Other major revolutions include Blue Revolution (fisheries), Green Revolution (food grains), Red Revolution (meat and tomato), Yellow Revolution (oilseeds), and Pink Revolution (onion/meat/poultry/shrimp).",
+      "hi": "काली क्रांति का संबंध पेट्रोलियम (कच्चा तेल) के उत्पादन से है। अन्य प्रमुख क्रांतियां इस प्रकार हैं - नीली क्रांति (मत्स्य उत्पादन), हरित क्रांति (खाद्यान्न उत्पादन), लाल क्रांति (मांस और टमाटर उत्पादन), पीली क्रांति (तिलहन उत्पादन), गुलाबी क्रांति (प्याज/मांस/पोल्ट्री/झींगा उत्पादन)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_6_7",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What is the Grey Revolution related to?",
+      "hi": "ग्रे क्रांति किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Fisheries",
+        "Fertilizer",
+        "Oilseeds",
+        "Potato"
+      ],
+      "hi": [
+        "मत्स्य पालन",
+        "उर्वरक",
+        "तिलहन",
+        "आलू"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Grey Revolution is related to fertilizer production, while the Blue Revolution is related to fisheries, the Yellow Revolution to oilseeds, and the Round Revolution to potato production.",
+      "hi": "ग्रे क्रांति उर्वरक उत्पादन से संबंधित है, जबकि नीली क्रांति मत्स्य पालन से, पीली क्रांति तिलहन उत्पादन तथा गोल क्रांति आलू उत्पादन से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p43_7_8",
+    "subject": "Geography",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who has been named the Silicon Valley in India?",
+      "hi": "भारत में सिलिकॉन घाटी का नाम किसे दिया गया है?"
+    },
+    "options": {
+      "en": [
+        "Hyderabad",
+        "Mumbai",
+        "Bangalore",
+        "Chennai"
+      ],
+      "hi": [
+        "हैदराबाद",
+        "मुंबई",
+        "बंगलौर",
+        "चेन्नई"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bangalore (Bengaluru) in Karnataka has been termed as the Silicon Valley of India.",
+      "hi": "कर्नाटक के बंगलौर (बंगलुरू) को भारत की सिलिकॉन घाटी की संज्ञा दी गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
     },
     "subSubject": "Indian"
   }
