@@ -1,6 +1,6 @@
 const CFG = window.APP_CONFIG || {};
 
-// --- MODULAR SHARD & MANIFEST ENGINE (v6.0) ---
+// --- MODULAR SHARD & MANIFEST ENGINE (v6.1) ---
 let MANIFEST = window.DATA_MANIFEST || null;
 const LOADED_SHARDS = new Set();
 const FULL_Q_MAP = new Map();
@@ -30,6 +30,7 @@ const getOptTag = (i) => OPT_TAGS[i] || String.fromCharCode(65 + i);
 const escJs = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
 
 const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en || v.hi || ''));
+const getPlainTxt = (v) => getTxt(v).replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').trim();
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
 
 function loadScriptTag(src) {
@@ -81,7 +82,7 @@ async function bootDataIndex() {
     return;
   }
 
-  // Seamless fallback to legacy data/questions.js before first migration run
+  // Seamless fallback to legacy data/questions.js if manifest.js is absent
   if (!Array.isArray(window.MASTER_QUESTIONS)) {
     try {
       await loadScriptTag(`data/questions.js?t=${Date.now()}`);
@@ -123,6 +124,69 @@ async function loadAllShardsForAdmin() {
   await ensureShardsLoaded(MANIFEST.shards.map(s => s.file));
 }
 
+// --- CLEAN QUESTION FORMATTER (FIXES CRAMPED STATEMENT / A-R / MATCH QUESTIONS ON OLD & NEW DATA) ---
+function formatQuestionText(raw) {
+  if (!raw) return '';
+  let s = String(raw).trim();
+  if (!s) return '';
+
+  s = s.replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n');
+
+  const hasNum = /(?:^|[\s:।.;\n])1\.\s+/.test(s) && /[\s:।.;\n]2\.\s+/.test(s);
+  const hasParen = /(?:^|[\s:।.;\n])\(1\)\s+/.test(s) && /[\s:।.;\n]\(2\)\s+/.test(s);
+  const hasRoman = /(?:^|[\s:।.;\n])I\.\s+/.test(s) && /[\s:।.;\n]II\.\s+/.test(s);
+
+  if (hasNum) {
+    s = s.replace(/([:।.;?!])\s+([1-6]\.\s+)/g, '$1\n$2');
+    s = s.replace(/([^\n\d])\s+([2-6]\.\s+)(?=[A-Za-z\u0900-\u097F"'‘“(])/g, '$1\n$2');
+  }
+  if (hasParen) {
+    s = s.replace(/([^\n])\s+(\([1-6]\)\s+)/g, '$1\n$2');
+  }
+  if (hasRoman) {
+    s = s.replace(/([:।.;?!])\s+((?:I|II|III|IV|V)\.\s+)/g, '$1\n$2');
+  }
+
+  // Separate Assertion-Reason and List-I / List-II onto clean lines
+  s = s.replace(
+    /([^\n])\s+((?:Assertion\s*\(A\)|Reason\s*\(R\)|कथन\s*\([Aअ]\)|अभिकथन\s*\([Aअ]\)|कारण\s*\([Rकब]\)|List[\s\-]*I\b|List[\s\-]*II\b|सूची[\s\-]*(?:I|II|1|2)\b)\s*[:\-]?)/gi,
+    '$1\n$2'
+  );
+
+  // Separate closing prompt after statements / lists
+  if (hasNum || hasParen || hasRoman || s.includes('\n')) {
+    s = s.replace(
+      /([.।?!:])\s+((?:Which\s+of\s+the\s+(?:above|following|statements)|Select\s+the\s+correct|Choose\s+the\s+correct|Find\s+the\s+correct|Codes?\s*:|इनमें\s+से|उपर्युक्त\s+में\s+से|उपरोक्त\s+में\s+से|निम्नलिखित\s+में\s+से\s+कौन|नीचे\s+दिए\s+गए\s+कूट|कूट\s*:|सही\s+उत्तर\s+चुनिए))/gi,
+      '$1\n$2'
+    );
+  }
+
+  const lines = s.split('\n').map(l => l.trim()).filter(Boolean);
+  if (lines.length <= 1) return lines[0] || '';
+
+  const stmtStartRx = /^(?:[1-6]\.|\([1-6]\)|(?:I|II|III|IV|V)\.|Assertion\s*\(A\)|Reason\s*\(R\)|कथन\s*\([Aअ]\)|अभिकथन\s*\([Aअ]\)|कारण\s*\([Rकब]\)|List[\s\-]*I\b|List[\s\-]*II\b|सूची[\s\-]*(?:I|II|1|2)\b)/i;
+
+  return lines.map((ln, idx) => {
+    if (stmtStartRx.test(ln)) {
+      return `<div class="q-stmt-line">${ln}</div>`;
+    }
+    const cls = idx > 0 ? 'q-stem-tail' : 'q-stem-head';
+    return `<div class="${cls}">${ln}</div>`;
+  }).join('');
+}
+
+function getDualQuestionHtml(v) {
+  if (!v) return '';
+  if (typeof v === 'string') return formatQuestionText(v);
+  if (appLang === 'both') {
+    if (v.en && v.hi) {
+      return `<div class="lang-en">${formatQuestionText(v.en)}</div><div class="lang-hi">${formatQuestionText(v.hi)}</div>`;
+    }
+    return formatQuestionText(v.en || v.hi || '');
+  }
+  return formatQuestionText(v[appLang] || v.en || v.hi || '');
+}
+
 function getDualHtml(v) {
   if (!v) return '';
   if (typeof v === 'string') return v;
@@ -138,6 +202,9 @@ function ensureSolutionStyles() {
   const style = document.createElement('style');
   style.id = 'sh-sol-editorial-styles';
   style.textContent = `
+    .q-stem-head { margin-bottom:6px; line-height:1.58; }
+    .q-stmt-line { margin-top:5px; padding-left:10px; border-left:2px solid rgba(148,163,184,0.34); line-height:1.58; }
+    .q-stem-tail { margin-top:7px; line-height:1.52; font-weight:600; }
     .sol-bullet-row { display:flex; gap:7px; align-items:flex-start; margin-bottom:6px; line-height:1.62; }
     .sol-bullet-dot { color:var(--muted); font-weight:700; flex-shrink:0; }
     .sol-sub { margin-top:9px; padding:9px 11px; border-radius:7px; background:rgba(148,163,184,0.06); border-left:2px solid rgba(148,163,184,0.38); line-height:1.62; }
@@ -485,7 +552,7 @@ function closeSourceModal() {
 
 async function initApp() {
   ensureSolutionStyles();
-  document.getElementById('app-version').textContent = CFG.version || 'v6.0 • Modular Fast Bank';
+  document.getElementById('app-version').textContent = CFG.version || 'v6.1 • Modular Fast Bank';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = 'Loading question index...';
   document.getElementById('ticker-content').innerHTML = (CFG.announcements || []).map(a =>
@@ -1022,7 +1089,7 @@ function renderQ() {
   const tagEl = document.getElementById('q-exam-tag');
   tagEl.className = '';
   tagEl.innerHTML = getSourceBadgeHtml(q);
-  document.getElementById('q-text').innerHTML = getDualHtml(q.q);
+  document.getElementById('q-text').innerHTML = getDualQuestionHtml(q.q);
   document.getElementById('bookmark-btn').textContent = savedIds.includes(q.id) ? '★ Saved' : '☆ Save';
 
   document.getElementById('q-palette').innerHTML = activeQs.map((_, i) => {
@@ -1202,7 +1269,7 @@ function renderSolutions(filter) {
           <div><span>Q${idx + 1}</span>${getSourceBadgeHtml(item.q)}</div>
           <span style="color:${c}; text-transform:uppercase;">${item.status}</span>
         </div>
-        <div class="sol-q-text" style="font-size:14px; font-weight:600; margin-bottom:10px;">${getDualHtml(item.q.q)}</div>
+        <div class="sol-q-text" style="font-size:14px; font-weight:600; margin-bottom:10px;">${getDualQuestionHtml(item.q.q)}</div>
         ${buildRichSolutionBlocks(item.q, item.picked, true)}
       </div>
     `;
@@ -1250,7 +1317,7 @@ async function processAndDownloadMerge() {
     const seenMap = new Map();
     const finalMerged = [];
     cleaned.forEach(q => {
-      const key = (typeof q.q === 'string' ? q.q : (q.q?.en || q.q?.hi || '')).trim().toLowerCase();
+      const key = (typeof q.q === 'string' ? q.q : (q.q?.en || q.q?.hi || '')).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
       if (!key) { finalMerged.push(q); return; }
       if (!seenMap.has(key)) {
         seenMap.set(key, finalMerged.length);
@@ -1375,12 +1442,12 @@ async function renderSaved() {
     box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions found.</p>';
     return;
   }
-  box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualHtml(q.q)}</div><div style="font-size:12px; color:var(--green);">Answer: ${getOpts(q.options)[q.correct]}</div></div>`).join('');
+  box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualQuestionHtml(q.q)}</div><div style="font-size:12px; color:var(--green);">Answer: ${getOpts(q.options)[q.correct]}</div></div>`).join('');
 }
 
 function openReportModal() {
   const q = activeQs[curIdx];
-  document.getElementById('rep-q-preview').innerHTML = `<strong>ID: ${q.id}</strong><br>${getTxt(q.q)}`;
+  document.getElementById('rep-q-preview').innerHTML = `<strong>ID: ${q.id}</strong><br>${formatQuestionText(getTxt(q.q))}`;
   document.getElementById('report-modal').classList.add('open');
 }
 function closeReportModal() { document.getElementById('report-modal').classList.remove('open'); }
@@ -1388,7 +1455,7 @@ function selectRepType(t, btn) { selectedReportIssue = t; document.querySelector
 function submitReport(m) {
   const q = activeQs[curIdx];
   const note = document.getElementById('rep-custom-note').value.trim();
-  const msg = `🚩 StudyHub Report\nID: ${q.id}\nIssue: ${selectedReportIssue}\nQ: ${getTxt(q.q)}${note ? `\nNote: ${note}` : ''}`;
+  const msg = `🚩 StudyHub Report\nID: ${q.id}\nIssue: ${selectedReportIssue}\nQ: ${getPlainTxt(q.q)}${note ? `\nNote: ${note}` : ''}`;
   closeReportModal();
   if (m === 'whatsapp') window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}`, '_blank');
   else navigator.clipboard.writeText(msg).then(() => alert('Report copied!'));
