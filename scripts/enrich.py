@@ -25,10 +25,10 @@ UPGRADE_LEGACY_TRAP = os.environ.get("UPGRADE_LEGACY_TRAP", "true").strip().lowe
 
 ENRICH_MODE = os.environ.get("ENRICH_MODE", "smart_route").strip().lower()
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
-if ENRICH_MODE not in ("smart_route", "auto_hybrid", "full_power", "lite_micro"):
+if ENRICH_MODE not in ("smart_route", "std_lite_only", "auto_hybrid", "full_power", "lite_micro"):
     ENRICH_MODE = "smart_route"
 
-# Tier 1: Full-Power High Models (only active buckets; dropped unavailable gemini-3-flash)
+# Tier 1: Full-Power High Models (only active buckets)
 HIGH_MODELS = [
     "gemini-4-hydrogen",
     "gemini-helium",
@@ -37,7 +37,7 @@ HIGH_MODELS = [
 ]
 HIGH_BATCH_SIZE = 4         # 4 Qs/call saves calls while keeping full 360° depth
 HIGH_SLEEP_SEC = 12.5       # Gentle spacing for 5 RPM free-tier limit
-HIGH_TIMEOUT_SEC = 150      # Timeout for 4-Q bilingual JSON output
+HIGH_TIMEOUT_SEC = 135      # Per-call timeout for 4-Q bilingual JSON output
 
 # Tier 2: High-Volume Lite Models (1 Q/call for full 360° depth & zero fatigue)
 LITE_MODELS = [
@@ -51,12 +51,13 @@ LITE_TIMEOUT_SEC = 90
 if os.environ.get("MAX_QUESTIONS"):
     MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_QUESTIONS"]))
 elif os.environ.get("MAX_BATCHES"):
-    default_bs = LITE_BATCH_SIZE if ENRICH_MODE == "lite_micro" else HIGH_BATCH_SIZE
+    default_bs = LITE_BATCH_SIZE if ENRICH_MODE in ("lite_micro", "std_lite_only") else HIGH_BATCH_SIZE
     MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_BATCHES"]) * default_bs)
 else:
     MAX_QUESTIONS_PER_RUN = 100
 
-MAX_RUN_SECONDS = 1200   # 20-min clean stop guard (big buffer before 35-min GitHub limit)
+MAX_RUN_SECONDS = 1200      # 20-min global clean stop guard (big buffer before 35-min GitHub limit)
+PHASE1_MAX_SECONDS = 510    # 8.5-min cap for Phase 1 (High) in smart_route when Standard Qs are waiting
 
 OPT_TAGS = ["A", "B", "C", "D", "E"]
 HI_TAGS = ["क", "ख", "ग", "घ", "ङ"]
@@ -105,7 +106,15 @@ def call_with_timeout(fn, timeout_sec: float):
 
 # ================= STICKY HEALTHY TIERED MODEL SWITCHER =================
 class CleanModelSwitcher:
-    def __init__(self, api_key: str, models: list[str], tier_label: str, batch_size: int, call_timeout_sec: int):
+    def __init__(
+        self,
+        api_key: str,
+        models: list[str],
+        tier_label: str,
+        batch_size: int,
+        call_timeout_sec: int,
+        max_busy_streak: int = 8,
+    ):
         key = api_key.strip()
         if not key:
             raise ValueError("GEMINI_API_KEY secret is empty!")
@@ -114,6 +123,7 @@ class CleanModelSwitcher:
         self.tier_label = tier_label
         self.batch_size = batch_size
         self.call_timeout_sec = call_timeout_sec
+        self.max_busy_streak = max_busy_streak
         self.models = list(models)
         self.dead_models = set()
         self.exhausted_models = set()
@@ -122,7 +132,7 @@ class CleanModelSwitcher:
         self.active_model = self.models[0]
         print(
             f"🚀 Tier: [{tier_label}] | Batch Size: {batch_size} Q/call | "
-            f"Call Timeout: {call_timeout_sec}s | Models: {self.models}",
+            f"Call Timeout: {call_timeout_sec}s | Busy Cutoff: {max_busy_streak} | Models: {self.models}",
             flush=True,
         )
 
@@ -138,7 +148,7 @@ class CleanModelSwitcher:
         if not candidates:
             return None, 0
 
-        # STICKY HEALTHY FIX: stay on currently working active_model instead of bouncing back to slow/busy models!
+        # STICKY HEALTHY: stay on currently working active_model instead of bouncing back to slow/busy models
         if self.active_model in candidates and self.cooldown_until.get(self.active_model, 0) <= now:
             return self.active_model, 0
 
@@ -150,26 +160,39 @@ class CleanModelSwitcher:
         wait_sec = max(1, int(self.cooldown_until.get(soonest, now) - now) + 1)
         return soonest, wait_sec
 
-    def generate_enriched(self, prompt: str, deadline_ts: float, single_item: bool) -> tuple[list, str]:
+    def generate_enriched(
+        self,
+        prompt: str,
+        phase_deadline_ts: float,
+        global_deadline_ts: float,
+        single_item: bool,
+    ) -> tuple[list, str]:
         attempts = 0
         busy_streak = 0
-        max_attempts = max(18, len(self.models) * 5)
+        max_attempts = max(16, len(self.models) * 5)
         schema = EnrichedItem if single_item else list[EnrichedItem]
+        is_capped_phase = phase_deadline_ts < global_deadline_ts - 5
 
         while attempts < max_attempts:
-            remaining = deadline_ts - time.time()
-            if remaining <= 15:
+            now = time.time()
+            global_rem = global_deadline_ts - now
+            phase_rem = phase_deadline_ts - now
+            if global_rem <= 15:
                 raise TimeoutError("TIME_GUARD_REACHED")
+            if is_capped_phase and phase_rem <= 15:
+                raise TimeoutError("PHASE_CAP_REACHED")
 
             model_name, wait_sec = self._pick_next_model()
             if not model_name:
                 raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
 
             if wait_sec > 0:
-                if wait_sec + 15 >= remaining:
+                if wait_sec + 15 >= global_rem:
                     raise TimeoutError("TIME_GUARD_REACHED")
-                if wait_sec > 75 and self.tier_label == "HIGH-TIER":
-                    # All High models are simultaneously busy/cooling -> stop waiting instead of wasting time
+                if is_capped_phase and wait_sec + 15 >= phase_rem:
+                    raise TimeoutError("PHASE_CAP_REACHED")
+                if wait_sec > 70 and self.tier_label == "HIGH-TIER":
+                    # All High models are simultaneously cooling -> bail fast instead of wasting minutes
                     raise TimeoutError("SERVER_OVERLOADED_503")
                 wait_sec = min(wait_sec, 65)
                 print(f"⏳ [{self.tier_label}] Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
@@ -179,7 +202,8 @@ class CleanModelSwitcher:
                 print(f"🔄 [{self.tier_label}] Switching model: {self.active_model} → {model_name}", flush=True)
                 self.active_model = model_name
 
-            call_budget = min(self.call_timeout_sec, max(10, int(deadline_ts - time.time()) - 10))
+            eff_rem = min(global_deadline_ts, phase_deadline_ts) - time.time()
+            call_budget = min(self.call_timeout_sec, max(10, int(eff_rem) - 10))
             attempts += 1
             try:
                 def _do_call():
@@ -222,11 +246,10 @@ class CleanModelSwitcher:
                         self.cooldown_until[model_name] = time.time() + 65
                 elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline", "timed out")):
                     busy_streak += 1
-                    # 3-minute cooldown on slow/busy High model prevents wasting time bouncing back to it!
                     cool = 180 if self.tier_label == "HIGH-TIER" else 40
-                    print(f"⚠️ [{self.tier_label}] Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching within {self.tier_label}...", flush=True)
+                    print(f"⚠️ [{self.tier_label}] Server busy/slow ({model_name}) [#{busy_streak}/{self.max_busy_streak}]: {short_err} — cooling {cool}s & switching...", flush=True)
                     self.cooldown_until[model_name] = time.time() + cool
-                    if busy_streak >= 10:
+                    if busy_streak >= self.max_busy_streak:
                         raise TimeoutError("SERVER_OVERLOADED_503")
                 else:
                     print(f"⚠️ [{self.tier_label}] Unexpected error on {model_name}: {short_err}", flush=True)
@@ -285,7 +308,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v5_smart_route",
+        "schema_version": "360_deep_mentor_v5.1_smart_route_capped",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -788,19 +811,30 @@ def run_queue_phase(
     route_reason_by_id: dict,
     run_state: dict,
     run_start: float,
-    deadline_ts: float,
+    phase_deadline_ts: float,
+    global_deadline_ts: float,
     target_this_run: int,
     total_eligible: int,
     latest_ready_start: int,
 ):
     current_tier = "lite" if switcher.tier_label == "LITE-TIER" else "high"
+    is_capped_phase = phase_deadline_ts < global_deadline_ts - 5
     cursor = 0
 
     while cursor < len(queue_indices) and run_state["processed_attempts"] < target_this_run:
-        elapsed = time.time() - run_start
-        if elapsed >= MAX_RUN_SECONDS - 15:
-            print(f"⏸️ Reached time guard ({int(elapsed)}s). Safely saved — run workflow again to auto-resume!", flush=True)
+        now = time.time()
+        elapsed = now - run_start
+        if now >= global_deadline_ts - 15:
+            print(f"⏸️ Reached 20-min global time guard ({int(elapsed)}s). Safely saved — run workflow again to auto-resume!", flush=True)
             run_state["time_guard_hit"] = True
+            return
+
+        if is_capped_phase and now >= phase_deadline_ts - 15:
+            print(
+                f"⏱️ [{phase_label} / {switcher.tier_label}] Reached Phase-1 time cap ({int(elapsed)}s) while Standard Qs are waiting. "
+                f"Remaining Deep Qs stay LOCKED for High-Tier — moving straight to Phase 2 (Standard Lite)!",
+                flush=True,
+            )
             return
 
         left_target = target_this_run - run_state["processed_attempts"]
@@ -824,7 +858,12 @@ def run_queue_phase(
         try:
             payload = build_batch_payload(batch_qs)
             prompt = build_enrich_prompt(payload, single_item)
-            results, used_model = switcher.generate_enriched(prompt, deadline_ts, single_item)
+            results, used_model = switcher.generate_enriched(
+                prompt,
+                phase_deadline_ts=phase_deadline_ts,
+                global_deadline_ts=global_deadline_ts,
+                single_item=single_item,
+            )
             res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
 
             # Single-item retry ONLY on Lite tier (saves High-tier calls)
@@ -837,7 +876,12 @@ def run_queue_phase(
                         print(f"   🔁 [LITE] Quality gate rejected ({reason}) — retrying once...", flush=True)
                         time.sleep(cur_sleep)
                         retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason)
-                        results, used_model = switcher.generate_enriched(retry_prompt, deadline_ts, True)
+                        results, used_model = switcher.generate_enriched(
+                            retry_prompt,
+                            phase_deadline_ts=phase_deadline_ts,
+                            global_deadline_ts=global_deadline_ts,
+                            single_item=True,
+                        )
                         res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
 
             batch_updated = 0
@@ -903,15 +947,23 @@ def run_queue_phase(
         except TimeoutError as te:
             code = str(te)
             if code == "TIME_GUARD_REACHED":
-                print("⏸️ Reached 20-minute safety guard. Completed questions safely saved for Auto-Resume!", flush=True)
+                print("⏸️ Reached 20-minute global safety guard. Completed questions safely saved for Auto-Resume!", flush=True)
                 run_state["time_guard_hit"] = True
+                return
+
+            if code == "PHASE_CAP_REACHED":
+                print(
+                    f"⏱️ [{phase_label} / {switcher.tier_label}] Reached Phase-1 time cap while Standard Qs are waiting. "
+                    f"Remaining Deep Qs stay LOCKED for High-Tier — switching immediately to Phase 2 (Standard Lite)!",
+                    flush=True,
+                )
                 return
 
             if code == "SERVER_OVERLOADED_503":
                 if phase_label == "DEEP":
                     print(
-                        "⚠️ [DEEP / HIGH-TIER] High models busy (503). Remaining Deep Qs stay LOCKED for High-Tier "
-                        "(never downgraded to Lite) — moving directly to Standard Lite Queue!",
+                        "⚠️ [DEEP / HIGH-TIER] High models busy (503/slow). Remaining Deep Qs stay LOCKED for High-Tier "
+                        "(never downgraded to Lite) — moving directly to Phase 2 (Standard Lite)!",
                         flush=True,
                     )
                 else:
@@ -935,7 +987,7 @@ def run_queue_phase(
             if phase_label == "DEEP":
                 print(
                     "🔒 [DEEP / HIGH-TIER] All High models hit daily quota! Remaining Deep Qs stay safely LOCKED "
-                    "for tomorrow's High quota (NOT downgraded to Lite) — continuing with Standard Lite Queue!",
+                    "for High quota (NOT downgraded to Lite) — continuing with Phase 2 (Standard Lite)!",
                     flush=True,
                 )
             else:
@@ -952,7 +1004,7 @@ def run_queue_phase(
 # ================= MAIN PIPELINE =================
 def main():
     run_start = time.time()
-    deadline_ts = run_start + MAX_RUN_SECONDS
+    global_deadline_ts = run_start + MAX_RUN_SECONDS
 
     master = load_master_questions()
     done_ids = load_enrich_progress()
@@ -963,7 +1015,6 @@ def main():
     )
 
     total_eligible = len(pending_indices) + latest_ready
-    target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
 
     # Pre-classify pending questions locally (0 API calls)
     deep_indices = []
@@ -979,6 +1030,11 @@ def main():
         else:
             std_indices.append(idx)
 
+    if ENRICH_MODE == "std_lite_only":
+        target_this_run = min(MAX_QUESTIONS_PER_RUN, len(std_indices))
+    else:
+        target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
+
     print(
         f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | "
         f"Latest Trap-Zone Ready: {latest_ready} | Pending New: {len(pending_new)} | "
@@ -990,6 +1046,14 @@ def main():
 
     if not pending_indices:
         print("🎉 All eligible non-language questions now have the latest Examiner's Trap Zone format!", flush=True)
+        return
+
+    if ENRICH_MODE == "std_lite_only" and not std_indices:
+        print(
+            f"✅ All Standard Factual Qs are already done! "
+            f"({len(deep_indices)} Deep/Analytical Qs remain safely LOCKED for High-Tier — run smart_route or full_power when High is free.)",
+            flush=True,
+        )
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
@@ -1005,11 +1069,54 @@ def main():
     }
 
     try:
-        if ENRICH_MODE == "smart_route":
+        if ENRICH_MODE == "std_lite_only":
+            print(
+                f"\n⚡ [STD-LITE-ONLY]: Enriching {target_this_run} Standard Factual Qs on LITE-TIER (1 Q/call, full 360° Gate) "
+                f"| Keeping {len(deep_indices)} Deep/Analytical Qs LOCKED for High-Tier!",
+                flush=True,
+            )
+            lite_sw = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
+            run_queue_phase(
+                queue_indices=std_indices,
+                phase_label="STD",
+                switcher=lite_sw,
+                cur_sleep=LITE_SLEEP_SEC,
+                allow_lite_fallback=False,
+                api_key=api_key,
+                master=master,
+                done_ids=done_ids,
+                id_to_idx=id_to_idx,
+                kind_by_id=kind_by_id,
+                route_reason_by_id=route_reason_by_id,
+                run_state=run_state,
+                run_start=run_start,
+                phase_deadline_ts=global_deadline_ts,
+                global_deadline_ts=global_deadline_ts,
+                target_this_run=target_this_run,
+                total_eligible=total_eligible,
+                latest_ready_start=latest_ready,
+            )
+
+        elif ENRICH_MODE == "smart_route":
             # PHASE 1: Deep / Analytical / Statement / Conceptual Qs -> HIGH-TIER ONLY (NO Lite downgrade!)
+            # If Standard Qs are waiting, cap Phase 1 at 8.5 mins & 4 consecutive busy/timeouts so Lite ALWAYS gets time!
             if deep_indices and run_state["processed_attempts"] < target_this_run and not run_state["time_guard_hit"]:
-                print(f"\n🧠 PHASE 1 (SMART ROUTE): Enriching {len(deep_indices)} Deep/Analytical Qs on HIGH-TIER ONLY (4 Qs/call)...", flush=True)
-                high_sw = CleanModelSwitcher(api_key, HIGH_MODELS, "HIGH-TIER", HIGH_BATCH_SIZE, HIGH_TIMEOUT_SEC)
+                has_std_waiting = len(std_indices) > 0
+                phase1_deadline = min(global_deadline_ts, run_start + PHASE1_MAX_SECONDS) if has_std_waiting else global_deadline_ts
+                phase1_busy_cutoff = 4 if has_std_waiting else 8
+                cap_note = f" (capped at {PHASE1_MAX_SECONDS // 60}m {PHASE1_MAX_SECONDS % 60}s so Phase 2 Lite always runs)" if has_std_waiting else ""
+                print(
+                    f"\n🧠 PHASE 1 (SMART ROUTE): Enriching {len(deep_indices)} Deep/Analytical Qs on HIGH-TIER ONLY (4 Qs/call){cap_note}...",
+                    flush=True,
+                )
+                high_sw = CleanModelSwitcher(
+                    api_key,
+                    HIGH_MODELS,
+                    "HIGH-TIER",
+                    HIGH_BATCH_SIZE,
+                    HIGH_TIMEOUT_SEC,
+                    max_busy_streak=phase1_busy_cutoff,
+                )
                 run_queue_phase(
                     queue_indices=deep_indices,
                     phase_label="DEEP",
@@ -1024,7 +1131,8 @@ def main():
                     route_reason_by_id=route_reason_by_id,
                     run_state=run_state,
                     run_start=run_start,
-                    deadline_ts=deadline_ts,
+                    phase_deadline_ts=phase1_deadline,
+                    global_deadline_ts=global_deadline_ts,
                     target_this_run=target_this_run,
                     total_eligible=total_eligible,
                     latest_ready_start=latest_ready,
@@ -1048,7 +1156,8 @@ def main():
                     route_reason_by_id=route_reason_by_id,
                     run_state=run_state,
                     run_start=run_start,
-                    deadline_ts=deadline_ts,
+                    phase_deadline_ts=global_deadline_ts,
+                    global_deadline_ts=global_deadline_ts,
                     target_this_run=target_this_run,
                     total_eligible=total_eligible,
                     latest_ready_start=latest_ready,
@@ -1070,7 +1179,8 @@ def main():
                 route_reason_by_id=route_reason_by_id,
                 run_state=run_state,
                 run_start=run_start,
-                deadline_ts=deadline_ts,
+                phase_deadline_ts=global_deadline_ts,
+                global_deadline_ts=global_deadline_ts,
                 target_this_run=target_this_run,
                 total_eligible=total_eligible,
                 latest_ready_start=latest_ready,
@@ -1093,7 +1203,8 @@ def main():
                 route_reason_by_id=route_reason_by_id,
                 run_state=run_state,
                 run_start=run_start,
-                deadline_ts=deadline_ts,
+                phase_deadline_ts=global_deadline_ts,
+                global_deadline_ts=global_deadline_ts,
                 target_this_run=target_this_run,
                 total_eligible=total_eligible,
                 latest_ready_start=latest_ready,
