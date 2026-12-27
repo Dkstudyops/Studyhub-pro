@@ -25,7 +25,7 @@ UPGRADE_LEGACY_TRAP = os.environ.get("UPGRADE_LEGACY_TRAP", "true").strip().lowe
 
 ENRICH_MODE = os.environ.get("ENRICH_MODE", "smart_route").strip().lower()
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
-if ENRICH_MODE not in ("smart_route", "std_lite_only", "auto_hybrid", "full_power", "lite_micro"):
+if ENRICH_MODE not in ("smart_route", "deep_high_only", "std_lite_only", "auto_hybrid", "full_power", "lite_micro"):
     ENRICH_MODE = "smart_route"
 
 # Tier 1: Full-Power High Models (only active buckets)
@@ -192,7 +192,6 @@ class CleanModelSwitcher:
                 if is_capped_phase and wait_sec + 15 >= phase_rem:
                     raise TimeoutError("PHASE_CAP_REACHED")
                 if wait_sec > 70 and self.tier_label == "HIGH-TIER":
-                    # All High models are simultaneously cooling -> bail fast instead of wasting minutes
                     raise TimeoutError("SERVER_OVERLOADED_503")
                 wait_sec = min(wait_sec, 65)
                 print(f"⏳ [{self.tier_label}] Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
@@ -308,7 +307,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v5.1_smart_route_capped",
+        "schema_version": "360_deep_mentor_v5.2_deep_high_only",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -803,6 +802,7 @@ def run_queue_phase(
     switcher: CleanModelSwitcher,
     cur_sleep: float,
     allow_lite_fallback: bool,
+    has_next_phase: bool,
     api_key: str,
     master: list,
     done_ids: set,
@@ -960,7 +960,7 @@ def run_queue_phase(
                 return
 
             if code == "SERVER_OVERLOADED_503":
-                if phase_label == "DEEP":
+                if phase_label == "DEEP" and has_next_phase:
                     print(
                         "⚠️ [DEEP / HIGH-TIER] High models busy (503/slow). Remaining Deep Qs stay LOCKED for High-Tier "
                         "(never downgraded to Lite) — moving directly to Phase 2 (Standard Lite)!",
@@ -968,7 +968,7 @@ def run_queue_phase(
                     )
                 else:
                     print(
-                        f"⚠️ [{switcher.tier_label}] Servers temporarily busy (503). "
+                        f"⚠️ [{phase_label} / {switcher.tier_label}] Servers temporarily busy (503/slow). "
                         f"Progress saved safely — retry in 15 mins.",
                         flush=True,
                     )
@@ -984,7 +984,7 @@ def run_queue_phase(
                 cur_sleep = LITE_SLEEP_SEC
                 continue
 
-            if phase_label == "DEEP":
+            if phase_label == "DEEP" and has_next_phase:
                 print(
                     "🔒 [DEEP / HIGH-TIER] All High models hit daily quota! Remaining Deep Qs stay safely LOCKED "
                     "for High quota (NOT downgraded to Lite) — continuing with Phase 2 (Standard Lite)!",
@@ -1030,7 +1030,9 @@ def main():
         else:
             std_indices.append(idx)
 
-    if ENRICH_MODE == "std_lite_only":
+    if ENRICH_MODE == "deep_high_only":
+        target_this_run = min(MAX_QUESTIONS_PER_RUN, len(deep_indices))
+    elif ENRICH_MODE == "std_lite_only":
         target_this_run = min(MAX_QUESTIONS_PER_RUN, len(std_indices))
     else:
         target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
@@ -1048,10 +1050,18 @@ def main():
         print("🎉 All eligible non-language questions now have the latest Examiner's Trap Zone format!", flush=True)
         return
 
+    if ENRICH_MODE == "deep_high_only" and not deep_indices:
+        print(
+            f"✅ All Deep/Analytical Qs are already done! "
+            f"({len(std_indices)} Standard Factual Qs remain untouched for std_lite_only or smart_route — 0 High calls wasted.)",
+            flush=True,
+        )
+        return
+
     if ENRICH_MODE == "std_lite_only" and not std_indices:
         print(
             f"✅ All Standard Factual Qs are already done! "
-            f"({len(deep_indices)} Deep/Analytical Qs remain safely LOCKED for High-Tier — run smart_route or full_power when High is free.)",
+            f"({len(deep_indices)} Deep/Analytical Qs remain safely LOCKED for High-Tier — run deep_high_only or smart_route when High is free.)",
             flush=True,
         )
         return
@@ -1069,9 +1079,45 @@ def main():
     }
 
     try:
-        if ENRICH_MODE == "std_lite_only":
+        if ENRICH_MODE == "deep_high_only":
             print(
-                f"\n⚡ [STD-LITE-ONLY]: Enriching {target_this_run} Standard Factual Qs on LITE-TIER (1 Q/call, full 360° Gate) "
+                f"\n🧠 [DEEP-HIGH-ONLY]: Enriching {target_this_run} Deep/Analytical Qs ONLY on HIGH-TIER (4 Qs/call, full 20m window) "
+                f"| Leaving {len(std_indices)} Standard Factual Qs untouched for Lite!",
+                flush=True,
+            )
+            high_sw = CleanModelSwitcher(
+                api_key,
+                HIGH_MODELS,
+                "HIGH-TIER",
+                HIGH_BATCH_SIZE,
+                HIGH_TIMEOUT_SEC,
+                max_busy_streak=8,
+            )
+            run_queue_phase(
+                queue_indices=deep_indices,
+                phase_label="DEEP",
+                switcher=high_sw,
+                cur_sleep=HIGH_SLEEP_SEC,
+                allow_lite_fallback=False,
+                has_next_phase=False,
+                api_key=api_key,
+                master=master,
+                done_ids=done_ids,
+                id_to_idx=id_to_idx,
+                kind_by_id=kind_by_id,
+                route_reason_by_id=route_reason_by_id,
+                run_state=run_state,
+                run_start=run_start,
+                phase_deadline_ts=global_deadline_ts,
+                global_deadline_ts=global_deadline_ts,
+                target_this_run=target_this_run,
+                total_eligible=total_eligible,
+                latest_ready_start=latest_ready,
+            )
+
+        elif ENRICH_MODE == "std_lite_only":
+            print(
+                f"\n⚡ [STD-LITE-ONLY]: Enriching {target_this_run} Standard Factual Qs ONLY on LITE-TIER (1 Q/call, full 360° Gate) "
                 f"| Keeping {len(deep_indices)} Deep/Analytical Qs LOCKED for High-Tier!",
                 flush=True,
             )
@@ -1082,6 +1128,7 @@ def main():
                 switcher=lite_sw,
                 cur_sleep=LITE_SLEEP_SEC,
                 allow_lite_fallback=False,
+                has_next_phase=False,
                 api_key=api_key,
                 master=master,
                 done_ids=done_ids,
@@ -1099,7 +1146,6 @@ def main():
 
         elif ENRICH_MODE == "smart_route":
             # PHASE 1: Deep / Analytical / Statement / Conceptual Qs -> HIGH-TIER ONLY (NO Lite downgrade!)
-            # If Standard Qs are waiting, cap Phase 1 at 8.5 mins & 4 consecutive busy/timeouts so Lite ALWAYS gets time!
             if deep_indices and run_state["processed_attempts"] < target_this_run and not run_state["time_guard_hit"]:
                 has_std_waiting = len(std_indices) > 0
                 phase1_deadline = min(global_deadline_ts, run_start + PHASE1_MAX_SECONDS) if has_std_waiting else global_deadline_ts
@@ -1123,6 +1169,7 @@ def main():
                     switcher=high_sw,
                     cur_sleep=HIGH_SLEEP_SEC,
                     allow_lite_fallback=False,
+                    has_next_phase=has_std_waiting,
                     api_key=api_key,
                     master=master,
                     done_ids=done_ids,
@@ -1148,6 +1195,7 @@ def main():
                     switcher=lite_sw,
                     cur_sleep=LITE_SLEEP_SEC,
                     allow_lite_fallback=False,
+                    has_next_phase=False,
                     api_key=api_key,
                     master=master,
                     done_ids=done_ids,
@@ -1171,6 +1219,7 @@ def main():
                 switcher=lite_sw,
                 cur_sleep=LITE_SLEEP_SEC,
                 allow_lite_fallback=False,
+                has_next_phase=False,
                 api_key=api_key,
                 master=master,
                 done_ids=done_ids,
@@ -1195,6 +1244,7 @@ def main():
                 switcher=high_sw,
                 cur_sleep=HIGH_SLEEP_SEC,
                 allow_lite_fallback=(ENRICH_MODE == "auto_hybrid"),
+                has_next_phase=False,
                 api_key=api_key,
                 master=master,
                 done_ids=done_ids,
