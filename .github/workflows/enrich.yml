@@ -4,16 +4,17 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Mode: auto_hybrid (High 4/call -> Lite 1/call only after daily quota), full_power, or lite_micro"
+        description: "Mode: smart_route (High for Deep/Statement Qs, Lite for Factual), auto_hybrid, full_power, or lite_micro"
         required: true
         type: choice
-        default: "auto_hybrid"
+        default: "smart_route"
         options:
+          - smart_route
           - auto_hybrid
           - full_power
           - lite_micro
       max_questions:
-        description: "Target questions for this run (100 recommended on High/Hybrid; 60 on Lite-only)"
+        description: "Target questions for this run (100 recommended)"
         required: true
         default: "100"
       order:
@@ -70,3 +71,4 @@ jobs:
             git commit -m "Auto-Enricher (${{ github.event.inputs.mode }}): Upgraded explanations to 360° Deep Mentor"
             git push
           fi
+          
