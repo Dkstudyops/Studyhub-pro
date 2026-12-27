@@ -4,17 +4,18 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Mode: smart_route (High for Deep/Statement Qs, Lite for Factual), auto_hybrid, full_power, or lite_micro"
+        description: "Mode: smart_route (High 8.5m cap -> Lite), std_lite_only (Lite for Factual only, keeps Deep locked), auto_hybrid, full_power, or lite_micro"
         required: true
         type: choice
         default: "smart_route"
         options:
           - smart_route
+          - std_lite_only
           - auto_hybrid
           - full_power
           - lite_micro
       max_questions:
-        description: "Target questions for this run (100 recommended)"
+        description: "Target questions for this run (100 recommended; 70 on std_lite_only)"
         required: true
         default: "100"
       order:
