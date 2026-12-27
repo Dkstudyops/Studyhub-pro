@@ -4,12 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Mode: smart_route (High 8.5m cap -> Lite), std_lite_only (Lite for Factual only, keeps Deep locked), auto_hybrid, full_power, or lite_micro"
+        description: "Mode: smart_route (Auto), deep_high_only (High for Deep Qs only), std_lite_only (Lite for Factual only), auto_hybrid, full_power, or lite_micro"
         required: true
         type: choice
         default: "smart_route"
         options:
           - smart_route
+          - deep_high_only
           - std_lite_only
           - auto_hybrid
           - full_power
@@ -72,3 +73,4 @@ jobs:
             git commit -m "Auto-Enricher (${{ github.event.inputs.mode }}): Upgraded explanations to 360° Deep Mentor"
             git push
           fi
+          
