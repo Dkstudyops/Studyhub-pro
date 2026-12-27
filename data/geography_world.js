@@ -7174,20 +7174,20 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
     },
     "correct": 3,
     "whyCorrect": {
-      "en": "We can see five planets from Earth: Mercury, Venus, Mars, Jupiter, and Saturn, along with the Moon. Rahu is not a celestial body, hence it cannot be seen.",
-      "hi": "पृथ्वी से पांच ग्रहों को हम देख सकते हैं; जैसे- बुध, शुक्र, मंगल, बृहस्पति और शनि, जबकि राहु कोई खगोलीय पिंड नहीं है, अतः राहु को नहीं देखा जा सकता है।"
+      "en": "• <b>Concept:</b> Rahu is not an actual physical celestial body (planet, star, or satellite) in astronomy; it is an imaginary shadow planet (mathematical intersection node of the orbital paths of the Moon and the Earth) derived from classical Vedic astrology.<br>• <b>Mechanism / Key Facts:</b> Planetary bodies like Mars, Venus, and Earth's satellite Moon have physical masses that reflect sunlight and are directly visible from Earth, whereas Rahu (Ascending Node/North Node) and Ketu (Descending Node/South Node) represent invisible mathematical points where eclipses occur.<br>• <b>Exam Application:</b> Ancient Indian astronomy (like Aryabhata's <i>Aryabhatiya</i>) recognized true celestial movements and eclipses as scientific shadows, while cultural and astrological traditions personified the lunar nodes as Rahu and Ketu.",
+      "hi": "• <b>अवधारणा:</b> खगोल विज्ञान में राहु कोई वास्तविक भौतिक आकाशीय पिंड (ग्रह, तारा या उपग्रह) नहीं है; यह वैदिक ज्योतिष में परिकल्पित एक छाया ग्रह या गणितीय नोड है (पृथ्वी और चंद्रमा की कक्षाओं का प्रतिच्छेदन बिंदु)।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> मंगल, शुक्र और चंद्रमा जैसे पिंडों का अपना द्रव्यमान होता है जो सूर्य के प्रकाश को परावर्तित करते हैं और नग्न आंखों या दूरबीन से दिखाई देते हैं, जबकि राहु (उत्तरी नोड) और केतु (दक्षिणी नोड) केवल गणितीय गणना वाले अदृश्य बिंदु हैं जहाँ सूर्य ग्रहण या चंद्र ग्रहण होते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> प्राचीन भारतीय खगोलविद जैसे आर्यभट्ट (<i>आर्यभटीय</i>) ने स्पष्ट किया था कि ग्रहण राहु द्वारा निगले जाने से नहीं बल्कि पृथ्वी व चंद्रमा की छाया के कारण होते हैं।"
     },
     "whyWrong": {
-      "en": "",
-      "hi": ""
+      "en": "• <b>Option A (Moon):</b> Earth's only natural satellite, easily visible from Earth with a high albedo reflecting sunlight. <b>PYQ Fact:</b> Synodic month is 29.5 days.<br>• <b>Option B (Mars):</b> Known as the Red Planet due to iron oxide on its surface, clearly visible to the naked eye as a reddish point of light. <b>PYQ Fact:</b> Phobos and Deimos are its two moons.<br>• <b>Option C (Venus):</b> The brightest natural object in the night sky after the Moon, called the Morning Star or Evening Star. <b>PYQ Fact:</b> Has highest surface temperature due to greenhouse effect.",
+      "hi": "• <b>विकल्प A (चंद्र):</b> पृथ्वी का एकमात्र प्राकृतिक उपग्रह है जो सूर्य के प्रकाश को परावर्तित करके आकाश में स्पष्ट रूप से दिखाई देता है। <b>PYQ तथ्य:</b> इसका घूर्णन और परिक्रमण काल समान (27.3 दिन) होता है।<br>• <b>विकल्प B (मंगल):</b> लाल ग्रह के रूप में जाना जाता है क्योंकि इसकी सतह पर आयरन ऑक्साइड प्रचुर मात्रा में है; यह नग्न आंखों से लाल तारे जैसा दिखाई देता है। <b>PYQ तथ्य:</b> फोबोस और डिमोस इसके दो उपग्रह हैं।<br>• <b>विकल्प C (शुक्र):</b> चंद्रमा के बाद रात्रि आकाश में सबसे चमकीला पिंड है, जिसे 'भोर का तारा' या 'सांस्कृतिक सांझ का तारा' भी कहा जाता है। <b>PYQ तथ्य:</b> इसे पृथ्वी की 'जुड़वां बहन' (Earth's Twin) कहा जाता है।"
     },
     "keyTakeaway": {
-      "en": "",
-      "hi": ""
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Naked Eye Planets:</b> Five classical planets are visible without a telescope: Mercury, Venus, Mars, Jupiter, and Saturn.<br>• <b>Astronomical Nodes (Rahu & Ketu):</b> Rahu is the North Node (ascending node) where the Moon crosses the ecliptic going north; Ketu is the South Node (descending node) going south.<br><b>Confusion Killer:</b><br>• <b>Physical Celestial Body</b> (Moon, Mars, Venus — have mass, gravity, and reflect light) vs <b>Astronomical Node / Shadow Point</b> (Rahu & Ketu — imaginary mathematical coordinate points where lunar/solar eclipses can take place, with no physical surface).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Planets vs Celestial Nodes Trap</b> [BPSC / State PCS]<br><b>Myth:</b> Candidates confuse astrological shadow planets (Rahu/Ketu) with dwarf planets (Pluto/Ceres) or exoplanets.<br><b>Reality:</b> Dwarf planets are physical celestial objects, whereas Rahu and Ketu are strictly non-physical mathematical orbital intersection points.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>नग्न आंखों से दिखने वाले ग्रह:</b> बिना दूरबीन के दिखने वाले 5 शास्त्रीय ग्रह हैं: बुध, शुक्र, मंगल, बृहस्पति और शनि।<br>• <b>खगोलीय नोड्स (राहु और केतु):</b> राहु वह उत्तरी नोड है जहाँ चंद्रमा क्रांतिवृत्त को उत्तर की ओर पार करता है; केतु वह दक्षिणी नोड है जहाँ वह दक्षिण की ओर पार करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>भौतिक आकाशीय पिंड</b> (चंद्रमा, मंगल, शुक्र — द्रव्यमान व गुरुत्वाकर्षण होता है और प्रकाश परावर्तित करते हैं) बनाम <b>खगोलीय नोड / छाया बिंदु</b> (राहु और केतु — केवल गणितीय बिंदु हैं जहाँ ग्रहण घटित होते हैं, कोई भौतिक अस्तित्व नहीं)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ग्रह बनाम खगोलीय नोड का भ्रम</b> [BPSC / State PCS]<br><b>भ्रम:</b> अभ्यर्थी ज्योतिषीय छाया ग्रहों (राहु/केतु) को बौने ग्रहों (प्लूटो/सीरीज) के साथ मिला देते हैं।<br><b>सत्य:</b> बौने ग्रह वास्तविक भौतिक पिंड हैं, जबकि राहु और केतु केवल काल्पनिक गणितीय प्रतिच्छेदन बिंदु हैं।"
     },
     "didYouKnow": {
-      "en": "",
-      "hi": ""
+      "en": "Ancient Indian astronomer Varahamihira explicitly refuted the mythology of Rahu eating the Sun/Moon in his 6th-century treatise <i>Panchasiddhantika</i>, correctly attributing eclipses to the Earth's shadow cast on the Moon and the Moon's shadow cast on the Earth.",
+      "hi": "छठी शताब्दी के महान भारतीय खगोलशास्त्री वराहमिहिर ने अपने ग्रंथ <i>पंचसिद्धान्तिका</i> में राहु द्वारा सूर्य/चंद्रमा को निगलने के पौराणिक भ्रम का खंडन किया था और स्पष्ट बताया था कि ग्रहण केवल छाया पड़ने (छायाधिकार) के कारण होते हैं।"
     },
     "subSubject": "World"
   },
@@ -7230,20 +7230,20 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
     },
     "correct": 0,
     "whyCorrect": {
-      "en": "'Kraal' refers to the hut-like structures generally built in circular shapes around cattle enclosures made of wood and bushes in South Africa.",
-      "hi": "‘क्राल’ (Kraal) दक्षिणी अफ्रीका में लकड़ियों एवं झाड़ियों आदि से मवेशियों के बाड़ों के चारों ओर सामान्यतः गोलाई में बनाई गई झोपड़ीनुमा संरचनाओं को कहा जाता है।"
+      "en": "• <b>Concept:</b> A 'Kraal' is a traditional homestead and livestock enclosure (corral) characteristic of pastoral indigenous communities in Southern Africa.<br>• <b>Mechanism / Key Facts:</b> Built typically in a circular pattern using wooden stakes, thorn bushes, or stone walls, it protects cattle, sheep, or goats at night and houses the extended family huts around the central animal pen.<br>• <b>Exam Application:</b> Associated primarily with Southern African pastoral groups such as the Zulu, Xhosa, and Maasai (similar structures), Kraals serve both economic (livestock defense) and socio-cultural functions.",
+      "hi": "• <b>अवधारणा:</b> 'क्राल' (Kraal) दक्षिणी अफ्रीका के स्वदेशी पशुपालक समुदायों द्वारा बनाई जाने वाली एक पारंपरिक बस्ती और मवेशी बाड़े की निर्मित संरचना है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> यह मुख्य रूप से लकड़ी के खूंटों, कांटेदार झाड़ियों या पत्थरों से वृत्ताकार (circular) आकार में बनाई जाती है, जिसके केंद्र में मवेशियों की सुरक्षा का स्थान होता है और चारों ओर परिवार के झोपड़े बने होते हैं।<br>• <b>परीक्षा अनुप्रयोग:</b> यह शब्द मुख्य रूप से ज़ूलू (Zulu), जोसा (Xhosa) और अन्य दक्षिण अफ्रीकी जनजातियों की ग्रामीण जीवन शैली और बस्ती पैटर्न से संबंधित प्रश्नों में पूछा जाता है।"
     },
     "whyWrong": {
-      "en": "",
-      "hi": ""
+      "en": "• <b>Option B (South America):</b> Home to 'Estancias' (ranching estates in Pampas) and 'Favelas' (informal urban settlements in Brazil), not Kraals. <b>PYQ Fact:</b> Pampas grasslands of Argentina host cattle ranching.<br>• <b>Option C (Eastern Europe):</b> Characterized by 'Izba' (traditional Russian wooden log houses) and collective farm structures (Kolkhoz).<br>• <b>Option D (Western Australia):</b> Associated with Aboriginal humpies/gunyahs or vast sheep stations, not African Kraals.<br>• <b>Option E (None/More than one):</b> Incorrect as Option A (South Africa) is the precise and singular correct answer.",
+      "hi": "• <b>विकल्प B (दक्षिणी अमेरिका):</b> यहाँ 'एस्टेंसिया' (पंपास क्षेत्र के बड़े मवेशी फार्म) और 'फवेला' (शहरी झुग्गियाँ) पाई जाती हैं, क्राल नहीं। <b>PYQ तथ्य:</b> अर्जेंटीना के पंपास घास के मैदान मवेशी पालन के लिए प्रसिद्ध हैं।<br>• <b>विकल्प C (पूर्वी यूरोप):</b> यहाँ 'इज्बा' (पारंपरिक लकड़ी के रूसी घर) और सामूहिक कृषि संरचनाएं पाई जाती हैं।<br>• <b>विकल्प D (पश्चिमी ऑस्ट्रेलिया):</b> यह क्षेत्र ऑस्ट्रेलियाई आदिवासियों की झोपड़ियों या बड़े भेड़ फार्मों (Sheep Stations) से संबंधित है।<br>• <b>विकल्प E (उपर्युक्त में से कोई नहीं/एक से अधिक):</b> गलत है क्योंकि विकल्प A (दक्षिणी अफ्रीका) एकदम सटीक और सही उत्तर है।"
     },
     "keyTakeaway": {
-      "en": "",
-      "hi": ""
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Kraal Features:</b> Circular wooden/thorn fence enclosure protecting wealth (cattle) from predators and rival tribes in rural South Africa.<br>• <b>Global Settlement Types:</b> Igloo (Eskimo/Inuit ice house in Arctic), Tupik (Inuit summer skin tent), Tepee/Wigwam (Native American conical tents), Yurts (Central Asian nomadic felt tents).<br><b>Confusion Killer:</b><br>• <b>Kraal</b> (South African circular livestock homestead) vs <b>Yurt</b> (Central Asian steppes nomadic circular felt tent) vs <b>Igloo</b> (Arctic ice block dwelling) vs <b>Rancho/Estancia</b> (South American large cattle ranching estate).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Geographic Region vs Specific Dwelling Match</b> [BPSC / CDS]<br><b>Myth:</b> Students often confuse nomadic tents (Yurts/Tepees) with permanent pastoral enclosures (Kraal).<br><b>Reality:</b> A Kraal is specifically a fortified compound containing both cattle pens and family huts, unique to Southern African indigenous culture.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>क्राल की विशेषताएँ:</b> दक्षिणी अफ्रीका में जंगली जानवरों से पशुओं की रक्षा के लिए बनाई जाने वाली कांटेदार वृत्ताकार बाड़े वाली बस्ती।<br>• <b>विश्व की प्रमुख पारंपरिक बस्तियाँ:</b> इग्लू (आर्कटिक के एस्किमो का बर्फ का मकान), ट्यूपिक (एस्किमो का ग्रीष्मकालीन चमड़े का तंबू), युर्ट (मध्य एशिया के खानाबदोशों का गोल तंबू), टीपी (उत्तर अमेरिकी आदिवासियों का शंकुधारी तंबू)।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>क्राल</b> (दक्षिण अफ्रीका का पशु बाड़ा सह बस्ती) बनाम <b>युर्ट</b> (मध्य एशिया के स्टेपी का कपड़ा/नमदा तंबू) बनाम <b>इग्लू</b> (आर्कटिक का बर्फ का घर) बनाम <b>एस्टेंसिया</b> (दक्षिण अमेरिका का विशाल मवेशी फार्म)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: आवास प्रारूप और भौगोलिक क्षेत्र का भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> अभ्यर्थी खानाबदोश तंबुओं (युर्ट/टीपी) को स्थायी पशुपालक बाड़ों (क्राल) के साथ भ्रमित कर देते हैं।<br><b>सत्य:</b> क्राल विशेष रूप से दक्षिणी अफ्रीका की मवेशी-केंद्रित सामाजिक बस्ती संरचना है।"
     },
     "didYouKnow": {
-      "en": "",
-      "hi": ""
+      "en": "The word 'Kraal' entered South African English via Afrikaans from the Portuguese word <i>curral</i> (meaning livestock pen or corral), which Portuguese traders introduced to the Southern African coast in the 15th century.",
+      "hi": "'क्राल' शब्द पुर्तगाली शब्द <i>curral</i> (बाड़ा या मवेशी शेड) से डच-अफ्रीकांस भाषा के माध्यम से अंग्रेजी में आया, जिसे 15वीं शताब्दी में पुर्तगाली व्यापारियों ने दक्षिण अफ्रीकी तट पर पेश किया था।"
     },
     "subSubject": "World"
   },
@@ -7284,20 +7284,20 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
     },
     "correct": 2,
     "whyCorrect": {
-      "en": "The correct matching is: Beret - A type of cap (3), Stilettos - A type of women's shoes (4), Aviators - A type of sunglasses (2), Chignon - A type of hairstyle (5), Brogue - A type of men's shoes (1). Hence, option (c) is correct.",
-      "hi": "सही सुमेलन इस प्रकार है: बेरेट - एक प्रकार की टोपी (3), स्टिलेटोज - महिलाओं के जूते का एक प्रकार (4), एविएटर्स - एक प्रकार का धूप का चश्मा (2), चिग्रोन - एक प्रकार का केश-विन्यास (5), ब्रॉग - पुरुषों के जूते का एक प्रकार (1)। अतः विकल्प (c) सही है।"
+      "en": "• <b>Concept:</b> This question tests international cultural, fashion, and accessory terminology frequently featured in general awareness matching sections.<br>• <b>Mechanism / Key Facts:</b> Beret is a type of cap (A-3); Stilettos are women's high-heeled shoes (B-4); Aviators are sunglasses (C-2); Chignon is a hairstyle bun (D-5); Brogue is a decorative men's shoe (E-1).<br>• <b>Exam Application:</b> Matching code A-3, B-4, C-2, D-5, E-1 yields sequence <b>3 4 2 5 1</b>, which corresponds directly to Option (c).",
+      "hi": "• <b>अवधारणा:</b> यह प्रश्न अंतरराष्ट्रीय फैशन, पहनावे और फैशन एक्सेसरीज से जुड़े वैश्विक शब्दावली ज्ञान का परीक्षण करता है।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> बेरेट एक प्रकार की टोपी है (A-3); स्टिलेटोज महिलाओं के जूते हैं (B-4); एविएटर्स धूप का चश्मा है (C-2); चिग्रोन एक केश-विन्यास है (D-5); ब्रॉग पुरुषों के जूते हैं (E-1)।<br>• <b>परीक्षा अनुप्रयोग:</b> सही मिलान कूट (A-3, B-4, C-2, D-5, E-1) के आधार पर अनुक्रम <b>3 4 2 5 1</b> बनता है, जो विकल्प (c) का प्रतिनिधित्व करता है।"
     },
     "whyWrong": {
-      "en": "",
-      "hi": ""
+      "en": "• <b>Option (a) [1 2 3 4 5]:</b> Incorrectly assigns Beret to men's shoes and Brogue to hairstyle.<br>• <b>Option (b) [3 2 1 4 5]:</b> Incorrectly matches Stilettos with sunglasses and Aviators with men's shoes.<br>• <b>Option (d) [5 3 2 4 1]:</b> Incorrectly pairs Beret with hairstyle and Stilettos with a cap.",
+      "hi": "• <b>विकल्प (a) [1 2 3 4 5]:</b> इसमें बेरेट को पुरुषों के जूते और ब्रॉग को केश-विन्यास से गलत मिलाया गया है।<br>• <b>विकल्प (b) [3 2 1 4 5]:</b> इसमें स्टिलेटोज को सनग्लासेस और एविएटर्स को पुरुषों के जूते से गलत मिलाया गया है।<br>• <b>विकल्प (d) [5 3 2 4 1]:</b> इसमें बेरेट को केश-विन्यास और स्टिलेटोज को टोपी से गलत मिलाया गया है।"
     },
     "keyTakeaway": {
-      "en": "",
-      "hi": ""
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Brogues vs Oxfords vs Derbies:</b> Brogues have visible decorative leather perforations; Oxfords feature closed lacing; Derbies feature open lacing.<br>• <b>Beret Origin:</b> Basque region of France and Spain; adopted globally as military headwear.<br>• <b>Chignon Origin:</b> From French phrase <i>chignon du cou</i> (bun at the nape of the neck).<br><b>Confusion Killer:</b><br>• <b>Stilettos</b> (Women's high-thin heel footwear) vs <b>Brogues</b> (Men's perforated leather shoes) vs <b>Aviators</b> (Teardrop-shaped metal frame sunglasses original to pilots).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Brogue vs Stiletto Footwear Gender Classification Trap</b> [69th BPSC 2023]<br><b>Myth:</b> Candidates mix up Brogue and Stiletto as interchangeable shoe styles.<br><b>Reality:</b> Brogues are traditionally heavy, patterned men's shoes; Stilettos are strictly narrow high-heeled women's footwear.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>ब्रॉग बनाम ऑक्सफोर्ड:</b> ब्रॉग जूते पर सजावटी छेद (perforations) होते हैं, जबकि ऑक्सफोर्ड बंद फीते वाले औपचारिक जूते होते हैं।<br>• <b>बेरेट का उद्गम:</b> फ्रांस और स्पेन का बास्क क्षेत्र; जिसे अब वैश्विक सेनाओं द्वारा पहना जाता है।<br>• <b>चिग्रोन:</b> फ्रेंच भाषा का शब्द जिसका अर्थ है गर्दन के पीछे बंधा हुआ केश-जूड़ा।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>स्टिलेटोज</b> (महिलाओं के हाई-हील जूते) बनाम <b>ब्रॉग</b> (पुरुषों के औपचारिक नक्काशीदार जूते) बनाम <b>एविएटर्स</b> (ड्रॉप शेप धूप का चश्मा)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: ब्रॉग एवं स्टिलेटोज में जेंडर और श्रेणी का भ्रम</b> [69th BPSC 2023]<br><b>भ्रम:</b> छात्र ब्रॉग को महिलाओं का फैशन सामान या बेरेट को हेयरस्टाइल समझ बैठते हैं।<br><b>सत्य:</b> ब्रॉग पुरुषों के नक्काशीदार चमड़े के जूते हैं, स्टिलेटोज महिलाओं के हाई-हील जूते हैं, और बेरेट एक गोल टोपी है।"
     },
     "didYouKnow": {
-      "en": "",
-      "hi": ""
+      "en": "Aviator sunglasses were originally created by Ray-Ban in 1936 for US military aviators to protect their eyes while flying at high altitudes, featuring distinctive teardrop lenses designed to block light from all angles.",
+      "hi": "एविएटर सनग्लासेस का निर्माण सबसे पहले 1936 में अमेरिकी सैन्य पायलटों की आँखों को अत्यधिक ऊंचाई पर तीव्र धूप से बचाने के लिए 'रे-बैन' द्वारा किया गया था; इसकी आंसू की बूंद (teardrop) जैसी डिज़ाइन चारों ओर से धूप रोकती है।"
     },
     "subSubject": "World"
   },
@@ -7504,20 +7504,20 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
     },
     "correct": 1,
     "whyCorrect": {
-      "en": "Japan lacks mineral resources, though it has high technology, skilled labor, and an efficient transport system that drove its industrial development.",
-      "hi": "जापान में उद्योगों का विकास कुशल श्रम और दक्ष परिवहन प्रणाली के कारण हुआ है, परंतु वहां खनिज संसाधनों की बहुलता का अभाव है।"
+      "en": "• <b>Concept:</b> Japan is a classic economic geography example of an industrial superpower built on human capital and technology despite a severe poverty of indigenous raw materials and minerals.<br>• <b>Mechanism / Key Facts:</b> Japan imports almost 100% of its iron ore, petroleum, bauxite, and coking coal. Its industrial dominance relies entirely on high-end technological innovation, a highly educated and skilled workforce, and deep-water coastal port infrastructure connected to an efficient domestic transport network.<br>• <b>Exam Application:</b> Hence, 'Abundance of mineral resources' is NOT a cause of Japan's industrialization; in fact, Japan's industrial growth occurred <i>in spite of</i> its extreme mineral deficiency.",
+      "hi": "• <b>अवधारणा:</b> जापान आर्थिक भूगोल का एक उत्कृष्ट उदाहरण है, जिसने प्राकृतिक खनिज संसाधनों की अत्यधिक कमी के बावजूद मानव संसाधन और प्रौद्योगिकी के दम पर औद्योगिक महाशक्ति का दर्जा हासिल किया।<br>• <b>प्रक्रिया / मुख्य तथ्य:</b> जापान अपने लौह अयस्क, पेट्रोलियम, बॉक्साइट और कोयले का लगभग 100% आयात करता है। इसका औद्योगिक ढांचा उच्च तकनीक, अत्यधिक कुशल श्रम, तटीय बंदरगाहों और उत्कृष्ट घरेलू परिवहन प्रणाली पर आधारित है।<br>• <b>परीक्षा अनुप्रयोग:</b> अतः 'खनिज संसाधनों की बहुलता' जापान के विकास के लिए उत्तरदायी कारक नहीं है, बल्कि यह एक भ्रामक तथ्य है क्योंकि जापान खनिज-विहीन देश है।"
     },
     "whyWrong": {
-      "en": "",
-      "hi": ""
+      "en": "• <b>Option A (High level of technology):</b> Primary driver of Japanese industrial success, enabling high-value manufacturing in robotics, automobiles, and electronics. <b>PYQ Fact:</b> Pacific Belt (Keihin, Hanshin, Chukyo) houses high-tech hubs.<br>• <b>Option C (Skilled labor):</b> Japan's highly disciplined, literate, and specialized workforce ensures exceptional productivity and quality control.<br>• <b>Option D (Efficient transport system):</b> World-class high-speed rail (Shinkansen), coastal shipping routes, and modern ports cut logistics costs and facilitate rapid raw material import and finished goods export.",
+      "hi": "• <b>विकल्प A (उच्च स्तर की प्रौद्योगिकी):</b> यह जापानी उद्योग की रीढ़ है, जिसने ऑटोमोबाइल, रोबोटिक्स और इलेक्ट्रॉनिक्स में वैश्विक बढ़त दिलाई। <b>PYQ तथ्य:</b> पैसिफिक बेल्ट क्षेत्र (केहिन, हानशिन, चुक्यो) इसके मुख्य औद्योगिक क्षेत्र हैं।<br>• <b>विकल्प C (कुशल श्रम):</b> जापान का अनुशासित और अत्यधिक प्रशिक्षित श्रम बल न्यूनतम लागत पर उच्च गुणवत्ता उत्पादन सुनिश्चित करता है।<br>• <b>विकल्प D (दक्ष परिवहन प्रणाली):</b> शिंकानसेन (बुलेट ट्रेन), आधुनिक बंदरगाह और तटीय नौवहन परिवहन लागत को कम करते हैं और आयात-निर्यात को गति देते हैं।"
     },
     "keyTakeaway": {
-      "en": "",
-      "hi": ""
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Major Industrial Regions of Japan:</b><br>1. <b>Keihin Region:</b> Tokyo-Yokohama (engineering, electronics).<br>2. <b>Hanshin Region:</b> Osaka-Kobe-Kyoto (textiles, steel, shipbuilding).<br>3. <b>Chukyo Region:</b> Nagoya (automobiles - Toyota).<br>4. <b>Kitakyushu Region:</b> Yawata steel plant location.<br>• <b>Resource Dependency:</b> Japan imports iron ore mainly from Australia and Brazil, and oil from the Middle East.<br><b>Confusion Killer:</b><br>• <b>Japan Model</b> (Resource-poor + imported raw material + coastal port manufacturing + high tech) vs <b>Ruhr Valley Model (Germany)</b> (Resource-rich + local coal/iron deposits + inland heavy industry).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Raw Material Reliance vs Resource Richness Trap</b> [BPSC / CDS / State PCS]<br><b>Myth:</b> Candidates assume heavy steel and car manufacturing powerhouses like Japan must possess vast coal and iron mines.<br><b>Reality:</b> Japan imports over 95-99% of its fossil fuels and metallic ores; its plants are situated at deep-water coastal locations to directly unload imported raw materials.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>जापान के प्रमुख औद्योगिक क्षेत्र:</b><br>1. <b>केहिन क्षेत्र:</b> टोक्यो-योकोहामा (इंजीनियरिंग, इलेक्ट्रॉनिक्स)।<br>2. <b>हानशिन क्षेत्र:</b> ओसाका-कोबे-क्योटो (वस्त्र, इस्पात, जहाज निर्माण — ओसाका को 'पूर्व का मैनचेस्टर' कहा जाता था)।<br>3. <b>सुक्यो (Chukyo) क्षेत्र:</b> नागोया (ऑटोमोबाइल - टोयोटा का मुख्यालय)।<br>4. <b>किताक्यूशू क्षेत्र:</b> यावाता इस्पात संयंत्र।<br>• <b>संसाधन निर्भरता:</b> जापान अपना 99% कच्चा माल (ऑस्ट्रेलिया/ब्राजील से लौह अयस्क और खाड़ी देशों से तेल) आयात करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>जापान मॉडल</b> (खनिज रहित + तटीय आयातित कच्चे माल पर आधारित भारी उद्योग + उच्च तकनीक) बनाम <b>रुहर घाटी मॉडल (जर्मनी)</b> (स्थानीय कोयला और लौह अयस्क संसाधनों पर आधारित उद्योग)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: कच्चे माल की उपलब्धता का भ्रम</b> [BPSC / CDS / State PCS]<br><b>भ्रम:</b> छात्र सोचते हैं कि यदि जापान दुनिया का बड़ा इस्पात और कार निर्माता है, तो उसके पास लोहे और कोयले की खदानें होंगी।<br><b>सत्य:</b> जापान के पास खनिज नगण्य हैं; उसके सारे भारी उद्योग समुद्र तटीय बंदरगाहों (Port-location industry) पर स्थित हैं ताकि आयातित माल सीधे कारखानों तक पहुंचे।"
     },
     "didYouKnow": {
-      "en": "",
-      "hi": ""
+      "en": "Because Japan imports virtually all its raw iron ore and coal, it pioneered the concept of 'tidewater industrial locations'—building giant integrated steel mills directly on reclaimed coastal land so bulk cargo ships can unload raw materials straight onto factory conveyor belts.",
+      "hi": "जापान अपना लगभग पूरा कच्चा माल आयात करता है, इसलिए उसने 'तटीय औद्योगिक स्थल' (tidewater locations) की अवधारणा विकसित की—जहाँ समुद्र तट पर ही विशाल कारखाने बनाए गए ताकि मालवाहक जहाजों से सीधे कन्वेयर बेल्ट पर कच्चा माल उताड़ा जा सके।"
     },
     "subSubject": "World"
   },
