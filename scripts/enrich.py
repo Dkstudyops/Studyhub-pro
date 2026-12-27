@@ -2,19 +2,20 @@ import json
 import os
 import queue
 import re
+import sys
 import threading
 import time
 from pathlib import Path
 from pydantic import BaseModel
 from google import genai
 from google.genai import types
-import sys
+
+# Ensure scripts/ is importable whether invoked from repo root or scripts/
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from data_store import load_all_questions, migrate_if_needed, save_all_questions
 
 # ================= CONFIGURATION =================
 ROOT = Path(__file__).resolve().parent.parent
-QUESTIONS_FILE = ROOT / "data" / "questions.js"
 PROGRESS_FILE = ROOT / "scripts" / "enrich_progress.json"
 
 SKIP_SUBJECTS = {"english language", "hindi language"}
@@ -22,22 +23,23 @@ SKIP_SUBJECTS = {"english language", "hindi language"}
 # Auto-detect & re-upgrade earlier enriched questions missing Examiner's Trap Zone
 UPGRADE_LEGACY_TRAP = os.environ.get("UPGRADE_LEGACY_TRAP", "true").strip().lower() != "false"
 
-ENRICH_MODE = os.environ.get("ENRICH_MODE", "auto_hybrid").strip().lower()
+ENRICH_MODE = os.environ.get("ENRICH_MODE", "smart_route").strip().lower()
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
+if ENRICH_MODE not in ("smart_route", "auto_hybrid", "full_power", "lite_micro"):
+    ENRICH_MODE = "smart_route"
 
-# Tier 1: Full-Power High Models (strictly from active free-tier buckets)
+# Tier 1: Full-Power High Models (only active buckets; dropped unavailable gemini-3-flash)
 HIGH_MODELS = [
     "gemini-4-hydrogen",
     "gemini-helium",
     "gemini-3.8-flash",
     "gemini-3.6-flash",
-    "gemini-3-flash",       # Auto-drops cleanly if API expects a different ID
 ]
-HIGH_BATCH_SIZE = 4         # Sweet spot: 4 Qs/call saves calls while keeping full 360° depth
-HIGH_SLEEP_SEC = 12.5       # Gentle spacing for 5 RPM free-tier limit (avoids wasted 429s)
-HIGH_TIMEOUT_SEC = 150      # Longer timeout for 4-Q bilingual JSON output
+HIGH_BATCH_SIZE = 4         # 4 Qs/call saves calls while keeping full 360° depth
+HIGH_SLEEP_SEC = 12.5       # Gentle spacing for 5 RPM free-tier limit
+HIGH_TIMEOUT_SEC = 150      # Timeout for 4-Q bilingual JSON output
 
-# Tier 2: High-Volume Lite Fallback (1 Q/call for max depth)
+# Tier 2: High-Volume Lite Models (1 Q/call for full 360° depth & zero fatigue)
 LITE_MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
@@ -45,9 +47,6 @@ LITE_MODELS = [
 LITE_BATCH_SIZE = 1
 LITE_SLEEP_SEC = 3.2
 LITE_TIMEOUT_SEC = 90
-
-if ENRICH_MODE not in ("auto_hybrid", "full_power", "lite_micro"):
-    ENRICH_MODE = "auto_hybrid"
 
 if os.environ.get("MAX_QUESTIONS"):
     MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_QUESTIONS"]))
@@ -83,7 +82,7 @@ class EnrichedItem(BaseModel):
     didYouKnow: BilingualText
 
 
-# ================= TIMEOUT WRAPPER (PREVENTS HANGING API CALLS) =================
+# ================= TIMEOUT WRAPPER =================
 def call_with_timeout(fn, timeout_sec: float):
     q = queue.Queue(maxsize=1)
 
@@ -104,7 +103,7 @@ def call_with_timeout(fn, timeout_sec: float):
     raise payload
 
 
-# ================= STRICT TIERED MODEL SWITCHER =================
+# ================= STICKY HEALTHY TIERED MODEL SWITCHER =================
 class CleanModelSwitcher:
     def __init__(self, api_key: str, models: list[str], tier_label: str, batch_size: int, call_timeout_sec: int):
         key = api_key.strip()
@@ -139,7 +138,10 @@ class CleanModelSwitcher:
         if not candidates:
             return None, 0
 
-        # Always prefer highest-priority model in THIS tier whose cooldown has ended
+        # STICKY HEALTHY FIX: stay on currently working active_model instead of bouncing back to slow/busy models!
+        if self.active_model in candidates and self.cooldown_until.get(self.active_model, 0) <= now:
+            return self.active_model, 0
+
         for m in candidates:
             if self.cooldown_until.get(m, 0) <= now:
                 return m, 0
@@ -151,7 +153,7 @@ class CleanModelSwitcher:
     def generate_enriched(self, prompt: str, deadline_ts: float, single_item: bool) -> tuple[list, str]:
         attempts = 0
         busy_streak = 0
-        max_attempts = max(20, len(self.models) * 6)
+        max_attempts = max(18, len(self.models) * 5)
         schema = EnrichedItem if single_item else list[EnrichedItem]
 
         while attempts < max_attempts:
@@ -166,8 +168,10 @@ class CleanModelSwitcher:
             if wait_sec > 0:
                 if wait_sec + 15 >= remaining:
                     raise TimeoutError("TIME_GUARD_REACHED")
-                if wait_sec > 90:
-                    wait_sec = min(wait_sec, 65)
+                if wait_sec > 75 and self.tier_label == "HIGH-TIER":
+                    # All High models are simultaneously busy/cooling -> stop waiting instead of wasting time
+                    raise TimeoutError("SERVER_OVERLOADED_503")
+                wait_sec = min(wait_sec, 65)
                 print(f"⏳ [{self.tier_label}] Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
                 time.sleep(wait_sec)
 
@@ -218,14 +222,15 @@ class CleanModelSwitcher:
                         self.cooldown_until[model_name] = time.time() + 65
                 elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline", "timed out")):
                     busy_streak += 1
-                    cool = 25 if busy_streak < 8 else 45
+                    # 3-minute cooldown on slow/busy High model prevents wasting time bouncing back to it!
+                    cool = 180 if self.tier_label == "HIGH-TIER" else 40
                     print(f"⚠️ [{self.tier_label}] Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching within {self.tier_label}...", flush=True)
                     self.cooldown_until[model_name] = time.time() + cool
-                    if busy_streak >= 14:
+                    if busy_streak >= 10:
                         raise TimeoutError("SERVER_OVERLOADED_503")
                 else:
                     print(f"⚠️ [{self.tier_label}] Unexpected error on {model_name}: {short_err}", flush=True)
-                    self.cooldown_until[model_name] = time.time() + 25
+                    self.cooldown_until[model_name] = time.time() + 45
                     if attempts >= 6:
                         raise
 
@@ -257,6 +262,7 @@ def parse_json_items(raw_text: str, single_item: bool) -> list:
             pass
     return []
 
+
 def load_master_questions() -> list:
     migrate_if_needed()
     return load_all_questions()
@@ -264,9 +270,6 @@ def load_master_questions() -> list:
 
 def save_master_questions(questions: list):
     save_all_questions(questions)
-
-    output = f"window.MASTER_QUESTIONS = {json.dumps(questions, ensure_ascii=False, indent=2)};\n"
-    QUESTIONS_FILE.write_text(output, encoding="utf-8")
 
 
 def load_enrich_progress() -> set:
@@ -282,7 +285,7 @@ def load_enrich_progress() -> set:
 def save_enrich_progress(done_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v4.1_auto_legacy_trapzone",
+        "schema_version": "360_deep_mentor_v5_smart_route",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
     }
@@ -348,14 +351,95 @@ def _find_first(low: str, keys: tuple[str, ...]) -> int:
     return min(hits) if hits else -1
 
 
+# ================= LOCAL ZERO-CALL SMART ROUTING CLASSIFIER =================
+def is_deep_analytical(q: dict) -> tuple[bool, str]:
+    """
+    Classifies a question locally (0 API calls) into:
+      - (True, reason)  -> Route ONLY to HIGH-TIER models (4 Qs/call, never downgraded to Lite)
+      - (False, reason) -> Route to LITE-TIER models (1 Q/call, full 360° prompt & quality gate)
+    """
+    q_pair = extract_text_pair(q.get("q"))
+    q_en = _plain_text(q_pair["en"])
+    q_hi = _plain_text(q_pair["hi"])
+    q_comb = f"{q_en} {q_hi}".lower()
+
+    opts = q.get("options", {})
+    if isinstance(opts, list):
+        opt_list = opts
+    else:
+        opt_list = (opts.get("en") or []) + (opts.get("hi") or [])
+    opts_comb = " ".join(str(x or "") for x in opt_list).lower()
+    full_comb = f"{q_comb} {opts_comb}"
+
+    # 1. Statement-based / Multi-statement questions
+    stmt_phrases = (
+        "consider the following",
+        "which of the following statements",
+        "which of the above statements",
+        "which of the above is/are",
+        "statements given above",
+        "कथनों पर विचार",
+        "निम्नलिखित कथनों",
+        "उपर्युक्त कथनों",
+        "उपरोक्त कथनों",
+    )
+    if any(p in q_comb for p in stmt_phrases):
+        return True, "Statement-Based"
+    if (re.search(r"(?:^|[\s:।.;])1\.\s+", q_en) and re.search(r"[\s:।.;]2\.\s+", q_en)) or (
+        re.search(r"(?:^|[\s:।.;])1\.\s+", q_hi) and re.search(r"[\s:।.;]2\.\s+", q_hi)
+    ):
+        return True, "Numbered-Statements"
+    if any(p in opts_comb for p in ("1 only", "2 only", "both 1 and 2", "1 and 2 only", "केवल 1", "केवल 2", "1 और 2")):
+        return True, "Statement-Options"
+
+    # 2. Assertion-Reason questions
+    if any(p in full_comb for p in ("assertion (a)", "reason (r)", "कथन (a)", "अभिकथन", "कारण (r)", "सही व्याख्या")):
+        return True, "Assertion-Reason"
+
+    # 3. Match-the-Following & Chronological ordering
+    if any(p in full_comb for p in (
+        "list-i", "list-ii", "list i", "list ii", "match list", "correctly matched",
+        "सूची-i", "सूची-ii", "सूची-1", "सूची-2", "सुमेलित",
+        "chronological", "arrange the following", "कालानुक्रम", "कालक्रम", "व्यवस्थित कीजिए",
+    )):
+        return True, "Match/Chronology"
+
+    # 4. Negative / Exception trap questions
+    if any(p in q_comb for p in (
+        "not correct", "incorrect", "not true", "not matched", "not associated",
+        "except", "सही नहीं", "असत्य", "सुमेलित नहीं", "गलत है", "नहीं है",
+    )):
+        return True, "Negative-Trap"
+
+    # 5. Disputed / Starred (*) commission questions
+    if any(p in full_comb for p in ("starred (*)", "स्टार-चिह्नित", "flawed options", "त्रुटिपूर्ण विकल्प")):
+        return True, "Starred-Dispute"
+
+    # 6. Marked Hard difficulty or long analytical question stem
+    if str(q.get("difficulty") or "").strip().lower() == "hard":
+        return True, "Hard-Difficulty"
+    if len(q_en) >= 165 or len(q_hi) >= 165:
+        return True, "Long-Analytical"
+
+    # 7. Deep conceptual / policy / constitutional nuance keywords
+    deep_concepts = (
+        "fiscal deficit", "monetary policy", "repo rate", "reverse repo", "stagflation",
+        "inflation", "money supply", "balance of payment", "gdp", "gnp",
+        "judicial review", "basic structure", "constitutional amendment", "money bill",
+        "ordinance", "fundamental right", "directive principle", "federal", "parliamentary",
+        "writ", "impeachment", "no-confidence", "collegium", "anti-defection",
+        "राजकोषीय", "मौद्रिक नीति", "रेपो", "मुद्रास्फीति", "न्यायिक पुनरावलोकन",
+        "मूल संरचना", "संविधान संशोधन", "धन विधेयक", "अध्यादेश", "मौलिक अधिकार",
+        "नीति निदेशक", "महाभियोग", "अविश्वास प्रस्ताव", "दल-बदल",
+    )
+    if any(k in q_comb for k in deep_concepts):
+        return True, "Conceptual-Nuance"
+
+    return False, "Standard-Factual"
+
+
 # ================= AUTO-DETECT OLD FORMAT MISSING EXAMINER'S TRAP ZONE =================
 def needs_trap_zone_upgrade(q: dict) -> bool:
-    """
-    Returns True if a question in data/questions.js is still on the older solution format
-    (e.g., contains deprecated 'Next Exam Twist' or is missing 'Examiner's Trap Zone' /
-    'Confusion Killer' / '360° Revision Capsule' in EN or HI).
-    Already-upgraded Trap Zone questions return False so API calls are not wasted.
-    """
     kt = q.get("keyTakeaway")
     if not kt:
         return True
@@ -367,7 +451,6 @@ def needs_trap_zone_upgrade(q: dict) -> bool:
     if not en_low or not hi_low:
         return True
 
-    # Old v1 questions contain deprecated Next Exam Twist
     if "next exam twist" in en_low or "अगला संभावित सवाल" in hi_low:
         return True
 
@@ -532,7 +615,6 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if len(_plain_text(dyk_en)) < 90 or len(_plain_text(dyk_hi)) < 75:
         return False, "didYouKnow is too short (include an authentic anecdote/mechanism + bonus PYQ fact)"
 
-    # Slice strictly on plain text so HTML tags never shift section offsets
     kt_en_plain = _plain_text(kt_en)
     kt_en_low = kt_en_plain.lower()
     kt_hi_plain = _plain_text(kt_hi)
@@ -541,7 +623,7 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if "next exam twist" in kt_en_low or "अगला संभावित सवाल" in kt_hi_low:
         return False, "Do NOT include 'Next Exam Twist' — replace it with 'Examiner's Trap Zone'"
 
-    # 4. Check EN 3-part keyTakeaway structure & real depth per subsection
+    # 4. Check EN 3-part keyTakeaway structure & depth
     idx_ck_en = _find_first(kt_en_low, EN_CONF_KEYS)
     idx_tz_en = _find_first(kt_en_low, EN_TRAP_KEYS)
     if ("360" not in kt_en_low) or idx_ck_en == -1 or idx_tz_en == -1 or not (idx_ck_en < idx_tz_en):
@@ -563,7 +645,7 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if not (("myth" in tz_en_low or "common mistake" in tz_en_low) and ("reality" in tz_en_low or "truth" in tz_en_low)):
         return False, "Examiner's Trap Zone (EN) must clearly format each trap with 'Myth:' and 'Reality:'"
 
-    # 5. Check HI 3-part keyTakeaway structure & real depth per subsection
+    # 5. Check HI 3-part keyTakeaway structure & depth
     idx_ck_hi = _find_first(kt_hi_low, HI_CONF_KEYS)
     idx_tz_hi = _find_first(kt_hi_low, HI_TRAP_KEYS)
     if idx_ck_hi == -1 or idx_tz_hi == -1 or not (idx_ck_hi < idx_tz_hi):
@@ -687,9 +769,184 @@ def build_pending_queue(master: list, done_ids: set, order: str, include_legacy:
         pending_new.reverse()
         pending_legacy.reverse()
 
-    # Always finish remaining NEW questions first, then auto-upgrade LEGACY questions missing Trap Zone
     combined = pending_new + pending_legacy
     return combined, pending_new, pending_legacy, kind_by_id, skipped_lang, latest_ready
+
+
+# ================= SHARED QUEUE RUNNER =================
+def run_queue_phase(
+    queue_indices: list[int],
+    phase_label: str,
+    switcher: CleanModelSwitcher,
+    cur_sleep: float,
+    allow_lite_fallback: bool,
+    api_key: str,
+    master: list,
+    done_ids: set,
+    id_to_idx: dict,
+    kind_by_id: dict,
+    route_reason_by_id: dict,
+    run_state: dict,
+    run_start: float,
+    deadline_ts: float,
+    target_this_run: int,
+    total_eligible: int,
+    latest_ready_start: int,
+):
+    current_tier = "lite" if switcher.tier_label == "LITE-TIER" else "high"
+    cursor = 0
+
+    while cursor < len(queue_indices) and run_state["processed_attempts"] < target_this_run:
+        elapsed = time.time() - run_start
+        if elapsed >= MAX_RUN_SECONDS - 15:
+            print(f"⏸️ Reached time guard ({int(elapsed)}s). Safely saved — run workflow again to auto-resume!", flush=True)
+            run_state["time_guard_hit"] = True
+            return
+
+        left_target = target_this_run - run_state["processed_attempts"]
+        cur_bs = min(switcher.batch_size, left_target, len(queue_indices) - cursor)
+        idx_slice = queue_indices[cursor : cursor + cur_bs]
+        batch_qs = [master[i] for i in idx_slice]
+        batch_ids = [str(q.get("id")) for q in batch_qs]
+        single_item = len(batch_qs) == 1
+        batch_tags = "+".join(sorted({kind_by_id.get(qid, "NEW") for qid in batch_ids}))
+        reason_hint = route_reason_by_id.get(batch_ids[0], "")
+
+        print(
+            f"\n✨ [{phase_label} | {switcher.tier_label} | {batch_tags}] "
+            f"Progress {run_state['processed_attempts'] + 1}..{run_state['processed_attempts'] + len(batch_qs)}/{target_this_run} "
+            f"| {len(batch_qs)} Q(s) [{switcher.active_model}] | {batch_ids[0]}"
+            + (f" ({reason_hint})" if reason_hint else "")
+            + (f" (+{len(batch_qs) - 1} more)" if len(batch_qs) > 1 else ""),
+            flush=True,
+        )
+
+        try:
+            payload = build_batch_payload(batch_qs)
+            prompt = build_enrich_prompt(payload, single_item)
+            results, used_model = switcher.generate_enriched(prompt, deadline_ts, single_item)
+            res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
+
+            # Single-item retry ONLY on Lite tier (saves High-tier calls)
+            if single_item and current_tier == "lite":
+                qid = batch_ids[0]
+                item = res_map.get(qid)
+                if item:
+                    ok, reason = validate_360_quality(item, batch_qs[0])
+                    if not ok:
+                        print(f"   🔁 [LITE] Quality gate rejected ({reason}) — retrying once...", flush=True)
+                        time.sleep(cur_sleep)
+                        retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason)
+                        results, used_model = switcher.generate_enriched(retry_prompt, deadline_ts, True)
+                        res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
+
+            batch_updated = 0
+            for qid in batch_ids:
+                item = res_map.get(qid)
+                if not item or qid not in id_to_idx:
+                    print(f"   ⚠️ Missing response for {qid}; skipped (will retry next run).", flush=True)
+                    run_state["skipped"] += 1
+                    continue
+                target = master[id_to_idx[qid]]
+                ok, reason = validate_360_quality(item, target)
+                if not ok:
+                    print(f"   ⚠️ Quality gate skipped {qid} ({reason}); skipped (will retry next run).", flush=True)
+                    run_state["skipped"] += 1
+                    continue
+
+                target["whyCorrect"] = format_bilingual_rich(item["whyCorrect"])
+                target["whyWrong"] = format_bilingual_rich(item["whyWrong"])
+                target["keyTakeaway"] = format_bilingual_rich(item["keyTakeaway"])
+                target["didYouKnow"] = format_bilingual_rich(item["didYouKnow"])
+                done_ids.add(qid)
+                batch_updated += 1
+
+                kind = kind_by_id.get(qid, "NEW")
+                if kind == "LEGACY-TRAP":
+                    run_state["upgraded_legacy"] += 1
+                else:
+                    run_state["upgraded_new"] += 1
+
+                if route_reason_by_id.get(qid) != "Standard-Factual":
+                    run_state["upgraded_deep"] += 1
+                else:
+                    run_state["upgraded_std"] += 1
+
+                src = target.get("source") if isinstance(target.get("source"), dict) else {}
+                q_pair = extract_text_pair(target.get("q"))
+                run_state["upgraded_log"].append({
+                    "kind": f"{phase_label}/{kind}",
+                    "model": used_model,
+                    "id": qid,
+                    "exam": f"{src.get('exam', '')} {target.get('year', '')}".strip(),
+                    "subject": target.get("subject", ""),
+                    "subSubject": target.get("subSubject", ""),
+                    "topic": target.get("topic", "General"),
+                    "q_hi": _plain_text(q_pair["hi"])[:90],
+                    "q_en": _plain_text(q_pair["en"])[:90],
+                })
+
+            if batch_updated > 0:
+                save_master_questions(master)
+                save_enrich_progress(done_ids)
+                ready_now = latest_ready_start + run_state["upgraded_new"] + run_state["upgraded_legacy"]
+                print(
+                    f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] "
+                    f"| Latest Trap-Zone Ready: {ready_now}/{total_eligible}",
+                    flush=True,
+                )
+
+            cursor += len(batch_qs)
+            run_state["processed_attempts"] += len(batch_qs)
+            time.sleep(cur_sleep)
+
+        except TimeoutError as te:
+            code = str(te)
+            if code == "TIME_GUARD_REACHED":
+                print("⏸️ Reached 20-minute safety guard. Completed questions safely saved for Auto-Resume!", flush=True)
+                run_state["time_guard_hit"] = True
+                return
+
+            if code == "SERVER_OVERLOADED_503":
+                if phase_label == "DEEP":
+                    print(
+                        "⚠️ [DEEP / HIGH-TIER] High models busy (503). Remaining Deep Qs stay LOCKED for High-Tier "
+                        "(never downgraded to Lite) — moving directly to Standard Lite Queue!",
+                        flush=True,
+                    )
+                else:
+                    print(
+                        f"⚠️ [{switcher.tier_label}] Servers temporarily busy (503). "
+                        f"Progress saved safely — retry in 15 mins.",
+                        flush=True,
+                    )
+                return
+
+            # code == "ALL_MODELS_QUOTA_REACHED"
+            if current_tier == "high" and allow_lite_fallback:
+                print("\n" + "!" * 68, flush=True)
+                print("🔓 ALL HIGH MODELS HIT DAILY QUOTA! Now unlocking Tier 2: Lite-Micro (1 Q/call).", flush=True)
+                print("!" * 68 + "\n", flush=True)
+                current_tier = "lite"
+                switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
+                cur_sleep = LITE_SLEEP_SEC
+                continue
+
+            if phase_label == "DEEP":
+                print(
+                    "🔒 [DEEP / HIGH-TIER] All High models hit daily quota! Remaining Deep Qs stay safely LOCKED "
+                    "for tomorrow's High quota (NOT downgraded to Lite) — continuing with Standard Lite Queue!",
+                    flush=True,
+                )
+            else:
+                print(f"🛑 All [{switcher.tier_label}] model buckets hit daily quota. Progress safely saved!", flush=True)
+            return
+
+        except Exception as e:
+            print(f"❌ Error on {batch_ids}: {e}", flush=True)
+            cursor += len(batch_qs)
+            run_state["processed_attempts"] += len(batch_qs)
+            time.sleep(cur_sleep)
 
 
 # ================= MAIN PIPELINE =================
@@ -707,11 +964,27 @@ def main():
 
     total_eligible = len(pending_indices) + latest_ready
     target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
+
+    # Pre-classify pending questions locally (0 API calls)
+    deep_indices = []
+    std_indices = []
+    route_reason_by_id = {}
+    for idx in pending_indices:
+        q = master[idx]
+        qid = str(q.get("id"))
+        is_deep, reason = is_deep_analytical(q)
+        route_reason_by_id[qid] = reason
+        if is_deep:
+            deep_indices.append(idx)
+        else:
+            std_indices.append(idx)
+
     print(
         f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | "
         f"Latest Trap-Zone Ready: {latest_ready} | Pending New: {len(pending_new)} | "
-        f"Legacy Missing Trap Zone: {len(pending_legacy)} | Mode: [{ENRICH_MODE}] | "
-        f"Target This Run: {target_this_run}",
+        f"Legacy Missing Trap Zone: {len(pending_legacy)} | "
+        f"Smart Split -> Deep(High): {len(deep_indices)}, Standard(Lite): {len(std_indices)} | "
+        f"Mode: [{ENRICH_MODE}] | Target This Run: {target_this_run}",
         flush=True,
     )
 
@@ -720,151 +993,113 @@ def main():
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
-
-    if ENRICH_MODE == "lite_micro":
-        current_tier = "lite"
-        switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
-        cur_sleep = LITE_SLEEP_SEC
-    else:
-        current_tier = "high"
-        switcher = CleanModelSwitcher(api_key, HIGH_MODELS, "HIGH-TIER", HIGH_BATCH_SIZE, HIGH_TIMEOUT_SEC)
-        cur_sleep = HIGH_SLEEP_SEC
-
-    cursor = 0
-    processed_attempts = 0
-    upgraded_new = 0
-    upgraded_legacy = 0
-    skipped_this_run = 0
-    upgraded_log = []
+    run_state = {
+        "processed_attempts": 0,
+        "upgraded_new": 0,
+        "upgraded_legacy": 0,
+        "upgraded_deep": 0,
+        "upgraded_std": 0,
+        "skipped": 0,
+        "time_guard_hit": False,
+        "upgraded_log": [],
+    }
 
     try:
-        while cursor < len(pending_indices) and processed_attempts < target_this_run:
-            elapsed = time.time() - run_start
-            if elapsed >= MAX_RUN_SECONDS - 15:
-                print(f"⏸️ Reached time guard ({int(elapsed)}s). Safely saved — run workflow again to auto-resume!", flush=True)
-                break
+        if ENRICH_MODE == "smart_route":
+            # PHASE 1: Deep / Analytical / Statement / Conceptual Qs -> HIGH-TIER ONLY (NO Lite downgrade!)
+            if deep_indices and run_state["processed_attempts"] < target_this_run and not run_state["time_guard_hit"]:
+                print(f"\n🧠 PHASE 1 (SMART ROUTE): Enriching {len(deep_indices)} Deep/Analytical Qs on HIGH-TIER ONLY (4 Qs/call)...", flush=True)
+                high_sw = CleanModelSwitcher(api_key, HIGH_MODELS, "HIGH-TIER", HIGH_BATCH_SIZE, HIGH_TIMEOUT_SEC)
+                run_queue_phase(
+                    queue_indices=deep_indices,
+                    phase_label="DEEP",
+                    switcher=high_sw,
+                    cur_sleep=HIGH_SLEEP_SEC,
+                    allow_lite_fallback=False,
+                    api_key=api_key,
+                    master=master,
+                    done_ids=done_ids,
+                    id_to_idx=id_to_idx,
+                    kind_by_id=kind_by_id,
+                    route_reason_by_id=route_reason_by_id,
+                    run_state=run_state,
+                    run_start=run_start,
+                    deadline_ts=deadline_ts,
+                    target_this_run=target_this_run,
+                    total_eligible=total_eligible,
+                    latest_ready_start=latest_ready,
+                )
 
-            left_target = target_this_run - processed_attempts
-            cur_bs = min(switcher.batch_size, left_target, len(pending_indices) - cursor)
-            idx_slice = pending_indices[cursor : cursor + cur_bs]
-            batch_qs = [master[i] for i in idx_slice]
-            batch_ids = [str(q.get("id")) for q in batch_qs]
-            single_item = len(batch_qs) == 1
-            batch_tags = "+".join(sorted({kind_by_id.get(qid, "NEW") for qid in batch_ids}))
+            # PHASE 2: Standard Factual Qs -> LITE-TIER (1 Q/call, full 360° depth + Quality Gate!)
+            if std_indices and run_state["processed_attempts"] < target_this_run and not run_state["time_guard_hit"]:
+                print(f"\n⚡ PHASE 2 (SMART ROUTE): Enriching {len(std_indices)} Standard Factual Qs on LITE-TIER (1 Q/call, full 360° Gate)...", flush=True)
+                lite_sw = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
+                run_queue_phase(
+                    queue_indices=std_indices,
+                    phase_label="STD",
+                    switcher=lite_sw,
+                    cur_sleep=LITE_SLEEP_SEC,
+                    allow_lite_fallback=False,
+                    api_key=api_key,
+                    master=master,
+                    done_ids=done_ids,
+                    id_to_idx=id_to_idx,
+                    kind_by_id=kind_by_id,
+                    route_reason_by_id=route_reason_by_id,
+                    run_state=run_state,
+                    run_start=run_start,
+                    deadline_ts=deadline_ts,
+                    target_this_run=target_this_run,
+                    total_eligible=total_eligible,
+                    latest_ready_start=latest_ready,
+                )
 
-            print(
-                f"\n✨ [{switcher.tier_label} | {batch_tags}] Progress {processed_attempts + 1}..{processed_attempts + len(batch_qs)}/{target_this_run} "
-                f"| {len(batch_qs)} Q(s) [{switcher.active_model}] | {batch_ids[0]}"
-                + (f" (+{len(batch_qs) - 1} more)" if len(batch_qs) > 1 else ""),
-                flush=True,
+        elif ENRICH_MODE == "lite_micro":
+            lite_sw = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
+            run_queue_phase(
+                queue_indices=pending_indices,
+                phase_label="ALL",
+                switcher=lite_sw,
+                cur_sleep=LITE_SLEEP_SEC,
+                allow_lite_fallback=False,
+                api_key=api_key,
+                master=master,
+                done_ids=done_ids,
+                id_to_idx=id_to_idx,
+                kind_by_id=kind_by_id,
+                route_reason_by_id=route_reason_by_id,
+                run_state=run_state,
+                run_start=run_start,
+                deadline_ts=deadline_ts,
+                target_this_run=target_this_run,
+                total_eligible=total_eligible,
+                latest_ready_start=latest_ready,
             )
 
-            try:
-                payload = build_batch_payload(batch_qs)
-                prompt = build_enrich_prompt(payload, single_item)
-                results, used_model = switcher.generate_enriched(prompt, deadline_ts, single_item)
-                res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
-
-                # Single-item retry ONLY on Lite tier (saves precious High-tier calls!)
-                if single_item and current_tier == "lite":
-                    qid = batch_ids[0]
-                    item = res_map.get(qid)
-                    if item:
-                        ok, reason = validate_360_quality(item, batch_qs[0])
-                        if not ok:
-                            print(f"   🔁 [LITE] Quality gate rejected ({reason}) — retrying once...", flush=True)
-                            time.sleep(cur_sleep)
-                            retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason)
-                            results, used_model = switcher.generate_enriched(retry_prompt, deadline_ts, True)
-                            res_map = {str(r.get("id")): r for r in results if isinstance(r, dict) and r.get("id")}
-
-                batch_updated = 0
-                for qid in batch_ids:
-                    item = res_map.get(qid)
-                    if not item or qid not in id_to_idx:
-                        print(f"   ⚠️ Missing response for {qid}; skipped (will retry next run).", flush=True)
-                        skipped_this_run += 1
-                        continue
-                    target = master[id_to_idx[qid]]
-                    ok, reason = validate_360_quality(item, target)
-                    if not ok:
-                        print(f"   ⚠️ Quality gate skipped {qid} ({reason}); skipped (will retry next run).", flush=True)
-                        skipped_this_run += 1
-                        continue
-
-                    target["whyCorrect"] = format_bilingual_rich(item["whyCorrect"])
-                    target["whyWrong"] = format_bilingual_rich(item["whyWrong"])
-                    target["keyTakeaway"] = format_bilingual_rich(item["keyTakeaway"])
-                    target["didYouKnow"] = format_bilingual_rich(item["didYouKnow"])
-                    done_ids.add(qid)
-                    batch_updated += 1
-
-                    kind = kind_by_id.get(qid, "NEW")
-                    if kind == "LEGACY-TRAP":
-                        upgraded_legacy += 1
-                    else:
-                        upgraded_new += 1
-
-                    src = target.get("source") if isinstance(target.get("source"), dict) else {}
-                    q_pair = extract_text_pair(target.get("q"))
-                    upgraded_log.append({
-                        "kind": kind,
-                        "model": used_model,
-                        "id": qid,
-                        "exam": f"{src.get('exam', '')} {target.get('year', '')}".strip(),
-                        "subject": target.get("subject", ""),
-                        "subSubject": target.get("subSubject", ""),
-                        "topic": target.get("topic", "General"),
-                        "q_hi": q_pair["hi"][:90],
-                        "q_en": q_pair["en"][:90],
-                    })
-
-                if batch_updated > 0:
-                    save_master_questions(master)
-                    save_enrich_progress(done_ids)
-                    ready_now = latest_ready + upgraded_new + upgraded_legacy
-                    print(
-                        f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] "
-                        f"| Latest Trap-Zone Ready: {ready_now}/{total_eligible}",
-                        flush=True,
-                    )
-
-                cursor += len(batch_qs)
-                processed_attempts += len(batch_qs)
-                time.sleep(cur_sleep)
-
-            except TimeoutError as te:
-                code = str(te)
-                if code == "TIME_GUARD_REACHED":
-                    print("⏸️ Reached 20-minute safety guard. Completed questions safely saved for Auto-Resume!", flush=True)
-                    break
-
-                if code == "SERVER_OVERLOADED_503":
-                    print(
-                        f"⚠️ [{switcher.tier_label}] Servers temporarily busy (503). "
-                        f"Progress saved safely — NOT dropping to Lite on a temporary spike! Retry in 15 mins.",
-                        flush=True,
-                    )
-                    break
-
-                if current_tier == "high" and ENRICH_MODE == "auto_hybrid":
-                    print("\n" + "!" * 68, flush=True)
-                    print("🔓 ALL HIGH MODELS HIT DAILY QUOTA! Now unlocking Tier 2: Lite-Micro (1 Q/call).", flush=True)
-                    print("!" * 68 + "\n", flush=True)
-                    current_tier = "lite"
-                    switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
-                    cur_sleep = LITE_SLEEP_SEC
-                    continue
-
-                print(f"🛑 All [{switcher.tier_label}] model buckets hit daily quota. Progress safely saved!", flush=True)
-                break
-
-            except Exception as e:
-                print(f"❌ Error on {batch_ids}: {e}", flush=True)
-                cursor += len(batch_qs)
-                processed_attempts += len(batch_qs)
-                time.sleep(cur_sleep)
+        else:
+            # auto_hybrid or full_power
+            high_sw = CleanModelSwitcher(api_key, HIGH_MODELS, "HIGH-TIER", HIGH_BATCH_SIZE, HIGH_TIMEOUT_SEC)
+            run_queue_phase(
+                queue_indices=pending_indices,
+                phase_label="ALL",
+                switcher=high_sw,
+                cur_sleep=HIGH_SLEEP_SEC,
+                allow_lite_fallback=(ENRICH_MODE == "auto_hybrid"),
+                api_key=api_key,
+                master=master,
+                done_ids=done_ids,
+                id_to_idx=id_to_idx,
+                kind_by_id=kind_by_id,
+                route_reason_by_id=route_reason_by_id,
+                run_state=run_state,
+                run_start=run_start,
+                deadline_ts=deadline_ts,
+                target_this_run=target_this_run,
+                total_eligible=total_eligible,
+                latest_ready_start=latest_ready,
+            )
     finally:
+        upgraded_log = run_state["upgraded_log"]
         if upgraded_log:
             print("\n" + "=" * 68, flush=True)
             print(f"📋 UPGRADED QUESTIONS LIST ({len(upgraded_log)} Qs) — Open in App → Topics:", flush=True)
@@ -876,16 +1111,19 @@ def main():
                 print(f"   EN: {row['q_en']}", flush=True)
             print("=" * 68, flush=True)
 
-        total_upgraded = upgraded_new + upgraded_legacy
-        rem_new = max(0, len(pending_new) - upgraded_new)
-        rem_legacy = max(0, len(pending_legacy) - upgraded_legacy)
+        total_upgraded = run_state["upgraded_new"] + run_state["upgraded_legacy"]
+        rem_new = max(0, len(pending_new) - run_state["upgraded_new"])
+        rem_legacy = max(0, len(pending_legacy) - run_state["upgraded_legacy"])
+        rem_deep = max(0, len(deep_indices) - run_state["upgraded_deep"])
+        rem_std = max(0, len(std_indices) - run_state["upgraded_std"])
         ready_now = latest_ready + total_upgraded
         print(
             f"\n✅ Enricher Run Summary: +{total_upgraded} Upgraded "
-            f"(New: {upgraded_new}, Legacy Trap-Zone: {upgraded_legacy}) | {skipped_this_run} Skipped | "
-            f"Latest Ready: {ready_now}/{total_eligible} | "
-            f"Remaining New: {rem_new} | Remaining Legacy: {rem_legacy} | "
-            f"Elapsed: {int(time.time() - run_start)}s",
+            f"(New: {run_state['upgraded_new']}, Legacy: {run_state['upgraded_legacy']} | "
+            f"Deep-High: {run_state['upgraded_deep']}, Std-Lite: {run_state['upgraded_std']}) | "
+            f"{run_state['skipped']} Skipped | Latest Ready: {ready_now}/{total_eligible} | "
+            f"Remaining New: {rem_new} (Deep: {rem_deep}, Std: {rem_std}) | "
+            f"Remaining Legacy: {rem_legacy} | Elapsed: {int(time.time() - run_start)}s",
             flush=True,
         )
 
