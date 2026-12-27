@@ -24,25 +24,24 @@ DONE_DIR = ROOT / "done_pdfs"
 PROGRESS_FILE = ROOT / "scripts" / "progress.json"
 
 PAGES_PER_CHUNK = 1       # 1 page per call = highest OCR accuracy on 2-column Question Banks
-AGENT_MODE = os.environ.get("AGENT_MODE", "auto_hybrid").strip().lower()
-if AGENT_MODE not in ("auto_hybrid", "full_power", "lite_micro"):
-    AGENT_MODE = "auto_hybrid"
+AGENT_MODE = os.environ.get("AGENT_MODE", "smart_route").strip().lower()
+if AGENT_MODE not in ("smart_route", "auto_hybrid", "full_power", "lite_micro"):
+    AGENT_MODE = "smart_route"
 
-MAX_PAGES_PER_RUN = max(1, int(os.environ.get("MAX_PAGES", "30")))
+MAX_PAGES_PER_RUN = max(1, int(os.environ.get("MAX_PAGES", "15")))
 MAX_RUN_SECONDS = 1200    # 20-min safety guard (plenty of buffer before 35-min GitHub limit)
 
-# Tier 1: Full-Power High Models (strictly from active free-tier buckets)
+# Tier 1: Full-Power High Models (only active buckets; dropped unavailable gemini-3-flash)
 HIGH_MODELS = [
     "gemini-4-hydrogen",
     "gemini-helium",
     "gemini-3.8-flash",
     "gemini-3.6-flash",
-    "gemini-3-flash",       # Auto-drops cleanly if API expects a different ID
 ]
-HIGH_SLEEP_SEC = 12.5       # Gentle spacing for 5 RPM free-tier limit
+HIGH_SLEEP_SEC = 12.5
 HIGH_TIMEOUT_SEC = 150
 
-# Tier 2: High-Volume Lite Fallback (1 page/call, fast extraction)
+# Tier 2: High-Volume Lite Models (default extractor in smart_route -> saves 100% High calls for Agent 2!)
 LITE_MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
@@ -113,7 +112,7 @@ def call_with_timeout(fn, timeout_sec: float):
     raise payload
 
 
-# ================= STRICT TIERED MODEL SWITCHER =================
+# ================= STICKY HEALTHY TIERED MODEL SWITCHER =================
 class CleanModelSwitcher:
     def __init__(self, api_key: str, models: list[str], tier_label: str, call_timeout_sec: int):
         key = api_key.strip()
@@ -137,7 +136,7 @@ class CleanModelSwitcher:
     def has_remaining_models(self) -> bool:
         return any(m not in self.dead_models and m not in self.exhausted_models for m in self.models)
 
-    def _pick_next_model(self):
+    def _pick_next_model(self, prefer_alternate: bool = False):
         now = time.time()
         candidates = [
             m for m in self.models
@@ -145,6 +144,19 @@ class CleanModelSwitcher:
         ]
         if not candidates:
             return None, 0
+
+        # Stay on currently working active_model unless alternate explicitly requested or cooling down
+        if (
+            not prefer_alternate
+            and self.active_model in candidates
+            and self.cooldown_until.get(self.active_model, 0) <= now
+        ):
+            return self.active_model, 0
+
+        if prefer_alternate:
+            for m in candidates:
+                if m != self.active_model and self.cooldown_until.get(m, 0) <= now:
+                    return m, 0
 
         for m in candidates:
             if self.cooldown_until.get(m, 0) <= now:
@@ -154,25 +166,30 @@ class CleanModelSwitcher:
         wait_sec = max(1, int(self.cooldown_until.get(soonest, now) - now) + 1)
         return soonest, wait_sec
 
-    def generate_extracted(self, contents, deadline_ts: float, temperature: float = 0.15) -> tuple[list, str]:
+    def generate_extracted(
+        self,
+        contents,
+        deadline_ts: float,
+        temperature: float = 0.15,
+        prefer_alternate: bool = False,
+    ) -> tuple[list, str]:
         attempts = 0
         busy_streak = 0
-        max_attempts = max(20, len(self.models) * 6)
+        max_attempts = max(16, len(self.models) * 5)
 
         while attempts < max_attempts:
             remaining = deadline_ts - time.time()
             if remaining <= 15:
                 raise TimeoutError("TIME_GUARD_REACHED")
 
-            model_name, wait_sec = self._pick_next_model()
+            model_name, wait_sec = self._pick_next_model(prefer_alternate=(prefer_alternate and attempts == 0))
             if not model_name:
                 raise TimeoutError("ALL_MODELS_QUOTA_REACHED")
 
             if wait_sec > 0:
                 if wait_sec + 15 >= remaining:
                     raise TimeoutError("TIME_GUARD_REACHED")
-                if wait_sec > 90:
-                    wait_sec = min(wait_sec, 65)
+                wait_sec = min(wait_sec, 65)
                 print(f"⏳ [{self.tier_label}] Models cooling down. Waiting {wait_sec}s for {model_name}...", flush=True)
                 time.sleep(wait_sec)
 
@@ -214,21 +231,21 @@ class CleanModelSwitcher:
                     hits = self.quota_hits.get(model_name, 0) + 1
                     self.quota_hits[model_name] = hits
                     if is_daily or hits >= 3:
-                        print(f"🛑 [{self.tier_label}] Daily quota exhausted on {model_name}; switching to next model in this tier.", flush=True)
+                        print(f"🛑 [{self.tier_label}] Daily quota exhausted on {model_name}; switching to next model.", flush=True)
                         self.exhausted_models.add(model_name)
                     else:
-                        print(f"⏳ [{self.tier_label}] Rate limit (429 #{hits}) on {model_name}; cooling 65s & staying in {self.tier_label}...", flush=True)
+                        print(f"⏳ [{self.tier_label}] Rate limit (429 #{hits}) on {model_name}; cooling 65s & switching...", flush=True)
                         self.cooldown_until[model_name] = time.time() + 65
                 elif any(k in msg for k in ("503", "unavailable", "overloaded", "500", "internal", "deadline", "timed out")):
                     busy_streak += 1
-                    cool = 25 if busy_streak < 8 else 45
-                    print(f"⚠️ [{self.tier_label}] Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching within {self.tier_label}...", flush=True)
+                    cool = 180 if self.tier_label == "HIGH-TIER" else 45
+                    print(f"⚠️ [{self.tier_label}] Server busy/slow ({model_name}) [#{busy_streak}]: {short_err} — cooling {cool}s & switching...", flush=True)
                     self.cooldown_until[model_name] = time.time() + cool
-                    if busy_streak >= 14:
+                    if busy_streak >= 10:
                         raise TimeoutError("SERVER_OVERLOADED_503")
                 else:
                     print(f"⚠️ [{self.tier_label}] Unexpected error on {model_name}: {short_err}", flush=True)
-                    self.cooldown_until[model_name] = time.time() + 25
+                    self.cooldown_until[model_name] = time.time() + 45
                     if attempts >= 6:
                         raise
 
@@ -350,6 +367,46 @@ def format_rich_html(text: str) -> str:
     return s.strip()
 
 
+def format_question_html(text: str) -> str:
+    """Formats statement-based, Assertion-Reason, and Match-the-Following questions cleanly with <br>."""
+    if not text:
+        return ""
+    s = str(text).strip()
+    s = s.replace("$$", "").replace("$", "")
+    s = s.replace("\r\n", "\n").replace("\r", "\n")
+    s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
+
+    has_numbered_stmts = bool(re.search(r"(?:^|[\s:।.;\n])1\.\s+", s) and re.search(r"[\s:।.;\n]2\.\s+", s))
+    has_paren_stmts = bool(re.search(r"(?:^|[\s:।.;\n])\(1\)\s+", s) and re.search(r"[\s:।.;\n]\(2\)\s+", s))
+    has_roman_stmts = bool(re.search(r"(?:^|[\s:।.;\n])(?:I|1)\.\s+", s) and re.search(r"[\s:।.;\n]II\.\s+", s))
+
+    if has_numbered_stmts:
+        s = re.sub(r"(?<=[:।.;?!])\s+([1-6]\.\s+)", r"\n\1", s)
+        s = re.sub(r"(?<=[^\n\d])\s+([2-6]\.\s+)(?=[A-Za-z\u0900-\u097F\"'‘“(])", r"\n\1", s)
+    if has_paren_stmts:
+        s = re.sub(r"(?<=[^\n])\s+(\([1-6]\)\s+)", r"\n\1", s)
+    if has_roman_stmts:
+        s = re.sub(r"(?<=[:।.;?!])\s+((?:I|II|III|IV|V)\.\s+)", r"\n\1", s)
+
+    s = re.sub(
+        r"(?<=[^\n])\s+((?:Assertion\s*\(A\)|Reason\s*\(R\)|कथन\s*\([Aअ]\)|अभिकथन\s*\([Aअ]\)|कारण\s*\([Rकब]\)|List[\s\-]*I\b|List[\s\-]*II\b|सूची[\s\-]*(?:I|II|1|2)\b)\s*[:\-]?)",
+        r"\n\1",
+        s,
+        flags=re.IGNORECASE,
+    )
+
+    if has_numbered_stmts or has_paren_stmts or has_roman_stmts or "\n" in s:
+        s = re.sub(
+            r"(?<=[\.।?!:])\s+((?:Which\s+of\s+the\s+(?:above|following|statements)|Select\s+the\s+correct|Choose\s+the\s+correct|Find\s+the\s+correct|Codes?\s*:|इनमें\s+से|उपर्युक्त\s+में\s+से|उपरोक्त\s+में\s+से|निम्नलिखित\s+में\s+से\s+कौन|नीचे\s+दिए\s+गए\s+कूट|कूट\s*:|सही\s+उत्तर\s+चुनिए))",
+            r"\n\1",
+            s,
+            flags=re.IGNORECASE,
+        )
+
+    lines = [ln.strip() for ln in s.split("\n") if ln.strip()]
+    return "<br>".join(lines)
+
+
 def format_bilingual_rich(obj) -> dict:
     if isinstance(obj, dict):
         return {
@@ -445,6 +502,12 @@ def _is_already_enriched(q: dict) -> bool:
     return len(str(kt or "").strip()) > 120
 
 
+def _plain_dedupe_key(q_val) -> str:
+    txt = q_val if isinstance(q_val, str) else (q_val.get("en") or q_val.get("hi") or "")
+    txt = re.sub(r"<[^>]+>", " ", str(txt or ""))
+    return re.sub(r"\s+", " ", txt).strip().lower()
+
+
 def clean_trial_entries(master: list, progress: dict) -> bool:
     changed = False
     before = len(master)
@@ -482,8 +545,7 @@ def sanitize_and_merge(
     id_to_idx = {q.get("id"): i for i, q in enumerate(master) if q.get("id")}
     text_to_idx = {}
     for i, q in enumerate(master):
-        q_txt = q.get("q", {})
-        key = (q_txt if isinstance(q_txt, str) else (q_txt.get("en") or q_txt.get("hi") or "")).strip().lower()
+        key = _plain_dedupe_key(q.get("q", {}))
         if key:
             text_to_idx[key] = i
 
@@ -556,8 +618,8 @@ def sanitize_and_merge(
             "year": clean_year,
             "shift": clean_shift,
             "q": {
-                "en": str(q_obj.get("en") or q_obj.get("hi") or "").strip(),
-                "hi": str(q_obj.get("hi") or q_obj.get("en") or "").strip(),
+                "en": format_question_html(q_obj.get("en") or q_obj.get("hi") or ""),
+                "hi": format_question_html(q_obj.get("hi") or q_obj.get("en") or ""),
             },
             "options": {"en": [str(x).strip() for x in en_opts], "hi": [str(x).strip() for x in hi_opts]},
             "correct": correct,
@@ -571,7 +633,7 @@ def sanitize_and_merge(
             clean_q["subSubject"] = str(item.get("subSubject") or "").strip()
             clean_q["subSubject"] = infer_sub_subject(clean_q)
 
-        dedupe_key = clean_q["q"]["en"].strip().lower()
+        dedupe_key = _plain_dedupe_key(clean_q["q"])
         existing_idx = id_to_idx.get(q_id)
         if existing_idx is None and dedupe_key in text_to_idx:
             existing_idx = text_to_idx[dedupe_key]
@@ -604,6 +666,7 @@ def run_precision_extract(
     last_sub_subject: str = "",
     last_topic: str = "",
     existing_topics: dict | None = None,
+    prefer_alternate: bool = False,
 ) -> tuple[list, str]:
     carry_note = ""
     if last_subject or last_sub_subject or last_topic:
@@ -625,12 +688,23 @@ def run_precision_extract(
 
     prompt = f"""You are Agent 1 (Precision PYQ PDF Extractor & Classifier) for StudyHub Pro (Default commission: {fallback_exam}).
 Read ALL complete MCQs on this single PDF page (2-column layout: read left column top-to-bottom, then right column top-to-bottom).
-Your ONLY job is 100% accurate extraction, bilingual translation (`en` + natural Devanagari `hi`), answer-key verification, and subject/subSubject/topic tagging.
+Your ONLY job is 100% accurate extraction, clean bilingual formatting (`en` + natural Devanagari `hi`), answer-key verification, and subject/subSubject/topic tagging.
 (Deep 360° explanations & Examiner's Trap Zone will be added separately by Agent 2 — do NOT write long essays here!)
 {subj_hint_note}{carry_note}{topics_note}
 STRICT EXTRACTION RULES:
 1. ZERO-SKIP RULE: Extract EVERY complete MCQ on this page. Ignore ONLY orphan explanation text at the very top of a column left over from the previous page.
-2. STARRED (*) & DISPUTED QUESTIONS — NEVER SKIP:
+2. CLEAN MULTI-LINE QUESTION FORMATTING (`<br>` REQUIRED FOR STATEMENTS & LISTS):
+   - NEVER merge numbered statements, Assertion-Reason, or Match-the-Following into a single cramped paragraph!
+   - Always separate with `<br>` in BOTH `q.en` and `q.hi`:
+     * Statement questions:
+       `Consider the following statements:<br>1. First statement...<br>2. Second statement...<br>Which of the above statements is/are correct?`
+       `निम्नलिखित कथनों पर विचार कीजिए:<br>1. पहला कथन...<br>2. दूसरा कथन...<br>उपर्युक्त में से कौन-सा/से कथन सही है/हैं?`
+     * Assertion-Reason:
+       `Assertion (A): ...<br>Reason (R): ...<br>Select the correct answer using the code given below:`
+       `कथन (A): ...<br>कारण (R): ...<br>नीचे दिए गए कूट से सही उत्तर चुनिए:`
+     * Match-the-Following:
+       Put `List-I` / `List-II` (`सूची-I` / `सूची-II`) pairs clearly on separate `<br>` lines so every pair is easy to read on a phone screen.
+3. STARRED (*) & DISPUTED QUESTIONS — NEVER SKIP:
    - If marked `उत्तर-(*)` because all 4 printed options are wrong/incomplete, keep the 4 printed options and append a 5th option:
      en: "None of the above [BPSC Starred (*) — Flawed Options]"
      hi: "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
@@ -640,7 +714,7 @@ STRICT EXTRACTION RULES:
      hi: "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
      Set `correct = 4`, and note both valid options inside `bookExplanation`.
    - If marked with dual answers like `(b) & (d)`, set `correct` to the commission's official accepted option and note both valid options inside `bookExplanation`.
-3. EXACT EXAM & YEAR TAGGING (NO DOTS):
+4. EXACT EXAM & YEAR TAGGING (NO DOTS):
    - Always write `BPSC` (never `B.P.S.C.`), `64th BPSC`, `71st BPSC`, `BPSC CDPO`, `BPSC BAO`, `BSSC`, `RRB NTPC`, `RRB Group D`, `SSC CGL`, `SSC CHSL`.
    - Normalize Teacher exams cleanly:
      * `TRE-3` / July 2024 -> `BPSC TRE 3.0`, year `2024`
@@ -648,10 +722,10 @@ STRICT EXTRACTION RULES:
      * `Teacher`/`Headmaster` in Aug 2023 -> `BPSC TRE 1.0`, year `2023`
      * `Teacher`/`Headmaster` in Dec 2023 -> `BPSC TRE 2.0`, year `2023`
    - Put exact stage/shift if printed in `stage` / `shift`, exact date in `date`, and 4-digit year in `year` (fallback: "{fallback_year}").
-4. CONCISE `bookExplanation` (2-3 crisp sentences in BOTH `en` and `hi`):
+5. CONCISE `bookExplanation` (2-3 crisp sentences in BOTH `en` and `hi`):
    - Summarize the book's exact answer justification and key facts cleanly (NEVER copy "उपर्युक्त प्रश्न की व्याख्या देखें" — write the standalone fact directly).
    - Use ONLY clean Unicode math/chemistry (`×`, `÷`, `→`, `²`, `₂`, `H₂SO₄`, `SO₂`, `°C`), NEVER LaTeX (`$`, `\\frac`).
-5. AUTONOMOUS SUBJECT, SUB-SUBJECT & TOPIC CLASSIFICATION:
+6. AUTONOMOUS SUBJECT, SUB-SUBJECT & TOPIC CLASSIFICATION:
    - `subject`: strictly one of {json.dumps(ALLOWED_SUBJECTS)}.
    - `subSubject` (REQUIRED for large subjects):
      * If `subject == "Science"` -> strictly one of `"Physics"`, `"Chemistry"`, `"Biology"`, `"Space & Tech"`.
@@ -659,13 +733,14 @@ STRICT EXTRACTION RULES:
      * If `subject == "Geography"` -> strictly one of `"Indian"`, `"World"`, `"Physical & Env"`.
      * For all other subjects (`Polity`, `Economy`, `Current Affairs`, `English Language`, `Hindi Language`) -> `""`.
    - `topic`: clean standard English chapter/topic name (reuse exact name from EXISTING MASTER TOPIC NAMES whenever applicable).
-   - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`.
+   - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"` (mark multi-statement, Assertion-Reason, Match-the-Following, or conceptual nuance questions as `"Hard"` or `"Moderate"` accurately).
    - `correct`: 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Preserve original `qNum`. Double-check that `options.en` and `options.hi` have the exact same number of items and exact same option order!"""
 
     return switcher.generate_extracted(
         [types.Part.from_bytes(data=pdf_bytes, mime_type="application/pdf"), prompt],
         deadline_ts=deadline_ts,
         temperature=0.15,
+        prefer_alternate=prefer_alternate,
     )
 
 
@@ -690,7 +765,9 @@ def main():
         return
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
-    if AGENT_MODE == "lite_micro":
+
+    # In smart_route & lite_micro, Agent 1 runs on Lite-Tier so 100% of High-Tier quota is saved for Agent 2's Deep Qs!
+    if AGENT_MODE in ("smart_route", "lite_micro"):
         current_tier = "lite"
         switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_TIMEOUT_SEC)
         cur_sleep = LITE_SLEEP_SEC
@@ -701,7 +778,7 @@ def main():
 
     print(
         f"📊 Master Bank: {len(master)} Qs | Queued PDFs: {len(pdfs)} | "
-        f"Mode: [{AGENT_MODE}] | Max Pages This Run: {MAX_PAGES_PER_RUN}",
+        f"Mode: [{AGENT_MODE}] (Extractor on {switcher.tier_label}) | Max Pages This Run: {MAX_PAGES_PER_RUN}",
         flush=True,
     )
 
@@ -762,6 +839,25 @@ def main():
                         last_topic,
                         existing_topics,
                     )
+
+                    # Smart Lite safety retry: if 0 Qs extracted on one Lite model, retry once on alternate Lite model
+                    if not extracted and current_tier == "lite" and (deadline_ts - time.time()) > 30:
+                        print("     🔁 Got 0 Qs on first pass — retrying once on alternate Lite model...", flush=True)
+                        time.sleep(cur_sleep)
+                        extracted, used_model = run_precision_extract(
+                            switcher,
+                            chunk_bytes,
+                            deadline_ts,
+                            fallback_exam,
+                            fallback_year,
+                            hint_subject,
+                            last_subject,
+                            last_sub_subject,
+                            last_topic,
+                            existing_topics,
+                            prefer_alternate=True,
+                        )
+
                     print(f"     ↳ Extracted {len(extracted)} Qs via [{used_model}]", flush=True)
 
                     added, updated, dups = 0, 0, 0
@@ -820,7 +916,7 @@ def main():
                         stop_all = True
                         break
                     if code == "SERVER_OVERLOADED_503":
-                        print(f"⚠️ [{switcher.tier_label}] Servers busy (503). Safely saved — NOT dropping to Lite on a temporary spike!", flush=True)
+                        print(f"⚠️ [{switcher.tier_label}] Servers busy (503). Safely saved — retry after a few mins!", flush=True)
                         completed_pdf = False
                         stop_all = True
                         break
