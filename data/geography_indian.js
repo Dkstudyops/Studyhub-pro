@@ -8797,5 +8797,5617 @@ window.STUDYHUB_SHARDS["geography_indian.js"] = [
       "hi": "स्वर्णरेखा नाम का अर्थ 'सोने की रेखा' है क्योंकि प्राचीन स्वर्ण अन्वेषक पिस्का गाँव के पास नदी की रेत में सोने के कण छाना करते थे, जो खनिज-समृद्ध सिंहभूम शियर ज़ोन में आज भी आधुनिक भूवैज्ञानिक सर्वेक्षणों को प्रेरित करता है।"
     },
     "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_1_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "‘Loktak’ is a.......",
+      "hi": "‘लोकतक’ एक.......है।"
+    },
+    "options": {
+      "en": [
+        "Valley",
+        "Lake",
+        "River",
+        "Mountain range"
+      ],
+      "hi": [
+        "घाटी",
+        "झील",
+        "नदी",
+        "पर्वत श्रृंखला"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Loktak Lake is a famous natural freshwater lake located in the state of Manipur. It is the largest freshwater lake in Northeast India and is famous for its floating islands (Phumdi) and the Keibul Lamjao National Park located on them.",
+      "hi": "‘लोकतक’ मणिपुर राज्य में स्थित एक प्रसिद्ध प्राकृतिक मीठे पानी की झील है। यह पूर्वोत्तर भारत की सबसे बड़ी मीठे पानी की झील है और यह अपने तैरते हुए द्वीपों (फुमदी) तथा इन्हीं पर स्थित केइबुल लामजाओ राष्ट्रीय उद्यान के लिए प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_2_2",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The largest waterfall in Asia, 'Hundru', is near which place?",
+      "hi": "एशिया का सबसे बड़ा जलप्रपात (Falls) ‘हुण्ड्रू’ किस जगह के पास है?"
+    },
+    "options": {
+      "en": [
+        "Ranchi",
+        "Hazaribagh",
+        "Jamshedpur",
+        "Bodh Gaya"
+      ],
+      "hi": [
+        "रांची",
+        "हजारीबाग",
+        "जमशेदपुर",
+        "बोध गया"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Hundru waterfall is located on the Subarnarekha River near Ranchi. Its height is 98 meters.",
+      "hi": "हुण्ड्रू जलप्रपात रांची के निकट स्वर्णरेखा नदी पर स्थित है। इसकी ऊंचाई 98 मीटर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_3_3",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Hundru waterfall is formed on-",
+      "hi": "हुंडरू प्रपात निर्मित है-"
+    },
+    "options": {
+      "en": [
+        "Indravati",
+        "Kaveri",
+        "Subarnarekha (Swarnarekha) river",
+        "None of the above"
+      ],
+      "hi": [
+        "इंद्रावती पर",
+        "कावेरी पर",
+        "सुवर्णरेखा (स्वर्णरेखा) नदी पर",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hundru waterfall is located on the Subarnarekha River near Ranchi.",
+      "hi": "हुण्ड्रू जलप्रपात रांची के निकट स्वर्णरेखा नदी पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_4_4",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following pairs of waterfall and river is not correctly matched?<br>(a) Jog - Sharavati<br>(b) Kapildhara - Kaveri<br>(c) Dhuandhar - Godavari<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "जलप्रपात और नदी के निम्नलिखित जोड़ों में से कौन-सा जोड़ा सही सुमेलित नहीं है?<br>(a) जोग - शरावती<br>(b) कपिलधारा - कावेरी<br>(c) धुआंधार - गोदावरी<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Jog - Sharavati",
+        "Kapildhara - Kaveri",
+        "Dhuandhar - Godavari",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जोग - शरावती",
+        "कपिलधारा - कावेरी",
+        "धुआंधार - गोदावरी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Correct matches are: Jog on Sharavati, Kapildhara on Narmada, and Dhuandhar on Narmada. Since both (b) and (c) are incorrectly matched, the answer is (d).",
+      "hi": "सही सुमेलन इस प्रकार है: जोग - शरावती, कपिलधारा - नर्मदा, धुआंधार - नर्मदा। चूंकि (b) और (c) दोनों गलत सुमेलित हैं, अतः सही उत्तर (d) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_5_5",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "On which river is the Shivanasamudra waterfall located?",
+      "hi": "किस नदी पर शिवसमुद्रम जलप्रपात अवस्थित है?"
+    },
+    "options": {
+      "en": [
+        "Kaveri",
+        "Krishna",
+        "Godavari",
+        "Mahanadi"
+      ],
+      "hi": [
+        "कावेरी",
+        "कृष्णा",
+        "गोदावरी",
+        "महानदी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Shivanasamudra waterfall is located on the Kaveri River. The river originates from the Brahmagiri hills of Kodagu district in Karnataka.",
+      "hi": "शिवसमुद्रम जलप्रपात कावेरी नदी पर अवस्थित है। इस नदी का उद्गम कर्नाटक के कोडागु जिले की ब्रह्मगिरि पहाड़ियों से होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_6_6",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a freshwater lake?<br>(a) Chilika<br>(b) Sambhar<br>(c) Wular<br>(d) Loktak<br>(e) None of the above/More than one of the above",
+      "hi": "निम्नलिखित में से कौन-सी एक मीठे पानी की झील है?<br>(a) चिल्का<br>(b) सांभर<br>(c) वुलर<br>(d) लोकताक<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Chilika",
+        "Sambhar",
+        "Wular",
+        "Loktak",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चिल्का",
+        "सांभर",
+        "वुलर",
+        "लोकताक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Wular (Jammu and Kashmir) and Loktak (Manipur) are freshwater lakes, while Chilika (Odisha) is a saltwater lagoon and Sambhar (Rajasthan) is a saltwater lake. Since there are two correct options (c and d), the answer is (e).",
+      "hi": "वुलर (जम्मू और कश्मीर) तथा लोकटक (मणिपुर) मीठे पानी की झीलें हैं, जबकि चिल्का (ओडिशा) खारे पानी की एक लैगून एवं सांभर (राजस्थान) खारे पानी की झील है। चूंकि दो सही विकल्प (c और d) हैं, अतः उत्तर (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_7_1",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In India, most cyclones during the monsoon season originate between-",
+      "hi": "भारत में मानसून सीजन में अधिकांश चक्रवातों की उत्पत्ति होती है -"
+    },
+    "options": {
+      "en": [
+        "8° N and 13° N latitude",
+        "10° N and 15° N latitude",
+        "16° N and 21° N latitude",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "8° उ. और 13° उ. अक्षांश के मध्य",
+        "10° उ. और 15° उ. अक्षांश के मध्य",
+        "16° उ. और 21° उ. अक्षांश के मध्य",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In India, most cyclones during the monsoon season originate between 10° and 15° latitude. A cyclone is a low-pressure area where winds rotate inwards.",
+      "hi": "भारत में मानसून सीजन में अधिकांश चक्रवातों की उत्पत्ति 10° और 15° अक्षांश के मध्य होती है। चक्रवात एक कम दबाव वाला क्षेत्र होता है, जिसमें हवाएं अंदर की ओर घूमती रहती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p16_8_2",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following atmospheric features is associated with the performance of the Indian summer monsoon?<br>(a) Tropical Easterly Jet Stream<br>(b) Shifting of ITCZ<br>(c) Tibetan High<br>(d) La Niña<br>(e) None of the above/More than one of the above",
+      "hi": "निम्नलिखित में से कौन-सी वायुमंडलीय विशेषता भारतीय ग्रीष्म मानसून के प्रदर्शन से संबद्ध है?<br>(a) उष्णकटिबंधीय पूर्वी जेट स्ट्रीम<br>(b) आई.टी.सी.जेड. का खिसकना<br>(c) तिब्बती उच्च<br>(d) ला नीना<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Tropical Easterly Jet Stream",
+        "Shifting of ITCZ",
+        "Tibetan High",
+        "La Niña",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "उष्णकटिबंधीय पूर्वी जेट स्ट्रीम",
+        "आई.टी.सी.जेड. का खिसकना",
+        "तिब्बती उच्च",
+        "ला नीना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "All the given factors (Tropical Easterly Jet Stream, ITCZ shift, Tibetan High, and La Niña) are atmospheric features that influence the Indian summer monsoon. Therefore, the correct answer is (e).",
+      "hi": "दिए गए सभी कारक (उष्णकटिबंधीय पूर्वी जेट स्ट्रीम, आई.टी.सी.जेड. का खिसकना, तिब्बती उच्च और ला नीना) भारतीय ग्रीष्म मानसून को प्रभावित करने वाली वायुमंडलीय विशेषताएं हैं। अतः सही उत्तर (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p17_1_3",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Indian monsoon is indicated by seasonal displacement, which is caused by-",
+      "hi": "भारतीय मानसून मौसमी विस्थापन से इंगित है, जिसका कारण है-"
+    },
+    "options": {
+      "en": [
+        "Differential heating of land and sea",
+        "Cold wind of Central Asia",
+        "Extreme uniformity of temperature",
+        "None of the above"
+      ],
+      "hi": [
+        "स्थल तथा समुद्र का विभेदी तापन",
+        "मध्य एशिया की ठंडी हवा",
+        "तापमान की अति एकसमानता",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Indian monsoon is characterized by the seasonal reversal of wind direction. This is primarily attributed to the differential heating and cooling of land and sea, as well as the shifting of pressure and wind belts.",
+      "hi": "भारतीय मानसून मौसमी पवन दिशा के उलटाव से इंगित है। इसका मुख्य कारण स्थल एवं जल का विभेदी तापन/शीतलन तथा वायुदाब और हवाओं की पेटियों का खिसकाव है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p17_2_4",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the normal date of withdrawal of the South-West monsoon in Hyderabad?",
+      "hi": "हैदराबाद में दक्षिण-पश्चिम मानसून की वापसी की सामान्य तिथि क्या है?"
+    },
+    "options": {
+      "en": [
+        "1 October",
+        "15 October",
+        "1 November",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1 अक्टूबर",
+        "15 अक्टूबर",
+        "1 नवंबर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the updated data from the India Meteorological Department (IMD), the normal date for the withdrawal of the South-West monsoon from Hyderabad has been revised to 14 October.",
+      "hi": "भारत मौसम विज्ञान विभाग (IMD) द्वारा जारी अद्यतन आंकड़ों के अनुसार, हैदराबाद में दक्षिण-पश्चिम मानसून की वापसी की सामान्य तिथि अब 14 अक्टूबर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p17_3_5",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Amritsar and Shimla are located at almost the same latitude, but the reason for the difference in their climate is-",
+      "hi": "अमृतसर एवं शिमला लगभग एक ही अक्षांश पर स्थित हैं, परंतु उनकी जलवायु में भिन्नता का कारण है-"
+    },
+    "options": {
+      "en": [
+        "Difference in their altitude",
+        "Their distance from the sea",
+        "Snowfall in Shimla",
+        "Pollution in Amritsar"
+      ],
+      "hi": [
+        "उनकी ऊंचाई में भिन्नता",
+        "उनकी समुद्र से दूरी",
+        "शिमला में बर्फबारी",
+        "अमृतसर में प्रदूषण"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Although Amritsar and Shimla are at similar latitudes, their climate differs due to altitude. Temperature decreases with an increase in altitude in the troposphere.",
+      "hi": "अमृतसर और शिमला लगभग एक ही अक्षांश पर स्थित हैं, लेकिन उनकी जलवायु में अंतर का कारण उनकी ऊंचाई में भिन्नता है। क्षोभमंडल में ऊंचाई बढ़ने के साथ तापमान में गिरावट आती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p17_4_6",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The withdrawal of the monsoon is indicated by-<br>1. Clear sky<br>2. High pressure condition in the Bay of Bengal<br>3. Increase in temperature on land<br>Select your answer from the codes given below:",
+      "hi": "मानसून का निवर्तन इंगित होता है-<br>1. साफ आकाश से<br>2. बंगाल की खाड़ी में अधिक दाब परिस्थिति से<br>3. स्थल पर तापमान के बढ़ने से<br>निम्नांकित कूटों से अपना उत्तर चुनें:"
+    },
+    "options": {
+      "en": [
+        "Only (1)",
+        "(1) and (2) both",
+        "(1), (2) and (3)",
+        "(2) and (3) both"
+      ],
+      "hi": [
+        "केवल (1)",
+        "(1) एवं (2) दोनों",
+        "(1), (2) एवं (3)",
+        "(2) एवं (3) दोनों"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the withdrawal of the monsoon (October-November), the sky becomes clear, temperature rises, and the monsoon trough weakens over the northern plains.",
+      "hi": "मानसून निवर्तन (अक्टूबर-नवंबर) के दौरान आकाश स्वच्छ हो जाता है, तापमान बढ़ने लगता है और उत्तरी मैदानों पर मानसून गर्त शिथिल हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p17_5_7",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which coast of India is most affected by severe tropical cyclones?",
+      "hi": "निम्नलिखित में से भारत का कौन-सा तट उग्र उष्णकटिबंधीय चक्रवातों से सबसे अधिक प्रभावित है?"
+    },
+    "options": {
+      "en": [
+        "Malabar",
+        "Coromandel",
+        "Konkan",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मालाबार",
+        "कोरोमंडल",
+        "कोंकण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Coromandel coast (Tamil Nadu coast) is the most vulnerable to severe tropical cyclones in India.",
+      "hi": "भारत का कोरोमंडल तट (तमिलनाडु तट) उग्र उष्णकटिबंधीय चक्रवातों से सबसे अधिक प्रभावित होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p17_6_8",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following is the driest place?",
+      "hi": "निम्नलिखित में से कौन-सा एक सबसे सूखा स्थान है?"
+    },
+    "options": {
+      "en": [
+        "Mumbai",
+        "Delhi",
+        "Leh",
+        "Bengaluru"
+      ],
+      "hi": [
+        "मुंबई",
+        "दिल्‍ली",
+        "लेह",
+        "बंगलुरू"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Leh is located in the rain shadow area of the Himalayas and receives very little rainfall, making it the driest place among the given options.",
+      "hi": "लेह हिमालय के वृष्टि छाया क्षेत्र में स्थित है और यहाँ बहुत कम वर्षा होती है, जिससे यह दिए गए विकल्पों में सबसे सूखा स्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_1_9",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which is the driest place in India?",
+      "hi": "भारत का सबसे शुष्क स्थान है?"
+    },
+    "options": {
+      "en": [
+        "Leh",
+        "Bikaner",
+        "Jaisalmer",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "लेह",
+        "बीकानेर",
+        "जैसलमेर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Leh is the driest region in India and is considered the driest place in the country.",
+      "hi": "लेह भारत में सबसे कम वर्षा का क्षेत्र है और यह भारत का सबसे शुष्क स्थल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_2_10",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What is the cause of a powerful El Nino in India?",
+      "hi": "भारत में शक्तिशाली एल निनो कारण है-"
+    },
+    "options": {
+      "en": [
+        "Normal rainfall",
+        "Excessive rainfall",
+        "Drought",
+        "None of these"
+      ],
+      "hi": [
+        "सामान्य वर्षा का",
+        "अतिवर्षा का",
+        "सूखे (Drought) का",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "El Nino occurs due to the accumulation of warm water in the eastern Pacific region near the equator, which weakens the Indian southwest monsoon, leading to a decrease in rainfall or drought conditions.",
+      "hi": "एल निनो भूमध्य रेखा के पास पूर्वी प्रशांत क्षेत्र में गर्म पानी के जमाव के कारण होता है, जिससे भारतीय दक्षिण-पश्चिम मानसून कमजोर पड़ता है और वर्षा में कमी या सूखे की स्थिति देखी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_3_1",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "48th to 52nd Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "48th to 52nd Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "India receives most of its rainfall mainly from-",
+      "hi": "भारत की सर्वाधिक वर्षा मुख्यत: प्राप्‍त होती है-"
+    },
+    "options": {
+      "en": [
+        "North-East Monsoon",
+        "Retreating Monsoon",
+        "South-West Monsoon",
+        "Convectional Rainfall"
+      ],
+      "hi": [
+        "उत्तर-पूर्वी मानसून से",
+        "वापस होती मानसून से",
+        "दक्षिण-पश्चिम मानसून से",
+        "संवाहनिक वर्षा से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the India Meteorological Department, the majority of India's total rainfall is received from the South-West Monsoon.",
+      "hi": "भारत मौसम विज्ञान विभाग के अनुसार, भारत की कुल वर्षा का अधिकांश हिस्सा दक्षिण-पश्चिम मानसून से प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_4_2",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Where does heavy rainfall occur in the months of October and November?",
+      "hi": "निम्नलिखित में से कहां अक्टूबर और नवंबर के महीने में भारी वर्षा होती है?"
+    },
+    "options": {
+      "en": [
+        "Garo, Khasi and Jaintia hills",
+        "Coromandel Coast",
+        "Chotanagpur Plateau",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गारो, खासी और जयंतिया की पहाड़ियां",
+        "कोरोमंडल तट",
+        "छोटानागपुर का पठार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The North-East Monsoon enters India from the north-east direction and causes heavy rainfall on the Coromandel Coast during October and November.",
+      "hi": "उत्तर-पूर्वी मानसून के कारण कोरोमंडल तट पर अक्टूबर और नवंबर महीने में भारी वर्षा होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_5_3",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "43rd Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "43rd Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Mango Shower is related to-",
+      "hi": "आम्र वर्षा (Mango Shower) संबंधित है-"
+    },
+    "options": {
+      "en": [
+        "Shower of mangoes",
+        "Dropping of mangoes",
+        "Rain occurring in March-April in Bihar and Bengal",
+        "Mango crop"
+      ],
+      "hi": [
+        "आमों की बौछार",
+        "आम का टपकना",
+        "बिहार एवं बंगाल में मार्च-अप्रैल में होने वाली वर्षा",
+        "आम की फसल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mango Shower is a pre-monsoon rainfall in coastal Karnataka and Kerala, which is highly beneficial for the mango crop.",
+      "hi": "आम्र वर्षा तटीय कर्नाटक एवं केरल में होने वाली मानसून पूर्व वर्षा है, जो आम की फसल के लिए अत्यधिक लाभकारी होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_6_4",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "68th Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "68th Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Pre-monsoon rainfall occurs at the end of summer, which is a common phenomenon in the coastal areas of Kerala and Karnataka. By what name is it locally known?",
+      "hi": "ग्रीष्म के अंत में पूर्व-मानसून वर्षा होती है जो केरल और कर्नाटक के तटीय क्षेत्रों में एक सामान्य घटना है। इसे स्थानीय रूप से किस नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Mango Showers",
+        "Blossom Showers",
+        "Norwesters",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मैंगो शावर्स",
+        "ब्लॉसम शावर्स",
+        "नॉरवेस्टर्स",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The pre-monsoon rainfall in the coastal regions of Kerala and Karnataka is known as Mango Shower.",
+      "hi": "केरल और कर्नाटक के तटीय क्षेत्रों में होने वाली पूर्व-मानसून वर्षा को मैंगो शावर या आम्र वर्षा कहते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_7_5",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "There is very little rainfall in Rajasthan because-",
+      "hi": "राजस्थान में बहुत कम वर्षा होती है, क्योंकि -"
+    },
+    "options": {
+      "en": [
+        "The monsoon fails to reach this area",
+        "It is very hot here",
+        "There is no water available here and thus the winds remain dry",
+        "The winds do not cross any barriers, due to which the necessary height for cooling is not attained",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मानसून इस क्षेत्र में पहुंचने में असफल रहता है",
+        "यहां बहुत गर्मी होती है",
+        "यहां जल उपलब्ध नहीं है और इस प्रकार हवाएं शुष्क रहती हैं",
+        "हवाएं किसी प्रकार की बाधाओं को पार नहीं करती हैं, जिसके कारण ठंडा होने के लिए आवश्यक ऊंचाई नहीं प्राप्त होती है",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Rajasthan receives very little rainfall because the winds do not encounter any major barriers to force them to rise and cool. The Aravalli range runs parallel to the direction of the southwest monsoon winds, thus failing to act as a barrier.",
+      "hi": "राजस्थान में बहुत कम वर्षा होती है क्योंकि हवाएं किसी बड़ी बाधा को पार नहीं करती हैं, जिससे उन्हें ठंडा होने के लिए आवश्यक ऊंचाई नहीं मिलती। अरावली पर्वत श्रेणियां दक्षिण-पश्चिम मानसूनी हवाओं के समानांतर होने के कारण मार्ग में बाधक नहीं बन पातीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p18_8_6",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In the regions of India where dry-land farming is practiced, the annual rainfall is less than_____.",
+      "hi": "भारत में जिन क्षेत्रों में शुष्क-भूमि कृषि की जाती है, उनमें वार्षिक वर्षा _____ से कम होती है।"
+    },
+    "options": {
+      "en": [
+        "150 cm",
+        "125 cm",
+        "100 cm",
+        "75 cm",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "150 सेमी.",
+        "125 सेमी.",
+        "100 सेमी.",
+        "75 सेमी.",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Dry-land farming is typically practiced in areas where the annual rainfall is less than 75 cm.",
+      "hi": "शुष्क-भूमि कृषि सामान्यतः उन क्षेत्रों में की जाती है जहां वार्षिक वर्षा 75 सेमी से कम होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p19_1_7",
+    "subject": "Geography",
+    "topic": "Indian Physiography",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "11th-12th",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "11th-12th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "When flowing water cuts through clayey soil and creates deep channels, what does it form?",
+      "hi": "जब बहता पानी चिकनी मिट्टी को काटता है और गहरे चैनल बनाता है, तो क्या होता है?"
+    },
+    "options": {
+      "en": [
+        "Gully erosion",
+        "Sheet erosion",
+        "Deforestation",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गली कटाव",
+        "शीट क्षरण",
+        "वनों की कटाई",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "When flowing water cuts through clayey soil, it forms deep channels known as Gully Erosion. This is commonly found in the Chambal basin, where it is referred to as ravines (khadd/beehad).",
+      "hi": "जब बहता पानी चिकनी मिट्टी को काटता है, तो यह गहरे चैनल बनाता है जिसे गली कटाव (Gully Erosion) कहा जाता है। यह चंबल बेसिन में सामान्य रूप से पाया जाता है, जहाँ इसे खड्ड/बीहड़ कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p19_2_1",
+    "subject": "Geography",
+    "topic": "Indian Climate & Monsoon",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states does it rain during the winter season?",
+      "hi": "निम्न राज्यों में से किस राज्य में जाड़े (Winter) के मौसम में बारिश मिलती है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Tamil Nadu",
+        "West Bengal",
+        "Odisha",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "केरल",
+        "तमिलनाडु",
+        "पश्चिम बंगाल",
+        "ओडिशा",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the India Meteorological Department, all the given states receive some rainfall during the winter season (January-February). Kerala and Tamil Nadu receive the highest rainfall during this period.",
+      "hi": "भारत मौसम विज्ञान विभाग के अनुसार, विकल्पगत सभी राज्यों में जाड़े के मौसम (जनवरी-फरवरी) में वर्षा होती है। केरल तथा तमिलनाडु राज्यों में इस मौसम के दौरान सर्वाधिक वर्षा होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p19_3_2",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Natural Disasters) with<br>List-II (Regions) and select the correct answer using the code given below:<br>List-I (Natural Disasters) -<br>List-II (Regions)<br>A. Flood - 1. Himalayan Foothills<br>B. Earthquake -<br>2. Jharkhand and Northern Odisha<br>C. Drought -<br>3. Plains of Uttar Pradesh and Bihar<br>D. Cyclone -<br>4. Central-Eastern India",
+      "hi": "सूची-I (प्राकृतिक आपदाओं) को<br>सूची-II (प्रदेशों) से सुमेलित कीजिए तथा सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए-<br>सूची-I (प्राकृतिक आपदाएं) -<br>सूची-II (प्रदेश)<br>A. बाढ़ - 1. हिमालय का गिरिपद क्षेत्र<br>B. भूकंप -<br>2. झारखंड तथा उत्तरी ओडिशा<br>C. सूखा -<br>3. उत्तर प्रदेश तथा बिहार के मैदान<br>D. चक्रवात -<br>4. मध्य-पूर्वी भारत"
+    },
+    "options": {
+      "en": [
+        "A-3, B-1, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-3, C-1, D-4",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "hi": [
+        "A-3, B-1, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-3, C-1, D-4",
+        "A-4, B-2, C-3, D-1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct matching is: Flood - Plains of Uttar Pradesh and Bihar; Earthquake - Himalayan Foothills; Drought - Central-Eastern India; Cyclone - Jharkhand and Northern Odisha.",
+      "hi": "सही सुमेलन इस प्रकार है: बाढ़ - उत्तर प्रदेश तथा बिहार के मैदान; भूकंप - हिमालय का गिरिपद क्षेत्र; सूखा - मध्य-पूर्वी भारत; चक्रवात - झारखंड तथा उत्तरी ओडिशा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p19_5_1",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "9th-10th",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "9th-10th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is black soil found?",
+      "hi": "निम्नलिखित में से किस राज्य में काली मिट्टी पाई जाती है?"
+    },
+    "options": {
+      "en": [
+        "Karnataka",
+        "Gujarat",
+        "Uttarakhand",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कर्नाटक",
+        "गुजरात",
+        "उत्तराखंड",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Black soils are found in most parts of the Deccan Plateau, including Maharashtra, Gujarat, Madhya Pradesh, Telangana, Karnataka, Andhra Pradesh, and parts of Tamil Nadu.",
+      "hi": "काली मृदाएं दक्कन के पठार के अधिकतर भाग पर पाई जाती हैं। इसमें महाराष्ट्र, गुजरात, मध्य प्रदेश, तेलंगाना, कर्नाटक, आंध्र प्रदेश तथा तमिलनाडु के कुछ भाग शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_1_2",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following terminology is also used for Black soil?",
+      "hi": "काली मिट्टी के लिए निम्नलिखित में से किस शब्दावली का भी प्रयोग होता है?"
+    },
+    "options": {
+      "en": [
+        "Regur",
+        "Bangar",
+        "Black Cotton Soil",
+        "Khadar",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रेगुर",
+        "बांगर",
+        "काली कपास वाली मिट्टी",
+        "खादर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Black soil is also known as Regur soil and Black Cotton soil. Since both 'Regur' and 'Black Cotton soil' are correct, option (e) is the right answer.",
+      "hi": "काली मिट्टी को रेगुर मिट्टी और काली कपास वाली मिट्टी के नाम से भी जाना जाता है। चूंकि 'रेगुर' और 'काली कपास वाली मिट्टी' दोनों सही हैं, इसलिए विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_2_3",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "'Regur' is the name of which soil?",
+      "hi": "‘रेगुर’ (Regur) किसका नाम है?"
+    },
+    "options": {
+      "en": [
+        "Red soil",
+        "Alluvial soil",
+        "Black soil",
+        "Laterite soil"
+      ],
+      "hi": [
+        "लाल मिट्टी",
+        "जलोढ़ मिट्टी",
+        "काली मिट्टी",
+        "लैटेराइट मिट्टी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Regur is the local name for Black soil, which is highly suitable for cotton cultivation.",
+      "hi": "रेगुर काली मिट्टी का स्थानीय नाम है, जो कपास की खेती के लिए अत्यधिक उपयुक्त है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_3_4",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Regur soil is found most in-",
+      "hi": "रेगुर (Regur) मिट्टी सबसे ज्यादा है-"
+    },
+    "options": {
+      "en": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Jharkhand"
+      ],
+      "hi": [
+        "महाराष्ट्र में",
+        "तमिलनाडु में",
+        "आंध्र प्रदेश में",
+        "झारखंड में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Regur (Black) soil is predominantly found in the Deccan Trap region, with the largest concentration in Maharashtra.",
+      "hi": "रेगुर (काली) मिट्टी मुख्य रूप से दक्कन ट्रैप क्षेत्र में पाई जाती है, जिसका सबसे बड़ा विस्तार महाराष्ट्र में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_4_1",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following soil is formed by rivers?",
+      "hi": "निम्नलिखित में से कौन-सी मिट्टी नदियों द्वारा निर्मित है?"
+    },
+    "options": {
+      "en": [
+        "Red soil",
+        "Black soil",
+        "Alluvial soil",
+        "Laterite soil",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लाल मिट्टी",
+        "काली मिट्टी",
+        "जलोढ़ मिट्टी",
+        "लेटराइट मिट्टी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Alluvial soil is formed by the deposition of silt brought by rivers. It is divided into Khadar (new alluvium) and Bangar (old alluvium).",
+      "hi": "जलोढ़ मिट्टी का निर्माण नदियों द्वारा लाए गए गाद के जमाव से होता है। इसे खादर (नवीन जलोढ़) और बांगर (प्राचीन जलोढ़) में विभाजित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_5_2",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The old alluvial soil of the Gangetic plain is called-",
+      "hi": "गंगा के मैदान की पुरानी कछारी मिट्टी कहलाती है-"
+    },
+    "options": {
+      "en": [
+        "Bhabar",
+        "Bangar",
+        "Khadar",
+        "Khondolite"
+      ],
+      "hi": [
+        "भाबर",
+        "बांगर",
+        "खादर",
+        "खोंडोलाइट"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The old alluvial soil found in the Gangetic plain, located above the flood level, is known as Bangar. It often has a pale reddish-brown color.",
+      "hi": "गंगा के मैदान में पाई जाने वाली पुरानी जलोढ़ मिट्टी, जो बाढ़ के स्तर से ऊपर स्थित होती है, बांगर कहलाती है। इसका रंग अक्सर पीला रक्ताभ भूरा होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_6_3",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which soil particle is found in Loam soil?",
+      "hi": "दुम्मटी (लोम) मिट्टी में मिट्टी का कौन-सा कण मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Sand particle",
+        "Clay particle",
+        "Silt particle",
+        "All types of particles"
+      ],
+      "hi": [
+        "बालू कण",
+        "चिकना कण",
+        "पांशु कण",
+        "सभी प्रकार के कण"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Loam soil is a balanced mixture of sand (40%), clay (20%), and silt (40%). Therefore, it contains all types of particles.",
+      "hi": "दोमट मिट्टी बालू (40%), मृत्तिका (20%) और गाद/पांशु (40%) का संतुलित मिश्रण है। इसलिए, इसमें सभी प्रकार के कण पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_7_1",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Karewa is famous for which type of cultivation?",
+      "hi": "करेवा किस प्रकार की खेती के लिए प्रसिद्ध है?"
+    },
+    "options": {
+      "en": [
+        "Banana",
+        "Saffron",
+        "Mango",
+        "Grapes",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केला",
+        "केसर",
+        "आम",
+        "अंगूर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Karewa formations are lacustrine deposits found in the Kashmir valley, which are famous for the cultivation of Zafran (Saffron).",
+      "hi": "करेवा कश्मीर घाटी में पाए जाने वाले सरोवरीय निक्षेप हैं, जो जाफरान (केसर) की खेती के लिए प्रसिद्ध हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_8_2",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Karewa soil, which is useful for the production of Zafran (a local variety of Saffron), is found in-",
+      "hi": "करेवा मृत्तिका जो जाफरान (केसर का एक स्थानीय प्रकार) के उत्पादन के लिए उपयोगी है, पाई जाती है-"
+    },
+    "options": {
+      "en": [
+        "Kashmir Himalayas",
+        "Garhwal Himalayas",
+        "Nepal Himalayas",
+        "Eastern Himalayas",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कश्मीर हिमालय में",
+        "गढ़वाल हिमालय में",
+        "नेपाल हिमालय में",
+        "पूर्वी हिमालय में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Karewa soil (locally known as Vudr) is found in the Kashmir valley and is highly suitable for Saffron cultivation.",
+      "hi": "करेवा मिट्टी (स्थानीय रूप से वूदुर कहलाती है) कश्मीर घाटी में पाई जाती है और केसर की खेती के लिए अत्यधिक उपयुक्त है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_9_3",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which soil is capillarity most effective?",
+      "hi": "किस मिट्टी में केशिका (कैपिलरी) सबसे अधिक प्रभावशाली होती है?"
+    },
+    "options": {
+      "en": [
+        "Clay soil",
+        "Silt soil",
+        "Sandy soil",
+        "Loam soil"
+      ],
+      "hi": [
+        "चिकनी मिट्टी",
+        "पांशु मिट्टी",
+        "बलुई मिट्टी",
+        "लोम मिट्टी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Clay soil has the highest water retention capacity due to its fine particles, making capillarity most effective in it.",
+      "hi": "चिकनी मिट्टी में महीन कणों के कारण जल धारण क्षमता सबसे अधिक होती है, जिससे इसमें केशिका क्रिया सबसे अधिक प्रभावशाली होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p20_10_4",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "How do tree roots get water from the soil?",
+      "hi": "वृक्ष की जड़ों को मृदा से पानी कैसे मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Hygroscopic water",
+        "Gravitational water",
+        "Capillary water",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आर्द्रता जल",
+        "बंधा जल",
+        "केशिका जल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Plants primarily absorb water from the soil in the form of capillary water, which is held in the soil pores.",
+      "hi": "पौधे मुख्य रूप से मिट्टी से पानी केशिका जल (Capillary water) के रूप में अवशोषित करते हैं, जो मिट्टी के छिद्रों में मौजूद होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p21_1_5",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which state is laterite soil found the most?",
+      "hi": "किस राज्य में सबसे अधिक लेटराइट मिट्टी है?"
+    },
+    "options": {
+      "en": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Meghalaya",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "उत्तर प्रदेश",
+        "बिहार",
+        "मेघालय",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Laterite soil develops in areas with high temperature and heavy rainfall due to intense leaching. It is mainly found in the Peninsular plateau, including Kerala, Karnataka, Maharashtra, Meghalaya, Odisha, and Assam.",
+      "hi": "लेटराइट मिट्टी उच्च तापमान और भारी वर्षा वाले क्षेत्रों में तीव्र लीचिंग के कारण विकसित होती है। यह मुख्य रूप से प्रायद्वीपीय पठार, केरल, कर्नाटक, महाराष्ट्र, मेघालय, ओडिशा और असम के पहाड़ी क्षेत्रों में पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p21_2_6",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following soils is commonly used for bricks?",
+      "hi": "निम्नलिखित में से किस मृदा का उपयोग आमतौर पर ईंटों के लिए किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Alluvial",
+        "Laterite",
+        "Black",
+        "Peaty"
+      ],
+      "hi": [
+        "एल्यूवियल",
+        "लैटेराइट",
+        "काली",
+        "पीठमय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Laterite soil is commonly used for making bricks because it contains a high concentration of iron and aluminum oxides.",
+      "hi": "लैटेराइट मृदा का उपयोग आमतौर पर ईंटों के निर्माण के लिए किया जाता है क्योंकि इसमें लोहा और एल्युमीनियम की मात्रा अधिक होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p21_4_1",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Soil erosion can be prevented by-",
+      "hi": "मृदा अपरदन रोका जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "Overgrazing",
+        "Deforestation",
+        "Afforestation",
+        "Increasing bird population"
+      ],
+      "hi": [
+        "अति चराई द्वारा",
+        "वनस्पति के उन्मूलन द्वारा",
+        "वनारोपण द्वारा",
+        "पक्षी-संख्या में वृद्धि करके"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Soil conservation includes measures like afforestation, contour farming, and terracing to prevent soil erosion and maintain fertility.",
+      "hi": "मृदा संरक्षण के अंतर्गत वनारोपण, सोपानी कृषि और मेड़बंदी जैसे उपाय शामिल हैं जो मिट्टी को अपरदन से बचाते हैं और उर्वरता बनाए रखते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p21_5_2",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "39th Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "39th Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Soil conservation is a process in which-",
+      "hi": "मृदा संरक्षण वह प्रक्रम है, जिसमें-"
+    },
+    "options": {
+      "en": [
+        "Barren soil is converted into fertile soil",
+        "Soil is turned",
+        "Soil erosion occurs",
+        "Soil is protected from damage"
+      ],
+      "hi": [
+        "बंध्य मृदा उर्वर मृदा में परिवर्तित होती है",
+        "मृदा वर्तित होती है",
+        "मृदा अपरदन होता है",
+        "मृदा को नुकसान से सुरक्षित किया जाता है"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Soil conservation aims to protect soil from erosion and maintain its high-level fertility and health.",
+      "hi": "मृदा संरक्षण का उद्देश्य केवल अपरदन को नियंत्रित करना नहीं, बल्कि भूमि की उच्चस्तरीय उर्वरता और स्वास्थ्य को बनाए रखना भी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p21_7_2",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which state in India has the largest area covered by dense deciduous forests?",
+      "hi": "भारत में किस राज्य का सर्वाधिक क्षेत्र घने पतझड़ वाले जंगल से घिरा है?"
+    },
+    "options": {
+      "en": [
+        "Odisha",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ओडिशा",
+        "महाराष्ट्र",
+        "मध्य प्रदेश",
+        "छत्तीसगढ़",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the India State of Forest Report 2023, deciduous forests have the largest expansion in Madhya Pradesh, followed by Chhattisgarh.",
+      "hi": "भारत वन स्थिति रिपोर्ट 2023 के अनुसार, पतझड़ (Deciduous) वनों का सर्वाधिक विस्तार मध्य प्रदेश एवं उसके पश्चात छत्तीसगढ़ राज्य में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_1_3",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Sundarban region has-",
+      "hi": "सुंदरबन क्षेत्र में है-"
+    },
+    "options": {
+      "en": [
+        "Tropical moist evergreen forest",
+        "Subtropical moist",
+        "Moist temperate forest",
+        "Dense mangrove forest"
+      ],
+      "hi": [
+        "उष्णकटिबंधीय आर्द्र सदाबहार वन",
+        "उपोष्णकटिबंधीय आर्द्र",
+        "आर्द्र समशीतोष्ण वन",
+        "सघन मैंग्रोव वन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Sundarban is the largest river delta in the world located in India and Bangladesh. It is situated on the delta of the Ganga, Brahmaputra, and Meghna rivers and is characterized by dense mangrove forests.",
+      "hi": "सुंदरबन भारत तथा बांग्लादेश में स्थित विश्व का सबसे बड़ा नदी डेल्टा है। यह गंगा, ब्रह्मपुत्र और मेघना नदियों के डेल्टा पर स्थित है और यहाँ सघन मैंग्रोव वन पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_2_4",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the evergreen forest region of the Ganga delta called?",
+      "hi": "गंगा डेल्टा के सदाबहार वन क्षेत्र को क्या कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Sundargarh",
+        "Sundarban",
+        "Surendranagar",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सुंदरगढ़",
+        "सुंदरबन",
+        "सुरेंद्रनगर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Sundarban mangrove forest is one of the largest mangrove forests in the world, located on the delta of the Ganga, Brahmaputra, and Meghna rivers in the Bay of Bengal.",
+      "hi": "सुंदरबन मैंग्रोव वन दुनिया के सबसे बड़े मैंग्रोव वनों में से एक है, जो बंगाल की खाड़ी में गंगा, ब्रह्मपुत्र व मेघना नदियों के डेल्टा पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_3_5",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is the maximum forest area found?",
+      "hi": "निम्नलिखित में से किस राज्य में सर्वाधिक क्षेत्र वनों के अंतर्गत पाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Himachal Pradesh",
+        "Assam",
+        "Andhra Pradesh",
+        "Arunachal Pradesh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "हिमाचल प्रदेश",
+        "असम",
+        "आंध्र प्रदेश",
+        "अरुणाचल प्रदेश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the India State of Forest Report (ISFR) 2023, the top three states by forest cover are Madhya Pradesh, Arunachal Pradesh, and Chhattisgarh.",
+      "hi": "भारत वन स्थिति रिपोर्ट (ISFR), 2023 के अनुसार, भारत के शीर्ष तीन वनावरण वाले राज्यों में मध्य प्रदेश, अरुणाचल प्रदेश और छत्तीसगढ़ शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_4_6",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Thorny forests are not found in-",
+      "hi": "कांटेदार जंगल नहीं पाए जाते हैं-"
+    },
+    "options": {
+      "en": [
+        "Karnataka",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कर्नाटक में",
+        "आंध्र प्रदेश में",
+        "तमिलनाडु में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Thorny forests (Thorn Forest) are found in all three states mentioned: Karnataka, Andhra Pradesh, and Tamil Nadu. Therefore, option (e) is the correct answer.",
+      "hi": "कर्नाटक, आंध्र प्रदेश तथा तमिलनाडु तीनों राज्यों में कांटेदार जंगल (Thorn Forest) पाए जाते हैं। अतः विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_5_7",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is the forest cover not more than 75%?",
+      "hi": "निम्न में से किस राज्य में वन का विस्तार 75% से अधिक नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Mizoram",
+        "Nagaland",
+        "Meghalaya",
+        "Madhya Pradesh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मिजोरम",
+        "नगालैंड",
+        "मेघालय",
+        "मध्य प्रदेश",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to ISFR 2023, forest cover percentages are: Mizoram (85.34%), Nagaland (73.72%), Meghalaya (75.65%), and Madhya Pradesh (25.00%). Thus, Nagaland and Madhya Pradesh have less than 75% forest cover.",
+      "hi": "ISFR 2023 के अनुसार, वनावरण प्रतिशत इस प्रकार है: मिजोरम (85.34%), नगालैंड (73.72%), मेघालय (75.65%) और मध्य प्रदेश (25.00%)। अतः नगालैंड और मध्य प्रदेश में वन का विस्तार 75% से अधिक नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_6_8",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "What is the percentage of forest area in the total geographical area of India?",
+      "hi": "भारत के कुल भौगोलिक क्षेत्र में वन क्षेत्र का क्या प्रतिशत है?"
+    },
+    "options": {
+      "en": [
+        "20.7%",
+        "21.7%",
+        "22.7%",
+        "23.7%"
+      ],
+      "hi": [
+        "20.7%",
+        "21.7%",
+        "22.7%",
+        "23.7%"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to ISFR 2023, the current forest cover is 21.76% and tree cover is 3.41% (total 25.17%). The question refers to the data from the 45th BPSC exam (2001).",
+      "hi": "ISFR 2023 के अनुसार, वर्तमान में वनावरण 21.76% तथा वृक्षावरण 3.41% (कुल 25.17%) है। यह प्रश्न 45वीं BPSC परीक्षा (2001) के आंकड़ों पर आधारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_7_9",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which has the maximum percentage of forest area?",
+      "hi": "प्रतिशत अधिकतम वन क्षेत्र है—"
+    },
+    "options": {
+      "en": [
+        "Arunachal",
+        "Himachal",
+        "Mizoram",
+        "Nagaland"
+      ],
+      "hi": [
+        "अरुणाचल में",
+        "हिमाचल में",
+        "मिजोरम में",
+        "नगालैंड में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to ISFR 2023, among the given options, Mizoram has the highest forest cover percentage at 85.34%.",
+      "hi": "ISFR 2023 के अनुसार, दिए गए विकल्पों में मिजोरम के 85.34% भाग पर वनों का विस्तार है, जो सर्वाधिक प्रतिशतता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p22_8_10",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which of the following regions of India do tropical moist evergreen forests not grow?",
+      "hi": "भारत के निम्नलिखित क्षेत्रों में से कहां उष्णकटिबंधीय आर्द्र सदाबहार वन नहीं उगते?"
+    },
+    "options": {
+      "en": [
+        "Eastern Ghats",
+        "Western Ghats",
+        "Andaman Islands",
+        "North-Eastern region",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पूर्वी घाट",
+        "पश्चिमी घाट",
+        "अंडमान द्वीप",
+        "उत्तर-पूर्वी क्षेत्र",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Tropical moist evergreen forests are typically found in areas with high rainfall, such as the Western Ghats, Andaman and Nicobar Islands, and the North-Eastern region. They are not characteristic of the Eastern Ghats.",
+      "hi": "उष्णकटिबंधीय आर्द्र सदाबहार वन मुख्य रूप से अधिक वर्षा वाले क्षेत्रों जैसे पश्चिमी घाट, अंडमान-निकोबार द्वीप समूह और उत्तर-पूर्वी क्षेत्र में पाए जाते हैं। ये पूर्वी घाट की विशेषता नहीं हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p23_1_11",
+    "subject": "Geography",
+    "topic": "Bihar Forest Cover",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "February 2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "According to the India State of Forest Report released in February 2018, what percentage of India's area comes under forest cover?",
+      "hi": "फरवरी, 2018 में जारी भारत में वनों की स्थिति रिपोर्ट के अनुसार, भारत का कितना प्रतिशत भाग वन-क्षेत्र के अंतर्गत आता है?"
+    },
+    "options": {
+      "en": [
+        "23.00%",
+        "23.40%",
+        "24.00%",
+        "24.40%",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "23.00%",
+        "23.40%",
+        "24.00%",
+        "24.40%",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "As per ISFR 2017, the total forest cover was 21.54% and total forest and tree cover was 24.40%. The commission initially marked (d) as correct, which was factually incorrect based on the report's definition of forest cover.",
+      "hi": "ISFR 2017 के अनुसार, देश में कुल वनावरण 21.54% था, जबकि कुल वनावरण एवं वृक्षावरण 24.40% था। आयोग ने विकल्प (d) को सही माना था, जो कि प्रश्नानुसार गलत था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p23_2_12",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Select the forests found in the Western Ghats, North-Eastern region hills, and Andaman and Nicobar Islands.",
+      "hi": "पश्चिमी घाट, उत्तर-पूर्वी क्षेत्र की पहाड़ियों और अंडमान एवं निकोबार द्वीपसमूह में पाए जाने वाले वनों को चुनिए।"
+    },
+    "options": {
+      "en": [
+        "Tropical Thorny Forests",
+        "Tropical Deciduous Forests",
+        "Tropical Evergreen Forests",
+        "Mountain Forests",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "उष्णकटिबंधीय कांटेदार वन",
+        "उष्णकटिबंधीय पतझड़ वन",
+        "उष्णकटिबंधीय सदाबहार वन",
+        "पर्वतीय वन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Tropical Evergreen forests are primarily found in regions with high rainfall, such as the Western Ghats, North-Eastern hills, and the Andaman and Nicobar Islands.",
+      "hi": "उष्णकटिबंधीय सदाबहार वन मुख्य रूप से अधिक वर्षा वाले क्षेत्रों जैसे पश्चिमी घाट, उत्तर-पूर्वी पहाड़ियों और अंडमान एवं निकोबार द्वीपसमूह में पाए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p23_3_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The Pattiseema project is associated with the interlinking of which of the following rivers?",
+      "hi": "पट्टीसीमा परियोजना निम्नलिखित में से किन नदियों के एकीकरण से जुड़ी है?"
+    },
+    "options": {
+      "en": [
+        "Krishna and Kaveri",
+        "Krishna and Godavari",
+        "Godavari and Mahanadi",
+        "Ganga and Brahmaputra",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कृष्णा और कावेरी",
+        "कृष्णा और गोदावरी",
+        "गोदावरी और महानदी",
+        "गंगा और ब्रह्मपुत्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Pattiseema Lift Irrigation Project is designed to interlink the Godavari and Krishna rivers. It was implemented by the Government of Andhra Pradesh.",
+      "hi": "पट्टीसीमा लिफ्ट सिंचाई परियोजना गोदावरी और कृष्णा नदियों के एकीकरण से जुड़ी है। इसे आंध्र प्रदेश सरकार द्वारा कार्यान्वित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p23_4_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The largest part of India's irrigation capacity is met by-",
+      "hi": "भारत की सिंचाई क्षमता का सर्वाधिक भाग पूरा होता है-"
+    },
+    "options": {
+      "en": [
+        "Major projects",
+        "Minor and major projects",
+        "Minor projects",
+        "Medium projects",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वृहद परियोजनाओं से",
+        "लघु एवं वृहद परियोजनाओं से",
+        "लघु परियोजनाओं से",
+        "मध्यम परियोजनाओं से",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The largest part of India's irrigation capacity is fulfilled by minor and major projects. Minor irrigation projects cover areas up to 2000 hectares and include wells, tube wells, and ponds.",
+      "hi": "भारत की सिंचाई क्षमता का सर्वाधिक भाग लघु एवं वृहद परियोजनाओं से पूरा होता है। लघु सिंचाई परियोजना के तहत 2000 हेक्टेयर या उससे कम क्षेत्र की सिंचाई होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p23_5_3",
+    "subject": "Geography",
+    "topic": "Indian Desert (Thar)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The source of the Indira Gandhi Canal, which irrigates the Thar Desert, is-",
+      "hi": "थार मरुस्थल की सिंचाई करने वाली इंदिरा गांधी नहर का उद्गम स्थल है-"
+    },
+    "options": {
+      "en": [
+        "Bhakra Dam",
+        "Hathnikund Barrage",
+        "Harike Barrage",
+        "Ranjit Sagar Dam",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "भाखड़ा बांध",
+        "हथनीकुंड बैराज",
+        "हरिके बैराज",
+        "रणजीत सागर बांध",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indira Gandhi Canal originates from the Harike Barrage in Punjab and flows through several districts of Rajasthan, including Hanumangarh, Bikaner, and Jaisalmer.",
+      "hi": "इंदिरा गांधी नहर हरिके बैराज, पंजाब से निकलती है और राजस्थान के हनुमानगढ़, बीकानेर, जैसलमेर आदि जिलों से होकर बहती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p23_6_4",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is called the longest canal in India?",
+      "hi": "निम्नलिखित में से कौन-सी भारत की सबसे लंबी नहर कहलाती है?"
+    },
+    "options": {
+      "en": [
+        "Sethusamudram Shipping Canal",
+        "Sharda Canal",
+        "Indira Gandhi Canal",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सेतु समुद्रम जलयात्रा नहर",
+        "शारदा नहर",
+        "इंदिरा गांधी नहर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indira Gandhi Canal is the longest canal in India. It originates from the Harike Barrage in Punjab at the confluence of the Sutlej and Beas rivers.",
+      "hi": "इंदिरा गांधी नहर भारत की सबसे लंबी नहर है। यह नहर पंजाब में स्थित हरिके बैराज से निकलती है, जो सतलज और व्यास नदियों के संगम पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p23_7_5",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "For which purpose is water used the most in India?",
+      "hi": "भारत में पानी का सर्वाधिक उपयोग किस प्रयोजन के लिए किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Domestic",
+        "Irrigation",
+        "Industry",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "घरेलू",
+        "सिंचाई",
+        "उद्योग",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In India, the largest share of water consumption is attributed to the irrigation sector, which is essential for agricultural productivity.",
+      "hi": "भारत में पानी का सर्वाधिक उपयोग सिंचाई के लिए किया जाता है, जो कृषि उत्पादकता के लिए अत्यंत आवश्यक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p24_1_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Bhakra-Nangal is a joint project of-",
+      "hi": "भाखड़ा-नांगल एक संयुक्त परियोजना है-"
+    },
+    "options": {
+      "en": [
+        "Haryana-Punjab-Rajasthan",
+        "Haryana-Punjab-Delhi",
+        "Himachal Pradesh-Haryana-Punjab",
+        "Punjab-Delhi-Rajasthan"
+      ],
+      "hi": [
+        "हरियाणा-पंजाब-राजस्थान की",
+        "हरियाणा-पंजाब-दिल्‍ली की",
+        "हिमाचल प्रदेश-हरियाणा-पंजाब की",
+        "पंजाब-दिल्‍ली-राजस्थान की"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Bhakra-Nangal multi-purpose project is a joint venture of the states of Punjab, Haryana, and Rajasthan. It involves the construction of two dams on the Sutlej River near Bhakra and Nangal.",
+      "hi": "भाखड़ा-नांगल बहु-उद्देशीय परियोजना पंजाब, हरियाणा और राजस्थान राज्यों का संयुक्त उपक्रम है। इसके अंतर्गत भाखड़ा और नांगल के पास सतलज नदी पर दो बांधों का निर्माण किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p24_2_2",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "On which river is the Bhakra-Nangal dam built?",
+      "hi": "भाखड़ा-नांगल बांध किस नदी पर बनाया गया है?"
+    },
+    "options": {
+      "en": [
+        "Ravi",
+        "Indus",
+        "Chenab",
+        "Sutlej"
+      ],
+      "hi": [
+        "रावी",
+        "सिंधु",
+        "चिनाब",
+        "सतलज"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Bhakra-Nangal dam is constructed on the Sutlej River.",
+      "hi": "भाखड़ा-नांगल बांध सतलज नदी पर बनाया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p24_3_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the oldest hydroelectric power plant in India?",
+      "hi": "निम्नांकित में से कौन भारत का सबसे पुराना जल-शक्ति उत्पादन केंद्र है?"
+    },
+    "options": {
+      "en": [
+        "Mayurakshi",
+        "Machkund",
+        "Pallivasal",
+        "Shivanasamudra"
+      ],
+      "hi": [
+        "मयूराक्षी",
+        "मचकुंड",
+        "पल्‍लीवासल",
+        "शिवसमुद्रम"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The first hydroelectric plant in India was set up at Sidrapong, Darjeeling in 1897. The Shivanasamudra plant on the Kaveri River in Karnataka was established in 1902, making it the second oldest.",
+      "hi": "भारत का प्रथम जलविद्युत संयंत्र 1897 ई. में दार्जिलिंग के सिद्रापोंग में लगाया गया था। कर्नाटक में कावेरी नदी पर स्थित शिवसमुद्रम में वर्ष 1902 में भारत का दूसरा सबसे पुराना जलविद्युत उत्पादन संयंत्र लगाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p24_4_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "On which river is the Nagarjuna Sagar multi-purpose project located?",
+      "hi": "नागार्जुन सागर बहु-उद्देशीय परियोजना किस नदी पर है?"
+    },
+    "options": {
+      "en": [
+        "Tapti",
+        "Kosi",
+        "Godavari",
+        "Krishna"
+      ],
+      "hi": [
+        "ताप्‍ती",
+        "कोसी",
+        "गोदावरी",
+        "कृष्णा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Nagarjuna Sagar multi-purpose project is built on the Krishna River. It is currently spread across the states of Andhra Pradesh and Telangana.",
+      "hi": "नागार्जुन सागर बहु-उद्देशीय परियोजना कृष्णा नदी पर निर्मित है। वर्तमान में यह परियोजना आंध्र प्रदेश और तेलंगाना, दोनों राज्यों में विस्तारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p24_5_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "On which river is the Hirakud Dam built?",
+      "hi": "हीराकुड बांध कौन-सी नदी पर बनाया गया है?"
+    },
+    "options": {
+      "en": [
+        "Shivnath",
+        "Narmada",
+        "Mahanadi",
+        "Son"
+      ],
+      "hi": [
+        "शिवनाथ",
+        "नर्मदा",
+        "महानदी",
+        "सोन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hirakud Dam is a multi-purpose project built on the Mahanadi River in the state of Odisha. It is the longest earthen dam in the world.",
+      "hi": "हीराकुड बांध ओडिशा राज्य में महानदी पर बनाई गई बहु-उद्देशीय परियोजना है। यह विश्व का सबसे लंबा मिट्टी का बांध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p24_6_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "On which river are the Maithon, Belpahari, and Tilaiya dams built?",
+      "hi": "मैथॉन, बेलपहाड़ी एवं तिलैया बांध किस नदी पर बनाए गए हैं?"
+    },
+    "options": {
+      "en": [
+        "Damodar",
+        "Barakar",
+        "Konar",
+        "Bokaro"
+      ],
+      "hi": [
+        "दामोदर",
+        "बराकर",
+        "कोनार",
+        "बोकारो"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Maithon and Tilaiya dams were built on the Barakar River, a tributary of the Damodar, during the first phase of the Damodar Valley Project. Belpahari dam is proposed on the Damodar River.",
+      "hi": "मैथॉन और तिलैया बांधों का निर्माण दामोदर की सहायक नदी बराकर पर दामोदर नदी घाटी परियोजना के प्रथम चरण में किया गया है, जबकि बेलपहाड़ी बांध का निर्माण दामोदर नदी पर प्रस्तावित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p24_7_2",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "When was the Damodar Valley Corporation established?",
+      "hi": "दामोदर घाटी निगम कब स्थापित हुई?"
+    },
+    "options": {
+      "en": [
+        "1950",
+        "1954",
+        "1948",
+        "1947"
+      ],
+      "hi": [
+        "1950",
+        "1954",
+        "1948",
+        "1947"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Damodar Valley Corporation was established on July 7, 1948, under the Damodar Valley Corporation Act passed in March 1948.",
+      "hi": "दामोदर घाटी निगम की स्थापना 7 जुलाई, 1948 को दामोदर घाटी निगम अधिनियम के तहत हुई थी, जिसे मार्च 1948 में पारित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p25_1_1",
+    "subject": "Geography",
+    "topic": "Bihar Rivers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Prime Minister Narendra Modi recently laid the foundation stone for the Mandal Dam project on which river?",
+      "hi": "प्रधानमंत्री नरेंद्र मोदी ने हाल ही में मंडल बांध परियोजना की नींव किस नदी पर बनाने के लिए रखी थी?"
+    },
+    "options": {
+      "en": [
+        "Kosi",
+        "Burhi Gandak",
+        "Phalgu",
+        "North Koel",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कोसी",
+        "बूढ़ी गंडक",
+        "फल्गु",
+        "उत्तरी कोयल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "On January 5, 2019, PM Narendra Modi laid the foundation stone for the North Koel (Mandal Dam) irrigation and drinking water project in Medininagar, Palamu district, Jharkhand. This project is built on the North Koel River, a tributary of the Sone River.",
+      "hi": "5 जनवरी, 2019 को प्रधानमंत्री नरेंद्र मोदी ने झारखंड के पलामू जिले के मेदिनीनगर में उत्तरी कोयल (मंडल डैम) परियोजना के सिंचाई एवं पेयजल योजनाओं का शिलान्यास किया। यह परियोजना उत्तरी कोयल (सोन नदी की सहायक नदी) पर निर्मित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p25_2_2",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "66th Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "66th Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which state is the Rana Pratap Sagar Hydroelectric Project on the Chambal River located?",
+      "hi": "चंबल नदी पर राणा प्रताप सागर जलविद्युत परियोजना किस राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Chhattisgarh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मध्य प्रदेश",
+        "राजस्थान",
+        "उत्तर प्रदेश",
+        "छत्तीसगढ़",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Rana Pratap Sagar Hydroelectric Project is located on the Chambal River. It is related to the Chambal Valley Development Project and is situated in Rajasthan.",
+      "hi": "राणा प्रताप सागर जलविद्युत परियोजना चंबल नदी पर स्थित है। यह चंबल घाटी विकास योजना से संबंधित है। यह परियोजना राजस्थान में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p25_3_3",
+    "subject": "Geography",
+    "topic": "Inter-State River Disputes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Teacher (9th-10th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In 1954, the Kosi Irrigation and Hydroelectric Project agreement was signed between which two countries?",
+      "hi": "1954 में किन दो देशों के बीच कोसी सिंचाई एवं जलविद्युत परियोजना समझौता हस्ताक्षरित हुआ था?"
+    },
+    "options": {
+      "en": [
+        "India and Bangladesh",
+        "India and China",
+        "India and Nepal",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भारतवर्ष और बांग्लादेश",
+        "भारतवर्ष और चीन",
+        "भारतवर्ष और नेपाल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Kosi Irrigation and Hydroelectric Project agreement was signed between India and Nepal in 1954. The Gandak project agreement between India and Nepal was signed in 1959.",
+      "hi": "भारतवर्ष और नेपाल के बीच वर्ष 1954 में कोसी सिंचाई एवं जलविद्युत परियोजना समझौता हस्ताक्षरित हुआ था। भारत और नेपाल के बीच गंडक परियोजना पर वर्ष 1959 में हस्ताक्षर हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p25_4_1",
+    "subject": "Geography",
+    "topic": "Bihar Agriculture & Cropping Pattern",
+    "source": {
+      "exam": "BPSC",
+      "stage": "43rd (Pre)",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "43rd (Pre)",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Double cropping in agriculture refers to growing...",
+      "hi": "कृषि में युग्म पैदावार का आशय ..... को उगाने से है।"
+    },
+    "options": {
+      "en": [
+        "Two crops in different seasons",
+        "Two crops together",
+        "One crop with another crop",
+        "None of these"
+      ],
+      "hi": [
+        "विभिन्न मौसमों पर दो फसल",
+        "एक ही साथ दो फसल",
+        "अन्य फसल के साथ एक फसल",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Double cropping in agriculture means growing two crops one after another on the same land within a crop year, i.e., two crops in different seasons. For example, growing spring barley, winter wheat, or potato before the main crops of rice and maize.",
+      "hi": "कृषि में युग्म पैदावार (Double Cropping) का आशय है-एक फसल वर्ष के अंतर्गत एक ही भूमि पर एक के बाद एक फसल उगाना, अर्थात विभिन्न मौसमों पर दो फसल उगाना। उदाहरणस्वरूप, इसके अंतर्गत चावल और मक्का की मुख्य फसलों से पहले बसंत जौ, शीतकालीन गेहूं या आलू की फसल लगाकर कुल दो क्रमवार फसल उगाना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p25_5_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "64th (Pre)",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "64th (Pre)",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a way to increase productivity in agriculture?",
+      "hi": "निम्न में से कौन-सा एक कृषि में उत्पादकता बढ़ाने का रास्ता है?"
+    },
+    "options": {
+      "en": [
+        "Efficient irrigation",
+        "Quality seeds",
+        "Use of pesticides",
+        "Use of fertilizers",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कुशल सिंचाई",
+        "गुणवत्तायुक्त बीज",
+        "कीटनाशकों का प्रयोग",
+        "उर्वरकों का प्रयोग",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "All the given options are ways to increase productivity in agriculture. Therefore, more than one option is correct.",
+      "hi": "दिए गए विकल्पों में सभी कृषि में उत्पादकता बढ़ाने के रास्ते हैं। अतः एक से अधिक विकल्प सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p25_6_1",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "64th (Pre)",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "64th (Pre)",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following best describes the nature of the 'Green Revolution' of the late 1960s?",
+      "hi": "निम्न में से कौन-सा एक, 20वीं शताब्दी के साठवें दशक के अंतिम दौर की ‘हरित क्रांति’ की प्रकृति का सबसे उचित वर्णन करता है?"
+    },
+    "options": {
+      "en": [
+        "Excessive cultivation of green vegetables",
+        "Intensive Agricultural District Programme",
+        "High Yielding Variety Programme",
+        "Seed-Fertilizer-Water technology",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "हरी सब्जियों की अत्यधिक खेती",
+        "गहन कृषि जिला कार्यक्रम",
+        "उच्च उपज किस्म कार्यक्रम",
+        "बीज-उर्वरक-जल तकनीकी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Green Revolution in India is considered to have started from the 1960s when the use of High Yielding Seeds began. Additionally, emphasis was placed on the increased use of fertilizers and the development of water technology (irrigation facilities).",
+      "hi": "भारत में हरित क्रांति का प्रारंभ 1960 के दशक से हुआ माना जाता है, जब भारत में उच्च उत्पादक बीजों (High Yielding Seeds) का प्रयोग प्रारंभ हुआ। इसके अतिरिक्त उर्वरकों का अधिक प्रयोग एवं जल तकनीकी (सिंचाई सुविधा) के पर्याप्त विकास पर भी विशेष बल दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p25_7_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "TRE 3.0",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "TRE 3.0",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who is credited with the 'Green Revolution' in India?",
+      "hi": "भारत में ‘हरित क्रांति’ का श्रेय किसे जाता है?"
+    },
+    "options": {
+      "en": [
+        "Dr. M. S. Swaminathan",
+        "Dr. V. Kurien",
+        "Shri Sunderlal Bahuguna",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डॉ. एम. एस. स्वामीनाथन",
+        "डॉ. वी. कुरियन",
+        "श्री. सुन्दरलाल बहुगुणा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Green Revolution in India started in the 1960s. Dr. M.S. Swaminathan is known as the father of the Green Revolution in India.",
+      "hi": "1960 के दशक में भारत में हरित क्रांति की शुरुआत हुई। डॉ. एम.एस. स्वामीनाथन को भारत की हरित क्रांति के जनक के रूप में जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p26_1_3",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What is correct regarding the Second Green Revolution in India?<br>1. Its goal is to further increase the production of wheat and rice in areas that have already benefited from the Green Revolution.<br>2. Its goal is to expand seeds, water, fertilizers, and technology to areas that have not yet benefited from the Green Revolution.<br>3. Its goal is to increase the production of crops other than those used at the beginning of the Green Revolution.<br>4. Its goal is to integrate crop production with animal husbandry, social forestry, and fisheries.<br>Select the correct answer from the code given below-",
+      "hi": "भारत में द्वितीय हरित क्रांति के संबंध में क्या सही है?<br>1. इसका लक्ष्य हरित क्रांति से पूर्व में ही लाभान्वित हो चुके क्षेत्रों में गेहूं एवं चावल के उत्पादन में और वृद्धि करना है।<br>2. इसका लक्ष्य हरित क्रांति से अब तक लाभान्वित न हो सकने वाले क्षेत्रों में बीज, पानी, उर्वरक, तकनीक का विस्तार करना है।<br>3. इसका लक्ष्य हरित क्रांति के प्रारंभ में प्रयुक्त हो चुकी फसलों को छोड़कर अन्य फसलों के उत्पादन में वृद्धि करना है।<br>4. इसका लक्ष्य पशुपालन, सामाजिक वानिकी तथा मत्स्यपालन के साथ शस्योत्पादन का समाकलन करना है।<br>नीचे दिए गए कूट में से सही उत्तर चुनिए-"
+    },
+    "options": {
+      "en": [
+        "(a) 1 and 2",
+        "(b) 2 and 3",
+        "(c) 2 and 4",
+        "(d) 1 and 4"
+      ],
+      "hi": [
+        "(a) 1 व 2",
+        "(b) 2 व 3",
+        "(c) 2 व 4",
+        "(d) 1 व 4"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Second Green Revolution aims to expand technology and inputs to previously unreached areas and integrate crop production with animal husbandry, social forestry, and fisheries. It does not exclude the crops used in the first Green Revolution.",
+      "hi": "द्वितीय हरित क्रांति का लक्ष्य हरित क्रांति से अब तक लाभान्वित न हो सकने वाले क्षेत्रों में बीज, पानी, उर्वरक एवं तकनीक का विस्तार करना और पशुपालन, सामाजिक वानिकी तथा मत्स्यपालन के साथ शस्योत्पादन का समाकलन करना है। इसमें प्रथम हरित क्रांति की फसलों को छोड़ने की बात नहीं कही गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p26_2_4",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Select the components of the Green Revolution with the help of the given code:<br>1. High-yielding variety seeds<br>2. Irrigation<br>3. Rural electrification<br>4. Rural roads and marketing<br>Code:",
+      "hi": "दिए गए कूट की सहायता से हरित-क्रांति के घटक चुनिए:<br>1. उच्च उत्पादन देने वाली किस्म के बीज<br>2. सिंचाई<br>3. ग्रामीण विद्युतीकरण<br>4. ग्रामीण सड़कें और विपणन<br>कूट:"
+    },
+    "options": {
+      "en": [
+        "(a) Only 1 and 2",
+        "(b) Only 1, 2 and 3",
+        "(c) Only 1, 2 and 4",
+        "(d) All four"
+      ],
+      "hi": [
+        "(a) केवल 1 और 2",
+        "(b) केवल 1, 2 और 3",
+        "(c) केवल 1, 2 और 4",
+        "(d) सभी चारों"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Green Revolution in India, starting in the 1960s, primarily focused on high-yielding variety (HYV) seeds, fertilizers, and irrigation to boost agricultural productivity.",
+      "hi": "भारत में 1960 के दशक में उच्च उत्पादन देने वाली किस्म के बीजों, उर्वरक, सिंचाई और अन्य तकनीकी प्रयोगों को बढ़ावा देना हरित क्रांति के नाम से जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p26_3_5",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The success of the Green Revolution depends on the availability of the following:<br>(a) High-yielding variety of seeds<br>(b) Adequate irrigation facilities<br>(c) Chemical fertilizers and pesticides<br>(d) None of these",
+      "hi": "हरित क्रांति की सफलता निम्नलिखित की उपलब्धता पर निर्भर है-<br>(a) बीजों की उच्च पैदावार किस्म<br>(b) पर्याप्त सिंचाई सुविधाएं<br>(c) रासायनिक उर्वरक एवं कीटनाशक<br>(d) इनमें से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "(a) High-yielding variety of seeds",
+        "(b) Adequate irrigation facilities",
+        "(c) Chemical fertilizers and pesticides",
+        "(d) None of these"
+      ],
+      "hi": [
+        "(a) बीजों की उच्च पैदावार किस्म",
+        "(b) पर्याप्त सिंचाई सुविधाएं",
+        "(c) रासायनिक उर्वरक एवं कीटनाशक",
+        "(d) इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Although all four elements (seeds, fertilizers, pesticides, irrigation) are necessary, high-yielding variety (HYV) seeds played the most crucial role in bringing about the Green Revolution.",
+      "hi": "हरित क्रांति के लिए यद्यपि चारों तत्व आवश्यक हैं, तथापि उच्च उत्पादकता वाले बीजों ने हरित क्रांति लाने में अहम भूमिका निभाई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p26_4_6",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Rainbow Revolution is related to-",
+      "hi": "इंद्रधनुषीय क्रांति का संबंध है-"
+    },
+    "options": {
+      "en": [
+        "(a) Green Revolution",
+        "(b) White Revolution",
+        "(c) Blue Revolution",
+        "(d) All of the above"
+      ],
+      "hi": [
+        "(a) हरित क्रांति से",
+        "(b) श्वेत क्रांति से",
+        "(c) नीली क्रांति से",
+        "(d) उपर्युक्त सभी से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Rainbow Revolution, introduced in the National Agriculture Policy of 2000, encompasses all agricultural revolutions including Green, White, Yellow, Blue, Red, Golden, Brown, and Silver revolutions.",
+      "hi": "28 जुलाई, 2000 को घोषित नई राष्ट्रीय कृषि नीति के तहत इंद्रधनुषीय क्रांति की परिकल्पना की गई, जिसके अंतर्गत कृषि क्षेत्र से संबंधित सभी क्रांतियों (हरित, श्वेत, पीली, नीली, लाल, सुनहरी, भूरी व रजत) को शामिल किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p26_5_7",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Due to the Green Revolution, the production of which of the following crops increased the most?",
+      "hi": "हरित क्रांति के कारण निम्नलिखित फसलों में से किसके उत्पादन में सर्वाधिक वृद्धि हुई?"
+    },
+    "options": {
+      "en": [
+        "(a) Paddy",
+        "(b) Wheat",
+        "(c) Maize",
+        "(d) Sugarcane"
+      ],
+      "hi": [
+        "(a) धान",
+        "(b) गेहूं",
+        "(c) मक्का",
+        "(d) गन्ना"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Green Revolution in India, which began in the 1960s with HYV seeds, saw the highest growth rate in the production of wheat.",
+      "hi": "भारत में हरित क्रांति के कारण गेहूं के उत्पादन में वृद्धि की अधिकतम दर देखी गई। इसकी शुरुआत 1960 के दशक में उच्च उपज वाली किस्म (HYV) के बीजों से हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p26_6_1",
+    "subject": "Geography",
+    "topic": "Bihar Agriculture & Cropping Pattern",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "According to the 4th Advance Estimate, what is the total production of wheat in India in the year 2020-21?",
+      "hi": "चतुर्थ अग्रिम अनुमान के अनुसार, वर्ष 2020-21 में भारत में गेहूं का कुल उत्पादन कितना है?"
+    },
+    "options": {
+      "en": [
+        "(a) 109.5 million tonnes",
+        "(b) 209.5 million tonnes",
+        "(c) 401.5 million tonnes",
+        "(d) 201.23 million tonnes",
+        "(e) None of the above/More than one of the above"
+      ],
+      "hi": [
+        "(a) 109.5 मिलियन टन",
+        "(b) 209.5 मिलियन टन",
+        "(c) 401.5 मिलियन टन",
+        "(d) 201.23 मिलियन टन",
+        "(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "As per the 4th Advance Estimate for 2020-21, the total wheat production in India was 109.5 million tonnes. In 2024-25, it was reported as 117.9 million tonnes.",
+      "hi": "चतुर्थ अग्रिम अनुमान के अनुसार वर्ष 2020-21 में भारत में गेहूं का कुल उत्पादन 109.5 मिलियन टन था। वर्ष 2024-25 में यह 117.9 मिलियन टन रहा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p26_7_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The largest wheat-producing state in India is-",
+      "hi": "भारत का अधिकतम गेहूं उत्पादक राज्य है-"
+    },
+    "options": {
+      "en": [
+        "(a) Haryana",
+        "(b) Uttar Pradesh",
+        "(c) Punjab",
+        "(d) Bihar"
+      ],
+      "hi": [
+        "(a) हरियाणा",
+        "(b) उत्तर प्रदेश",
+        "(c) पंजाब",
+        "(d) बिहार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Uttar Pradesh is the largest wheat-producing state in India.",
+      "hi": "उत्तर प्रदेश भारत का सर्वाधिक गेहूं उत्पादक राज्य है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_1_3",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest wheat producing state in India?",
+      "hi": "भारत में सबसे अधिक गेहूं उत्पादक राज्य है-"
+    },
+    "options": {
+      "en": [
+        "Punjab",
+        "Haryana",
+        "Uttar Pradesh",
+        "Bihar"
+      ],
+      "hi": [
+        "पंजाब",
+        "हरियाणा",
+        "उत्तर प्रदेश",
+        "बिहार"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Uttar Pradesh is the largest wheat producing state in India, followed by Madhya Pradesh and Punjab.",
+      "hi": "उत्तर प्रदेश भारत का सबसे बड़ा गेहूं उत्पादक राज्य है, जिसके बाद मध्य प्रदेश और पंजाब का स्थान आता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_2_4",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Since independence, India has made the most progress in the production of-",
+      "hi": "स्वतंत्रता प्राप्ति के बाद से भारत ने सर्वाधिक प्रगति की है-"
+    },
+    "options": {
+      "en": [
+        "Rice production",
+        "Pulses production",
+        "Jute production",
+        "Wheat production"
+      ],
+      "hi": [
+        "चावल के उत्पादन में",
+        "दालों के उत्पादन में",
+        "पटसन के उत्पादन में",
+        "गेहूं के उत्पादन में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "After the arrival of the Green Revolution in the 1960s, India achieved the most significant progress in wheat production.",
+      "hi": "1960 के दशक में हरित क्रांति के आगमन के बाद, भारत ने गेहूं के उत्पादन में सर्वाधिक प्रगति की है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_3_5",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which fertilizer will you use for wheat cultivation?",
+      "hi": "गेहूं की खेती के लिए कौन-से उर्वरक का उपयोग करेंगे?"
+    },
+    "options": {
+      "en": [
+        "Nitrogen",
+        "Potassium",
+        "Copper",
+        "Iron"
+      ],
+      "hi": [
+        "नाइट्रोजन",
+        "पोटैशियम",
+        "तांबा",
+        "लोहा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Nitrogenous fertilizers, which are found in urea, are used for wheat cultivation.",
+      "hi": "गेहूं की खेती के लिए नाइट्रोजन युक्त उर्वरक का उपयोग किया जाता है, जो यूरिया में मिलता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_4_1",
+    "subject": "Geography",
+    "topic": "Bihar Agriculture & Cropping Pattern",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a Kharif crop?",
+      "hi": "निम्नलिखित में से कौन-सी खरीफ फसल है?"
+    },
+    "options": {
+      "en": [
+        "Sugarcane",
+        "Barley",
+        "Gram",
+        "Wheat"
+      ],
+      "hi": [
+        "गन्ना",
+        "जौ",
+        "चना",
+        "गेहूं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sugarcane is technically an annual cash crop, but it is classified under the Kharif season due to its high temperature and water requirements.",
+      "hi": "गन्ना तकनीकी रूप से एक वार्षिक नकदी फसल है, लेकिन इसे अधिक तापमान और जल की मांग के कारण खरीफ मौसम के अंतर्गत रखा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_5_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which is the most important food crop in India according to the area under cultivation?",
+      "hi": "खेती के अंतर्गत क्षेत्र के अनुसार, भारत में सबसे महत्वपूर्ण खाद्य फसल कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "Wheat",
+        "Maize",
+        "Barley",
+        "Rice"
+      ],
+      "hi": [
+        "गेहूं",
+        "मक्का",
+        "जौ",
+        "चावल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the Economic Survey 2024-25, rice is sown on the largest agricultural area in India compared to wheat.",
+      "hi": "आर्थिक समीक्षा 2024-25 के अनुसार, भारत में चावल की बुवाई सबसे बड़े कृषि क्षेत्र पर की जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_6_3",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "CDPO"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "CDPO",
+    "q": {
+      "en": "Which of the following crops had the largest area in India in 2020?",
+      "hi": "2020 में भारत में निम्नलिखित फसलों में से किसका रकबा सर्वाधिक था?"
+    },
+    "options": {
+      "en": [
+        "Pulses",
+        "Coarse cereals",
+        "Wheat",
+        "Rice (Paddy)",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "दाल",
+        "मोटे अनाज",
+        "गेहूं",
+        "चावल (धान)",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Rice has the largest area under cultivation among all crops in India.",
+      "hi": "भारत में उगाई जाने वाली फसलों में चावल का रकबा सर्वाधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_7_4",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Name the 'Rice Bowl' region of India-",
+      "hi": "भारत के ‘चावल के कटोरे’ क्षेत्र का नाम बताएं-"
+    },
+    "options": {
+      "en": [
+        "Kerala and Tamil Nadu",
+        "Krishna-Godavari Delta region",
+        "North-Eastern region",
+        "Indo-Gangetic plain"
+      ],
+      "hi": [
+        "केरल और तमिलनाडु",
+        "कृष्णा-गोदावरी डेल्टा क्षेत्र",
+        "पूर्वोत्तर क्षेत्र",
+        "सिंधु-गंगा का मैदान"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Krishna-Godavari Delta region in Andhra Pradesh is known as the 'Rice Bowl' of India.",
+      "hi": "आंध्र प्रदेश के कृष्णा-गोदावरी डेल्टा क्षेत्र को भारत का ‘चावल का कटोरा’ कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p27_8_5",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Choose the correct ascending order of rice production in Indian states for the year 2018-19.",
+      "hi": "भारत के राज्यों को वर्ष 2018-19 के चावल उत्पादन के सही आरोही क्रम में चुनें।"
+    },
+    "options": {
+      "en": [
+        "Punjab, Uttar Pradesh, Rajasthan, Haryana, Madhya Pradesh",
+        "Uttar Pradesh, Punjab, Haryana, Madhya Pradesh, Rajasthan",
+        "Rajasthan, Haryana, Madhya Pradesh, Punjab, Uttar Pradesh",
+        "Punjab, Rajasthan, Haryana, Madhya Pradesh, Uttar Pradesh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पंजाब, उत्तर प्रदेश, राजस्थान, हरियाणा, मध्य प्रदेश",
+        "उत्तर प्रदेश, पंजाब, हरियाणा, मध्य प्रदेश, राजस्थान",
+        "राजस्थान, हरियाणा, मध्य प्रदेश, पंजाब, उत्तर प्रदेश",
+        "पंजाब, राजस्थान, हरियाणा, मध्य प्रदेश, उत्तर प्रदेश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The question asks for ascending order, but none of the provided options correctly represent the production data for 2018-19, hence the answer is 'None of the above/More than one of the above'.",
+      "hi": "प्रश्न में आरोही क्रम पूछा गया है, लेकिन दिए गए विकल्पों में से कोई भी 2018-19 के उत्पादन आंकड़ों का सही प्रतिनिधित्व नहीं करता है, इसलिए सही उत्तर 'उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p28_1_6",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Consider the following states:<br>1. Punjab<br>2. Uttar Pradesh<br>3. Andhra Pradesh<br>4. West Bengal<br>Choose the correct ascending order of the above as rice-producing states in India.",
+      "hi": "निम्नलिखित राज्यों पर विचार करें-<br>1. पंजाब<br>2. उत्तर प्रदेश<br>3. आंध्र प्रदेश<br>4. पश्चिम बंगाल<br>भारत में चावल उत्पादक राज्यों के रूप में उपर्युक्त के सही आरोही क्रम को चुनें।"
+    },
+    "options": {
+      "en": [
+        "West Bengal, Punjab, Andhra Pradesh, Uttar Pradesh",
+        "West Bengal, Uttar Pradesh, Andhra Pradesh, Punjab",
+        "Andhra Pradesh, Uttar Pradesh, West Bengal, Punjab",
+        "Andhra Pradesh, Punjab, Uttar Pradesh, West Bengal",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पश्चिम बंगाल, पंजाब, आंध्र प्रदेश, उत्तर प्रदेश",
+        "पश्चिम बंगाल, उत्तर प्रदेश, आंध्र प्रदेश, पंजाब",
+        "आंध्र प्रदेश, उत्तर प्रदेश, पश्चिम बंगाल, पंजाब",
+        "आंध्र प्रदेश, पंजाब, उत्तर प्रदेश, पश्चिम बंगाल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the 2024-25 data from the UPAg portal, the ascending order of rice production for these states is Andhra Pradesh < Punjab < West Bengal < Uttar Pradesh. Therefore, option (e) is the correct answer.",
+      "hi": "UPAg (उपज) पोर्टल पर उपलब्ध वर्ष 2024-25 के आंकड़ों के अनुसार, इन राज्यों का चावल उत्पादन में आरोही क्रम आंध्र प्रदेश < पंजाब < पश्चिम बंगाल < उत्तर प्रदेश है। अतः वर्तमान में विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p28_2_1",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest cotton-producing state in India?",
+      "hi": "भारत का सबसे बड़ा कपास उत्पादक राज्य है-"
+    },
+    "options": {
+      "en": [
+        "Maharashtra",
+        "Gujarat",
+        "Punjab",
+        "Haryana",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "महाराष्ट्र",
+        "गुजरात",
+        "पंजाब",
+        "हरियाणा",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the exam, Maharashtra was the largest producer. According to 2023-24 data, Gujarat is the leading cotton producer, followed by Maharashtra and Telangana.",
+      "hi": "परीक्षा के समय महाराष्ट्र सबसे बड़ा उत्पादक था। वर्ष 2023-24 के आंकड़ों के अनुसार, गुजरात भारत का अग्रणी कपास उत्पादक राज्य है, जिसके बाद महाराष्ट्र और तेलंगाना का स्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p28_3_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "In which state of India is the average production of cotton the highest?",
+      "hi": "भारत में किस राज्य में कपास का औसतन उत्पादन सर्वाधिक है?"
+    },
+    "options": {
+      "en": [
+        "West Bengal",
+        "Bihar",
+        "Assam",
+        "Andhra Pradesh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पश्चिम बंगाल",
+        "बिहार",
+        "असम",
+        "आंध्र प्रदेश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Agricultural Statistics at a Glance 2024, Gujarat had the highest cotton productivity (574 kg/hectare) in 2023-24.",
+      "hi": "एग्रीकल्चरल स्टैटिस्टिक्स ऐट ए ग्लांस, 2024 के अनुसार, वर्ष 2023-24 में गुजरात (574 किग्रा/हेक्टेयर) में कपास की सर्वाधिक उत्पादकता पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p28_4_1",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "What is the correct sequence of four sugarcane-producing states in India in decreasing order?",
+      "hi": "भारत में चार गन्ना उत्पादक राज्यों का घटते हुए (Decreasing Order) क्रम में सही अनुक्रम है-"
+    },
+    "options": {
+      "en": [
+        "Maharashtra, Uttar Pradesh, Tamil Nadu, Andhra Pradesh",
+        "Uttar Pradesh, Maharashtra, Tamil Nadu, Andhra Pradesh",
+        "Maharashtra, Uttar Pradesh, Andhra Pradesh, Tamil Nadu",
+        "Uttar Pradesh, Maharashtra, Andhra Pradesh, Tamil Nadu"
+      ],
+      "hi": [
+        "महाराष्ट्र, उत्तर प्रदेश, तमिलनाडु, आंध्र प्रदेश",
+        "उत्तर प्रदेश, महाराष्ट्र, तमिलनाडु, आंध्र प्रदेश",
+        "महाराष्ट्र, उत्तर प्रदेश, आंध्र प्रदेश, तमिलनाडु",
+        "उत्तर प्रदेश, महाराष्ट्र, आंध्र प्रदेश, तमिलनाडु"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Based on 2023-24 data, the top sugarcane-producing states are Uttar Pradesh > Maharashtra > Karnataka > Tamil Nadu > Gujarat.",
+      "hi": "वर्ष 2023-24 के आंकड़ों के आधार पर गन्ना उत्पादक शीर्ष पांच राज्य हैं- उत्तर प्रदेश > महाराष्ट्र > कर्नाटक > तमिलनाडु > गुजरात।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p28_5_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which states of India is sugarcane produced the most?",
+      "hi": "भारत के किन राज्यों में गन्ना सबसे ज्यादा पैदा होता है?"
+    },
+    "options": {
+      "en": [
+        "Bihar and Uttar Pradesh",
+        "Uttar Pradesh and Rajasthan",
+        "Andhra Pradesh and Jammu-Kashmir",
+        "Punjab and Himachal Pradesh"
+      ],
+      "hi": [
+        "बिहार एवं उत्तर प्रदेश",
+        "उत्तर प्रदेश एवं राजस्थान",
+        "आंध्र प्रदेश एवं जम्मू-कश्मीर",
+        "पंजाब एवं हिमाचल प्रदेश"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Agricultural Statistics at a Glance 2024, the top sugarcane-producing states include Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, and Gujarat.",
+      "hi": "Agricultural Statistics at a Glance, 2024 के अनुसार, सर्वाधिक गन्ना उत्पादक राज्यों में उत्तर प्रदेश, महाराष्ट्र, कर्नाटक, तमिलनाडु और गुजरात प्रमुख हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p28_6_3",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states of India is called the 'Sugar Bowl'?",
+      "hi": "भारत के निम्न राज्यों में से किसे 'चीनी का कटोरा' कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Bihar",
+        "Haryana",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "उत्तर प्रदेश",
+        "महाराष्ट्र",
+        "बिहार",
+        "हरियाणा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Uttar Pradesh is known as the 'Sugar Bowl' of India. It is the largest producer of sugarcane and, as per 2024-25 data, also the largest producer of sugar.",
+      "hi": "उत्तर प्रदेश को भारत का 'चीनी का कटोरा' कहा जाता है। यह गन्ने का सबसे बड़ा उत्पादक है और वर्ष 2024-25 के आंकड़ों के अनुसार, चीनी का भी सबसे बड़ा उत्पादक राज्य है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p29_1_1",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which is the most suitable crop for dry land?",
+      "hi": "शुष्क भूमि के लिए सर्वाधिक उचित फसल कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "Sugarcane",
+        "Jute",
+        "Wheat",
+        "Groundnut"
+      ],
+      "hi": [
+        "गन्ना",
+        "जूट",
+        "गेहूं",
+        "मूंगफली"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Groundnut is the most suitable rain-fed Kharif crop for dry regions. Wheat is a temperate Rabi crop requiring irrigation, and sugarcane is a tropical crop requiring irrigated or humid conditions.",
+      "hi": "शुष्क भूमि के लिए सर्वाधिक उचित फसल मूंगफली है। यह शुष्क प्रदेशों की वर्षा-आधारित खरीफ फसल है, जबकि गेहूं और गन्ना सिंचाई की सुविधा वाले क्षेत्रों की फसलें हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p29_2_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "What was the total production of oilseeds in India in the year 2013-14?",
+      "hi": "वर्ष 2013-14 में भारत में तिलहनों का कुल उत्पादन क्या है?"
+    },
+    "options": {
+      "en": [
+        "34.32 million tonnes",
+        "43.34 million tonnes",
+        "20.89 million tonnes",
+        "30.72 million tonnes",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "34.32 मिलियन टन",
+        "43.34 मिलियन टन",
+        "20.89 मिलियन टन",
+        "30.72 मिलियन टन",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The total production of oilseeds in India in 2013-14 was approximately 32.7 million tonnes. Since this value was not among the options, the question is starred.",
+      "hi": "वर्ष 2013-14 में भारत में तिलहनों का कुल उत्पादन लगभग 32.7 मिलियन टन था। चूंकि यह विकल्प में नहीं था, इसलिए प्रश्न स्टार-चिह्नित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p29_3_1",
+    "subject": "Geography",
+    "topic": "Bihar Agriculture",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following coffee producing regions is not in Karnataka?",
+      "hi": "निम्न कॉफी उत्पादक क्षेत्रों में से कौन-सा क्षेत्र कर्नाटक में नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Chikmagalur",
+        "Coorg",
+        "Baba Budangiri",
+        "Pulney",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चिकमगलूर",
+        "कूर्ग",
+        "बाबा बूदनगिरि",
+        "पुलनेज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Pulney (Palani) hills are located in Tamil Nadu, not Karnataka. Chikmagalur, Coorg, and Baba Budangiri are well-known coffee-producing regions in Karnataka.",
+      "hi": "पुलनेज (पलानी) पहाड़ियां तमिलनाडु में स्थित हैं, न कि कर्नाटक में। चिकमगलूर, कूर्ग और बाबा बूदनगिरि कर्नाटक के प्रमुख कॉफी उत्पादक क्षेत्र हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p29_4_1",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "On which of the following hills are there no tea plantations?",
+      "hi": "निम्नलिखित में से किस पहाड़ी पर चाय बागान नहीं हैं?"
+    },
+    "options": {
+      "en": [
+        "Kanan Devan",
+        "Nilgiri",
+        "Darjeeling",
+        "Girnar",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कानन देवन",
+        "नीलगिरि",
+        "दार्जिलिंग",
+        "गिरनार",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Girnar hills are located in Gujarat, where tea plantations have not been developed. Kanan Devan, Nilgiri, and Darjeeling are famous for tea cultivation.",
+      "hi": "गिरनार पर्वत गुजरात में स्थित है, जहाँ चाय बागानों का विकास नहीं हुआ है। कानन देवन, नीलगिरि और दार्जिलिंग चाय उत्पादन के लिए प्रसिद्ध हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p29_5_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "India is the best producer and consumer of-",
+      "hi": "भारत सर्वश्रेष्ठ उत्पादक एवं उपभोक्ता है-"
+    },
+    "options": {
+      "en": [
+        "Rice",
+        "Tea",
+        "Oilseeds",
+        "Pulses"
+      ],
+      "hi": [
+        "चावल",
+        "चाय",
+        "तिलहन",
+        "दाल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "India is the leading producer and consumer of pulses. Despite being the largest producer, India also imports pulses due to high domestic demand.",
+      "hi": "भारत दाल के उत्पादन एवं उपभोग में अग्रणी है। अत्यधिक घरेलू मांग के कारण, भारत विश्व में सर्वाधिक उत्पादन करने के बावजूद दाल का आयात भी करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p29_6_3",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "India produces more than its requirement of-",
+      "hi": "भारत अपनी आवश्यकता से अधिक उत्पादन करता है-"
+    },
+    "options": {
+      "en": [
+        "Tea",
+        "Cereals",
+        "Petroleum",
+        "Petro-chemicals"
+      ],
+      "hi": [
+        "चाय",
+        "अनाज",
+        "पेट्रोलियम",
+        "पेट्रो-रसायन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "India is a major exporter of tea and produces more than its domestic requirement. It is one of the top tea-exporting countries in the world.",
+      "hi": "भारत चाय का अपनी आवश्यकता से अधिक उत्पादन करता है और एक प्रमुख निर्यातक देश है। विश्व के चाय निर्यातक देशों में भारत का स्थान प्रमुख है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p30_1_1",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>1. Crops sown in the rainy season are called Rabi crops.<br>2. Paddy, maize, soybean, groundnut, and cotton are Rabi crops.<br>3. Crops grown in the winter season are called Kharif crops.<br>Which of the above statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:<br>1. जो फसलें वर्षा ऋतु में बोई जाती हैं, रबी की फसलें कहलाती हैं।<br>2. धान, मक्का, सोयाबीन, मूंगफली और कपास रबी की फसलें हैं।<br>3. शीत ऋतु में उगाई जाने वाली फसलें खरीफ की फसलें कहलाती हैं।<br>ऊपर दिए गए कथनों में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "Only 1 and 2",
+        "Only 1 and 3",
+        "None of the above"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Crops sown in the rainy season are called Kharif crops, while those sown in the winter season are called Rabi crops. Paddy, maize, soybean, groundnut, and cotton are examples of Kharif crops.",
+      "hi": "वर्षा ऋतु में बोई जाने वाली फसलों को खरीफ तथा शीत ऋतु में बोई जाने वाली फसलों को रबी की फसल कहते हैं। धान, मक्का, सोयाबीन, मूंगफली और कपास आदि खरीफ की फसलें हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p30_2_2",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II:<br>List-I (Revolution) |<br>List-II (Product)<br>A. Grey Revolution | 1. Onion production<br>B. Pink Revolution |<br>2. Tomato and meat production<br>C. Silver Revolution |<br>3. Egg production<br>D. Red Revolution |<br>4. Fertilizer",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए:<br>सूची-I (क्रांति) |<br>सूची-II (उत्पाद)<br>A. धूसर क्रांति | 1. प्याज का उत्पादन<br>B. गुलाबी क्रांति |<br>2. टमाटर और मांस उत्पादन<br>C. रजत क्रांति |<br>3. अंडे का उत्पादन<br>D. लाल क्रांति |<br>4. उर्वरक (फर्टिलाइजर)"
+    },
+    "options": {
+      "en": [
+        "A-1, B-4, C-2, D-3",
+        "A-4, B-1, C-3, D-2",
+        "A-3, B-1, C-4, D-2",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "A-1, B-4, C-2, D-3",
+        "A-4, B-1, C-3, D-2",
+        "A-3, B-1, C-4, D-2",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct matches are: Grey Revolution - Fertilizer, Pink Revolution - Onion production, Silver Revolution - Egg production, Red Revolution - Tomato and meat production.",
+      "hi": "सही सुमेलन इस प्रकार है: धूसर क्रांति - उर्वरक, गुलाबी क्रांति - प्याज का उत्पादन, रजत क्रांति - अंडे का उत्पादन, लाल क्रांति - टमाटर एवं मांस का उत्पादन।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p30_3_3",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest jute-producing state in India?",
+      "hi": "भारत का सर्वाधिक पटसन-उत्पादक राज्य है-"
+    },
+    "options": {
+      "en": [
+        "Andhra Pradesh",
+        "Bihar",
+        "Tamil Nadu",
+        "West Bengal"
+      ],
+      "hi": [
+        "आंध्र प्रदेश",
+        "बिहार",
+        "तमिलनाडु",
+        "पश्चिम बंगाल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "West Bengal is the largest jute-producing state in India. According to 2023-24 data, out of 9692.31 thousand bales of jute produced in India, 7865.70 thousand bales were produced in West Bengal.",
+      "hi": "भारत का सर्वाधिक पटसन उत्पादक राज्य पश्चिम बंगाल है। वर्ष 2023-24 के आंकड़ों के अनुसार, भारत में कुल 9692.31 हजार गांठ जूट का उत्पादन हुआ, जिसमें 7865.70 हजार गांठ जूट का उत्पादन पश्चिम बंगाल में हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p30_4_4",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which state is the largest producer of coarse cereals in India?",
+      "hi": "भारत का कौन-सा राज्य मोटा अनाज का सबसे बड़ा उत्पादक है?"
+    },
+    "options": {
+      "en": [
+        "Rajasthan",
+        "Maharashtra",
+        "Tamil Nadu",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "राजस्थान",
+        "महाराष्ट्र",
+        "तमिलनाडु",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to 2023-24 data, the top three coarse cereal-producing states in India are Rajasthan, Karnataka, and Madhya Pradesh, respectively.",
+      "hi": "वर्ष 2023-24 के आंकड़ों के अनुसार, भारत में शीर्ष तीन मोटे अनाज के उत्पादक राज्य क्रमशः राजस्थान, कर्नाटक तथा मध्य प्रदेश हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p30_5_5",
+    "subject": "Geography",
+    "topic": "Indian Agriculture (Revolutions)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a leguminous crop?",
+      "hi": "निम्नलिखित में से कौन-सी एक फलीदार फसल है?"
+    },
+    "options": {
+      "en": [
+        "Pulses",
+        "Jowar",
+        "Bajra",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दलहन",
+        "ज्वार",
+        "बाजरा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Pulses (Dalhan) are leguminous crops, which are known for their ability to fix nitrogen in the soil.",
+      "hi": "दलहन फलीदार फसलें होती हैं, जो मिट्टी में नाइट्रोजन स्थिरीकरण के लिए जानी जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
   }
 ];

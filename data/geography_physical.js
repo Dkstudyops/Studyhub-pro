@@ -170,5 +170,171 @@ window.STUDYHUB_SHARDS["geography_physical.js"] = [
       "hi": "नासा के <i>मैरीनर 10</i> अंतरिक्ष यान ने 1974–75 में बुध के विशाल <b>कैलोरिस बेसिन</b> (~1,550 किमी चौड़ा) की तस्वीर ली—यह टक्कर इतनी भीषण थी कि भूकंपीय तरंगें ग्रह के ठीक विपरीत हिस्से पर केंद्रित होकर वहाँ ऊबड़-खाबड़ 'केओटिक टेरेन' बना गईं। साथ ही, बुध की कक्षा के सूक्ष्म विचलन (पेरीहिलियन प्रीसेशन) की सटीक व्याख्या करके 1915 में अल्बर्ट आइंस्टीन के सामान्य सापेक्षता सिद्धांत ने अपनी पहली बड़ी वैज्ञानिक पुष्टि प्राप्त की थी।"
     },
     "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p19_4_3",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "11th-12th",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "11th-12th",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following regions is not landslide-prone?",
+      "hi": "निम्नलिखित क्षेत्रों में से कौन-सा भूस्खलन-प्रवृत्त (प्रोन) नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Western Ghats",
+        "Eastern Ghats",
+        "Himalayan region",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पश्चिमी घाट",
+        "पूर्वी घाट",
+        "हिमालयी क्षेत्र",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Western Ghats, Eastern Ghats, and the Himalayan region all exhibit conditions that make them prone to landslides.",
+      "hi": "प्रश्नगत विकल्पों में पश्चिमी घाट, पूर्वी घाट तथा हिमालयी क्षेत्र सभी में भूस्खलन-प्रवृत्त की दशाएं पाई जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p21_3_7",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "53rd to 55th Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "53rd to 55th Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "What are the plants that grow in salt-rich soil called?",
+      "hi": "पौधे, जो नमक-युक्त मिट्टी में उगते हैं, को क्या कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "Xerophyte",
+        "Hydrophyte",
+        "Halophyte",
+        "Succulent"
+      ],
+      "hi": [
+        "जिरोफाइट",
+        "हाइड्रोफाइट",
+        "हैलोफाइट",
+        "सक्यूलेंट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Halophytes are plants that are adapted to grow in saline or salt-rich soil conditions.",
+      "hi": "लवणमृदोद्‌भिद (Halophyte) उन पादपों को कहते हैं, जो लवणतायुक्त मिट्टी में पैदा होते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
+  },
+  {
+    "id": "gc_geography_p21_6_1",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "71st Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "71st Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "According to the India State of Forest Report 2023 (ISFR 2023):<br>1. The total forest and tree cover of the country is 15% of the geographical area.<br>2. The top three states with the largest Recorded Forest Area (RFA) are Jharkhand, Andaman and Nicobar, and Manipur.<br>3. The highest tree cover is found in Maharashtra state, followed by Rajasthan and Uttar Pradesh.<br>Which of the above is/are correct?",
+      "hi": "भारत वन स्थिति रिपोर्ट 2023 (ISFR 2023) के अनुसार:<br>1. देश का कुल वन और वृक्ष आवरण देश के भौगोलिक क्षेत्र का 15% है।<br>2. सबसे बड़े दर्ज वन क्षेत्र (आरएफए) वाले शीर्ष तीन राज्य झारखंड, अंडमान और निकोबार और मणिपुर हैं।<br>3. सबसे अधिक वृक्षावरण महाराष्ट्र राज्य में पाया गया है और उसके बाद राजस्थान और उत्तर प्रदेश का स्थान है।<br>उपर्युक्त में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2",
+        "2 and 3",
+        "Only 3",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1 और 2",
+        "2 और 3",
+        "केवल 3",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to ISFR 2023, total forest and tree cover is 25.17%. The top three states by RFA are Madhya Pradesh, Maharashtra, and Odisha. The top three states for tree cover are Maharashtra, Rajasthan, and Uttar Pradesh.",
+      "hi": "ISFR-2023 के अनुसार, कुल वनावरण तथा वृक्षावरण 25.17% है। RFA के आधार पर शीर्ष तीन राज्य मध्य प्रदेश, महाराष्ट्र और ओडिशा हैं। वृक्षावरण में शीर्ष तीन राज्य महाराष्ट्र, राजस्थान और उत्तर प्रदेश हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Physical & Env"
   }
 ];
