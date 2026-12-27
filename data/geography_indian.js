@@ -2525,5 +2525,6277 @@ window.STUDYHUB_SHARDS["geography_indian.js"] = [
       "hi": "कार्बनिक कृषि (Organic Farming) शब्द की रचना सबसे पहले 1940 में लॉर्ड नॉर्थबर्न ने अपनी पुस्तक 'लुक टू द लैंड' में की थी, जिसने टिकाऊ कृषि के लिए दार्शनिक आधार रखा जो खेत को एक मशीन के बजाय एक जीवित जीव के रूप में देखता है।"
     },
     "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p1_1_1",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "India's area is 2.4% of the world's area, but it has-",
+      "hi": "भारत का क्षेत्रफल संसार के क्षेत्रफल का 2.4% है, परंतु इसकी-"
+    },
+    "options": {
+      "en": [
+        "16% population of the entire human race.",
+        "17% population of the entire human race.",
+        "18% population of the entire human race.",
+        "28% population of the entire human race.",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "संपूर्ण मानव जाति की 16% जनसंख्या है।",
+        "संपूर्ण मानव जाति की 17% जनसंख्या है।",
+        "संपूर्ण मानव जाति की 18% जनसंख्या है।",
+        "संपूर्ण मानव जाति की 28% जनसंख्या है।",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the time of the original exam, option (b) was correct. According to UNFPA State of World Population report, India's current population is roughly 17.78% (approx 18%) of the world total. Since options have changed over time with updated census/estimates, it is updated to more than one or nearest correct context.",
+      "hi": "प्रश्नकाल के दौरान विकल्प (b) सही उत्तर था। भारत का क्षेत्रफल 32,87,469 वर्ग किमी है जो संसार के समस्त स्थलीय क्षेत्रफल का लगभग 2.4 प्रतिशत है। यूएनएफपीए की रिपोर्ट के अनुसार भारत में विश्व की लगभग 17.78% जनसंख्या निवास करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p1_2_1",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "BAO",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "BAO",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Through which of the following states does the Tropic of Cancer not pass?",
+      "hi": "निम्नलिखित में से किस राज्य से कर्क रेखा नहीं गुजरती है?"
+    },
+    "options": {
+      "en": [
+        "Rajasthan",
+        "Odisha",
+        "Tripura",
+        "None of the above"
+      ],
+      "hi": [
+        "राजस्थान",
+        "ओडिशा",
+        "त्रिपुरा",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram. Odisha is not among these states.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों (गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा तथा मिजोरम) से गुजरती है। ओडिशा से कर्क रेखा नहीं गुजरती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p1_3_2",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "India is extended between-",
+      "hi": "भारत विस्तृत है-"
+    },
+    "options": {
+      "en": [
+        "37°17'53\" N and 8°6'28\" S",
+        "37°17'53\" N and 8°4'28\" S",
+        "37°17'53\" N and 8°28\" N",
+        "None of the above"
+      ],
+      "hi": [
+        "37°17'53\" उ. तथा 8°6'28\" द. के बीच",
+        "37°17'53\" उ. तथा 8°4'28\" द. के बीच",
+        "37°17'53\" उ. तथा 8°28' उ. के बीच",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The mainland of India extends between 8°4' N and 37°6' N latitudes, and 68°7' E and 97°25' E longitudes. Since none of the given option combinations match this exact factual extent, none of the above is correct.",
+      "hi": "भारत की मुख्य भूमि का विस्तार 8°4' उत्तरी अक्षांश से 37°6' उत्तरी अक्षांश तथा 68°7' पूर्वी देशांतर से 97°25' पूर्वी देशांतर के मध्य है। अतः स्पष्ट है कि कोई भी विकल्प सही नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p1_4_3",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following cities is situated to the north of the Tropic of Cancer?",
+      "hi": "निम्नलिखित नगरों में से कौन-सा नगर कर्क रेखा के उत्तर में अवस्थित है?"
+    },
+    "options": {
+      "en": [
+        "Bhopal",
+        "Aizawl",
+        "Ranchi",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भोपाल",
+        "आइजोल",
+        "रांची",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Among the given cities, Aizawl (Mizoram) is situated to the north of the Tropic of Cancer, whereas Bhopal (Madhya Pradesh) and Ranchi (Jharkhand) lie to the south of the Tropic of Cancer.",
+      "hi": "दिए गए नगरों में आइजोल (मिजोरम) नगर कर्क रेखा के उत्तर में स्थित है, जबकि भोपाल (मध्य प्रदेश) एवं रांची (झारखंड) कर्क रेखा के दक्षिण में स्थित नगर हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p1_5_1",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE-3",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "How much ahead is Indian Standard Time (IST) from Greenwich Mean Time (GMT)?",
+      "hi": "ग्रीनविच माध्य समय (जी.एम.टी.) से भारतीय मानक समय (आई.एस.टी.) कितना आगे रहता है?"
+    },
+    "options": {
+      "en": [
+        "05 1/2 hours",
+        "06 hours",
+        "05 hours",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "05½ घंटे",
+        "06 घंटे",
+        "05 घंटे",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Indian Standard Time (IST) is 5 1/2 hours (5 hours 30 minutes) ahead of Greenwich Mean Time. 82.5° E longitude is taken as the Standard Meridian of India.",
+      "hi": "भारत का मानक समय ग्रीनविच माध्य समय से 5½ घंटे (5 घंटे, 30 मिनट) आगे है। भारत में 82.5°E देशांतर को मानक मध्याह्न रेखा माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p1_6_2",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE-3",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "On which meridian is the Indian Standard Time adopted?",
+      "hi": "किस रेखांश पर भारतीय मानक समय अपनाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "78.5° East",
+        "82.5° East",
+        "87.5° East",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "78.5° पूर्व",
+        "82.5° पूर्व",
+        "87.5° पूर्व",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Indian Standard Time is calculated on the basis of 82.5° E longitude passing through Mirzapur / Allahabad in Uttar Pradesh.",
+      "hi": "भारत का मानक समय 82.5° पूर्वी देशांतर रेखा को माना जाता है जो उत्तर प्रदेश के मिर्जापुर/प्रयागराज के पास से गुजरती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p1_7_3",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The difference between Indian Standard Time (IST) and Greenwich Mean Time (GMT) is found to be-",
+      "hi": "भारतीय मानक समय (IST) एवं ग्रीनविच माध्य समय (GMT) में अंतर पाया जाता है-"
+    },
+    "options": {
+      "en": [
+        "+ 4 hours",
+        "+ 5 hours",
+        "- 5 hours",
+        "- 4 hours",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "+ 4 घंटे",
+        "+ 5 घंटे",
+        "- 5 घंटे",
+        "- 4 घंटे",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The exact time difference between IST and GMT is +5 hours 30 minutes. Since +5 1/2 hours is not among the choices (only +5 hours is given without minutes), standard examination evaluation often considers nuances, but the exact difference is +5 hours 30 minutes.",
+      "hi": "भारतीय मानक समय (IST) ग्रीनविच माध्य समय (GMT) से 5 घंटे 30 मिनट (+5:30) आगे है। विकल्पों में निकटतम सही मान +5 घंटे दिया गया है, किंतु सटीक अंतर 5.5 घंटे होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p2_1_4",
+    "subject": "Geography",
+    "topic": "Minerals & Resources of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "On which plateau do the Tropic of Cancer and the Indian Standard Time (IST) line intersect each other?",
+      "hi": "किस पठार पर कर्क-रेखा तथा भारतीय मानक समय रेखा एक-दूसरे को काटती हैं?"
+    },
+    "options": {
+      "en": [
+        "Malwa plateau",
+        "Bundelkhand plateau",
+        "Baghelkhand plateau",
+        "None of the above"
+      ],
+      "hi": [
+        "मालवा पठार",
+        "बुंदेलखंड पठार",
+        "बघेलखंड पठार",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Tropic of Cancer and the Indian Standard Time meridian intersect each other on the Baghelkhand plateau in Chhattisgarh. The Tropic of Cancer passes through 8 states of India, while the IST line passes through Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, and Andhra Pradesh.",
+      "hi": "बघेलखंड पठार (छत्तीसगढ़) पर कर्क रेखा और भारतीय मानक समय रेखा एक-दूसरे को काटती हैं। कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है, जबकि भारतीय मानक देशांतर रेखा उत्तर प्रदेश, मध्य प्रदेश, छत्तीसगढ़, ओडिशा तथा आंध्र प्रदेश से गुजरती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p2_2_1",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the boundary line between India and China called?",
+      "hi": "भारत और चीन के बीच सीमा-रेखा को क्या कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "McMahon Line",
+        "Radcliffe Line",
+        "Indira Point",
+        "Durand Line",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मैकमोहन रेखा",
+        "रेडक्लिफ रेखा",
+        "इंदिरा प्वॉइंट",
+        "डूरंड रेखा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The north-eastern boundary of India and China is demarcated by the McMahon Line. This line was determined in 1914 by Sir Henry McMahon.",
+      "hi": "भारत और चीन की उत्तर-पूर्वी सीमा का सीमांकन मैकमोहन रेखा करती है। इस रेखा का निर्धारण वर्ष 1914 में सर हेनरी मैकमोहन द्वारा किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p2_3_2",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the states of India share their borders with Myanmar?",
+      "hi": "म्यांमार के साथ भारत के किन राज्यों की सीमाएं मिलती हैं?"
+    },
+    "options": {
+      "en": [
+        "Manipur, Mizoram, Nagaland, Tripura",
+        "Arunachal Pradesh, Nagaland, Manipur, Mizoram",
+        "Arunachal Pradesh, Assam, Manipur, Mizoram",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मणिपुर, मिजोरम, नगालैंड, त्रिपुरा",
+        "अरुणाचल प्रदेश, नगालैंड, मणिपुर, मिजोरम",
+        "अरुणाचल प्रदेश, असम, मणिपुर, मिजोरम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Arunachal Pradesh, Nagaland, Manipur, and Mizoram are the Indian states that share international boundaries with Myanmar.",
+      "hi": "अरुणाचल प्रदेश, नगालैंड, मणिपुर और मिजोरम ऐसे राज्य हैं, जिनकी सीमाएं म्यांमार को स्पर्श करती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p2_4_3",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following countries has the longest land boundary with India?",
+      "hi": "निम्नलिखित देशों में से किसकी भारत के साथ सबसे अधिक लंबी सीमा है?"
+    },
+    "options": {
+      "en": [
+        "Pakistan",
+        "Myanmar",
+        "Bangladesh",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "पाकिस्तान",
+        "म्यांमार",
+        "बांग्लादेश",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "India shares its longest land border with Bangladesh, measuring 4096.70 km. Assam, West Bengal, Mizoram, Meghalaya, and Tripura share borders with Bangladesh.",
+      "hi": "भारत की सबसे लंबी सीमा बांग्लादेश के साथ लगती है, जिसकी लंबाई 4096.70 किमी. है। असम, पश्चिम बंगाल, मिजोरम, मेघालय और त्रिपुरा इसके साथ सीमा साझा करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p2_5_4",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher / Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher / Headmaster",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How many states of India share a common border with both Pakistan and Bangladesh?",
+      "hi": "भारत के कितने राज्यों की सामान्य सीमा (कॉमन बॉर्डर) पाकिस्तान एवं बांग्लादेश के साथ है?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "7",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "6",
+        "5",
+        "7",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "States sharing borders with Pakistan are Jammu and Kashmir, Ladakh, Punjab, Rajasthan, and Gujarat. States sharing borders with Bangladesh are Assam, West Bengal, Mizoram, Meghalaya, and Tripura. None of the states are common to both lists, hence option (e) is correct.",
+      "hi": "पाकिस्तान के साथ सीमा बनाने वाले राज्य/केंद्रशासित प्रदेश जम्मू-कश्मीर, लद्दाख, पंजाब, राजस्थान और गुजरात हैं। बांग्लादेश के साथ सीमा बनाने वाले राज्य असम, पश्चिम बंगाल, मिजोरम, मेघालय और त्रिपुरा हैं। अत: सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p2_6_1",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Hard",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements and identify the correct ones:<br>I. The Greater Himalayas are known for their continuity.<br>II. The Lesser Himalayas are known for their breadth and longitudinal valleys.<br>III. The Shiwaliks are the outer Himalayas and are the youngest in origin.<br>Select the correct answer using the code given below:",
+      "hi": "निम्न कथनों पर विचार कीजिए और सही की पहचान कीजिए:<br>I. ग्रेटर हिमालय अपनी निरंतरता के लिए जाना जाता है।<br>II. निम्न हिमालय अपनी व्यापकता और अनुप्रस्थ घाटियों के लिए जाना जाता है।<br>III. शिवालिक, बाह्य हिमालय है जो उत्पत्ति में सबसे नवीनतम है।<br>नीचे दिए गए कूट से सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Only I and II",
+        "Only II and III",
+        "Only I and III",
+        "All of the above",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Greater Himalayas are known for their continuity from west to east. The Shiwaliks represent the outermost range of the Himalayas and are the youngest in origin. Thus, statements I and III are correct, while statement II is incorrect because Lesser Himalayas are known for longitudinal valleys (Duns), not transverse valleys.",
+      "hi": "ग्रेटर हिमालय, पश्चिम से पूर्व तक अपनी निरंतरता के लिए जाना जाता है। शिवालिक, बाह्य हिमालय है जो कि उत्पत्ति की दृष्टि से सबसे नवीनतम है। इस प्रकार कथन I और III सही हैं, जबकि कथन II सही नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p3_1_3",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "According to geographical area, arrange the following physical (physiographic) units of India in ascending order:<br>1. Central Highlands<br>2. Great Plains<br>3. Coastal Plains<br>4. Northern Mountains<br>Select the correct answer using the code given below:",
+      "hi": "भौगोलिक क्षेत्रफल के अनुसार, भारत की निम्नलिखित भौतिक (फिजियोग्राफिक) इकाइयों को आरोही क्रम में व्यवस्थित कीजिए -<br>1. केंद्रीय उच्चभाग<br>2. महान मैदान<br>3. तटीय मैदान<br>4. उत्तरी पर्वत<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "3, 1, 2, 4",
+        "1, 2, 3, 4",
+        "2, 4, 1, 3",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "3, 1, 2, 4",
+        "1, 2, 3, 4",
+        "2, 4, 1, 3",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The ascending order of India's physical units by geographical area is Coastal Plains, Central Highlands, Great Plains, and Northern Mountains. Thus, the correct sequence is 3, 1, 2, 4.",
+      "hi": "भौगोलिक क्षेत्रफल के अनुसार भारत की भौतिक इकाइयों का आरोही क्रम तटीय मैदान, केंद्रीय उच्चभाग, महान मैदान और उत्तरी पर्वत है। अतः सही क्रम 3, 1, 2, 4 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p3_2_4",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The Indian subcontinent was originally a part of which of the following in the east?",
+      "hi": "भारतीय उपमहाद्वीप पूर्व में मूलतः एक भाग था-"
+    },
+    "options": {
+      "en": [
+        "Tethys Sea",
+        "Gondwanaland",
+        "Pangaea",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "टेथिस का",
+        "गोंडवाना लैंड का",
+        "पैंजिया का",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to continental drift theory and plate tectonics, the Indian subcontinent was a part of a massive landmass called Gondwanaland, which split during the Jurassic-Cretaceous period.",
+      "hi": "महाद्वीपीय विस्थापन सिद्धांत और प्लेट टेक्टोनिक सिद्धांत के अनुसार, भारतीय उपमहाद्वीप एक विशाल भू-भाग का हिस्सा था, जिसे गोंडवाना लैंड कहते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p3_3_5",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The Southern Peninsular Highlands are a part of ________.",
+      "hi": "दक्षिणी प्रायद्वीपीय उच्च भूमि ________ का भाग है।"
+    },
+    "options": {
+      "en": [
+        "Gondwanaland",
+        "Laurasia Land",
+        "Antarctic Continent",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गोंडवाना लैंड",
+        "लॉरेशिया लैंड",
+        "अंटार्कटिका महाद्वीप",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Southern Peninsular Highlands are part of Gondwanaland, which mainly includes parts of Madhya Pradesh, Andhra Pradesh, Telangana, and Maharashtra.",
+      "hi": "दक्षिणी प्रायद्वीपीय उच्चभूमि गोंडवाना लैंड का भाग है। इसमें मुख्यतः मध्य प्रदेश, आंध्र प्रदेश, तेलंगाना तथा महाराष्ट्र आदि के कुछ हिस्से शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p3_4_1",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The foothill region of the Himalayas is-",
+      "hi": "हिमालय का पर्वत पदीय प्रदेश है-"
+    },
+    "options": {
+      "en": [
+        "Trans-Himalayas",
+        "Shivalik",
+        "Greater Himalayas",
+        "Aravalli"
+      ],
+      "hi": [
+        "ट्रांस-हिमालय",
+        "शिवालिक",
+        "वृहद हिमालय",
+        "अरावली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The foothill region of the Himalayas is the Shivalik range, which is the southernmost range of the Himalayas.",
+      "hi": "हिमालय का पर्वत पदीय प्रदेश शिवालिक श्रेणी के दक्षिण में स्थित है। ये हिमालय की सबसे दक्षिणी श्रेणियां हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p3_5_2",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Arrange the following ranges from north to south:<br>1. Ladakh<br>2. Karakoram<br>3. Pir Panjal<br>4. Zaskar<br>Select the correct answer using the code given below:",
+      "hi": "निम्नलिखित श्रेणियों को उत्तर से दक्षिण की ओर क्रम में व्यवस्थित कीजिए :<br>1. लद्दाख<br>2. काराकोरम<br>3. पीर पंजाल<br>4. जांस्कर<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "1, 3, 2, 4",
+        "2, 1, 4, 3",
+        "3, 4, 1, 2",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1, 3, 2, 4",
+        "2, 1, 4, 3",
+        "3, 4, 1, 2",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct north-to-south sequence of these mountain ranges in the Himalayas is Karakoram, Ladakh, Zaskar, and Pir Panjal.",
+      "hi": "लद्दाख, काराकोरम, पीरपंजाल तथा जांस्कर पर्वत श्रेणियों का उत्तर से दक्षिण की ओर का सही क्रम - काराकोरम, लद्दाख, जास्कर और पीरपंजाल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p3_6_3",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The Shivalik range was formed in-",
+      "hi": "शिवालिक श्रेणी का निर्माण हुआ-"
+    },
+    "options": {
+      "en": [
+        "Eogene",
+        "Paleozoic",
+        "Mesozoic",
+        "Cenozoic"
+      ],
+      "hi": [
+        "इयोजोइक में",
+        "पैलियोजोइक में",
+        "मेसोजोइक में",
+        "सेनोजोइक में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Shivalik or Outer Himalayas were formed during the Neogene period of the Cenozoic era, mainly in the Pliocene epoch, approximately 5.33 to 2.58 million years ago.",
+      "hi": "शिवालिक या बाह्य हिमालय का निर्माण सेनोजोइक महाकल्प के नियोसिन कल्प के मुख्यतः प्लायोसीन युग में 5.33 – 2.58 मिलियन वर्ष पूर्व हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_1_4",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Someshwar range is a part of which of the following mountain ranges?",
+      "hi": "सोमेश्वर श्रेणी निम्नलिखित पर्वत श्रेणियों में से किसका एक भाग है?"
+    },
+    "options": {
+      "en": [
+        "Satpura range",
+        "Vindhyan range",
+        "Eastern Ghats",
+        "Shivalik range",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सतपुड़ा श्रेणी",
+        "विंध्याचल श्रेणी",
+        "पूर्वी घाट",
+        "शिवालिक श्रेणी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Someshwar range is a part of the Shivalik or outer sub-Himalayas. The Himalayas can be divided into three parallel structural zones based on age and folding intensity: Greater Himalayas, Lesser Himalayas, and Outer Himalayas (Shivalik).",
+      "hi": "सोमेश्वर श्रेणी, शिवालिक श्रेणी या बाह्य उप-हिमालय का एक भाग है। हिमालय को निर्माण की आयु तथा वलनों की तीव्रता के आधार पर तीन समांतर संरचनात्मक क्षेत्रों (वृहत् हिमालय, लघु हिमालय और बाह्य उप हिमालय) में बांटा जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_2_5",
+    "subject": "Geography",
+    "topic": "Natural Vegetation of India",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the share of mountains in the total land area of India?",
+      "hi": "भारत के कुल भूमि-क्षेत्र में पर्वतों का हिस्सा है।"
+    },
+    "options": {
+      "en": [
+        "30 percent",
+        "27 percent",
+        "40 percent",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "30 प्रतिशत",
+        "27 प्रतिशत",
+        "40 प्रतिशत",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mountains account for approximately 29 to 30 percent of India's total land area. Plateaus cover about 28 percent and plains cover about 43 percent.",
+      "hi": "भारत की कुल भूमि-क्षेत्र में पर्वतों का हिस्सा लगभग 29/30 प्रतिशत है। पठारी भाग लगभग 28 प्रतिशत तथा मैदानी भाग लगभग 43 प्रतिशत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_3_6",
+    "subject": "Geography",
+    "topic": "Himalayan Peaks",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "At the eastern end of the Greater Himalayas, i.e. Himadri, is located-",
+      "hi": "वृहत् हिमालय अर्थात हिमाद्रि के पूर्वी छोर पर है-"
+    },
+    "options": {
+      "en": [
+        "Garo Hills",
+        "Nanga Parbat",
+        "Khasi Hills",
+        "Namcha Barwa",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "गारो पहाड़ी",
+        "नंगा पर्वत",
+        "खासी पहाड़ी",
+        "नामचा बरवा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Namcha Barwa is a mountain in the Himalayan range in southeastern Tibet. It is located at the easternmost extremity of the Himalayas and is the 28th highest mountain in the world.",
+      "hi": "‘नामचा बरवा’ दक्षिणी-पूर्वी तिब्बत में हिमालय पर्वतमाला का एक पर्वत है। यह पर्वत हिमालय के सबसे पूर्वी छोर पर स्थित है और यह विश्व का 28वां सबसे ऊंचा पर्वत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_4_7",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following lesser Himalayan mountain ranges does the Atal Tunnel cross?",
+      "hi": "निम्न हिमालय पर्वत श्रेणियों में से किस पर्वत श्रेणी को अटल टनल पार करती है?"
+    },
+    "options": {
+      "en": [
+        "Zaskar",
+        "Western Pir Panjal",
+        "Ladakh",
+        "Eastern Pir Panjal",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जांस्कर",
+        "पश्चिमी पीर पंजाल",
+        "लद्दाख",
+        "पूर्वी पीर पंजाल",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 9.02 km long 'Atal Tunnel' is built in Himachal Pradesh across the Leh-Manali highway in the Eastern Pir Panjal range of the Himalayas. It provides all-weather connectivity to Ladakh and Lahaul-Spiti valley.",
+      "hi": "9.02 किमी. लंबी ‘अटल टनल’ हिमालय के पूर्वी पीर पंजाल श्रृंखला में लेह-मनाली हाईवे पर हिमाचल प्रदेश में बनाई गई है। यह रणनीतिक रूप से महत्वपूर्ण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_5_8",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the length of Atal Tunnel, Rohtang, Himachal Pradesh?",
+      "hi": "अटल सुरंग, रोहतांग, हिमाचल प्रदेश की लंबाई कितनी है?"
+    },
+    "options": {
+      "en": [
+        "8.02 km",
+        "9.02 km",
+        "10.02 km",
+        "11.02 km",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "8.02 किमी.",
+        "9.02 किमी.",
+        "10.02 किमी.",
+        "11.02 किमी.",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The length of the Atal Tunnel in Rohtang, Himachal Pradesh is 9.02 kilometers.",
+      "hi": "अटल सुरंग, रोहतांग, हिमाचल प्रदेश की लंबाई 9.02 किलोमीटर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_6_9",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Zoji-la tunnel will connect which of the following places?",
+      "hi": "जोजि-ला सुरंग निम्नलिखित में से किन स्थानों को जोड़ेगी?"
+    },
+    "options": {
+      "en": [
+        "Manali and Jammu",
+        "Manali and Lahaul-Spiti valley",
+        "Srinagar and Leh",
+        "Srinagar and Jammu",
+        "None of the above"
+      ],
+      "hi": [
+        "मनाली एवं जम्मू",
+        "मनाली एवं लाहौल-स्पीति घाटी",
+        "श्रीनगर एवं लेह",
+        "श्रीनगर एवं जम्मू",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Zoji-la tunnel connects Srinagar (Kashmir Valley) and Leh (Ladakh), ensuring all-weather road connectivity across the Zoji La pass.",
+      "hi": "जोजि-ला सुरंग श्रीनगर (कश्मीर घाटी) और लेह (लद्दाख) के मध्य प्रत्येक मौसम में सुनिश्चित सड़क संपर्क उपलब्ध कराएगी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_7_1",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following mountain ranges divides the Gangetic plain and the Deccan plateau?",
+      "hi": "निम्नलिखित पर्वत श्रेणियों में से कौन गंगा के मैदान एवं दक्‍कन पठार को विभाजित करती है?"
+    },
+    "options": {
+      "en": [
+        "Vindhyan range",
+        "Himalayan range",
+        "Aravalli range",
+        "Eastern Ghats",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "विंध्याचल श्रेणी",
+        "हिमालय श्रेणी",
+        "अरावली श्रेणी",
+        "पूर्वी घाट",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Vindhyan range is bounded by the Central Highlands to the south and the Aravallis to the northwest. This range acts as a dividing line between the Gangetic plain and the Deccan plateau.",
+      "hi": "विंध्याचल श्रेणी दक्षिण में मध्य उच्‍च भूमि तथा उत्तर-पश्चिम में अरावली से घिरी है। यह श्रेणी गंगा के मैदान एवं दक्‍कन पठार को विभाजित करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p4_8_2",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which hills are adjacent to Kanyakumari?",
+      "hi": "कन्याकुमारी से सटी पहाड़ियां हैं?"
+    },
+    "options": {
+      "en": [
+        "Anaimalai Hills",
+        "Nilgiri Hills",
+        "Cardamom Hills",
+        "Shevaroy Hills",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अन्‍नामलाई पहाड़ियां",
+        "नीलगिरि पहाड़ियां",
+        "कार्डामम पहाड़ियां",
+        "शेवरॉय पहाड़ियां",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Cardamom Hills (Yela Mala) are the southernmost mountain hills of India, located near Kanyakumari in the southern Western Ghats.",
+      "hi": "कार्डामम पहाड़ियां (इлаयची की पहाड़ियां) भारत की सबसे दक्षिणी पर्वत श्रृंखला हैं, जो कन्याकुमारी के पास स्थित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_1_3",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Anaimudi, Cardamom Hills and Palani Hills meet at-",
+      "hi": "अन्नामलाई, इलायची की पहाड़ी और पालनी की पहाड़ी मिलती हैं-"
+    },
+    "options": {
+      "en": [
+        "Anaimudi",
+        "Kalsubai",
+        "Dodabetta",
+        "Pushpagiri"
+      ],
+      "hi": [
+        "अनाइमुडी में",
+        "कलसूबाई में",
+        "डोड्डाबेट्टा में",
+        "पुष्पगिरि में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Anaimudi serves as a nodal point for three hill ranges: Cardamom Hills to the south, Anaimalai Hills to the north, and Palani Hills to the north-east.",
+      "hi": "अनाइमुडी तीन पहाड़ियों का केंद्र बिंदु है। दक्षिण की ओर इलायची की पहाड़ियां, उत्तर की ओर अन्नामलाई की पहाड़ियां तथा उत्तर-पूर्व की ओर पालनी की पहाड़ियां हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_2_4",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "On which of the following hills does the Eastern Ghats meet the Western Ghats?",
+      "hi": "निम्नलिखित किस पहाड़ी पर पूर्वी घाट, पश्चिमी घाट से मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Palani Hill",
+        "Anaimudi Hill",
+        "Nilgiri Hills",
+        "Shevaroy Hill",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पालनी पहाड़ी",
+        "अनाइमुडी पहाड़ी",
+        "नीलगिरि पहाड़ी",
+        "शेवरॉय पहाड़ी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Nilgiri Hills are situated at the meeting point of the Eastern Ghats and the Western Ghats of the Indian Peninsula. They are also known as the Blue Mountains, with Doddabetta being their highest peak.",
+      "hi": "नीलगिरि पहाड़ियां भारतीय प्रायद्वीप के पूर्वी घाट तथा पश्चिमी घाट के मिलन बिंदु पर स्थित हैं। नीलगिरि पहाड़ियों को ब्लू माउंटेन्स भी कहा जाता है, जिसकी सर्वाधिक ऊंची चोटी डोड्डाबेट्टा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_3_5",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Where the Eastern Ghats and Western Ghats meet, which of the following hills are located?",
+      "hi": "जहां पूर्वी घाट और पश्चिमी घाट मिलते हैं, वहां निम्नलिखित में से कौन-सी पहाड़ियां अवस्थित हैं?"
+    },
+    "options": {
+      "en": [
+        "Anaimalai Hills",
+        "Cardamom Hills",
+        "Nilgiri Hills",
+        "Shevaroy Hills"
+      ],
+      "hi": [
+        "अन्नामलाई पहाड़ियां",
+        "कार्डामम पहाड़ियां",
+        "नीलगिरि पहाड़ियां",
+        "शेवरॉय पहाड़ियां"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nilgiri Hills form the junction where the Eastern Ghats meet the Western Ghats.",
+      "hi": "नीलगिरि पहाड़ियां पूर्वी घाट और पश्चिमी घाट के संगम पर स्थित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_4_6",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Indian oceanographers have discovered a new 1505-meter-high mountain on the floor of the Arabian Sea, about 455 km west-southwest of Mumbai. What is this mountain named?",
+      "hi": "भारतीय समुद्रशास्त्रियों ने अरब सागर के तल में, बंबई से पश्चिम-दक्षिण पश्चिम में लगभग 455 किलोमीटर दूर, एक नए 1505 मीटर ऊंचे पर्वत की खोज की है। इस पर्वत का नाम रखा गया है-"
+    },
+    "options": {
+      "en": [
+        "Kailash II",
+        "Raman Seamount",
+        "Sagar Kanya Sagar Parvat",
+        "Mumbai Parvat"
+      ],
+      "hi": [
+        "कैलाश II",
+        "रमन सागर पर्वत",
+        "सागर कन्या सागर पर्वत",
+        "बंबई पर्वत"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Indian oceanographers discovered three seamounts in the Arabian Sea and Indian Ocean basin. The one in the Arabian Sea was named 'Raman Seamount' after the great scientist C.V. Raman.",
+      "hi": "भारतीय समुद्रशास्त्रियों ने अरब सागर में खोजे गए एक पर्वत का नामकरण महान वैज्ञानिक सी.वी. रमन के नाम पर 'रमन सागर पर्वत' (Raman Seamount) रखा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_5_7",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The Western Ghats in Maharashtra and Karnataka are called-",
+      "hi": "महाराष्ट्र एवं कर्नाटक में पश्चिमी घाट...........कहलाते हैं।"
+    },
+    "options": {
+      "en": [
+        "Nilgiri Mountains",
+        "Sahyadri",
+        "Deccan Plateau",
+        "None of the above"
+      ],
+      "hi": [
+        "नीलगिरि पर्वत",
+        "सह्याद्रि",
+        "दक्कन पठार",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Western Ghats are known as Sahyadri in Maharashtra, Goa, and Karnataka.",
+      "hi": "पश्चिमी घाट को महाराष्ट्र, गोवा एवं कर्नाटक में सह्याद्रि (Sahyadri) के नाम से जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_6_1",
+    "subject": "Geography",
+    "topic": "Himalayan Peaks",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which is the highest mountain peak in India?",
+      "hi": "भारत की सर्वोच्च पर्वत चोटी कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "K2 Godwin-Austen",
+        "Kanchenjunga",
+        "Nanda Devi",
+        "Everest"
+      ],
+      "hi": [
+        "K2 गॉडविन ऑस्टिन",
+        "कंचनजंगा",
+        "नंदा देवी",
+        "एवरेस्ट"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The highest peak in India is Mount Godwin-Austen or K2, located in the Karakoram range within the union territory of Ladakh.",
+      "hi": "भारत की सर्वोच्च पर्वत चोटी माउंट गॉडविन ऑस्टिन या K2 (काराकोरम श्रेणी पर स्थित) है, जो लद्दाख में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_7_2",
+    "subject": "Geography",
+    "topic": "Himalayan Peaks",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which is called the highest mountain range in India?",
+      "hi": "भारत की सबसे ऊंची पर्वत श्रेणी कहते हैं-"
+    },
+    "options": {
+      "en": [
+        "Kanchenjunga",
+        "Everest",
+        "K-2",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कंचनजंगा",
+        "एवरेस्ट",
+        "के-2",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "K2 (Godwin-Austen) is the highest peak/range system located in India's sovereign territory (though currently under Pakistan's illegal occupation in Ladakh).",
+      "hi": "के-2 (गॉडविन ऑस्टिन) भारत की सीमा के अंतर्गत सबसे ऊंची पर्वत चोटी/श्रेणी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p5_8_3",
+    "subject": "Geography",
+    "topic": "Himalayan Peaks",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Himalayan peaks is not in India?",
+      "hi": "हिमालय पर्वत की निम्नलिखित चोटियों में से कौन-सी भारत में नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Dhaulagiri",
+        "Nanga Parbat",
+        "Kamet",
+        "None of the above"
+      ],
+      "hi": [
+        "धौलागिरी",
+        "नंगा पर्वत",
+        "कामेत",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Dhaulagiri peak is situated in Nepal. Nanga Parbat is located in the Zanskar range in India's Pakistan-occupied region, while Kamet is in the Garhwal region of Uttarakhand.",
+      "hi": "धौलागिरी पर्वत शिखर नेपाल में स्थित है। नंगा पर्वत जांस्कर श्रेणी में भारत के पाकिस्तान अधिकृत क्षेत्र में स्थित है, जबकि कामेत शिखर उत्तराखंड के गढ़वाल क्षेत्र में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p6_1_1",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The snow line in the Himalayas lies between:",
+      "hi": "हिमालय में हिम रेखा निम्न के बीच होती है-"
+    },
+    "options": {
+      "en": [
+        "4300 to 6000 meters in the East",
+        "4000 to 5800 meters in the West",
+        "4500 to 6000 meters in the West",
+        "None of the above"
+      ],
+      "hi": [
+        "4300 से 6000 मीटर पूर्व में",
+        "4000 से 5800 मीटर पश्चिम में",
+        "4500 से 6000 मीटर पश्चिम में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The average height of the snow line is found at 5500-6000 m in the northern part of the Great Himalayas and 4500-6000 m in the southern part. Similarly, the average snow line of the Western Himalayas is at 5800 m and in the Eastern Himalayas at 4300 m.",
+      "hi": "हिम रेखा की औसत ऊंचाई महान हिमालय के उत्तरी भाग में 5500-6000 मी. और महान हिमालय के दक्षिणी भाग में 4500-6000 मी. पर पाई जाती है। इसी प्रकार पश्चिमी हिमालय की औसत हिम रेखा 5800 मी. तथा पूर्वी हिमालय में 4300 मी. पर पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p6_2_2",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC BAO",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC BAO"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the longest glacier of the Himalayan mountain range?",
+      "hi": "निम्नलिखित में से कौन-सा हिमालय पर्वत का सबसे लम्बा हिमनद है?"
+    },
+    "options": {
+      "en": [
+        "Gangri",
+        "Batura",
+        "Hispar",
+        "None of the above"
+      ],
+      "hi": [
+        "गंगरी",
+        "बतुरा",
+        "हिस्पर",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Among the given options, the Batura Glacier (57 kilometers) is the longest glacier in the Himalayas. It is located in the Gilgit-Baltistan region under Pakistan occupation in the Karakoram Range.",
+      "hi": "दिए गए विकल्पों में बतुरा हिमनद (57 किलोमीटर) हिमालय का सबसे लंबा हिमनद है। यह काराकोरम रेंज में पाक अधिकृत गिलगित बाल्टिस्तान में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p6_3_3",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following regions has the lowest snow line?",
+      "hi": "निम्नलिखित क्षेत्रों में से किसकी न्यून हिम रेखा है?"
+    },
+    "options": {
+      "en": [
+        "Equatorial region",
+        "Himalayan region",
+        "Alps region",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भूमध्यरेखीय क्षेत्र",
+        "हिमालयी क्षेत्र",
+        "आल्प्स क्षेत्र",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Snow line refers to that limit of mountain height above which permanent snow always exists, due to which vegetation generally does not grow there. Among the given options, the Alps region has the lowest snow line.",
+      "hi": "हिम रेखा से तात्पर्य पहाड़ों की ऊंचाई की वह सीमा है, जिसके ऊपर स्थायी बर्फ अवश्य होती है, जिस कारण वहां सामान्यत: वनस्पति नहीं उगती है। दिए गए विकल्पों में आल्प्स क्षेत्र की हिम रेखा न्यून है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p6_4_4",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the average height of the snow-line in Uttar Pradesh?",
+      "hi": "उत्तर प्रदेश में हिम-रेखा की औसत ऊंचाई है -"
+    },
+    "options": {
+      "en": [
+        "6500 meters",
+        "7500 meters",
+        "5500 meters",
+        "4500 meters",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "6500 मीटर",
+        "7500 मीटर",
+        "5500 मीटर",
+        "4500 मीटर",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The height above a particular place where permanent snow remains throughout the year is called the snow-line height. After the separation of Uttarakhand, Uttar Pradesh does not have a snow-line. Therefore, no option is correct.",
+      "hi": "किसी विशेष स्थान की वह ऊंचाई जिसके ऊपर वर्षभर स्थायी रूप से बर्फ जमी रहती है, हिम रेखा ऊंचाई कहलाती है। उत्तराखंड के अलग होने के बाद उत्तर प्रदेश में हिम-रेखा नहीं है। अत: कोई भी विकल्प सही नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p6_5_5",
+    "subject": "Geography",
+    "topic": "Indian Geography (Passes)",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Likhapani glacier is located in which of the following states of India?",
+      "hi": "लिखापानी हिमनद भारत के निम्नलिखित में से किस राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Arunachal Pradesh",
+        "Himachal Pradesh",
+        "Sikkim",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अरुणाचल प्रदेश",
+        "हिमाचल प्रदेश",
+        "सिक्किम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The given question is erroneous because the Likhapani pass is located in Arunachal Pradesh, not the Likhapani glacier.",
+      "hi": "दिया गया प्रश्न त्रुटिपूर्ण है। अरुणाचल प्रदेश में लिखापानी दर्रा स्थित है, न कि लिखापानी हिमनद।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p6_6_1",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The extra-peninsular mountains of India were formed in:",
+      "hi": "भारत के अतिरिक्त प्रायद्वीपीय पर्वत निर्मित हुए-"
+    },
+    "options": {
+      "en": [
+        "Eozoic era",
+        "Palaeozoic era",
+        "Mesozoic era",
+        "Cenozoic era",
+        "None of the above"
+      ],
+      "hi": [
+        "इयोजोइक महाकल्प में",
+        "पैलियोजोइक महाकल्प में",
+        "मेसोजोइक महाकल्प में",
+        "सेनोजोइक महाकल्प में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The extra-peninsular mountains of India, including the Himalayas (the region north of the Indus and Ganga plains), were formed during the Cenozoic era.",
+      "hi": "हिमालय सहित भारत के अतिरिक्त प्रायद्वीपीय पर्वतों (सिंधु और गंगा के मैदान के उत्तर का भाग) का निर्माण सेनोजोइक महाकल्प में हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p6_7_2",
+    "subject": "Geography",
+    "topic": "Bihar Physiography",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Dandakaranya region is located in which state?",
+      "hi": "दंडकारण्य क्षेत्र किस राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Odisha",
+        "Chhattisgarh",
+        "Andhra Pradesh",
+        "Telangana",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ओडिशा",
+        "छत्तीसगढ़",
+        "आंध्र प्रदेश",
+        "तेलंगाना",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Dandakaranya region spans across parts of Chhattisgarh, Odisha, Andhra Pradesh, and Telangana. Since it extends across more than one of these states, the correct choice is 'More than one of the above'.",
+      "hi": "दंडकारण्य क्षेत्र छत्तीसगढ़, ओडिशा, आंध्र प्रदेश और तेलंगाना राज्यों में फैला हुआ है। अत: उपर्युक्त में से एक से अधिक विकल्प सही होने के कारण सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_1_3",
+    "subject": "Geography",
+    "topic": "Himalayan Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a part of the Meghalaya Plateau?<br>(a) Bhuvan Hills<br>(b) Garo Hills<br>(c) Khasi Hills<br>(d) Jaintia Hills<br>(e) None of the above / More than one of the above",
+      "hi": "निम्न में से कौन-सा मेघालय पठार का अंश नहीं है?<br>(a) भुवन पहाड़ियां<br>(b) गारो पहाड़ियां<br>(c) खासी पहाड़ियां<br>(d) जयंतिया पहाड़ियां<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Bhuvan Hills",
+        "Garo Hills",
+        "Khasi Hills",
+        "Jaintia Hills",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भुवन पहाड़ियां",
+        "गारो पहाड़ियां",
+        "खासी पहाड़ियां",
+        "जयंतिया पहाड़ियां",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bhuvan Hills are a part of the Mizo Hills, which form a part of the Purvanchal Himalayas. Garo, Khasi, and Jaintia Hills are parts of the Meghalaya Plateau.",
+      "hi": "‘भुवन पहाड़ियां’ मिजो हिल्स का भाग हैं, जो पूर्वोत्तर हिमालय का अंश हैं, जबकि गारो, खासी और जयंतिया पहाड़ियां मेघालय पठार के भाग हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_2_4",
+    "subject": "Geography",
+    "topic": "Peninsular Mountain Ranges",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "11th-12th",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "11th-12th",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The 'Malnad' region is related to which of the following plateaus of India?<br>(a) Telangana Plateau<br>(b) Maharashtra Plateau<br>(c) Karnataka Plateau<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "‘मालनाड’ क्षेत्र का संबंध निम्नलिखित में से भारत के किस पठार से है?<br>(a) तेलंगाना का पठार<br>(b) महाराष्ट्र का पठार<br>(c) कर्नाटक का पठार<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Telangana Plateau",
+        "Maharashtra Plateau",
+        "Karnataka Plateau",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "तेलंगाना का पठार",
+        "महाराष्ट्र का पठार",
+        "कर्नाटक का पठार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Malnad region is associated with the Karnataka Plateau in South India. It covers the western and eastern slopes of the Western Ghats.",
+      "hi": "‘मालनाड’ क्षेत्र का संबंध दक्षिण भारत में कर्नाटक के पठार से है। यह पश्चिमी घाट के पश्चिमी और पूर्वी ढलानों को कवर करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_3_1",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The coastline of India is-<br>(a) 6,200 km long<br>(b) 6,100 km long<br>(c) 5,985 km long<br>(d) 6,175 km long<br>(e) None of the above [BPSC Starred (*) — Flawed Options]",
+      "hi": "भारत की तट रेखा है-<br>(a) 6,200 किमी. लंबी<br>(b) 6,100 किमी. लंबी<br>(c) 5,985 किमी. लंबी<br>(d) 6,175 किमी. लंबी<br>(e) उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+    },
+    "options": {
+      "en": [
+        "6,200 km long",
+        "6,100 km long",
+        "5,985 km long",
+        "6,175 km long",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "6,200 किमी. लंबी",
+        "6,100 किमी. लंबी",
+        "5,985 किमी. लंबी",
+        "6,175 किमी. लंबी",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "India is surrounded by sea on three sides. Its mainland coastline was traditionally cited as 7516.6 km, and according to recent estimates, the total length of India's coastline is 11098.81 km, making the printed options factually incorrect.",
+      "hi": "भारत तीन ओर से समुद्र से घिरा हुआ है तथा इसकी मुख्य भूमि की तट रेखा 7516.6 किमी. लंबी थी। नवीनतम अनुमानों के अनुसार, भारत की तट रेखा की कुल लंबाई 11098.81 किमी. है, जिससे दिए गए विकल्प अशुद्ध हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_4_2",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The territorial boundary of India extends towards the sea up to how many nautical miles/km from the coast?<br>(a) 10 nautical miles (approx. 19.9 km)<br>(b) 16 nautical miles (approx. 25.9 km)<br>(c) 12 nautical miles (approx. 21.9 km)<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "भारत की क्षेत्रीय सीमा, तट से कितने समुद्री मील/किमी. तक समुद्र की ओर फैली हुई है?<br>(a) 10 समुद्री मील (लगभग 19.9 किमी.)<br>(b) 16 समुद्री मील (लगभग 25.9 किमी.)<br>(c) 12 समुद्री मील (लगभग 21.9 किमी.)<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "10 nautical miles (approx. 19.9 km)",
+        "16 nautical miles (approx. 25.9 km)",
+        "12 nautical miles (approx. 21.9 km)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "10 समुद्री मील (लगभग 19.9 किमी.)",
+        "16 समुद्री मील (लगभग 25.9 किमी.)",
+        "12 समुद्री मील (लगभग 21.9 किमी.)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the United Nations Convention on the Law of the Sea (UNCLOS) 1982, every coastal state may claim a territorial sea that extends up to 12 nautical miles (21.9 km) from its baseline.",
+      "hi": "संयुक्त राष्ट्र समुद्री कानून संधि, 1982 (UNCLOS-1982) के अनुसार, प्रत्येक तटीय देश एक प्रादेशिक समुद्री क्षेत्र का दावा कर सकता है, जो समुद्र की ओर अपनी आधार रेखा से 12 समुद्री मील (21.9 किमी.) तक विस्तृत होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_5_1",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Lakshadweep islands are situated in-<br>(a) South-West India<br>(b) South India<br>(c) South-East India<br>(d) Eastern India near West Bengal<br>(e) None of the above",
+      "hi": "लक्षद्वीप टापू अवस्थित है-<br>(a) दक्षिण-पश्चिम भारत में<br>(b) दक्षिण भारत में<br>(c) दक्षिण-पूर्वी भारत में<br>(d) प. बंगाल के निकट पूर्वी भारत में<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "South-West India",
+        "South India",
+        "South-East India",
+        "Eastern India near West Bengal",
+        "None of the above"
+      ],
+      "hi": [
+        "दक्षिण-पश्चिम भारत में",
+        "दक्षिण भारत में",
+        "दक्षिण-पूर्वी भारत में",
+        "प. बंगाल के निकट पूर्वी भारत में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Lakshadweep islands are an atoll archipelago located in the Arabian Sea off the south-western coast of India.",
+      "hi": "लक्षद्वीप टापू, दक्षिण-पश्चिम भारत के अरब सागर में अवस्थित एक एटॉल द्वीपसमूह है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_6_2",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "How many islands are there in Lakshadweep?<br>(a) 17<br>(b) 27<br>(c) 36<br>(d) 47<br>(e) None of the above",
+      "hi": "लक्षद्वीप में कितने द्वीप हैं?<br>(a) 17<br>(b) 27<br>(c) 36<br>(d) 47<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "17",
+        "27",
+        "36",
+        "47",
+        "None of the above"
+      ],
+      "hi": [
+        "17",
+        "27",
+        "36",
+        "47",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lakshadweep is a union territory comprising 36 islands with a total area of 32 sq km. Kavaratti is its capital, and Androth is its largest island.",
+      "hi": "लक्षद्वीप समूह में द्वीपों की कुल संख्या 36 है। यह भारत का केंद्रशासित प्रदेश है जिसका कुल क्षेत्रफल 32 वर्ग किमी. है तथा कवरत्ती इसकी राजधानी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_7_3",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The island group Lakshadweep is-<br>(a) Of coral origin<br>(b) Of volcanic origin<br>(c) Of soil deposition origin<br>(d) None of the above is correct<br>(e) None of the above",
+      "hi": "द्वीपों का समूह लक्षद्वीप-<br>(a) प्रवाल उत्पत्ति का है<br>(b) ज्वालामुखीय उत्पत्ति का है<br>(c) मृदा निक्षेपण का है<br>(d) उपर्युक्त में कोई भी ठीक नहीं है<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Of coral origin",
+        "Of volcanic origin",
+        "Of soil deposition origin",
+        "None of the above is correct",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रवाल उत्पत्ति का है",
+        "ज्वालामुखीय उत्पत्ति का है",
+        "मृदा निक्षेपण का है",
+        "उपर्युक्त में कोई भी ठीक नहीं है",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Most of the islands in the Lakshadweep group are of coral origin (atolls formed from coral reefs).",
+      "hi": "लक्षद्वीप के अधिकांश द्वीप प्रवाल उत्पत्ति के हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p7_8_4",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In which of the following regions are coral reefs not found?<br>(a) Gulf of Cambay<br>(b) Gulf of Mannar<br>(c) Gulf of Kachchh<br>(d) Lakshadweep and Minicoy Islands<br>(e) None of the above / More than one of the above",
+      "hi": "निम्नलिखित में से किस क्षेत्र में प्रवाल-भित्ति नहीं पाई जाती है?<br>(a) कैम्बे की खाड़ी<br>(b) मन्‍नार की खाड़ी<br>(c) कच्छ की खाड़ी<br>(d) लक्षद्वीप और मिनीकॉय द्वीप<br>(e) उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Gulf of Cambay",
+        "Gulf of Mannar",
+        "Gulf of Kachchh",
+        "Lakshadweep and Minicoy Islands",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कैम्बे की खाड़ी",
+        "मन्‍नार की खाड़ी",
+        "कच्छ की खाड़ी",
+        "लक्षद्वीप और मिनीकॉय द्वीप",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Coral reefs are not found in the Gulf of Cambay (Khambhat), whereas they are present in the Gulf of Mannar, Gulf of Kachchh, and Lakshadweep region.",
+      "hi": "कैम्बे (खंभात) की खाड़ी में प्रवाल-भित्ति नहीं पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_1_1",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which district of Uttarakhand does not share a border with Tibet?",
+      "hi": "उत्तराखंड का कौन-सा जिला तिब्बत सीमा से नहीं लगा है?"
+    },
+    "options": {
+      "en": [
+        "Almora",
+        "Uttarkashi",
+        "Chamoli",
+        "None of the above"
+      ],
+      "hi": [
+        "अल्मोड़ा",
+        "उत्तरकाशी",
+        "चमोली",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Almora district of Uttarakhand does not share its border with Tibet. Pithoragarh, Chamoli, and Uttarkashi districts share borders with Tibet.",
+      "hi": "उत्तराखंड का अल्मोड़ा जिला तिब्बत के साथ सीमा साझा नहीं करता है। उत्तराखंड के तीन जिले पिथौरागढ़, चमोली और उत्तरकाशी तिब्बत के साथ सीमा साझा करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_2_2",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "With which state does Madhya Pradesh have the longest boundary?",
+      "hi": "मध्य प्रदेश की सर्वाधिक लंबी सीमा किस राज्य के साथ है?"
+    },
+    "options": {
+      "en": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Uttar Pradesh",
+        "Rajasthan"
+      ],
+      "hi": [
+        "महाराष्ट्र",
+        "आंध्र प्रदेश",
+        "उत्तर प्रदेश",
+        "राजस्थान"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Madhya Pradesh is surrounded by Uttar Pradesh in the northeast, Chhattisgarh in the southeast, Maharashtra in the south, Gujarat in the west, and Rajasthan in the northwest. Its longest border is shared with Uttar Pradesh.",
+      "hi": "मध्य प्रदेश राज्य उत्तर-पूर्व में उत्तर प्रदेश, दक्षिण-पूर्व में छत्तीसगढ़, दक्षिण-पश्चिम में महाराष्ट्र तथा पश्चिम में गुजरात और उत्तर-पश्चिम में राजस्थान से घिरा हुआ है। मध्य प्रदेश की सर्वाधिक लंबी सीमा उत्तर प्रदेश के साथ संलग्‍न है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_3_3",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "'Vidarbha' is a regional name in India, and it is a part of-",
+      "hi": "'विदर्भ' एक प्रादेशिक नाम है भारत में, और यह-"
+    },
+    "options": {
+      "en": [
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Odisha"
+      ],
+      "hi": [
+        "गुजरात का अंग है",
+        "महाराष्ट्र का अंग है",
+        "मध्य प्रदेश का अंग है",
+        "ओडिशा का अंग है"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Vidarbha is the eastern regional region of the state of Maharashtra.",
+      "hi": "'विदर्भ' (Vidarbha) महाराष्ट्र राज्य का पूर्वी प्रादेशिक क्षेत्र है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_4_4",
+    "subject": "Geography",
+    "topic": "Bihar Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "'Pat Region' is located in-",
+      "hi": "'पाट अंचल' (Pat Region) अवस्थित है-"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Jharkhand",
+        "Madhya Pradesh",
+        "Meghalaya"
+      ],
+      "hi": [
+        "बिहार में",
+        "झारखंड में",
+        "मध्य प्रदेश में",
+        "मेघालय में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Pat Region is located in the Chotanagpur area, where flat-topped plateau regions (Pat) are found. Most of the Chotanagpur plateau falls under the state of Jharkhand.",
+      "hi": "'पाट अंचल' (Pat Region) छोटानागपुर क्षेत्र में अवस्थित है। इस क्षेत्र में समतल शीर्ष वाले पठारी भाग (पाट) पाए जाते हैं। छोटानागपुर पठार का अधिकांश भाग झारखंड राज्य के अंतर्गत आता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_5_5",
+    "subject": "Geography",
+    "topic": "Bihar Physiography",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Jhumri Telaiya (famous for radio song requests) is located in which state?",
+      "hi": "झुमरी तलैया (रेडियो पर गीतों की फरमाइश के लिए प्रसिद्ध) किस राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Jharkhand",
+        "Odisha",
+        "West Bengal"
+      ],
+      "hi": [
+        "बिहार",
+        "झारखंड",
+        "ओडिशा",
+        "पश्चिम बंगाल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Jhumri Telaiya is located in the Koderma district of the state of Jharkhand.",
+      "hi": "'झुमरी तलैया' झारखंड राज्य के कोडरमा जिले में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_6_6",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The new name of Madras is—",
+      "hi": "मद्रास का नया नाम है—"
+    },
+    "options": {
+      "en": [
+        "Chennai",
+        "Karmawati Nagar",
+        "Mumbai",
+        "Rajpura"
+      ],
+      "hi": [
+        "चेन्‍नई",
+        "कर्मावती नगर",
+        "मुंबई",
+        "राजपुरा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The name of Madras was changed to Chennai in the year 1996.",
+      "hi": "मद्रास का नाम वर्ष 1996 में बदलकर चेन्‍नई कर दिया गया। अत: मद्रास का नया नाम चेन्‍नई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_7_7",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Rameshwaram is a part of which state?",
+      "hi": "रामेश्वरम किस राज्य का हिस्सा है?"
+    },
+    "options": {
+      "en": [
+        "Andhra Pradesh",
+        "West Bengal",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "hi": [
+        "आंध्र प्रदेश",
+        "पश्चिम बंगाल",
+        "तमिलनाडु",
+        "केरल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Rameshwaram is a part of the state of Tamil Nadu.",
+      "hi": "रामेश्वरम तमिलनाडु राज्य का भाग है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_8_8",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is the correct descending order of the following states according to area?<br>1. Andhra Pradesh<br>2. Bihar<br>3. Madhya Pradesh<br>4. Uttar Pradesh<br>Select your answer from the codes given below:",
+      "hi": "क्षेत्रफल के अनुसार, निम्नलिखित राज्यों का सही अवरोही क्रम क्या है?<br>1. आंध्र प्रदेश<br>2. बिहार<br>3. मध्य प्रदेश<br>4. उत्तर प्रदेश<br>अपने उत्तर का चयन निम्नांकित कूटों से करें-"
+    },
+    "options": {
+      "en": [
+        "3, 2, 4, 1",
+        "1, 2, 3, 4",
+        "4, 3, 2, 1",
+        "3, 4, 1, 2"
+      ],
+      "hi": [
+        "(a) 3, 2, 4, 1",
+        "(b) 1, 2, 3, 4",
+        "(c) 4, 3, 2, 1",
+        "(d) 3, 4, 1, 2"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to area, the correct descending order of these states is Madhya Pradesh (308,252 sq km), Uttar Pradesh (240,928 sq km), Andhra Pradesh (160,205 sq km), and Bihar (94,163 sq km). Thus option (d) is correct.",
+      "hi": "क्षेत्रफल के अनुसार, सही अवरोही क्रम है क्रमशः: मध्य प्रदेश, उत्तर प्रदेश, आंध्र प्रदेश, बिहार। मध्य प्रदेश (308252 वर्ग किमी), उत्तर प्रदेश (240928 वर्ग किमी), आंध्र प्रदेश (160205 वर्ग किमी), बिहार (94163 वर्ग किमी)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_9_9",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The three largest states of India in terms of area are-",
+      "hi": "क्षेत्रफल के क्रम में भारत के तीन बड़े राज्य हैं-"
+    },
+    "options": {
+      "en": [
+        "Rajasthan, Madhya Pradesh, Maharashtra",
+        "Madhya Pradesh, Rajasthan, Maharashtra",
+        "Maharashtra, Rajasthan, Madhya Pradesh",
+        "Madhya Pradesh, Maharashtra, Rajasthan"
+      ],
+      "hi": [
+        "राजस्थान, मध्य प्रदेश, महाराष्ट्र",
+        "मध्य प्रदेश, राजस्थान, महाराष्ट्र",
+        "महाराष्ट्र, राजस्थान, मध्य प्रदेश",
+        "मध्य प्रदेश, महाराष्ट्र, राजस्थान"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The top 4 states of India in terms of area are Rajasthan (342,239 sq km), Madhya Pradesh (308,252 sq km), Maharashtra (307,713 sq km), and Uttar Pradesh (240,928 sq km).",
+      "hi": "क्षेत्रफल के संदर्भ में भारत के शीर्ष 4 राज्य हैं: राजस्थान (342,239 वर्ग किमी), मध्य प्रदेश (308,252 वर्ग किमी), महाराष्ट्र (307,713 वर्ग किमी), उत्तर प्रदेश (240,928 वर्ग किमी)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p8_10_10",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Assam is surrounded by how many states and union territories in total?",
+      "hi": "असम कुल मिलाकर कितने राज्यों एवं केंद्रशासित क्षेत्रों से घिरा हुआ है?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "hi": [
+        "(a) 6",
+        "(b) 7",
+        "(c) 8",
+        "(d) 9"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Assam shares its border with 7 states (Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura, Meghalaya, and West Bengal).",
+      "hi": "असम कुल मिलाकर 7 राज्यों से घिरा हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_1_11",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following districts of India is the largest in terms of geographical area?<br>(a) Leh<br>(b) Kutch<br>(c) Jaisalmer<br>(d) Barmer<br>(e) None of the above / More than one of the above",
+      "hi": "भौगोलिक क्षेत्र की दृष्टि से भारत के निम्न जिलों में से कौन-सा जिला सबसे बड़ा है?<br>(a) लेह<br>(b) कच्छ<br>(c) जैसलमेर<br>(d) बाड़मेर<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Leh",
+        "Kutch",
+        "Jaisalmer",
+        "Barmer",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लेह",
+        "कच्छ",
+        "जैसलमेर",
+        "बाड़मेर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to official websites, the total area of Kutch (Gujarat) is 45,674 sq. km, Leh (Ladakh) is 45,100 sq. km, Jaisalmer (Rajasthan) is 38,401 sq. km, and Barmer (Rajasthan) is 28,387 sq. km. Thus, Kutch is the largest district among the given options.",
+      "hi": "संबंधित राज्यों/केंद्र शासित प्रदेशों की आधिकारिक वेबसाइट के अनुसार, कच्छ (गुजरात) का क्षेत्रफल 45,674 वर्ग किमी और लेह (लद्दाख) का क्षेत्रफल 45,100 वर्ग किमी है। अतः कच्छ सबसे बड़ा जिला है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_2_12",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the capital of Gujarat?<br>(a) Godhra<br>(b) Vadodara<br>(c) Gandhinagar<br>(d) Ahmedabad",
+      "hi": "गुजरात की राजधानी कौन-सी है?<br>(a) गोधरा<br>(b) बड़ौदा<br>(c) गांधीनगर<br>(d) अहमदाबाद"
+    },
+    "options": {
+      "en": [
+        "Godhra",
+        "Vadodara",
+        "Gandhinagar",
+        "Ahmedabad"
+      ],
+      "hi": [
+        "गोधरा",
+        "बड़ौदा",
+        "गांधीनगर",
+        "अहमदाबाद"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Gandhinagar is the capital city of the Indian state of Gujarat.",
+      "hi": "गुजरात राज्य की राजधानी गांधीनगर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_3_13",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the capital of Rajasthan?<br>(a) Jaipur<br>(b) Udaipur<br>(c) Jodhpur<br>(d) Ajmer",
+      "hi": "राजस्थान की राजधानी कौन-सी है?<br>(a) जयपुर<br>(b) उदयपुर<br>(c) जोधपुर<br>(d) अजमेर"
+    },
+    "options": {
+      "en": [
+        "Jaipur",
+        "Udaipur",
+        "Jodhpur",
+        "Ajmer"
+      ],
+      "hi": [
+        "जयपुर",
+        "उदयपुर",
+        "जोधपुर",
+        "अजमेर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Jaipur is the capital and largest city of the Indian state of Rajasthan, famously known as the Pink City.",
+      "hi": "राजस्थान राज्य की राजधानी जयपुर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_4_14",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is known as the Scotland of North-East India?<br>(a) Arunachal Pradesh<br>(b) Assam<br>(c) Nagaland<br>(d) Meghalaya",
+      "hi": "उत्तर-पूर्वी भारत का स्कॉटलैंड कौन-सा है?<br>(a) अरुणाचल प्रदेश<br>(b) असम<br>(c) नगालैंड<br>(d) मेघालय"
+    },
+    "options": {
+      "en": [
+        "Arunachal Pradesh",
+        "Assam",
+        "Nagaland",
+        "Meghalaya"
+      ],
+      "hi": [
+        "अरुणाचल प्रदेश",
+        "असम",
+        "नगालैंड",
+        "मेघालय"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Shillong, located in Meghalaya in North-East India, is known as the 'Scotland of the East' due to its rolling hills and scenic beauty.",
+      "hi": "उत्तर-पूर्वी भारत के मेघालय में स्थित शिलांग शहर को इसकी भौगोलिक बनावट के कारण 'पूर्व का स्कॉटलैंड' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_5_15",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Cherrapunji is located in-<br>(a) State of Assam<br>(b) State of Manipur<br>(c) State of Meghalaya<br>(d) State of Mizoram",
+      "hi": "चेरापूंजी अवस्थित है-<br>(a) असम राज्य में<br>(b) मणिपुर राज्य में<br>(c) मेघालय राज्य में<br>(d) मिजोरम राज्य में"
+    },
+    "options": {
+      "en": [
+        "State of Assam",
+        "State of Manipur",
+        "State of Meghalaya",
+        "State of Mizoram"
+      ],
+      "hi": [
+        "असम राज्य में",
+        "मणिपुर राज्य में",
+        "मेघालय राज्य में",
+        "मिजोरम राज्य में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Cherrapunji is situated on the Khasi Hills in the northeastern state of Meghalaya. Prior to Mawsynram, it held the record for the highest rainfall place in the world.",
+      "hi": "चेरापूंजी भारत के पूर्वोत्तर राज्य मेघालय में खासी पहाड़ियों पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_6_1",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Where is the Dravidian race principally concentrated in the following parts of India?<br>(a) South India<br>(b) North-West India<br>(c) North-East India<br>(d) North India<br>(e) None of the above / More than one of the above",
+      "hi": "भारत के निम्नलिखित भागों में द्रविड़ियन प्रजाति मुख्यत: कहां संकेंद्रित है?<br>(a) दक्षिण भारत<br>(b) उत्तर-पश्चिमी भारत<br>(c) उत्तर-पूर्वी भारत<br>(d) उत्तर भारत<br>(e) उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "South India",
+        "North-West India",
+        "North-East India",
+        "North India",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "दक्षिण भारत",
+        "उत्तर-पश्चिमी भारत",
+        "उत्तर-पूर्वी भारत",
+        "उत्तर भारत",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Dravidian races are principally concentrated in the southern part of India and belong to the Dravidian language family, which includes Tamil, Kannada, Malayalam, Telugu, and Tulu.",
+      "hi": "द्रविड़ियन प्रजाति मुख्य रूप से भारत के दक्षिणी भाग में संकेंद्रित है और यह द्रविड़ भाषा परिवार से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_7_2",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states has no tribal community been identified?<br>(a) Maharashtra<br>(b) Chhattisgarh<br>(c) Haryana<br>(d) Karnataka",
+      "hi": "निम्नलिखित में से किस राज्य में जनजातीय समुदाय की पहचान नहीं की गई है?<br>(a) महाराष्ट्र<br>(b) छत्तीसगढ़<br>(c) हरियाणा<br>(d) कर्नाटक"
+    },
+    "options": {
+      "en": [
+        "Maharashtra",
+        "Chhattisgarh",
+        "Haryana",
+        "Karnataka"
+      ],
+      "hi": [
+        "महाराष्ट्र",
+        "छत्तीसगढ़",
+        "हरियाणा",
+        "कर्नाटक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the Census of 2011, no Scheduled Tribe (ST) communities have been notified in Punjab, Haryana, Chandigarh, Delhi, and Puducherry.",
+      "hi": "वर्ष 2011 की जनगणना के अनुसार, हरियाणा राज्य में किसी भी जनजातीय समुदाय की पहचान नहीं की गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_8_3",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Gaddi people are residents of-<br>(a) Madhya Pradesh<br>(b) Himachal Pradesh<br>(c) Arunachal Pradesh<br>(d) Meghalaya",
+      "hi": "गद्दी (Gaddi) लोग निवासी हैं-<br>(a) मध्य प्रदेश के<br>(b) हिमाचल प्रदेश के<br>(c) अरुणाचल प्रदेश के<br>(d) मेघालय के"
+    },
+    "options": {
+      "en": [
+        "Madhya Pradesh",
+        "Himachal Pradesh",
+        "Arunachal Pradesh",
+        "Meghalaya"
+      ],
+      "hi": [
+        "मध्य प्रदेश के",
+        "हिमाचल प्रदेश के",
+        "अरुणाचल प्रदेश के",
+        "मेघालय के"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Gaddi tribe primarily inhabits the states of Himachal Pradesh, Jammu and Kashmir, and Ladakh.",
+      "hi": "गद्दी जनजाति मुख्य रूप से हिमाचल प्रदेश, जम्मू-कश्मीर एवं लद्दाख में निवास करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_9_4",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Bodo inhabitants are of-<br>(a) Garo Hills<br>(b) Santhal Pargana<br>(c) Amazon Basin<br>(d) Madhya Pradesh",
+      "hi": "बोडो निवासी (Inhabitants) हैं-<br>(a) गारो पहाड़ी के<br>(b) संथाल परगना के<br>(c) अमेजन बेसिन के<br>(d) मध्य प्रदेश के"
+    },
+    "options": {
+      "en": [
+        "Garo Hills",
+        "Santhal Pargana",
+        "Amazon Basin",
+        "Madhya Pradesh"
+      ],
+      "hi": [
+        "गारो पहाड़ी के",
+        "संथाल परगना के",
+        "अमेजन बेसिन के",
+        "मध्य प्रदेश के"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Bodo tribe is an ethnic and multilingual community found in the Garo Hills and mainly resides in the state of Assam.",
+      "hi": "बोडो जनजाति एक नृजातीय और बहुभाषी समुदाय है, जो गारो पहाड़ियों तथा मुख्य रूप से असम में पाई जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p9_10_5",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Garo tribe belongs to-<br>(a) Assam<br>(b) Manipur<br>(c) Mizoram<br>(d) Meghalaya",
+      "hi": "गारो जनजाति है-<br>(a) असम की<br>(b) मणिपुर की<br>(c) मिजोरम की<br>(d) मेघालय की"
+    },
+    "options": {
+      "en": [
+        "Assam",
+        "Manipur",
+        "Mizoram",
+        "Meghalaya"
+      ],
+      "hi": [
+        "असम की",
+        "मणिपुर की",
+        "मिजोरम की",
+        "मेघालय की"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Garo tribe is one of the principal tribes inhabiting the state of Meghalaya, along with the Khasi and Jaintia tribes.",
+      "hi": "गारो जनजाति मुख्य रूप से मेघालय राज्य में निवास करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_1_6",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Where are the Bhil tribe found?",
+      "hi": "भील जाति कहां पाई जाती है?"
+    },
+    "options": {
+      "en": [
+        "Assam",
+        "Jharkhand",
+        "West Bengal",
+        "Maharashtra"
+      ],
+      "hi": [
+        "असम",
+        "झारखंड",
+        "पश्चिम बंगाल",
+        "महाराष्ट्र"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Bhil tribe is inhabited in the states of Gujarat, Madhya Pradesh, Chhattisgarh, Maharashtra, Andhra Pradesh (including Telangana), Karnataka, Tripura, and Rajasthan in India.",
+      "hi": "भील जनजाति भारत के गुजरात, मध्य प्रदेश, छत्तीसगढ़, महाराष्ट्र, आंध्र प्रदेश (तेलंगाना सहित), कर्नाटक, त्रिपुरा एवं राजस्थान राज्यों में अधिवासित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_2_7",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following pairs of tribe and state is not correctly matched?",
+      "hi": "निम्नलिखित में से जनजाति और राज्य की कौन-सी जोड़ी सही नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Bhil - Gujarat",
+        "Gaddi - Himachal Pradesh",
+        "Kota - Tamil Nadu",
+        "Toda - Kerala",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भील - गुजरात",
+        "गद्दी - हिमाचल प्रदेश",
+        "कोटा - तमिलनाडु",
+        "टोडा - केरल",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the options, Bhil is found in Gujarat, Karnataka, MP, Rajasthan, AP, Telangana, Chhattisgarh, Maharashtra, Tripura etc. Gaddi is found in Himachal Pradesh, J&K, Ladakh. Kota is found in Tamil Nadu and Karnataka. Toda tribe is found in Tamil Nadu (Nilgiri Hills), not in Kerala.",
+      "hi": "दिए गए विकल्प के अनुसार (a) भील - गुजरात, कर्नाटक, मध्य प्रदेश, राजस्थान, आंध्र प्रदेश, तेलंगाना, छत्तीसगढ़, महाराष्ट्र, त्रिपुरा (b) गद्दी - हिमाचल प्रदेश, जम्मू और कश्मीर, लद्दाख (c) कोटा - तमिलनाडु, कर्नाटक (d) टोडा - तमिलनाडु, कर्नाटक। अतः टोडा जनजाति केरल की नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_3_8",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre Re-Exam",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre Re-Exam",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which state is the Bharmour tribal region located?",
+      "hi": "भरमौर जनजातीय क्षेत्र किस प्रांत में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Sikkim",
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Ladakh",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सिक्किम",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "लद्दाख",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Bharmour tribal region is located in Himachal Pradesh. The headquarters of the Integrated Tribal Development Project Bharmour is in Shimla.",
+      "hi": "भरमौर जनजातीय क्षेत्र हिमाचल प्रदेश में स्थित है। समन्वित जनजातीय विकास परियोजना भरमौर का मुख्यालय शिमला में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_4_9",
+    "subject": "Geography",
+    "topic": "Human Settlements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What are the non-scheduled people concentrated in the central valley of Manipur called?",
+      "hi": "मणिपुर की मध्य घाटी में संकेंद्रित गैर-अनुसूचित लोगों को कहा जाता है-"
+    },
+    "options": {
+      "en": [
+        "Meitei",
+        "Dimasa",
+        "Kuki",
+        "Apatani",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मैतेई",
+        "मिशिमी",
+        "कुकी",
+        "अपातानी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The non-scheduled people concentrated in the central valley of Manipur are called Meitei. They have been demanding inclusion in the state's Scheduled Tribes list. Kuki is an ethnic group comprising several tribes living in northeastern states like Manipur, Mizoram, and Assam.",
+      "hi": "मणिपुर की मध्य घाटी में संकेंद्रित गैर-अनुसूचित लोगों को मैतेई कहा जाता है। ये राज्य की अनुसूचित जनजातियों की सूची में शामिल किए जाने की मांग कर रहे हैं। कुकी एक जातीय समूह है, जिसमें मूल रूप से मणिपुर, मिजोरम एवं असम जैसे पूर्वोत्तर राज्यों में रहने वाली कई जनजातियां शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_5_1",
+    "subject": "Geography",
+    "topic": "Bihar Rivers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The Gangetic plain has been described as a/an __.",
+      "hi": "गंगा के मैदान को एक __ के रूप में वर्णित किया गया है।"
+    },
+    "options": {
+      "en": [
+        "Pediplain",
+        "Peneplain",
+        "Geosyncline",
+        "Karst plain",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पेडीप्लेन",
+        "पेनिप्लेन",
+        "जियोसिनक्लाइन",
+        "कार्स्ट प्लेन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Gangetic plain has been described as a geosyncline or a deep trough. Its formation primarily occurred during the Himalayan mountain-building process.",
+      "hi": "गंगा के मैदान को एक जियोसिनक्लाइन या भूसन्नति गर्त के रूप में वर्णित किया गया है। इसका निर्माण मुख्य रूप से हिमालय पर्वतमाला निर्माण प्रक्रिया के दौरान हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_6_2",
+    "subject": "Geography",
+    "topic": "Bihar Rivers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The depth of alluvial soil of Ganga below the land surface is approximately up to:",
+      "hi": "गंगा की जलोढ़ मृदा की गहराई भूमि सतह के नीचे लगभग-"
+    },
+    "options": {
+      "en": [
+        "6000 meters",
+        "600 meters",
+        "800 meters",
+        "100 meters"
+      ],
+      "hi": [
+        "6000 मीटर तक होती है",
+        "600 मीटर तक होती है",
+        "800 मीटर तक होती है",
+        "100 मीटर तक होती है"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Oldham, the maximum depth of alluvial soil of the Ganga is 15000-20000 feet (4572-6096 meters). Therefore, option (a) can be chosen as the nearest correct answer.",
+      "hi": "ओल्डहम के अनुसार, गंगा की जलोढ़ मृदा की अधिकतम गहराई 15000-20000 फीट (4572-6096 मीटर) है। अतः निकटतम उत्तर के रूप में विकल्प (a) का चयन किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_7_3",
+    "subject": "Geography",
+    "topic": "Bihar Rivers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the confluence site of Alaknanda and Bhagirathi?",
+      "hi": "निम्नलिखित में से कौन-सा अलकनंदा और भागीरथी के संगम का स्थल है?"
+    },
+    "options": {
+      "en": [
+        "Vishnu Prayag",
+        "Karna Prayag",
+        "Rudra Prayag",
+        "Dev Prayag"
+      ],
+      "hi": [
+        "विष्णु प्रयाग",
+        "कर्ण प्रयाग",
+        "रुद्र प्रयाग",
+        "देव प्रयाग"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "There are five major confluence sites in the course of the Alaknanda river, collectively known as Panchprayag. These are Vishnuprayag, Nandprayag, Karnaprayag, Rudraprayag, and Devprayag. Devprayag is the place where Bhagirathi and Alaknanda rivers meet to flow further under the name 'Ganga'.",
+      "hi": "अलकनंदा नदी के मार्ग में पांच प्रमुख संगम स्थल हैं, जिन्हें सामूहिक रूप से पंचप्रयाग कहा जाता है। इन पंचप्रयागों के नाम विष्णुप्रयाग, नन्दप्रयाग, कर्णप्रयाग, रुद्रप्रयाग और देवप्रयाग हैं। देवप्रयाग वही स्थान है जहां भागीरथी और अलकनंदा नदियां मिलती हैं। यहां भागीरथी और अलकनंदा मिलकर एक हो जाती हैं और आगे 'गंगा' नाम से प्रवाहित होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p10_8_4",
+    "subject": "Geography",
+    "topic": "Bihar Rivers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Where do Alaknanda and Bhagirathi meet in the following towns to form the Ganga river?",
+      "hi": "निम्नलिखित नगरों में अलकनंदा एवं भागीरथी कहां मिलकर गंगा नदी बनाती हैं?"
+    },
+    "options": {
+      "en": [
+        "Haridwar",
+        "Rishikesh",
+        "Rudraprayag",
+        "Dev Prayag",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हरिद्वार",
+        "ऋषिकेश",
+        "रुद्रप्रयाग",
+        "देव प्रयाग",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Bhagirathi and Alaknanda meet at Devprayag to form the Ganga river.",
+      "hi": "भागीरथी और अलकनंदा नदियां देवप्रयाग में मिलकर गंगा नदी का निर्माण करती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p11_1_5",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest flowing river of India?",
+      "hi": "भारत की सबसे बड़ी वाह नदी है-"
+    },
+    "options": {
+      "en": [
+        "Mahanadi",
+        "Godavari",
+        "Ganga",
+        "Narmada"
+      ],
+      "hi": [
+        "(a) महानदी",
+        "(b) गोदावरी",
+        "(c) गंगा",
+        "(d) नर्मदा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The lengths of major Indian rivers are: Ganga (2525 km), Godavari (1465 km), Narmada (1312 km), and Mahanadi (851 km). Thus, Ganga is the largest flowing river in India.",
+      "hi": "भारत की प्रमुख नदियों की लंबाई इस प्रकार है: गंगा (2525 किमी), गोदावरी (1465 किमी), नर्मदा (1312 किमी) और महानदी (851 किमी)। अतः स्पष्ट है कि भारत की सबसे बड़ी वाह नदी गंगा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p11_2_6",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following tributaries is part of the Ganga river valley?",
+      "hi": "निम्नलिखित में से गंगा नदी घाटी का भाग कौन-सी उपनदी है?"
+    },
+    "options": {
+      "en": [
+        "Sankh",
+        "North Koel",
+        "South Koel",
+        "Barakar",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "(a) शंख",
+        "(b) उत्तरी कोयल",
+        "(c) दक्षिणी कोयल",
+        "(d) बराकर",
+        "(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Barakar is a major tributary of Damodar (which joins Hooghly in the lower Ganga basin), and North Koel is a tributary of Son (which joins Ganga). Both Barakar and North Koel are sub-basins of the Ganga river valley, hence option (e) is correct.",
+      "hi": "बराकर, दामोदर की मुख्य सहायक नदी है (जो हुगली नदी द्वारा गंगा बेसिन में मिलती है) और उत्तरी कोयल, सोन नदी की सहायक नदी है जो गंगा में मिलती है। इस प्रकार बराकर और उत्तरी कोयल दोनों गंगा नदी घाटी की उपनदियां हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p11_3_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following tributaries does not meet the Brahmaputra from the north direction?",
+      "hi": "निम्नलिखित में से कौन-सी सहायक नदी ब्रह्मपुत्र से उत्तर दिशा से नहीं मिलती है?"
+    },
+    "options": {
+      "en": [
+        "Subansiri",
+        "Belsiri",
+        "Manas",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "(a) सुबनसिरी",
+        "(b) बेलसिरी",
+        "(c) मानस",
+        "(d) उपर्युक्त में से एक से अधिक",
+        "(e) उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Subansiri, Manas, and Belsiri all originate from the north and join the Brahmaputra river from the northern direction. Since all listed tributaries join from the north, none fails to do so, making option (e) correct.",
+      "hi": "सुबनसिरी, मानस और बेलसिरी सभी ब्रह्मपुत्र की उत्तर दिशा से मिलने वाली सहायक नदियां हैं। चूँकि सभी विकल्प सही रूप से उत्तर से मिलने वाली नदियाँ हैं, अतः सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p13_4_3",
+    "subject": "Geography",
+    "topic": "Indian Islands",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest river island in the world?",
+      "hi": "दुनिया का सबसे बड़ा नदी द्वीप कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Srirangam Island",
+        "Majuli Island",
+        "Bhavani Island",
+        "Agatti Island"
+      ],
+      "hi": [
+        "श्रीरंगम द्वीप",
+        "माजुली द्वीप",
+        "भवानी द्वीप",
+        "आगात्ती द्वीप"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Majuli is the largest river island in the world, located in the Brahmaputra River in Assam. It holds the official Guinness World Record as the world's largest river island.",
+      "hi": "माजुली असम की ब्रह्मपुत्र नदी में स्थित विश्व का सबसे बड़ा नदी द्वीप है। गिनीज़ वर्ल्ड रिकॉर्ड्स में इसे विश्व के सबसे बड़े नदी द्वीप के रूप में दर्ज किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p11_5_3",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "What is the name given to the 'Yarlung Tsangpo River' in India?",
+      "hi": "भारत में ‘यरलूंग जंगबो नदी’ को किस नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Ganga",
+        "Indus",
+        "Brahmaputra",
+        "Mahanadi"
+      ],
+      "hi": [
+        "(a) गंगा",
+        "(b) सिंधु",
+        "(c) ब्रह्मपुत्र",
+        "(d) महानदी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Yarlung Tsangpo river originating in Tibet is known as the Brahmaputra when it enters India.",
+      "hi": "तिब्बत में बहने वाली ‘यरलूंग जंगबो नदी’ को भारत में प्रवेश करने पर ब्रह्मपुत्र नदी के नाम से जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p11_6_4",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which river has its source near Lake Mansarovar in Tibet?",
+      "hi": "तिब्बत में मानसरोवर झील के पास जिस नदी का स्रोत है, वह है-"
+    },
+    "options": {
+      "en": [
+        "Brahmaputra",
+        "Sutlej",
+        "Indus",
+        "All of the above"
+      ],
+      "hi": [
+        "(a) ब्रह्मपुत्र",
+        "(b) सतलज",
+        "(c) सिंधु",
+        "(d) उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The sources of the Brahmaputra, Sutlej, and Indus rivers are all located near Lake Mansarovar in Tibet.",
+      "hi": "ब्रह्मपुत्र, सतलज और सिंधु तीनों प्रमुख नदियों के स्रोत तिब्बत में मानसरोवर झील के निकट स्थित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p11_7_5",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Manas river is a tributary of which river?",
+      "hi": "मानस नदी किस नदी की उपनदी है?"
+    },
+    "options": {
+      "en": [
+        "Godavari",
+        "Mahanadi",
+        "Krishna",
+        "Brahmaputra"
+      ],
+      "hi": [
+        "(a) गोदावरी",
+        "(b) महानदी",
+        "(c) कृष्णा",
+        "(d) ब्रह्मपुत्र"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Manas is a major right-bank tributary of the Brahmaputra River system.",
+      "hi": "मानस नदी, ब्रह्मपुत्र नदी की एक प्रमुख सहायक (उपनदी) नदी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p11_8_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which river flows through a rift valley or fault trough?",
+      "hi": "कौन-सी नदी ‘रिफ्ट’ घाटी या भ्रंश द्रोणी (Fault Trough) से होकर बहती है?"
+    },
+    "options": {
+      "en": [
+        "Narmada",
+        "Brahmaputra",
+        "Ganga",
+        "Krishna"
+      ],
+      "hi": [
+        "(a) नर्मदा",
+        "(b) ब्रह्मपुत्र",
+        "(c) गंगा",
+        "(d) कृष्णा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Narmada flows through a rift valley, which is why it lacks alluvial or deltaic deposits at its mouth.",
+      "hi": "नर्मदा नदी भ्रंश घाटी (Rift Valley) से होकर प्रवाहित होती है, जिसके कारण इसके मुहाने पर जलोढ़ या डेल्टाइक निक्षेपों का अभाव रहता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_1_2",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Son, Narmada and Mahanadi originate from-<br>(a) Palamu hills<br>(b) Amarkantak<br>(c) Eastern Ghats<br>(d) Aravali",
+      "hi": "सोन, नर्मदा तथा महानदी निकलती हैं-<br>(a) पलामू पहाड़ से<br>(b) अमरकंटक से<br>(c) पूर्वी घाट से<br>(d) अरावली से"
+    },
+    "options": {
+      "en": [
+        "Palamu hills",
+        "Amarkantak",
+        "Eastern Ghats",
+        "Aravali",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "पलामू पहाड़ से",
+        "अमरकंटक से",
+        "पूर्वी घाट से",
+        "अरावली से",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Son river and Narmada river originate from Amarkantak hill, whereas Mahanadi originates from Sihawa hill (Dhamtari district, Chhattisgarh). Since multiple correct options exist, the official BPSC answer is starred.",
+      "hi": "सोन नदी और नर्मदा नदी का उद्गम अमरकंटक पहाड़ी से, जबकि महानदी का उद्गम सिहावा पहाड़ी (धमतरी जिला, छत्तीसगढ़) से होता है। एक से अधिक सही विकल्प होने के कारण इस प्रश्न को स्टार-चिह्नित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_2_3",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rivers flow towards the West?<br>(i) Narmada (ii) Tapti (iii) Rapti<br>Code:<br>(a) (i) and (ii)<br>(b) (ii) and (iii)<br>(c) (i) and (iii)<br>(d) (i), (ii) and (iii)",
+      "hi": "पश्चिम की ओर (Westward) प्रवाहित होने वाली नदियां (Rivers) हैं-<br>(i) नर्मदा (ii) ताप्ती (iii) राप्ती<br>कूट :<br>(a) (i) एवं (ii)<br>(b) (ii) एवं (iii)<br>(c) (i) एवं (iii)<br>(d) (i), (ii) एवं (iii)"
+    },
+    "options": {
+      "en": [
+        "(i) and (ii)",
+        "(ii) and (iii)",
+        "(i) and (iii)",
+        "(i), (ii) and (iii)"
+      ],
+      "hi": [
+        "(i) एवं (ii)",
+        "(ii) एवं (iii)",
+        "(i) एवं (iii)",
+        "(i), (ii) एवं (iii)"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The three major rivers flowing in the western direction in India are Narmada, Tapti, and Mahi. Rapti is a tributary of Ghaghra, which flows from northwest to southeast.",
+      "hi": "भारत में पश्चिम दिशा में प्रवाहित होने वाली तीन प्रमुख नदियां नर्मदा, ताप्ती और माही हैं। राप्ती, घाघरा की सहायक नदी है, जो उत्तर-पश्चिम से दक्षिण-पूर्व दिशा में प्रवाहित होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_3_4",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Through which of the following states does the Kaveri river pass?<br>(a) Gujarat, Madhya Pradesh, Tamil Nadu<br>(b) Karnataka, Kerala, Tamil Nadu<br>(c) Karnataka, Kerala, Andhra Pradesh<br>(d) Madhya Pradesh, Maharashtra, Tamil Nadu",
+      "hi": "कावेरी नदी कौन-से राज्यों से होकर गुजरती है?<br>(a) गुजरात, मध्य प्रदेश, तमिलनाडु<br>(b) कर्नाटक, केरल, तमिलनाडु<br>(c) कर्नाटक, केरल, आंध्र प्रदेश<br>(d) मध्य प्रदेश, महाराष्ट्र, तमिलनाडु"
+    },
+    "options": {
+      "en": [
+        "Gujarat, Madhya Pradesh, Tamil Nadu",
+        "Karnataka, Kerala, Tamil Nadu",
+        "Karnataka, Kerala, Andhra Pradesh",
+        "Madhya Pradesh, Maharashtra, Tamil Nadu"
+      ],
+      "hi": [
+        "गुजरात, मध्य प्रदेश, तमिलनाडु",
+        "कर्नाटक, केरल, तमिलनाडु",
+        "कर्नाटक, केरल, आंध्र प्रदेश",
+        "मध्य प्रदेश, महाराष्ट्र, तमिलनाडु"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Kaveri River originates from Brahmagiri hills in Kodagu district of Karnataka and flows into the Bay of Bengal near Poompuhar. Its drainage basin extends across Kerala, Karnataka, Tamil Nadu, and Puducherry.",
+      "hi": "कावेरी नदी कर्नाटक के कोडागू जिले में ब्रह्मगिरि की पहाड़ियों से निकलकर बंगाल की खाड़ी में मिलती है। इसका अपवाह क्षेत्र केरल, कर्नाटक, तमिलनाडु तथा पुडुचेरी में विस्तृत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_4_5",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Tel River is a tributary of which of the following rivers?<br>(a) Bagmati<br>(b) Ghaghra<br>(c) Gandak<br>(d) Kamala<br>(e) None of the above / More than one of the above",
+      "hi": "तेल नदी निम्नलिखित नदियों में से किसकी सहायक नदी है?<br>(a) बागमती<br>(b) घाघरा<br>(c) गंडक<br>(d) कमला<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Bagmati",
+        "Ghaghra",
+        "Gandak",
+        "Kamala",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बागमती",
+        "घाघरा",
+        "गंडक",
+        "कमला",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Tel River is a major tributary of the Mahanadi River in Odisha. Other tributaries of Mahanadi include Shivnath, Jonk, Hasdeo, Ib, and Mand.",
+      "hi": "तेल नदी, महानदी की प्रमुख सहायक नदी है जो ओडिशा राज्य में बहती है। महानदी की अन्य सहायक नदियों में शिवनाथ, जोंक, हसदेव, ईब, मांड आदि शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_5_6",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rivers does not flow towards the east?<br>(a) Gangavali<br>(b) Narmada<br>(c) Godavari<br>(d) Krishna<br>(e) None of the above / More than one of the above",
+      "hi": "निम्नलिखित नदियों में से कौन पूर्व की ओर प्रवाहित नहीं होती है?<br>(a) गंगावली<br>(b) नर्मदा<br>(c) गोदावरी<br>(d) कृष्णा<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Gangavali",
+        "Narmada",
+        "Godavari",
+        "Krishna",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "गंगावली",
+        "नर्मदा",
+        "गोदावरी",
+        "कृष्णा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Godavari and Krishna flow from west to east into the Bay of Bengal, whereas Narmada and Gangavali flow from east to west into the Arabian Sea. Since multiple options (Narmada and Gangavali) are correct, option (e) is chosen.",
+      "hi": "गोदावरी एवं कृष्णा पूर्व की ओर प्रवाहित होती हैं, जबकि नर्मदा एवं गंगावली पश्चिम की ओर प्रवाहित होती हैं। एक से अधिक विकल्प सही होने के कारण सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_6_7",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Bhima river is a tributary of which of the following rivers?<br>(a) Krishna<br>(b) Narmada<br>(c) Damodar<br>(d) Chambal",
+      "hi": "भीमा नदी निम्नलिखित में से किस नदी की उपनदी है?<br>(a) कृष्णा<br>(b) नर्मदा<br>(c) दामोदर<br>(d) चंबल"
+    },
+    "options": {
+      "en": [
+        "Krishna",
+        "Narmada",
+        "Damodar",
+        "Chambal"
+      ],
+      "hi": [
+        "कृष्णा",
+        "नर्मदा",
+        "दामोदर",
+        "चंबल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bhima is a major tributary of the Krishna River. Other tributaries of Krishna include Koyna, Ghatprabha, Malprabha, Tungabhadra, and Musi.",
+      "hi": "भीमा नदी कृष्णा नदी की सहायक या उपनदी है। कृष्णा नदी की अन्य सहायक नदियां कोयना, घाटप्रभा, मालप्रभा, तुंगभद्रा, मूसी आदि हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_7_8",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2009",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2009",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a characteristic of the peninsular river system in India?<br>1. Peninsular rivers receive water only from rain.<br>2. These rivers flow through young fold mountains and are still in a youthful stage.<br>3. These rivers have small basins and catchment areas.<br>Select the correct answer using the code given below:<br>(a) 1 and 3<br>(b) 2 and 3<br>(c) Only 2<br>(d) Only 1",
+      "hi": "निम्नलिखित में से कौन सी, भारत में प्रायद्वीपीय नदी प्रणाली की विशेषता है?<br>1. प्रायद्वीपीय नदियां केवल वर्षा से ही जल प्राप्त करती हैं।<br>2. ये नदियां युवा वलित पर्वतों से होकर बहती हैं और अभी भी युवा अवस्था में हैं।<br>3. इन नदियों में छोटे बेसिन और जलग्रहण क्षेत्र हैं।<br>नीचे दिए गए कोड का उपयोग करके सही उत्तर चुनें:<br>(a) 1 और 3<br>(b) 2 और 3<br>(c) केवल 2<br>(d) केवल 1"
+    },
+    "options": {
+      "en": [
+        "1 and 3",
+        "2 and 3",
+        "Only 2",
+        "Only 1"
+      ],
+      "hi": [
+        "1 और 3",
+        "2 and 3",
+        "केवल 2",
+        "केवल 1"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Peninsular rivers are mostly seasonal, dependent on rainfall, flow over ancient plateaus, have reached maturity/old age, and possess smaller river basins compared to Himalayan rivers.",
+      "hi": "भारत की प्रायद्वीपीय नदियां मौसमी होती हैं और वर्षा पर निर्भर करती हैं। ये प्राचीन पर्वतों एवं पठारों से बहती हैं तथा इनकी अवस्था प्रौढ़ होती है, साथ ही इनके बेसिन छोटे होते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p12_8_9",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Indravati-Sabari in Dandakaranya are tributaries of which river?<br>(a) Mahanadi<br>(b) Godavari River<br>(c) Krishna River<br>(d) Damodar River<br>(e) None of the above / More than one of the above",
+      "hi": "दंडकारण्य में इंद्रावती-सबरी किसकी सहायक नदियां हैं?<br>(a) महानदी<br>(b) गोदावरी नदी<br>(c) कृष्णा नदी<br>(d) दामोदर नदी<br>(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Mahanadi",
+        "Godavari River",
+        "Krishna River",
+        "Damodar River",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "महानदी",
+        "गोदावरी नदी",
+        "कृष्णा नदी",
+        "दामोदर नदी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Indravati and Sabari are important tributaries of the Godavari River originating and flowing through the Dandakaranya region.",
+      "hi": "इंद्रावती और सबरी नदियां गोदावरी नदी की प्रमुख सहायक नदियां हैं जो दंडकारण्य क्षेत्र से संबंधित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p13_1_10",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Where is the origin of the Son river, Amarkantak, located?",
+      "hi": "सोन नदी का उत्पत्ति स्थल अमरकंटक कहां स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Rajmahal Hills",
+        "Mahadeo Hills",
+        "Makalu Range",
+        "Maikal Range"
+      ],
+      "hi": [
+        "राजमहल पहाड़ियां",
+        "महादेव पहाड़ियां",
+        "मकालू श्रेणी",
+        "मैकाल श्रेणी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Son river originates from the Amarkantak peak situated in the Maikal range. The Narmada river also originates from the Maikal range and flows westward into the Arabian Sea through a rift valley.",
+      "hi": "सोन नदी मैकाल श्रेणी में स्थित अमरकंटक चोटी से निकलती है। नर्मदा नदी भी मैकाल श्रेणी से निकलती है और भ्रंश घाटी से होकर पश्चिम की ओर अरब सागर में गिरती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p13_2_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "According to the Indus Waters Treaty, three eastern rivers have been allocated to India.<br>Which of the following is not included among them?<br>(a) Jhelum<br>(b) Ravi<br>(c) Sutlej<br>(d) More than one of the above",
+      "hi": "सिंधु जल संधि के अनुसार, तीन पूर्वी नदियां भारत को आवंटित की गई हैं।<br>निम्नलिखित में से कौन-सी उनमें शामिल नहीं है?<br>(a) झेलम<br>(b) रावी<br>(c) सतलुज<br>(d) उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Jhelum",
+        "Ravi",
+        "Sutlej",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "झेलम",
+        "रावी",
+        "सतलुज",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under the 1960 Indus Waters Treaty, the eastern rivers allocated to India are Ravi, Beas, and Sutlej. The western rivers allocated to Pakistan are Indus, Jhelum, and Chenab. Therefore, Jhelum is not part of the three eastern rivers.",
+      "hi": "1960 की सिंधु जल संधि के अनुसार भारत को आवंटित पूर्वी नदियां रावी, ब्यास और सतलुज हैं। पाकिस्तान को आवंटित पश्चिमी नदियां सिंधु, झेलम और चिनाब हैं। अतः झेलम पूर्वी नदियों में शामिल नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p13_3_2",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Compare Himalayan rivers with peninsular rivers based on the following comparisons:<br>1. Most Himalayan rivers are perennial, while most peninsular rivers depend on rainfall.<br>2. The gradient of a Himalayan river is much steeper than that of a peninsular river.<br>3. A peninsular river causes more erosion along its path than a Himalayan river.<br>Select the correct answer using the codes given below:",
+      "hi": "निम्नलिखित तुलना के आधार पर हिमालयी नदी की प्रायद्वीपीय नदी से तुलना करें-<br>1. अधिकांश हिमालयी नदियां बारहमासी हैं, जबकि अधिकांश प्रायद्वीपीय नदियां वर्षा पर निर्भर हैं।<br>2. हिमालयी नदी की ढाल प्रायद्वीपीय नदी की तुलना में अधिक खड़ी है।<br>3. प्रायद्वीपीय नदी, हिमालयी नदी की तुलना में अपने रास्ते से अधिक क्षरण का कारण बनती है।<br>नीचे दिए गए विकल्पों में से सही उत्तर का चयन करें:"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 2",
+        "Only 2 and 3",
+        "Only 1 and 3",
+        "1, 2 and 3",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Most Himalayan rivers are perennial as they are fed by glaciers, whereas peninsular rivers depend on rainfall. Himalayan rivers have a steeper gradient and being youthful rivers, cause more erosion compared to peninsular rivers.",
+      "hi": "अधिकांश हिमालयी नदियां बारहमासी हैं क्योंकि वे ग्लेशियरों से जल प्राप्त करती हैं, जबकि प्रायद्वीपीय नदियां वर्षा पर निर्भर हैं। हिमालयी नदियां युवा नदियों का उदाहरण हैं और प्रायद्वीपीय नदियों की तुलना में अधिक क्षरण करती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p13_5_4",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which region do the rivers Chandra and Bhaga flow in India?",
+      "hi": "भारत में चंद्रा और भागा नदियां किस क्षेत्र में बहती हैं?"
+    },
+    "options": {
+      "en": [
+        "Spiti",
+        "Ladakh",
+        "Lahaul",
+        "Kargil",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "स्पीति",
+        "लद्दाख",
+        "लाहौल",
+        "कारगिल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In India, the Chandra and Bhaga rivers flow through the Lahaul valley in Himachal Pradesh. They converge near Tandi to form the Chandrabhaga or Chenab river.",
+      "hi": "भारत में हिमाचल प्रदेश राज्य के लाहौल घाटी में चंद्रा और भागा नदियां प्रवाहित होती हैं। तंडी के निकट दोनों का संगम होता है जिससे यह चंद्रभागा या चिनाब नदी कहलाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p13_6_5",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rivers drain into the Bay of Bengal?",
+      "hi": "निम्नलिखित में से कौन-सी नदियां बंगाल की खाड़ी में गिरती हैं?"
+    },
+    "options": {
+      "en": [
+        "Ganga, Brahmaputra and Godavari",
+        "Mahanadi, Krishna and Kaveri",
+        "Luni, Narmada and Tapti",
+        "Both (a) and (b)"
+      ],
+      "hi": [
+        "गंगा, ब्रह्मपुत्र तथा गोदावरी",
+        "महानदी, कृष्णा तथा कावेरी",
+        "लूनी, नर्मदा तथा ताप्ती",
+        "दोनों (a) और (b)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Major rivers such as Ganga, Brahmaputra, Godavari, Mahanadi, Krishna, Kaveri, Pennar, Subarnarekha, and Brahmani flow eastward and empty into the Bay of Bengal.",
+      "hi": "गंगा, ब्रह्मपुत्र, गोदावरी, महानदी, कृष्णा, कावेरी, पेन्नार, सुवर्णरेखा तथा ब्राह्मणी बंगाल की खाड़ी में गिरने वाली प्रमुख नदियां हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p13_7_6",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Damodar, Koel and Subarnarekha rivers originate from which of the following?",
+      "hi": "दामोदर, कोयल और सुवर्णरेखा नदियां निम्नलिखित में से किससे निकलती हैं?"
+    },
+    "options": {
+      "en": [
+        "Deccan Plateau",
+        "Central Highlands",
+        "Chota Nagpur Plateau",
+        "Meghalaya Plateau",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "दक्कन का पठार",
+        "सेंट्रल हाइलैंड",
+        "छोटानागपुर पठार",
+        "मेघालय का पठार",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Damodar, Koel, and Subarnarekha rivers originate from the Chota Nagpur Plateau region in Jharkhand. Subarnarekha flows independently into the Bay of Bengal, while Damodar joins the Hooghly River.",
+      "hi": "दामोदर, कोयल और सुवर्णरेखा नदियां छोटानागपुर पठार क्षेत्र, झारखंड से निकलती हैं। सुवर्णरेखा स्वतंत्र रूप से बंगाल की खाड़ी में गिरती है, जबकि दामोदर हुगली नदी में मिल जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p14_1_7",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Damodar river originates from-",
+      "hi": "दामोदर नदी निकलती है-"
+    },
+    "options": {
+      "en": [
+        "Tibet",
+        "Chotanagpur plateau",
+        "Near Nainital",
+        "Western slope of Someshwar hill"
+      ],
+      "hi": [
+        "तिब्बत से",
+        "छोटानागपुर के पठार से",
+        "नैनीताल के पास से",
+        "सोमेश्वर पहाड़ी के पश्चिमी ढाल से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Damodar river originates from the Chotanagpur plateau and flows through Jharkhand and West Bengal. It is a tributary of the Hooghly river, and the Damodar Valley Corporation (DVC) is based on it.",
+      "hi": "दामोदर नदी का उद्भव छोटानागपुर पठार से होता है। यह झारखंड और पश्चिम बंगाल में बहती है और हुगली नदी की सहायक नदी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p14_2_8",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is an inland drainage (landlocked) river?",
+      "hi": "निम्नलिखित में कौन भूमिबंधित नदी है?"
+    },
+    "options": {
+      "en": [
+        "Tapti",
+        "Krishna",
+        "Luni",
+        "Narmada"
+      ],
+      "hi": [
+        "ताप्ती",
+        "कृष्णा",
+        "लूनी",
+        "नर्मदा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Luni river of Rajasthan originates from the Nag hills near Ajmer in the Aravalli range. It flows in a south-westerly direction and disappears into the Rann of Kutch, making it an inland drainage river.",
+      "hi": "राजस्थान की लूनी नदी का उद्गम अजमेर के निकट अरावली श्रृंखला में स्थित नागा पहाड़ी से होता है और यह दक्षिण-पश्चिम दिशा में बहती हुई कच्छ के रण में विलीन हो जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p14_3_9",
+    "subject": "Geography",
+    "topic": "Inter-State River Disputes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Cauvery water dispute is between—",
+      "hi": "कावेरी जल विवाद है—"
+    },
+    "options": {
+      "en": [
+        "Andhra Pradesh and Tamil Nadu",
+        "Andhra Pradesh and Karnataka",
+        "Karnataka and Tamil Nadu",
+        "Tamil Nadu and Puducherry"
+      ],
+      "hi": [
+        "आंध्र प्रदेश एवं तमिलनाडु का",
+        "आंध्र प्रदेश एवं कर्नाटक का",
+        "कर्नाटक एवं तमिलनाडु का",
+        "तमिलनाडु एवं पांडिचेरी का"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Cauvery water dispute primarily involves Karnataka and Tamil Nadu (along with Kerala and Puducherry). The dispute stems from historical agreements signed in 1892 and 1924 between the Madras Presidency and the Princely State of Mysore.",
+      "hi": "कावेरी जल विवाद मुख्य रूप से कर्नाटक तथा तमिलनाडु के मध्य है, जिसकी जड़ें 1892 और 1924 के ऐतिहासिक समझौतों में हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p14_4_10",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the origin place of the Luni river flowing in Rajasthan and Gujarat?",
+      "hi": "राजस्थान और गुजरात में बहने वाली लूनी नदी का उद्गम स्थल है?"
+    },
+    "options": {
+      "en": [
+        "Sambhar Lake",
+        "Pushkar Valley",
+        "Sahani Marsh",
+        "None of the above"
+      ],
+      "hi": [
+        "सांभर झील",
+        "पुष्कर घाटी",
+        "साहनी दलदल",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Luni river originates from the Pushkar Valley of Ajmer in the Aravalli mountain range in Rajasthan. Since the exact option 'Nag hill' was not in the choices, Pushkar valley is the correct matching choice.",
+      "hi": "लूनी नदी का उद्गम अजमेर के निकट अरावली पर्वत श्रेणी में स्थित अजमेर की पुष्कर घाटी से होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p14_5_11",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rivers has the largest catchment area?",
+      "hi": "निम्नलिखित नदियों में से सबसे बड़ा जलग्रहण-क्षेत्र किसका है?"
+    },
+    "options": {
+      "en": [
+        "Kali River",
+        "Ponnani",
+        "Periyar",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "काली नदी",
+        "पोनानी",
+        "पेरियार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Among the given options (Kali, Ponnani, and Periyar rivers), the Ponnani river has the largest catchment area.",
+      "hi": "काली नदी, पोनानी एवं पेरियार नदियों में से सबसे बड़ा जलग्रहण क्षेत्र पोनानी नदी का है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p14_6_12",
+    "subject": "Geography",
+    "topic": "Indian Soils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I<br>A. Chhachar<br>B. Kankar<br>C. Kayal<br>D. Mand<br>List-II<br>1. Punjab plain<br>2. Delta<br>3. Bhangar<br>4. Coastal plain",
+      "hi": "सूची - I को<br>सूची - II से सुमेलित कीजिए :<br>सूची - I<br>A. चार<br>B. कंकर<br>C. कायल<br>D. मांड<br>सूची - II<br>1. पंजाब का मैदान<br>2. डेल्टा<br>3. बांगर<br>4. तटीय मैदान"
+    },
+    "options": {
+      "en": [
+        "A - (1), B - (4), C - (2), D - (3)",
+        "A - (2), B - (3), C - (4), D - (1)",
+        "A - (3), B - (1), C - (4), D - (2)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "A - (1), B - (4), C - (2), D - (3)",
+        "A - (2), B - (3), C - (4), D - (1)",
+        "A - (3), B - (1), C - (4), D - (2)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Chhachar refers to deltaic regions, Kankar represents older alluvial soil (Bhangar), Kayal refers to backwaters/lagoons in coastal plains (Kerala), and Mand is associated with the Punjab plains.",
+      "hi": "चार डेल्टा क्षेत्र से संबंधित है, कंकर बांगर (पुरानी जलोढ़ मृदा) से, कायल तटीय मैदानों (केरल के लैगून) से तथा मांड पंजाब के मैदान से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_1_13",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Subarnarekha river originates near which of the following villages?<br>(a) Nagri<br>(b) Ormanjhi<br>(c) Mandar<br>(d) Hehal",
+      "hi": "सुवर्णरेखा नदी निम्नलिखित में से किस गांव के पास से निकलती है?<br>(a) नगरी<br>(b) ओरमांझी<br>(c) मंदार<br>(d) हेहल"
+    },
+    "options": {
+      "en": [
+        "Nagri",
+        "Ormanjhi",
+        "Mandar",
+        "Hehal"
+      ],
+      "hi": [
+        "नगरी",
+        "ओरमांझी",
+        "मंदार",
+        "हेहल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Subarnarekha river originates from the Chota Nagpur plateau, south-west of Ranchi. Flowing past Nagri village near Ranchi in Jharkhand, it forms the Hundru waterfall before eventually draining into the Bay of Bengal.",
+      "hi": "सुवर्ण रेखा (स्वर्णरेखा) नदी छोटानागपुर पठार पर रांची के दक्षिण-पश्चिम से निकलती है। यह झारखंड राज्य के रांची के निकट नगरी गांव से निकलकर प्रवाहित होती हुई, हुंडरू जल प्रपात का निर्माण करती है और बंगाल की खाड़ी में गिरती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_2_14",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rivers forms the boundary between India and Nepal?<br>(a) Kosi<br>(b) Kali<br>(c) Gandak<br>(d) More than one of the above<br>(e) None of the above",
+      "hi": "कौन-सी नदी भारत और नेपाल के बीच सीमा बनाती है?<br>(a) कोसी<br>(b) काली<br>(c) गंडक<br>(d) उपर्युक्त में से एक से अधिक<br>(e) उपर्युक्त में से कोई नहीं"
+    },
+    "options": {
+      "en": [
+        "Kosi",
+        "Kali",
+        "Gandak",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कोसी",
+        "काली",
+        "गंडक",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Kali River originates from Kalapani near the Lipulekh Pass on the India-Tibet border. According to the Treaty of Sugauli, this river is considered the international boundary between India and Nepal.",
+      "hi": "काली नदी भारत-तिब्बत की सीमा पर स्थित लिपुलेख दर्रे के निकट कालापानी से निकलती है। सुगौली की संधि द्वारा यह नदी भारत-नेपाल के मध्य अंतरराष्ट्रीय सीमा मानी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_3_15",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Divi Island is situated between the distributaries of which river?<br>(a) Mahananda<br>(b) Vamsadhara<br>(c) Godavari<br>(d) Krishna",
+      "hi": "डिवी द्वीप किसकी सरिताओं के मध्य स्थित है?<br>(a) महानन्दा<br>(b) विमसाधारा<br>(c) गोदावरी<br>(d) कृष्णा"
+    },
+    "options": {
+      "en": [
+        "Mahananda",
+        "Vamsadhara",
+        "Godavari",
+        "Krishna"
+      ],
+      "hi": [
+        "महानन्दा",
+        "विमसाधारा",
+        "गोदावरी",
+        "कृष्णा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Divi Island (Diviseema) is a deltaic region situated in Krishna district of Andhra Pradesh, where the Krishna River flows into the Bay of Bengal. It is located between the distributaries of the Krishna River and is prone to cyclones and natural disasters.",
+      "hi": "डिवी द्वीप या दिवीसीमा द्वीप आंध्र प्रदेश के कृष्णा जिले में स्थित एक डेल्टाई क्षेत्र है, जहां कृष्णा नदी बंगाल की खाड़ी में गिरती है। यह कृष्णा नदी की सरिताओं के मध्य है और चक्रवातों तथा प्राकृतिक आपदाओं से प्रभावित रहता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_4_16",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following rivers is different from the others?<br>(a) Tungabhadra<br>(b) Narmada<br>(c) Penganga<br>(d) Mahanadi",
+      "hi": "निम्नलिखित नदियों में से कौन एक अन्यों से अलग है?<br>(a) तुंगभद्रा<br>(b) नर्मदा<br>(c) पेनगंगा<br>(d) महानदी"
+    },
+    "options": {
+      "en": [
+        "Tungabhadra",
+        "Narmada",
+        "Penganga",
+        "Mahanadi"
+      ],
+      "hi": [
+        "तुंगभद्रा",
+        "नर्मदा",
+        "पेनगंगा",
+        "महानदी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Tungabhadra, Penganga, and Mahanadi flow eastward into the Bay of Bengal, whereas the Narmada River flows westward and drains into the Arabian Sea through a rift valley between the Vindhya and Satpura ranges.",
+      "hi": "तुंगभद्रा, पेनगंगा और महानदी पूर्व दिशा में प्रवाहित होती हैं, जबकि नर्मदा नदी पश्चिम की ओर प्रवाहित होते हुए अरब सागर में गिरती है और विन्ध्य तथा सतपुड़ा श्रृंखलाओं के मध्य भ्रंश घाटी से होकर बहती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_5_1",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which is the largest city situated on the banks of the Ganges River?<br>(a) Varanasi<br>(b) Patna<br>(c) Kanpur<br>(d) Allahabad",
+      "hi": "गंगा नदी के किनारे सबसे बड़ा शहर है-<br>(a) वाराणसी<br>(b) पटना<br>(c) कानपुर<br>(d) इलाहाबाद"
+    },
+    "options": {
+      "en": [
+        "Varanasi",
+        "Patna",
+        "Kanpur",
+        "Allahabad"
+      ],
+      "hi": [
+        "वाराणसी",
+        "पटना",
+        "कानपुर",
+        "इलाहाबाद"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Among the given options, Kanpur is the largest city located on the banks of the Ganges. It is known as the Manchester of the East and is famous for its leather industry.",
+      "hi": "दिए गए विकल्पों में गंगा नदी के किनारे बसा कानपुर सबसे बड़ा शहर है। इसे पूर्व का मैनचेस्टर कहा जाता है और यहां का चमड़ा उद्योग प्रसिद्ध है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_6_2",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following cities is not situated on the banks of the Ganges River?<br>(a) Fatehpur<br>(b) Bhagalpur<br>(c) Uttarkashi<br>(d) Kanpur",
+      "hi": "निम्न में से कौन-सा शहर गंगा नदी के किनारे स्थित नहीं है?<br>(a) फतेहपुर<br>(b) भागलपुर<br>(c) उत्तरकाशी<br>(d) कानपुर"
+    },
+    "options": {
+      "en": [
+        "Fatehpur",
+        "Bhagalpur",
+        "Uttarkashi",
+        "Kanpur"
+      ],
+      "hi": [
+        "फतेहपुर",
+        "भागलपुर",
+        "उत्तरकाशी",
+        "कानपुर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Ganges River originates as Bhagirathi from Gaumukh in the Uttarkashi district of Uttarakhand. Therefore, Uttarkashi is associated with the Bhagirathi River, not the Ganges directly.",
+      "hi": "गंगा नदी भागीरथी नदी के रूप में उत्तराखंड के उत्तरकाशी जिले के गोमुख नामक स्थान से निकलती है। अतः उत्तरकाशी का संबंध भागीरथी से है, न कि गंगा से सीधे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_7_3",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Pahalgam in Kashmir is situated on the banks of which river?<br>(a) Shyok<br>(b) Jhelum<br>(c) Lidder<br>(d) Chenab<br>(e) None of the above / More than one of the above",
+      "hi": "कश्मीर में पहलगाम किस नदी के किनारे बसा है?<br>(a) श्योक<br>(b) झेलम<br>(c) लिद्दर<br>(d) चिनाब<br>(e) उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+    },
+    "options": {
+      "en": [
+        "Shyok",
+        "Jhelum",
+        "Lidder",
+        "Chenab",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "श्योक",
+        "झेलम",
+        "लिद्दर",
+        "चिनाब",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Pahalgam in Kashmir is situated on the banks of the Lidder River. Lidder is a tributary of the Jhelum River.",
+      "hi": "कश्मीर में पहलगाम लिद्दर नदी के किनारे बसा है। लिद्दर, झेलम नदी की सहायक नदी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
+  },
+  {
+    "id": "gc_geography_p15_8_4",
+    "subject": "Geography",
+    "topic": "Indian Drainage System",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Jamshedpur is situated on the banks of which river?<br>(a) Damodar<br>(b) Brahmani<br>(c) Subarnarekha<br>(d) Ajay",
+      "hi": "जमशेदपुर किस नदी के किनारे अवस्थित है?<br>(a) दामोदर<br>(b) ब्राह्मणी<br>(c) स्वर्णरेखा<br>(d) अजय"
+    },
+    "options": {
+      "en": [
+        "Damodar",
+        "Brahmani",
+        "Subarnarekha",
+        "Ajay"
+      ],
+      "hi": [
+        "दामोदर",
+        "ब्राह्मणी",
+        "स्वर्णरेखा",
+        "अजय"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Jamshedpur is located on the banks of the Subarnarekha and Kharkai rivers. Tata Iron and Steel Company (Tata Steel) was established here, making Subarnarekha the prominent river of this region.",
+      "hi": "जमशेदपुर स्वर्णरेखा तथा खरकई नदी के तट पर अवस्थित है। यहां टाटा आयरन एंड स्टील कंपनी (टाटा स्टील) की स्थापना की गई है, और स्वर्णरेखा नदी इस क्षेत्र की प्रमुख नदी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
   }
 ];
