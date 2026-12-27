@@ -1,5 +1,5 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
-window.STUDYHUB_SHARDS["polity.js"] = [
+window.STUDYHUB_SHARDS["polity_1.js"] = [
   {
     "id": "bpsc_aso_39",
     "subject": "Polity",
@@ -10708,6 +10708,8147 @@ window.STUDYHUB_SHARDS["polity.js"] = [
     "didYouKnow": {
       "en": "The Ninth Lok Sabha era was a period of intense political instability in India, marked by consecutive minority governments led by V.P. Singh and Chandra Shekhar, neither of which survived for even two full years before fresh mandates had to be called.",
       "hi": "नौवीं लोकसभा का दौर भारत में तीव्र राजनीतिक अस्थिरता का काल था, जो वी.पी. सिंह और चंद्रशेखर के नेतृत्व वाली लगातार अल्पमत सरकारों द्वारा चिह्नित था, जिनमें से कोई भी सरकार नए जनादेश की आवश्यकता पड़ने से पहले पूरे दो साल भी नहीं टिक पाई थी।"
+    }
+  },
+  {
+    "id": "gc_polity_p26_1_21",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "Elections for the 12th Lok Sabha in India were held in -",
+      "hi": "भारत में 12वीं लोक सभा के लिए निर्वाचन हुए -"
+    },
+    "options": {
+      "en": [
+        "April, 1996",
+        "June, 1996",
+        "April, 1997",
+        "February, 1998"
+      ],
+      "hi": [
+        "अप्रैल, 1996 में",
+        "जून, 1996 में",
+        "अप्रैल, 1997 में",
+        "फरवरी, 1998 में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Elections for the 12th Lok Sabha were held in February 1998. The 12th Lok Sabha was constituted on March 10, 1998, and was dissolved on April 26, 1999.",
+      "hi": "12वीं लोक सभा के लिए निर्वाचन फरवरी 1998 में हुए थे। 12वीं लोक सभा का गठन 10 मार्च 1998 को हुआ था और इसका विघटन 26 अप्रैल 1999 को हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p26_2_22",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who is the leader of the Lok Sabha?",
+      "hi": "लोक सभा का नेता कौन है?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Prime Minister",
+        "Speaker",
+        "None of the above"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "अध्यक्ष",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The President appoints the leader of the majority party in the Lok Sabha as the Prime Minister. If the Prime Minister is not a member of the Lok Sabha, a senior minister who is a member of the Lok Sabha is made the leader of the house.",
+      "hi": "चूंकि राष्ट्रपति लोक सभा में बहुमत दल के नेता को प्रधानमंत्री पद पर नियुक्त करता है। किसी भी सदन का नेता उस सदन का सदस्य ही होता है। यदि प्रधानमंत्री लोक सभा का सदस्य नहीं होता है, तो लोक सभा में सदन का नेता किसी वरिष्ठ मंत्री को बनाया जाता है, जो लोक सभा का सदस्य हो।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p26_3_23",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The Speaker of the Lok Sabha is elected by -",
+      "hi": "लोक सभा के स्पीकर का निर्वाचन होता है-"
+    },
+    "options": {
+      "en": [
+        "All members of Parliament",
+        "Directly by the public",
+        "All members of Lok Sabha",
+        "Members of the majority party in Lok Sabha"
+      ],
+      "hi": [
+        "संसद के सभी सदस्यों द्वारा",
+        "प्रत्यक्ष रूप से जनता द्वारा",
+        "लोक सभा के सभी सदस्यों द्वारा",
+        "लोक सभा में बहुमत प्राप्‍त दल के सदस्यों द्वारा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Speaker of the Lok Sabha is elected by all the members of the Lok Sabha. The Speaker holds office from the date of their election till immediately before the first meeting of the next Lok Sabha.",
+      "hi": "लोक सभा के स्पीकर का निर्वाचन लोक सभा के सभी सदस्यों द्वारा किया जाता है। लोक सभा अध्यक्ष का पद सदन के सभी सदस्यों द्वारा चुना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p26_4_24",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The power to appoint the secretariat staff of the Lok Sabha is vested in -",
+      "hi": "लोक सभा के सचिवालय स्टाफ की नियुक्ति की शक्ति निहित है-"
+    },
+    "options": {
+      "en": [
+        "Prime Minister's Office",
+        "Union Public Service Commission",
+        "Staff Selection Commission",
+        "President in consultation with the Lok Sabha Speaker",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "प्रधानमंत्री कार्यालय में",
+        "संघ लोक सेवा आयोग में",
+        "कर्मचारी चयन आयोग में",
+        "लोक सभा अध्यक्ष से परामर्श उपरांत राष्ट्रपति में",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Under Article 98(3) of the Constitution, the power to make rules regarding recruitment and service conditions rests with the President in consultation with the Speaker. However, the appointing authority as per the recruitment rules is the Lok Sabha Speaker, making the exact correct answer 'Speaker', which was absent from standard options.",
+      "hi": "संविधान के अनुच्छेद 98(3) के अनुसार नियम बनाने की शक्ति राष्ट्रपति के पास है, जो लोकसभा अध्यक्ष से परामर्श करते हैं। हालांकि, नियुक्ति प्राधिकारी लोकसभा अध्यक्ष होता है, जो कि विकल्पों में स्पष्ट रूप से अलग से न होने के कारण यह प्रश्न विवादित रहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p26_5_25",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who is the current Deputy Speaker of the Lok Sabha?",
+      "hi": "लोक सभा के वर्तमान उपाध्यक्ष हैं -"
+    },
+    "options": {
+      "en": [
+        "P. M. Sayeed",
+        "Smt. Najma Heptulla",
+        "Sri G. M. C. Balayogi",
+        "None of the above"
+      ],
+      "hi": [
+        "पी. एम. सईद",
+        "श्रीमती नजमा हेपतुल्‍ला",
+        "श्री जी.एम.सी. बालयोगी",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In 1999, P. M. Sayeed was the Deputy Speaker of the Lok Sabha. The correct option corresponding to that exam year is 'None of the above' as per contemporary context.",
+      "hi": "1999 में लोक सभा के उपाध्यक्ष पी. एम. सईद थे। तत्कालीन संदर्भ में सही उत्तर 'इनमें से कोई नहीं' था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p26_6_26",
+    "subject": "Polity",
+    "topic": "Money Bill (Article 110)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "A Money Bill can be introduced in -",
+      "hi": "धन विधेयक पेश किया जा सकता है -"
+    },
+    "options": {
+      "en": [
+        "Only in the Lok Sabha",
+        "Only in the Rajya Sabha",
+        "In both Lok Sabha and Rajya Sabha",
+        "In a joint sitting of Lok Sabha and Rajya Sabha",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केवल लोक सभा में",
+        "केवल राज्य सभा में",
+        "लोक सभा व राज्य सभा दोनों में",
+        "लोक सभा व राज्य सभा दोनों के संयुक्त सत्र में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A Money Bill can be introduced only in the Lok Sabha on the recommendation of the President. It cannot be introduced in the Rajya Sabha.",
+      "hi": "धन विधेयक केवल लोक सभा में राष्ट्रपति की सिफारिश से पेश किया जा सकता है। इसे राज्य सभा में पेश नहीं किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p26_7_27",
+    "subject": "Polity",
+    "topic": "Money Bill (Article 110)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "According to Article 110 of the Indian Constitution, what is included in the definition of a Money Bill?<br>1. The imposition, abolition, remission, alteration or regulation of any tax<br>2. The regulation of the borrowing of money<br>3. The appropriation of moneys out of the Consolidated Fund of India<br>4. The custody of the Consolidated Fund or the Contingency Fund of India<br>Select the correct answer using the code given below:",
+      "hi": "भारतीय संविधान के अनुच्छेद 110 के अनुसार, धन विधेयक की परिभाषा में क्या सम्मिलित है?<br>1. कर लगाना, समाप्त करना व उसके विनियमन में प्रत्यावर्तन<br>2. धन की उधारी का विनियमन करना<br>3. भारत की संचित निधि के धन का विनियोग करना<br>4. भारत की संचित निधि या आकस्मिकता निधि की अभिरक्षा<br>नीचे दिए गए कूट से सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 2",
+        "Only 2 and 3",
+        "Only 1, 2 and 3",
+        "All of the above",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1, 2 और 3",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Under Article 110, imposition of taxes, borrowing of money, and appropriation from the Consolidated Fund of India are all included in the definition of a Money Bill. Since multiple listed items are correct, BPSC marked option (e) as the correct choice.",
+      "hi": "संविधान के अनुच्छेद 110 के उपबंधों के तहत कर लगाना, समाप्त करना, धन की उधारी का विनियमन करना तथा भारत की संचित निधि से धन का विनियोग करना—ये सभी धन विधेयक की परिभाषा में शामिल हैं। अत: एक से अधिक विकल्प सही होने के कारण सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p27_1_28",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Under which article of the Indian Constitution is it necessary to present the Annual Financial Statement (Budget) before Parliament?",
+      "hi": "भारतीय संविधान के किस अनुच्छेद के तहत वार्षिक वित्तीय विवरण (बजट) संसद के समक्ष प्रस्तुत किया जाना आवश्यक है?"
+    },
+    "options": {
+      "en": [
+        "Article 113",
+        "Article 114",
+        "Article 112",
+        "Article 111"
+      ],
+      "hi": [
+        "अनुच्छेद 113",
+        "अनुच्छेद 114",
+        "अनुच्छेद 112",
+        "अनुच्छेद 111"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 112 of the Indian Constitution deals with the Annual Financial Statement (Budget). According to Article 112(1), the President shall in respect of every financial year cause to be laid before both Houses of Parliament a statement of the estimated receipts and expenditure of the Government of India for that year.",
+      "hi": "भारतीय संविधान का अनुच्छेद 112 वार्षिक वित्तीय विवरण (बजट) से संबंधित है। अनुच्छेद 112(1) के अनुसार, राष्ट्रपति प्रत्येक वित्तीय वर्ष के संबंध में संसद के दोनों सदनों के समक्ष भारत सरकार की उस वर्ष के लिए प्राक्कलित प्राप्तियों और व्यय का विवरण रखवाएगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p27_2_29",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "By whom is the expenditure of the Parliament of India controlled?",
+      "hi": "भारत की संसद का व्यय किसके द्वारा नियंत्रित किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Finance Commission",
+        "Comptroller and Auditor General",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लोक सभा",
+        "राज्य सभा",
+        "वित्त आयोग",
+        "नियंत्रक व महालेखा परीक्षक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Financial approval for the Consolidated Fund, Contingency Fund, and Public Accounts of India is granted only upon the recommendation of the Indian Parliament. Thus, the expenditure of the Parliament of India is controlled by Parliament itself, making 'None of the above / More than one of the above' the correct choice.",
+      "hi": "भारत की संचित निधि, आकस्मिकता निधि व लोक लेखाओं पर भारत की संसद की अनुशंसा से ही वित्तीय स्वीकृति दी जाती है। अतः संसद का व्यय स्वयं संसद द्वारा ही नियंत्रित होता है, जिससे सही विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p27_3_30",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who presides over the joint session of Parliament?",
+      "hi": "संसद के संयुक्त सत्र की अध्यक्षता कौन करता है?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Vice-President",
+        "Speaker of Lok Sabha",
+        "Prime Minister",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "उपराष्ट्रपति",
+        "लोक सभा का अध्यक्ष",
+        "प्रधानमंत्री",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 118(4) of the Constitution, the joint sitting of both Houses of Parliament is presided over by the Speaker of the Lok Sabha.",
+      "hi": "संविधान के अनुच्छेद 118 (4) के अनुसार, संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता लोक सभा का अध्यक्ष (स्पीकर) करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p27_4_31",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What is the objective of a 'Cut Motion' in Parliament?",
+      "hi": "संसद में 'कटौती प्रस्ताव' का क्या उद्देश्य होता है?"
+    },
+    "options": {
+      "en": [
+        "To present a proposal for reduction in expenditure of the government's budget proposals",
+        "To halt the daily financial expenditures of the government",
+        "To stop grants from the Consolidated Fund of India",
+        "To stop government grants"
+      ],
+      "hi": [
+        "सरकार के बजट प्रस्तावों के खर्चों में कटौती का प्रस्ताव प्रस्तुत करना",
+        "सरकार के दैनिक वित्तीय खर्चों पर रोक",
+        "भारत की संचित निधि से अनुदान पर रोक",
+        "सरकार के अनुदान पर रोक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A cut motion is a special power vested in members of the Lok Sabha to oppose a demand being discussed for grants under the budget. Its main objective is to draw attention to the financial mismanagement or excess expenditure in government proposals.",
+      "hi": "केंद्रीय बजट की अनुदान मांगों में संशोधन हेतु संसद के निचले सदन लोक सभा में प्रस्तुत किया जाने वाला प्रस्ताव कटौती प्रस्ताव कहलाता है, जिसके द्वारा सरकार के बजट प्रस्तावों में व्यय हेतु प्रस्तुत अनुदान मांगों में कमी का प्रस्ताव लाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p27_5_32",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The seat of an MP can be declared vacant if he remains absent from the House for a continuous period of _____.",
+      "hi": "एक M.P. की सीट को रिक्त घोषित किया जा सकता है, यदि वह सदन से लगातार _____ की अवधि के लिए अनुपस्थित रहता है।"
+    },
+    "options": {
+      "en": [
+        "6 months",
+        "2 months",
+        "3 months",
+        "1 year",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "6 माह",
+        "2 माह",
+        "3 माह",
+        "एक वर्ष",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 101(4) of the Constitution, if a member of either House of Parliament is absent from all meetings thereof for a period of 60 days without permission of the House, the House may declare his seat vacant.",
+      "hi": "भारतीय संविधान के अनुच्छेद 101(4) के तहत संसद के किसी सदस्य की सदस्यता तब समाप्त समझी जाती है, जब वह 60 दिन की अवधि तक सदन की अनुमति के बिना उसके सभी अधिवेशनों से अनुपस्थित रहता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p27_6_33",
+    "subject": "Polity",
+    "topic": "Parliamentary & Financial Functionaries",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The Speaker of the Lok Sabha has -",
+      "hi": "लोक सभा के अध्यक्ष को प्राप्त है -"
+    },
+    "options": {
+      "en": [
+        "The right to vote only in case of a tie",
+        "The right to vote like other members of the House",
+        "Two votes - one in ordinary course and another in case of a tie",
+        "No right to vote"
+      ],
+      "hi": [
+        "केवल समान मत होने की स्थिति में मतदान का अधिकार",
+        "सदन के अन्य सदस्यों की भांति मतदान का अधिकार",
+        "दो मताधिकार - एक सामान्य अवधि में और दूसरा समान मत होने पर",
+        "मतदान का अधिकार नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Article 100(1) of the Constitution, the Speaker does not vote in the first instance, but has and shall exercise a casting vote in the case of an equality of votes.",
+      "hi": "संविधान के अनुच्छेद 100(1) के अनुसार, लोक सभा अध्यक्ष लोक सभा में किसी विषय पर मतदान में प्रथम्यतः मत नहीं देगा; किंतु मत बराबर रहने की दशा में उसका निर्णायक मत (Casting Vote) होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p28_1_34",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which article of the Constitution prohibits any Member of Parliament (MP) from holding an office of profit?",
+      "hi": "संविधान का कौन-सा अनुच्छेद किसी सांसद के लाभकारी पद पर रोक लगाता है?"
+    },
+    "options": {
+      "en": [
+        "Article 102 (1) (c)",
+        "Article 102 (1) (b)",
+        "Article 102 (1) (d)",
+        "Article 102 (1) (a)",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अनुच्छेद 102 (1) (c)",
+        "अनुच्छेद 102 (1) (b)",
+        "अनुच्छेद 102 (1) (d)",
+        "अनुच्छेद 102 (1) (a)",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Article 102 (1) (a) of the Constitution disqualifies a person from being chosen as, and for being, a member of either House of Parliament if they hold any office of profit under the Government of India or the Government of any State, other than an office declared by Parliament by law not to disqualify its holder.",
+      "hi": "संविधान का अनुच्छेद 102 (1) (a) किसी सांसद के लाभकारी पद पर रोक लगाता है। इस अनुच्छेद के अनुसार, कोई व्यक्ति संसद के किसी सदन का सदस्य चुने जाने के लिए और सदस्य होने के लिए निरर्हित होगा, यदि वह लाभ का पद धारण करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p28_2_1",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Rajya Sabha consists of -",
+      "hi": "राज्य सभा में होते हैं-"
+    },
+    "options": {
+      "en": [
+        "280 members, out of which 20 members are nominated by the President of India.",
+        "275 members, out of which 18 members are nominated by the President of India.",
+        "250 members, out of which 12 members are nominated by the President of India.",
+        "252 members, out of which 12 members are nominated by the President of India."
+      ],
+      "hi": [
+        "280 सदस्य, जिनमें से 20 सदस्य भारत के राष्ट्रपति द्वारा मनोनीत किए जाते हैं।",
+        "275 सदस्य, जिनमें से 18 सदस्य भारत के राष्ट्रपति द्वारा मनोनीत किए जाते हैं।",
+        "250 सदस्य, जिनमें से 12 सदस्य भारत के राष्ट्रपति द्वारा मनोनीत किए जाते हैं।",
+        "252 सदस्य, जिनमें से 12 सदस्य भारत के राष्ट्रपति द्वारा मनोनीत किए जाते हैं।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 80 of the Constitution, the maximum strength of the Rajya Sabha is 250, out of which 12 members are nominated by the President and up to 238 representatives are from states and union territories.",
+      "hi": "संविधान के अनुच्छेद 80 के अनुसार, राज्य सभा की अधिकतम सदस्य संख्या 250 है, जिनमें से 12 सदस्य राष्ट्रपति द्वारा मनोनीत किए जाते हैं और शेष 238 राज्यों तथा संघ राज्य क्षेत्रों के प्रतिनिधि होते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p28_3_2",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Representation in Rajya Sabha includes -<br>1. Members nominated by the President of India<br>2. Members directly elected by citizens<br>3. Members indirectly elected by citizens through their representatives",
+      "hi": "राज्य सभा में प्रतिनिधित्व में शामिल हैं -<br>1. भारत के राष्ट्रपति द्वारा मनोनीत सदस्य<br>2. नागरिकों द्वारा सीधे चुने गए सदस्य<br>3. अप्रत्यक्ष रूप से नागरिकों द्वारा उनके प्रतिनिधियों के माध्यम से चुने गए सदस्य"
+    },
+    "options": {
+      "en": [
+        "Members nominated by the President of India",
+        "Members directly elected by citizens",
+        "Members indirectly elected by citizens through their representatives",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "भारत के राष्ट्रपति द्वारा मनोनीत सदस्य",
+        "नागरिकों द्वारा सीधे चुने गए सदस्य",
+        "अप्रत्यक्ष रूप से नागरिकों द्वारा उनके प्रतिनिधियों के माध्यम से चुने गए सदस्य",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Rajya Sabha consists of members nominated by the President (12 members) as well as members indirectly elected by the elected members of the State Legislative Assemblies through proportional representation. Thus, options (a) and (c) are both correct.",
+      "hi": "राज्य सभा में राष्ट्रपति द्वारा मनोनीत सदस्य तथा राज्य विधानसभाओं के निर्वाचित सदस्यों द्वारा आनुपातिक प्रतिनिधित्व पद्धति के अनुसार अप्रत्यक्ष रूप से चुने गए सदस्य दोनों शामिल होते हैं। अतः विकल्प (a) और (c) दोनों सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p28_4_3",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "According to our Constitution, the term of Rajya Sabha -",
+      "hi": "हमारे संविधान के अनुसार, राज्य सभा का कार्यकाल-"
+    },
+    "options": {
+      "en": [
+        "terminates once in two years.",
+        "terminates every five years.",
+        "terminates every six years.",
+        "is not subject to dissolution."
+      ],
+      "hi": [
+        "दो वर्ष में एक बार समाप्त हो जाता है।",
+        "प्रत्येक पांच वर्ष में समाप्त हो जाता है।",
+        "प्रत्येक छ: वर्ष में समाप्त हो जाता है।",
+        "समाप्त होने का विषय नहीं है।"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Rajya Sabha is a permanent body and is not subject to dissolution. However, one-third of its members retire every second year.",
+      "hi": "राज्य सभा एक स्थायी सदन है और इसका विघटन नहीं होता है। इसके एक-तिहाई सदस्य प्रत्येक दो वर्ष की समाप्ति पर सेवानिवृत्त हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p28_5_4",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "Members of Rajya Sabha are elected for -",
+      "hi": "राज्य सभा के सदस्य चुने जाते हैं -"
+    },
+    "options": {
+      "en": [
+        "4 years",
+        "5 years",
+        "6 years",
+        "Life"
+      ],
+      "hi": [
+        "चार वर्ष के लिए",
+        "पांच वर्ष के लिए",
+        "छ: वर्ष के लिए",
+        "आजीवन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The members of Rajya Sabha are elected for a term of 6 years, with one-third retiring every 2 years.",
+      "hi": "राज्य सभा के सदस्यों का कार्यकाल 6 वर्ष का होता है और इसके एक-तिहाई सदस्य प्रत्येक दो वर्ष पर सेवानिवृत्त होते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p28_6_5",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Rajya Sabha is called a permanent house because -",
+      "hi": "राज्य सभा को स्थायी सदन कहते हैं, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "All members are lifetime members.",
+        "It cannot be dissolved.",
+        "Some members retire every two years.",
+        "Both (b) and (c) are correct."
+      ],
+      "hi": [
+        "सभी सदस्य आजीवन सदस्य होते हैं।",
+        "इसे विघटित नहीं किया जा सकता है।",
+        "कुछ सदस्य प्रति दो वर्ष में अवकाश ग्रहण करते हैं।",
+        "(b) एवं (c) दोनों ही सही हैं।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Rajya Sabha is a permanent body not subject to dissolution (Article 83.1). While option (c) describes how it functions continuously, option (b) directly defines why it is termed a permanent house.",
+      "hi": "राज्य सभा एक स्थायी सदन है क्योंकि इसे कभी भी विघटित नहीं किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p28_7_6",
+    "subject": "Polity",
+    "topic": "Rajya Sabha & All-India Services (Article 312)",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who has the authority to dissolve the Rajya Sabha?",
+      "hi": "राज्य सभा को भंग करने का अधिकार किसे प्राप्‍त है?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Vice-President",
+        "Supreme Court",
+        "None of the above"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "उपराष्ट्रपति",
+        "सर्वोच्‍च न्यायालय",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Rajya Sabha is a permanent house and is not subject to dissolution. Therefore, no authority has the power to dissolve it.",
+      "hi": "राज्य सभा एक स्थायी सदन है और इसका विघटन नहीं होता है, अतः इसे भंग करने का अधिकार किसी के पास नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p29_1_7",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is not correct?<br>(a) Rajya Sabha is powerless in matters of wealth and property.<br>(b) A Money Bill originates in the Rajya Sabha.<br>(c) After being passed by the Lok Sabha, the Rajya Sabha has to pass the bills within 14 days.<br>(d) Rajya Sabha can pass a Money Bill or return it to the Lok Sabha with certain recommendations.",
+      "hi": "निम्नलिखित कथनों में से कौन-सा सही नहीं है?<br>(a) धन-संपत्ति के मामले में राज्य सभा शक्तिहीन है।<br>(b) धन विधेयक की शुरुआत राज्य सभा में होती है।<br>(c) लोक सभा द्वारा पारित किए जाने के बाद राज्य सभा को 14 दिनों के भीतर विधेयकों को पारित करना होता है।<br>(d) राज्य सभा किसी धन विधेयक को पारित कर सकती है अथवा कतिपय सिफारिशों के साथ उसे लोक सभा को लौटा सकती है।"
+    },
+    "options": {
+      "en": [
+        "Rajya Sabha is powerless in matters of wealth and property.",
+        "A Money Bill originates in the Rajya Sabha.",
+        "After being passed by the Lok Sabha, the Rajya Sabha has to pass the bills within 14 days.",
+        "Rajya Sabha can pass a Money Bill or return it to the Lok Sabha with certain recommendations."
+      ],
+      "hi": [
+        "धन-संपत्ति के मामले में राज्य सभा शक्तिहीन है।",
+        "धन विधेयक की शुरुआत राज्य सभा में होती है।",
+        "लोक सभा द्वारा पारित किए जाने के बाद राज्य सभा को 14 दिनों के भीतर विधेयकों को पारित करना होता है।",
+        "राज्य सभा किसी धन विधेयक को पारित कर सकती है अथवा कतिपय सिफारिशों के साथ उसे लोक सभा को लौटा सकती है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 109(1), a Money Bill shall not be introduced in the Rajya Sabha. It can only be introduced in the Lok Sabha on the recommendation of the President.",
+      "hi": "अनुच्छेद 109(1) के अनुसार, धन विधेयक राज्य सभा में पुन:स्थापित नहीं किया जाएगा। इसे केवल राष्ट्रपति की सिफारिश पर लोक सभा में प्रस्तुत किया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p29_2_8",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The word 'Cabinet' has been used only once in the Constitution and that is in -<br>(a) Article 352<br>(b) Article 74<br>(c) Article 356<br>(d) Article 76",
+      "hi": "संविधान में मंत्रिमंडल शब्द का एक ही बार प्रयोग हुआ है और वह -<br>(a) अनुच्छेद 352 में<br>(b) अनुच्छेद 74 में<br>(c) अनुच्छेद 356 में<br>(d) अनुच्छेद 76 में"
+    },
+    "options": {
+      "en": [
+        "Article 352",
+        "Article 74",
+        "Article 356",
+        "Article 76"
+      ],
+      "hi": [
+        "अनुच्छेद 352 में",
+        "अनुच्छेद 74 में",
+        "अनुच्छेद 356 में",
+        "अनुच्छेद 76 में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The term 'Cabinet' is used only once in the Indian Constitution under Article 352(3), which states that the President shall not issue a proclamation of emergency unless the decision of the Union Cabinet has been communicated to him in writing.",
+      "hi": "संविधान में 'मंत्रिमंडल' शब्द का प्रयोग केवल एक बार अनुच्छेद 352 के खंड (3) में किया गया है। इसके अनुसार, राष्ट्रपति आपातकाल की उद्घोषणा तभी कर सकेगा, जब मंत्रिमंडल उसे लिखित रूप में संसूचित करे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p29_3_9",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Representation to States in the Rajya Sabha is given on the basis of which of the following?<br>(a) Equal for each State<br>(b) Seats in proportion to their population<br>(c) Seats in proportion to their area<br>(d) Seats in proportion to their revenue",
+      "hi": "राज्य सभा में राज्यों को प्रतिनिधित्व निम्नांकित में से किस आधार पर दिया जाता है?<br>(a) प्रत्येक राज्य के लिए बराबर<br>(b) उनकी जनसंख्या के अनुपात में स्थान<br>(c) उनके क्षेत्रफल के अनुपात में स्थान<br>(d) उनके राजस्व के अनुपात में स्थान"
+    },
+    "options": {
+      "en": [
+        "Equal for each State",
+        "Seats in proportion to their population",
+        "Seats in proportion to their area",
+        "Seats in proportion to their revenue"
+      ],
+      "hi": [
+        "प्रत्येक राज्य के लिए बराबर",
+        "उनकी जनसंख्या के अनुपात में स्थान",
+        "उनके क्षेत्रफल के अनुपात में स्थान",
+        "उनके राजस्व के अनुपात में स्थान"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The allocation of seats to States and Union Territories in the Rajya Sabha is based on their population, as provided in the Fourth Schedule of the Constitution.",
+      "hi": "राज्य सभा में राज्यों को प्रतिनिधित्व उनकी जनसंख्या के आधार पर दिया जाता है। इसका निर्धारण संविधान की चौथी अनुसूची में किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p29_4_10",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "In political terminology, 'Zero Hour' means -<br>(a) The day when there is no work in Parliament<br>(b) Suspended motion<br>(c) Adjournment hour<br>(d) Question-Answer session",
+      "hi": "राजनीतिक शब्दावली में शून्यकाल का अर्थ है -<br>(a) वह दिन जब संसद में कोई कार्य नहीं होता<br>(b) निलंबित प्रस्ताव<br>(c) स्थगन काल<br>(d) प्रश्न-उत्तर सत्र"
+    },
+    "options": {
+      "en": [
+        "The day when there is no work in Parliament",
+        "Suspended motion",
+        "Adjournment hour",
+        "Question-Answer session",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "वह दिन जब संसद में कोई कार्य नहीं होता",
+        "निलंबित प्रस्ताव",
+        "स्थगन काल",
+        "प्रश्न-उत्तर सत्र",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Zero Hour is the time immediately following the Question Hour and before the laying of papers, starting at 12 noon. Since it is an informal device available to members to raise matters without prior notice and is not mentioned in the Rules of Procedure, none of the options are formally correct.",
+      "hi": "प्रश्नकाल और सभा पटल पर पत्र रखे जाने के तत्काल पश्चात तथा किसी सूचीबद्ध कार्य को शुरू करने से पहले का समय शून्यकाल कहलाता है, जो मध्याह्न 12 बजे शुरू होता है। संसदीय प्रक्रिया में इसे औपचारिक मान्यता प्राप्त नहीं है, अतः कोई भी विकल्प सही नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p29_5_11",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>1. Summoning a house means convocation.<br>2. Prorogation ends adjournment.<br>3. Dissolution terminates the house.<br>4. Adjournment can be done alone by the leader of the house.<br>Which of the above is/are not correct?<br>(a) 2 and 3<br>(b) 1 and 3<br>(c) Only 2<br>(d) Only 4",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:<br>1. सदन को आहूत करने का अर्थ दीक्षांत है।<br>2. स्थगन से सत्रावसान होता है।<br>3. विघटन सदन को समाप्‍त करता है।<br>4. स्थगन सदन के नेता द्वारा अकेले किया जा सकता है।<br>इनमें से कौन-सा सही नहीं है?<br>(a) 2 तथा 3<br>(b) 1 तथा 3<br>(c) केवल 2<br>(d) केवल 4"
+    },
+    "options": {
+      "en": [
+        "2 and 3",
+        "1 and 3",
+        "Only 2",
+        "Only 4",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "2 तथा 3",
+        "1 तथा 3",
+        "केवल 2",
+        "केवल 4",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Based on the English version, Prorogation ends a session (making statement 2 incorrect as it states Prorogation ends adjournment, and statement 4 is also incorrect since adjournment is done by the presiding officer, not the leader of the house). Since multiple statements are incorrect and options represent translation mismatch, it is a BPSC starred question.",
+      "hi": "अंग्रेजी संस्करण के अनुसार कथन 2 ('Prorogation ends a session') सही है जबकि हिन्दी में 'स्थगन से सत्रावसान होता है' दिया गया है जो गलत है। इसके अलावा कथन 4 भी गलत है क्योंकि स्थगन पीठासीन अधिकारी द्वारा किया जाता है। अतः एक से अधिक कथन गलत होने के कारण यह स्टार-चिह्नित प्रश्न है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p30_1_12",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "A joint session of both houses of Parliament is held for:<br>1. Election of the President of India<br>2. Election of the Vice-President of India<br>3. Passing a bill related to amendment of the Constitution<br>4. Considering and passing a bill on which both houses have a disagreement<br>Choose your answer from the following codes:",
+      "hi": "संसद के दोनों सदनों का संयुक्त अधिवेशन आयोजित होता है-<br>1. भारत के राष्ट्रपति के निर्वाचन के लिए<br>2. भारत के उपराष्ट्रपति के निर्वाचन के लिए<br>3. संविधान में संशोधन से संबंधित विधेयक को पारित करने के लिए<br>4. एक ऐसे विधेयक पर विचार करने और उसे पारित करने के लिए जिस पर दोनों सदनों में मतभेद हो<br>निम्नलिखित कूटों से अपना उत्तर चुनें:"
+    },
+    "options": {
+      "en": [
+        "1 and 4",
+        "3 and 4",
+        "1 and 2",
+        "Only 4"
+      ],
+      "hi": [
+        "1 एवं 4",
+        "3 एवं 4",
+        "1 एवं 2",
+        "केवल 4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Article 108, a joint sitting is convened only to resolve a deadlock over ordinary bills. It is not applicable for Money Bills or Constitutional Amendment Bills, nor for the election of the President or Vice-President.",
+      "hi": "संविधान के अनुच्छेद 108 के अनुसार, संसद के दोनों सदनों का संयुक्त अधिवेशन केवल साधारण विधेयकों पर गतिरोध सुलझाने के लिए होता है। यह धन विधेयकों, संविधान संशोधन विधेयकों या राष्ट्रपति/उपराष्ट्रपति के निर्वाचन के लिए लागू नहीं होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p30_2_13",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "How many members can the President nominate to the Lok Sabha and Rajya Sabha respectively?",
+      "hi": "राष्ट्रपति, क्रमश: कितने सदस्य लोक सभा व राज्य सभा के लिए नामांकित कर सकते हैं?"
+    },
+    "options": {
+      "en": [
+        "12, 2",
+        "2, 12",
+        "2, 10",
+        "10, 2"
+      ],
+      "hi": [
+        "12, 2",
+        "2, 12",
+        "2, 10",
+        "10, 2"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under Article 80, the President nominates 12 members to the Rajya Sabha. Article 331 (now ineffective after the 104th Amendment) allowed for the nomination of 2 Anglo-Indian members to the Lok Sabha.",
+      "hi": "अनुच्छेद 80 के तहत राष्ट्रपति राज्यसभा में 12 सदस्यों को मनोनीत करते हैं। अनुच्छेद 331 (104वें संशोधन के बाद निष्प्रभावी) के तहत राष्ट्रपति लोकसभा में 2 आंग्ल-भारतीय सदस्यों को मनोनीत कर सकते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p30_3_14",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "How many persons are nominated by the President to the Rajya Sabha?",
+      "hi": "राष्ट्रपति द्वारा राज्य सभा में कितने व्यक्ति मनोनीत किए जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "15",
+        "12",
+        "20"
+      ],
+      "hi": [
+        "10",
+        "15",
+        "12",
+        "20"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The President nominates 12 members to the Rajya Sabha from persons having special knowledge or practical experience in literature, science, art, and social service.",
+      "hi": "राष्ट्रपति साहित्य, विज्ञान, कला और समाज सेवा के क्षेत्र में विशेष ज्ञान या व्यावहारिक अनुभव रखने वाले 12 व्यक्तियों को राज्यसभा के लिए मनोनीत करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p30_4_15",
+    "subject": "Polity",
+    "topic": "President of India (Ordinance Power)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In whom is the power to issue an ordinance during the prorogation of Parliament vested?",
+      "hi": "संसद के सत्रावसान के समय अध्यादेश जारी करने की शक्ति किसमें निहित है?"
+    },
+    "options": {
+      "en": [
+        "Council of Ministers",
+        "Legislative Committee of Parliament",
+        "President",
+        "Prime Minister"
+      ],
+      "hi": [
+        "मंत्रिपरिषद",
+        "अत्यावश्यक संसद की विधायी समिति",
+        "राष्ट्रपति",
+        "प्रधानमंत्री"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under Article 123 of the Constitution, the President has the power to promulgate ordinances when Parliament is not in session.",
+      "hi": "संविधान के अनुच्छेद 123 के तहत, जब संसद का सत्र नहीं चल रहा हो, तो राष्ट्रपति को अध्यादेश जारी करने की शक्ति प्राप्त है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p30_5_1",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is true about the Censure Motion?<br>a) It is not different from a No-Confidence Motion.<br>b) It is different from a No-Confidence Motion.<br>c) It is not mandatory to mention the reason in this motion.<br>d) Permission of the House is not required to propose it.",
+      "hi": "निन्दा प्रस्ताव के बारे में क्या सत्य है?<br>a) यह अविश्वास प्रस्ताव से भिन्न नहीं है।<br>b) यह अविश्वास प्रस्ताव से भिन्न है।<br>c) इस प्रस्ताव में कारण का उल्लेख करना अनिवार्य नहीं है।<br>d) सदन की अनुमति इसे प्रस्तावित करने हेतु आवश्यक नहीं है।"
+    },
+    "options": {
+      "en": [
+        "a and c",
+        "b and d",
+        "a and d",
+        "b and c"
+      ],
+      "hi": [
+        "a एवं c",
+        "b एवं d",
+        "a एवं d",
+        "b एवं c"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "A Censure Motion must specify the reasons for the motion and does not require the 'Leave of the House' to be moved, unlike a No-Confidence Motion. Since both (b) and (d) are factually correct, the BPSC deleted this question.",
+      "hi": "निन्दा प्रस्ताव में कारणों का उल्लेख अनिवार्य है और इसे पेश करने के लिए 'सदन की अनुमति' की आवश्यकता नहीं होती है। चूंकि (b) और (d) दोनों सही हैं, इसलिए आयोग ने इस प्रश्न को हटा दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p31_1_2",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Vote on account is made for -",
+      "hi": "लेखानुदान बना है -"
+    },
+    "options": {
+      "en": [
+        "To vote on the CAG report",
+        "To meet unexpected expenditure",
+        "For allocation of funds due to pending budget passage",
+        "For the budget",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कैग की रिपोर्ट पर मतदान के लिए",
+        "अप्रत्याशित व्यय को पूरा करने के लिए",
+        "बजट पारित लंबित होने के कारण निधि आवंटन हेतु",
+        "बजट के लिए",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 116(1)(a) allows the Lok Sabha to pass a vote on account to grant an advance to the government to meet expenditure before the Appropriation Bill is passed. This is typically used when the budget process is delayed or a new government takes charge.",
+      "hi": "अनुच्छेद 116(1)(क) के तहत लोक सभा विनियोग विधेयक पारित होने से पहले सरकार को व्यय पूरा करने के लिए अग्रिम राशि मंजूर करने हेतु लेखानुदान पारित करती है। यह आमतौर पर तब उपयोग किया जाता है जब बजट प्रक्रिया में देरी हो या नई सरकार कार्यभार संभाले।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p31_2_3",
+    "subject": "Polity",
+    "topic": "CAG & Parliamentary Committees",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The Public Accounts Committee presents its report to -",
+      "hi": "लोक लेखा समिति अपनी रिपोर्ट प्रस्तुत करती है-"
+    },
+    "options": {
+      "en": [
+        "Comptroller and Auditor General",
+        "Speaker of the Lok Sabha",
+        "Minister of Parliamentary Affairs",
+        "President of India",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नियंत्रक एवं महालेखापरीक्षक को",
+        "लोक सभा के स्पीकर को",
+        "संसदीय मामलों के मंत्री को",
+        "भारत के राष्ट्रपति को",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Public Accounts Committee (PAC) submits its report to the Speaker of the Lok Sabha. It consists of 22 members (15 from Lok Sabha and 7 from Rajya Sabha) and examines the CAG's audit reports on public expenditure.",
+      "hi": "लोक लेखा समिति (PAC) अपनी रिपोर्ट लोक सभा के स्पीकर को सौंपती है। इसमें 22 सदस्य (15 लोक सभा से और 7 राज्य सभा से) होते हैं और यह लोक व्यय पर नियंत्रक एवं महालेखापरीक्षक (CAG) की ऑडिट रिपोर्ट की जांच करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p31_3_4",
+    "subject": "Polity",
+    "topic": "Parliamentary Committees",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following parliamentary committees is related to the delegated power to the executive to make rules and regulations?",
+      "hi": "निम्नलिखित में से कौन-सी संसदीय समिति कार्यपालिका को नियम-विनियम बनाने के लिए प्रत्यायोजित शक्ति से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Committee on Executive Legislation",
+        "Committee on Subordinate Legislation",
+        "Committee on Administrative Legislation",
+        "Committee on Delegated Legislation",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कार्यकारी विधान पर समिति",
+        "अधीनस्थ विधान पर समिति",
+        "प्रशासकीय विधान पर समिति",
+        "प्रत्यायोजित विधान पर समिति",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Committee on Subordinate Legislation examines whether the powers delegated by Parliament to the executive to make rules, regulations, and bye-laws are being properly exercised. Each house of Parliament has its own committee for this purpose.",
+      "hi": "अधीनस्थ विधान संबंधी समिति यह जांच करती है कि क्या कार्यपालिका को नियम, विनियम और उप-नियम बनाने के लिए संसद द्वारा दी गई शक्तियों का उचित प्रयोग किया जा रहा है। संसद के दोनों सदनों की अपनी-अपनी अधीनस्थ विधान समिति होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p31_4_1",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Recently, the Parliament of India passed the 'Triple Talaq Law' to support the Supreme Court's judgment of which year, which declared Triple Talaq (Talaq-e-Biddat) unconstitutional?",
+      "hi": "हाल ही में, भारत की संसद ने ‘तीन तलाक कानून’ पारित करके भारत के सर्वोच्‍च न्यायालय के किस वर्ष के विनिर्णय को समर्थन दिया, जिसने तीन तलाक (तलाक-ए-बिद्दत) को असंवैधानिक बना दिया था?"
+    },
+    "options": {
+      "en": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In the Shayara Bano vs Union of India case, a 5-judge bench of the Supreme Court declared the practice of Triple Talaq (Talaq-e-Biddat) unconstitutional in 2017. The Parliament subsequently enacted the Muslim Women (Protection of Rights on Marriage) Act, 2019 to support this.",
+      "hi": "शायरा बानो बनाम भारत संघ मामले में, सर्वोच्च न्यायालय की 5-सदस्यीय पीठ ने 2017 में तीन तलाक (तलाक-ए-बिद्दत) को असंवैधानिक घोषित किया था। इसके समर्थन में संसद ने मुस्लिम महिला (विवाह अधिकार संरक्षण) अधिनियम, 2019 पारित किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p31_5_2",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is not correct regarding consumer dispute redressal at the district level in India?",
+      "hi": "भारत में जिला स्तर पर उपभोक्ता विवाद निवारण के संदर्भ में निम्नलिखित में से कौन-सा कथन सही नहीं है?"
+    },
+    "options": {
+      "en": [
+        "The District Forum considers complaints where the value of goods or services does not exceed fifty lakh rupees.",
+        "The State Government can establish more than one District Forum in a district if it deems appropriate.",
+        "One of the members of the District Forum shall be a woman.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जिला फोरम उन शिकायतों पर विचार करता है, जहां वस्तुओं या सेवाओं का मूल्य पचास लाख रुपये से अधिक नहीं होता है।",
+        "राज्य सरकार यदि उचित समझे तो एक जिले में एक से अधिक जिला फोरम की स्थापना कर सकती है।",
+        "जिला फोरम के सदस्यों में से एक महिला होगी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The statements provided in options (a), (b), and (c) are correct under the Consumer Protection Act. Since none of the statements are incorrect, the correct answer is 'None of the above'.",
+      "hi": "विकल्प (a), (b) और (c) में दिए गए कथन उपभोक्ता संरक्षण अधिनियम के तहत सही हैं। चूंकि कोई भी कथन गलत नहीं है, इसलिए सही उत्तर 'उपर्युक्त में से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p32_1_1",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The Supreme Court is a -",
+      "hi": "सर्वोच्‍च न्यायालय एक -"
+    },
+    "options": {
+      "en": [
+        "Federal court.",
+        "Guardian of human rights.",
+        "Final interpreter of the Constitution.",
+        "Civil court.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संघीय न्यायालय है।",
+        "मानव अधिकारों का संरक्षक है।",
+        "संविधान का अंतिम विवेचक है।",
+        "सिविल न्यायालय है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Supreme Court of India is a federal court. It also acts as the guardian of fundamental rights and the final interpreter of the Constitution, making option (e) the correct answer.",
+      "hi": "भारत का सर्वोच्‍च न्यायालय एक संघीय न्यायालय है। यह मानवाधिकारों का संरक्षक और संविधान का अंतिम विवेचक भी है, अतः विकल्प (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p32_2_2",
+    "subject": "Polity",
+    "topic": "Constituent Assembly & Making of Constitution",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997-98",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The Supreme Court of India was established by -",
+      "hi": "भारत के सर्वोच्‍च न्यायालय की स्थापना हुई थी-"
+    },
+    "options": {
+      "en": [
+        "An Act of Parliament in 1950",
+        "Indian Independence Act, 1947",
+        "Government of India Act, 1953",
+        "By the Indian Constitution"
+      ],
+      "hi": [
+        "1950 में संसद में एक अधिनियम द्वारा",
+        "भारतीय स्वाधीनता अधिनियम, 1947 के अधीन",
+        "भारत सरकार के अधिनियम, 1953 के अधीन",
+        "भारतीय संविधान के द्वारा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Supreme Court of India is a supreme judicial body under the Constitution of India. Article 124 of the Constitution states that there shall be a Supreme Court of India, which came into existence on January 26, 1950.",
+      "hi": "भारत का उच्‍चतम न्यायालय भारत के संविधान के तहत एक सर्वोच्‍च न्यायिक निकाय है। संविधान के अनुच्छेद 124 में कहा गया है कि भारत का एक उच्‍चतम न्यायालय होगा, जो 26 जनवरी, 1950 को संविधान के लागू होने के साथ अस्तित्व में आया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p32_3_3",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following statements is not correct?",
+      "hi": "निम्नलिखित कथनों में से कौन-सा एक सही नहीं है?"
+    },
+    "options": {
+      "en": [
+        "The Supreme Court was constituted in 1950.",
+        "The Supreme Court is the highest court of the country, where appeals are made.",
+        "The Supreme Court can hear cases from any High Court/courts except court-martial.",
+        "The Supreme Court can hear cases from any High Court/courts including court-martial."
+      ],
+      "hi": [
+        "सर्वोच्‍च न्यायालय का गठन 1950 में हुआ था।",
+        "सर्वोच्‍च न्यायालय देश की उच्‍चतम अदालत है, जिसमें अपील की जाती है।",
+        "सर्वोच्‍च न्यायालय कोर्ट-मार्शल को छोड़ अन्य किसी भी उच्‍च न्यायालय/अदालतों की सुनवाई कर सकता है।",
+        "सर्वोच्‍च न्यायालय कोर्ट-मार्शल के साथ अन्य किसी भी उच्‍च न्यायालय/अदालतों की सुनवाई कर सकता है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the Armed Forces Tribunal Act, 2007, appeals against the decisions of a court-martial can ultimately be made to the Supreme Court.",
+      "hi": "सशस्त्र सेना न्यायाधिकरण अधिनियम, 2007 के प्रावधान के अनुसार, कोर्ट-मार्शल के निर्णयों के विरुद्ध अपील अंतत: सर्वोच्‍च न्यायालय में भी की जा सकती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p32_4_4",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "What is the sanctioned strength of judges in the Supreme Court of India?",
+      "hi": "भारत के सर्वोच्‍च न्यायालय में न्यायाधीशों की स्वीकृत क्षमता (Sanction Strength) क्या है?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "20",
+        "18",
+        "9",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "24",
+        "20",
+        "18",
+        "9",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The original strength was 8 (1 Chief Justice + 7 judges). Through the Supreme Court (Number of Judges) Amendment Act, 2019, the maximum sanctioned strength is currently 34 (33 judges + 1 Chief Justice).",
+      "hi": "मूल संविधान में न्यायाधीशों की संख्या 8 (1 मुख्य न्यायाधीश + 7 अन्य) थी। सर्वोच्‍च न्यायालय (न्यायाधीशों की संख्या) संशोधन अधिनियम, 2019 के तहत वर्तमान में न्यायाधीशों की अधिकतम स्वीकृत संख्या मुख्य न्यायाधीश के अतिरिक्त 33 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p32_5_5",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "At present, the number of judges in the Supreme Court is-",
+      "hi": "वर्तमान में, सर्वोच्‍च न्यायालय के न्यायाधीशों की संख्या है-"
+    },
+    "options": {
+      "en": [
+        "15",
+        "25",
+        "31",
+        "20",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "15",
+        "25",
+        "31",
+        "20",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Under the Supreme Court (Number of Judges) Amendment Act, 2019, the sanctioned strength of the Supreme Court is 34 (33 judges + 1 Chief Justice). Since 34 is not listed in the options, (e) is the correct answer.",
+      "hi": "सर्वोच्‍च न्यायालय (न्यायाधीशों की संख्या) संशोधन अधिनियम, 2019 के तहत वर्तमान में उच्‍चतम न्यायालय में न्यायाधीशों की अधिकतम स्वीकृत संख्या मुख्य न्यायाधीश के अतिरिक्त 33 (कुल 34) है। विकल्प में 34 न होने के कारण (e) सही उत्तर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p33_1_6",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who appoints the judges in the Supreme Court of India?",
+      "hi": "भारतीय सर्वोच्च न्यायालय में न्यायाधीशों की नियुक्ति कौन करता है?"
+    },
+    "options": {
+      "en": [
+        "Prime Minister",
+        "President",
+        "Chief Justice of India",
+        "Lokpal",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "भारत का मुख्य न्यायाधीश",
+        "लोकपाल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 124(2) of the Indian Constitution, the President appoints every judge of the Supreme Court. Appointments are made based on the recommendation of the Collegium system.",
+      "hi": "भारतीय संविधान के अनुच्छेद 124(2) के अनुसार, राष्ट्रपति सर्वोच्च न्यायालय के प्रत्येक न्यायाधीश को नियुक्त करता है। न्यायाधीशों की नियुक्ति कॉलेजियम पद्धति की अनुशंसा पर की जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p33_2_7",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "To whom can a Supreme Court judge submit their resignation?",
+      "hi": "सर्वोच्च न्यायालय का न्यायाधीश अपने पद से त्याग-पत्र किसको लिखकर दे सकता है?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Prime Minister",
+        "Law Minister",
+        "Attorney General of India",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "विधि मंत्री",
+        "भारत के महान्यायवादी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A Supreme Court judge can submit their resignation in writing to the President. Additionally, they can be removed from office by the President on the recommendation of Parliament.",
+      "hi": "सर्वोच्च न्यायालय का न्यायाधीश अपना त्याग-पत्र राष्ट्रपति को लिखकर दे सकता है। इसके अतिरिक्त, संसद की सिफारिश पर राष्ट्रपति द्वारा उन्हें पद से हटाया भी जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p33_3_8",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the retirement age of Supreme Court judges?",
+      "hi": "सर्वोच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति की उम्र क्या है?"
+    },
+    "options": {
+      "en": [
+        "60 years",
+        "62 years",
+        "65 years",
+        "70 years",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "60 वर्ष",
+        "62 वर्ष",
+        "65 वर्ष",
+        "70 वर्ष",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 124(2) of the Indian Constitution, the retirement age for Supreme Court judges is fixed at 65 years, whereas it is 62 years for High Court judges.",
+      "hi": "भारतीय संविधान के अनुच्छेद 124(2) के अनुसार, सर्वोच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति की आयु 65 वर्ष निर्धारित है, जबकि उच्च न्यायालय के न्यायाधीशों के लिए यह 62 वर्ष है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p33_4_9",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who has the power to increase the number of judges in the Supreme Court?",
+      "hi": "उच्चतम न्यायालय के न्यायाधीशों की संख्या की वृद्धि करने की शक्ति किसके पास है?"
+    },
+    "options": {
+      "en": [
+        "Prime Minister",
+        "President",
+        "Parliament",
+        "Ministry of Law",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "संसद",
+        "विधि मंत्रालय",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 124 of the Indian Constitution, the Parliament has the power to increase the number of judges in the Supreme Court. The President has the authority to determine the number of judges in High Courts.",
+      "hi": "भारतीय संविधान के अनुच्छेद 124 के अनुसार, उच्चतम न्यायालय के न्यायाधीशों की संख्या में वृद्धि करने की शक्ति संसद के पास है। उच्च न्यायालयों में न्यायाधीशों की संख्या निर्धारित करने का अधिकार राष्ट्रपति के पास है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p33_5_10",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements about the Collegium system:<br>1. The Supreme Court Collegium is a five-member body headed by the current Chief Justice of India (CJI) and includes four other senior-most judges of the court at that time.<br>2. Parliament initiated the Collegium system by law.<br>3. Judges of the Supreme Court and High Courts are appointed only through the Collegium system.<br>4. The Collegium system was started in 1993 in the wake of the historic First Judges case of Justice P.N. Bhagwati.<br>Which of the above statements is/are correct?",
+      "hi": "कॉलेजियम प्रणाली के बारे में, निम्नलिखित कथनों पर विचार कीजिए:<br>1. सुप्रीम कोर्ट कॉलेजियम एक पांच-सदस्यीय निकाय है, जिसकी अध्यक्षता भारत के मौजूदा मुख्य न्यायाधीश (सी.जे.आई.) करते हैं और उस समय इसमें न्यायालय में कार्यरत चार अन्य वरिष्ठतम न्यायाधीश शामिल होते हैं।<br>2. संसद ने विधि द्वारा कॉलेजियम प्रणाली का आरंभ किया है।<br>3. उच्चतम न्यायालय और उच्च न्यायालयों के न्यायाधीशों की नियुक्ति कॉलेजियम प्रणाली के माध्यम से ही की जाती है।<br>4. कॉलेजियम प्रणाली की शुरुआत वर्ष 1993 में न्यायाधीश पी.एन. भगवती के ऐतिहासिक फर्स्ट जज मामले के उपलक्ष्य में की गई थी।<br>उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 3",
+        "Only 1",
+        "1 and 2",
+        "3 and 4",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1 और 3",
+        "केवल 1",
+        "1 और 2",
+        "3 और 4",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Collegium system was not established by Parliament but evolved through Supreme Court judgments. It consists of the CJI and four senior-most judges. Appointments to the Supreme Court and High Courts are made by the President based on the Collegium's recommendation.",
+      "hi": "कॉलेजियम प्रणाली की स्थापना संसद ने नहीं, बल्कि उच्चतम न्यायालय के निर्णयों से हुई है। यह प्रणाली सी.जे.आई. और चार वरिष्ठतम न्यायाधीशों से मिलकर बनी है। न्यायाधीशों की नियुक्ति राष्ट्रपति द्वारा कॉलेजियम की सिफारिश पर की जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p34_7_18",
+    "subject": "Polity",
+    "topic": "Constitutional Bodies & Articles",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is related to the Supreme Court of India?",
+      "hi": "निम्नलिखित में से किसका संबंध भारत के सर्वोच्च न्यायालय से है?"
+    },
+    "options": {
+      "en": [
+        "Collegium system",
+        "Appellate jurisdiction",
+        "Original jurisdiction",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कॉलेजियम प्रणाली",
+        "अपीलीय अधिकार क्षेत्र",
+        "मूल अधिकार क्षेत्र",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Collegium system, Appellate jurisdiction, and Original jurisdiction are all related to the Supreme Court of India.",
+      "hi": "कॉलेजियम प्रणाली, अपीलीय अधिकार क्षेत्र और मूल अधिकार क्षेत्र, ये सभी भारत के सर्वोच्च न्यायालय से संबंधित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p34_1_12",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What is the meaning of judicial review?",
+      "hi": "न्यायिक पुनर्विलोकन का अर्थ यह है कि सर्वोच्च न्यायालय -"
+    },
+    "options": {
+      "en": [
+        "Has final authority over all cases.",
+        "Can impeach the President.",
+        "Can criticize the cases decided by High Courts.",
+        "Can declare any state law illegal."
+      ],
+      "hi": [
+        "को सभी प्रकरणों पर अंतिम अधिकार प्राप्त होता है।",
+        "राष्ट्रपति के विरुद्ध दोषारोपण कर सकता है।",
+        "उच्च न्यायालयों द्वारा निर्णीत प्रकरणों की समालोचना कर सकता है।",
+        "किसी भी राज्य के कानून को अवैध घोषित कर सकता है।"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Judicial review is the power of the Supreme Court and High Courts to declare any law of the state or center as void if it violates constitutional provisions.",
+      "hi": "न्यायिक पुनर्विलोकन का अर्थ यह है कि सर्वोच्च एवं उच्च न्यायालय किसी भी राज्य/केंद्र के कानून को अवैध घोषित कर सकता है। यदि केंद्र या किसी राज्य द्वारा बनाए गए कानून संवैधानिक प्रावधानों का उल्लंघन करते हैं, तो न्यायालय उन्हें शून्य घोषित कर सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p34_2_13",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What is the judicial system in India based on?",
+      "hi": "भारत में न्यायिक प्रणाली किस पर आधारित है?"
+    },
+    "options": {
+      "en": [
+        "Constitution",
+        "Due process of law",
+        "Tradition",
+        "Procedure established by law",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संविधान",
+        "नियमित कानून की उचित प्रक्रिया",
+        "परंपरा",
+        "कानून द्वारा स्थापित प्रक्रिया",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The judicial system in India is based on the Constitution, procedure established by law, and tradition.",
+      "hi": "भारत में न्यायिक प्रणाली संविधान, कानून द्वारा स्थापित प्रक्रिया और परंपरा पर आधारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p34_3_14",
+    "subject": "Polity",
+    "topic": "Parliamentary & Financial Functionaries",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What position was A.S. Anand holding at the end of the 1990s?",
+      "hi": "ए.एस. आनंद 1990 के दशक के अंत में किस पद पर कार्यरत थे?"
+    },
+    "options": {
+      "en": [
+        "Comptroller and Auditor General",
+        "Chief Justice of India",
+        "Chief Vigilance Commissioner",
+        "Attorney General",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नियंत्रक तथा महालेखापरीक्षक",
+        "भारत के मुख्य न्यायाधीश",
+        "मुख्य सतर्कता आयुक्त",
+        "महान्यायवादी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Justice Adarsh Sein Anand (A.S. Anand) served as the 29th Chief Justice of India from October 10, 1998, to November 1, 2001.",
+      "hi": "न्यायमूर्ति आदर्श सेन आनंद (ए.एस. आनंद) 1990 के दशक के अंत में भारत के 29वें मुख्य न्यायाधीश के रूप में कार्यरत थे। इनका कार्यकाल 10 अक्टूबर, 1998 से 1 नवंबर, 2001 तक था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p34_4_15",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which article of the Indian Constitution defines the original jurisdiction of the Supreme Court?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद सर्वोच्च न्यायालय के मूल अधिकार क्षेत्र को परिभाषित करता है?"
+    },
+    "options": {
+      "en": [
+        "Article 129",
+        "Article 130",
+        "Article 131",
+        "Article 132"
+      ],
+      "hi": [
+        "अनुच्छेद 129",
+        "अनुच्छेद 130",
+        "अनुच्छेद 131",
+        "अनुच्छेद 132"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 131 of the Constitution defines the original jurisdiction of the Supreme Court, which covers disputes between the Government of India and states or between states.",
+      "hi": "संविधान का अनुच्छेद 131 सर्वोच्च न्यायालय के मूल अधिकार क्षेत्र या आरंभिक अधिकारिता (Original Jurisdiction) को परिभाषित करता है, जो भारत सरकार और राज्यों के बीच के विवादों से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p34_5_16",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The resolution of disputes between the Centre and the State falls under which jurisdiction of the Supreme Court of India?",
+      "hi": "केंद्र और राज्य के मध्य विवादों का समाधान भारत के सर्वोच्च न्यायालय के किस क्षेत्राधिकार के अंतर्गत आता है?"
+    },
+    "options": {
+      "en": [
+        "Appellate jurisdiction",
+        "Original jurisdiction",
+        "Advisory jurisdiction",
+        "Constitutional jurisdiction"
+      ],
+      "hi": [
+        "अपीलीय क्षेत्राधिकार",
+        "प्रारंभिक क्षेत्राधिकार",
+        "परामर्शी क्षेत्राधिकार",
+        "संवैधानिक क्षेत्राधिकार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Disputes between the Centre and States are handled under the original jurisdiction of the Supreme Court as per Article 131.",
+      "hi": "केंद्र और राज्य के मध्य विवादों का समाधान सर्वोच्च न्यायालय के प्रारंभिक क्षेत्राधिकार (Original Jurisdiction) के अंतर्गत आता है, जिसका उल्लेख अनुच्छेद 131 में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p34_6_17",
+    "subject": "Polity",
+    "topic": "Nature of the Indian Constitution",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What is the basis of judicial review in India?",
+      "hi": "भारत में न्यायिक पुनरावलोकन का आधार है-"
+    },
+    "options": {
+      "en": [
+        "Due process of law",
+        "Procedure established by law",
+        "Rule of law",
+        "Procedure established by Parliament",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कानून की उचित प्रक्रिया",
+        "कानून द्वारा स्थापित प्रक्रिया",
+        "कानून का शासन",
+        "संसद द्वारा स्थापित प्रक्रिया",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The basis of judicial review in India is 'Procedure established by Law'. Under this, the court examines whether a law is consistent with the powers granted to the legislature by the Constitution.",
+      "hi": "भारत में न्यायिक पुनरावलोकन का आधार 'कानून द्वारा स्थापित प्रक्रिया' (Procedure established by Law) है। इसके तहत न्यायालय यह परीक्षण करता है कि कोई विधि संविधान द्वारा विधायिका को प्रदत्त शक्तियों के संगत है या नहीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p35_1_1",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who is the executive head/constitutional head of the state government?",
+      "hi": "राज्य सरकार का कार्यकारी अध्यक्ष/संवैधानिक प्रमुख कौन है?"
+    },
+    "options": {
+      "en": [
+        "Chief Minister",
+        "Governor",
+        "Secretary to the Chief Minister",
+        "Chief Secretary"
+      ],
+      "hi": [
+        "मुख्यमंत्री",
+        "राज्यपाल",
+        "मुख्यमंत्री का सचिव",
+        "मुख्य सचिव"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 154(1) of the Constitution, the executive power of the state is vested in the Governor, which is exercised by him either directly or through officers subordinate to him in accordance with the Constitution.",
+      "hi": "संविधान के अनुच्छेद 154(1) के अनुसार, राज्य की कार्यपालिका शक्ति राज्यपाल में निहित होती है, जिसका प्रयोग वह इस संविधान के अनुसार स्वयं या अपने अधीनस्थ अधिकारियों के द्वारा करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p35_2_2",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The Governor of a state is appointed by-",
+      "hi": "किसी राज्य का राज्यपाल नियुक्त किया जाता है-"
+    },
+    "options": {
+      "en": [
+        "By the Prime Minister",
+        "By the Chief Justice of India",
+        "By the President",
+        "By the Chief Justice of the High Court",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "प्रधानमंत्री द्वारा",
+        "भारत के मुख्य न्यायाधीश द्वारा",
+        "राष्ट्रपति द्वारा",
+        "उच्च न्यायालय के मुख्य न्यायाधीश द्वारा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Governor of a state is appointed by the President by warrant under his hand and seal. The Governor holds office during the pleasure of the President.",
+      "hi": "किसी राज्य के राज्यपाल की नियुक्ति राष्ट्रपति के हस्ताक्षर और मुद्रा सहित अधिपत्र द्वारा होती है। राज्यपाल, राष्ट्रपति के प्रसादपर्यंत पद धारण करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p35_3_3",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who appoints the Governor of Jammu and Kashmir?",
+      "hi": "जम्मू और कश्मीर के राज्यपाल की नियुक्ति कौन करता है?"
+    },
+    "options": {
+      "en": [
+        "Chief Minister of Jammu and Kashmir",
+        "Chief Justice of Jammu and Kashmir High Court",
+        "Prime Minister of India",
+        "President of India"
+      ],
+      "hi": [
+        "जम्मू और कश्मीर का मुख्यमंत्री",
+        "जम्मू और कश्मीर उच्च न्यायालय का मुख्य न्यायाधीश",
+        "भारत का प्रधानमंत्री",
+        "भारत का राष्ट्रपति"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Following the J&K Reorganization Act, 2019, the state was reorganized into two Union Territories (J&K and Ladakh) with Lieutenant Governors appointed by the President of India.",
+      "hi": "जम्मू एवं कश्मीर पुनर्गठन अधिनियम, 2019 के तहत, राज्य को दो संघ राज्यक्षेत्रों (जम्मू और कश्मीर तथा लद्दाख) में पुनर्गठित किया गया, जहाँ उप-राज्यपालों की नियुक्ति राष्ट्रपति द्वारा की जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p35_4_4",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Consider the following pairs of Governors of Indian states:<br>State: Governor<br>1. Rajasthan: Kalraj Mishra<br>2. Uttar Pradesh: Anandiben Patel<br>3. West Bengal: Satyapal Malik<br>4. Gujarat: Phagu Chauhan<br>Which of the above pairs is/are correctly matched?",
+      "hi": "भारतीय राज्यों के राज्यपालों के निम्नलिखित जोड़ों पर विचार कीजिए:<br>राज्य: राज्यपाल<br>1. राजस्थान: कलराज मिश्र<br>2. उत्तर प्रदेश: आनंदीबेन पटेल<br>3. पश्चिम बंगाल: सत्यपाल मलिक<br>4. गुजरात: फागू चौहान<br>उपर्युक्त युग्मों में से कौन-सा/कौन-से सही सुमेलित है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "3 only",
+        "1, 3 and 4 only",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 3 और 4",
+        "केवल 3",
+        "केवल 1, 3 और 4",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "At the time of the exam, only pairs 1 and 2 were correctly matched. West Bengal's Governor was Dr. C.V. Ananda Bose and Gujarat's Governor was Acharya Devvrat.",
+      "hi": "प्रश्नकाल के समय केवल 1 और 2 युग्म ही सही सुमेलित थे। पश्चिम बंगाल के राज्यपाल डॉ. सी.वी. आनंद बोस और गुजरात के राज्यपाल आचार्य देवव्रत थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p35_5_5",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The Governor of Uttar Pradesh directed the Speaker to convene the session of the Legislative Assembly. In doing so, he was exercising the powers vested in his office under-",
+      "hi": "उत्तर प्रदेश के राज्यपाल ने विधानसभा के सत्र के आयोजन के लिए इसके अध्यक्ष को निर्देश किया। ऐसा करने में वे उन अधिकारों का उपयोग कर रहे थे, जो उनके पद में निहित हैं-"
+    },
+    "options": {
+      "en": [
+        "Article 172",
+        "Article 175",
+        "Article 175 (2)",
+        "Article 176",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "अनुच्छेद 172 द्वारा",
+        "अनुच्छेद 175 द्वारा",
+        "अनुच्छेद 175 (2) द्वारा",
+        "अनुच्छेद 176 द्वारा",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Governor has the power to summon the House under Article 174. Since Article 174 was not provided in the options, the question is considered flawed.",
+      "hi": "राज्यपाल को सदन बुलाने (सत्र आहूत करने) की शक्ति अनुच्छेद 174 के तहत प्राप्त है। चूंकि विकल्प में अनुच्छेद 174 नहीं दिया गया था, इसलिए यह प्रश्न त्रुटिपूर्ण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p36_1_6",
+    "subject": "Polity",
+    "topic": "Governor & State Bills",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In how much time can the Governor return an ordinary bill to the concerned State Legislature for reconsideration?",
+      "hi": "कितने समय में राज्यपाल किसी साधारण बिल को संबंधित राज्य विधानमंडल को पुनर्विचार हेतु लौटा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Three months",
+        "One month",
+        "No time limit",
+        "Two months",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "तीन महीना",
+        "एक महीना",
+        "कोई समय सीमा नहीं",
+        "दो महीना",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Under Article 200 of the Constitution, the Governor can return an ordinary bill (excluding Money Bill) for reconsideration as soon as possible after it is presented, but no specific time limit is prescribed. The Supreme Court recently clarified in the Tamil Nadu Governor case that Governors must act in a time-bound manner.",
+      "hi": "संविधान के अनुच्छेद 200 के तहत, राज्यपाल किसी साधारण विधेयक (धन विधेयक को छोड़कर) को पुनर्विचार हेतु यथाशीघ्र लौटा सकता है, लेकिन इसके लिए कोई निश्चित समय सीमा निर्धारित नहीं है। हाल ही में सर्वोच्च न्यायालय ने स्पष्ट किया है कि राज्यपालों को समयबद्ध तरीके से निर्णय लेना चाहिए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p36_2_1",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "According to the Indian Constitution, the State Legislature consists of -<br>(i) Legislative Council and Governor<br>(ii) Legislative Assembly and Legislative Council<br>(iii) Legislative Assembly and Governor<br>(iv) Governor, Legislative Assembly and Legislative Council where it exists.<br>Choose your answer from the following codes -",
+      "hi": "भारतीय संविधान के अनुसार, राज्यों की विधायिका में सम्मिलित हैं -<br>(i) विधान परिषद एवं राज्यपाल<br>(ii) विधानसभा एवं विधान परिषद<br>(iii) विधानसभा एवं राज्यपाल<br>(iv) राज्यपाल, विधानसभा एवं विधान परिषद जहां इसका अस्तित्व है।<br>अपना उत्तर निम्नलिखित कूटों से चुनें -"
+    },
+    "options": {
+      "en": [
+        "Only (iii)",
+        "Both (ii) and (iii)",
+        "Both (iii) and (iv)",
+        "Only (iv)"
+      ],
+      "hi": [
+        "केवल (iii)",
+        "(ii) एवं (iii) दोनों ही",
+        "(iii) एवं (iv) दोनों ही",
+        "केवल (iv)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Article 168, the State Legislature consists of the Governor, the Legislative Assembly, and the Legislative Council (where it exists).",
+      "hi": "अनुच्छेद 168 के अनुसार, राज्यों की विधायिका में राज्यपाल, विधानसभा और विधान परिषद (जहां इसका अस्तित्व है) शामिल होते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p36_3_2",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which is the Upper House of the State Legislatures in India?",
+      "hi": "भारत में राज्य विधानपालिकाओं (State legislatives) का उच्च सदन कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "Legislative Council",
+        "Legislative Committee",
+        "Office of the Governor",
+        "None of these"
+      ],
+      "hi": [
+        "विधानपालिका परिषद",
+        "विधानपालिका समिति",
+        "राज्यपाल का कार्यालय",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Article 168, the State Legislature can be unicameral or bicameral. In a bicameral legislature, the Legislative Council is the Upper House and the Legislative Assembly is the Lower House.",
+      "hi": "अनुच्छेद 168 के अनुसार, राज्य का विधानमंडल एकसदनीय या द्विसदनीय हो सकता है। द्विसदनीय व्यवस्था में विधान परिषद उच्च सदन और विधानसभा निम्न सदन होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p36_4_3",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Indian states has the highest number of members in its State Legislative Assembly?",
+      "hi": "निम्नलिखित भारतीय राज्यों में से किसकी राज्य विधानसभा में सदस्यों की संख्या अधिक है?"
+    },
+    "options": {
+      "en": [
+        "Arunachal Pradesh",
+        "Himachal Pradesh",
+        "Manipur",
+        "Meghalaya",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अरुणाचल प्रदेश",
+        "हिमाचल प्रदेश",
+        "मणिपुर",
+        "मेघालय",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Among the given options, Arunachal Pradesh, Manipur, and Meghalaya each have 60 seats, while Himachal Pradesh has 68 seats, which is the highest among these.",
+      "hi": "दिए गए विकल्पों में अरुणाचल प्रदेश, मणिपुर और मेघालय में 60-60 सीटें हैं, जबकि हिमाचल प्रदेश में 68 सीटें हैं, जो इन विकल्पों में सर्वाधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p36_5_4",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Members of the State Legislative Council are not elected from which of the following categories?",
+      "hi": "राज्य विधान परिषद के सदस्य निम्नलिखित में से किस श्रेणी से नहीं चुने जाते?"
+    },
+    "options": {
+      "en": [
+        "Members of local bodies/panchayats",
+        "Teachers",
+        "Graduates",
+        "Industrialists",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "स्थानीय निकायों/पंचायतों के सदस्य",
+        "शिक्षक",
+        "स्नातक",
+        "उद्योगपति",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under Article 171(3), members are elected by local bodies, graduates, teachers, and members of the Legislative Assembly, and some are nominated by the Governor. Industrialists are not a specific category for election to the Legislative Council.",
+      "hi": "अनुच्छेद 171(3) के तहत, विधान परिषद के सदस्य स्थानीय निकायों, स्नातकों, शिक्षकों और विधानसभा सदस्यों द्वारा चुने जाते हैं तथा कुछ राज्यपाल द्वारा मनोनीत होते हैं। उद्योगपति इस श्रेणी में शामिल नहीं हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p36_6_5",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What is the maximum number of members that can be in the Legislative Assembly of any state in India?",
+      "hi": "भारत के किसी राज्य की विधानसभा में अधिकतम कितने सदस्य हो सकते हैं?"
+    },
+    "options": {
+      "en": [
+        "400",
+        "450",
+        "500",
+        "550"
+      ],
+      "hi": [
+        "400",
+        "450",
+        "500",
+        "550"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 170, the Legislative Assembly of each state shall consist of not more than 500 and not less than 60 members chosen by direct election from territorial constituencies.",
+      "hi": "अनुच्छेद 170 के अनुसार, प्रत्येक राज्य की विधानसभा में अधिकतम 500 और न्यूनतम 60 सदस्य हो सकते हैं, जो प्रादेशिक निर्वाचन क्षेत्रों से प्रत्यक्ष चुनाव द्वारा चुने जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p37_1_6",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following articles of the Indian Constitution provides for the election of State Legislative Assemblies?",
+      "hi": "भारतीय संविधान के निम्नांकित अनुच्छेदों में कौन राज्य की विधानसभाओं के निर्वाचन का प्रावधान प्रस्तुत करता है?"
+    },
+    "options": {
+      "en": [
+        "Article 170",
+        "Article 176",
+        "Article 178",
+        "None of the above"
+      ],
+      "hi": [
+        "अनुच्छेद 170",
+        "अनुच्छेद 176",
+        "अनुच्छेद 178",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 170 of the Indian Constitution provides for the composition of the Legislative Assemblies of the states, which are chosen by direct election from territorial constituencies.",
+      "hi": "भारतीय संविधान का अनुच्छेद 170 राज्य की विधानसभाओं की संरचना का प्रावधान करता है, जिसके सदस्य प्रादेशिक निर्वाचन क्षेत्रों से प्रत्यक्ष निर्वाचन द्वारा चुने जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p37_2_7",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The creation or abolition of a Legislative Council in a state can be done by -",
+      "hi": "किसी राज्य में विधान परिषद की संरचना अथवा विघटन किया जा सकता है -"
+    },
+    "options": {
+      "en": [
+        "By the Legislative Assembly of that state",
+        "By the Central Parliament",
+        "By the Central Parliament, on the recommendation of the Governor",
+        "By the President, on the recommendation of the Governor"
+      ],
+      "hi": [
+        "उस राज्य की विधानसभा द्वारा",
+        "केंद्रीय संसद द्वारा",
+        "केंद्रीय संसद द्वारा, राज्यपाल की अनुशंसा पर",
+        "राष्ट्रपति द्वारा, राज्यपाल की अनुशंसा पर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 169(1), the power to create or abolish a Legislative Council in a state lies with the Parliament. Parliament can do so only if the State Legislative Assembly passes a resolution by a special majority.",
+      "hi": "अनुच्छेद 169 (1) के अनुसार, किसी राज्य में विधान परिषद की संरचना या विघटन का अधिकार संसद को है। संसद ऐसा तब कर सकेगी, जब राज्य विधानसभा द्वारा विशेष बहुमत से प्रस्ताव पारित किया जाए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p37_3_8",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is/are there a Legislative Council?<br>1. Kerala<br>2. Himachal Pradesh<br>3. Delhi<br>4. Bihar<br>Choose your answer from the following codes -",
+      "hi": "निम्नलिखित राज्यों में कहां विधान परिषद है/हैं?<br>1. केरल<br>2. हिमाचल प्रदेश<br>3. दिल्ली<br>4. बिहार<br>निम्नलिखित कूटों से अपना उत्तर चुनें -"
+    },
+    "options": {
+      "en": [
+        "1 and 4",
+        "1 and 2",
+        "2 and 3",
+        "Only 4"
+      ],
+      "hi": [
+        "1 एवं 4",
+        "1 एवं 2",
+        "2 एवं 3",
+        "केवल 4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Currently, Legislative Councils exist in 6 states: Bihar, Maharashtra, Karnataka, Uttar Pradesh, Andhra Pradesh, and Telangana.",
+      "hi": "वर्तमान में बिहार, महाराष्ट्र, कर्नाटक, उत्तर प्रदेश, आंध्र प्रदेश और तेलंगाना में विधान परिषदें हैं। अतः भारत के 6 राज्यों में विधान परिषदें हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p37_4_9",
+    "subject": "Polity",
+    "topic": "Parliamentary & Financial Functionaries",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "If the Speaker of a State Legislative Assembly wants to resign, to whom should he submit his resignation?",
+      "hi": "यदि किसी राज्य की विधानसभा का अध्यक्ष (स्पीकर) पद त्यागना चाहे, तो उसे अपना त्याग-पत्र देना चाहिए-"
+    },
+    "options": {
+      "en": [
+        "To the Chief Minister",
+        "To the Governor",
+        "To the Deputy Speaker",
+        "To the President of India"
+      ],
+      "hi": [
+        "मुख्यमंत्री को",
+        "राज्यपाल को",
+        "उपाध्यक्ष को",
+        "भारत के राष्ट्रपति को"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to Article 179 of the Constitution, the Speaker of the Legislative Assembly can resign by addressing his resignation to the Deputy Speaker of the Assembly.",
+      "hi": "संविधान के अनुच्छेद 179 के अनुसार, विधानसभा अध्यक्ष अपना पद विधानसभा उपाध्यक्ष को संबोधित करके त्याग सकेगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p37_5_10",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "To whom is the State Council of Ministers collectively responsible?",
+      "hi": "राज्य की मंत्रिपरिषद सामूहिक तौर पर किसके प्रति उत्तरदायी है?"
+    },
+    "options": {
+      "en": [
+        "Legislative Assembly",
+        "Chief Minister",
+        "Governor",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विधानसभा",
+        "मुख्यमंत्री",
+        "राज्यपाल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under Article 164(2) of the Indian Constitution, the Council of Ministers of a state is collectively responsible to the Legislative Assembly of the state.",
+      "hi": "भारतीय संविधान के अनुच्छेद 164 (2) के तहत राज्य की मंत्रिपरिषद राज्य की विधानसभा के प्रति सामूहिक रूप से उत्तरदायी होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p37_6_11",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The Chief Ministers of Union Territories, where such a provision exists, are appointed by whom?",
+      "hi": "केंद्रशासित प्रदेश के मुख्यमंत्री, जहां पर इस तरह का प्रावधान है, किसके द्वारा नियुक्त किए जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Prime Minister",
+        "Vice President",
+        "Lieutenant Governor",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "उपराष्ट्रपति",
+        "उपराज्यपाल (लेफ्टिनेंट गवर्नर)",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Chief Minister of a Union Territory is appointed by the President of India. Other ministers are appointed by the President on the advice of the Chief Minister.",
+      "hi": "केंद्रशासित प्रदेशों के मुख्यमंत्री की नियुक्ति राष्ट्रपति द्वारा की जाती है और अन्य मंत्रियों की नियुक्ति राष्ट्रपति द्वारा मुख्यमंत्री की सलाह पर की जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p37_7_12",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is true about the proceedings of the State Legislature?<br>(a) Business in the Legislature shall be transacted in the official language of the state or in Hindi or in English.<br>(b) The Advocate General has the right to vote.<br>(c) It can discuss the conduct of a Judge of any High Court.<br>(d) The validity of proceedings can be questioned on the ground of any alleged irregularity.",
+      "hi": "राज्य विधायिका की कार्यवाही के बारे में क्या सत्य है?<br>(a) विधायिका में कार्य केवल राज्य की सरकारी भाषा में अथवा हिन्दी अथवा अंग्रेजी में निष्पादित किए जाएंगे।<br>(b) महाधिवक्ता को मत देने का अधिकार है।<br>(c) यह किसी उच्च न्यायालय के न्यायाधीश के आचरण पर चर्चा कर सकती है।<br>(d) किसी कथित अनियमितता के आधार पर कार्यवाही की वैधता पर प्रश्न किए जा सकते हैं।"
+    },
+    "options": {
+      "en": [
+        "Statement (a) is true",
+        "Statement (b) is true",
+        "Statement (c) is true",
+        "Statement (d) is true"
+      ],
+      "hi": [
+        "कथन (a) सत्य है",
+        "कथन (b) सत्य है",
+        "कथन (c) सत्य है",
+        "कथन (d) सत्य है"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 210(1) provides that business in the State Legislature shall be transacted in the official language of the state, Hindi, or English. The Advocate General can participate in proceedings but has no right to vote (Article 177).",
+      "hi": "अनुच्छेद 210(1) के अनुसार राज्य विधायिका का कार्य राज्य की राजभाषा, हिन्दी या अंग्रेजी में होगा। महाधिवक्ता कार्यवाही में भाग ले सकता है, परंतु उसे मत देने का अधिकार नहीं है (अनुच्छेद 177)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p38_1_1",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who among the following has the authority to determine the number of judges in a High Court?",
+      "hi": "उच्च न्यायालय में न्यायाधीशों की संख्या निर्धारित करने का अधिकार निम्नलिखित में से किसके पास है?"
+    },
+    "options": {
+      "en": [
+        "Parliament",
+        "President",
+        "Chief Minister of the State",
+        "Prime Minister"
+      ],
+      "hi": [
+        "संसद",
+        "राष्ट्रपति",
+        "राज्य के मुख्यमंत्री",
+        "प्रधानमंत्री"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Article 216, every High Court shall consist of a Chief Justice and such other judges as the President may from time to time deem necessary to appoint.",
+      "hi": "अनुच्छेद 216 के अनुसार, प्रत्येक उच्च न्यायालय मुख्य न्यायमूर्ति और ऐसे अन्य न्यायाधीशों से मिलकर बनेगा, जिन्हें राष्ट्रपति समय-समय पर नियुक्त करना आवश्यक समझें।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p38_2_2",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "A judge of a High Court addresses his resignation to-",
+      "hi": "एक उच्च न्यायालय का न्यायाधीश अपना त्याग-पत्र संबोधित करता है-"
+    },
+    "options": {
+      "en": [
+        "President",
+        "Chief Justice of India",
+        "Chief Justice of the High Court of his state",
+        "Governor of the state"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "भारत के मुख्य न्यायाधीश",
+        "उसके राज्य के उच्च न्यायालय के मुख्य न्यायाधीश",
+        "राज्य के राज्यपाल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "A High Court judge can resign from his office by writing to the President under Article 217(1)(a).",
+      "hi": "उच्च न्यायालय का न्यायाधीश अनुच्छेद 217(1)(क) के तहत राष्ट्रपति को संबोधित अपने हस्ताक्षरयुक्त पत्र द्वारा अपना पद त्याग सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p38_3_3",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which High Court has ruled that pronouncing 'talaq' three times in one go is illegal?",
+      "hi": "किस उच्च न्यायालय ने यह फैसला दिया है कि एक ही बार में तीन बार तलाक कहने से तलाक होना गैर-कानूनी है-"
+    },
+    "options": {
+      "en": [
+        "Calcutta High Court",
+        "Allahabad High Court",
+        "Bombay High Court",
+        "Punjab High Court"
+      ],
+      "hi": [
+        "कलकत्ता उच्च न्यायालय",
+        "इलाहाबाद उच्च न्यायालय",
+        "बंबई उच्च न्यायालय",
+        "पंजाब उच्च न्यायालय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the 1994 case of Rahmatullah and Khatoon Nisa vs. State of Uttar Pradesh, the Allahabad High Court ruled that triple talaq pronounced in a single sitting to defeat legal provisions is illegal.",
+      "hi": "इलाहाबाद उच्च न्यायालय ने रहमतउल्ला और खातून निसा बनाम उत्तर प्रदेश राज्य एवं अन्य 1994 के मामले में यह निर्णय दिया कि यदि विधि के उपबंधों को विफल करने के उद्देश्य से एक ही बैठक में तीन बार 'तलाक' कहकर दिया गया तलाक गैर-कानूनी माना गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p38_4_4",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which of the following High Courts has jurisdiction over more than one state/union territory?",
+      "hi": "निम्नलिखित उच्च न्यायालयों में से कौन एक-से अधिक राज्य/केंद्रशासित प्रदेश के लिए है?"
+    },
+    "options": {
+      "en": [
+        "Allahabad",
+        "Delhi",
+        "Gauhati",
+        "Mumbai",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "इलाहाबाद",
+        "दिल्‍ली",
+        "गौहाटी",
+        "मुंबई",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Both Gauhati and Bombay High Courts have jurisdiction over more than one state/UT. Gauhati covers Assam, Nagaland, Mizoram, and Arunachal Pradesh, while Bombay covers Maharashtra, Dadra and Nagar Haveli, Daman and Diu, and Goa.",
+      "hi": "गौहाटी तथा बंबई उच्च न्यायालय दोनों एक से अधिक राज्यों/केंद्रशासित प्रदेशों के लिए हैं। गौहाटी का क्षेत्राधिकार असम, नगालैंड, मिजोरम एवं अरुणाचल प्रदेश तक है, जबकि बंबई उच्च न्यायालय का क्षेत्राधिकार महाराष्ट्र, दादरा और नागर हवेली, दमन और दीव तथा गोवा में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p38_5_5",
+    "subject": "Polity",
+    "topic": "High Court",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The Babri Masjid/Ram Janmabhoomi dispute before the Allahabad High Court (Lucknow Bench) is of the nature of-",
+      "hi": "बाबरी मस्जिद/राम जन्मभूमि का विवाद जो इलाहाबाद उच्च न्यायालय (लखनऊ न्यायपीठ) के समक्ष है, का प्रकार है-"
+    },
+    "options": {
+      "en": [
+        "Writ Petition",
+        "Title suit",
+        "Claim for compensation",
+        "Judicial Review Petition"
+      ],
+      "hi": [
+        "परमादेश याचिका (Writ Petition)",
+        "स्वत्वाधिकार मुकदमा (Title suit)",
+        "क्षतिपूर्ति का दावा (Claim for compensation)",
+        "न्यायिक पुनरीक्षण याचिका (Judicial Review Petition)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Babri Masjid/Ram Janmabhoomi dispute was presented before the Allahabad High Court as a 'Title Suit' where multiple parties claimed ownership of the land and property.",
+      "hi": "बाबरी मस्जिद/राम जन्मभूमि का विवाद इलाहाबाद उच्च न्यायालय के समक्ष 'स्वत्वाधिकार मुकदमे' के रूप में प्रस्तुत किया गया था, जिसमें अनेक पक्षों ने बाबरी मस्जिद/राम जन्मभूमि की ज़मीन व संपत्ति पर अपने-अपने दावे पेश किए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p38_6_1",
+    "subject": "Polity",
+    "topic": "Centre-State Legislative Relations",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which of the following years did the Sarkaria Commission, which was given the authority to recommend changes in Centre-State relations, submit its report?",
+      "hi": "निम्न में से किस वर्ष सरकारिया आयोग, जिसे केंद्र-राज्य संबंधों में परिवर्तन की संस्तुति का अधिकार दिया गया था, ने अपना प्रतिवेदन जमा किया था?"
+    },
+    "options": {
+      "en": [
+        "1983",
+        "1984",
+        "1985",
+        "1987",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1983",
+        "1984",
+        "1985",
+        "1987",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Sarkaria Commission, constituted in 1983 under the chairmanship of Justice R.S. Sarkaria, officially submitted its report on October 27, 1987.",
+      "hi": "सरकारिया आयोग, जिसका गठन 1983 में न्यायमूर्ति आर.एस. सरकारिया की अध्यक्षता में किया गया था, ने आधिकारिक तौर पर अपना प्रतिवेदन 27 अक्टूबर, 1987 को जमा किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p39_1_2",
+    "subject": "Polity",
+    "topic": "Centre-State Legislative Relations",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Parliament can make laws for any part or the whole of India to implement international treaties -",
+      "hi": "अंतरराष्ट्रीय संधियों को लागू करने हेतु संसद द्वारा भारत के किसी एक हिस्से या संपूर्ण भारत के लिए कानून का निर्माण किया जा सकता है -"
+    },
+    "options": {
+      "en": [
+        "With the consent of all states",
+        "With the consent of the majority of states",
+        "With the consent of the concerned state",
+        "Without the consent of the state"
+      ],
+      "hi": [
+        "सभी राज्यों की सहमति से",
+        "राज्यों के बहुमत की सहमति द्वारा",
+        "संबंधित राज्य की सहमति से",
+        "राज्य की सहमति के बिना"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under Article 253 of the Constitution, Parliament has the power to make any law for the whole or any part of the territory of India for implementing any treaty, agreement or convention with any other country. In this context, the consent of the state is not required.",
+      "hi": "संविधान के अनुच्छेद 253 के तहत संसद को अंतरराष्ट्रीय संधियों को लागू करने हेतु भारत के किसी एक हिस्से या संपूर्ण भारत के लिए कानून बनाने की शक्ति प्राप्त है। इस संदर्भ में किसी राज्य की सहमति आवश्यक नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p39_2_1",
+    "subject": "Polity",
+    "topic": "Emergency Provisions",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "According to which article, 'National Emergency' can be declared by the President of India?",
+      "hi": "किस अनुच्छेद के अनुसार, भारत के राष्ट्रपति द्वारा ‘राष्ट्रीय आपातकाल’ की घोषणा की जा सकती है?"
+    },
+    "options": {
+      "en": [
+        "Article 352",
+        "Article 370",
+        "Article 371",
+        "Article 395"
+      ],
+      "hi": [
+        "अनुच्छेद 352",
+        "अनुच्छेद 370",
+        "अनुच्छेद 371",
+        "अनुच्छेद 395"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 352 empowers the President to declare a National Emergency if a grave emergency exists whereby the security of India or any part of its territory is threatened by war, external aggression, or armed rebellion.",
+      "hi": "अनुच्छेद 352 राष्ट्रपति को राष्ट्रीय आपातकाल की घोषणा करने का अधिकार देता है यदि युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह के कारण भारत या उसके राज्य क्षेत्र की सुरक्षा संकट में हो।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p39_3_2",
+    "subject": "Polity",
+    "topic": "Emergency Provisions",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "The President can declare a National Emergency on the basis of -",
+      "hi": "राष्ट्रपति राष्ट्रीय आपातकाल की घोषणा कर सकता है -"
+    },
+    "options": {
+      "en": [
+        "On the basis of armed rebellion",
+        "On the basis of external aggression",
+        "On the basis of war",
+        "On the basis of all the above-mentioned reasons"
+      ],
+      "hi": [
+        "हथियारबंद विद्रोह के आधार पर",
+        "बाह्य आक्रमण के आधार पर",
+        "युद्ध के आधार पर",
+        "ऊपर वर्णित सभी कारणों के आधार पर"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Under Article 352, the President can declare a National Emergency on the grounds of war, external aggression, or armed rebellion (substituted for 'internal disturbance' by the 44th Amendment).",
+      "hi": "अनुच्छेद 352 के तहत, राष्ट्रपति युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह (44वें संशोधन द्वारा 'आंतरिक अशांति' के स्थान पर) के आधार पर राष्ट्रीय आपातकाल की घोषणा कर सकते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p39_4_3",
+    "subject": "Polity",
+    "topic": "Emergency Provisions",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which article of the Indian Constitution is related to the declaration of emergency?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद आपातकाल की घोषणा से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Article 360",
+        "Article 365",
+        "Article 356",
+        "Article 352",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "अनुच्छेद 360",
+        "अनुच्छेद 365",
+        "अनुच्छेद 356",
+        "अनुच्छेद 352",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Constitution provides for three types of emergencies: National Emergency (Article 352), President's Rule (Article 356), and Financial Emergency (Article 360). Since the question refers to 'emergency' generally without specifying, the options are considered flawed, though the commission accepted (d) as the answer.",
+      "hi": "संविधान में तीन प्रकार के आपातकाल का प्रावधान है: राष्ट्रीय आपातकाल (अनुच्छेद 352), राष्ट्रपति शासन (अनुच्छेद 356) और वित्तीय आपातकाल (अनुच्छेद 360)। प्रश्न में केवल 'आपातकाल' का उल्लेख है, इसलिए विकल्प त्रुटिपूर्ण हैं, हालांकि आयोग ने (d) को सही माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p39_5_4",
+    "subject": "Polity",
+    "topic": "Chief Minister & Governor",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "On whose advice is 'President's Rule' usually imposed in a state?",
+      "hi": "प्राय: किसकी सलाह पर राज्य में ‘राष्ट्रपति शासन’ लागू किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Chief Minister",
+        "Legislative Assembly",
+        "Governor",
+        "Chief Justice of High Court"
+      ],
+      "hi": [
+        "मुख्यमंत्री",
+        "लेजिस्लेटिव एसेंबली",
+        "गवर्नर",
+        "उच्च न्यायालय के मुख्य न्यायाधीश"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under Article 356, President's Rule in a state is imposed by the President, usually based on a report from the Governor of the state or otherwise, when the constitutional machinery of the state fails.",
+      "hi": "अनुच्छेद 356 के तहत, राज्य में राष्ट्रपति शासन राष्ट्रपति द्वारा राज्यपाल की रिपोर्ट या अन्य आधार पर लगाया जाता है, जब राज्य का संवैधानिक तंत्र विफल हो जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p40_1_6",
+    "subject": "Polity",
+    "topic": "Emergency Provisions",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "For how much time can the declaration of emergency be limited in the first instance?",
+      "hi": "प्रथमत: आपात स्थिति की घोषणा कितने समय काल के लिए सीमित की जा सकती है?"
+    },
+    "options": {
+      "en": [
+        "3 months",
+        "15 days",
+        "6 months",
+        "1 year",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "3 महीना",
+        "15 दिन",
+        "6 महीना",
+        "1 साल",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Emergency provisions are contained in Part-18 of the Constitution of India from Articles 352 to 360. Once approved by both houses of Parliament, the emergency remains in force for 6 months and can be extended indefinitely with parliamentary approval every 6 months.",
+      "hi": "आपातकालीन प्रावधान भारत के संविधान के भाग-18 में अनुच्छेद 352 से 360 तक निहित हैं। यदि आपातकाल की उद्घोषणा को दोनों सदनों द्वारा अनुमोदित कर दिया जाता है, तो आपातकाल 6 महीने तक जारी रहता है और प्रत्येक 6 महीने के लिए संसद की स्वीकृति के साथ अनिश्चित काल तक बढ़ाया जा सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p40_2_1",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the Finance Commission of India:<br>1. The Finance Commission is a statutory body.<br>2. The Finance Commission was established under Article 280 of the Constitution.<br>3. The recommendations made by the Finance Commission are only advisory in nature.<br>4. The first Finance Commission was established in 1950.<br>Which of the above statements are correct?",
+      "hi": "भारत के वित्त आयोग के संदर्भ में, निम्नलिखित कथनों पर विचार करें—<br>1. वित्त आयोग एक सांविधिक निकाय है।<br>2. संविधान के अनुच्छेद 280 के तहत वित्त आयोग स्थापित किया गया था।<br>3. वित्त आयोग द्वारा की गई सिफारिशें प्रकृति में केवल सलाहकारी हैं।<br>4. पहला वित्त आयोग 1950 में स्थापित किया गया था।<br>उपर्युक्त कथनों में से कौन-से सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 4",
+        "Only 3 and 4",
+        "Only 2 and 3",
+        "Only 2 and 4",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केवल 1 और 4",
+        "केवल 3 और 4",
+        "केवल 2 और 3",
+        "केवल 2 और 4",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Finance Commission is a constitutional body established under Article 280. Its recommendations are advisory in nature. The first Finance Commission was constituted on 22 November 1951 under the chairmanship of K.C. Neogy.",
+      "hi": "वित्त आयोग एक संवैधानिक संस्था है जिसकी स्थापना अनुच्छेद 280 के तहत की गई है। इसकी सिफारिशें प्रकृति में सलाहकारी होती हैं। पहले वित्त आयोग का गठन 22 नवंबर 1951 को के.सी. नियोगी की अध्यक्षता में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p40_3_2",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Under which of the following articles is the provision for the constitution of the Finance Commission made?",
+      "hi": "निम्न में से किस अनुच्छेद के अंतर्गत वित्त आयोग का गठन का प्रावधान किया गया है?"
+    },
+    "options": {
+      "en": [
+        "Article 280",
+        "Article 269",
+        "Article 268",
+        "Article 265",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 269",
+        "अनुच्छेद 268",
+        "अनुच्छेद 265",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 280 of the Indian Constitution provides for the constitution of a Finance Commission by the President every five years or earlier as needed.",
+      "hi": "भारतीय संविधान का अनुच्छेद 280 प्रत्येक पांच वर्ष के अंतराल पर या आवश्यकतानुसार उससे पूर्व राष्ट्रपति द्वारा एक वित्त आयोग के गठन का प्रावधान करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p40_4_3",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Federal Finance Commission in India relates to -",
+      "hi": "भारत में संघीय वित्त आयोग संबंध रखता है -"
+    },
+    "options": {
+      "en": [
+        "Finance between states",
+        "Finance between states and the center",
+        "Finance between the center and autonomous governments",
+        "None of these"
+      ],
+      "hi": [
+        "राज्यों के बीच वित्त से",
+        "राज्यों एवं केंद्र के बीच वित्त से",
+        "केंद्र एवं स्वशासित सरकारों के बीच वित्त से",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The primary function of the Finance Commission is to make recommendations to the President regarding the distribution of net proceeds of taxes between the Union and the States and the allocation of such proceeds among the States.",
+      "hi": "वित्त आयोग का मुख्य कार्य संघ और राज्यों के बीच करों के शुद्ध आगमों के वितरण और राज्यों के बीच ऐसे आगमों के आवंटन के संबंध में राष्ट्रपति को सिफारिश प्रस्तुत करना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p41_1_4",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following determines the necessary qualifications for the members of the Finance Commission?",
+      "hi": "निम्नलिखित में से कौन वित्त आयोग के सदस्य के लिए आवश्यक अर्हताओं का निर्धारण करता है?"
+    },
+    "options": {
+      "en": [
+        "President of India",
+        "Council of Ministers",
+        "Parliament by law",
+        "Union Cabinet"
+      ],
+      "hi": [
+        "भारत का राष्ट्रपति",
+        "मंत्रिपरिषद",
+        "संसद विधि द्वारा",
+        "संघीय कैबिनेट"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 280(2) of the Indian Constitution explicitly provides that the qualifications required for the members of the Finance Commission and the manner of their selection shall be determined by Parliament by law.",
+      "hi": "भारतीय संविधान के अनुच्छेद 280(2) में स्पष्ट प्रावधान है कि वित्त आयोग के सदस्यों के लिए आवश्यक अर्हताएं और उनके चयन की रीति संसद द्वारा विधि बनाकर निर्धारित की जा सकेगी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p41_2_5",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What is the primary function of the Finance Commission in India?",
+      "hi": "भारत में वित्त आयोग का प्राथमिक कार्य है -"
+    },
+    "options": {
+      "en": [
+        "Distribution of revenue between the Centre and the States",
+        "Allocation of funds to the ministries of Union and State governments",
+        "Advising the President on financial matters",
+        "Preparation of the annual budget"
+      ],
+      "hi": [
+        "केंद्र और राज्यों के मध्य राजस्व का बंटवारा",
+        "संघ एवं राज्य सरकारों के मंत्रालयों को निधि का आवंटन करना",
+        "राष्ट्रपति को वित्तीय मामलों में परामर्श देना",
+        "वार्षिक बजट तैयार करना"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The primary function of the Finance Commission is to make recommendations to the President regarding the distribution of the net proceeds of taxes between the Union and the States and the allocation of such proceeds among the States.",
+      "hi": "वित्त आयोग का मुख्य कार्य संघ और राज्यों के मध्य करों के शुद्ध आगमों के वितरण के बारे में तथा राज्यों के मध्य ऐसे आगमों के तत्संबंधी भाग के आवंटन के तरीके के संबंध में राष्ट्रपति को सिफारिश प्रस्तुत करना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p41_3_6",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who is the Chairman of the 12th Finance Commission?",
+      "hi": "12वें वित्त आयोग के अध्यक्ष कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Prof. D.T. Lakdawala",
+        "Dr. C. Rangarajan",
+        "Shri Digvijay Singh",
+        "Shri K.C. Pant"
+      ],
+      "hi": [
+        "प्रो. डी.टी. लकड़वाला",
+        "डॉ. सी. रंगराजन",
+        "श्री दिग्विजय सिंह",
+        "श्री के.सी. पन्त"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dr. C. Rangarajan, former Governor of the Reserve Bank of India, was the Chairman of the 12th Finance Commission constituted on November 1, 2002. Its recommendations were for the period 2005-10.",
+      "hi": "1 नवंबर, 2002 को गठित 12वें वित्त आयोग के अध्यक्ष रिजर्व बैंक के पूर्व गवर्नर डॉ. सी. रंगराजन थे। 12वें वित्त आयोग की सिफारिशें वर्ष 2005-10 की अवधि के लिए थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p41_4_7",
+    "subject": "Polity",
+    "topic": "Finance Commission of India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who among the following is not a member of the 15th Finance Commission?",
+      "hi": "इनमें से कौन 15वें वित्त आयोग का सदस्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Ashok Kumar Lahiri",
+        "Sudipto Mundle",
+        "Ramesh Chand",
+        "Ajay Narayan Jha",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अशोक कुमार लाहिड़ी",
+        "सुदीप्तो मुंडले",
+        "रमेश चंद",
+        "अजय नारायण झा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The 15th Finance Commission was constituted on November 27, 2017, under the chairmanship of N.K. Singh. Its members included Ajay Narayan Jha, Dr. Ashok Lahiri, Dr. Anoop Singh, and Prof. Ramesh Chand. Sudipto Mundle was not a member.",
+      "hi": "15वें वित्त आयोग का गठन 27 नवंबर, 2017 को एन.के. सिंह की अध्यक्षता में किया गया था, जिसमें अजय नारायण झा, डॉ. अशोक लाहिड़ी, डॉ. अनूप सिंह तथा प्रो. रमेश चंद सदस्य थे। सुदीप्तो मुंडले इसके सदस्य नहीं थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_9_1",
+    "subject": "Polity",
+    "topic": "Constitutional Bodies (Election Commission)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which article of the Constitution of India is related to the establishment of the Election Commission of India?",
+      "hi": "भारत के संविधान का कौन-सा अनुच्छेद भारतीय निर्वाचन आयोग की स्थापना से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Article 324",
+        "Article 148",
+        "Article 342",
+        "Article 325",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अनुच्छेद 324",
+        "अनुच्छेद 148",
+        "अनुच्छेद 342",
+        "अनुच्छेद 325",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Article 324 of the Indian Constitution provides for the Election Commission to superintend, direct, and control the elections to Parliament, State Legislatures, and the offices of President and Vice-President.",
+      "hi": "भारतीय संविधान का अनुच्छेद 324 संसद, राज्य विधानमंडलों तथा राष्ट्रपति एवं उपराष्ट्रपति के पदों के निर्वाचनों के अधीक्षण, निर्देशन और नियंत्रण के लिए निर्वाचन आयोग का प्रावधान करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_10_2",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What is the special election called to fill a vacancy in the legislature?",
+      "hi": "व्यवस्थापिका के रिक्त स्थान की पूर्ति के लिए होने वाले विशेष चुनाव को क्या कहते हैं?"
+    },
+    "options": {
+      "en": [
+        "General election",
+        "By-election",
+        "Mid-term election",
+        "Referendum",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "आम चुनाव",
+        "उप-चुनाव",
+        "मध्यावधि चुनाव",
+        "जनमत संग्रह",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "A by-election is held to fill a seat in the legislature that has become vacant due to the death, resignation, or disqualification of the incumbent member.",
+      "hi": "उप-चुनाव (By-election) का आयोजन विधायिका में किसी सदस्य की मृत्यु, त्यागपत्र या अयोग्यता के कारण रिक्त हुई सीट को भरने के लिए किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p43_1_3",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The minimum age limit for voting for the legislatures of the Center and the States was reduced from 21 years to 18 years by-",
+      "hi": "केंद्र और राज्य की व्यवस्थापिकाओं के लिए मतदान की न्यूनतम उम्र की सीमा 21 वर्ष से घटाकर 18 वर्ष की गई-"
+    },
+    "options": {
+      "en": [
+        "By 57th Amendment (1987)",
+        "By 60th Amendment (1988)",
+        "By 61st Amendment (1989)",
+        "By 65th Amendment (1990)"
+      ],
+      "hi": [
+        "57वें संशोधन (1987) से",
+        "60वें संशोधन (1988) से",
+        "61वें संशोधन (1989) से",
+        "65वें संशोधन (1990) से"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The voting age was reduced from 21 to 18 years by the 61st Constitutional Amendment Act, 1988, which came into effect on March 28, 1989.",
+      "hi": "61वें संविधान संशोधन अधिनियम, 1988 द्वारा मताधिकार की आयु को 21 वर्ष से घटाकर 18 वर्ष किया गया था, जो 28 मार्च, 1989 से प्रभावी हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p43_2_4",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The voting age in general elections was reduced from 21 years to 18 years by-",
+      "hi": "आम चुनावों में मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी गई-"
+    },
+    "options": {
+      "en": [
+        "By 73rd Amendment",
+        "By 62nd Amendment",
+        "By 61st Amendment",
+        "By 71st Amendment"
+      ],
+      "hi": [
+        "73वें संशोधन द्वारा",
+        "62वें संशोधन द्वारा",
+        "61वें संशोधन द्वारा",
+        "71वें संशोधन द्वारा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The 61st Constitutional Amendment Act, 1988, reduced the voting age from 21 to 18 years.",
+      "hi": "61वें संविधान संशोधन अधिनियम, 1988 द्वारा मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p43_3_5",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "If 'One Nation, One Election' is implemented in India, which article of the Indian Constitution would need to be amended?",
+      "hi": "भारत में यदि ‘एक राज्य एक चुनाव’ लागू किया जाता है, तो भारतीय संविधान के किस अनुच्छेद में संशोधन की आवश्यकता होगी?"
+    },
+    "options": {
+      "en": [
+        "Article 83",
+        "Article 172",
+        "Article 356",
+        "Article 246",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अनुच्छेद 83",
+        "अनुच्छेद 172",
+        "अनुच्छेद 356",
+        "अनुच्छेद 246",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Implementing 'One Nation, One Election' would require amendments to multiple articles including 83, 85, 172, 174, and 356 to synchronize the terms of the Lok Sabha and State Legislative Assemblies.",
+      "hi": "‘एक राष्ट्र, एक चुनाव’ लागू करने के लिए अनुच्छेद 83, 85, 172, 174 और 356 सहित कई अनुच्छेदों में संशोधन की आवश्यकता होगी ताकि लोकसभा और राज्य विधानसभाओं के कार्यकाल को समनुरूप किया जा सके।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p43_4_6",
+    "subject": "Polity",
+    "topic": "Constitutional Bodies (Election Commission)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who has the right to grant the status of national or regional party to various political parties in India?",
+      "hi": "भारत के विभिन्न राजनीतिक दलों को राष्ट्रीय या क्षेत्रीय दल का दर्जा देने का अधिकार किसको है?"
+    },
+    "options": {
+      "en": [
+        "Parliament",
+        "President",
+        "Election Commission",
+        "Supreme Court"
+      ],
+      "hi": [
+        "संसद",
+        "राष्ट्रपति",
+        "चुनाव आयोग",
+        "सर्वोच्च न्यायालय"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Election Commission of India has the authority to grant the status of national or regional party to political parties based on specific criteria.",
+      "hi": "भारत में विभिन्न राजनीतिक दलों को राष्ट्रीय या क्षेत्रीय दल का दर्जा देने का अधिकार चुनाव आयोग को है, जिसके लिए वह कुछ मानदंड निर्धारित करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p43_5_7",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "What is the version of the VVPAT machine used for voting in India?",
+      "hi": "भारत में मतदान के लिए प्रयोग की जाने वाली मशीन VVPAT का संस्करण क्या है?"
+    },
+    "options": {
+      "en": [
+        "M1",
+        "Z1",
+        "M3",
+        "Z3",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "M1",
+        "Z1",
+        "M3",
+        "Z3",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Election Commission of India currently uses the M3 version of the VVPAT (Voter Verifiable Paper Audit Trail) machine for voting.",
+      "hi": "वर्तमान समय में मतदान के लिए निर्वाचन आयोग द्वारा VVPAT मशीन का M3 संस्करण प्रयोग किया जा रहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p44_1_1",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What is the minimum percentage of votes required for a party to become a national party in India in the previous election?",
+      "hi": "भारत में किसी दल को राष्ट्रीय दल बनने हेतु पूर्व चुनाव में कम-से-कम कितना प्रतिशत वोट प्राप्त होना चाहिए?"
+    },
+    "options": {
+      "en": [
+        "10 percent of valid votes in four or more states",
+        "4 percent of valid votes in four or more states",
+        "15 percent of valid votes in two states",
+        "6 percent of valid votes in more than half of the states",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चार या इससे अधिक राज्यों में वैध वोट का 10 प्रतिशत",
+        "चार या इससे अधिक राज्यों में वैध वोट का 4 प्रतिशत",
+        "दो राज्यों में वैध वोट का 15 प्रतिशत",
+        "आधे से ज्यादा राज्यों में वैध वोट का 6 प्रतिशत",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the Election Symbols (Reservation and Allotment) Order, 1968, a party must meet specific criteria such as securing 6% of votes in 4 states plus 4 Lok Sabha seats, or winning 2% of total Lok Sabha seats from at least 3 states, or being recognized as a state party in at least 4 states.",
+      "hi": "निर्वाचन प्रतीक (आरक्षण और आवंटन) आदेश, 1968 के अनुसार, राष्ट्रीय दल बनने के लिए किसी दल को चार या अधिक राज्यों में 6 प्रतिशत मत और 4 लोकसभा सीटें, या लोकसभा की कुल सीटों का 2 प्रतिशत (कम से कम 3 राज्यों से), या कम से कम 4 राज्यों में राज्य-स्तरीय दल की मान्यता प्राप्त होनी चाहिए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p44_2_2",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Aam Aadmi Party-",
+      "hi": "आम आदमी पार्टी-"
+    },
+    "options": {
+      "en": [
+        "is a State party.",
+        "is a National party.",
+        "is a Regional party.",
+        "is a Registered party.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "राज्य पार्टी है।",
+        "राष्ट्रीय पार्टी है।",
+        "क्षेत्रीय पार्टी है।",
+        "पंजीकृत पार्टी है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Aam Aadmi Party (AAP) has been granted the status of a national party by the Election Commission in April 2023, based on its performance in state assembly elections.",
+      "hi": "आम आदमी पार्टी (AAP) को अप्रैल 2023 में निर्वाचन आयोग द्वारा राष्ट्रीय पार्टी का दर्जा प्रदान किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p44_3_3",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Name the political party which is not a part of the coalition central government, but whose member was elected as the Speaker of the 13th Lok Sabha-",
+      "hi": "उस राजनीतिक दल का नाम बताइए, जो मिली-जुली केंद्रीय सरकार का हिस्सा नहीं है, लेकिन जिसका सदस्य तेरहवीं लोक सभा का स्पीकर चुना गया है-"
+    },
+    "options": {
+      "en": [
+        "Telugu Desam Party",
+        "Samata Party",
+        "Janata Party",
+        "None of these"
+      ],
+      "hi": [
+        "तेलुगू देशम पार्टी",
+        "समता पार्टी",
+        "जनता पार्टी",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "G.M.C. Balayogi, a member of the Telugu Desam Party, was the Speaker of the 12th and 13th Lok Sabha. The party provided outside support and was not part of the NDA coalition government.",
+      "hi": "जी.एम.सी. बालयोगी, जो तेलुगू देशम पार्टी के सदस्य थे, 12वीं और 13वीं लोकसभा के अध्यक्ष थे। यह दल एन.डी.ए. की साझा सरकार में शामिल नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p44_4_4",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding political parties in India:<br>1. The Representation of the People Act, 1951 provides for the registration of political parties.<br>2. The Election Commission registers political parties.<br>3. A national level political party is one that is recognized in four or more states.<br>4. In the 1999 general election, there were six national and 48 state-level parties recognized by the Election Commission.<br>Which of the above statements are correct?",
+      "hi": "भारत के राजनीतिक दलों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:<br>1. जनप्रतिनिधित्व अधिनियम, 1951 राजनीतिक दलों के पंजीकरण का प्रावधान करता है।<br>2. राजनीतिक दलों का पंजीकरण निर्वाचन आयोग करता है।<br>3. राष्ट्रीय स्तर का राजनीतिक दल वह है, जिसे चार या अधिक राज्यों में मान्यता प्राप्त है।<br>4. 1999 के आम चुनाव में निर्वाचन आयोग द्वारा मान्यता प्राप्त छ: राष्ट्रीय और 48 राज्य स्तरीय दल थे।<br>इन कथनों में से कौन-कौन से सही हैं?"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 4",
+        "1 and 3",
+        "2 and 4",
+        "1, 2, 3 and 4",
+        "None of the above [BPSC Starred (*) — Flawed Options]"
+      ],
+      "hi": [
+        "1, 2 और 4",
+        "1 और 3",
+        "2 और 4",
+        "1, 2, 3 और 4",
+        "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The question is marked with a star (*) because the data regarding the number of parties in 1999 (statement 4) or the definition of a national party (statement 3) in the context of the exam year may have been inconsistent with the official criteria. The Representation of the People Act, 1951 and the Election Commission's role in registration are correct.",
+      "hi": "यह प्रश्न स्टार (*) चिह्नित है क्योंकि 1999 के आंकड़ों या राष्ट्रीय दल की परिभाषा के संबंध में विकल्पों में विसंगति हो सकती है। जनप्रतिनिधित्व अधिनियम, 1951 और निर्वाचन आयोग द्वारा पंजीकरण के प्रावधान सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p45_1_5",
+    "subject": "Polity",
+    "topic": "Indian Polity & Elections",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match the political parties listed in<br>List-I with their year of establishment in<br>List-II:<br>List-I (Political Party) -<br>List-II (Year of Establishment)<br>A. Communist Party of India (Marxist) - 1. 1964<br>B. Communist Party of India - 2. 1998<br>C. Bahujan Samaj Party - 3. 1925<br>D. All India Trinamool Congress (AITC) - 4. 1984<br>Select the correct answer using the code given below:",
+      "hi": "सूची-I में सूचीबद्ध राजनीतिक दलों को<br>सूची-II में उनकी स्थापना के वर्ष के साथ सुमेलित कीजिए -<br>सूची-I (राजनीतिक दल) -<br>सूची-II (स्थापना के वर्ष)<br>A. भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) - 1. 1964<br>B. भारतीय कम्युनिस्ट पार्टी - 2. 1998<br>C. बहुजन समाज पार्टी - 3. 1925<br>D. ऑल इंडिया तृणमूल कांग्रेस (ए.आई.टी.सी.) - 4. 1984<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "A-3, B-4, C-1, D-2",
+        "A-1, B-3, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-1, C-3, D-4"
+      ],
+      "hi": [
+        "A-3, B-4, C-1, D-2",
+        "A-1, B-3, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-1, C-3, D-4"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct matches are: CPI(M) - 1964, CPI - 1925, Bahujan Samaj Party - 1984, and All India Trinamool Congress - 1998.",
+      "hi": "सही सुमेलन इस प्रकार है: भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) - 1964, भारतीय कम्युनिस्ट पार्टी - 1925, बहुजन समाज पार्टी - 1984, और ऑल इंडिया तृणमूल कांग्रेस - 1998।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p45_2_1",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which part is the provision for amendment of constitutional provisions given?",
+      "hi": "संवैधानिक प्रावधान के संशोधन का प्रावधान किसमें दिया गया है?"
+    },
+    "options": {
+      "en": [
+        "Part XIX, Article 356",
+        "Part XX, Article 356",
+        "Part XX, Article 368",
+        "Part XXI, Article 368",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "भाग XIX, अनुच्छेद 356",
+        "भाग XX, अनुच्छेद 356",
+        "भाग XX, अनुच्छेद 368",
+        "भाग XXI, अनुच्छेद 368",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Part XX of the Indian Constitution, specifically Article 368, defines the procedure for constitutional amendments. It provides for three types of amendments.",
+      "hi": "भारतीय संविधान का भाग-20, विशेष रूप से अनुच्छेद 368, संवैधानिक संशोधन प्रक्रिया को परिभाषित करता है। इसमें तीन प्रकार के संशोधन का प्रावधान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p45_3_2",
+    "subject": "Polity",
+    "topic": "Parliament",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "What kind of majority is required for a constitutional amendment to create a new state?",
+      "hi": "एक नया राज्य बनाने में संवैधानिक संशोधन के लिए कैसा बहुमत चाहिए?"
+    },
+    "options": {
+      "en": [
+        "Simple",
+        "Two-thirds",
+        "Three-fourths",
+        "Two-thirds and ratification by half of the states",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "साधारण",
+        "दो-तिहाई",
+        "तीन-चौथाई",
+        "दो-तिहाई एवं आधे राज्यों का अनुसमर्थन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The creation of a new state does not require the special procedure under Article 368. Parliament can create new states by a simple majority, and such laws are not considered constitutional amendments under Article 368.",
+      "hi": "नए राज्यों के निर्माण के लिए अनुच्छेद 368 के तहत विशेष प्रक्रिया की आवश्यकता नहीं होती है। संसद साधारण बहुमत से नए राज्यों का निर्माण कर सकती है और ऐसी विधि अनुच्छेद 368 के प्रयोजनों के लिए संविधान संशोधन नहीं मानी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p45_4_3",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments (Article 371-J)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which constitutional amendment gave Delhi the name National Capital Territory?",
+      "hi": "किस संविधान संशोधन से दिल्‍ली को राष्ट्रीय राजधानी क्षेत्र नाम दिया गया?"
+    },
+    "options": {
+      "en": [
+        "63rd Amendment Act",
+        "69th Amendment Act",
+        "74th Amendment Act",
+        "76th Amendment Act"
+      ],
+      "hi": [
+        "63वां संशोधन कानून",
+        "69वां संशोधन कानून",
+        "74वां संशोधन कानून",
+        "76वां संशोधन कानून"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The 69th Constitutional Amendment Act, 1991, added Article 239AA, which designated Delhi as the National Capital Territory (NCT) and provided for a Legislative Assembly and a Council of Ministers.",
+      "hi": "69वें संविधान संशोधन अधिनियम, 1991 द्वारा अनुच्छेद 239AA जोड़ा गया, जिसने दिल्ली को राष्ट्रीय राजधानी क्षेत्र (NCT) का दर्जा दिया और इसके लिए विधानसभा तथा मंत्रिपरिषद का प्रावधान किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p45_5_4",
+    "subject": "Polity",
+    "topic": "Parliamentary Procedures",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "A bill for amendment in the Indian Constitution can be brought in-",
+      "hi": "भारतीय संविधान में संशोधन के लिए विधेयक लाया जा सकता है-"
+    },
+    "options": {
+      "en": [
+        "Only in Lok Sabha",
+        "Only in Rajya Sabha",
+        "Either in Lok Sabha or in Rajya Sabha",
+        "In the Supreme Court of India"
+      ],
+      "hi": [
+        "केवल लोक सभा में",
+        "केवल राज्य सभा में",
+        "या तो लोक सभा में या राज्य सभा में",
+        "भारत के सर्वोच्‍च न्यायालय में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "A bill for constitutional amendment can be introduced in either House of Parliament (Lok Sabha or Rajya Sabha). The power and procedure for this are described in Article 368.",
+      "hi": "संविधान संशोधन विधेयक संसद के किसी भी सदन (लोक सभा या राज्य सभा) में पेश किया जा सकता है। इसकी शक्ति और प्रक्रिया का वर्णन अनुच्छेद 368 में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p46_1_5",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The first Amendment Act to the Indian Constitution was brought in-",
+      "hi": "भारतीय संविधान के लिए प्रथम संशोधन (Amendment Act) विधेयक लाया गया-"
+    },
+    "options": {
+      "en": [
+        "1950",
+        "1951",
+        "1955",
+        "1958"
+      ],
+      "hi": [
+        "1950",
+        "1951",
+        "1955",
+        "1958"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The first Amendment Act of the Indian Constitution was introduced in 1951. It amended Articles 15, 19, 85, 87, 174, 176, 341, 342, 372, and 376, added Articles 31-A and 31-B, and inserted the 9th Schedule.",
+      "hi": "भारतीय संविधान के लिए प्रथम संशोधन विधेयक 1951 में लाया गया। इस संशोधन के द्वारा अनुच्छेद 15, 19, 85, 87, 174, 176, 341, 342, 372 एवं 376 में संशोधन किया गया तथा दो नए अनुच्छेद 31-क एवं 31-ख और 9वीं अनुसूची संविधान में जोड़ी गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p46_2_6",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Constitutional Amendment Acts was called the 'Mini Constitution'?",
+      "hi": "निम्नलिखित में से किस संविधान संशोधन अधिनियम को लघु संविधान कहा गया था?"
+    },
+    "options": {
+      "en": [
+        "42nd",
+        "44th",
+        "46th",
+        "50th"
+      ],
+      "hi": [
+        "42वां",
+        "44वां",
+        "46वां",
+        "50वां"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 42nd Constitutional Amendment Act, 1976, made extensive changes to the Constitution, including many fundamental provisions, which is why it is known as the 'Mini Constitution'.",
+      "hi": "वर्ष 1976 में हुए 42वें संविधान संशोधन द्वारा संविधान के बहुत सारे मौलिक प्रावधानों को बदलने की कोशिश की गई। इसलिए इसे लघु संविधान की संज्ञा दी गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p46_3_7",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the 42nd Amendment of the Indian Constitution:<br>1. It added three words to the Preamble - 'Socialist', 'Secular', and 'Integrity'.<br>2. It added eight Fundamental Duties to the Constitution.<br>3. It added new Directive Principles, i.e., Article 39A, Article 43A, and Article 47.<br>4. It empowered the President to disqualify members of State Legislatures in consultation with the Election Commission.<br>Which of the above statements are incorrect?",
+      "hi": "भारतीय संविधान के 42वें संशोधन के संबंध में, निम्नलिखित कथनों पर विचार कीजिए -<br>1. इसने प्रस्तावना में तीन शब्द जोड़े - 'समाजवाद', 'धर्मनिरपेक्ष' और 'अखंडता'।<br>2. इसने संविधान में आठ मौलिक कर्तव्य जोड़े।<br>3. इसने नए निदेशक-सिद्धांत जोड़े, यानी, अनुच्छेद 39A, अनुच्छेद 43A और अनुच्छेद 47।<br>4. इसके द्वारा राष्ट्रपति को चुनाव आयोग के परामर्श से राज्य विधानसभाओं/मंडलों के सदस्यों को अयोग्य घोषित करने का अधिकार प्रदान किया गया।<br>उपर्युक्त में से कौन-से कथन गलत हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 4",
+        "1 and 2",
+        "3 and 4",
+        "2 and 3"
+      ],
+      "hi": [
+        "1 और 4",
+        "1 और 2",
+        "3 और 4",
+        "2 और 3"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Statements 1 and 4 are correct. The 42nd Amendment added 10 Fundamental Duties (not 8) and added Articles 39A, 43A, and 48A (not 47). Thus, statements 2 and 3 are incorrect.",
+      "hi": "कथन 1 और 4 सही हैं। 42वें संशोधन ने संविधान में 10 मौलिक कर्तव्य जोड़े (न कि 8) और अनुच्छेद 39A, 43A तथा 48A (न कि 47) को जोड़ा। अतः कथन 2 और 3 गलत हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p46_4_8",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following Constitutional Amendments in India fixed the maximum number of the Council of Ministers including the Chief Minister in a state?",
+      "hi": "निम्न में से भारत में किस संविधान संशोधन ने एक राज्य में मुख्यमंत्री सहित मंत्रिपरिषद की अधिकतम संख्या निर्धारित की है?"
+    },
+    "options": {
+      "en": [
+        "91st Constitutional Amendment",
+        "86th Constitutional Amendment",
+        "81st Constitutional Amendment",
+        "None of the above"
+      ],
+      "hi": [
+        "91वें संवैधानिक संशोधन ने",
+        "86वें संवैधानिक संशोधन ने",
+        "81वें संवैधानिक संशोधन ने",
+        "उपर्युक्त में से किसी संशोधन ने नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 91st Constitutional Amendment Act, 2003, inserted clause 1-A in Article 164, limiting the total number of ministers, including the Chief Minister, to 15% of the total strength of the State Legislative Assembly.",
+      "hi": "91वें संविधान संशोधन अधिनियम, 2003 द्वारा संविधान के अनुच्छेद 164 में जोड़े गए खंड 1-क के तहत यह उपबंधित है कि किसी राज्य की मंत्रिपरिषद में मुख्यमंत्री सहित मंत्रियों की कुल संख्या उस राज्य की विधानसभा के सदस्यों की कुल संख्या के 15 प्रतिशत से अधिक नहीं होगी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p46_5_9",
+    "subject": "Polity",
+    "topic": "Constitutional Amendments",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "By which Constitutional Amendment was the number of the Council of Ministers fixed at 15 percent of the number of Lok Sabha members?",
+      "hi": "मंत्रिपरिषद की संख्या को किस संवैधानिक संशोधन द्वारा, लोक सभा सदस्यों की संख्या का 15 प्रतिशत तय किया गया?"
+    },
+    "options": {
+      "en": [
+        "92nd Amendment",
+        "95th Amendment",
+        "91st Amendment",
+        "93rd Amendment"
+      ],
+      "hi": [
+        "92वां संशोधन",
+        "95वां संशोधन",
+        "91वां संशोधन",
+        "93वां संशोधन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The 91st Constitutional Amendment Act, 2003, limited the size of the Council of Ministers at the Centre and in the States to 15% of the total strength of the Lok Sabha and State Legislative Assembly, respectively.",
+      "hi": "91वें संविधान संशोधन अधिनियम, 2003 द्वारा केंद्र और राज्यों में मंत्रिपरिषद के आकार को क्रमशः लोकसभा और राज्य विधानसभा की कुल सदस्य संख्या के 15 प्रतिशत तक सीमित कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p46_6_1",
+    "subject": "Polity",
+    "topic": "Constitutional Articles",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which article of the Constitution of India recognizes Hindi in Devanagari script as the official language of the Union?",
+      "hi": "भारत के संविधान का कौन-सा अनुच्छेद देवनागरी लिपि में हिन्दी को संघ के सरकारी भाषा के रूप में मान्यता देता है?"
+    },
+    "options": {
+      "en": [
+        "341",
+        "342",
+        "343",
+        "346",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "341",
+        "342",
+        "343",
+        "346",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Article 343(1) of the Indian Constitution states that the official language of the Union shall be Hindi in Devanagari script.",
+      "hi": "भारतीय संविधान का अनुच्छेद 343(1) यह प्रावधान करता है कि संघ की राजभाषा हिन्दी और लिपि देवनागरी होगी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_1_2",
+    "subject": "Polity",
+    "topic": "Indian Constitution (Schedules)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The number of recognized official languages in the Eighth Schedule of the Indian Constitution is-",
+      "hi": "भारतीय संविधान की आठवीं सूची में मान्य सरकारी भाषाओं की संख्या है-"
+    },
+    "options": {
+      "en": [
+        "Sixteen",
+        "Seventeen",
+        "Eighteen",
+        "Twenty",
+        "More than one of the above [BPSC Starred (*)]"
+      ],
+      "hi": [
+        "सोलह",
+        "सत्रह",
+        "अट्ठारह",
+        "बीस",
+        "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Before the 92nd Constitutional Amendment Act (2003), there were 18 languages in the Eighth Schedule. After this amendment, the number increased to 22.",
+      "hi": "92वें संविधान संशोधन (2003) से पूर्व संविधान की आठवीं अनुसूची में शामिल भाषाओं की संख्या 18 थी, जो 92वें संविधान संशोधन के बाद अब 22 हो गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_2_1",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "When was the Community Development Programme started?",
+      "hi": "सामुदायिक विकास कार्यक्रम प्रारंभ हुआ -"
+    },
+    "options": {
+      "en": [
+        "2 October, 1952",
+        "2 October, 1954",
+        "18 May, 2016",
+        "2 October, 1959",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2 अक्टूबर, 1952 को",
+        "2 अक्टूबर, 1954 को",
+        "18 मई, 2016 को",
+        "2 अक्टूबर, 1959 को",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Community Development Programme was launched in India on October 2, 1952, with the objective of overall development of rural communities.",
+      "hi": "भारत में सामुदायिक विकास कार्यक्रम (Community Development Programme) का प्रारंभ 2 अक्टूबर, 1952 को किया गया था, जिसका उद्देश्य भारत में ग्रामीण समुदायों का समग्र विकास था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_3_2",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who takes the decision to conduct Panchayat elections?",
+      "hi": "पंचायत के चुनाव कराने हेतु निर्णय कौन लेता है?"
+    },
+    "options": {
+      "en": [
+        "Central Government",
+        "State Government",
+        "District Judge",
+        "Election Commission",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केंद्र सरकार",
+        "राज्य सरकार",
+        "जिला न्यायाधीश",
+        "चुनाव आयोग",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Panchayats are a subject under the State List (Entry 5 of the 7th Schedule). While the State Legislature makes laws regarding their structure and elections, the decision to conduct elections is taken by the State Election Commission.",
+      "hi": "पंचायतों को संविधान की 7वीं अनुसूची में राज्य सूची की प्रविष्टि 5 का विषय माना गया है। पंचायत के चुनाव कराने हेतु निर्णय राज्य निर्वाचन आयोग लेता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_4_3",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Panchayati Raj system is in which list?",
+      "hi": "पंचायती राज प्रणाली किस सूची में है?"
+    },
+    "options": {
+      "en": [
+        "Union List",
+        "State List",
+        "Concurrent List",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "संघ सूची",
+        "राज्य सूची",
+        "समवर्ती सूची",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Panchayati Raj is a subject under the State List of the Seventh Schedule of the Constitution.",
+      "hi": "पंचायती राज संविधान की 7वीं अनुसूची की राज्य सूची का विषय है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_5_4",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Panchayati Raj is a subject of -",
+      "hi": "पंचायती राज विषय है -"
+    },
+    "options": {
+      "en": [
+        "Concurrent List",
+        "Central List",
+        "State List",
+        "List of Privileges"
+      ],
+      "hi": [
+        "समवर्ती सूची पर",
+        "केंद्र की सूची पर",
+        "राज्य की सूची पर",
+        "विशेषाधिकारों की सूची पर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Panchayati Raj is a subject under the State List of the Seventh Schedule of the Constitution.",
+      "hi": "पंचायती राज संविधान की 7वीं अनुसूची की राज्य सूची का विषय है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_6_5",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "By whom is the decision to conduct Panchayat elections taken?",
+      "hi": "पंचायत के चुनाव कराने हेतु निर्णय किसके द्वारा लिया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Central Government",
+        "State Government",
+        "District Judge",
+        "Election Commission"
+      ],
+      "hi": [
+        "केंद्र सरकार",
+        "राज्य सरकार",
+        "जिला न्यायाधीश",
+        "चुनाव आयोग"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The State Election Commission is responsible for conducting elections to the Panchayats.",
+      "hi": "पंचायत के चुनाव कराने हेतु निर्णय राज्य निर्वाचन आयोग द्वारा लिया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_7_6",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What governance structure has been determined in the Panchayati Raj system?<br>1. Three-tier structure of local self-government at rural, regional and district level<br>2. Four-tier structure of local self-government at rural, regional, district and state level<br>3. Two-tier structure of local self-government at rural and regional level<br>4. One-tier structure of local self-government at rural level",
+      "hi": "पंचायती राज व्यवस्था में शासन व्यवस्था क्या निर्धारित की गई है?<br>1. ग्रामीण, क्षेत्रीय एवं जनपद स्तर पर स्थानीय स्वशासन की त्रिस्तरीय संरचना<br>2. ग्रामीण, क्षेत्रीय, जनपद एवं राज्य स्तर पर स्थानीय स्वशासन की चार स्तरीय संरचना<br>3. ग्रामीण एवं क्षेत्रीय स्तर पर स्थानीय स्वशासन की द्विस्तरीय संरचना<br>4. ग्रामीण स्तर पर स्थानीय स्वशासन की एक स्तरीय संरचना"
+    },
+    "options": {
+      "en": [
+        "Three-tier structure of local self-government at rural, regional and district level",
+        "Four-tier structure of local self-government at rural, regional, district and state level",
+        "Two-tier structure of local self-government at rural and regional level",
+        "One-tier structure of local self-government at rural level"
+      ],
+      "hi": [
+        "ग्रामीण, क्षेत्रीय एवं जनपद स्तर पर स्थानीय स्वशासन की त्रिस्तरीय संरचना",
+        "ग्रामीण, क्षेत्रीय, जनपद एवं राज्य स्तर पर स्थानीय स्वशासन की चार स्तरीय संरचना",
+        "ग्रामीण एवं क्षेत्रीय स्तर पर स्थानीय स्वशासन की द्विस्तरीय संरचना",
+        "ग्रामीण स्तर पर स्थानीय स्वशासन की एक स्तरीय संरचना"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Article 243B of the Constitution, the Panchayati Raj system is three-tiered: Gram level, Intermediate (Block) level, and District level. However, the intermediate level is not mandatory for states with a population not exceeding 20 lakhs.",
+      "hi": "संविधान के अनुच्छेद 243B के अनुसार, पंचायती राज व्यवस्था में स्थानीय स्वशासन त्रि-स्तरीय है- ग्राम स्तर, मध्यवर्ती (खंड) स्तर एवं जिला स्तर; किंतु मध्यवर्ती स्तर का गठन उस राज्य में नहीं किया जा सकेगा, जिसकी जनसंख्या 20 लाख से अधिक नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p47_8_7",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Name the committee set up by the NDC in 1957 for the reorganization of CDP and NES, which suggested a three-tier system of rural local government?",
+      "hi": "CDP एवं NES के पुनर्गठन के लिए 1957 में NDC द्वारा स्थापित समिति का नाम बताएं, जिसने ग्रामीण स्थानीय सरकार की त्रि-स्तरीय प्रणाली का सुझाव दिया था?"
+    },
+    "options": {
+      "en": [
+        "Balwant Rai Mehta Committee",
+        "Ashok Mehta Committee",
+        "Maharashtra Committee on Democratic Decentralization",
+        "Village-City Relationship Committee"
+      ],
+      "hi": [
+        "बलवंत राय मेहता समिति",
+        "अशोक मेहता समिति",
+        "प्रजातांत्रिक विकेंद्रीकरण पर महाराष्ट्र समिति",
+        "ग्राम-नगर संबंध समिति"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Balwant Rai Mehta Committee was constituted in 1957 by the National Development Council (NDC) for the reorganization of the Community Development Programme (1952) and National Extension Service (1953).",
+      "hi": "वर्ष 1952 में प्रारंभ सामुदायिक विकास कार्यक्रम (CDP) और वर्ष 1953 में प्रारंभ राष्ट्रीय विस्तार योजना (NES) के पुनर्गठन के लिए राष्ट्रीय विकास परिषद द्वारा बलवंत राय मेहता की अध्यक्षता में समिति का गठन वर्ष 1957 में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_1_8",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Who was the chairman of the committee formed for the recommendation of Panchayati Raj in India?",
+      "hi": "भारत में पंचायती राज की अनुशंसा के लिए बनी समिति के अध्यक्ष थे -"
+    },
+    "options": {
+      "en": [
+        "Balwant Rai Mehta",
+        "B.R. Ambedkar",
+        "Justice Krishna Iyer",
+        "Jagjivan Ram"
+      ],
+      "hi": [
+        "बलवंत राय मेहता",
+        "बी.आर. अंबेडकर",
+        "जस्टिस कृष्ण अय्यर",
+        "जगजीवन राम"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Balwant Rai Mehta Committee (1957) recommended the establishment of a three-tier Panchayati Raj system in India. Based on its recommendations, Rajasthan became the first state to implement it in 1959.",
+      "hi": "भारत में त्रि-स्तरीय पंचायती राज व्यवस्था की स्थापना की सिफारिश बलवंत राय मेहता समिति (1957) ने की थी। समिति की सिफारिशों के आधार पर ही राजस्थान ने 1959 में इसे लागू किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_2_9",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the chairman of the committee on whose recommendation Panchayati Raj was established in India?",
+      "hi": "जिस समिति की सिफारिश पर भारत में पंचायती राज की स्थापना की गई, उसका अध्यक्ष कौन था?"
+    },
+    "options": {
+      "en": [
+        "Ashok Mehta",
+        "Dr. Iqbal Narain",
+        "Balwant Rai Mehta",
+        "Jivraj Mehta"
+      ],
+      "hi": [
+        "अशोक मेहता",
+        "डॉ. इकबाल नारायण",
+        "बलवंत राय मेहता",
+        "जीवराज मेहता"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Panchayati Raj system in India was established based on the recommendations of the Balwant Rai Mehta Committee (1957).",
+      "hi": "भारत में पंचायती राज व्यवस्था की स्थापना बलवंत राय मेहता समिति (1957) की सिफारिशों के आधार पर की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_3_10",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who recommended the decentralization system?",
+      "hi": "विकेंद्रीकरण प्रणाली की सिफारिश किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "C. Rajagopalachari",
+        "J.B. Kripalani",
+        "Balwant Rai Mehta",
+        "Ashok Mehta"
+      ],
+      "hi": [
+        "सी. राजगोपालाचारी",
+        "जे.बी. कृपलानी",
+        "बलवंत राय मेहता",
+        "अशोक मेहता"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Balwant Rai Mehta Committee recommended the three-tier Panchayati Raj system, which is a form of democratic decentralization.",
+      "hi": "बलवंत राय मेहता समिति ने त्रि-स्तरीय पंचायती राज प्रणाली की सिफारिश की थी, जो लोकतांत्रिक विकेंद्रीकरण का एक रूप है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_4_11",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following committees/commissions recommended the creation of Nyaya Panchayat?",
+      "hi": "निम्नलिखित में से किस कमेटी/आयोग ने न्याय पंचायत बनाने की सिफारिश की थी?"
+    },
+    "options": {
+      "en": [
+        "Ashok Rai Mehta Committee",
+        "Ashok Mehta Committee",
+        "G.V.K. Rao Committee",
+        "Sarkaria Commission",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अशोक राय मेहता कमेटी",
+        "अशोक मेहता कमेटी",
+        "जी.वी.के. राव कमेटी",
+        "सरकारिया आयोग",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Ashok Mehta Committee (1977) recommended the creation of Nyaya Panchayats, separate from Vikas Panchayats, and suggested that they be headed by a qualified judge.",
+      "hi": "अशोक मेहता समिति (1977) ने न्याय पंचायत को विकास पंचायत से अलग रखने और इसका सभापति एक योग्य न्यायाधीश को नियुक्त करने की सिफारिश की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_5_12",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The Ashok Mehta Committee recommended which of the following?",
+      "hi": "अशोक मेहता समिति ने निम्नलिखित की सिफारिश की-"
+    },
+    "options": {
+      "en": [
+        "Three-tier government of Panchayati Raj",
+        "Two-tier government of Panchayati Raj",
+        "Single-tier government of Panchayati Raj",
+        "Multi-tier government of Panchayati Raj"
+      ],
+      "hi": [
+        "पंचायती राज की त्रि-स्तरीय सरकार",
+        "पंचायती राज की द्वि-स्तरीय सरकार",
+        "पंचायती राज की एकलस्तरीय सरकार",
+        "पंचायती राज की बहुस्तरीय सरकार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Ashok Mehta Committee (1977) recommended a two-tier model (Zila Parishad at the district level and Mandal Panchayat for a group of villages) instead of the three-tier model.",
+      "hi": "अशोक मेहता समिति (1977) ने त्रि-स्तरीय प्रतिमान के स्थान पर द्वि-स्तरीय प्रतिमान (जिला परिषद और मंडल पंचायत) की संस्तुति की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_6_13",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The main objective of Panchayati Raj is -",
+      "hi": "पंचायती राज का प्रधान लक्ष्य है -"
+    },
+    "options": {
+      "en": [
+        "To increase rivalry among villagers.",
+        "To provide training to villagers to contest elections.",
+        "Decentralization of power among villagers.",
+        "None of these."
+      ],
+      "hi": [
+        "ग्रामवासियों के बीच प्रतिद्वंद्विता को बढ़ाना।",
+        "चुनाव में लड़ने के लिए ग्रामवासियों को प्रशिक्षण देना।",
+        "ग्रामवासियों में शक्ति का विकेंद्रीकरण।",
+        "इनमें से कोई नहीं।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The primary objective of Panchayati Raj is the decentralization of power and authority to the villagers, enabling them to formulate and implement policies according to their needs.",
+      "hi": "पंचायती राज का प्रधान लक्ष्य ग्रामवासियों में शक्ति एवं सत्ता का विकेंद्रीकरण है, जिससे वे अपनी आवश्यकताओं के अनुरूप नीतियां बना सकें एवं लागू कर सकें।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_7_14",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is the main objective of Panchayati Raj?",
+      "hi": "पंचायती राज का क्या मुख्य उद्देश्य है?"
+    },
+    "options": {
+      "en": [
+        "To increase agricultural production",
+        "Employment generation",
+        "To increase political awareness among the public",
+        "To enable the public to participate in development administration"
+      ],
+      "hi": [
+        "कृषि उत्पादन में वृद्धि करना",
+        "रोजगार सृजन",
+        "जनता में राजनीतिक चेतना में वृद्धि करना",
+        "जनता को विकास के प्रशासन में प्रतिभाग करने योग्य बनाना"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The core objective of the Panchayati Raj system is 'democratic decentralization with public participation', making common people direct participants in decision-making and development processes.",
+      "hi": "पंचायती राज व्यवस्था का मूल उद्देश्य 'जनता की भागीदारी के साथ लोकतांत्रिक विकेंद्रीकरण' है, ताकि आम लोगों को निर्णय प्रक्रिया और विकास कार्यक्रमों में सीधा भागीदार बनाया जा सके।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p48_8_15",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "What are the main features of the government's Panchayati Raj system?",
+      "hi": "सरकार की पंचायती राज प्रणाली की प्रमुख विशेषताएं क्या हैं?"
+    },
+    "options": {
+      "en": [
+        "It has three tiers of government.",
+        "Its goal is to provide social and economic justice to villages.",
+        "Some MPs are its members in the Zila Parishad.",
+        "All of the above are correct."
+      ],
+      "hi": [
+        "इनमें सरकार की तीन श्रेणियां होती हैं।",
+        "इसका लक्ष्य गांवों को सामाजिक एवं आर्थिक न्याय प्रदान करना है।",
+        "जिला परिषद में इसके सदस्य के रूप में कुछ सांसद होते हैं।",
+        "इनमें से सभी सही हैं।"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Panchayati Raj system includes a three-tier structure, aims for social and economic justice, and involves local representatives including MPs in the Zila Parishad.",
+      "hi": "पंचायती राज प्रणाली में त्रि-स्तरीय संरचना, सामाजिक-आर्थिक न्याय का लक्ष्य और जिला परिषद में सांसदों की भागीदारी जैसे सभी तत्व शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p49_1_16",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "The 3-tier system of Panchayati Raj consists of -",
+      "hi": "पंचायती राज की 3-स्तरीय प्रणाली में आते हैं -"
+    },
+    "options": {
+      "en": [
+        "Gram Panchayat, Panchayat Samiti, Block Samiti",
+        "Gram Panchayat, Block Samiti, Zila Parishad",
+        "Block Samiti, Zila Parishad, Panchayat Samiti",
+        "Gram Panchayat, Kshetra Panchayat Samiti, Zila Parishad"
+      ],
+      "hi": [
+        "ग्राम पंचायत, पंचायत समिति, ब्लॉक समिति",
+        "ग्राम पंचायत, ब्लॉक समिति, जिला परिषद",
+        "ब्लॉक समिति, जिला परिषद, पंचायत समिति",
+        "ग्राम पंचायत, क्षेत्र पंचायत समिति, जिला परिषद"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 3-tier Panchayati Raj system consists of Gram Panchayat at the village level, Kshetra Panchayat (Block Samiti) at the block level, and Zila Parishad at the district level.",
+      "hi": "पंचायती राज की त्रि-स्तरीय प्रणाली में ग्राम स्तर पर ग्राम पंचायत, ब्लॉक स्तर पर क्षेत्र पंचायत (पंचायत समिति) तथा जिला स्तर पर जिला परिषद शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p49_2_17",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "At the block level, the Panchayat Samiti is a-",
+      "hi": "ब्लॉक स्तर पर पंचायत समिति है-"
+    },
+    "options": {
+      "en": [
+        "Advisory body",
+        "Administrative authority",
+        "Consultative committee",
+        "Supervisory authority"
+      ],
+      "hi": [
+        "परामर्शदात्री निकाय",
+        "प्रशासनिक प्राधिकरण",
+        "परामर्शिय समिति",
+        "पर्यवेक्षकीय प्राधिकरण"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "At the block level, the Panchayat Samiti acts as an administrative authority or administrative body that coordinates and supervises the functions between the Gram Panchayat and the Zila Parishad.",
+      "hi": "ब्लॉक स्तर पर पंचायत समिति एक प्रशासनिक प्राधिकरण है, जो ग्राम पंचायत और जिला पंचायत के बीच समन्वयक एवं पर्यवेक्षक के रूप में कार्य करती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p49_3_18",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The Panchayat Samiti formed at the block level in India is only -",
+      "hi": "भारत में ब्लॉक स्तर पर बनी पंचायत समिति केवल है -"
+    },
+    "options": {
+      "en": [
+        "An advisory body",
+        "An advisory committee",
+        "Coordination and supervisory authority",
+        "Administrative authority",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एक सलाहकार निकाय",
+        "एक सलाहकार समिति",
+        "समन्वय और पर्यवेक्षी प्राधिकारी",
+        "प्रशासनिक प्राधिकारी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Panchayat Samiti at the block level functions as an administrative authority, responsible for implementing development schemes and coordinating between the village and district levels.",
+      "hi": "ब्लॉक स्तर पर गठित पंचायत समिति एक प्रशासनिक प्राधिकारी के रूप में कार्य करती है, जो विकास योजनाओं के क्रियान्वयन और समन्वय के लिए उत्तरदायी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p49_4_19",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Under which article is the list of 29 functions given to Panchayati Raj institutions?",
+      "hi": "पंचायती राज संस्थाओं को 29 कार्यों की सूची किस अनुच्छेद के तहत दी गई है?"
+    },
+    "options": {
+      "en": [
+        "Article 243 (H)",
+        "Article 243 (E)",
+        "Article 243 (F)",
+        "Article 243 (G)",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अनुच्छेद 243 (H)",
+        "अनुच्छेद 243 (E)",
+        "अनुच्छेद 243 (F)",
+        "अनुच्छेद 243 (G)",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Article 243G of the Constitution provides for the devolution of powers and responsibilities to Panchayats, including the 29 subjects listed in the 11th Schedule.",
+      "hi": "संविधान के अनुच्छेद 243G के अंतर्गत पंचायतों को आर्थिक विकास और सामाजिक न्याय के लिए 29 विषयों (कार्यों) की सूची सौंपी गई है, जो 11वीं अनुसूची में वर्णित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p49_5_20",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "On the basis of which constitutional amendment was Panchayati Raj given constitutional status?",
+      "hi": "पंचायती राज को किस संवैधानिक संशोधन के आधार पर संवैधानिक दर्जा प्रदान किया गया?"
+    },
+    "options": {
+      "en": [
+        "74th Constitutional Amendment",
+        "73rd Constitutional Amendment",
+        "72nd Constitutional Amendment",
+        "71st Constitutional Amendment",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "74वां संविधान संशोधन",
+        "73वां संविधान संशोधन",
+        "72वां संविधान संशोधन",
+        "71वां संविधान संशोधन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The 73rd Constitutional Amendment Act, 1992, provided constitutional status to the Panchayati Raj Institutions in India.",
+      "hi": "73वें संविधान संशोधन अधिनियम, 1992 के माध्यम से पंचायती राज संस्थाओं को संवैधानिक दर्जा प्रदान किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p49_6_21",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which amendment of the Indian Constitution was the constitutional basis provided to Panchayati Raj institutions?",
+      "hi": "भारतीय संविधान के किस संशोधन में पंचायती राज संस्थाओं को संवैधानिक आधार प्रदान किया गया है?"
+    },
+    "options": {
+      "en": [
+        "73rd",
+        "74th",
+        "71st",
+        "72nd"
+      ],
+      "hi": [
+        "73वें",
+        "74वें",
+        "71वें",
+        "72वें"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 73rd Constitutional Amendment Act, 1992, added Part IX and the 11th Schedule to the Constitution, providing a constitutional basis for Panchayati Raj institutions.",
+      "hi": "73वें संविधान संशोधन अधिनियम, 1992 द्वारा संविधान में भाग-9 और 11वीं अनुसूची जोड़कर पंचायती राज संस्थाओं को संवैधानिक आधार प्रदान किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p49_7_22",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who makes the rules related to the management of accounts of Panchayats under Article '243J'?",
+      "hi": "अनुच्छेद \"243J\" के अंतर्गत पंचायतों के लेखा प्रबंधन से संबंधित नियम कौन बनाता है?"
+    },
+    "options": {
+      "en": [
+        "Parliament",
+        "State Legislature",
+        "District Collector",
+        "State Finance Commission"
+      ],
+      "hi": [
+        "संसद",
+        "राज्य विधानमंडल",
+        "जिला कलेक्टर",
+        "राज्य वित्त आयोग"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Article 243J of the Constitution empowers the State Legislature to make provisions by law regarding the maintenance of accounts by Panchayats and their auditing.",
+      "hi": "संविधान के अनुच्छेद 243J के तहत राज्य विधानमंडल को यह शक्ति प्राप्त है कि वह विधि द्वारा पंचायतों के लेखा प्रबंधन और उनकी संपरीक्षा (ऑडिट) के लिए नियम बना सके।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p50_1_23",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was formed under the Panchayati Raj system?",
+      "hi": "निम्नलिखित में से किसका निर्माण पंचायती राज व्यवस्था के तहत हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Khap Panchayat",
+        "Jati Panchayat",
+        "Gram Panchayat",
+        "Jan Panchayat",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "खाप पंचायत",
+        "जाति पंचायत",
+        "ग्राम पंचायत",
+        "जन पंचायत",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Panchayati Raj system is a system of democratic decentralization. Under the 73rd Constitutional Amendment Act (1992), a three-tier structure was established: Gram Panchayat at the village level, Panchayat Samiti at the block level, and Zila Parishad at the district level.",
+      "hi": "पंचायती राज लोकतांत्रिक विकेंद्रीकरण की व्यवस्था है। 73वें संविधान संशोधन अधिनियम (1992) के तहत त्रिस्तरीय संरचना स्थापित की गई: ग्राम स्तर पर ग्राम पंचायत, ब्लॉक स्तर पर पंचायत समिति और जिला स्तर पर जिला परिषद।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p50_2_24",
+    "subject": "Polity",
+    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the minimum age required to contest elections in Panchayati Raj institutions under the 73rd Constitutional Amendment Act?",
+      "hi": "73वें संविधान संशोधन अधिनियम के तहत पंचायती राज संस्थाओं में चुनाव लड़ने के लिए न्यूनतम कितनी आयु होनी आवश्यक है?"
+    },
+    "options": {
+      "en": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The 73rd Constitutional Amendment Act granted constitutional status to Panchayati Raj institutions. Under this amendment, the minimum age for a person to become a member of a Panchayat is 21 years.",
+      "hi": "73वें संविधान संशोधन अधिनियम द्वारा पंचायती राज संस्थाओं को संवैधानिक दर्जा प्राप्त हुआ। इस संशोधन के तहत पंचायत सदस्य बनने के लिए न्यूनतम आयु 21 वर्ष निर्धारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p50_3_25",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "For successful functioning, Panchayati Raj needs the full cooperation of:",
+      "hi": "सफलतापूर्वक कार्यहेतु पंचायती राज को पूरे सहयोग की जरूरत पड़ती है -"
+    },
+    "options": {
+      "en": [
+        "Local people",
+        "Central government",
+        "Bureaucracy",
+        "Politicians"
+      ],
+      "hi": [
+        "स्थानीय जनता की",
+        "केंद्रीय सरकार की",
+        "नौकरशाही की",
+        "राजनेताओं की"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Panchayati Raj requires the full cooperation of the local people to function successfully. Without public participation, the dream of Panchayati Raj cannot be realized.",
+      "hi": "पंचायती राज को सफलतापूर्वक कार्य करने के लिए स्थानीय जनता के पूर्ण सहयोग की आवश्यकता होती है। बिना जन भागीदारी के पंचायती राज का स्वप्न साकार नहीं हो सकता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p50_4_26",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "In India, Panchayati Raj represents:",
+      "hi": "भारत में पंचायती राज प्रतिनिधित्व करता है -"
+    },
+    "options": {
+      "en": [
+        "Decentralization of powers",
+        "Participation of people",
+        "Community development",
+        "All of these"
+      ],
+      "hi": [
+        "शक्तियों का विकेंद्रीकरण",
+        "लोगों की हिस्सेदारी",
+        "सामुदायिक विकास",
+        "ये सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Panchayati Raj in India was established for the all-round development of rural people. It represents the decentralization of powers, participation of people, and community development.",
+      "hi": "भारत में पंचायती राज की स्थापना ग्रामीण जनता के सर्वांगीण विकास के लिए की गई है। यह शक्तियों के विकेंद्रीकरण, लोगों की भागीदारी तथा सामुदायिक विकास का प्रतिनिधित्व करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p50_5_27",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Panchayati Raj was organized as a unit of self-governance under:",
+      "hi": "पंचायती राज को ---- के अंतर्गत स्वशासन की इकाई के रूप में संगठित किया गया ।"
+    },
+    "options": {
+      "en": [
+        "Fundamental Rights of the Indian Constitution",
+        "Preamble of the Indian Constitution",
+        "Directive Principles of State Policy",
+        "73rd Amendment of the Indian Constitution"
+      ],
+      "hi": [
+        "भारतीय संविधान के मूल अधिकारों",
+        "भारतीय संविधान की प्रस्तावना",
+        "राज्य के नीति निदेशक तत्वों",
+        "भारतीय संविधान के 73वें संशोधन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The inspiration for the establishment of Panchayati Raj came from Article 40 of the Constitution. Later, through the 73rd Constitutional Amendment Act, 1992, systematic efforts were made to constitute it as a unit of self-governance.",
+      "hi": "पंचायती राज की स्थापना की प्रेरणा संविधान के अनुच्छेद 40 ने दी है। आगे चलकर 73वें संविधान संशोधन, 1992 के माध्यम से इसे स्वशासन की इकाई के रूप में गठित करने के व्यवस्थित प्रयास किए गए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p50_6_28",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a feature of decentralization?",
+      "hi": "निम्न में से कौन-सा विकेंद्रीकरण का वैशिष्ट्य नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Autonomy",
+        "Public participation",
+        "Not instilling self-confidence in local communities",
+        "Empowering local communities",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "स्वायत्तता",
+        "लोक-सहभागिता",
+        "स्थानीय समुदायों में आत्मविश्वास को नहीं जगाना",
+        "स्थानीय समुदायों को सशक्त बनाना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Not instilling self-confidence in local communities is not a feature of decentralization. Autonomy, public participation, and empowering local communities are the features of decentralization.",
+      "hi": "स्थानीय समुदायों में आत्मविश्वास को नहीं जगाना विकेंद्रीकरण की विशेषता नहीं है। स्वायत्तता, लोक सहभागिता एवं स्थानीय समुदायों को सशक्त बनाना विकेंद्रीकरण की विशेषताएं हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p50_7_29",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In India, the Panchayati Raj system was first started in Rajasthan and ....",
+      "hi": "भारत में पंचायती राज व्यवस्था सर्वप्रथम राजस्थान और . . . . में प्रारंभ की गई थी।"
+    },
+    "options": {
+      "en": [
+        "Haryana",
+        "Gujarat",
+        "Uttar Pradesh",
+        "Andhra Pradesh"
+      ],
+      "hi": [
+        "हरियाणा",
+        "गुजरात",
+        "उत्तर प्रदेश",
+        "आंध्र प्रदेश"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "On October 2, 1959, Pt. Jawaharlal Nehru inaugurated the Panchayati Raj system in Nagaur district of Rajasthan. Subsequently, Andhra Pradesh became the second state to implement this system.",
+      "hi": "2 अक्टूबर, 1959 को पं. जवाहरलाल नेहरू ने राजस्थान के नागौर जिले में पंचायती राज का उद्घाटन किया। तत्पश्चात आंध्र प्रदेश भी इस व्यवस्था को लागू करने वाला दूसरा राज्य बन गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p51_1_30",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Panchayati Raj was first introduced in -",
+      "hi": "पंचायती राज सर्वप्रथम प्रवर्तित किया गया -"
+    },
+    "options": {
+      "en": [
+        "In Andhra Pradesh",
+        "In Uttar Pradesh",
+        "In Himachal Pradesh",
+        "In Rajasthan"
+      ],
+      "hi": [
+        "आंध्र प्रदेश में",
+        "उत्तर प्रदेश में",
+        "हिमाचल प्रदेश में",
+        "राजस्थान में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Panchayati Raj was first introduced in Nagaur district of Rajasthan on October 2, 1959.",
+      "hi": "पंचायती राज व्यवस्था का उद्घाटन सर्वप्रथम 2 अक्टूबर, 1959 को राजस्थान के नागौर जिले में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p51_2_31",
+    "subject": "Polity",
+    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>Decentralization was done after the 73rd Amendment:<br>1. Of decision-making powers<br>2. Of the entire system<br>3. Of judicial powers<br>4. Of administrative powers<br>Which of the above statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:<br>73वें संशोधन के बाद विकेंद्रीकरण किया गया:<br>1. निर्णय लेने की शक्तियों का<br>2. पूर्ण व्यवस्था का<br>3. न्यायिक शक्तियों का<br>4. प्रशासनिक शक्तियों का<br>उपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 2, 3 and 4",
+        "Only 1, 2 and 3",
+        "Only 1, 2 and 4",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 2, 3 और 4",
+        "केवल 1, 2 और 3",
+        "केवल 1, 2 और 4",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The 73rd Constitutional Amendment Act, 1992 aims at administrative decentralization, not judicial decentralization. It provided for the devolution of powers and responsibilities to Panchayats, including administrative functions.",
+      "hi": "73वें संविधान संशोधन अधिनियम, 1992 का उद्देश्य प्रशासनिक विकेंद्रीकरण है, न कि न्यायिक विकेंद्रीकरण। इसके तहत पंचायतों को प्रशासनिक अधिकार प्रदान किए गए हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p51_3_32",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "In which state is there no Panchayat system?",
+      "hi": "किस राज्य में पंचायत व्यवस्था नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Nagaland",
+        "Mizoram",
+        "Meghalaya",
+        "Kerala",
+        "More than one of the above"
+      ],
+      "hi": [
+        "नगालैंड",
+        "मिजोरम",
+        "मेघालय",
+        "केरल",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to Article 243-M(2) of the Indian Constitution, the provisions of Part IX (Panchayats) do not apply to Nagaland, Meghalaya, and Mizoram, and certain hill areas of Manipur where District Councils exist.",
+      "hi": "भारतीय संविधान के अनुच्छेद 243-म (2) के अनुसार, पंचायत संबंधी प्रावधान नगालैंड, मेघालय और मिजोरम राज्य तथा मणिपुर के उन पर्वतीय क्षेत्रों में लागू नहीं होते जहाँ जिला परिषदें विद्यमान हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p51_4_33",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "In which political institution in India are seats reserved for women?",
+      "hi": "भारत में महिलाओं के लिए किस राजनीतिक संस्था में स्थान आरक्षित है?"
+    },
+    "options": {
+      "en": [
+        "Panchayati Raj",
+        "State Legislative Assembly",
+        "Rajya Sabha",
+        "Lok Sabha",
+        "More than one of the above"
+      ],
+      "hi": [
+        "पंचायती राज",
+        "राज्य विधानसभा",
+        "राज्य सभा",
+        "लोक सभा",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under the 73rd Constitutional Amendment, one-third of the total seats in Panchayati Raj institutions are reserved for women. Many states have increased this reservation to 50 percent.",
+      "hi": "73वें संविधान संशोधन के तहत पंचायती राज संस्थाओं में महिलाओं के लिए एक-तिहाई स्थान आरक्षित किए गए हैं। कई राज्यों ने इसे बढ़ाकर 50 प्रतिशत कर दिया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p51_5_34",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which state/states have legalized 50% reservation for women in Panchayati Raj institutions?<br>I. Bihar<br>II. Uttarakhand<br>III. Madhya Pradesh<br>IV. Himachal Pradesh",
+      "hi": "किस राज्य/किन राज्यों ने पंचायती राज संस्थाओं में स्त्रियों के 50% आरक्षण को वैध किया है?<br>I. बिहार<br>II. उत्तराखंड<br>III. मध्य प्रदेश<br>IV. हिमाचल प्रदेश"
+    },
+    "options": {
+      "en": [
+        "Only III",
+        "Only II and III",
+        "II, III and IV",
+        "I, II, III and IV",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केवल III",
+        "केवल II व III",
+        "II, III व IV",
+        "I, II, III व IV",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Bihar, Uttarakhand, Himachal Pradesh, and Madhya Pradesh are among the states that have provided 50% reservation for women in Panchayati Raj institutions.",
+      "hi": "बिहार, उत्तराखंड, हिमाचल प्रदेश तथा मध्य प्रदेश राज्यों ने पंचायती राज संस्थाओं में महिलाओं के 50% आरक्षण को वैध किया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p51_6_35",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which state governments had increased the reservation for women in local bodies to 50 percent by 2010?",
+      "hi": "किन राज्य सरकारों ने 2010 तक स्थानीय निकायों में महिलाओं का आरक्षण 50 प्रतिशत कर दिया है?"
+    },
+    "options": {
+      "en": [
+        "Bihar, Uttar Pradesh, Rajasthan",
+        "Bihar, Madhya Pradesh, Himachal Pradesh",
+        "Bihar, Madhya Pradesh, Kerala",
+        "Bihar, Himachal Pradesh, Uttar Pradesh"
+      ],
+      "hi": [
+        "बिहार, उत्तर प्रदेश, राजस्थान",
+        "बिहार, मध्य प्रदेश, हिमाचल प्रदेश",
+        "बिहार, मध्य प्रदेश, केरल",
+        "बिहार, हिमाचल प्रदेश, उत्तर प्रदेश"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "By 2010, states like Bihar, Madhya Pradesh, and Himachal Pradesh had implemented 50% reservation for women in local bodies.",
+      "hi": "2010 तक बिहार, मध्य प्रदेश और हिमाचल प्रदेश ने स्थानीय निकायों में महिलाओं के लिए 50% आरक्षण का प्रावधान लागू कर दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p52_1_36",
+    "subject": "Polity",
+    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The statutory initiation of the 73rd Constitutional Amendment Act was started by which Constitutional Amendment Bill?",
+      "hi": "73वें संविधान संशोधन कानून की वैधानिक शुरुआत किस संविधान संशोधन बिल से हुई?"
+    },
+    "options": {
+      "en": [
+        "61st Constitutional Amendment Bill",
+        "62nd Constitutional Amendment Bill",
+        "63rd Constitutional Amendment Bill",
+        "64th Constitutional Amendment Bill",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "61वां संविधान संशोधन बिल",
+        "62वां संविधान संशोधन बिल",
+        "63वां संविधान संशोधन बिल",
+        "64वां संविधान संशोधन बिल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 73rd Constitutional Amendment Act, which gave constitutional status to Panchayati Raj institutions, was originally initiated by the 64th Constitutional Amendment Bill introduced by then Prime Minister Rajiv Gandhi in May 1989.",
+      "hi": "पंचायती राज संस्थाओं को संवैधानिक दर्जा प्रदान करने वाले 73वें संविधान संशोधन अधिनियम की वैधानिक शुरुआत मूलत: 64वें संविधान संशोधन विधेयक द्वारा हुई थी, जिसे तत्कालीन प्रधानमंत्री राजीव गांधी ने मई 1989 में लोकसभा में प्रस्तुत किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p52_2_37",
+    "subject": "Polity",
+    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Through which constitutional amendment did Panchayati Raj institutions receive constitutional status?",
+      "hi": "किस संवैधानिक संशोधन के द्वारा पंचायती राज संस्थाओं को संवैधानिक स्तर प्राप्त हुआ?"
+    },
+    "options": {
+      "en": [
+        "73rd Amendment",
+        "71st Amendment",
+        "74th Amendment",
+        "None of the above"
+      ],
+      "hi": [
+        "73वां संशोधन",
+        "71वां संशोधन",
+        "74वां संशोधन",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 73rd Constitutional Amendment Act, 1992, provided constitutional status to the Panchayati Raj institutions in India.",
+      "hi": "73वें संविधान संशोधन अधिनियम, 1992 के द्वारा पंचायती राज संस्थाओं को संवैधानिक दर्जा प्रदान किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p52_3_38",
+    "subject": "Polity",
+    "topic": "Panchayati Raj (73rd Constitutional Amendment)",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "The 73rd Amendment of the Constitution is related to -",
+      "hi": "संविधान का 73वां संशोधन संबंधित है -"
+    },
+    "options": {
+      "en": [
+        "Impeachment of the President",
+        "Appointment of the Election Commission",
+        "Reservation of seats in educational institutions",
+        "Panchayati Raj system"
+      ],
+      "hi": [
+        "राष्ट्रपति पर महाभियोग से",
+        "चुनाव आयोग की नियुक्ति से",
+        "शैक्षणिक संस्थाओं में सीटों के आरक्षण से",
+        "पंचायती राज प्रणाली से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 73rd Constitutional Amendment Act is specifically related to the Panchayati Raj system in India.",
+      "hi": "संविधान का 73वां संशोधन अधिनियम पंचायती राज प्रणाली से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p52_4_39",
+    "subject": "Polity",
+    "topic": "Panchayati Raj",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "At which level does a Panchayat Samiti operate a Panchayati Raj structure?",
+      "hi": "एक पंचायत समिति किस स्तर पर एक पंचायती राज संरचना का संचालन करती है?"
+    },
+    "options": {
+      "en": [
+        "Block-level body",
+        "District level",
+        "Gram Panchayat level",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ब्लॉक-स्तरीय निकाय",
+        "जिला स्तर",
+        "ग्राम पंचायत स्तर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under the Bihar Panchayati Raj Act, 2006, the Panchayati Raj structure consists of Gram Panchayat at the village level, Panchayat Samiti at the block level, and Zila Parishad at the district level.",
+      "hi": "बिहार पंचायती राज अधिनियम, 2006 के तहत पंचायती राज संरचना में ग्राम स्तर पर ग्राम पंचायत, प्रखंड (ब्लॉक) स्तर पर पंचायत समिति तथा जिला स्तर पर जिला परिषद का गठन होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
     }
   }
 ];

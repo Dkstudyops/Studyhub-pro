@@ -2101,5 +2101,486 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "The widespread introduction of synthetic pesticides like DDT during the mid-20th century Green Revolution drastically curbed crop losses from pests, temporarily preventing mass famines worldwide and securing national grain self-sufficiency before environmental bioaccumulation concerns came to light.",
       "hi": "बीसवीं सदी के मध्य में हरित क्रांति के दौरान डीडीटी (DDT) जैसे सिंथेटिक कीटनाशकों के व्यापक परिचय ने कीटों से होने वाले फसल नुकसान पर काफी हद तक अंकुश लगाया, जिससे पर्यावरणीय जैव-संचयन संबंधी चिंताएं सामने आने से पहले दुनिया भर में बड़े पैमाने पर पड़ने वाले अकालों को अस्थायी रूप से रोका गया और राष्ट्रीय खाद्यान्न आत्मनिर्भरता सुरक्षित हुई।"
     }
+  },
+  {
+    "id": "gc_polity_p41_5_1",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "When was the Planning Commission established?",
+      "hi": "योजना आयोग की स्थापना कब हुई थी?"
+    },
+    "options": {
+      "en": [
+        "10 March, 1950",
+        "15 March, 1950",
+        "16 March, 1951",
+        "20 March, 1950"
+      ],
+      "hi": [
+        "10 मार्च, 1950",
+        "15 मार्च, 1950",
+        "16 मार्च, 1951",
+        "20 मार्च, 1950"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Planning Commission was established on March 15, 1950, by a resolution of the Union Cabinet. It was a non-constitutional, advisory body, which has been replaced by NITI Aayog since January 1, 2015.",
+      "hi": "योजना आयोग का गठन केंद्रीय मंत्रिमंडल के एक संकल्प द्वारा 15 मार्च, 1950 को किया गया था। यह एक संविधानेतर, सलाहकारी संस्था थी, जिसके स्थान पर 1 जनवरी, 2015 से नीति आयोग का गठन किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_4_6",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Planning Commission is a-",
+      "hi": "योजना आयोग है, एक-"
+    },
+    "options": {
+      "en": [
+        "Constitutional body",
+        "Ad-hoc body",
+        "Non-constitutional body",
+        "None of the above"
+      ],
+      "hi": [
+        "संवैधानिक निकाय",
+        "तदर्थ निकाय",
+        "गैर-संवैधानिक निकाय",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Planning Commission was a non-constitutional and non-statutory body as it was created by an executive resolution.",
+      "hi": "योजना आयोग एक गैर-संवैधानिक और गैर-वैधानिक निकाय था क्योंकि इसका गठन एक कार्यकारी प्रस्ताव द्वारा किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_1_3",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "India's Planning Commission is-",
+      "hi": "भारत का योजना आयोग है-"
+    },
+    "options": {
+      "en": [
+        "A statutory body",
+        "An advisory board",
+        "A constitutional body",
+        "An independent and autonomous body"
+      ],
+      "hi": [
+        "एक वैधानिक संस्था",
+        "एक सलाहकार बोर्ड",
+        "एक संवैधानिक संस्था",
+        "एक स्वतंत्र एवं स्वचालित संस्था"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Planning Commission was established in 1950 by a resolution of the Government of India. It was a non-constitutional and non-statutory advisory body.",
+      "hi": "योजना आयोग की स्थापना 1950 में भारत सरकार के एक प्रस्ताव द्वारा की गई थी। यह एक गैर-संवैधानिक और गैर-वैधानिक सलाहकार निकाय था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_2_4",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "What is the nature of the Planning Commission?",
+      "hi": "योजना आयोग का स्वरूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "Government department",
+        "Advisory body",
+        "Autonomous corporation",
+        "A ministry"
+      ],
+      "hi": [
+        "सरकारी विभाग",
+        "परामर्शदात्री संस्था",
+        "स्वायत्त निगम",
+        "एक मंत्रालय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Planning Commission was an advisory body that provided recommendations to the government regarding economic planning.",
+      "hi": "योजना आयोग एक परामर्शदात्री संस्था थी जो आर्थिक नियोजन के संबंध में सरकार को सिफारिशें प्रदान करती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_3_5",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "When was the Planning Commission constituted?",
+      "hi": "योजना आयोग का गठन कब हुआ है?"
+    },
+    "options": {
+      "en": [
+        "In 1949",
+        "In 1950",
+        "In 1951",
+        "In 1952"
+      ],
+      "hi": [
+        "1949 में",
+        "1950 में",
+        "1951 में",
+        "1952 में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Planning Commission was constituted on 15 March 1950 by the Government of India.",
+      "hi": "योजना आयोग का गठन भारत सरकार द्वारा 15 मार्च 1950 को किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_5_7",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which year was the 'Planning Commission' established in India?",
+      "hi": "भारत में ‘योजना आयोग’ की स्थापना किस वर्ष हुई थी?"
+    },
+    "options": {
+      "en": [
+        "1950",
+        "1947",
+        "1948",
+        "1951"
+      ],
+      "hi": [
+        "1950",
+        "1947",
+        "1948",
+        "1951"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Planning Commission was established in India in the year 1950.",
+      "hi": "भारत में योजना आयोग की स्थापना वर्ष 1950 में हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_6_8",
+    "subject": "Economy",
+    "topic": "NITI Aayog & Economic Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who is the Ex-officio Chairman of the Indian Planning Commission?",
+      "hi": "भारतीय योजना आयोग के पदेन अध्यक्ष (Ex-officio Chairman) होते हैं-"
+    },
+    "options": {
+      "en": [
+        "Planning Minister",
+        "Prime Minister",
+        "President",
+        "Governor of Reserve Bank"
+      ],
+      "hi": [
+        "योजना मंत्री",
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "रिजर्व बैंक के गवर्नर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Prime Minister of India served as the ex-officio Chairman of the Planning Commission.",
+      "hi": "भारत के प्रधानमंत्री योजना आयोग के पदेन अध्यक्ष होते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_7_9",
+    "subject": "Economy",
+    "topic": "NITI Aayog",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the full form of NITI in the Government of India's NITI Aayog, which is a think tank for economic policy determination?",
+      "hi": "भारत सरकार के नीति (NITI) आयोग, जो आर्थिक नीति-निर्धारण का चिंतन-समूह (Think Tank) है, में NITI का पूरा स्वरूप क्या है?"
+    },
+    "options": {
+      "en": [
+        "National Internal Trade Information",
+        "National Institution for Transforming India",
+        "National Integrated Treaty Institute",
+        "National Intellectual Training Institute",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नेशनल इंटरनल ट्रेड इंफॉर्मेशन",
+        "नेशनल इंस्टीट्यूशन फॉर ट्रांसफॉर्मिंग इंडिया",
+        "नेशनल इंटीग्रेटेड ट्रीटी इंस्टीट्यूट",
+        "नेशनल इंटीलेक्चुअल ट्रेनिंग इंस्टीट्यूट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "NITI stands for National Institution for Transforming India. It replaced the Planning Commission on January 1, 2015.",
+      "hi": "NITI का पूर्ण रूप नेशनल इंस्टीट्यूशन फॉर ट्रांसफॉर्मिंग इंडिया है। इसने 1 जनवरी 2015 को योजना आयोग का स्थान लिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_polity_p42_8_10",
+    "subject": "Economy",
+    "topic": "NITI Aayog",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "When did NITI Aayog come into existence?",
+      "hi": "नीति आयोग अस्तित्व में कब आया?"
+    },
+    "options": {
+      "en": [
+        "1 January, 2014",
+        "1 June, 2014",
+        "1 January, 2015",
+        "1 June, 2015",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1 जनवरी, 2014",
+        "1 जून, 2014",
+        "1 जनवरी, 2015",
+        "1 जून, 2015",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "NITI Aayog was formed on January 1, 2015, replacing the Planning Commission.",
+      "hi": "नीति आयोग का गठन 1 जनवरी 2015 को हुआ था, जिसने योजना आयोग का स्थान लिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
