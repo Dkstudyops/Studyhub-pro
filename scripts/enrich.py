@@ -5,6 +5,7 @@ import re
 import sys
 import threading
 import time
+from datetime import datetime
 from pathlib import Path
 from pydantic import BaseModel
 from google import genai
@@ -25,7 +26,18 @@ UPGRADE_LEGACY_TRAP = os.environ.get("UPGRADE_LEGACY_TRAP", "true").strip().lowe
 
 ENRICH_MODE = os.environ.get("ENRICH_MODE", "smart_route").strip().lower()
 ENRICH_ORDER = os.environ.get("ENRICH_ORDER", "newest_first").strip().lower()
-if ENRICH_MODE not in ("smart_route", "deep_high_only", "std_lite_only", "auto_hybrid", "full_power", "lite_micro"):
+SUBJECT_FILTER = os.environ.get("SUBJECT_FILTER", "all").strip().lower()
+ENABLE_LIVE_SEARCH = os.environ.get("ENABLE_LIVE_SEARCH", "true").strip().lower() != "false"
+
+if ENRICH_MODE not in (
+    "smart_route",
+    "deep_high_only",
+    "std_lite_only",
+    "refresh_dynamic_data",
+    "auto_hybrid",
+    "full_power",
+    "lite_micro",
+):
     ENRICH_MODE = "smart_route"
 
 # Tier 1: Full-Power High Models (only active buckets)
@@ -47,6 +59,10 @@ LITE_MODELS = [
 LITE_BATCH_SIZE = 1
 LITE_SLEEP_SEC = 3.2
 LITE_TIMEOUT_SEC = 90
+
+# Live Search Grounding tries Lite first (saves High calls!), falls back to High only if Lite search unavailable
+SEARCH_MODELS = LITE_MODELS + HIGH_MODELS
+SEARCH_TIMEOUT_SEC = 45
 
 if os.environ.get("MAX_QUESTIONS"):
     MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_QUESTIONS"]))
@@ -104,6 +120,94 @@ def call_with_timeout(fn, timeout_sec: float):
     raise payload
 
 
+# ================= SELECTIVE LIVE GOOGLE SEARCH HELPER (DYNAMIC DATA Qs ONLY) =================
+class LiveSearchHelper:
+    """
+    Runs ONLY when a batch contains time-sensitive dynamic data questions (e.g. coastline, census,
+    forest report, mineral production, constitutional amendments, RBI/economy stats).
+    Tries Lite models first so High-tier quota is preserved; fails softly without ever breaking a run.
+    """
+    def __init__(self, api_key: str):
+        self.client = genai.Client(api_key=api_key.strip())
+        self.disabled_models = set()
+        self.cooldown_until = {}
+        self.search_calls_made = 0
+
+    def fetch_updates_for_questions(self, dynamic_qs: list[dict], deadline_ts: float) -> str:
+        if not ENABLE_LIVE_SEARCH or not dynamic_qs:
+            return ""
+        if deadline_ts - time.time() <= 45:
+            return ""
+
+        today_str = datetime.utcnow().strftime("%B %Y")
+        items_brief = []
+        for q in dynamic_qs:
+            q_pair = extract_text_pair(q.get("q"))
+            q_en = _plain_text(q_pair["en"])[:240]
+            q_hi = _plain_text(q_pair["hi"])[:240]
+            items_brief.append(
+                f"- ID: {q.get('id')} | Subject: {q.get('subject', '')} | Exam Year: {q.get('year', '')} | "
+                f"Q: {q_en or q_hi}"
+            )
+
+        search_prompt = (
+            f"Today is {today_str}. Use Google Search to verify ONLY the latest official Indian government / "
+            f"authoritative statistics, surveys, constitutional amendments, or updated counts for these PYQ items:\n"
+            + "\n".join(items_brief)
+            + "\n\nFor EACH ID, return 2-3 short factual bullet lines in plain text:\n"
+            "1. Latest verified official value (as of 2025-2026) + exact official source & month/year.\n"
+            "2. Previous benchmark (if changed since the PYQ exam year).\n"
+            "STRICT RULE: If no newer official survey/census has been released (for example, Census 2011 is still the latest completed census), "
+            "explicitly say so — NEVER guess or invent 2025/2026 figures."
+        )
+
+        now = time.time()
+        for model_name in SEARCH_MODELS:
+            if model_name in self.disabled_models:
+                continue
+            if self.cooldown_until.get(model_name, 0) > now:
+                continue
+            rem = deadline_ts - time.time()
+            if rem <= 35:
+                break
+
+            budget = min(SEARCH_TIMEOUT_SEC, max(12, int(rem) - 25))
+            try:
+                def _do_search():
+                    return self.client.models.generate_content(
+                        model=model_name,
+                        contents=search_prompt,
+                        config=types.GenerateContentConfig(
+                            tools=[types.Tool(google_search=types.GoogleSearch())],
+                            temperature=0.1,
+                            max_output_tokens=2048,
+                        ),
+                    )
+
+                resp = call_with_timeout(_do_search, budget)
+                txt = (resp.text or "").strip()
+                if txt:
+                    self.search_calls_made += 1
+                    print(
+                        f"   🌐 [LIVE SEARCH] Verified latest data for {len(dynamic_qs)} dynamic Q(s) via [{model_name}]",
+                        flush=True,
+                    )
+                    return txt[:3500]
+            except Exception as e:
+                msg = str(e).lower()
+                short_err = str(e).replace("\n", " ")[:140]
+                if any(k in msg for k in ("404", "403", "not supported", "tool", "google_search", "invalid_argument")):
+                    self.disabled_models.add(model_name)
+                elif any(k in msg for k in ("429", "quota", "resource_exhausted")):
+                    self.cooldown_until[model_name] = time.time() + 180
+                else:
+                    self.cooldown_until[model_name] = time.time() + 90
+                print(f"   ⚠️ [LIVE SEARCH] Skipping {model_name} ({short_err}) — trying next...", flush=True)
+
+        print("   ℹ️ [LIVE SEARCH] Proceeding without live web brief for this batch.", flush=True)
+        return ""
+
+
 # ================= STICKY HEALTHY TIERED MODEL SWITCHER =================
 class CleanModelSwitcher:
     def __init__(
@@ -148,7 +252,6 @@ class CleanModelSwitcher:
         if not candidates:
             return None, 0
 
-        # STICKY HEALTHY: stay on currently working active_model instead of bouncing back to slow/busy models
         if self.active_model in candidates and self.cooldown_until.get(self.active_model, 0) <= now:
             return self.active_model, 0
 
@@ -294,24 +397,46 @@ def save_master_questions(questions: list):
     save_all_questions(questions)
 
 
-def load_enrich_progress() -> set:
+def load_enrich_progress() -> tuple[set, set]:
     if not PROGRESS_FILE.exists():
-        return set()
+        return set(), set()
     try:
         data = json.loads(PROGRESS_FILE.read_text(encoding="utf-8"))
-        return set(data.get("enriched_ids", []))
+        return set(data.get("enriched_ids", [])), set(data.get("dynamic_refreshed_ids", []))
     except Exception:
-        return set()
+        return set(), set()
 
 
-def save_enrich_progress(done_ids: set):
+def save_enrich_progress(done_ids: set, dynamic_refreshed_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v5.2_deep_high_only",
+        "schema_version": "360_deep_mentor_v5.3_dynamic_live_search",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
+        "dynamic_refreshed_count": len(dynamic_refreshed_ids),
+        "dynamic_refreshed_ids": sorted(dynamic_refreshed_ids),
     }
     PROGRESS_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def clean_option_display(text: str) -> str:
+    if not text:
+        return ""
+    s = str(text)
+    s = re.sub(
+        r"\s*\[[^\]]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित|\(\*\))[^\]]*\]",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(
+        r"\s*\([^\)]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित)[^\)]*\)",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(r"\s*\(\*\)\s*", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def format_rich_html(text: str) -> str:
@@ -373,6 +498,86 @@ def _find_first(low: str, keys: tuple[str, ...]) -> int:
     return min(hits) if hits else -1
 
 
+# ================= LOCAL ZERO-CALL DYNAMIC DATA DETECTOR =================
+def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
+    """
+    Detects ONLY questions whose figures, rankings, surveys, counts, or rules change over time.
+    Static History / Physics / Chemistry / Biology / static physical geography return (False, "").
+    0 API calls!
+    """
+    subj = str(q.get("subject") or "").strip().lower()
+    if subj == "history":
+        return False, ""
+
+    q_pair = extract_text_pair(q.get("q"))
+    q_en = _plain_text(q_pair["en"])
+    q_hi = _plain_text(q_pair["hi"])
+    q_comb = f"{q_en} {q_hi}".lower()
+    topic_low = str(q.get("topic") or "").lower()
+    full_ctx = f"{q_comb} {topic_low}"
+
+    # 1. Geography & Environment surveys, lengths, census, production, biodiversity counts
+    geo_dynamic = (
+        "coastline", "coastal length", "तटरेखा", "तटीय लंबाई", "समुद्र तट की लंबाई",
+        "census", "जनगणना", "population", "जनसंख्या", "literacy", "साक्षरता",
+        "sex ratio", "लिंगानुपात", "urbanization", "नगरीकरण", "density of population", "जनसंख्या घनत्व",
+        "forest cover", "forest report", "isfr", "वन क्षेत्र", "वनावरण", "वन रिपोर्ट",
+        "largest producer", "leading producer", "top producer", "highest producer", "reserves of",
+        "सबसे बड़ा उत्पादक", "प्रमुख उत्पादक", "अग्रणी उत्पादक", "सर्वाधिक उत्पादन", "भंडार",
+        "ramsar", "रामसर", "tiger reserve", "टाइगर रिज़र्व", "बाघ अभयारण्य", "tiger population",
+        "national park", "राष्ट्रीय उद्यान", "biosphere reserve", "जैवमंडल", "world heritage", "विश्व धरोहर",
+        "number of states", "how many states", "union territories", "कितने राज्य", "केंद्र शासित प्रदेश",
+        "installed capacity", "renewable energy", "solar capacity", "nuclear power plant",
+        "second largest language", "largest language", "spoken by", "सर्वाधिक बोली जाने वाली",
+        "railways zone", "railway zone", "रेलवे जोन", "major ports", "प्रमुख बंदरगाह",
+    )
+    if any(k in full_ctx for k in geo_dynamic):
+        return True, "Dynamic-Geo/Survey"
+
+    # 2. Economy statistics, policy rates, rankings, budget, poverty, schemes
+    eco_dynamic = (
+        "gdp", "gnp", "per capita income", "प्रति व्यक्ति आय", "growth rate", "विकास दर",
+        "fiscal deficit", "राजकोषीय घाटा", "inflation", "मुद्रास्फीति", "repo rate", "रेपो दर",
+        "reverse repo", "crr", "slr", "monetary policy", "मौद्रिक नीति",
+        "finance commission", "वित्त आयोग", "niti aayog", "नीति आयोग",
+        "budget", "बजट", "economic survey", "आर्थिक सर्वेक्षण",
+        "poverty", "गरीबी", "unemployment", "बेरोजगारी", "human development index", "hdi",
+        "global hunger", "happiness index", "ease of doing", "rank of india", "भारत की रैंक", "सूचकांक",
+        "export", "import", "निर्यात", "आयात", "fdi", "foreign exchange", "विदेशी मुद्रा",
+        "gst council", "minimum support price", "msp", "न्यूनतम समर्थन मूल्य",
+        "maharatna", "navratna", "महारत्न", "नवरत्न", "public sector bank",
+    )
+    if subj in ("economy", "current affairs") and any(k in full_ctx for k in eco_dynamic):
+        return True, "Dynamic-Economy"
+    if any(k in q_comb for k in ("finance commission", "वित्त आयोग", "human development index", "rank of india", "भारत की रैंक", "maharatna", "महारत्न", "economic survey", "आर्थिक सर्वेक्षण")):
+        return True, "Dynamic-Economy"
+
+    # 3. Polity changing counts, latest amendments, seats, judges, status changes
+    pol_dynamic = (
+        "how many amendments", "total amendments", "latest amendment", "constitutional amendment",
+        "कुल संविधान संशोधन", "संविधान संशोधन", "नवीनतम संशोधन",
+        "how many schedules", "अनुसूचियाँ", "eighth schedule", "आठवीं अनुसूची", "official languages",
+        "number of judges", "strength of supreme court", "उच्चतम न्यायालय में न्यायाधीश", "न्यायाधीशों की संख्या",
+        "how many high courts", "उच्च न्यायालयों की संख्या",
+        "maximum strength", "total seats", "लोकसभा की सीट", "राज्यसभा की सीट", "seats in lok sabha", "seats in rajya sabha",
+        "article 370", "अनुच्छेद 370", "jammu and kashmir", "जम्मू और कश्मीर",
+        "women's reservation", "महिला आरक्षण", "nari shakti", "electoral bond", "इलेक्टोरल बॉन्ड",
+        "national party", "राष्ट्रीय दल", "recognized national parties",
+        "present chairman", "present chief", "वर्तमान अध्यक्ष", "वर्तमान मुख्य",
+        "planning commission", "योजना आयोग", "bharatiya nyaya sanhita", "ipc", "crpc",
+    )
+    if subj == "polity" and any(k in full_ctx for k in pol_dynamic):
+        return True, "Dynamic-Polity"
+
+    # 4. Current Affairs or Space/ISRO mission updates
+    if subj == "current affairs":
+        return True, "Dynamic-CurrentAffairs"
+    if subj == "science" and any(k in q_comb for k in ("chandrayaan", "gaganyaan", "aditya-l1", "isro", "चंद्रयान", "गगनयान", "आदित्य-एल1", "supercomputer", "सुपरकंप्यूटर")):
+        return True, "Dynamic-Space/Tech"
+
+    return False, ""
+
+
 # ================= LOCAL ZERO-CALL SMART ROUTING CLASSIFIER =================
 def is_deep_analytical(q: dict) -> tuple[bool, str]:
     """
@@ -380,6 +585,11 @@ def is_deep_analytical(q: dict) -> tuple[bool, str]:
       - (True, reason)  -> Route ONLY to HIGH-TIER models (4 Qs/call, never downgraded to Lite)
       - (False, reason) -> Route to LITE-TIER models (1 Q/call, full 360° prompt & quality gate)
     """
+    # Always route dynamic data questions to High-Tier so they get Live Search + accurate Then-vs-Now synthesis
+    is_dyn, dyn_reason = is_dynamic_data_question(q)
+    if is_dyn:
+        return True, dyn_reason
+
     q_pair = extract_text_pair(q.get("q"))
     q_en = _plain_text(q_pair["en"])
     q_hi = _plain_text(q_pair["hi"])
@@ -393,7 +603,6 @@ def is_deep_analytical(q: dict) -> tuple[bool, str]:
     opts_comb = " ".join(str(x or "") for x in opt_list).lower()
     full_comb = f"{q_comb} {opts_comb}"
 
-    # 1. Statement-based / Multi-statement questions
     stmt_phrases = (
         "consider the following",
         "which of the following statements",
@@ -414,11 +623,9 @@ def is_deep_analytical(q: dict) -> tuple[bool, str]:
     if any(p in opts_comb for p in ("1 only", "2 only", "both 1 and 2", "1 and 2 only", "केवल 1", "केवल 2", "1 और 2")):
         return True, "Statement-Options"
 
-    # 2. Assertion-Reason questions
     if any(p in full_comb for p in ("assertion (a)", "reason (r)", "कथन (a)", "अभिकथन", "कारण (r)", "सही व्याख्या")):
         return True, "Assertion-Reason"
 
-    # 3. Match-the-Following & Chronological ordering
     if any(p in full_comb for p in (
         "list-i", "list-ii", "list i", "list ii", "match list", "correctly matched",
         "सूची-i", "सूची-ii", "सूची-1", "सूची-2", "सुमेलित",
@@ -426,24 +633,20 @@ def is_deep_analytical(q: dict) -> tuple[bool, str]:
     )):
         return True, "Match/Chronology"
 
-    # 4. Negative / Exception trap questions
     if any(p in q_comb for p in (
         "not correct", "incorrect", "not true", "not matched", "not associated",
         "except", "सही नहीं", "असत्य", "सुमेलित नहीं", "गलत है", "नहीं है",
     )):
         return True, "Negative-Trap"
 
-    # 5. Disputed / Starred (*) commission questions
-    if any(p in full_comb for p in ("starred (*)", "स्टार-चिह्नित", "flawed options", "त्रुटिपूर्ण विकल्प")):
+    if q.get("isStarred") or any(p in full_comb for p in ("starred (*)", "स्टार-चिह्नित", "flawed options", "त्रुटिपूर्ण विकल्प")):
         return True, "Starred-Dispute"
 
-    # 6. Marked Hard difficulty or long analytical question stem
     if str(q.get("difficulty") or "").strip().lower() == "hard":
         return True, "Hard-Difficulty"
     if len(q_en) >= 165 or len(q_hi) >= 165:
         return True, "Long-Analytical"
 
-    # 7. Deep conceptual / policy / constitutional nuance keywords
     deep_concepts = (
         "fiscal deficit", "monetary policy", "repo rate", "reverse repo", "stagflation",
         "inflation", "money supply", "balance of payment", "gdp", "gnp",
@@ -542,10 +745,23 @@ def build_batch_payload(batch_questions: list) -> list:
     for q in batch_questions:
         opts = q.get("options", {})
         if isinstance(opts, list):
-            en_opts, hi_opts = opts, opts
+            raw_en, raw_hi = opts, opts
         else:
-            en_opts = opts.get("en") or []
-            hi_opts = opts.get("hi") or en_opts
+            raw_en = opts.get("en") or []
+            raw_hi = opts.get("hi") or raw_en
+
+        had_starred_tag = bool(q.get("isStarred", False))
+        en_opts, hi_opts = [], []
+        for x in raw_en:
+            cx = clean_option_display(x)
+            if cx != str(x or "").strip():
+                had_starred_tag = True
+            en_opts.append(cx or str(x or "").strip())
+        for x in raw_hi:
+            cx = clean_option_display(x)
+            if cx != str(x or "").strip():
+                had_starred_tag = True
+            hi_opts.append(cx or str(x or "").strip())
 
         c_idx = q.get("correct", 0)
         c_tag = OPT_TAGS[c_idx] if isinstance(c_idx, int) and 0 <= c_idx < len(OPT_TAGS) else str(c_idx)
@@ -554,8 +770,9 @@ def build_batch_payload(batch_questions: list) -> list:
 
         src = q.get("source") if isinstance(q.get("source"), dict) else {}
         existing_why = extract_text_pair(q.get("whyCorrect") or q.get("explanation"))
+        is_dyn, dyn_reason = is_dynamic_data_question(q)
 
-        payload.append({
+        item_obj = {
             "id": q.get("id"),
             "subject": q.get("subject", ""),
             "subSubject": q.get("subSubject", ""),
@@ -566,7 +783,13 @@ def build_batch_payload(batch_questions: list) -> list:
             "lockedCorrectIndex": c_idx,
             "lockedCorrectAnswer": f"{c_tag}) {c_en} / {c_hi}",
             "existingNoteReference": existing_why["en"][:400],
-        })
+        }
+        if had_starred_tag:
+            item_obj["isStarredCommissionDispute"] = True
+        if is_dyn:
+            item_obj["isDynamicDataQuestion"] = True
+            item_obj["dynamicCategory"] = dyn_reason
+        payload.append(item_obj)
     return payload
 
 
@@ -596,11 +819,11 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     dyk_en = format_rich_html(item["didYouKnow"]["en"])
     dyk_hi = format_rich_html(item["didYouKnow"]["hi"])
 
-    # 1. Strict whyCorrect depth & 3-bullet structure (EN + HI)
-    if len(_plain_text(wc_en)) < 260 or wc_en.count("<br>") < 2:
-        return False, "whyCorrect.en is too short — write 3 full bullets (Concept + Mechanism/Key Facts + Exam Application, >=260 chars)"
-    if len(_plain_text(wc_hi)) < 220 or wc_hi.count("<br>") < 2:
-        return False, "whyCorrect.hi बहुत छोटा है — 3 पूरे बुलेट (अवधारणा + प्रक्रिया/मुख्य तथ्य + परीक्षा अनुप्रयोग) लिखें"
+    # 1. Strict whyCorrect depth & structure (EN + HI)
+    if len(_plain_text(wc_en)) < 240 or wc_en.count("<br>") < 1:
+        return False, "whyCorrect.en is too short — write complete, crystal-clear bullet points (>=240 chars)"
+    if len(_plain_text(wc_hi)) < 200 or wc_hi.count("<br>") < 1:
+        return False, "whyCorrect.hi बहुत छोटा है — साफ़ और पूरे बुलेट लिखें"
 
     # 2. Strict whyWrong: EVERY wrong option on its OWN bullet FIRST, then proportional depth
     wrong_indices = []
@@ -623,15 +846,15 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
         if miss_hi:
             return False, f"whyWrong.hi में गलत विकल्प {', '.join(miss_hi)} का अलग बुलेट गायब है — हर गलत विकल्प को अलग लाइन में समझाएँ"
 
-    min_ww_en = max(220, sub_wrong_count * 90 + meta_wrong_count * 40)
-    min_ww_hi = max(190, sub_wrong_count * 75 + meta_wrong_count * 35)
+    min_ww_en = max(210, sub_wrong_count * 85 + meta_wrong_count * 40)
+    min_ww_hi = max(180, sub_wrong_count * 70 + meta_wrong_count * 35)
 
     ww_en_len = len(_plain_text(ww_en))
     ww_hi_len = len(_plain_text(ww_hi))
     if ww_en_len < min_ww_en:
         return False, f"whyWrong.en is too short ({ww_en_len} chars, need >={min_ww_en}) — explain why each wrong option is wrong with 1-2 PYQ examples"
     if ww_hi_len < min_ww_hi:
-        return False, f"whyWrong.hi बहुत छोटा है ({ww_hi_len} chars, need >={min_ww_hi}) — हर गलत विकल्प के साथ 1-2 PYQ उदाहरण लिखें"
+        return False, f"whyWrong.hi बहुत छोटा है ({ww_hi_len} chars, need >={min_ww_hi}) — हर गलत विकल्प को साफ़ समझाएँ"
 
     # 3. Strict didYouKnow depth
     if len(_plain_text(dyk_en)) < 90 or len(_plain_text(dyk_hi)) < 75:
@@ -656,12 +879,12 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     tz_en = kt_en_plain[idx_tz_en:].strip()
     tz_en_low = tz_en.lower()
 
-    if len(cap_en) < 160:
-        return False, f"360° Revision Capsule (EN) is too rushed/short ({len(cap_en)} chars, need >=160) — explain every connected fact completely"
+    if len(cap_en) < 150:
+        return False, f"360° Revision Capsule (EN) is too rushed/short ({len(cap_en)} chars, need >=150) — explain every connected fact completely"
     if len(ck_en) < 80:
         return False, f"Confusion Killer (EN) is too short ({len(ck_en)} chars, need >=80) — give a clear, complete A vs B distinction"
-    if len(tz_en) < 180:
-        return False, f"Examiner's Trap Zone (EN) is too short ({len(tz_en)} chars, need >=180) — include 1-2 genuine topic-level PYQ traps"
+    if len(tz_en) < 170:
+        return False, f"Examiner's Trap Zone (EN) is too short ({len(tz_en)} chars, need >=170) — include 1-2 genuine topic-level PYQ traps"
     if "trap" not in tz_en_low:
         return False, "Examiner's Trap Zone (EN) must include 'Trap 1:' heading"
     if not (("myth" in tz_en_low or "common mistake" in tz_en_low) and ("reality" in tz_en_low or "truth" in tz_en_low)):
@@ -677,12 +900,12 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     ck_hi = kt_hi_plain[idx_ck_hi:idx_tz_hi].strip()
     tz_hi = kt_hi_plain[idx_tz_hi:].strip()
 
-    if len(cap_hi) < 130:
-        return False, f"360° रिवीज़न कैप्सूल (HI) बहुत छोटा है ({len(cap_hi)} अक्षर, कम से कम 130 चाहिए) — हर अतिरिक्त तथ्य को साफ़ और पूरा समझाएँ"
+    if len(cap_hi) < 120:
+        return False, f"360° रिवीज़न कैप्सूल (HI) बहुत छोटा है ({len(cap_hi)} अक्षर, कम से कम 120 चाहिए) — हर अतिरिक्त तथ्य को साफ़ और पूरा समझाएँ"
     if len(ck_hi) < 70:
         return False, f"कन्फ़्यूज़न किलर (HI) बहुत छोटा है ({len(ck_hi)} अक्षर, कम से कम 70 चाहिए) — पूरा अंतर स्पष्ट करें"
-    if len(tz_hi) < 150:
-        return False, f"एग्ज़ामिनर ट्रैप ज़ोन (HI) बहुत छोटा है ({len(tz_hi)} अक्षर, कम से कम 150 चाहिए) — 1-2 असली PYQ ट्रैप विस्तार से लिखें"
+    if len(tz_hi) < 140:
+        return False, f"एग्ज़ामिनर ट्रैप ज़ोन (HI) बहुत छोटा है ({len(tz_hi)} अक्षर, कम से कम 140 चाहिए) — 1-2 असली PYQ ट्रैप विस्तार से लिखें"
     if "ट्रैप" not in tz_hi and "trap" not in tz_hi.lower():
         return False, "एग्ज़ामिनर ट्रैप ज़ोन (HI) में 'ट्रैप 1:' शीर्षक साफ़ लिखें"
     has_myth_hi = any(k in tz_hi for k in ("भ्रम", "गलती", "मिथक", "भ्रांति", "गलत धारणा"))
@@ -703,7 +926,12 @@ GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD DEPTH & FORMAT EXAMPLE (Match this comple
 """
 
 
-def build_enrich_prompt(payload: list, single_item: bool, retry_feedback: str = "") -> str:
+def build_enrich_prompt(
+    payload: list,
+    single_item: bool,
+    retry_feedback: str = "",
+    live_web_brief: str = "",
+) -> str:
     data_str = json.dumps(payload[0] if single_item else payload, ensure_ascii=False)
     target_desc = "this SINGLE question" if single_item else f"ALL {len(payload)} questions (KEEP EQUAL FULL 360° DEPTH FROM Q1 THROUGH Q{len(payload)} — never shorten later items!)"
     return_desc = (
@@ -719,11 +947,28 @@ def build_enrich_prompt(payload: list, single_item: bool, retry_feedback: str = 
             f"Fix this completely now — never rush, skip any wrong option, or leave any introduced fact half-explained!\n"
         )
 
+    has_dynamic = any(isinstance(p, dict) and p.get("isDynamicDataQuestion") for p in payload)
+    dynamic_rule_block = ""
+    if has_dynamic:
+        web_section = ""
+        if live_web_brief:
+            web_section = (
+                "\nLIVE VERIFIED 2025-26 DATA BRIEF (Fetched via Google Search — TRUST THIS OVER OLD TRAINING DATA):\n"
+                f"{live_web_brief}\n"
+            )
+        dynamic_rule_block = f"""
+SPECIAL RULE FOR QUESTIONS MARKED `isDynamicDataQuestion: true` (DO NOT alter the style of normal static questions):
+- MAKE LATEST VERIFIED OFFICIAL DATA THE PRIMARY BASIS: For any question whose statistics, survey, count, ranking, or constitutional rule has changed since the exam year, lead clearly with the **latest verified official figure/rule** (with source & year).
+- SIMPLE 'THEN vs NOW' CLARITY: Briefly explain in 1-2 plain sentences what the official figure/rule was during the exam year (so the student understands why that option was right or starred then) and what the updated official figure/rule is today.
+- KEEP IT SIMPLE & CLUTTER-FREE: Avoid nested brackets, textbook-comparison clutter, and unnecessary arithmetic breakdowns. State only the 2-3 high-yield exam numbers clearly, and do NOT repeat the exact same statistics across every box.
+- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that plainly — NEVER invent fake 2025/2026 numbers.{web_section}
+"""
+
     return f"""You are a Senior Indian Competitive Exam Mentor specializing in BPSC, State PCS, SSC, RRB, CDS & NDA.
 Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for {target_desc} into complete, doubt-free **360° Deep Mentor** notes.
-{feedback_block}
+{feedback_block}{dynamic_rule_block}
 CRITICAL LOCK RULES:
-1. NEVER change `id` and NEVER contradict `lockedCorrectAnswer`. If `existingNoteReference` mentions a BPSC Starred (*) flawed option or commission dispute, preserve and clearly explain that exact fact!
+1. NEVER change `id` and NEVER contradict `lockedCorrectAnswer`. If `isStarredCommissionDispute` is true or `existingNoteReference` mentions a BPSC Starred (*) flawed option or commission dispute, explain that cleanly inside `whyCorrect` — NEVER print ugly `[BPSC Starred (*) — Flawed Options]` tags inside option labels!
 2. ZERO HALF-BAKED OR RUSHED FACTS: Whenever you mention ANY extra fact, term, law, scientist, or concept in `whyCorrect`, `whyWrong`, `360° Revision Capsule`, or `Confusion Killer`, explain it cleanly and completely (what it is, how it works, or why it differs) so the student NEVER has to leave the app and search Google to understand it.
 3. DO NOT INCLUDE `Next Exam Twist` OR `अगला संभावित सवाल` anywhere. Replace it strictly with `Examiner's Trap Zone` (`एग्ज़ामिनर ट्रैप ज़ोन`).
 4. NO FLASHY EMOJIS inside `keyTakeaway` headings — use clean plain HTML bold headings (`<b>360° Revision Capsule:</b>`, `<b>Confusion Killer:</b>`, `<b>Examiner's Trap Zone:</b>`).
@@ -732,15 +977,14 @@ CRITICAL LOCK RULES:
 
 EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
 
-1. `whyCorrect` (MUST be 3 full `•` bullets separated by `<br>`, >=260 chars EN / >=220 chars HI):
-   - Bullet 1 (`• <b>Concept:</b> ...` / `• <b>अवधारणा:</b> ...`): Complete definition of the core term/principle + why the locked correct answer wins.
-   - Bullet 2 (`• <b>Mechanism / Key Facts:</b> ...` / `• <b>प्रक्रिया / मुख्य तथ्य:</b> ...`): Detailed factual/formula/component/article breakdown leaving zero conceptual doubt.
-   - Bullet 3 (`• <b>Exam Application:</b> ...` / `• <b>परीक्षा अनुप्रयोग:</b> ...`): High-yield exam specifics/application directly tied to the answer (and commission dispute note if relevant).
+1. `whyCorrect` (Clear `•` bullets separated by `<br>`, >=240 chars EN / >=200 chars HI):
+   - For standard static/conceptual questions: 3 full bullets (`Concept`, `Mechanism / Key Facts`, `Exam Application`).
+   - For `isDynamicDataQuestion: true` items: 2-3 clean, bracket-free bullets (`Direct Answer & Latest Data`, `Then vs Now`, and `Commission Note` if starred/disputed).
 
 2. `whyWrong` (MUST give EVERY SINGLE wrong option its OWN separate `<br>` line — NEVER skip or merge ANY option!):
    - Format EN: `• <b>Option A (Name):</b> Why it is wrong + 1-2 genuine PYQ examples or clear exam identity.<br>• <b>Option C (Name):</b> ...`
    - Format HI: `• <b>विकल्प A (नाम):</b> गलत क्यों है + 1-2 असली परीक्षा उदाहरण / PYQ तथ्य।<br>• <b>विकल्प C (नाम):</b> ...`
-   - Even for "More than one of the above" / "None of the above", put each one on its OWN short bullet explaining why it does not apply here, and put deeper PYQ examples on every substantive option (>=90 chars EN / >=75 chars HI per substantive option).
+   - Even for "More than one of the above" / "None of the above", put each one on its OWN short bullet explaining why it does not apply here.
 
 3. `keyTakeaway` (EXACTLY 3 calm, complete sub-sections in this exact order — NO `Next Exam Twist`, NO rushed one-liners!):
    - Part 1: `<b>360° Revision Capsule:</b><br>• <b>Point 1 Title:</b> Complete, self-contained explanation.<br>• <b>Point 2 Title:</b> ...`
@@ -761,8 +1005,14 @@ QUESTION DATA:
 {data_str}"""
 
 
-# ================= QUEUE BUILDER =================
-def build_pending_queue(master: list, done_ids: set, order: str, include_legacy: bool):
+# ================= QUEUE BUILDERS =================
+def _matches_subject_filter(q: dict, subj_filter: str) -> bool:
+    if not subj_filter or subj_filter == "all":
+        return True
+    return str(q.get("subject") or "").strip().lower() == subj_filter
+
+
+def build_pending_queue(master: list, done_ids: set, order: str, include_legacy: bool, subj_filter: str):
     skipped_lang = 0
     latest_ready = 0
     pending_new = []
@@ -776,6 +1026,8 @@ def build_pending_queue(master: list, done_ids: set, order: str, include_legacy:
         subj = str(q.get("subject") or "").strip().lower()
         if subj in SKIP_SUBJECTS:
             skipped_lang += 1
+            continue
+        if not _matches_subject_filter(q, subj_filter):
             continue
 
         if qid not in done_ids:
@@ -795,17 +1047,55 @@ def build_pending_queue(master: list, done_ids: set, order: str, include_legacy:
     return combined, pending_new, pending_legacy, kind_by_id, skipped_lang, latest_ready
 
 
+def build_dynamic_refresh_queue(master: list, dynamic_refreshed_ids: set, order: str, subj_filter: str):
+    skipped_lang = 0
+    already_refreshed = 0
+    pending_dynamic = []
+    kind_by_id = {}
+    reason_by_id = {}
+
+    for i, q in enumerate(master):
+        qid = str(q.get("id") or "").strip()
+        if not qid:
+            continue
+        subj = str(q.get("subject") or "").strip().lower()
+        if subj in SKIP_SUBJECTS:
+            skipped_lang += 1
+            continue
+        if not _matches_subject_filter(q, subj_filter):
+            continue
+
+        is_dyn, dyn_reason = is_dynamic_data_question(q)
+        if not is_dyn:
+            continue
+
+        if qid in dynamic_refreshed_ids:
+            already_refreshed += 1
+            continue
+
+        pending_dynamic.append(i)
+        kind_by_id[qid] = "DYN-REFRESH"
+        reason_by_id[qid] = dyn_reason
+
+    if order == "newest_first":
+        pending_dynamic.reverse()
+
+    return pending_dynamic, kind_by_id, reason_by_id, skipped_lang, already_refreshed
+
+
 # ================= SHARED QUEUE RUNNER =================
 def run_queue_phase(
     queue_indices: list[int],
     phase_label: str,
     switcher: CleanModelSwitcher,
+    search_helper: LiveSearchHelper | None,
     cur_sleep: float,
     allow_lite_fallback: bool,
     has_next_phase: bool,
     api_key: str,
     master: list,
     done_ids: set,
+    dynamic_refreshed_ids: set,
     id_to_idx: dict,
     kind_by_id: dict,
     route_reason_by_id: dict,
@@ -856,8 +1146,14 @@ def run_queue_phase(
         )
 
         try:
+            # Selective Live Google Search ONLY if 1+ questions in this batch are dynamic data questions!
+            dynamic_in_batch = [q for q in batch_qs if is_dynamic_data_question(q)[0]]
+            live_brief = ""
+            if dynamic_in_batch and search_helper is not None:
+                live_brief = search_helper.fetch_updates_for_questions(dynamic_in_batch, global_deadline_ts)
+
             payload = build_batch_payload(batch_qs)
-            prompt = build_enrich_prompt(payload, single_item)
+            prompt = build_enrich_prompt(payload, single_item, live_web_brief=live_brief)
             results, used_model = switcher.generate_enriched(
                 prompt,
                 phase_deadline_ts=phase_deadline_ts,
@@ -875,7 +1171,7 @@ def run_queue_phase(
                     if not ok:
                         print(f"   🔁 [LITE] Quality gate rejected ({reason}) — retrying once...", flush=True)
                         time.sleep(cur_sleep)
-                        retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason)
+                        retry_prompt = build_enrich_prompt(payload, True, retry_feedback=reason, live_web_brief=live_brief)
                         results, used_model = switcher.generate_enriched(
                             retry_prompt,
                             phase_deadline_ts=phase_deadline_ts,
@@ -903,6 +1199,8 @@ def run_queue_phase(
                 target["keyTakeaway"] = format_bilingual_rich(item["keyTakeaway"])
                 target["didYouKnow"] = format_bilingual_rich(item["didYouKnow"])
                 done_ids.add(qid)
+                if is_dynamic_data_question(target)[0]:
+                    dynamic_refreshed_ids.add(qid)
                 batch_updated += 1
 
                 kind = kind_by_id.get(qid, "NEW")
@@ -932,11 +1230,11 @@ def run_queue_phase(
 
             if batch_updated > 0:
                 save_master_questions(master)
-                save_enrich_progress(done_ids)
+                save_enrich_progress(done_ids, dynamic_refreshed_ids)
                 ready_now = latest_ready_start + run_state["upgraded_new"] + run_state["upgraded_legacy"]
                 print(
                     f"   ↳ Upgraded {batch_updated}/{len(batch_qs)} via [{used_model}] "
-                    f"| Latest Trap-Zone Ready: {ready_now}/{total_eligible}",
+                    f"| Ready: {ready_now}/{total_eligible}",
                     flush=True,
                 )
 
@@ -974,7 +1272,6 @@ def run_queue_phase(
                     )
                 return
 
-            # code == "ALL_MODELS_QUOTA_REACHED"
             if current_tier == "high" and allow_lite_fallback:
                 print("\n" + "!" * 68, flush=True)
                 print("🔓 ALL HIGH MODELS HIT DAILY QUOTA! Now unlocking Tier 2: Lite-Micro (1 Q/call).", flush=True)
@@ -1007,16 +1304,110 @@ def main():
     global_deadline_ts = run_start + MAX_RUN_SECONDS
 
     master = load_master_questions()
-    done_ids = load_enrich_progress()
+    done_ids, dynamic_refreshed_ids = load_enrich_progress()
     id_to_idx = {str(q.get("id")): i for i, q in enumerate(master) if q.get("id")}
+    api_key = os.environ.get("GEMINI_API_KEY", "")
+    search_helper = LiveSearchHelper(api_key) if (ENABLE_LIVE_SEARCH and api_key.strip()) else None
 
+    run_state = {
+        "processed_attempts": 0,
+        "upgraded_new": 0,
+        "upgraded_legacy": 0,
+        "upgraded_deep": 0,
+        "upgraded_std": 0,
+        "skipped": 0,
+        "time_guard_hit": False,
+        "upgraded_log": [],
+    }
+
+    # ---------- SPECIAL MODE: REFRESH ONLY DYNAMIC DATA QUESTIONS ----------
+    if ENRICH_MODE == "refresh_dynamic_data":
+        pending_dyn, kind_by_id, reason_by_id, skipped_lang, already_refreshed = build_dynamic_refresh_queue(
+            master, dynamic_refreshed_ids, ENRICH_ORDER, SUBJECT_FILTER
+        )
+        total_dyn = len(pending_dyn) + already_refreshed
+        target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_dyn))
+
+        print(
+            f"📊 Master Bank: {len(master)} | Subject Filter: [{SUBJECT_FILTER}] | "
+            f"Dynamic Data Qs Found: {total_dyn} (Already Fresh: {already_refreshed}, Pending Refresh: {len(pending_dyn)}) | "
+            f"Mode: [refresh_dynamic_data] | Target This Run: {target_this_run}",
+            flush=True,
+        )
+
+        if not pending_dyn:
+            print(f"🎉 All dynamic data questions for subject [{SUBJECT_FILTER}] are already refreshed with latest 2025-26 data!", flush=True)
+            return
+
+        try:
+            print(
+                f"\n🌐 [REFRESH-DYNAMIC-DATA]: Updating {target_this_run} dynamic survey/stats/amendment Qs on HIGH-TIER (4 Qs/call + Live Google Search) "
+                f"| Static Qs completely untouched!",
+                flush=True,
+            )
+            high_sw = CleanModelSwitcher(
+                api_key,
+                HIGH_MODELS,
+                "HIGH-TIER",
+                HIGH_BATCH_SIZE,
+                HIGH_TIMEOUT_SEC,
+                max_busy_streak=8,
+            )
+            run_queue_phase(
+                queue_indices=pending_dyn,
+                phase_label="DYN",
+                switcher=high_sw,
+                search_helper=search_helper,
+                cur_sleep=HIGH_SLEEP_SEC,
+                allow_lite_fallback=False,
+                has_next_phase=False,
+                api_key=api_key,
+                master=master,
+                done_ids=done_ids,
+                dynamic_refreshed_ids=dynamic_refreshed_ids,
+                id_to_idx=id_to_idx,
+                kind_by_id=kind_by_id,
+                route_reason_by_id=reason_by_id,
+                run_state=run_state,
+                run_start=run_start,
+                phase_deadline_ts=global_deadline_ts,
+                global_deadline_ts=global_deadline_ts,
+                target_this_run=target_this_run,
+                total_eligible=total_dyn,
+                latest_ready_start=already_refreshed,
+            )
+        finally:
+            upgraded_log = run_state["upgraded_log"]
+            if upgraded_log:
+                print("\n" + "=" * 68, flush=True)
+                print(f"📋 DYNAMIC DATA REFRESHED LIST ({len(upgraded_log)} Qs):", flush=True)
+                print("=" * 68, flush=True)
+                for idx, row in enumerate(upgraded_log, start=1):
+                    path_lbl = " › ".join(x for x in (row["subject"], row["subSubject"], row["topic"]) if x)
+                    print(f"{idx}. [{row['kind']} | {row['model']}] {path_lbl} | {row['exam']} (ID: {row['id']})", flush=True)
+                    print(f"   HI: {row['q_hi']}", flush=True)
+                    print(f"   EN: {row['q_en']}", flush=True)
+                print("=" * 68, flush=True)
+
+            refreshed_now = already_refreshed + run_state["upgraded_new"]
+            rem_dyn = max(0, len(pending_dyn) - run_state["upgraded_new"])
+            s_calls = search_helper.search_calls_made if search_helper else 0
+            print(
+                f"\n✅ Dynamic Refresh Summary: +{run_state['upgraded_new']} Refreshed | "
+                f"Live Search Calls: {s_calls} | {run_state['skipped']} Skipped | "
+                f"Dynamic Fresh: {refreshed_now}/{total_dyn} | Remaining Dynamic: {rem_dyn} | "
+                f"Elapsed: {int(time.time() - run_start)}s",
+                flush=True,
+            )
+        return
+
+    # ---------- STANDARD MODES (smart_route / deep_high_only / std_lite_only / etc.) ----------
     pending_indices, pending_new, pending_legacy, kind_by_id, skipped_lang, latest_ready = build_pending_queue(
-        master, done_ids, ENRICH_ORDER, UPGRADE_LEGACY_TRAP
+        master, done_ids, ENRICH_ORDER, UPGRADE_LEGACY_TRAP, SUBJECT_FILTER
     )
 
     total_eligible = len(pending_indices) + latest_ready
 
-    # Pre-classify pending questions locally (0 API calls)
     deep_indices = []
     std_indices = []
     route_reason_by_id = {}
@@ -1038,7 +1429,7 @@ def main():
         target_this_run = min(MAX_QUESTIONS_PER_RUN, len(pending_indices))
 
     print(
-        f"📊 Master Bank: {len(master)} | Language Skipped: {skipped_lang} | "
+        f"📊 Master Bank: {len(master)} | Subject Filter: [{SUBJECT_FILTER}] | Language Skipped: {skipped_lang} | "
         f"Latest Trap-Zone Ready: {latest_ready} | Pending New: {len(pending_new)} | "
         f"Legacy Missing Trap Zone: {len(pending_legacy)} | "
         f"Smart Split -> Deep(High): {len(deep_indices)}, Standard(Lite): {len(std_indices)} | "
@@ -1066,18 +1457,6 @@ def main():
         )
         return
 
-    api_key = os.environ.get("GEMINI_API_KEY", "")
-    run_state = {
-        "processed_attempts": 0,
-        "upgraded_new": 0,
-        "upgraded_legacy": 0,
-        "upgraded_deep": 0,
-        "upgraded_std": 0,
-        "skipped": 0,
-        "time_guard_hit": False,
-        "upgraded_log": [],
-    }
-
     try:
         if ENRICH_MODE == "deep_high_only":
             print(
@@ -1097,12 +1476,14 @@ def main():
                 queue_indices=deep_indices,
                 phase_label="DEEP",
                 switcher=high_sw,
+                search_helper=search_helper,
                 cur_sleep=HIGH_SLEEP_SEC,
                 allow_lite_fallback=False,
                 has_next_phase=False,
                 api_key=api_key,
                 master=master,
                 done_ids=done_ids,
+                dynamic_refreshed_ids=dynamic_refreshed_ids,
                 id_to_idx=id_to_idx,
                 kind_by_id=kind_by_id,
                 route_reason_by_id=route_reason_by_id,
@@ -1126,12 +1507,14 @@ def main():
                 queue_indices=std_indices,
                 phase_label="STD",
                 switcher=lite_sw,
+                search_helper=None,
                 cur_sleep=LITE_SLEEP_SEC,
                 allow_lite_fallback=False,
                 has_next_phase=False,
                 api_key=api_key,
                 master=master,
                 done_ids=done_ids,
+                dynamic_refreshed_ids=dynamic_refreshed_ids,
                 id_to_idx=id_to_idx,
                 kind_by_id=kind_by_id,
                 route_reason_by_id=route_reason_by_id,
@@ -1145,7 +1528,6 @@ def main():
             )
 
         elif ENRICH_MODE == "smart_route":
-            # PHASE 1: Deep / Analytical / Statement / Conceptual Qs -> HIGH-TIER ONLY (NO Lite downgrade!)
             if deep_indices and run_state["processed_attempts"] < target_this_run and not run_state["time_guard_hit"]:
                 has_std_waiting = len(std_indices) > 0
                 phase1_deadline = min(global_deadline_ts, run_start + PHASE1_MAX_SECONDS) if has_std_waiting else global_deadline_ts
@@ -1167,12 +1549,14 @@ def main():
                     queue_indices=deep_indices,
                     phase_label="DEEP",
                     switcher=high_sw,
+                    search_helper=search_helper,
                     cur_sleep=HIGH_SLEEP_SEC,
                     allow_lite_fallback=False,
                     has_next_phase=has_std_waiting,
                     api_key=api_key,
                     master=master,
                     done_ids=done_ids,
+                    dynamic_refreshed_ids=dynamic_refreshed_ids,
                     id_to_idx=id_to_idx,
                     kind_by_id=kind_by_id,
                     route_reason_by_id=route_reason_by_id,
@@ -1185,7 +1569,6 @@ def main():
                     latest_ready_start=latest_ready,
                 )
 
-            # PHASE 2: Standard Factual Qs -> LITE-TIER (1 Q/call, full 360° depth + Quality Gate!)
             if std_indices and run_state["processed_attempts"] < target_this_run and not run_state["time_guard_hit"]:
                 print(f"\n⚡ PHASE 2 (SMART ROUTE): Enriching {len(std_indices)} Standard Factual Qs on LITE-TIER (1 Q/call, full 360° Gate)...", flush=True)
                 lite_sw = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_BATCH_SIZE, LITE_TIMEOUT_SEC)
@@ -1193,12 +1576,14 @@ def main():
                     queue_indices=std_indices,
                     phase_label="STD",
                     switcher=lite_sw,
+                    search_helper=None,
                     cur_sleep=LITE_SLEEP_SEC,
                     allow_lite_fallback=False,
                     has_next_phase=False,
                     api_key=api_key,
                     master=master,
                     done_ids=done_ids,
+                    dynamic_refreshed_ids=dynamic_refreshed_ids,
                     id_to_idx=id_to_idx,
                     kind_by_id=kind_by_id,
                     route_reason_by_id=route_reason_by_id,
@@ -1217,12 +1602,14 @@ def main():
                 queue_indices=pending_indices,
                 phase_label="ALL",
                 switcher=lite_sw,
+                search_helper=search_helper,
                 cur_sleep=LITE_SLEEP_SEC,
                 allow_lite_fallback=False,
                 has_next_phase=False,
                 api_key=api_key,
                 master=master,
                 done_ids=done_ids,
+                dynamic_refreshed_ids=dynamic_refreshed_ids,
                 id_to_idx=id_to_idx,
                 kind_by_id=kind_by_id,
                 route_reason_by_id=route_reason_by_id,
@@ -1236,18 +1623,19 @@ def main():
             )
 
         else:
-            # auto_hybrid or full_power
             high_sw = CleanModelSwitcher(api_key, HIGH_MODELS, "HIGH-TIER", HIGH_BATCH_SIZE, HIGH_TIMEOUT_SEC)
             run_queue_phase(
                 queue_indices=pending_indices,
                 phase_label="ALL",
                 switcher=high_sw,
+                search_helper=search_helper,
                 cur_sleep=HIGH_SLEEP_SEC,
                 allow_lite_fallback=(ENRICH_MODE == "auto_hybrid"),
                 has_next_phase=False,
                 api_key=api_key,
                 master=master,
                 done_ids=done_ids,
+                dynamic_refreshed_ids=dynamic_refreshed_ids,
                 id_to_idx=id_to_idx,
                 kind_by_id=kind_by_id,
                 route_reason_by_id=route_reason_by_id,
@@ -1278,11 +1666,13 @@ def main():
         rem_deep = max(0, len(deep_indices) - run_state["upgraded_deep"])
         rem_std = max(0, len(std_indices) - run_state["upgraded_std"])
         ready_now = latest_ready + total_upgraded
+        s_calls = search_helper.search_calls_made if search_helper else 0
         print(
             f"\n✅ Enricher Run Summary: +{total_upgraded} Upgraded "
             f"(New: {run_state['upgraded_new']}, Legacy: {run_state['upgraded_legacy']} | "
             f"Deep-High: {run_state['upgraded_deep']}, Std-Lite: {run_state['upgraded_std']}) | "
-            f"{run_state['skipped']} Skipped | Latest Ready: {ready_now}/{total_eligible} | "
+            f"Live Search Calls: {s_calls} | {run_state['skipped']} Skipped | "
+            f"Latest Ready: {ready_now}/{total_eligible} | "
             f"Remaining New: {rem_new} (Deep: {rem_deep}, Std: {rem_std}) | "
             f"Remaining Legacy: {rem_legacy} | Elapsed: {int(time.time() - run_start)}s",
             flush=True,
