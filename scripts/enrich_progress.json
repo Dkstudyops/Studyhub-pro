@@ -1,6 +1,6 @@
 {
-  "schema_version": "360_deep_mentor_v5.2_deep_high_only",
-  "enriched_count": 2007,
+  "schema_version": "360_deep_mentor_v5.3_dynamic_live_search",
+  "enriched_count": 2008,
   "enriched_ids": [
     "bpsc_aedo_p2_2026_1",
     "bpsc_aedo_p2_2026_10",
@@ -1512,6 +1512,7 @@
     "gc_geography_p62_6_3",
     "gc_geography_p63_1_1",
     "gc_geography_p63_2_2",
+    "gc_geography_p63_3_1",
     "gc_geography_p63_4_2",
     "gc_geography_p63_5_1",
     "gc_geography_p63_6_2",
@@ -2009,5 +2010,7 @@
     "q_1796741744223_97",
     "q_1796741744223_98",
     "q_1796741744223_99"
-  ]
+  ],
+  "dynamic_refreshed_count": 0,
+  "dynamic_refreshed_ids": []
 }
