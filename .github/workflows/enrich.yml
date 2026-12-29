@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Mode: smart_route (Auto), deep_high_only (High for Deep Qs only), std_lite_only (Lite for Factual only), auto_hybrid, full_power, or lite_micro"
+        description: "Mode: smart_route (Auto), deep_high_only (High Deep only), std_lite_only (Lite Factual only), refresh_dynamic_data (Update ONLY changing survey/stats Qs with Live Search), auto_hybrid, full_power, or lite_micro"
         required: true
         type: choice
         default: "smart_route"
@@ -12,11 +12,25 @@ on:
           - smart_route
           - deep_high_only
           - std_lite_only
+          - refresh_dynamic_data
           - auto_hybrid
           - full_power
           - lite_micro
+      subject_filter:
+        description: "Filter by subject (use Geography/Polity/Economy with refresh_dynamic_data, or All for everything)"
+        required: true
+        type: choice
+        default: "All"
+        options:
+          - All
+          - Geography
+          - Polity
+          - Economy
+          - Science
+          - History
+          - Current Affairs
       max_questions:
-        description: "Target questions for this run (100 recommended; 70 on std_lite_only)"
+        description: "Target questions for this run (100 recommended; 40-60 on refresh_dynamic_data)"
         required: true
         default: "100"
       order:
@@ -56,6 +70,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ENRICH_MODE: ${{ github.event.inputs.mode }}
+          SUBJECT_FILTER: ${{ github.event.inputs.subject_filter }}
           MAX_QUESTIONS: ${{ github.event.inputs.max_questions }}
           ENRICH_ORDER: ${{ github.event.inputs.order }}
         run: python scripts/enrich.py
@@ -70,7 +85,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No new changes to commit."
           else
-            git commit -m "Auto-Enricher (${{ github.event.inputs.mode }}): Upgraded explanations to 360° Deep Mentor"
+            git commit -m "Auto-Enricher (${{ github.event.inputs.mode }} | ${{ github.event.inputs.subject_filter }}): Upgraded explanations to 360° Deep Mentor"
             git push
           fi
-          
