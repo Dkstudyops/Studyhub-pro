@@ -31,7 +31,7 @@ if AGENT_MODE not in ("smart_route", "auto_hybrid", "full_power", "lite_micro"):
 MAX_PAGES_PER_RUN = max(1, int(os.environ.get("MAX_PAGES", "15")))
 MAX_RUN_SECONDS = 1200    # 20-min safety guard (plenty of buffer before 35-min GitHub limit)
 
-# Tier 1: Full-Power High Models (only active buckets; dropped unavailable gemini-3-flash)
+# Tier 1: Full-Power High Models (only active buckets)
 HIGH_MODELS = [
     "gemini-4-hydrogen",
     "gemini-helium",
@@ -85,6 +85,7 @@ class ExtractedQuestion(BaseModel):
     subSubject: str
     topic: str
     difficulty: str
+    isStarred: bool = False
     q: BilingualText
     options: BilingualOptions
     correct: int
@@ -145,7 +146,6 @@ class CleanModelSwitcher:
         if not candidates:
             return None, 0
 
-        # Stay on currently working active_model unless alternate explicitly requested or cooling down
         if (
             not prefer_alternate
             and self.active_model in candidates
@@ -354,6 +354,48 @@ def extract_clean_year(raw_year: str, raw_date: str, raw_exam: str, fallback_yea
     return ""
 
 
+def clean_option_text(text: str) -> tuple[str, bool]:
+    """Strips spoiler tags ([BPSC Starred (*) — Flawed Options]) from options and returns (clean_text, had_spoiler)."""
+    if not text:
+        return "", False
+    orig = str(text).strip()
+    s = re.sub(
+        r"\s*\[[^\]]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित|\(\*\))[^\]]*\]",
+        "",
+        orig,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(
+        r"\s*\([^\)]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित)[^\)]*\)",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(r"\s*\(\*\)\s*", " ", s)
+    s = re.sub(r"\s*[—–\-:]\s*(?:BPSC\s*Starred|Starred|Flawed\s*Options?|त्रुटिपूर्ण\s*विकल्प).*$", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s, (s != orig)
+
+
+def strip_duplicate_options_from_stem(text: str, opt_list: list[str] | None) -> str:
+    if not text or not opt_list or len(opt_list) < 2:
+        return text
+    s = str(text)
+    opt0 = clean_option_text(opt_list[0])[0].lower()[:20].strip()
+    opt1 = clean_option_text(opt_list[1])[0].lower()[:20].strip()
+    if not opt0 or not opt1:
+        return s
+
+    m = re.search(r"(?:^|\n|<br\s*/?>|\s)\(?[aAकअ]\)[\.\)]?\s+", s)
+    if not m:
+        return s
+    tail = s[m.start():]
+    tail_low = clean_option_text(re.sub(r"<[^>]+>", " ", tail))[0].lower()
+    if opt0 in tail_low and opt1 in tail_low and re.search(r"\(?[bBखब]\)[\.\)]?\s+", tail):
+        return s[:m.start()].strip()
+    return s
+
+
 def format_rich_html(text: str) -> str:
     if not text:
         return ""
@@ -367,14 +409,20 @@ def format_rich_html(text: str) -> str:
     return s.strip()
 
 
-def format_question_html(text: str) -> str:
+def format_question_html(text: str, opt_list: list[str] | None = None) -> str:
     """Formats statement-based, Assertion-Reason, and Match-the-Following questions cleanly with <br>."""
     if not text:
         return ""
-    s = str(text).strip()
+    s = strip_duplicate_options_from_stem(str(text).strip(), opt_list)
     s = s.replace("$$", "").replace("$", "")
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
+    s = re.sub(
+        r"\s*\[[^\]]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित|\(\*\))[^\]]*\]",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
 
     has_numbered_stmts = bool(re.search(r"(?:^|[\s:।.;\n])1\.\s+", s) and re.search(r"[\s:।.;\n]2\.\s+", s))
     has_paren_stmts = bool(re.search(r"(?:^|[\s:।.;\n])\(1\)\s+", s) and re.search(r"[\s:।.;\n]\(2\)\s+", s))
@@ -558,12 +606,23 @@ def sanitize_and_merge(
         if not q_obj or not opts:
             continue
 
-        en_opts = opts.get("en", []) if isinstance(opts, dict) else (opts if isinstance(opts, list) else [])
-        hi_opts = opts.get("hi", []) if isinstance(opts, dict) else en_opts
-        if len(en_opts) < 4:
+        raw_en_opts = opts.get("en", []) if isinstance(opts, dict) else (opts if isinstance(opts, list) else [])
+        raw_hi_opts = opts.get("hi", []) if isinstance(opts, dict) else raw_en_opts
+        if len(raw_en_opts) < 4:
             continue
-        if len(hi_opts) != len(en_opts):
-            hi_opts = en_opts
+        if len(raw_hi_opts) != len(raw_en_opts):
+            raw_hi_opts = raw_en_opts
+
+        # Clean any spoiler tags out of options so quiz UI never leaks the answer!
+        en_opts, hi_opts = [], []
+        had_spoiler = bool(item.get("isStarred", False))
+        for eo, ho in zip(raw_en_opts, raw_hi_opts):
+            c_eo, s1 = clean_option_text(str(eo))
+            c_ho, s2 = clean_option_text(str(ho))
+            en_opts.append(c_eo or str(eo).strip())
+            hi_opts.append(c_ho or str(ho).strip())
+            if s1 or s2:
+                had_spoiler = True
 
         correct = item.get("correct", 0)
         if not isinstance(correct, int) or correct < 0 or correct >= len(en_opts):
@@ -618,16 +677,19 @@ def sanitize_and_merge(
             "year": clean_year,
             "shift": clean_shift,
             "q": {
-                "en": format_question_html(q_obj.get("en") or q_obj.get("hi") or ""),
-                "hi": format_question_html(q_obj.get("hi") or q_obj.get("en") or ""),
+                "en": format_question_html(q_obj.get("en") or q_obj.get("hi") or "", en_opts),
+                "hi": format_question_html(q_obj.get("hi") or q_obj.get("en") or "", hi_opts),
             },
-            "options": {"en": [str(x).strip() for x in en_opts], "hi": [str(x).strip() for x in hi_opts]},
+            "options": {"en": en_opts, "hi": hi_opts},
             "correct": correct,
             "whyCorrect": format_bilingual_rich(item.get("bookExplanation")),
             "whyWrong": {"en": "", "hi": ""},
             "keyTakeaway": {"en": "", "hi": ""},
             "didYouKnow": {"en": "", "hi": ""},
         }
+
+        if had_spoiler:
+            clean_q["isStarred"] = True
 
         if subj in ("Science", "History", "Geography"):
             clean_q["subSubject"] = str(item.get("subSubject") or "").strip()
@@ -692,28 +754,27 @@ Your ONLY job is 100% accurate extraction, clean bilingual formatting (`en` + na
 (Deep 360° explanations & Examiner's Trap Zone will be added separately by Agent 2 — do NOT write long essays here!)
 {subj_hint_note}{carry_note}{topics_note}
 STRICT EXTRACTION RULES:
-1. ZERO-SKIP RULE: Extract EVERY complete MCQ on this page. Ignore ONLY orphan explanation text at the very top of a column left over from the previous page.
-2. CLEAN MULTI-LINE QUESTION FORMATTING (`<br>` REQUIRED FOR STATEMENTS & LISTS):
-   - NEVER merge numbered statements, Assertion-Reason, or Match-the-Following into a single cramped paragraph!
-   - Always separate with `<br>` in BOTH `q.en` and `q.hi`:
-     * Statement questions:
-       `Consider the following statements:<br>1. First statement...<br>2. Second statement...<br>Which of the above statements is/are correct?`
-       `निम्नलिखित कथनों पर विचार कीजिए:<br>1. पहला कथन...<br>2. दूसरा कथन...<br>उपर्युक्त में से कौन-सा/से कथन सही है/हैं?`
-     * Assertion-Reason:
-       `Assertion (A): ...<br>Reason (R): ...<br>Select the correct answer using the code given below:`
-       `कथन (A): ...<br>कारण (R): ...<br>नीचे दिए गए कूट से सही उत्तर चुनिए:`
-     * Match-the-Following:
-       Put `List-I` / `List-II` (`सूची-I` / `सूची-II`) pairs clearly on separate `<br>` lines so every pair is easy to read on a phone screen.
-3. STARRED (*) & DISPUTED QUESTIONS — NEVER SKIP:
-   - If marked `उत्तर-(*)` because all 4 printed options are wrong/incomplete, keep the 4 printed options and append a 5th option:
-     en: "None of the above [BPSC Starred (*) — Flawed Options]"
-     hi: "उपर्युक्त में से कोई नहीं [BPSC स्टार-चिह्नित (*) — त्रुटिपूर्ण विकल्प]"
-     Set `correct = 4`, and clearly note the true factual answer AND why the printed options were flawed inside `bookExplanation`.
-   - If marked `उत्तर-(*)` because multiple printed options are right (and no "More than one" option exists), append a 5th option:
-     en: "More than one of the above [BPSC Starred (*)]"
-     hi: "उपर्युक्त में से एक से अधिक [BPSC स्टार-चिह्नित (*)]"
-     Set `correct = 4`, and note both valid options inside `bookExplanation`.
-   - If marked with dual answers like `(b) & (d)`, set `correct` to the commission's official accepted option and note both valid options inside `bookExplanation`.
+1. ZERO-SKIP RULE (EXCEPT COMPLETELY DEAD OLD CURRENT AFFAIRS):
+   - Extract EVERY complete MCQ on this page — keep ALL History, Polity, Geography, Economy, Science, and conceptual/statistical PYQs (even older ones like 1990s coastline/census/mineral/amendment questions, because Agent 2 will update their explanations with current data).
+   - Skip ONLY:
+     (a) Orphan explanation text at the very top of a column left over from the previous page.
+     (b) Completely obsolete one-off old Current Affairs trivia from pre-2020 with ZERO static syllabus value (e.g. "Who won the 1998 Filmfare Award?", "What was the fiscal deficit estimate in the 1996-97 Bihar budget?", "Who was the chief guest on Republic Day 2004?").
+2. CLEAN QUESTION STEM — NEVER DUPLICATE OPTIONS INSIDE `q`:
+   - Put ONLY the question stem (and numbered statements / Assertion-Reason / Match List-I & List-II) inside `q.en` and `q.hi`. NEVER copy `(a)... (b)... (c)... (d)...` answer choices into `q`!
+   - NEVER merge numbered statements, Assertion-Reason, or Match-the-Following into a single cramped paragraph. Separate with `<br>`:
+     * Statement questions: `Consider the following statements:<br>1. First statement...<br>2. Second statement...<br>Which of the above statements is/are correct?`
+     * Assertion-Reason: `Assertion (A): ...<br>Reason (R): ...<br>Select the correct answer using the code given below:`
+     * Match-the-Following: Put `List-I` / `List-II` (`सूची-I` / `सूची-II`) pairs cleanly on separate `<br>` lines.
+3. STARRED (*) & DISPUTED QUESTIONS — ZERO SPOILER TAGS IN OPTIONS:
+   - NEVER write `[BPSC Starred (*) — Flawed Options]`, `(*)`, or `[BPSC स्टार-चिह्नित]` inside `q` or inside ANY option! Options must look completely clean during a mock test.
+   - If marked `उत्तर-(*)` because all 4 printed options are wrong/incomplete: keep the 4 printed options as-is, append a clean 5th option:
+     en: `"None of the above"`, hi: `"उपर्युक्त में से कोई नहीं"`
+     Set `correct = 4`, set `isStarred = true`, and explain the true answer & why the commission starred the question inside `bookExplanation`.
+   - If marked `उत्तर-(*)` because multiple printed options are right (and no "More than one" option exists): append a clean 5th option:
+     en: `"More than one of the above"`, hi: `"उपर्युक्त में से एक से अधिक"`
+     Set `correct = 4`, set `isStarred = true`, and note both valid options inside `bookExplanation`.
+   - If marked with dual answers like `(b) & (d)`, set `correct` to the commission's official accepted option, set `isStarred = true`, and note both valid options inside `bookExplanation`.
+   - For all normal non-starred questions, set `isStarred = false`.
 4. EXACT EXAM & YEAR TAGGING (NO DOTS):
    - Always write `BPSC` (never `B.P.S.C.`), `64th BPSC`, `71st BPSC`, `BPSC CDPO`, `BPSC BAO`, `BSSC`, `RRB NTPC`, `RRB Group D`, `SSC CGL`, `SSC CHSL`.
    - Normalize Teacher exams cleanly:
@@ -733,7 +794,7 @@ STRICT EXTRACTION RULES:
      * If `subject == "Geography"` -> strictly one of `"Indian"`, `"World"`, `"Physical & Env"`.
      * For all other subjects (`Polity`, `Economy`, `Current Affairs`, `English Language`, `Hindi Language`) -> `""`.
    - `topic`: clean standard English chapter/topic name (reuse exact name from EXISTING MASTER TOPIC NAMES whenever applicable).
-   - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"` (mark multi-statement, Assertion-Reason, Match-the-Following, or conceptual nuance questions as `"Hard"` or `"Moderate"` accurately).
+   - `difficulty`: `"Easy"`, `"Moderate"`, or `"Hard"`.
    - `correct`: 0-based index (0=A, 1=B, 2=C, 3=D, 4=E). Preserve original `qNum`. Double-check that `options.en` and `options.hi` have the exact same number of items and exact same option order!"""
 
     return switcher.generate_extracted(
@@ -751,7 +812,6 @@ def main():
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     DONE_DIR.mkdir(parents=True, exist_ok=True)
 
-    # One-time auto-split if legacy data/questions.js is still present
     migrated = migrate_if_needed()
 
     master = load_all_questions()
@@ -766,7 +826,6 @@ def main():
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
 
-    # In smart_route & lite_micro, Agent 1 runs on Lite-Tier so 100% of High-Tier quota is saved for Agent 2's Deep Qs!
     if AGENT_MODE in ("smart_route", "lite_micro"):
         current_tier = "lite"
         switcher = CleanModelSwitcher(api_key, LITE_MODELS, "LITE-TIER", LITE_TIMEOUT_SEC)
@@ -840,7 +899,6 @@ def main():
                         existing_topics,
                     )
 
-                    # Smart Lite safety retry: if 0 Qs extracted on one Lite model, retry once on alternate Lite model
                     if not extracted and current_tier == "lite" and (deadline_ts - time.time()) > 30:
                         print("     🔁 Got 0 Qs on first pass — retrying once on alternate Lite model...", flush=True)
                         time.sleep(cur_sleep)
