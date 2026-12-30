@@ -84,6 +84,11 @@ EN_TRAP_KEYS = ("examiner's trap zone", "examiner’s trap zone", "examiner trap
 HI_CONF_KEYS = ("कन्फ़्यूज़न किलर", "कन्फ्यूजन किलर", "confusion killer")
 HI_TRAP_KEYS = ("एग्ज़ामिनर ट्रैप ज़ोन", "एग्जामिनर ट्रैप जोन", "ट्रैप ज़ोन", "ट्रैप जोन", "trap zone")
 
+ROBOTIC_BULLET_PREFIX_RX = re.compile(
+    r"(?:^|<br>)\s*[•\-\*]?\s*(?:<b>)?\s*(?:Direct\s+Answer(?:\s*(?:&|and)\s*Latest\s*(?:Data|Update))?|Then\s+vs\.?\s+Now(?:\s+Clarity)?|Exam\s+Impact|सीधा\s+उत्तर(?:\s*(?:और|एवं)\s*ताज़ा\s*(?:आँकड़ा|अपडेट))?|तब\s+बनाम\s+अब)\s*:?",
+    re.IGNORECASE,
+)
+
 
 # ================= STRICT OUTPUT SCHEMA =================
 class BilingualText(BaseModel):
@@ -410,7 +415,7 @@ def load_enrich_progress() -> tuple[set, set]:
 def save_enrich_progress(done_ids: set, dynamic_refreshed_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v5.3_dynamic_live_search",
+        "schema_version": "360_deep_mentor_v5.4_editorial_premium",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
         "dynamic_refreshed_count": len(dynamic_refreshed_ids),
@@ -516,7 +521,6 @@ def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
     topic_low = str(q.get("topic") or "").lower()
     full_ctx = f"{q_comb} {topic_low}"
 
-    # 1. Geography & Environment surveys, lengths, census, production, biodiversity counts
     geo_dynamic = (
         "coastline", "coastal length", "तटरेखा", "तटीय लंबाई", "समुद्र तट की लंबाई",
         "census", "जनगणना", "population", "जनसंख्या", "literacy", "साक्षरता",
@@ -534,7 +538,6 @@ def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
     if any(k in full_ctx for k in geo_dynamic):
         return True, "Dynamic-Geo/Survey"
 
-    # 2. Economy statistics, policy rates, rankings, budget, poverty, schemes
     eco_dynamic = (
         "gdp", "gnp", "per capita income", "प्रति व्यक्ति आय", "growth rate", "विकास दर",
         "fiscal deficit", "राजकोषीय घाटा", "inflation", "मुद्रास्फीति", "repo rate", "रेपो दर",
@@ -552,7 +555,6 @@ def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
     if any(k in q_comb for k in ("finance commission", "वित्त आयोग", "human development index", "rank of india", "भारत की रैंक", "maharatna", "महारत्न", "economic survey", "आर्थिक सर्वेक्षण")):
         return True, "Dynamic-Economy"
 
-    # 3. Polity changing counts, latest amendments, seats, judges, status changes
     pol_dynamic = (
         "how many amendments", "total amendments", "latest amendment", "constitutional amendment",
         "कुल संविधान संशोधन", "संविधान संशोधन", "नवीनतम संशोधन",
@@ -569,7 +571,6 @@ def is_dynamic_data_question(q: dict) -> tuple[bool, str]:
     if subj == "polity" and any(k in full_ctx for k in pol_dynamic):
         return True, "Dynamic-Polity"
 
-    # 4. Current Affairs or Space/ISRO mission updates
     if subj == "current affairs":
         return True, "Dynamic-CurrentAffairs"
     if subj == "science" and any(k in q_comb for k in ("chandrayaan", "gaganyaan", "aditya-l1", "isro", "चंद्रयान", "गगनयान", "आदित्य-एल1", "supercomputer", "सुपरकंप्यूटर")):
@@ -585,7 +586,6 @@ def is_deep_analytical(q: dict) -> tuple[bool, str]:
       - (True, reason)  -> Route ONLY to HIGH-TIER models (4 Qs/call, never downgraded to Lite)
       - (False, reason) -> Route to LITE-TIER models (1 Q/call, full 360° prompt & quality gate)
     """
-    # Always route dynamic data questions to High-Tier so they get Live Search + accurate Then-vs-Now synthesis
     is_dyn, dyn_reason = is_dynamic_data_question(q)
     if is_dyn:
         return True, dyn_reason
@@ -819,11 +819,13 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     dyk_en = format_rich_html(item["didYouKnow"]["en"])
     dyk_hi = format_rich_html(item["didYouKnow"]["hi"])
 
-    # 1. Strict whyCorrect depth & structure (EN + HI)
+    # 1. Strict whyCorrect depth, natural headings & zero robotic meta-labels (EN + HI)
+    if ROBOTIC_BULLET_PREFIX_RX.search(wc_en) or ROBOTIC_BULLET_PREFIX_RX.search(wc_hi):
+        return False, "whyCorrect uses robotic meta-labels ('Direct Answer', 'Then vs Now', 'Exam Impact') — replace with natural topic/term headings (e.g., 'Overall Sex Ratio:', 'Child Sex Ratio:', 'Updated Official Data:')"
     if len(_plain_text(wc_en)) < 240 or wc_en.count("<br>") < 1:
-        return False, "whyCorrect.en is too short — write complete, crystal-clear bullet points (>=240 chars)"
+        return False, "whyCorrect.en is too short — define key terms naturally and give complete explanation (>=240 chars)"
     if len(_plain_text(wc_hi)) < 200 or wc_hi.count("<br>") < 1:
-        return False, "whyCorrect.hi बहुत छोटा है — साफ़ और पूरे बुलेट लिखें"
+        return False, "whyCorrect.hi बहुत छोटा है — मुख्य शब्दों की परिभाषा और पूरा कारण साफ़ बुलेट्स में लिखें"
 
     # 2. Strict whyWrong: EVERY wrong option on its OWN bullet FIRST, then proportional depth
     wrong_indices = []
@@ -917,12 +919,18 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
 
 
 # ================= 360° + EXAMINER'S TRAP ZONE GOLD ANCHOR =================
-GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD DEPTH & FORMAT EXAMPLE (Match this completeness — zero rushed fragments, zero emojis inside labels):
-- whyCorrect.en: "• <b>Concept (Mutualism):</b> A positive symbiotic relationship (+/+) where both organisms gain essential benefits required for survival.<br>• <b>Composite Structure of Lichen:</b> Lichen is formed by a <b>Fungus (Mycobiont)</b> and an <b>Alga or Cyanobacterium (Phycobiont)</b> living tightly together.<br>• <b>Division of Labour:</b> The algal partner contains chlorophyll and makes <b>food (carbohydrates)</b> through photosynthesis, while the fungal partner gives <b>structural shelter</b> and absorbs <b>water and minerals</b>."
+GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD EDITORIAL EXAMPLES (Publish-ready, student-friendly — ZERO robotic meta-labels like 'Direct Answer:' or 'Then vs Now Clarity:'):
+
+EXAMPLE 1 (Conceptual / Static):
+- whyCorrect.en: "• <b>Mutualism:</b> A positive symbiotic relationship (+/+) in which both organisms gain essential benefits needed for survival.<br>• <b>Composite Structure of Lichen:</b> Lichen is formed by a <b>Fungus (Mycobiont)</b> and an <b>Alga or Cyanobacterium (Phycobiont)</b> living tightly together.<br>• <b>Division of Labour:</b> The algal partner contains chlorophyll and produces <b>food (carbohydrates)</b> through photosynthesis, while the fungal partner provides <b>structural shelter</b> and absorbs <b>water and minerals</b>."
 - whyWrong.en: "• <b>Option A (Parasitism | +/-):</b> One organism benefits while harming its host. <b>PYQ Examples:</b> Cuscuta (Amarbel) on plants, Plasmodium (malaria), Tapeworm.<br>• <b>Option C (Commensalism | +/0):</b> One benefits while the other is neither helped nor harmed. <b>PYQ Examples:</b> Orchid on a mango branch, Barnacles on whales, Cattle Egret.<br>• <b>Option D (Conversion):</b> Not a biological or ecological interaction type."
 - keyTakeaway.en: "<b>360° Revision Capsule:</b><br>• <b>SO₂ Air Pollution Bio-indicator:</b> Lichens have no waxy outer cuticle, so they absorb dissolved sulphur dioxide (SO₂) straight from rainwater and air and die in polluted industrial zones—hence their absence flags poor air quality.<br>• <b>Litmus Dye Source:</b> Natural red and blue litmus paper used in labs to test acids and bases is extracted from <i>Roccella</i> lichen (acids turn blue litmus red; bases turn red litmus blue).<br>• <b>Pioneer Species:</b> On bare rocky surfaces, lichens secrete weak acids that weather rock into soil, initiating primary ecological succession.<br><b>Confusion Killer:</b><br>• <b>Lichen</b> (Fungus + Alga — both benefit, +/+) vs <b>Mycorrhiza</b> (Fungus + roots of higher plants like pine/orchids — fungus supplies phosphorus/water while the plant gives sugars, +/+) vs <b>Commensalism</b> (e.g., Orchid on a mango branch — orchid gets sunlight/support, mango tree is unaffected, +/0).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Lichen is NOT a True Plant or Moss</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants classify species with 'moss' in their name—like Reindeer Moss (<i>Cladonia</i>) and Iceland Moss (<i>Cetraria</i>)—as bryophytes (true mosses).<br><b>Reality:</b> Despite their names, Reindeer Moss and Iceland Moss are <b>lichens</b> (fungal-algal partnerships), whereas true mosses (bryophytes) are <i>Funaria</i> and <i>Sphagnum</i>.<br><b>Trap 2: SO₂ Indicator vs General Pollution / Nitrogen Fixation Trap</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Students assume lichens detect CO₂/CO or that all lichens fix atmospheric nitrogen.<br><b>Reality:</b> Lichens specifically indicate <b>SO₂ pollution</b> (not CO₂), and only lichens containing <b>cyanobacteria</b> (blue-green algae) as the algal partner can fix atmospheric nitrogen."
 - keyTakeaway.hi: "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>SO₂ वायु प्रदूषण जैव-सूचक:</b> लाइकेन पर पानी रोकने वाली मोमी बाहरी परत (Cuticle) नहीं होती, इसलिए यह वर्षा व हवा से घुली सल्फ़र डाइऑक्साइड (SO₂) को सीधे सोखकर मर जाता है—औद्योगिक शहरों में इसका न होना प्रदूषण का संकेत है।<br>• <b>लिटमस पेपर का स्रोत:</b> प्रयोगशाला में अम्ल-क्षार जाँचने वाला प्राकृतिक लिटमस पेपर <i>Roccella</i> नामक लाइकेन से बनता है (अम्ल नीले लिटमस को लाल और क्षार लाल को नीला करता है)।<br>• <b>अग्रणी प्रजाति (Pioneer Species):</b> नग्न चट्टानों पर लाइकेन हल्के अम्ल छोड़कर चट्टान को मिट्टी में बदलता है और प्राथमिक पारिस्थितिक अनुक्रमण की शुरुआत करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लाइकेन</b> (कवक + शैवाल, दोनों को लाभ +/+) बनाम <b>माइकोराइज़ा</b> (कवक + उच्च पौधे की जड़ जैसे चीड़ — कवक पानी व फॉस्फोरस देता है और पौधा भोजन, +/+) बनाम <b>सहभोजिता</b> (जैसे आम पर ऑर्किड — ऑर्किड को सहारा/धूप मिलती है, आम अप्रभावित, +/0)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'मॉस' नाम वाले सभी जीव मॉस (ब्रायोफाइटा) नहीं होते</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र 'रेनडियर मॉस' (<i>Cladonia</i>) और 'आइसलैंड मॉस' (<i>Cetraria</i>) के नाम में मॉस देखकर उन्हें ब्रायोफाइटा मान लेते हैं।<br><b>सत्य:</b> नाम के बावजूद ये दोनों वास्तव में <b>लाइकेन</b> (कवक-शैवाल संबंध) हैं, जबकि असली मॉस (ब्रायोफाइटा) <i>Funaria</i> और <i>Sphagnum</i> हैं।<br><b>ट्रैप 2: SO₂ संकेतक बनाम नाइट्रोजन स्थिरीकरण</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि लाइकेन CO₂ प्रदूषण बताता है और हर लाइकेन नाइट्रोजन स्थिरीकरण करता है।<br><b>सत्य:</b> लाइकेन मुख्यतः <b>SO₂ प्रदूषण</b> का सूचक है (CO₂ का नहीं), और केवल वे लाइकेन जिनमें <b>सायनोबैक्टीरिया</b> (नील-हरित शैवाल) शामिल होता है, नाइट्रोजन स्थिरीकरण करते हैं।"
 - didYouKnow.en: "During the 19th-century Industrial Revolution in Britain, SO₂ soot killed pale lichens on tree bark, turning trunks dark and favoring dark peppered moths (<i>Biston betularia</i>) over pale ones—linking lichen ecology directly to Darwinian natural selection (industrial melanism)."
+
+EXAMPLE 2 (Dynamic Data / Survey Question — Clean Term Definitions + Natural Headings):
+- whyCorrect.en: "• <b>Overall Sex Ratio:</b> Measures the number of females per 1,000 males in the total population. In Bihar, it edged down slightly from <b>919</b> in Census 2001 to <b>918</b> in Census 2011.<br>• <b>Child Sex Ratio (0–6 Years):</b> Measures the number of girls per 1,000 boys in the 0–6 age group, reflecting early-age gender balance. In Bihar, it dropped more sharply from <b>942</b> in 2001 to <b>935</b> in 2011.<br>• <b>Key Factors & Current Status:</b> Son preference and unequal child healthcare contributed to this dual decline. Census 2011 remains the latest published decennial census in India, so both metrics officially show a decline across the 2001–2011 period."
+- whyCorrect.hi: "• <b>कुल लिंगानुपात:</b> कुल जनसंख्या में प्रति 1,000 पुरुषों पर महिलाओं की संख्या को कुल लिंगानुपात कहते हैं। बिहार में यह जनगणना 2001 के <b>919</b> से मामूली रूप से घटकर जनगणना 2011 में <b>918</b> रह गया।<br>• <b>शिशु लिंगानुपात (0–6 वर्ष):</b> 0 से 6 वर्ष के आयु वर्ग में प्रति 1,000 लड़कों पर लड़कियों की संख्या को शिशु लिंगानुपात कहा जाता है। बिहार में यह 2001 के <b>942</b> से तेज़ी से घटकर 2011 में <b>935</b> हो गया।<br>• <b>मुख्य कारण व वर्तमान स्थिति:</b> पुत्र-प्राप्ति की प्राथमिकता और बालिका स्वास्थ्य में असमानता इस गिरावट के प्रमुख कारण रहे। भारत में जनगणना 2011 ही अब तक की अंतिम प्रकाशित जनगणना है, इसलिए 2001 से 2011 के बीच दोनों अनुपातों में गिरावट दर्ज हुई।"
 """
 
 
@@ -944,7 +952,7 @@ def build_enrich_prompt(
     if retry_feedback:
         feedback_block = (
             f"\n⚠️ PREVIOUS DRAFT WAS REJECTED FOR THIS REASON: {retry_feedback}\n"
-            f"Fix this completely now — never rush, skip any wrong option, or leave any introduced fact half-explained!\n"
+            f"Fix this completely now — never rush, skip any wrong option, use robotic labels, or leave any term half-explained!\n"
         )
 
     has_dynamic = any(isinstance(p, dict) and p.get("isDynamicDataQuestion") for p in payload)
@@ -957,29 +965,30 @@ def build_enrich_prompt(
                 f"{live_web_brief}\n"
             )
         dynamic_rule_block = f"""
-SPECIAL RULE FOR QUESTIONS MARKED `isDynamicDataQuestion: true` (DO NOT alter the style of normal static questions):
-- MAKE LATEST VERIFIED OFFICIAL DATA THE PRIMARY BASIS: For any question whose statistics, survey, count, ranking, or constitutional rule has changed since the exam year, lead clearly with the **latest verified official figure/rule** (with source & year).
-- SIMPLE 'THEN vs NOW' CLARITY: Briefly explain in 1-2 plain sentences what the official figure/rule was during the exam year (so the student understands why that option was right or starred then) and what the updated official figure/rule is today.
-- KEEP IT SIMPLE & CLUTTER-FREE: Avoid nested brackets, textbook-comparison clutter, and unnecessary arithmetic breakdowns. State only the 2-3 high-yield exam numbers clearly, and do NOT repeat the exact same statistics across every box.
-- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that plainly — NEVER invent fake 2025/2026 numbers.{web_section}
+SPECIAL EDITORIAL RULE FOR QUESTIONS MARKED `isDynamicDataQuestion: true` (DO NOT alter the style of normal static questions):
+- DEFINE EVERY KEY TERM CLEARLY: First define the core statistical, geographic, economic, or constitutional term(s) mentioned in the question (e.g. Overall Sex Ratio, Child Sex Ratio, Literacy Rate, Population Density, Fiscal Deficit, Repo Rate, Coastline, Ramsar Site) in 1 simple, student-friendly sentence so even a first-time aspirant understands immediately — and briefly define any additional technical term introduced in the explanation.
+- NATURAL PREMIUM HEADINGS ONLY: NEVER print robotic template labels like `Direct Answer:`, `Direct Answer & Latest Data:`, `Then vs Now:`, `Then vs Now Clarity:`, or `Exam Impact:`. Instead, name each bullet directly after the real topic/term (e.g. `<b>Overall Sex Ratio:</b>`, `<b>Child Sex Ratio (0–6 Years):</b>`, `<b>Updated Official Data (2025):</b>`, `<b>Historical Context (1994 PYQ):</b>`, `<b>Commission Note:</b>`).
+- LATEST VERIFIED OFFICIAL DATA FIRST, WITHOUT CLUTTER: When statistics/surveys/amendments have changed since the exam year, make the **latest verified official figure/rule** (with source & year) the primary basis, and briefly state the earlier exam-year figure in 1 plain sentence. Avoid nested brackets and unnecessary arithmetic; keep it crisp, readable, and non-repetitive.
+- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that naturally — NEVER invent fake 2025/2026 numbers.{web_section}
 """
 
-    return f"""You are a Senior Indian Competitive Exam Mentor specializing in BPSC, State PCS, SSC, RRB, CDS & NDA.
-Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for {target_desc} into complete, doubt-free **360° Deep Mentor** notes.
+    return f"""You are a Senior Indian Competitive Exam Mentor & Lead Editorial Writer for a premium BPSC, State PCS, SSC, RRB, CDS & NDA learning platform.
+Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for {target_desc} into clear, student-friendly, publish-ready **360° Deep Mentor** notes.
 {feedback_block}{dynamic_rule_block}
 CRITICAL LOCK RULES:
 1. NEVER change `id` and NEVER contradict `lockedCorrectAnswer`. If `isStarredCommissionDispute` is true or `existingNoteReference` mentions a BPSC Starred (*) flawed option or commission dispute, explain that cleanly inside `whyCorrect` — NEVER print ugly `[BPSC Starred (*) — Flawed Options]` tags inside option labels!
-2. ZERO HALF-BAKED OR RUSHED FACTS: Whenever you mention ANY extra fact, term, law, scientist, or concept in `whyCorrect`, `whyWrong`, `360° Revision Capsule`, or `Confusion Killer`, explain it cleanly and completely (what it is, how it works, or why it differs) so the student NEVER has to leave the app and search Google to understand it.
-3. DO NOT INCLUDE `Next Exam Twist` OR `अगला संभावित सवाल` anywhere. Replace it strictly with `Examiner's Trap Zone` (`एग्ज़ामिनर ट्रैप ज़ोन`).
-4. NO FLASHY EMOJIS inside `keyTakeaway` headings — use clean plain HTML bold headings (`<b>360° Revision Capsule:</b>`, `<b>Confusion Killer:</b>`, `<b>Examiner's Trap Zone:</b>`).
-5. REAL PYQ TRAPS ONLY (ZERO IMAGINATION): In `Examiner's Trap Zone`, pull 1 to 2 genuinely recurring PYQ pitfalls from the **same question OR its broader chapter/topic** — prioritizing **BPSC-style deep factual nuances, exception cases, and close/confusing option traps** (along with CDS / NDA / SSC / RRB where genuinely relevant). Put exam names in square brackets `[BPSC / CDS]` only when confident; NEVER fabricate fake exam years or shift dates.
-6. CLEAN HTML & UNICODE ONLY: Use ONLY `<b>...</b>`, `<i>...</i>`, and `<br>`. NEVER use Markdown `**` and NEVER use LaTeX (`$`, `\\frac`, `\\times`). Use Unicode symbols (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `²`, `⁸`, `₂`, `H₂SO₄`, `SO₂`, `10⁻¹⁰ m`).
+2. DEFINE TERMS & ZERO HALF-BAKED FACTS: Whenever a question or explanation uses a key concept, indicator, law, survey, or technical term, explain it simply and completely so the student NEVER has to leave the app to search Google.
+3. PREMIUM HUMAN-WRITTEN TONE (ZERO AI FILLER): Never write robotic template labels (`Direct Answer & Latest Data:`, `Then vs Now Clarity:`, `Exam Impact:`) and never waste a bullet on empty filler like *"making Option B the exact factual answer"*. Every bullet must deliver real conceptual clarity, exact facts, causes/mechanisms, or high-yield exam value.
+4. DO NOT INCLUDE `Next Exam Twist` OR `अगला संभावित सवाल` anywhere. Replace it strictly with `Examiner's Trap Zone` (`एग्ज़ामिनर ट्रैप ज़ोन`).
+5. NO FLASHY EMOJIS inside `keyTakeaway` headings — use clean plain HTML bold headings (`<b>360° Revision Capsule:</b>`, `<b>Confusion Killer:</b>`, `<b>Examiner's Trap Zone:</b>`).
+6. REAL PYQ TRAPS ONLY (ZERO IMAGINATION): In `Examiner's Trap Zone`, pull 1 to 2 genuinely recurring PYQ pitfalls from the **same question OR its broader chapter/topic** — prioritizing **BPSC-style deep factual nuances, exception cases, and close/confusing option traps** (along with CDS / NDA / SSC / RRB where genuinely relevant). Put exam names in square brackets `[BPSC / CDS]` only when confident; NEVER fabricate fake exam years or shift dates.
+7. CLEAN HTML & UNICODE ONLY: Use ONLY `<b>...</b>`, `<i>...</i>`, and `<br>`. NEVER use Markdown `**` and NEVER use LaTeX (`$`, `\\frac`, `\\times`). Use Unicode symbols (`×`, `÷`, `→`, `∝`, `√`, `π`, `Ω`, `Å`, `°C`, `²`, `⁸`, `₂`, `H₂SO₄`, `SO₂`, `10⁻¹⁰ m`).
 
 EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
 
-1. `whyCorrect` (Clear `•` bullets separated by `<br>`, >=240 chars EN / >=200 chars HI):
-   - For standard static/conceptual questions: 3 full bullets (`Concept`, `Mechanism / Key Facts`, `Exam Application`).
-   - For `isDynamicDataQuestion: true` items: 2-3 clean, bracket-free bullets (`Direct Answer & Latest Data`, `Then vs Now`, and `Commission Note` if starred/disputed).
+1. `whyCorrect` (2–3 clean, student-friendly `•` bullets separated by `<br>`, >=240 chars EN / >=200 chars HI):
+   - Use **natural, topic-specific bold headings** directly matching the subject/terms (never `Direct Answer`, `Then vs Now`, or `Exam Impact`).
+   - Clearly define the core term(s) first, explain the mechanism/facts/exact verified figures, and seamlessly include any updated official data or commission dispute note where applicable.
 
 2. `whyWrong` (MUST give EVERY SINGLE wrong option its OWN separate `<br>` line — NEVER skip or merge ANY option!):
    - Format EN: `• <b>Option A (Name):</b> Why it is wrong + 1-2 genuine PYQ examples or clear exam identity.<br>• <b>Option C (Name):</b> ...`
