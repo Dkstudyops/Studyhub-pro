@@ -1,5 +1,5 @@
 window.APP_CONFIG = {
-  version: "v5.6 • Question Bank & TRE Ready",
+  version: "v6.2 • Modular 360° Pro",
   whatsappNumber: "",
   announcements: [
     { tag: "NEW", text: "Strict Commission & Subject-wise filtering is live — zero cross-exam mixing!" },
