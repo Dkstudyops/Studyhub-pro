@@ -1,6 +1,6 @@
 const CFG = window.APP_CONFIG || {};
 
-// --- MODULAR SHARD & MANIFEST ENGINE (v6.1) ---
+// --- MODULAR SHARD & MANIFEST ENGINE (v6.2) ---
 let MANIFEST = window.DATA_MANIFEST || null;
 const LOADED_SHARDS = new Set();
 const FULL_Q_MAP = new Map();
@@ -30,8 +30,37 @@ const getOptTag = (i) => OPT_TAGS[i] || String.fromCharCode(65 + i);
 const escJs = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
 
 const getTxt = (v) => !v ? '' : (typeof v === 'string' ? v : (v[appLang] || v.en || v.hi || ''));
-const getPlainTxt = (v) => getTxt(v).replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').trim();
+const getPlainTxt = (v) => cleanOptionDisplayText(getTxt(v).replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').trim());
 const getOpts = (v) => !v ? [] : (Array.isArray(v) ? v : (v[appLang] || v.en || v.hi || []));
+
+// --- HIDE SPOILER TAGS ([BPSC Starred (*) — Flawed Options]) FROM QUESTIONS & OPTIONS ---
+function cleanOptionDisplayText(raw) {
+  if (!raw) return '';
+  let s = String(raw);
+  s = s.replace(/\s*\[[^\]]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित|\(\*\))[^\]]*\]/gi, '');
+  s = s.replace(/\s*\([^\)]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित)[^\)]*\)/gi, '');
+  s = s.replace(/\s*\(\*\)\s*/g, ' ');
+  s = s.replace(/\s*[—–\-:]\s*(?:BPSC\s*Starred|Starred|Flawed\s*Options?|त्रुटिपूर्ण\s*विकल्प).*$/gi, '');
+  return s.replace(/\s+/g, ' ').trim();
+}
+
+function stripDuplicateOptionsFromStem(raw, optList) {
+  if (!raw || !Array.isArray(optList) || optList.length < 2) return raw;
+  const s = String(raw);
+  const opt0 = cleanOptionDisplayText(optList[0]).toLowerCase().slice(0, 20).trim();
+  const opt1 = cleanOptionDisplayText(optList[1]).toLowerCase().slice(0, 20).trim();
+  if (!opt0 || !opt1) return s;
+
+  const m = s.match(/(?:^|\n|<br\s*\/?>|\s)\(?[aAकअ]\)[\.\)]?\s+/);
+  if (!m) return s;
+  const startIdx = m.index;
+  const tail = s.slice(startIdx);
+  const tailLow = cleanOptionDisplayText(tail.replace(/<[^>]+>/g, ' ')).toLowerCase();
+  if (tailLow.includes(opt0) && tailLow.includes(opt1) && /\(?[bBखब]\)[\.\)]?\s+/.test(tail)) {
+    return s.slice(0, startIdx).trim();
+  }
+  return s;
+}
 
 function loadScriptTag(src) {
   return new Promise((resolve, reject) => {
@@ -48,7 +77,6 @@ async function bootDataIndex() {
   META_ITEMS = [];
   MANIFEST = window.DATA_MANIFEST || null;
 
-  // Always fetch fresh manifest.js first (tiny ~30-50 KB index)
   if (!MANIFEST) {
     try {
       await loadScriptTag(`data/manifest.js?t=${Date.now()}`);
@@ -82,7 +110,6 @@ async function bootDataIndex() {
     return;
   }
 
-  // Seamless fallback to legacy data/questions.js if manifest.js is absent
   if (!Array.isArray(window.MASTER_QUESTIONS)) {
     try {
       await loadScriptTag(`data/questions.js?t=${Date.now()}`);
@@ -124,13 +151,15 @@ async function loadAllShardsForAdmin() {
   await ensureShardsLoaded(MANIFEST.shards.map(s => s.file));
 }
 
-// --- CLEAN QUESTION FORMATTER (FIXES CRAMPED STATEMENT / A-R / MATCH QUESTIONS ON OLD & NEW DATA) ---
-function formatQuestionText(raw) {
+// --- CLEAN QUESTION FORMATTER (FIXES STATEMENT / A-R / MATCH QUESTIONS + DUPLICATE OPTIONS) ---
+function formatQuestionText(raw, optList = null) {
   if (!raw) return '';
-  let s = String(raw).trim();
+  let s = String(optList ? stripDuplicateOptionsFromStem(raw, optList) : raw)
+    .replace(/\r\n?/g, '\n')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/\s*\[[^\]]*(?:BPSC\s*Starred|Starred|स्टार[\s\-]*चिह्नित|Flawed|त्रुटिपूर्ण|Disputed|विवादित|\(\*\))[^\]]*\]/gi, '')
+    .trim();
   if (!s) return '';
-
-  s = s.replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n');
 
   const hasNum = /(?:^|[\s:।.;\n])1\.\s+/.test(s) && /[\s:।.;\n]2\.\s+/.test(s);
   const hasParen = /(?:^|[\s:।.;\n])\(1\)\s+/.test(s) && /[\s:।.;\n]\(2\)\s+/.test(s);
@@ -147,13 +176,11 @@ function formatQuestionText(raw) {
     s = s.replace(/([:।.;?!])\s+((?:I|II|III|IV|V)\.\s+)/g, '$1\n$2');
   }
 
-  // Separate Assertion-Reason and List-I / List-II onto clean lines
   s = s.replace(
     /([^\n])\s+((?:Assertion\s*\(A\)|Reason\s*\(R\)|कथन\s*\([Aअ]\)|अभिकथन\s*\([Aअ]\)|कारण\s*\([Rकब]\)|List[\s\-]*I\b|List[\s\-]*II\b|सूची[\s\-]*(?:I|II|1|2)\b)\s*[:\-]?)/gi,
     '$1\n$2'
   );
 
-  // Separate closing prompt after statements / lists
   if (hasNum || hasParen || hasRoman || s.includes('\n')) {
     s = s.replace(
       /([.।?!:])\s+((?:Which\s+of\s+the\s+(?:above|following|statements)|Select\s+the\s+correct|Choose\s+the\s+correct|Find\s+the\s+correct|Codes?\s*:|इनमें\s+से|उपर्युक्त\s+में\s+से|उपरोक्त\s+में\s+से|निम्नलिखित\s+में\s+से\s+कौन|नीचे\s+दिए\s+गए\s+कूट|कूट\s*:|सही\s+उत्तर\s+चुनिए))/gi,
@@ -175,16 +202,20 @@ function formatQuestionText(raw) {
   }).join('');
 }
 
-function getDualQuestionHtml(v) {
+function getDualQuestionHtml(v, optsObj = null) {
   if (!v) return '';
-  if (typeof v === 'string') return formatQuestionText(v);
+  const enOpts = Array.isArray(optsObj) ? optsObj : (optsObj?.en || null);
+  const hiOpts = Array.isArray(optsObj) ? optsObj : (optsObj?.hi || enOpts);
+
+  if (typeof v === 'string') return formatQuestionText(v, enOpts);
   if (appLang === 'both') {
     if (v.en && v.hi) {
-      return `<div class="lang-en">${formatQuestionText(v.en)}</div><div class="lang-hi">${formatQuestionText(v.hi)}</div>`;
+      return `<div class="lang-en">${formatQuestionText(v.en, enOpts)}</div><div class="lang-hi">${formatQuestionText(v.hi, hiOpts)}</div>`;
     }
-    return formatQuestionText(v.en || v.hi || '');
+    return formatQuestionText(v.en || v.hi || '', enOpts);
   }
-  return formatQuestionText(v[appLang] || v.en || v.hi || '');
+  const activeOpts = appLang === 'hi' ? hiOpts : enOpts;
+  return formatQuestionText(v[appLang] || v.en || v.hi || '', activeOpts);
 }
 
 function getDualHtml(v) {
@@ -289,7 +320,7 @@ function beautifySolutionText(raw) {
     let body = txt;
     if (!/^<(?:b|strong)>/i.test(body)) {
       body = body.replace(
-        /^((?:Options?\s+\(?[A-E](?:\s*(?:&|and)\s*\(?[A-E]\)?)?\)?(?:\s*\([^)]+\))?|विकल्प\s*\(?[A-Eक-ङa-e](?:\s*(?:एवं|व|&)\s*\(?[A-Eक-ङa-e]\)?)?\)?(?:\s*\([^)]+\))?|Statement\s+\d+|कथन\s+\d+|Concept|अवधारणा|Mechanism\s*\/\s*Key\s*Facts|प्रक्रिया\s*\/\s*मुख्य\s*तथ्य|Definition|परिभाषा|Revision|रिवीज़न|Formula|सूत्र|Note|नोट|Exception|अपवाद|Memory\s*Hook|मेमोरी\s*हुक|Bonus\s*PYQ|बोनस\s*PYQ)\s*:)/i,
+        /^((?:Options?\s+\(?[A-E](?:\s*(?:&|and)\s*\(?[A-E]\)?)?\)?(?:\s*\([^)]+\))?|विकल्प\s*\(?[A-Eक-ङa-e](?:\s*(?:एवं|व|&)\s*\(?[A-Eक-ङa-e]\)?)?\)?(?:\s*\([^)]+\))?|Statement\s+\d+|कथन\s+\d+|Concept|अवधारणा|Mechanism\s*\/\s*Key\s*Facts|प्रक्रिया\s*\/\s*मुख्य\s*तथ्य|Definition|परिभाषा|Revision|रिवीज़न|Formula|सूत्र|Note|नोट|Exception|अपवाद|Memory\s*Hook|मेमोरी\s*हुक|Bonus\s*PYQ|बोनस\s*PYQ|Latest\s*Update|ताज़ा\s*अपडेट)\s*:)/i,
         '<b>$1</b>'
       );
     }
@@ -433,12 +464,12 @@ function getDualBlockHtml(v) {
 
 function getDualOptHtml(optsObj, idx) {
   if (!optsObj) return '';
-  if (Array.isArray(optsObj)) return `<span>${optsObj[idx] || ''}</span>`;
+  if (Array.isArray(optsObj)) return `<span>${cleanOptionDisplayText(optsObj[idx] || '')}</span>`;
   if (appLang === 'both' && optsObj.en && optsObj.hi) {
-    return `<span><span class="opt-en">${optsObj.en[idx] || ''}</span><span class="opt-hi">${optsObj.hi[idx] || ''}</span></span>`;
+    return `<span><span class="opt-en">${cleanOptionDisplayText(optsObj.en[idx] || '')}</span><span class="opt-hi">${cleanOptionDisplayText(optsObj.hi[idx] || '')}</span></span>`;
   }
   const arr = optsObj[appLang] || optsObj.en || optsObj.hi || [];
-  return `<span>${arr[idx] || ''}</span>`;
+  return `<span>${cleanOptionDisplayText(arr[idx] || '')}</span>`;
 }
 
 // --- CLEAN PRIMARY SOURCE LOGIC ---
@@ -552,7 +583,7 @@ function closeSourceModal() {
 
 async function initApp() {
   ensureSolutionStyles();
-  document.getElementById('app-version').textContent = CFG.version || 'v6.1 • Modular Fast Bank';
+  document.getElementById('app-version').textContent = CFG.version || 'v6.2 • Clean CBT & Modular Bank';
   document.getElementById('user-greeting').textContent = `Good Morning, ${userName}`;
   document.getElementById('total-bank-stat').textContent = 'Loading question index...';
   document.getElementById('ticker-content').innerHTML = (CFG.announcements || []).map(a =>
@@ -739,7 +770,7 @@ function openCustomizeHub() {
   switchTab('customize');
 }
 
-// --- STRICT QUESTION RESOLVER (INSTANT ON MANIFEST INDEX, ZERO FALLBACKS) ---
+// --- STRICT QUESTION RESOLVER ---
 function resolveQuestions(filter, applyModalFilters = true) {
   let pool = [...META_ITEMS];
 
@@ -1024,7 +1055,6 @@ async function startQuiz(mode) {
     if (document.getElementById('manual-scheme-box').classList.contains('show')) updateManualScheme();
     const chosenMeta = cfgCount === 'all' ? metaPool : metaPool.slice(0, Math.min(cfgCount, metaPool.length));
 
-    // Load ONLY the subject/subSubject shard files required by chosen questions
     const neededShards = chosenMeta.map(m => m.shard).filter(Boolean);
     if (neededShards.length) {
       if (availBadge) availBadge.textContent = '⏳ Loading selected subject pack...';
@@ -1089,7 +1119,7 @@ function renderQ() {
   const tagEl = document.getElementById('q-exam-tag');
   tagEl.className = '';
   tagEl.innerHTML = getSourceBadgeHtml(q);
-  document.getElementById('q-text').innerHTML = getDualQuestionHtml(q.q);
+  document.getElementById('q-text').innerHTML = getDualQuestionHtml(q.q, q.options);
   document.getElementById('bookmark-btn').textContent = savedIds.includes(q.id) ? '★ Saved' : '☆ Save';
 
   document.getElementById('q-palette').innerHTML = activeQs.map((_, i) => {
@@ -1191,20 +1221,20 @@ function finishQuiz() {
 function buildRichSolutionBlocks(q, picked, showYourAns = true) {
   const enOpts = Array.isArray(q.options) ? q.options : (q.options?.en || []);
   const hiOpts = Array.isArray(q.options) ? [] : (q.options?.hi || []);
-  const rightEn = enOpts[q.correct] ? `${getOptTag(q.correct)}) ${enOpts[q.correct]}` : '';
-  const rightHi = hiOpts[q.correct] ? `${getOptTag(q.correct)}) ${hiOpts[q.correct]}` : '';
+  const rightEn = enOpts[q.correct] ? `${getOptTag(q.correct)}) ${cleanOptionDisplayText(enOpts[q.correct])}` : '';
+  const rightHi = hiOpts[q.correct] ? `${getOptTag(q.correct)}) ${cleanOptionDisplayText(hiOpts[q.correct])}` : '';
 
   let ansHtml = `<div class="sol-ans-box">`;
   if (showYourAns) {
     const curOpts = getOpts(q.options);
-    const yourTxt = picked !== null ? `${getOptTag(picked)}) ${curOpts[picked]}` : 'Skipped';
+    const yourTxt = picked !== null ? `${getOptTag(picked)}) ${cleanOptionDisplayText(curOpts[picked] || '')}` : 'Skipped';
     ansHtml += `<div style="margin-bottom:4px; color:var(--muted);">Your Answer: <strong style="color:var(--text);">${yourTxt}</strong></div>`;
   }
   if (appLang === 'both' && rightEn && rightHi) {
     ansHtml += `<div><strong style="color:var(--primary);">Correct Answer:</strong> ${rightEn}</div><div style="margin-top:2px; color:var(--green);"><strong>सही उत्तर:</strong> ${rightHi}</div>`;
   } else {
     const curOpts = getOpts(q.options);
-    ansHtml += `<div><strong style="color:var(--green);">Correct Answer:</strong> ${getOptTag(q.correct)}) ${curOpts[q.correct] || ''}</div>`;
+    ansHtml += `<div><strong style="color:var(--green);">Correct Answer:</strong> ${getOptTag(q.correct)}) ${cleanOptionDisplayText(curOpts[q.correct] || '')}</div>`;
   }
   ansHtml += `</div>`;
 
@@ -1269,7 +1299,7 @@ function renderSolutions(filter) {
           <div><span>Q${idx + 1}</span>${getSourceBadgeHtml(item.q)}</div>
           <span style="color:${c}; text-transform:uppercase;">${item.status}</span>
         </div>
-        <div class="sol-q-text" style="font-size:14px; font-weight:600; margin-bottom:10px;">${getDualQuestionHtml(item.q.q)}</div>
+        <div class="sol-q-text" style="font-size:14px; font-weight:600; margin-bottom:10px;">${getDualQuestionHtml(item.q.q, item.q.options)}</div>
         ${buildRichSolutionBlocks(item.q, item.picked, true)}
       </div>
     `;
@@ -1442,12 +1472,12 @@ async function renderSaved() {
     box.innerHTML = '<p style="color:var(--muted); font-size:13px;">No saved questions found.</p>';
     return;
   }
-  box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualQuestionHtml(q.q)}</div><div style="font-size:12px; color:var(--green);">Answer: ${getOpts(q.options)[q.correct]}</div></div>`).join('');
+  box.innerHTML = items.map(q => `<div class="sol-card"><div style="font-size:14px; font-weight:600; margin-bottom:6px;">${getDualQuestionHtml(q.q, q.options)}</div><div style="font-size:12px; color:var(--green);">Answer: ${cleanOptionDisplayText(getOpts(q.options)[q.correct] || '')}</div></div>`).join('');
 }
 
 function openReportModal() {
   const q = activeQs[curIdx];
-  document.getElementById('rep-q-preview').innerHTML = `<strong>ID: ${q.id}</strong><br>${formatQuestionText(getTxt(q.q))}`;
+  document.getElementById('rep-q-preview').innerHTML = `<strong>ID: ${q.id}</strong><br>${formatQuestionText(getTxt(q.q), getOpts(q.options))}`;
   document.getElementById('report-modal').classList.add('open');
 }
 function closeReportModal() { document.getElementById('report-modal').classList.remove('open'); }
