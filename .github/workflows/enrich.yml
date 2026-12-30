@@ -86,5 +86,7 @@ jobs:
             echo "No new changes to commit."
           else
             git commit -m "Auto-Enricher (${{ github.event.inputs.mode }} | ${{ github.event.inputs.subject_filter }}): Upgraded explanations to 360° Deep Mentor"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin main
           fi
+          
