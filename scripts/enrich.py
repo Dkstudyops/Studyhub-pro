@@ -5,6 +5,8 @@ import re
 import sys
 import threading
 import time
+import urllib.error
+import urllib.request
 from datetime import datetime
 from pathlib import Path
 from pydantic import BaseModel
@@ -60,9 +62,9 @@ LITE_BATCH_SIZE = 1
 LITE_SLEEP_SEC = 3.2
 LITE_TIMEOUT_SEC = 90
 
-# Live Search Grounding tries Lite first (saves High calls!), falls back to High only if Lite search unavailable
-SEARCH_MODELS = LITE_MODELS + HIGH_MODELS
-SEARCH_TIMEOUT_SEC = 45
+# Tavily Search API (1,000 free searches/month; 0 Gemini API calls spent on search!)
+TAVILY_ENDPOINT = "https://api.tavily.com/search"
+TAVILY_TIMEOUT_SEC = 20
 
 if os.environ.get("MAX_QUESTIONS"):
     MAX_QUESTIONS_PER_RUN = max(1, int(os.environ["MAX_QUESTIONS"]))
@@ -87,6 +89,20 @@ HI_TRAP_KEYS = ("एग्ज़ामिनर ट्रैप ज़ोन", "
 ROBOTIC_BULLET_PREFIX_RX = re.compile(
     r"(?:^|<br>)\s*[•\-\*]?\s*(?:<b>)?\s*(?:Direct\s+Answer(?:\s*(?:&|and)\s*Latest\s*(?:Data|Update))?|Then\s+vs\.?\s+Now(?:\s+Clarity)?|Exam\s+Impact|सीधा\s+उत्तर(?:\s*(?:और|एवं)\s*ताज़ा\s*(?:आँकड़ा|अपडेट))?|तब\s+बनाम\s+अब)\s*:?",
     re.IGNORECASE,
+)
+
+# Compact built-in verified India reference sheet (used alongside Tavily or as safety net)
+VERIFIED_INDIA_BENCHMARKS = (
+    "• India Coastline (April 2025 official NHO / Survey of India GIS revision): Total = 11,098.81 km "
+    "(revised up from 1970s benchmark 7,516.6 km; traditional NCERT mainland-only approx = 6,100 km). "
+    "Longest overall (UT): Andaman & Nicobar Islands = 3,083.50 km; Longest among States: Gujarat = 2,340.62 km. "
+    "Coastal coverage: 9 States + 4 UTs. Land frontier: 15,200 km.\n"
+    "• Census 2011 (Final — latest completed decennial census in India): India Sex Ratio = 943, Child Sex Ratio (0–6) = 919; "
+    "Bihar Sex Ratio = 918 (down from 919 in 2001), Bihar Child Sex Ratio = 935 (down from 942 in 2001); "
+    "Bihar Highest Sex Ratio = Gopalganj (1,021), Lowest = Munger (876). Second largest spoken language in India after Hindi = Bengali.\n"
+    "• States & UTs: 28 States and 8 Union Territories (since Jan 2020 merger of Dadra & Nagar Haveli and Daman & Diu).\n"
+    "• Polity Benchmarks: 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam — 33% women's reservation in Lok Sabha & State Assemblies); "
+    "Supreme Court sanctioned strength = 34 judges (1 CJI + 33 judges); 16th Finance Commission chaired by Dr. Arvind Panagariya (period 2026–31)."
 )
 
 
@@ -125,91 +141,117 @@ def call_with_timeout(fn, timeout_sec: float):
     raise payload
 
 
-# ================= SELECTIVE LIVE GOOGLE SEARCH HELPER (DYNAMIC DATA Qs ONLY) =================
-class LiveSearchHelper:
+# ================= TAVILY LIVE WEB SEARCH HELPER (0 GEMINI CALLS!) =================
+class TavilySearchHelper:
     """
-    Runs ONLY when a batch contains time-sensitive dynamic data questions (e.g. coastline, census,
-    forest report, mineral production, constitutional amendments, RBI/economy stats).
-    Tries Lite models first so High-tier quota is preserved; fails softly without ever breaking a run.
+    Runs ONLY for questions flagged as time-sensitive dynamic data (coastline, census, ISFR forest
+    report, mineral/crop production, constitutional amendments, RBI/economy stats).
+    Uses Tavily Free Tier (1,000 searches/month, renews monthly) via Python stdlib — 0 Gemini calls!
+    Disables itself cleanly on invalid key or quota limit so runs never stall or spam logs.
     """
     def __init__(self, api_key: str):
-        self.client = genai.Client(api_key=api_key.strip())
-        self.disabled_models = set()
-        self.cooldown_until = {}
+        self.api_key = (api_key or "").strip()
+        self.disabled = False
         self.search_calls_made = 0
+        if not self.api_key:
+            self.disabled = True
+            print("ℹ️ [TAVILY] TAVILY_API_KEY secret not set — dynamic Qs will use built-in benchmarks & model knowledge.", flush=True)
+        else:
+            print("🌐 [TAVILY] Live Web Search enabled for dynamic data questions (0 Gemini calls used for search).", flush=True)
+
+    def _build_query(self, q: dict, year_hint: str) -> str:
+        q_pair = extract_text_pair(q.get("q"))
+        q_text = _plain_text(q_pair["en"]) or _plain_text(q_pair["hi"])
+        # Remove trailing option fragments if any exist in legacy stems
+        q_text = re.sub(r"\s*\([aA]\)\s+.*$", "", q_text).strip()
+        q_text = re.sub(r"\s+", " ", q_text)[:220]
+        subj = str(q.get("subject") or "").strip()
+        suffix = f"India latest official data {year_hint}"
+        if "bihar" in q_text.lower() or "बिहार" in q_text:
+            suffix = f"Bihar India latest official data {year_hint}"
+        elif subj.lower() == "polity":
+            suffix = f"India Constitution latest official update {year_hint}"
+        return f"{q_text} {suffix}".strip()[:360]
+
+    def _search_one(self, query: str) -> dict | None:
+        payload = json.dumps({
+            "api_key": self.api_key,
+            "query": query,
+            "search_depth": "basic",
+            "include_answer": True,
+            "max_results": 3,
+        }).encode("utf-8")
+
+        req = urllib.request.Request(
+            TAVILY_ENDPOINT,
+            data=payload,
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=TAVILY_TIMEOUT_SEC) as resp:
+            raw = resp.read().decode("utf-8", errors="replace")
+            return json.loads(raw)
 
     def fetch_updates_for_questions(self, dynamic_qs: list[dict], deadline_ts: float) -> str:
-        if not ENABLE_LIVE_SEARCH or not dynamic_qs:
+        if not ENABLE_LIVE_SEARCH or self.disabled or not dynamic_qs:
             return ""
         if deadline_ts - time.time() <= 45:
             return ""
 
-        today_str = datetime.utcnow().strftime("%B %Y")
-        items_brief = []
+        cur_year = datetime.utcnow().year
+        year_hint = f"{cur_year - 1} {cur_year}"
+        brief_blocks = []
+
         for q in dynamic_qs:
-            q_pair = extract_text_pair(q.get("q"))
-            q_en = _plain_text(q_pair["en"])[:240]
-            q_hi = _plain_text(q_pair["hi"])[:240]
-            items_brief.append(
-                f"- ID: {q.get('id')} | Subject: {q.get('subject', '')} | Exam Year: {q.get('year', '')} | "
-                f"Q: {q_en or q_hi}"
-            )
-
-        search_prompt = (
-            f"Today is {today_str}. Use Google Search to verify ONLY the latest official Indian government / "
-            f"authoritative statistics, surveys, constitutional amendments, or updated counts for these PYQ items:\n"
-            + "\n".join(items_brief)
-            + "\n\nFor EACH ID, return 2-3 short factual bullet lines in plain text:\n"
-            "1. Latest verified official value (as of 2025-2026) + exact official source & month/year.\n"
-            "2. Previous benchmark (if changed since the PYQ exam year).\n"
-            "STRICT RULE: If no newer official survey/census has been released (for example, Census 2011 is still the latest completed census), "
-            "explicitly say so — NEVER guess or invent 2025/2026 figures."
-        )
-
-        now = time.time()
-        for model_name in SEARCH_MODELS:
-            if model_name in self.disabled_models:
-                continue
-            if self.cooldown_until.get(model_name, 0) > now:
-                continue
-            rem = deadline_ts - time.time()
-            if rem <= 35:
+            if self.disabled or (deadline_ts - time.time()) <= 35:
                 break
 
-            budget = min(SEARCH_TIMEOUT_SEC, max(12, int(rem) - 25))
+            qid = str(q.get("id") or "")
+            query = self._build_query(q, year_hint)
             try:
-                def _do_search():
-                    return self.client.models.generate_content(
-                        model=model_name,
-                        contents=search_prompt,
-                        config=types.GenerateContentConfig(
-                            tools=[types.Tool(google_search=types.GoogleSearch())],
-                            temperature=0.1,
-                            max_output_tokens=2048,
-                        ),
-                    )
+                data = self._search_one(query)
+                if not isinstance(data, dict):
+                    continue
+                self.search_calls_made += 1
 
-                resp = call_with_timeout(_do_search, budget)
-                txt = (resp.text or "").strip()
-                if txt:
-                    self.search_calls_made += 1
-                    print(
-                        f"   🌐 [LIVE SEARCH] Verified latest data for {len(dynamic_qs)} dynamic Q(s) via [{model_name}]",
-                        flush=True,
-                    )
-                    return txt[:3500]
+                lines = [f"ID: {qid}"]
+                ans = str(data.get("answer") or "").strip()
+                if ans:
+                    lines.append(f"  Summary: {ans[:500]}")
+
+                for res in (data.get("results") or [])[:2]:
+                    title = str(res.get("title") or "").strip()
+                    snippet = re.sub(r"\s+", " ", str(res.get("content") or "")).strip()[:280]
+                    if snippet:
+                        lines.append(f"  Source ({title[:70]}): {snippet}")
+
+                if len(lines) > 1:
+                    brief_blocks.append("\n".join(lines))
+
+                time.sleep(0.35)
+
+            except urllib.error.HTTPError as he:
+                code = he.code
+                if code in (401, 403):
+                    print(f"🚫 [TAVILY] Invalid API key (HTTP {code}) — disabling Tavily for this run.", flush=True)
+                    self.disabled = True
+                    break
+                if code in (429, 432, 433):
+                    print(f"🛑 [TAVILY] Monthly quota/rate limit reached (HTTP {code}) — disabling Tavily for rest of run.", flush=True)
+                    self.disabled = True
+                    break
+                print(f"   ⚠️ [TAVILY] HTTP {code} on {qid}; skipping web search for this item.", flush=True)
             except Exception as e:
-                msg = str(e).lower()
                 short_err = str(e).replace("\n", " ")[:140]
-                if any(k in msg for k in ("404", "403", "not supported", "tool", "google_search", "invalid_argument")):
-                    self.disabled_models.add(model_name)
-                elif any(k in msg for k in ("429", "quota", "resource_exhausted")):
-                    self.cooldown_until[model_name] = time.time() + 180
-                else:
-                    self.cooldown_until[model_name] = time.time() + 90
-                print(f"   ⚠️ [LIVE SEARCH] Skipping {model_name} ({short_err}) — trying next...", flush=True)
+                print(f"   ⚠️ [TAVILY] Search error on {qid} ({short_err}); skipping item.", flush=True)
 
-        print("   ℹ️ [LIVE SEARCH] Proceeding without live web brief for this batch.", flush=True)
+        if brief_blocks:
+            print(
+                f"   🌐 [TAVILY] Verified latest web data for {len(brief_blocks)}/{len(dynamic_qs)} dynamic Q(s) "
+                f"(Total Tavily calls this run: {self.search_calls_made})",
+                flush=True,
+            )
+            return "\n\n".join(brief_blocks)[:4200]
         return ""
 
 
@@ -415,7 +457,7 @@ def load_enrich_progress() -> tuple[set, set]:
 def save_enrich_progress(done_ids: set, dynamic_refreshed_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v5.4_editorial_premium",
+        "schema_version": "360_deep_mentor_v5.5_tavily_editorial",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
         "dynamic_refreshed_count": len(dynamic_refreshed_ids),
@@ -961,7 +1003,7 @@ def build_enrich_prompt(
         web_section = ""
         if live_web_brief:
             web_section = (
-                "\nLIVE VERIFIED 2025-26 DATA BRIEF (Fetched via Google Search — TRUST THIS OVER OLD TRAINING DATA):\n"
+                "\nLIVE VERIFIED WEB BRIEF (Fetched via Tavily Search — TRUST THIS OVER OLD TRAINING DATA):\n"
                 f"{live_web_brief}\n"
             )
         dynamic_rule_block = f"""
@@ -969,7 +1011,11 @@ SPECIAL EDITORIAL RULE FOR QUESTIONS MARKED `isDynamicDataQuestion: true` (DO NO
 - DEFINE EVERY KEY TERM CLEARLY: First define the core statistical, geographic, economic, or constitutional term(s) mentioned in the question (e.g. Overall Sex Ratio, Child Sex Ratio, Literacy Rate, Population Density, Fiscal Deficit, Repo Rate, Coastline, Ramsar Site) in 1 simple, student-friendly sentence so even a first-time aspirant understands immediately — and briefly define any additional technical term introduced in the explanation.
 - NATURAL PREMIUM HEADINGS ONLY: NEVER print robotic template labels like `Direct Answer:`, `Direct Answer & Latest Data:`, `Then vs Now:`, `Then vs Now Clarity:`, or `Exam Impact:`. Instead, name each bullet directly after the real topic/term (e.g. `<b>Overall Sex Ratio:</b>`, `<b>Child Sex Ratio (0–6 Years):</b>`, `<b>Updated Official Data (2025):</b>`, `<b>Historical Context (1994 PYQ):</b>`, `<b>Commission Note:</b>`).
 - LATEST VERIFIED OFFICIAL DATA FIRST, WITHOUT CLUTTER: When statistics/surveys/amendments have changed since the exam year, make the **latest verified official figure/rule** (with source & year) the primary basis, and briefly state the earlier exam-year figure in 1 plain sentence. Avoid nested brackets and unnecessary arithmetic; keep it crisp, readable, and non-repetitive.
-- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that naturally — NEVER invent fake 2025/2026 numbers.{web_section}
+- ZERO HALLUCINATION: If no newer official census/survey has been released (e.g., Census 2011 is still the latest completed census), state that naturally — NEVER invent fake 2025/2026 numbers.
+
+VERIFIED INDIA REFERENCE BENCHMARKS (Cross-check against these whenever applicable):
+{VERIFIED_INDIA_BENCHMARKS}
+{web_section}
 """
 
     return f"""You are a Senior Indian Competitive Exam Mentor & Lead Editorial Writer for a premium BPSC, State PCS, SSC, RRB, CDS & NDA learning platform.
@@ -1097,7 +1143,7 @@ def run_queue_phase(
     queue_indices: list[int],
     phase_label: str,
     switcher: CleanModelSwitcher,
-    search_helper: LiveSearchHelper | None,
+    search_helper: TavilySearchHelper | None,
     cur_sleep: float,
     allow_lite_fallback: bool,
     has_next_phase: bool,
@@ -1155,7 +1201,7 @@ def run_queue_phase(
         )
 
         try:
-            # Selective Live Google Search ONLY if 1+ questions in this batch are dynamic data questions!
+            # Selective Live Tavily Web Search ONLY for dynamic data questions (0 Gemini calls!)
             dynamic_in_batch = [q for q in batch_qs if is_dynamic_data_question(q)[0]]
             live_brief = ""
             if dynamic_in_batch and search_helper is not None:
@@ -1316,7 +1362,8 @@ def main():
     done_ids, dynamic_refreshed_ids = load_enrich_progress()
     id_to_idx = {str(q.get("id")): i for i, q in enumerate(master) if q.get("id")}
     api_key = os.environ.get("GEMINI_API_KEY", "")
-    search_helper = LiveSearchHelper(api_key) if (ENABLE_LIVE_SEARCH and api_key.strip()) else None
+    tavily_key = os.environ.get("TAVILY_API_KEY", "")
+    search_helper = TavilySearchHelper(tavily_key) if ENABLE_LIVE_SEARCH else None
 
     run_state = {
         "processed_attempts": 0,
@@ -1350,7 +1397,7 @@ def main():
 
         try:
             print(
-                f"\n🌐 [REFRESH-DYNAMIC-DATA]: Updating {target_this_run} dynamic survey/stats/amendment Qs on HIGH-TIER (4 Qs/call + Live Google Search) "
+                f"\n🌐 [REFRESH-DYNAMIC-DATA]: Updating {target_this_run} dynamic survey/stats/amendment Qs on HIGH-TIER (4 Qs/call + Tavily Live Search) "
                 f"| Static Qs completely untouched!",
                 flush=True,
             )
@@ -1403,7 +1450,7 @@ def main():
             s_calls = search_helper.search_calls_made if search_helper else 0
             print(
                 f"\n✅ Dynamic Refresh Summary: +{run_state['upgraded_new']} Refreshed | "
-                f"Live Search Calls: {s_calls} | {run_state['skipped']} Skipped | "
+                f"Tavily Search Calls: {s_calls} | {run_state['skipped']} Skipped | "
                 f"Dynamic Fresh: {refreshed_now}/{total_dyn} | Remaining Dynamic: {rem_dyn} | "
                 f"Elapsed: {int(time.time() - run_start)}s",
                 flush=True,
@@ -1680,7 +1727,7 @@ def main():
             f"\n✅ Enricher Run Summary: +{total_upgraded} Upgraded "
             f"(New: {run_state['upgraded_new']}, Legacy: {run_state['upgraded_legacy']} | "
             f"Deep-High: {run_state['upgraded_deep']}, Std-Lite: {run_state['upgraded_std']}) | "
-            f"Live Search Calls: {s_calls} | {run_state['skipped']} Skipped | "
+            f"Tavily Search Calls: {s_calls} | {run_state['skipped']} Skipped | "
             f"Latest Ready: {ready_now}/{total_eligible} | "
             f"Remaining New: {rem_new} (Deep: {rem_deep}, Std: {rem_std}) | "
             f"Remaining Legacy: {rem_legacy} | Elapsed: {int(time.time() - run_start)}s",
