@@ -1256,5 +1256,5702 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
       "hi": "मगध और अवंती के बीच प्रतिद्वंद्विता इतनी तीव्र थी कि अवंती के राजा प्रद्योत ने अजातशत्रु के शासनकाल में राजगीर को घेर लिया था। शिशुनाग द्वारा की गई अंतिम विजय ने प्रद्योत वंश की शक्ति को प्रभावी ढंग से समाप्त कर दिया और नंद साम्राज्य के उदय का मार्ग प्रशस्त किया।"
     },
     "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p1_1_1",
+    "subject": "History",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In India, the earliest evidence of animal domestication and agriculture has come from -",
+      "hi": "भारत में पशुपालन एवं कृषि के प्राचीनतम साक्ष्य प्राप्त हुए हैं-"
+    },
+    "options": {
+      "en": [
+        "Anjira",
+        "Damb Sadaat",
+        "Kili Gul Muhammad",
+        "Mehrgarh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अंजीरा से",
+        "दम्ब सादात से",
+        "किली गुल मोहम्मद से",
+        "मेहरगढ़ से",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The earliest evidence of animal husbandry and agriculture in the Indian subcontinent has been found at Mehrgarh in Pakistan. However, based on recent discoveries, Lahuradewa in Uttar Pradesh is the earliest agricultural site with rice evidence dating back to 8000 BC to 7000 BC.",
+      "hi": "भारतीय उपमहाद्वीप में पशुपालन एवं कृषि का प्राचीनतम साक्ष्य मेहरगढ़, पाकिस्तान से प्राप्त हुआ है। नवीनतम खोजों के आधार पर लहुरादेव (संत कबीर नगर, उत्तर प्रदेश) प्राचीनतम कृषि साक्ष्य वाला स्थल है जहाँ 8000 ई.पू. से 7000 ई.पू. के मध्य चावल के साक्ष्य मिले हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p1_2_2",
+    "subject": "History",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is also known as the Chalcolithic Age?",
+      "hi": "निम्नलिखित में से किसको कैल्कोलिथिक युग भी कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Paleolithic Age",
+        "Neolithic Age",
+        "Chalcolithic / Copper Age",
+        "Iron Age"
+      ],
+      "hi": [
+        "पुरा पाषाण युग",
+        "नव पाषाण युग",
+        "ताम्र पाषाण युग",
+        "लौह युग"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Copper Age is also known as the Chalcolithic Period. Cultures where stone implements were used along with copper tools are generally referred to as Chalcolithic cultures.",
+      "hi": "ताम्र पाषाण युग को कैल्कोलिथिक युग (Chalcolithic Period) भी कहा जाता है। जिन संस्कृतियों में तांबे के औजारों के साथ पत्थर के उपकरणों का प्रचलन मिलता है, उन्हें ताम्रपाषाणिक संस्कृतियां कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p1_3_3",
+    "subject": "History",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "From which river valley in India was the first human fossil discovered?",
+      "hi": "प्रथम मानव जीवाश्म भारत की किस नदी घाटी से प्राप्त हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Ganga River",
+        "Yamuna Valley",
+        "Narmada Valley",
+        "Tapti Valley",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गंगा नदी",
+        "यमुना घाटी",
+        "नर्मदा घाटी",
+        "ताप्ती घाटी",
+        "उपर्युक्त में से कोई नहीं /उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The earliest evidence of human fossil in India was found at Hathnora in the Narmada valley (Sehore district, Madhya Pradesh). It was discovered in 1982 by Arun Sonakia, a paleontologist of the Geological Survey of India.",
+      "hi": "भारत में मानव जीवाश्म का सर्वप्रथम साक्ष्य नर्मदा घाटी में अवस्थित ‘हथनौरा’ (सीहोर, म.प्र.) पुरास्थल से प्राप्त हुआ। इसकी खोज वर्ष 1982 में भारतीय भूवैज्ञानिक सर्वेक्षण के जीवाश्म विज्ञानी अरुण सोनकिया द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p1_4_4",
+    "subject": "History",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2009",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2009",
+    "shift": "",
+    "q": {
+      "en": "In which of the following states is the Bhimbetka site located?",
+      "hi": "निम्नलिखित में से किस राज्य में भीमबेटका स्थल स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Chhattisgarh",
+        "Madhya Pradesh",
+        "Tamil Nadu",
+        "Punjab"
+      ],
+      "hi": [
+        "छत्तीसगढ़",
+        "मध्य प्रदेश",
+        "तमिलनाडु",
+        "पंजाब"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhimbetka is located in the Raisen district of Madhya Pradesh and has been a center of human activities from the Paleolithic to the medieval period. It is famous for its prehistoric rock shelters and cave paintings.",
+      "hi": "भीमबेटका पुरास्थल मध्य प्रदेश के रायसेन जिले में स्थित है जो पूर्व पाषाण काल से मध्य ऐतिहासिक काल तक मानव गतिविधियों का केंद्र रहा है। यहाँ की गुफाओं में प्रागैतिहासिक चित्रकला के सैकड़ों नमूने मिले हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p1_5_5",
+    "subject": "History",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Neolithic Site)<br>A. Utnur<br>B. Chirand<br>C. Gufkral<br>D. Paiyampalli<br>List-II (Location of Sites)<br>1. Tamil Nadu<br>2. Kashmir<br>3. Telangana<br>4. Bihar",
+      "hi": "सूची - I का मिलान<br>सूची - II से करें और नीचे दी गई सूचियों के कोड का उपयोग करके सही उत्तर चुनें:<br>सूची - I (नवपाषाणकालीन स्थल)<br>A. उत्तनूर<br>B. चिरांद<br>C. गुफकराल<br>D. पइयमपल्ली<br>सूची - II (नवपाषाणकालीन स्थलों के स्थान)<br>1. तमिलनाडु<br>2. कश्मीर<br>3. तेलंगाना<br>4. बिहार"
+    },
+    "options": {
+      "en": [
+        "(a) 4 2 1 3",
+        "(b) 3 1 4 2",
+        "(c) 3 4 2 1",
+        "(d) 2 1 3 4"
+      ],
+      "hi": [
+        "(a) 4 2 1 3",
+        "(b) 3 1 4 2",
+        "(c) 3 4 2 1",
+        "(d) 2 1 3 4"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Utnur is located in Telangana, Chirand in Bihar, Gufkral in Kashmir, and Paiyampalli is located in Tamil Nadu. Therefore, the correct matching is A-3, B-4, C-2, D-1.",
+      "hi": "उत्तनूर तेलंगाना में, चिरांद बिहार में, गुफकराल कश्मीर में तथा पइयमपल्ली तमिलनाडु में स्थित है। इस प्रकार सही मिलान A-3, B-4, C-2, D-1 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p2_1_6",
+    "subject": "History",
+    "topic": "Human Evolution & Prehistory",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Chalcolithic site) with<br>List-II (Rivers of Chalcolithic civilization sites) and select the correct answer using the code given below:<br>List-I<br>A. Ahar<br>B. Kayatha<br>C. Savalda<br>D. Malwa<br>List-II<br>1. Tapti<br>2. Narmada<br>3. Kali Sindh<br>4. Banas",
+      "hi": "सूची-I का<br>सूची-II से मिलान कीजिए और सूचियों के नीचे दिए गए कूट का उपयोग करते हुए सही उत्तर चुनिए:<br>सूची - I (ताम्रपाषाण युगीन स्थल)<br>A. अहाड़<br>B. कायथा<br>C. सावलदा<br>D. मालवा<br>सूची - II (ताम्रपाषाण युगीन सभ्यता स्थलों की नदियां)<br>1. ताप्ती<br>2. नर्मदा<br>3. काली सिंध<br>4. बनास"
+    },
+    "options": {
+      "en": [
+        "A-1, B-3, C-2, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-3, C-1, D-2",
+        "A-2, B-4, C-1, D-3"
+      ],
+      "hi": [
+        "(a) 1 3 2 4",
+        "(b) 2 1 4 3",
+        "(c) 4 3 1 2",
+        "(d) 2 4 1 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Ahar is situated on Banas river, Kayatha on Kali Sindh river, Savalda on Tapti river, and Malwa on Narmada river. Thus, the correct matching is A-4, B-3, C-1, D-2.",
+      "hi": "अहाड़ बनास नदी पर, कायथा काली सिंध नदी पर, सावलदा ताप्ती नदी पर तथा मालवा नर्मदा नदी पर स्थित है। अतः सही मिलान A-4, B-3, C-1, D-2 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p2_2_1",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In which of the following periods does the Indus Civilization fall?",
+      "hi": "सिंधु सभ्यता निम्नलिखित में से किस युग में पड़ती है?"
+    },
+    "options": {
+      "en": [
+        "Historical period",
+        "Pre-historical period",
+        "Post-historical period",
+        "Proto-historical period"
+      ],
+      "hi": [
+        "(a) ऐतिहासिक काल",
+        "(b) प्रागैतिहासिक काल",
+        "(c) उत्तर-ऐतिहासिक काल",
+        "(d) आद्य-ऐतिहासिक काल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Indus Valley Civilization belongs to the proto-historical period because writing is known here, but it has not been deciphered yet.",
+      "hi": "सैंधव सभ्यता आद्य-ऐतिहासिक काल की सभ्यता है, क्योंकि यहां पर लेखन कला का ज्ञान तो है, परंतु अभी तक इसे पढ़ा नहीं जा सका है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p2_3_2",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the most important feature of the Indus Valley Civilization?",
+      "hi": "सिंधु घाटी सभ्यता की सबसे महत्वपूर्ण विशेषता क्या है?"
+    },
+    "options": {
+      "en": [
+        "Buildings made of baked bricks",
+        "First true arch",
+        "Place of worship",
+        "Art and architecture",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) पक्की ईंट से बनी इमारत",
+        "(b) प्रथम असली मेहराब",
+        "(c) पूजा-स्थल",
+        "(d) कला और वास्तुकला",
+        "(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The chief feature of the Indus Valley Civilization was its town planning. Baked brick buildings, drainage systems, and well-planned streets were characteristic features, and no clear places of worship have been found.",
+      "hi": "सिंधु घाटी सभ्यता की प्रमुख विशेषता नगर नियोजन को माना जाता है। यहां नगर और कस्बे एक निश्चित योजना के अनुसार बसाए जाते थे, और पूजा स्थलों के स्पष्ट साक्ष्य नहीं मिलते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p2_4_3",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2009",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2009",
+    "shift": "",
+    "q": {
+      "en": "Which city is known as 'Mini Harappa'?",
+      "hi": "किस शहर को ‘मिनी हड़प्पा’ के नाम से जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Lothal",
+        "Desalpur",
+        "Sohgaura",
+        "Kot Diji"
+      ],
+      "hi": [
+        "(a) लोथल",
+        "(b) देसलपुर",
+        "(c) सोहगौरा",
+        "(d) कोटदीजी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Lothal is one of the southernmost sites of the ancient Indus Valley Civilization and is also known as 'Mini Harappa'. It is located in Gujarat.",
+      "hi": "लोथल प्राचीन हड़प्पा/सिंधु सभ्यता के सबसे दक्षिणी शहरों में से एक है। इसे ‘मिनी हड़प्पा’ के नाम से भी जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p2_5_4",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a Harappan port?",
+      "hi": "निम्नलिखित में से कौन-सा एक हड़प्पा का बंदरगाह है?"
+    },
+    "options": {
+      "en": [
+        "Alexandria",
+        "Lothal",
+        "Mahasthangarh",
+        "Nagapattinam"
+      ],
+      "hi": [
+        "(a) सिकंदरिया",
+        "(b) लोथल",
+        "(c) महास्थानगढ़",
+        "(d) नागपट्टनम"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lothal was a prominent Harappan port town located on the banks of the Bhogva river in Gujarat, known for its dockyard.",
+      "hi": "लोथल गुजरात के अहमदाबाद जिले में भोगवा नदी के किनारे स्थित एक हड़प्पाकालीन बंदरगाह था, जहां से गोदीबाड़ा के साक्ष्य प्राप्त हुए हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p2_6_5",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Harappan sites is in Gujarat?",
+      "hi": "निम्नलिखित में से कौन-सा हड़प्पाकालीन स्थल गुजरात में है?"
+    },
+    "options": {
+      "en": [
+        "Lothal",
+        "Dabar Kot",
+        "Kalibangan",
+        "Rakhigarhi",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) लोथल",
+        "(b) डाबरकोट",
+        "(c) कालीबंगा",
+        "(d) राखीगढ़ी",
+        "(e) उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Lothal is located in Gujarat, Kalibangan in Rajasthan, Dabar Kot in Balochistan (Pakistan), and Rakhigarhi in Haryana.",
+      "hi": "लोथल-गुजरात में, कालीबंगा-राजस्थान में, डाबरकोट-बलूचिस्तान (पाकिस्तान) में तथा राखीगढ़ी-हरियाणा में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p2_7_6",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which is the oldest civilization in the world?",
+      "hi": "दुनिया की सर्वाधिक प्राचीन सभ्यता कौन-सी है?"
+    },
+    "options": {
+      "en": [
+        "Indus Valley",
+        "Chinese",
+        "Egyptian",
+        "Mesopotamia (Iraq)"
+      ],
+      "hi": [
+        "(a) सिंधु घाटी",
+        "(b) चाइनीज",
+        "(c) इजिप्शियन",
+        "(d) मेसोपोटामिया (इराक)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mesopotamian civilization, located in the Tigris-Euphrates river valley in modern-day Iraq, is widely recognized as the world's oldest historical civilization.",
+      "hi": "मेसोपोटामिया (इराक) की सभ्यता विश्व की सर्वाधिक प्राचीन सभ्यता मानी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p3_1_7",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following animals was not known to the people of the Indus Valley Civilization?",
+      "hi": "निम्नलिखित में से कौन-सा जानवर सिंधु घाटी सभ्यता के लोगों को नहीं पता था?"
+    },
+    "options": {
+      "en": [
+        "Bull",
+        "Horse",
+        "Elephant",
+        "None of the above"
+      ],
+      "hi": [
+        "बैल",
+        "घोड़ा",
+        "हाथी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The people of the Indus Valley Civilization were familiar with bulls and elephants, but there is scholarly debate regarding the presence of horses. However, official BPSC accepted horse as the correct answer based on historical consensus of limited presence.",
+      "hi": "सिंधु घाटी सभ्यता के लोगों को बैल तथा हाथी की जानकारी थी, परंतु घोड़े के अस्तित्व के विषय में विद्वानों में मतभेद है। बिहार लोक सेवा आयोग ने इसका सही उत्तर घोड़ा माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p3_2_8",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "From which of the following Harappan sites was a terracotta plough found?",
+      "hi": "निम्न में से किस हड़प्पाकालीन स्थल से ‘टेराकोटा’ का हल प्राप्त हुआ?"
+    },
+    "options": {
+      "en": [
+        "Dholavira",
+        "Banawali",
+        "Kalibangan",
+        "Lothal",
+        "More than one of the above"
+      ],
+      "hi": [
+        "धौलावीरा",
+        "बनावली",
+        "कालीबंगा",
+        "लोथल",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Terracotta replicas of ploughs have been found from both Banawali (Haryana) and Kalibangan (Rajasthan), making more than one option correct.",
+      "hi": "बनावली (हरियाणा) तथा कालीबंगा (राजस्थान) दोनों ही सिंधु घाटी स्थलों से हल की खोज से संबंधित टेराकोटा की प्रतिकृति प्राप्त हुई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p3_3_9",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which of the following Harappan towns have traces of ploughed fields been found?",
+      "hi": "निम्न में से किस हड़प्पन नगर में जुते हुए खेतों के निशान मिले हैं?"
+    },
+    "options": {
+      "en": [
+        "Kalibangan",
+        "Dholavira",
+        "Mohenjo-daro",
+        "Lothal",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कालीबंगा",
+        "धौलावीरा",
+        "मोहनजोदड़ो",
+        "लोथल",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Evidence of ploughed fields has been discovered at Kalibangan, located on the bank of the Ghaggar river in Rajasthan.",
+      "hi": "राजस्थान के हनुमानगढ़ जिले में घग्गर नदी के किनारे स्थित कालीबंगा से जुते हुए खेत के साक्ष्य मिले हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p3_4_10",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "At which Harappan site do we find evidence of ploughed fields?",
+      "hi": "किस हड़प्पा स्थल पर हमें जुते हुए खेत के साक्ष्य मिलते हैं?"
+    },
+    "options": {
+      "en": [
+        "Kalibangan (Rajasthan)",
+        "Lothal (Gujarat)",
+        "Banawali (Haryana)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कालीबंगन (राजस्थान)",
+        "लोथल (गुजरात)",
+        "बनावली (हरियाणा)",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Kalibangan in Rajasthan is well-known for providing the earliest excavated evidence of a ploughed field in Harappan civilization.",
+      "hi": "कालीबंगा (राजस्थान) नामक स्थल से आरंभिक चरण में जुते हुए खेत के साक्ष्य प्राप्त हुए हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p3_5_11",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was not associated with the excavation of Harappa and Mohenjo-daro?",
+      "hi": "निम्नलिखित में से कौन हड़प्पा और मोहनजोदड़ो के उत्खनन से संबंधित नहीं थे?"
+    },
+    "options": {
+      "en": [
+        "R. D. Banerji",
+        "K. N. Dixit",
+        "M. S. Vats",
+        "V. A. Smith"
+      ],
+      "hi": [
+        "आर.डी. बनर्जी",
+        "के.एन. दीक्षित",
+        "एम.एस. वत्स",
+        "वी.ए. स्मिथ"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "V. A. Smith was a noted Indologist and historian, whereas R. D. Banerji, K. N. Dixit, and M. S. Vats were directly associated with the archaeological excavations of Indus Valley sites.",
+      "hi": "वी.ए. स्मिथ हड़प्पा सभ्यता की खोज से संबंधित नहीं रहे, बल्कि ये इंडोलॉजिस्ट एवं इतिहासकार के रूप में प्रसिद्ध थे, जबकि अन्य सभी उत्खनन से जुड़े थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_1_12",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which color was generally used on the pottery in Harappa?",
+      "hi": "हड़प्पा में मिट्टी के बर्तनों पर सामान्यतः किस रंग का उपयोग हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Red",
+        "Blue-Green",
+        "Buff",
+        "Blue"
+      ],
+      "hi": [
+        "लाल",
+        "नीला-हरा",
+        "पांडु",
+        "नीला"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Harappan pottery was manufactured on a large scale, prominently featuring the red color. The upper portions of these pots were painted red while the lower portions were decorated with black designs.",
+      "hi": "हड़प्पा निवासी मिट्टी के बर्तनों का व्यापक पैमाने पर निर्माण करते थे, जिन पर लाल रंग के साक्ष्य प्राप्त होते हैं। इन मृद्भांडों के ऊपरी हिस्सों में लाल रंग की पुताई कर दी जाती थी तथा निचले हिस्से में काले रंग से विभिन्न प्रकार की चित्रकारी की जाती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_2_13",
+    "subject": "History",
+    "topic": "Indus Valley Civilization",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "According to the report of the study team of IIT Kharagpur, the absence of rainfall for how many continuous years was the cause of the decline of the Indus Valley Civilization?",
+      "hi": "आई.आई.टी. खड़गपुर के अध्ययन दल की रिपोर्ट के अनुसार, लगातार कितने वर्षों की न के बराबर वर्षा का होना, सिंधु घाटी सभ्यता के पतन का कारण रहा था?"
+    },
+    "options": {
+      "en": [
+        "600 years",
+        "700 years",
+        "800 years",
+        "900 years",
+        "More than one of the above"
+      ],
+      "hi": [
+        "600 वर्ष",
+        "700 वर्ष",
+        "800 वर्ष",
+        "900 वर्ष",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to a study report released by IIT Kharagpur in 2018, drought-like conditions lasting continuously for 900 years was a major factor behind the decline of the Indus Valley Civilization.",
+      "hi": "वर्ष 2018 में आई.आई.टी. खड़गपुर के एक अध्ययन दल द्वारा जारी रिपोर्ट के अनुसार, लगातार 900 वर्षों तक सूखे जैसी स्थिति सिंधु घाटी सभ्यता के पतन का एक कारण रही।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_3_1",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not related to the Rigvedic period?",
+      "hi": "निम्नलिखित में से कौन एक ऋग्वैदिक युग से सम्बन्धित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Ghosa",
+        "Gargi",
+        "Apala",
+        "Viswavara"
+      ],
+      "hi": [
+        "घोषा",
+        "गार्गी",
+        "अपाला",
+        "विश्ववारा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Ghosa, Apala, and Viswavara are women who composed hymns in the Rigveda and are associated with the Rigvedic period. In contrast, Gargi was a philosopher of the later Vedic/Upanishadic period.",
+      "hi": "घोषा, अपाला और विश्ववारा ये तीनों ऋग्वेद में सूक्त या मन्त्रों की द्रष्टा स्त्रियां हैं, अतः इन्हें 'ऋग्वैदिक युग से सम्बन्धित' माना जाता है। इसके विपरीत, गार्गी उत्तर वैदिक / उपनिषदिक युग की दार्शनिक हैं, न कि ऋग्वैदिक युग की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_4_2",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "During the early Vedic period, which city served as the capital of the ancient Magadha Empire?",
+      "hi": "प्रारंभिक वैदिक काल के दौरान कौन-सा शहर प्राचीन मगध साम्राज्य की राजधानी के रूप में कार्य करता था?"
+    },
+    "options": {
+      "en": [
+        "Pataliputra",
+        "Rajagriha",
+        "Champa",
+        "Vaishali"
+      ],
+      "hi": [
+        "पाटलिपुत्र",
+        "राजगृह",
+        "चंपा",
+        "वैशाली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During the early Vedic period, Rajagriha (modern Rajgir) served as the capital of the ancient Magadha Empire. The first ruling dynasty of Magadha was the Brihadratha dynasty, which is mentioned in the Rigveda.",
+      "hi": "प्रारंभिक वैदिक काल के दौरान राजगृह (वर्तमान राजगीर) प्राचीन मगध साम्राज्य की राजधानी के रूप में कार्य करता था। मगध का पहला राजवंश बृहद्रथ वंश था। बृहद्रथ का उल्लेख ऋग्वेद से प्राप्त होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_5_3",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which mandala of the Rigveda is completely dedicated to 'Soma'?",
+      "hi": "ऋग्वेद का कौन-सा मंडल पूर्णतः 'सोम' को समर्पित है?"
+    },
+    "options": {
+      "en": [
+        "Seventh Mandala",
+        "Eighth Mandala",
+        "Ninth Mandala",
+        "Tenth Mandala"
+      ],
+      "hi": [
+        "सातवां मंडल",
+        "आठवां मंडल",
+        "नौवां मंडल",
+        "दसवां मंडल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "There are a total of 10 mandalas in the Rigveda. All 114 hymns of the ninth mandala are dedicated to 'Soma', which was the main drink of the Aryans obtained from the Mujavant peak.",
+      "hi": "ऋग्वेद में कुल 10 मंडल हैं। नवम् मंडल के सभी 114 सूक्त 'सोम' को समर्पित हैं। सोम आर्यों का मुख्य पेय था, जिसे मूजवंत चोटी से प्राप्त किया जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_6_4",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The ninth mandala of the Rigveda Samhita is completely dedicated to whom?",
+      "hi": "ऋग्वेद संहिता का नौवां मंडल पूर्णतः किसको समर्पित है?"
+    },
+    "options": {
+      "en": [
+        "Indra and his elephant",
+        "Urvashi and heaven",
+        "Deities related to plants and herbs",
+        "Soma and the deities named after this drink"
+      ],
+      "hi": [
+        "इंद्र और उनका हाथी",
+        "उर्वशी एवं स्वर्ग",
+        "पौधों और जड़ी-बूटियों से संबंधित देवतागण",
+        "सोम और इस पेय पर नामाकृत देवता"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The ninth mandala of the Rigveda is entirely dedicated to Soma, the principal intoxicating beverage of the Vedic Aryans, and the deities associated with it.",
+      "hi": "ऋग्वेद का नौवां मंडल पूर्णतः सोम और इस पेय से संबंधित देवताओं को समर्पित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_7_5",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In which book is the Gayatri Mantra found?",
+      "hi": "गायत्री मंत्र किस पुस्तक में मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Upanishad",
+        "Bhagavad Gita",
+        "Rigveda",
+        "Yajurveda"
+      ],
+      "hi": [
+        "उपनिषद्",
+        "भगवद्गीता",
+        "ऋग्वेद",
+        "यजुर्वेद"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Gayatri Mantra is mentioned in the Rigveda. Its composer is Vishwamitra. This mantra is described in the third mandala of the Rigveda and is dedicated to Savitri (the solar deity).",
+      "hi": "'गायत्री मंत्र' ऋग्वेद में उल्लिखित है। इसके रचनाकार विश्वामित्र हैं। यह मंत्र ऋग्वेद के तृतीय मंडल में वर्णित है। यह सवितृ (सूर्य देवता) को समर्पित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p4_8_6",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "During which period did the concept of untouchability clearly emerge?",
+      "hi": "किस काल में अछूत की अवधारणा स्पष्ट रूप से उद्धृत हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Rigvedic Period",
+        "Later Vedic Period",
+        "Post-Gupta Period",
+        "Age of Dharmashastras"
+      ],
+      "hi": [
+        "ऋग्वैदिक काल में",
+        "उत्तर वैदिक काल में",
+        "उत्तर-गुप्त काल में",
+        "धर्मशास्त्र के समय में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The concept of untouchability became clearly defined and elaborated during the period of Dharmashastras, when the rigid social stratification and ritual purity rules became codified.",
+      "hi": "धर्मशास्त्रों के काल में वर्ण व्यवस्था के कठोर होने तथा सामाजिक श्रेणियों के विकास के साथ ही अछूत की अवधारणा स्पष्ट रूप से उद्धृत हुई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p5_1_7",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "When did the use of iron begin in the Indian subcontinent?",
+      "hi": "भारतीय उपमहाद्वीप में लोहे का प्रयोग कब शुरू हुआ?"
+    },
+    "options": {
+      "en": [
+        "Approximately 9000 years ago",
+        "Approximately 12000 years ago",
+        "Approximately 6000 years ago",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "प्राय: 9000 वर्ष पूर्व",
+        "प्राय: 12000 वर्ष पूर्व",
+        "प्राय: 6000 वर्ष पूर्व",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "In the Indian subcontinent, iron implements have been found at Noh (Rajasthan) dating around 1400 BCE, and authoritative archaeological excavations at Atranjikhera (Uttar Pradesh) place early iron tools around 1000 BCE. Since none of the standard chronological options (9000, 12000, or 6000 years ago) match, the correct official option is none of the above.",
+      "hi": "भारतीय उपमहाद्वीप में नोह (राजस्थान) से लगभग 1400 ई.पू. तथा अतरंजीखेड़ा (उत्तर प्रदेश) से लगभग 1000 ई.पू. के लौह उपकरण प्राप्त हुए हैं। दिए गए विकल्पों में कोई भी काल सटीक न होने के कारण सही उत्तर उपर्युक्त में से कोई नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p5_2_8",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What is the importance of Boghazkoi?",
+      "hi": "बोगजकोई का महत्व इसलिए है कि-"
+    },
+    "options": {
+      "en": [
+        "The inscriptions found there mention Vedic gods and goddesses.",
+        "It is known as an important trade center between Central Asia and Tibet.",
+        "The original text of the Vedas was composed here.",
+        "None of the above"
+      ],
+      "hi": [
+        "वहां जो अभिलेख प्राप्त हुए हैं, उनमें वैदिक देवी एवं देवताओं का वर्णन मिलता है।",
+        "मध्य एशिया एवं तिब्बत के बीच एक महत्वपूर्ण व्यापारिक केंद्र जाना जाता है।",
+        "वेद के मूल ग्रंथ की रचना यहीं हुई थी।",
+        "उपर्युक्त में से कोई नहीं।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Inscriptions dating back to the 14th century BCE were found at Boghazkoi (Asia Minor), which mention Vedic deities such as Indra, Mitra, Varuna, and the Nasatyas.",
+      "hi": "बोगजकोई (एशिया माइनर) से 14वीं शताब्दी ई.पू. के अभिलेख मिले हैं जिनमें इंद्र, मित्र, वरुण एवं नासत्य जैसे वैदिक देवताओं का आह्वान किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p5_3_9",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The famous Battle of Ten Kings was fought on the bank of which river?",
+      "hi": "प्रसिद्ध दस राजाओं का युद्ध किस नदी के तट पर लड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "Ganga",
+        "Brahmaputra",
+        "Kaveri",
+        "Parushni"
+      ],
+      "hi": [
+        "गंगा",
+        "ब्रह्मपुत्र",
+        "कावेरी",
+        "परुष्णी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Battle of Ten Kings (Dasarajna War) was fought on the banks of the Parushni river (modern-day Ravi river), resulting in the victory of Sudas, the king of the Bharatas.",
+      "hi": "दशराज्ञ युद्ध परुष्णी नदी (आधुनिक रावी नदी) के तट पर लड़ा गया था, जिसमें भरतों के राजा सुदास की विजय हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p5_4_10",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "2024",
+      "shift": "July"
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "July",
+    "q": {
+      "en": "Which ancient Indian text composed during the Later Vedic period includes discussions on philosophical hymns, cosmology, and ethics?",
+      "hi": "उत्तर वैदिक काल के दौरान रचित किस प्राचीन भारतीय ग्रंथ में दार्शनिक भजन और ब्रह्मांड विज्ञान और नैतिकता पर चर्चाएं शामिल हैं?"
+    },
+    "options": {
+      "en": [
+        "Upanishads",
+        "Yajurveda",
+        "Rigveda",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "उपनिषद्",
+        "यजुर्वेद",
+        "ऋग्वेद",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Upanishads, composed between roughly 700 BCE and 300 BCE, contain philosophical dialogues, cosmological concepts, and ethical teachings of ancient India.",
+      "hi": "उपनिषदों में दार्शनिक संवाद, ब्रह्मांड विज्ञान और नैतिकता पर चर्चाएं शामिल हैं, जिनकी रचना लगभग 700 ईसा पूर्व से 300 ईसा पूर्व के बीच हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p5_5_1",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Where was Gautama Buddha born?",
+      "hi": "गौतम बुद्ध का जन्‍म कहां हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Kundagrama",
+        "Pataliputra",
+        "Lumbini",
+        "Vaishali"
+      ],
+      "hi": [
+        "कुंडग्राम में",
+        "पाटलिपुत्र में",
+        "लुंबिनी में",
+        "वैशाली में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mahatma Buddha was born in 563 BCE in the Lumbini forest near Kapilavastu. He attained enlightenment in Bodh Gaya and delivered his first sermon at Sarnath.",
+      "hi": "महात्मा बुद्ध का जन्म 563 ई.पू. में कपिलवस्तु के समीप लुंबिनी वन में हुआ था। उन्हें बोधगया में ज्ञान प्राप्त हुआ तथा सारनाथ में प्रथम उपदेश दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p5_6_2",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "At which place did Mahatma Buddha deliver his first 'Dharmachakrapravartana'?",
+      "hi": "महात्मा बुद्ध ने अपना पहला ‘धर्मचक्रप्रवर्तन’ किस स्थान पर दिया था?"
+    },
+    "options": {
+      "en": [
+        "Lumbini",
+        "Sarnath",
+        "Pataliputra",
+        "Vaishali"
+      ],
+      "hi": [
+        "लुंबिनी में",
+        "सारनाथ में",
+        "पाटलिपुत्र में",
+        "वैशाली में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mahatma Buddha delivered his first sermon, known as Dharmachakrapravartana, at Rishipatana or Mrigadava in Sarnath to his five ascetic disciples.",
+      "hi": "महात्मा बुद्ध ने सारनाथ के ऋषिपत्तन या मृगदाव में अपना प्रथम उपदेश (धर्मचक्रप्रवर्तन) दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_1_3",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Where did Gautam Buddha deliver his first sermon?",
+      "hi": "गौतम बुद्ध ने अपना प्रथम उपदेश कहां दिया था?"
+    },
+    "options": {
+      "en": [
+        "Patliputra",
+        "Sarnath",
+        "Gaya",
+        "Vaishali",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पाटलिपुत्र",
+        "सारनाथ",
+        "गया",
+        "वैशाली",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Gautam Buddha delivered his first sermon, known as Dharmachakra Pravartana, at Rishipatana or Mrigadava in Sarnath near Varanasi. His first five disciples received this initial teaching.",
+      "hi": "गौतम बुद्ध ने वाराणसी के समीप सारनाथ के ऋषिपत्तन या मृगदाव में अपना प्रथम उपदेश दिया था, जिसे बौद्ध ग्रंथों में 'धर्मचक्रप्रवर्तन' कहा गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_2_4",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who attained enlightenment at Bodh Gaya?",
+      "hi": "बोधगया में किसे ज्ञान-प्राप्ति हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Mahavira Swami",
+        "Gautam Buddha",
+        "Simandhar Swami",
+        "Parshvanath Swami",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "महावीर स्वामी",
+        "गौतम बुद्ध",
+        "सीमंधर स्वामी",
+        "पार्श्वनाथ स्वामी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Gautam Buddha attained supreme knowledge (enlightenment) under a Peepal tree at Bodh Gaya in Bihar on the night of Vaishakha Purnima.",
+      "hi": "बिहार के बोधगया में वैशाख पूर्णिमा की रात को पीपल वृक्ष के नीचे गौतम बुद्ध को सर्वोच्च ज्ञान (ज्ञान-प्राप्ति) प्राप्त हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_3_5",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Match the four important events of Buddha's life with their respective associated places given in the two lists:<br>List-I (Events)<br>1. Birth<br>2. Enlightenment<br>3. First Sermon<br>4. Death<br>List-II (Places)<br>i. Sarnath<br>ii. Bodh Gaya<br>iii. Lumbini<br>iv. Kushinagar<br>Select the correct match:",
+      "hi": "बुद्ध के जीवन की चार महत्वपूर्ण घटनाओं और उनसे संबद्ध चार स्थानों का नीचे उल्लेख है, यह दो स्तंभों (I) एवं (II) में अंकित हैं, आपको इनका सुमेल करना है-<br>स्तंभ-I (घटनाएं)<br>1. जन्म<br>2. ज्ञानप्राप्ति<br>3. प्रथम प्रवचन<br>4. निधन<br>स्तंभ-II (स्थान)<br>i. सारनाथ<br>ii. बोधगया<br>iii. लुंबिनी<br>iv. कुशीनगर<br>सही मेल है-"
+    },
+    "options": {
+      "en": [
+        "1-i, 2-ii, 3-iv, 4-iii",
+        "1-ii, 2-iii, 3-i, 4-iv",
+        "1-iii, 2-ii, 3-i, 4-iv",
+        "None of the above"
+      ],
+      "hi": [
+        "1-i, 2-ii, 3-iv, 4-iii",
+        "1-ii, 2-iii, 3-i, 4-iv",
+        "1-iii, 2-ii, 3-i, 4-iv",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The correct matches are: Birth at Lumbini, Enlightenment at Bodh Gaya, First Sermon at Sarnath, and Death (Mahaparinirvana) at Kushinagar.",
+      "hi": "सही सुमेलन इस प्रकार है: जन्म - लुंबिनी, ज्ञान-प्राप्ति - बोधगया, प्रथम प्रवचन - सारनाथ, निधन - कुशीनगर।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_4_6",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which Buddhist council was not held in Bihar?",
+      "hi": "कौन-सी बौद्ध संगीति बिहार में आयोजित नहीं की गई थी?"
+    },
+    "options": {
+      "en": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "hi": [
+        "प्रथम",
+        "द्वितीय",
+        "तृतीय",
+        "चतुर्थ"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Fourth Buddhist Council was held in Kundalavana, Kashmir, under the patronage of Kanishka. All other three Buddhist councils (First at Rajgir, Second at Vaishali, and Third at Pataliputra) were held in Bihar.",
+      "hi": "चतुर्थ बौद्ध संगीति कश्मीर के कुंडलवन में आयोजित की गई थी, जबकि प्रथम (राजगीर), द्वितीय (वैशाली) और तृतीय (पाटलिपुत्र) बौद्ध संगीतियाँ बिहार में आयोजित हुई थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_5_7",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which city was the first Buddhist council organized during the reign of Ajatashatru?",
+      "hi": "अजातशत्रु के शासनकाल में प्रथम बौद्ध संगीति का आयोजन किस नगर में किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Rajagriha",
+        "Magadha",
+        "Patliputra",
+        "Kashmir"
+      ],
+      "hi": [
+        "राजगृह",
+        "मगध",
+        "पाटलिपुत्र",
+        "कश्मीर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The First Buddhist Council was held immediately after the death of Buddha in the Saptaparni Cave of Rajagriha (Rajgir) under the patronage of Haryanka dynasty king Ajatashatru, and was presided over by Mahakassapa.",
+      "hi": "प्रथम बौद्ध संगीति बुद्ध की मृत्यु के तत्काल बाद राजगृह (राजगीर) की सप्तपर्णी गुफा में मगध के शासक अजातशत्रु के शासनकाल में हुई थी, जिसकी अध्यक्षता महाकश्यप ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_6_8",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who was the president of the First Buddhist Council?",
+      "hi": "प्रथम बौद्ध संगीति के अध्यक्ष कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Vasumitra",
+        "Mahakassapa",
+        "Sangharaksha",
+        "Parsvika",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वसुमित्र",
+        "महाकश्यप",
+        "संघरक्ष",
+        "पार्श्वक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The First Buddhist Council, held at Rajagriha under the patronage of Ajatashatru, was presided over by the Buddhist monk Mahakassapa (Mahakasyapa).",
+      "hi": "अजातशत्रु के संरक्षण में राजगृह में आयोजित प्रथम बौद्ध संगीति की अध्यक्षता महाकश्यप (महाकस्सप) ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_7_9",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Where was the first Buddhist assembly held?",
+      "hi": "प्रथम बौद्ध महासभा कहां आयोजित हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Patliputra",
+        "Rajagriha",
+        "Amravati",
+        "Kanganahalli",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पाटलिपुत्र",
+        "राजगृह",
+        "अमरावती",
+        "कनगनहल्ली",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The first Buddhist council or assembly was held at Rajagriha (modern Rajgir) in the Saptaparni cave soon after Buddha's Mahaparinirvana.",
+      "hi": "प्रथम बौद्ध महासभा भगवान बुद्ध के महापरिनिर्वाण के तुरंत बाद राजगृह (आधुनिक राजगीर) की सप्तपर्णी गुफा में आयोजित की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p6_8_10",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The first Buddhist Council was held after the Mahaparinirvana of Lord Buddha at-",
+      "hi": "भगवान बुद्ध के महापरिनिर्वाण के बाद पहली बौद्ध संगीति हुई थी-"
+    },
+    "options": {
+      "en": [
+        "Rajagriha (Rajgir)",
+        "Gaya",
+        "Patliputra",
+        "Vaishali",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजगृह (राजगीर) में",
+        "गया में",
+        "पाटलिपुत्र में",
+        "वैशाली में",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The First Buddhist Council took place right after Buddha's Mahaparinirvana at Rajagriha (Rajgir) under king Ajatashatru's patronage.",
+      "hi": "भगवान बुद्ध के महापरिनिर्वाण के तुरंत बाद प्रथम बौद्ध संगीति राजगृह (राजगीर) में आयोजित की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p7_1_11",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In whose reign was the Buddhist Council held in Kashmir?",
+      "hi": "कनिष्क के शासनकाल में बौद्ध सभा किस नगर में आयोजित की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Magadha",
+        "Pataliputra",
+        "Kashmir",
+        "Rajagriha"
+      ],
+      "hi": [
+        "मगध",
+        "पाटलिपुत्र",
+        "कश्मीर",
+        "राजगृह"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The fourth and final Buddhist Council was held during the reign of Kushan ruler Kanishka at Kundalvana in Kashmir. It was presided over by Vasumitra, with Ashvaghosha as his deputy.",
+      "hi": "बौद्ध धर्म की चौथी और अंतिम संगीति सभा कुषाण शासक कनिष्क के राज्यकाल में कश्मीर के कुण्डलवन में आयोजित हुई थी। इसकी अध्यक्षता वसुमित्र ने की थी तथा अश्वघोष इसके उपाध्यक्ष थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p7_2_12",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rulers organized the Fourth Buddhist Council in Kashmir?",
+      "hi": "इनमें से किस शासक ने चतुर्थ बौद्ध संगीति कश्मीर में आयोजित की?"
+    },
+    "options": {
+      "en": [
+        "Ashoka",
+        "Ajatashatru",
+        "Kanishka",
+        "Kalashoka",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अशोक",
+        "अजातशत्रु",
+        "कनिष्क",
+        "कालाशोक",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Fourth Buddhist Council was held under the patronage of the Kushan king Kanishka at Kundalvana in Kashmir.",
+      "hi": "चतुर्थ बौद्ध संगीति कुषाण शासक कनिष्क के राज्यकाल में कश्मीर के कुण्डलवन में आयोजित की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p7_3_13",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "In which city was the Buddhist council held during the reign of Ashoka?",
+      "hi": "अशोक के शासनकाल में बौद्ध सभा किस नगर में आयोजित की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Magadha",
+        "Pataliputra",
+        "Samastipur",
+        "Rajagriha"
+      ],
+      "hi": [
+        "मगध",
+        "पाटलिपुत्र",
+        "समस्तीपुर",
+        "राजगृह"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the Ceylonese chronicles Dipavamsa and Mahavamsa, the Third Buddhist Council was held at Pataliputra during the reign of Ashoka under the presidentship of Moggaliputta Tissa.",
+      "hi": "सिंहली अनुश्रुतियों-दीपवंश और महावंश के अनुसार, अशोक के राज्यकाल में पाटलिपुत्र में मोग्गलिपुत्त तिस्स की अध्यक्षता में तृतीय बौद्ध संगीति का आयोजन हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p7_4_14",
+    "subject": "History",
+    "topic": "Buddhism & Buddhist Councils",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "At which place was the Third Buddhist Council convened?",
+      "hi": "तृतीय बौद्ध सभा किस स्थान पर बुलाई गई थी?"
+    },
+    "options": {
+      "en": [
+        "Takshashila",
+        "Sarnath",
+        "Bodh Gaya",
+        "Pataliputra"
+      ],
+      "hi": [
+        "तक्षशिला",
+        "सारनाथ",
+        "बोधगया",
+        "पाटलिपुत्र"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Third Buddhist Council was convened at Pataliputra during the reign of Emperor Ashoka.",
+      "hi": "सम्राट अशोक के शासनकाल में तृतीय बौद्ध सभा पाटलिपुत्र में आयोजित की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p7_5_15",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Where did Mahatma Buddha attain Mahaparinirvana?",
+      "hi": "महात्मा बुद्ध को 'महापरिनिर्वाण' कहां हुआ?"
+    },
+    "options": {
+      "en": [
+        "Lumbini",
+        "Bodh Gaya",
+        "Kushinagar",
+        "Kapilvastu"
+      ],
+      "hi": [
+        "लुंबिनी में",
+        "बोधगया में",
+        "कुशीनगर में",
+        "कपिलवस्तु में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mahatma Buddha passed away in 483 BC at the age of 80 in Kushinara (Kushinagar), the capital of the Malla republic. In Buddhist texts, this event is termed 'Mahaparinirvana'.",
+      "hi": "महात्मा बुद्ध ने 483 ई. पू. में 80 वर्ष की अवस्था में कुशीनारा (कुशीनगर) में शरीर त्याग दिया। बौद्ध ग्रंथों में इसे 'महापरिनिर्वाण' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p7_6_16",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Tripitaka is the religious book of whom?",
+      "hi": "त्रिपिटक किसकी धार्मिक पुस्तक है?"
+    },
+    "options": {
+      "en": [
+        "Jain",
+        "Hindu",
+        "Parsi",
+        "Buddhist",
+        "More than one of the above"
+      ],
+      "hi": [
+        "जैन",
+        "हिंदू",
+        "पारसी",
+        "बौद्ध",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Tripitaka is the most important collection of Buddhist texts divided into three parts: Vinaya Pitaka, Sutta Pitaka, and Abhidhamma Pitaka.",
+      "hi": "त्रिपिटक बौद्ध धर्म ग्रंथों में सर्वाधिक महत्वपूर्ण है, जिसे तीन भागों- विनय पिटक, सुत्त पिटक और अभिधम्म पिटक में बांटा गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p7_7_17",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following represents the fundamental difference between Mahayana and Hinayana Buddhism?",
+      "hi": "निम्नलिखित में से कौन महायान बौद्ध धर्म और हीनयान बौद्ध धर्म के बीच मूलभूत अंतर का प्रतिनिधित्व करता है?"
+    },
+    "options": {
+      "en": [
+        "Emphasis on non-violence",
+        "Caste-free society",
+        "Worship of idols of gods and goddesses",
+        "Worship of Stupa"
+      ],
+      "hi": [
+        "अहिंसा पर जोर",
+        "जातिविहीन समाज",
+        "देवी-देवताओं की मूर्ति की पूजा करना",
+        "स्तूप की पूजा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hinayana followers were not idol worshippers, whereas Mahayana followers began to worship Buddha as a god by installing his idols, which represents the fundamental difference between the two sects.",
+      "hi": "हीनयान संप्रदाय के मानने वाले मूर्तिपूजक नहीं थे, जबकि महायान संप्रदाय में बुद्ध को देवता मानते हुए उनकी मूर्तियों की पूजा की जाने लगी, जो दोनों संप्रदायों का मूलभूत अंतर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p8_1_18",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "48th to 52nd BPSC",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "48th to 52nd BPSC",
+    "difficulty": "Hard",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "At Bodh Gaya, the 'Bodhi Tree' belongs to this generation of its dynasty:",
+      "hi": "बोधगया में ‘बोधि वृक्ष’ अपने वंश की इस पीढ़ी का है-"
+    },
+    "options": {
+      "en": [
+        "Third",
+        "Fourth",
+        "Fifth",
+        "Sixth",
+        "None of the above"
+      ],
+      "hi": [
+        "तृतीय",
+        "चतुर्थ",
+        "पंचम",
+        "षष्ठम",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to historical accounts, the original Bodhi tree was destroyed several times by rulers like Shashanka and others. Due to conflicting historical evidence regarding whether the current tree is the fifth or sixth generation, the Bihar Public Service Commission (BPSC) cancelled this question.",
+      "hi": "इतिहास के अनुसार मूल बोधि वृक्ष शशांक और अन्य शासकों द्वारा कई बार नष्ट किया गया। वर्तमान वृक्ष के पांचवीं या छठी पीढ़ी होने के संबंध में परस्पर विरोधी तथ्यों के कारण बिहार लोक सेवा आयोग ने इस प्रश्न को रद्द कर दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p8_2_19",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "60th to 62nd BPSC",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "60th to 62nd BPSC",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Chinese traveller 'Sung Yun' visited India in:",
+      "hi": "चीनी यात्री ‘सुंगयुन’ ने भारत की यात्रा की थी-"
+    },
+    "options": {
+      "en": [
+        "515 AD to 520 AD",
+        "525 AD to 529 AD",
+        "545 AD to 552 AD",
+        "592 AD to 597 AD",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "515 ई. से 520 ई.",
+        "525 ई. से 529 ई.",
+        "545 ई. से 552 ई.",
+        "592 ई. से 597 ई.",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Chinese traveller Sung Yun came to India in 518 AD. After a journey lasting three years, he returned to China along with Buddhist scriptures.",
+      "hi": "चीनी यात्री सुंगयुन 518 ई. में भारत आया था। उसने अपने तीन वर्षों की यात्रा के उपरांत बौद्ध धर्म की प्रतियों के साथ चीन वापसी की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p8_3_20",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "44th BPSC",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "44th BPSC",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "During the reign of which king did Gautama Buddha attain the status of a god?",
+      "hi": "गौतम बुद्ध को एक देवता का स्थान किस राजा के युग में प्राप्त हुआ?"
+    },
+    "options": {
+      "en": [
+        "Ashoka",
+        "Kanishka",
+        "Chandragupta Vikramaditya",
+        "Harsha"
+      ],
+      "hi": [
+        "अशोक",
+        "कनिष्क",
+        "चंद्रगुप्त विक्रमादित्य",
+        "हर्ष"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During the Fourth Buddhist Council held under the patronage of Kanishka, Buddhism split into Hinayana and Mahayana. In Mahayana Buddhism, Buddha came to be regarded as a god and idol worship of Buddha began.",
+      "hi": "कनिष्क के शासनकाल में संपन्न चतुर्थ बौद्ध संगीति में बौद्ध धर्म हीनयान तथा महायान में विभक्त हुआ। महायान संप्रदाय में बुद्ध को देवता माना गया तथा उनकी मूर्तियों की पूजा प्रारंभ हुई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p8_4_21",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The teachers from whom Buddha first attempted to attain enlightenment after his Mahabhinishkramana were:",
+      "hi": "वे शिक्षक, जिनसे बुद्ध ने महाभिनिष्क्रमण के बाद सबसे पहले ज्ञान प्राप्ति का प्रयास किया है-"
+    },
+    "options": {
+      "en": [
+        "Kaundinya and Kaladeval",
+        "Ananda and Ashvaghosha",
+        "Alara Kalama and Rudrak Ramputra",
+        "Sariputta and Nagasena"
+      ],
+      "hi": [
+        "कौंडिन्य एवं कालदेवल",
+        "आनंद एवं अश्वघोष",
+        "आलार कालाम एवं रुद्रक रामपुत्र",
+        "सारिपुत्त एवं नागसेन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "After leaving home (Mahabhinishkramana), Gautama Buddha first went to the ashram of Alara Kalama, a master of Samkhya philosophy, and later sought guidance from Rudrak Ramputra in search of knowledge.",
+      "hi": "महाभिनिष्क्रमण के बाद महात्मा बुद्ध ने सांख्य दर्शन के आचार्य आलार कालाम तथा रुद्रक रामपुत्र के आश्रम में जाकर सबसे पहले ज्ञान प्राप्ति का प्रयास किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p8_5_22",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "44th BPSC",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "44th BPSC",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is NOT common between Buddhism and Jainism?",
+      "hi": "निम्नलिखित में से कौन-सी बात बौद्ध धर्म तथा जैन धर्म में समान नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Ahimsa (Non-violence)",
+        "Indifference towards the Vedas",
+        "Self-mortification (Extreme asceticism)",
+        "Rejection of rituals"
+      ],
+      "hi": [
+        "अहिंसा",
+        "वेदों के प्रति उदासीनता",
+        "आत्म दमन",
+        "रीति-रिवाजों की अस्वीकृति"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The avoidance of extremes of asceticism (self-mortification) and indulgence, and following the Middle Path was practiced only in Buddhism, whereas Jainism strongly emphasized strict asceticism and self-mortification.",
+      "hi": "आत्म दमन (तप) और भोग की अति का परिहार तथा मध्यम मार्ग का अनुसरण केवल बौद्ध धर्म में किया गया था, जबकि जैन धर्म में अत्यधिक आत्म-संयम एवं तप पर बल दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p8_6_23",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Nalanda University was a great center of learning for:",
+      "hi": "नालंदा विश्वविद्यालय ज्ञान का महान केंद्र था-"
+    },
+    "options": {
+      "en": [
+        "Buddhism",
+        "Jainism",
+        "Vaishnavism",
+        "Tantra"
+      ],
+      "hi": [
+        "बौद्ध धर्म का",
+        "जैन धर्म का",
+        "वैष्णव धर्म का",
+        "तंत्र का"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Nalanda University was world-famous for the study of Buddhist philosophy. Established during the Gupta period in the fifth century AD, it received royal patronage and endowments from rulers like Kumaragupta, Buddhagupta, and Baladitya.",
+      "hi": "नालंदा विश्वविद्यालय बौद्ध दर्शन के अध्ययन के लिए विश्व प्रसिद्ध था। गुप्त काल में स्थापित इस विश्वविद्यालय को कुमारगुप्त प्रथम सहित कई गुप्त शासकों द्वारा दान दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p8_7_1",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "53rd to 55th BPSC",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "53rd to 55th BPSC",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Where was Mahavira Swami born?",
+      "hi": "महावीर स्वामी का जन्म कहां हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Kundagrama",
+        "Pataliputra",
+        "Magadha",
+        "Vaishali"
+      ],
+      "hi": [
+        "कुंडग्राम में",
+        "पाटलिपुत्र में",
+        "मगध में",
+        "वैशाली में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mahavira Swami was born in Kundagrama or Kundalpur near Vaishali around 599 BC. His mother Trishala was the sister of Lichchhavi ruler Chetaka, and his father Siddhartha was the head of the Jnatrika Kshatriya clan.",
+      "hi": "महावीर स्वामी का जन्म वैशाली के निकट कुंडग्राम या कुंडलपुर में लगभग 599 ई.पू. में हुआ था। उनकी माता त्रिशला लिच्छवि गणराज्य के प्रमुख चेटक की बहन थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p9_1_2",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the first disciple of Lord Mahavira?",
+      "hi": "भगवान महावीर का प्रथम शिष्य था-"
+    },
+    "options": {
+      "en": [
+        "Jamali",
+        "Yosud",
+        "Vipin",
+        "Prabhas"
+      ],
+      "hi": [
+        "जामालि",
+        "योसुद",
+        "विपिन",
+        "प्रभाष"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Lord Mahavira's daughter Priyadarshana was married to Jamali, who later became his follower and also his first disciple.",
+      "hi": "भगवान महावीर की पुत्री प्रियदर्शना का विवाह जामालि से हुआ था, जो बाद में महावीर स्वामी के अनुयायी बने और उनके प्रथम शिष्य भी थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p9_2_3",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Where is the salvation (moksha) place of Mahavira, the propagator of Jainism, located?",
+      "hi": "जैन धर्म के प्रवर्तक महावीर जी का मोक्ष स्थान कहां स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Maner",
+        "Rajgir",
+        "Pavapuri",
+        "Jalan Fort",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मनेर",
+        "राजगीर",
+        "पावापुरी",
+        "जालन फोर्ट",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The salvation place of Mahavira, the 24th Tirthankara of Jainism, is located in Pavapuri in the Nalanda district of Bihar. Strictly speaking, Adinatha or Rishabhdev is considered the founder, while Mahavira was the 24th Tirthankara/real propagator.",
+      "hi": "जैन धर्म के वास्तविक प्रवर्तक या 24वें तीर्थंकर महावीर स्वामी का मोक्ष स्थान (निर्वाण) बिहार के नालंदा जिले के पावापुरी में स्थित है। जैन धर्म के वास्तविक प्रवर्तक के रूप में महावीर स्वामी का नाम आता है जबकि प्रथम तीर्थंकर ऋषभदेव थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p9_3_4",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "In which of the following towns did Mahavira Jain die?",
+      "hi": "महावीर जैन की मृत्यु निम्नलिखित में से किस नगर में हुई?"
+    },
+    "options": {
+      "en": [
+        "Rajgir",
+        "Sanchi",
+        "Pavapuri",
+        "Samastipur"
+      ],
+      "hi": [
+        "राजगीर",
+        "सांची",
+        "पावापुरी",
+        "समस्तीपुर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lord Mahavira attained Nirvana (salvation) at Pavapuri in Bihar at the age of 72 in 527 BC.",
+      "hi": "भगवान महावीर ने 527 ई.पू. में 72 वर्ष की आयु में बिहार के पावापुरी में अपना शरीर त्याग दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p9_4_5",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is called the earliest Jain text?",
+      "hi": "निम्नलिखित में से कौन सबसे पूर्वकालिक जैन ग्रंथ कहलाता है?"
+    },
+    "options": {
+      "en": [
+        "Barah Ang",
+        "Barah Upang",
+        "Chaudah Purva",
+        "Chaudah Upapurva"
+      ],
+      "hi": [
+        "बारह अंग",
+        "बारह उपांग",
+        "चौदह पूर्व",
+        "चौदह उपपूर्व"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The 'Chaudah Purva' (14 Purvas) is the most ancient Jain text. Bhadrabahu was the last person to know about the 14 Purvas imparted by Mahavira.",
+      "hi": "'चौदह पूर्व' प्राचीनतम जैन ग्रंथ है। भद्रबाहु महावीर द्वारा प्रदत्त 14 पूर्वों के विषय में जानने वाले अंतिम व्यक्ति थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p9_5_6",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Triratna or three jewels, namely precise knowledge, true faith, and precise action, are associated with which of the following?",
+      "hi": "त्रिरत्न या तीन रत्न, जैसे सटीक ज्ञान, सच्ची आस्था और सटीक क्रिया, निम्न में से किससे संबंधित हैं?"
+    },
+    "options": {
+      "en": [
+        "Buddhism",
+        "Hinduism",
+        "Jainism",
+        "Christianity",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बौद्ध धर्म",
+        "हिंदू धर्म",
+        "जैन धर्म",
+        "ईसाई धर्म",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In Jainism, three means are prescribed for attaining liberation: Right Knowledge (Samyak Jnana), Right Faith (Samyak Darshana), and Right Conduct (Samyak Charitra), collectively known as Triratna.",
+      "hi": "जैन धर्म में मोक्ष के लिए तीन साधन आवश्यक बताए गए हैं- सम्यक् ज्ञान, सम्यक् दर्शन तथा सम्यक् चरित्र, जिन्हें 'त्रिरत्न' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p9_6_7",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the 'Ajivika' sect?",
+      "hi": "'आजीवक' संप्रदाय के संस्थापक थे-"
+    },
+    "options": {
+      "en": [
+        "Ananda",
+        "Rahulobhadra",
+        "Makkhali Gosala",
+        "Upali"
+      ],
+      "hi": [
+        "आनंद",
+        "राहुलोभद्र",
+        "मक्खलि गोसाल",
+        "उपालि"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Makkhali Gosala was initially a disciple of Mahavira but later broke away due to differences and founded the Ajivika sect, bringing it significant popularity.",
+      "hi": "मक्खलि गोसाल प्रारंभ में महावीर के शिष्य थे, किंतु बाद में मतभेद के चलते उन्होंने महावीर की शिष्यता त्याग दी और आजीवक संप्रदाय की स्थापना की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p9_7_8",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam",
+      "date": "2020",
+      "shift": "Pre"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Pre",
+    "q": {
+      "en": "Who was the president of the first Jain council convened at Pataliputra?",
+      "hi": "पाटलिपुत्र में बुलाई गई प्रथम जैन संगीति के अध्यक्ष कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Vasumitra",
+        "Sthiramati",
+        "Sthulabhadra",
+        "Sudharman",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वसुमित्र",
+        "स्थिरमति",
+        "स्थूलभद्र",
+        "सुधर्मन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The first Jain council was held at Pataliputra in the 4th century BC under the presidentship of Sthulabhadra, during which the 12 Angas of Jainism were compiled.",
+      "hi": "पाटलिपुत्र में प्रथम जैन संगीति का आयोजन चतुर्थ शताब्दी ई.पू. में हुआ था, जिसके अध्यक्ष स्थूलभद्र थे तथा इस सभा में 12 अंगों का संकलन किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_1_9",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which of the following kings had a strong inclination towards Jainism?",
+      "hi": "निम्नलिखित राजाओं में से किसका जैन धर्म के प्रति भारी झुकाव था?"
+    },
+    "options": {
+      "en": [
+        "Dasharatha",
+        "Brihadratha",
+        "Kharavela",
+        "Huvishka"
+      ],
+      "hi": [
+        "दशरथ",
+        "बृहद्रथ",
+        "खारवेल",
+        "हुविष्क"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "King Kharavela of the Chedi dynasty of Kalinga was one of the greatest emperors of ancient Indian history. His undated Hathigumpha inscription, located in the Udayagiri hills near Bhubaneswar in Odisha, is the primary source of his history and records his strong inclination towards Jainism.",
+      "hi": "कलिंग का चेदिवंशीय शासक खारवेल प्राचीन भारतीय इतिहास के महानतम सम्राटों में से एक था। उड़ीसा के भुवनेश्वर से तीन मील दूर उदयगिरी पहाड़ी पर स्थित हाथीगुम्फा अभिलेख खारवेल का इतिहास जानने का मुख्य स्रोत है, जिससे जैन धर्म के प्रति उनके भारी झुकाव का पता चलता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_2_10",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The place where Mahavira attained complete spiritual knowledge (Kaivalya) is-",
+      "hi": "वह स्थान जहां महावीर ने पूर्ण आध्यात्मिक ज्ञान (कैवल्य ज्ञान) प्राप्त किया है-"
+    },
+    "options": {
+      "en": [
+        "Kundagrama",
+        "Vaishali",
+        "Gaya",
+        "Jrimbhikagrama"
+      ],
+      "hi": [
+        "कुंडग्राम",
+        "वैशाली",
+        "गया",
+        "जृम्भिकग्राम"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "After 12 years of rigorous penance and practice, Lord Mahavira attained Kaivalya (supreme knowledge) under a Sal tree on the bank of the Rujupalika river near Jrimbhikagrama. Consequently, he came to be known as 'Kevalin'.",
+      "hi": "महावीर स्वामी को 12 वर्षों की कठोर तपस्या तथा साधना के पश्चात् जृम्भिकग्राम के समीप ऋजुपालिका नदी के तट पर एक साल वृक्ष के नीचे कैवल्य (पूर्ण ज्ञान) प्राप्त हुआ था। फलस्वरूप वे 'केवलिन' कहलाए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_3_1",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Whose contribution was greatest in the development of the Bhagavata sect?",
+      "hi": "भागवत संप्रदाय के विकास में किसकी देन अत्यधिक थी?"
+    },
+    "options": {
+      "en": [
+        "Parthians",
+        "Indo-Greeks",
+        "Kushanas",
+        "Guptas"
+      ],
+      "hi": [
+        "पार्थियन",
+        "हिंद-यूनानी लोग",
+        "कुषाण",
+        "गुप्त"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The culmination of the Bhagavata or Vaishnava religion occurred during the reign of the Gupta kings. Gupta rulers were staunch Vaishnavas and likely made it their state religion, with most adopting the title 'Paramabhagavata'.",
+      "hi": "भागवत अथवा वैष्णव धर्म का चरमोत्कर्ष गुप्त राजाओं के शासनकाल में हुआ। गुप्त नरेश वैष्णव मतानुयायी थे तथा अधिकांश शासक 'परमभागवत' की उपाधि धारण करते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_4_2",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Nathpanthis, Siddhas and Yogis popularized the Bhakti religion in which region?",
+      "hi": "नाथपंथियों, सिद्धों और योगियों ने भक्ति धर्म को किस क्षेत्र में लोकप्रिय बनाया?"
+    },
+    "options": {
+      "en": [
+        "North India",
+        "South India",
+        "East India",
+        "West India"
+      ],
+      "hi": [
+        "उत्तर भारत",
+        "दक्षिण भारत",
+        "पूर्व भारत",
+        "पश्चिम भारत"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Nathpanthis, Siddhas and Yogis popularized the Bhakti religion in the region of North India by criticizing orthodox religious rituals through simple reasoning and emphasizing rigorous physical and mental discipline.",
+      "hi": "नाथपंथियों, सिद्धों और योगियों ने साधारण तर्क-वितर्क का सहारा लेकर रूढ़िवादी धर्म के कर्मकांडों की आलोचना करते हुए भक्ति धर्म को उत्तर भारत के क्षेत्र में लोकप्रिय बनाया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_5_1",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The founder of Pataliputra was-",
+      "hi": "पाटलिपुत्र के संस्थापक थे-"
+    },
+    "options": {
+      "en": [
+        "Udayin",
+        "Bimbisara",
+        "Ashoka",
+        "Mahapadmananda",
+        "None of the above"
+      ],
+      "hi": [
+        "उदयिन",
+        "बिंबिसार",
+        "अशोक",
+        "महापद्मनंद",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Pataliputra was founded by Ajatashatru by building a fort at Pataligrama at the confluence of the Ganga and Son rivers. Later, Udayin shifted the capital of the Magadha empire from Rajagriha to Pataliputra. BPSC officially considered option (a) Udayin, which is considered flawed since Ajatashatru founded the city.",
+      "hi": "पाटलिपुत्र की स्थापना अजातशत्रु ने गंगा और सोन नदी के संगम पर पाटलिग्राम में एक किला बनाकर की थी। उदयिन ने मगध साम्राज्य की राजधानी राजगृह से पाटलिपुत्र स्थानांतरित की थी, लेकिन आयोग ने इसका उत्तर उदयिन माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_6_2",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which ruler first made Pataliputra his capital?",
+      "hi": "पाटलिपुत्र को किस शासक ने सर्वप्रथम अपनी राजधानी बनाया?"
+    },
+    "options": {
+      "en": [
+        "Chandragupta Maurya",
+        "Ashoka the Great",
+        "Chandragupta Vikramaditya",
+        "Kanishka",
+        "None of the above"
+      ],
+      "hi": [
+        "चंद्रगुप्त मौर्य",
+        "अशोक महान",
+        "चंद्रगुप्त विक्रमादित्य",
+        "कनिष्क",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Udayin was the ruler who first shifted and established Pataliputra as the capital of Magadha. Since Udayin is not listed among the standard options (a to d), the correct choice falls under none of the above.",
+      "hi": "मगध की राजधानी के रूप में सर्वप्रथम पाटलिपुत्र को उदयिन ने स्थापित किया था। दिए गए विकल्पों में उदयिन के न होने के कारण सही उत्तर उपर्युक्त में से कोई नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_7_3",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which ruler shifted his capital to Pataliputra?",
+      "hi": "किस शासक ने अपनी राजधानी पाटलिपुत्र में स्थानांतरित की थी?"
+    },
+    "options": {
+      "en": [
+        "Bimbisara",
+        "Ajatashatru",
+        "Udayin",
+        "Chandragupta Maurya",
+        "More than one of the above"
+      ],
+      "hi": [
+        "बिंबिसार",
+        "अजातशत्रु",
+        "उदयिन",
+        "चंद्रगुप्त मौर्य",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Udayin (Udayabhadra) shifted the capital of Magadha from Rajagriha to Pataliputra, which was strategically located at the confluence of major rivers.",
+      "hi": "उदयिन ने मगध साम्राज्य की राजधानी राजगृह से पाटलिपुत्र स्थानांतरित की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p10_8_4",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following kings founded Pataliputra?",
+      "hi": "निम्नलिखित में से किस राजा ने पाटलिपुत्र बसाया था?"
+    },
+    "options": {
+      "en": [
+        "Shishunaga",
+        "Bimbisara",
+        "Ajatashatru",
+        "Udayin"
+      ],
+      "hi": [
+        "शिशुनाग",
+        "बिंबिसार",
+        "अजातशत्रु",
+        "उदयिन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Udayin founded the city of Pataliputra at the confluence of the Ganga and Son rivers and made it the capital of Magadha.",
+      "hi": "उदयिन ने गंगा और सोन नदी के संगम पर पाटलिपुत्र नगर की स्थापना की और इसे अपनी राजधानी बनाया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_1_5",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which ruler first chose Pataliputra as his capital?",
+      "hi": "किस शासक द्वारा सर्वप्रथम पाटलिपुत्र को राजधानी के रूप में चयन किया गया?"
+    },
+    "options": {
+      "en": [
+        "Ajatashatru",
+        "Kalasoka",
+        "Udayin",
+        "Kanishka",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अजातशत्रु द्वारा",
+        "कालाशोक द्वारा",
+        "उदयिन द्वारा",
+        "कनिष्क द्वारा",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Ajatashatru fortified Pataligrama at the confluence of the Ganges and Son rivers, but Udayin officially shifted the capital of Magadha from Rajagriha to Pataliputra. Since multiple rulers contributed to its foundation and capital status, the question involves multiple valid options.",
+      "hi": "अजातशत्रु ने गंगा और सोन नदी के संगम पर पाटलिग्राम में किला बनवाया था, जबकि उदयिन ने मगध की राजधानी राजगृह से पाटलिपुत्र स्थानांतरित की थी। इस प्रश्न में एक से अधिक विकल्प सही होने के कारण यह तारांकित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_2_6",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What was the region to the south of the Ganges called in ancient times?",
+      "hi": "प्राचीन काल में गंगा के दक्षिण क्षेत्र को क्या कहा जाता था?"
+    },
+    "options": {
+      "en": [
+        "Anart",
+        "Taxila",
+        "Chola",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अनर्त",
+        "तक्षशिला",
+        "चोल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "In ancient times, the region to the south of the Ganges was known as Magadha. Taxila was located between the Indus and Jhelum rivers, Chola was situated south of the Godavari river, and Anart was a Vedic-era state in ancient India.",
+      "hi": "प्राचीन काल में गंगा के दक्षिण का क्षेत्र मगध के नाम से जाना जाता था। तक्षशिला सिंधु और झेलम नदी के बीच तथा चोल गोदावरी नदी के दक्षिण में स्थित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_3_7",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": "1997-98"
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "1997-98",
+    "q": {
+      "en": "In which century did the rise of the first Magadhan empire take place?",
+      "hi": "प्रथम मगध साम्राज्य का उत्कर्ष किस शताब्दी में हुआ था?"
+    },
+    "options": {
+      "en": [
+        "4th Century BC",
+        "6th Century BC",
+        "2nd Century BC",
+        "1st Century BC"
+      ],
+      "hi": [
+        "ई. पू. चौथी शताब्दी",
+        "ई. पू. छठी शताब्दी",
+        "ई. पू. दूसरी शताब्दी",
+        "ई. पू. पहली शताब्दी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The rise of the first Magadhan empire took place in the 6th century BC. King Bimbisara (c. 544-492 BC), the founder of the Haryanka dynasty, was the real founder of this empire.",
+      "hi": "प्रथम मगध साम्राज्य का वास्तविक संस्थापक राजा बिंबिसार (लगभग 544-492 ई.पू.) था। मगध का उत्कर्ष छठी शताब्दी ई.पू. में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_4_8",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following great rulers established the 'Haryanka Dynasty' in ancient Bihar?",
+      "hi": "निम्नलिखित में किस महान शासक ने प्राचीन बिहार में ''हर्यंक वंश'' की स्थापना की?"
+    },
+    "options": {
+      "en": [
+        "Bimbisara",
+        "Brihadratha",
+        "Ajatashatru",
+        "More than one of the above"
+      ],
+      "hi": [
+        "बिंबिसार ने",
+        "बृहद्रथ ने",
+        "अजातशत्रु ने",
+        "उपर्युक्त में एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Haryanka dynasty in Magadha was founded by King Bimbisara in the 6th century BC. He laid the foundation for the territorial expansion and supremacy of the Magadha empire.",
+      "hi": "मगध पर शासन करने वाला पहला राजवंश हर्यंक था जिसकी स्थापना बिंबिसार ने छठी शताब्दी ई.पू. में की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_5_9",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What was the Prakrit name of Rajgir, the capital of Magadha?",
+      "hi": "मगध की राजधानी राजगीर का प्राकृत नाम क्या था?"
+    },
+    "options": {
+      "en": [
+        "Grahraj",
+        "Rajagriha",
+        "Pataliputra",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ग्रहराज",
+        "राजगृह",
+        "पाटलिपुत्र",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Prakrit name of Rajgir, the early capital of Magadha, was Rajagriha. Magadha emerged as the most powerful mahajanapada under the Haryanka dynasty founded by Bimbisara.",
+      "hi": "मगध की राजधानी राजगीर का प्राकृत नाम राजगृह था। मगध पर शासन करने वाला पहला राजवंश हर्यंक था जिसकी स्थापना बिंबिसार ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_6_10",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the codes given below:<br>List-I (Mahajanapada)<br>A. Malla<br>B. Anga<br>C. Gandhara<br>D. Vatsa<br>List-II (Capitals)<br>1. Taxila<br>2. Kaushambi<br>3. Champa<br>4. Kushinara",
+      "hi": "सूची-I का मिलान<br>सूची-II से करें और सूचियों के नीचे दिए गए कूटों का उपयोग करके सही उत्तर चुनें:<br>सूची-I (महाजनपद)<br>A. मल्‍ल<br>B. अंग<br>C. गांधार<br>D. वत्स<br>सूची-II (महाजनपदों की राजधानियां)<br>1. तक्षशिला<br>2. कौशांबी<br>3. चंपा<br>4. कुशीनारा"
+    },
+    "options": {
+      "en": [
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-2, C-4, D-3",
+        "A-3, B-1, C-2, D-4",
+        "A-2, B-3, C-4, D-1"
+      ],
+      "hi": [
+        "(a) A-4, B-3, C-1, D-2",
+        "(b) A-1, B-2, C-4, D-3",
+        "(c) A-3, B-1, C-2, D-4",
+        "(d) A-2, B-3, C-4, D-1"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The correct pairings are: Malla has its capital at Kushinara, Anga at Champa, Gandhara at Taxila, and Vatsa at Kaushambi.",
+      "hi": "सही सुमेलन इस प्रकार है: मल्‍ल की राजधानी कुशीनारा, अंग की चंपा, गांधार की तक्षशिला तथा वत्स की राजधानी कौशांबी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_7_11",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "By whom was the world's first republic established in Vaishali?",
+      "hi": "विश्व का पहला गणतंत्र वैशाली में किसके द्वारा स्थापित किया गया?"
+    },
+    "options": {
+      "en": [
+        "Maurya",
+        "Nanda",
+        "Gupta",
+        "Lichchhavi"
+      ],
+      "hi": [
+        "मौर्य",
+        "नंद",
+        "गुप्त",
+        "लिच्छवि"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In the 6th century BC, while most mahajanapadas had monarchical systems, Vajji and Malla had republican forms of government. The Vajjika confederacy comprised 8 states, of which the Lichchhavis of Vaishali were the most powerful.",
+      "hi": "छठी सदी ई.पू. में वज्‍जि तथा मल्‍ल नामक राज्यों में गणतंत्रात्मक शासन व्यवस्था प्रचलित थी, जिसमें वैशाली के लिच्छवि सर्वाधिक शक्तिशाली थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p11_8_12",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Where was the world's first republican system located in the 6th century BC?",
+      "hi": "ईसा पूर्व छठी सदी में विश्व की प्रथम गणतंत्रात्मक व्यवस्था कहां थी?"
+    },
+    "options": {
+      "en": [
+        "Vaishali",
+        "Athens",
+        "Sparta",
+        "Pataliputra"
+      ],
+      "hi": [
+        "वैशाली",
+        "एथेंस",
+        "स्पार्टा",
+        "पाटलिपुत्र"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The world's first republican system in the 6th century BC was established in Vaishali by the Lichchhavis under the Vajji confederacy.",
+      "hi": "छठी सदी ई.पू. में विश्व की प्रथम गणतंत्रात्मक व्यवस्था वैशाली में थी जहाँ लिच्छवि संघ सबसे शक्तिशाली था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_1_13",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which was the initial capital of Magadha?",
+      "hi": "मगध की प्रारंभिक राजधानी कौन-सी थी?"
+    },
+    "options": {
+      "en": [
+        "Pataliputra",
+        "Vaishali",
+        "Rajgir (Girivraja)",
+        "Champa"
+      ],
+      "hi": [
+        "पाटलिपुत्र",
+        "वैशाली",
+        "राजगृह (गिरिव्रज)",
+        "चंपा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to the Puranas, the first dynasty to rule Magadha was the Brihadratha dynasty, whose king Jarasandha made Rajgir (Girivraja) his capital. According to Buddhist texts, Bimbisara was the first prominent ruler of Magadha who belonged to the Haryanka dynasty.",
+      "hi": "पुराणों के अनुसार, मगध पर शासन करने वाला पहला राजवंश बृहद्रथ वंश था, जिसके राजा जरासंध ने राजगृह (गिरिव्रज) को अपनी राजधानी बनाई थी। बौद्ध ग्रंथों के अनुसार, मगध का प्रथम प्रतापी शासक बिंबिसार था जो हर्यंक वंश से संबंधित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_2_14",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which was the first capital of the ancient Mahajanapada Magadha?",
+      "hi": "प्राचीन महाजनपद मगध की प्रथम राजधानी कौन-सी थी?"
+    },
+    "options": {
+      "en": [
+        "Pataliputra",
+        "Vaishali",
+        "Champa",
+        "Anga",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पाटलिपुत्र",
+        "वैशाली",
+        "चंपा",
+        "अंग",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The first capital of Magadha was Rajgir (Girivraja), which is not listed among options (a) to (d). Therefore, the correct option is 'None of the above'.",
+      "hi": "मगध की प्रथम राजधानी राजगृह (गिरिव्रज) थी, जो विकल्प (a) से (d) में नहीं दी गई है। अतः सही उत्तर 'उपर्युक्त में से कोई नहीं' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_3_15",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "What was the name of the dynasty of Ajatashatru?",
+      "hi": "अजातशत्रु के वंश का नाम क्या था?"
+    },
+    "options": {
+      "en": [
+        "Maurya",
+        "Haryanka",
+        "Nanda",
+        "Gupta"
+      ],
+      "hi": [
+        "मौर्य",
+        "हर्यंक",
+        "नंद",
+        "गुप्त"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Ajatashatru (492-460 BCE) ascended the throne after killing his father Bimbisara, the founder of the Haryanka dynasty.",
+      "hi": "मगध का शासक अजातशत्रु (492-460 ई.पू.) अपने पिता एवं हर्यंक वंश के संस्थापक बिंबिसार की हत्या कर राजगद्दी पर बैठा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_4_16",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "The list of sixteen Mahajanapadas is available in -",
+      "hi": "सोलह महाजनपदों की सूची उपलब्ध है-"
+    },
+    "options": {
+      "en": [
+        "Mahabharata",
+        "Anguttara Nikaya",
+        "Chandogya Upanishad",
+        "Samyutta Nikaya"
+      ],
+      "hi": [
+        "महाभारत में",
+        "अंगुत्तर निकाय में",
+        "छंदोग्य उपनिषद् में",
+        "संयुक्त निकाय में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Buddhist text Anguttara Nikaya contains a list of 16 Mahajanapadas. Out of these, Asmaka was the only Mahajanapada located in South India.",
+      "hi": "बौद्ध ग्रंथ अंगुत्तरनिकाय में 16 महाजनपदों की सूची उपलब्ध है। इनमें अश्मक एकमात्र महाजनपद दक्षिण भारत में स्थित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_5_17",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Pradyota was the king of which place?",
+      "hi": "प्रद्योत कहां का राजा था?"
+    },
+    "options": {
+      "en": [
+        "Kashi",
+        "Kosala",
+        "Magadha",
+        "Avanti",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "काशी",
+        "कोशल",
+        "मगध",
+        "अवंति",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Chandapradyota was the ruler of Avanti during the time of Buddha. Its capital was Ujjain (Northern Avanti) and Mahishmati (Southern Avanti).",
+      "hi": "बुद्ध के समय अवंति का राजा चंडप्रद्योत था। उत्तरी अवंति की राजधानी उज्जयिनी तथा दक्षिणी अवंति की राजधानी माहिष्मती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_6_18",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who was the physician of Magadhan king Bimbisara?",
+      "hi": "मगध शासक बिंबिसार का चिकित्सक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Shilabhadra",
+        "Vijayasena",
+        "Jivaka",
+        "Manu",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "शीलभद्र",
+        "विजयसेन",
+        "जीवक",
+        "मनु",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Jivaka was the royal physician of Magadhan king Bimbisara. Bimbisara sent him to Avanti to treat King Chandapradyota when he was ill.",
+      "hi": "मगध के शासक बिंबिसार का चिकित्सक जीवक था। बिंबिसार ने उसे अवंति नरेश चंडप्रद्योत के इलाज के लिए भेजा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_7_19",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which dynasty ruled over Magadha after the Nanda dynasty?",
+      "hi": "नंद वंश के पश्चात मगध पर किस राजवंश ने शासन किया?"
+    },
+    "options": {
+      "en": [
+        "Maurya",
+        "Shunga",
+        "Gupta",
+        "Kushan"
+      ],
+      "hi": [
+        "मौर्य",
+        "शुंग",
+        "गुप्त",
+        "कुषाण"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Chandragupta Maurya, with the help of Chanakya, defeated Dhanananda and established the Maurya dynasty after ending the Nanda dynasty.",
+      "hi": "चंद्रगुप्त मौर्य ने चाणक्य के सहयोग से धनानंद की हत्या कर नंद वंश का अंत किया और मगध पर मौर्य वंश की स्थापना की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p12_8_20",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Kalinga king Kharavela was associated with -",
+      "hi": "कलिंग नरेश खारवेल का संबंध था-"
+    },
+    "options": {
+      "en": [
+        "Mahameghavahana dynasty",
+        "Chedi dynasty",
+        "Satavahana dynasty",
+        "Ratha-Bhojaka dynasty",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "महामेघवाहन वंश से",
+        "चेदि वंश से",
+        "सातवाहन वंश से",
+        "रठ-भोजक वंश से",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Kalinga king Kharavela belonged to the Mahameghavahana dynasty, which is also referred to in inscriptions as belonging to the Chedi lineage. Since both options (a) and (b) are considered correct, BPSC designated the answer as 'More than one of the above'.",
+      "hi": "कलिंग नरेश खारवेल का संबंध महामेघवाहन वंश तथा चेदि वंश दोनों से माना जाता है। एक से अधिक विकल्प सही होने के कारण आयोग ने इसका सही उत्तर विकल्प (e) माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p13_1_21",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "King Kharavela is associated with which of the following inscriptions?",
+      "hi": "राजा खारवेल का नाम किस अभिलेख के साथ जुड़ा है?"
+    },
+    "options": {
+      "en": [
+        "Girnar pillar inscription",
+        "Junagadh pillar inscription",
+        "Hathigumpha inscription",
+        "Sarnath inscription"
+      ],
+      "hi": [
+        "गिरनार के स्तंभ लेख के साथ",
+        "जूनागढ़ स्तंभ लेख के साथ",
+        "हाथीगुम्फा लेख के साथ",
+        "सारनाथ लेख के साथ"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "King Kharavela of Kalinga is associated with the Hathigumpha inscription located in the Udayagiri hills near Bhubaneswar, Odisha. It is an undated inscription that provides a chronological account of the first thirteen years of his reign.",
+      "hi": "कलिंग का चेदि शासक खारवेल ओडिशा राज्य के भुवनेश्वर में स्थित उदयगिरि पहाड़ी की 'हाथीगुम्फा' अभिलेख से संबंधित है। इसमें उसके शासनकाल की घटनाओं का क्रमबद्ध विवरण दिया हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p13_2_22",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Gorathgiri, located in the Barabar hill range, was conquered by whom?",
+      "hi": "बराबर पर्वत श्रृंखला स्थित गोरथगिरि किसके द्वारा विजित की गई?"
+    },
+    "options": {
+      "en": [
+        "Rajaraja Chola",
+        "Kharavela",
+        "Menander",
+        "Pushyamitra Shunga",
+        "More than one of the above"
+      ],
+      "hi": [
+        "राजराज चोल",
+        "खारवेल",
+        "मेनांडर",
+        "पुष्यमित्र शुंग",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "King Kharavela of the Chedi dynasty conquered Gorathgiri located in the Barabar hill range. This is known from his Hathigumpha inscription, which also mentions the title 'Maharaja' for the first time.",
+      "hi": "चेदि वंश के शासक खारवेल ने बराबर पर्वत श्रृंखला स्थित गोरथगिरि को विजित किया था। इसका उल्लेख खारवेल के प्रसिद्ध हाथीगुम्फा अभिलेख में मिलता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p13_3_23",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What was the capital of Anga Mahajanapada?",
+      "hi": "अंग जनपद की राजधानी थी-"
+    },
+    "options": {
+      "en": [
+        "Champa",
+        "Ramgram",
+        "Kapilavastu",
+        "Kundagram"
+      ],
+      "hi": [
+        "चंपा",
+        "रामग्राम",
+        "कपिलवस्तु",
+        "कुंडग्राम"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The capital of Anga Mahajanapada was Champa, which covered parts of modern Bhagalpur and Munger districts in southern Bihar. Its ancient name in the Mahabharata and Puranas was Malini.",
+      "hi": "अंग महाजनपद की राजधानी 'चंपा' थी, जो वर्तमान भागलपुर और मुंगेर जिलों के अंतर्गत स्थित थी। महाभारत और पुराणों में चंपा का प्राचीन नाम 'मालिनी' मिलता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p13_4_1",
+    "subject": "History",
+    "topic": "Foreign Invasions (Alexander)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following kings of Magadha was a contemporary of Alexander the Great?",
+      "hi": "निम्नलिखित में से मगध का कौन-सा राजा सिकंदर महान के समकालीन था?"
+    },
+    "options": {
+      "en": [
+        "Mahapadmananda",
+        "Dhana Nanda",
+        "Sukalpa",
+        "Chandragupta Maurya"
+      ],
+      "hi": [
+        "महापद्मनंद",
+        "धनानंद",
+        "सुकल्प",
+        "चंद्रगुप्त मौर्य"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dhana Nanda, the last ruler of the Nanda dynasty, was a contemporary of Alexander the Great. Greek writers referred to him as Agrammes or Xandrames.",
+      "hi": "नंद वंश का अंतिम शासक धनानंद सिकंदर का समकालीन था। यूनानी लेखकों ने उसे 'अग्रमीज' (Agrammes) कहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p13_5_1",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who identified Sandrocottus with Chandragupta Maurya?",
+      "hi": "सैंड्रोकोट्स से चंद्रगुप्त मौर्य की पहचान किसने की?"
+    },
+    "options": {
+      "en": [
+        "William Jones",
+        "V. Smith",
+        "R.K. Mookerjee",
+        "D.R. Bhandarkar"
+      ],
+      "hi": [
+        "विलियम जोंस",
+        "वी. स्मिथ",
+        "आर. के. मुखर्जी",
+        "डी. आर. भंडारकर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sir William Jones was the first scholar to identify 'Sandrocottus' mentioned in Greek texts with the Mauryan emperor Chandragupta Maurya.",
+      "hi": "विलियम जोंस पहले विद्वान थे, जिन्होंने 'सैंड्रोकोट्स' की पहचान मौर्य शासक चंद्रगुप्त मौर्य से की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p13_6_2",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which ruler established the first empire in India?",
+      "hi": "भारत में पहले साम्राज्य की स्थापना किस शासक के द्वारा की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Kanishka",
+        "Chandragupta II Vikramaditya",
+        "More than one of the above"
+      ],
+      "hi": [
+        "चंद्रगुप्त मौर्य",
+        "अशोक",
+        "कनिष्क",
+        "चंद्रगुप्त द्वितीय विक्रमादित्य",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Chandragupta Maurya was the first emperor of the Maurya Empire, who established control over a vast territory and politically unified India for the first time.",
+      "hi": "चंद्रगुप्त मौर्य मौर्य साम्राज्य का प्रथम सम्राट था जिसने भारत को सर्वप्रथम राजनीतिक रूप से एकबद्ध किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p13_7_3",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Maurya Empire?",
+      "hi": "मौर्य साम्राज्य के संस्थापक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Bindusara",
+        "Brihadratha",
+        "Ashoka",
+        "Chandragupta Maurya"
+      ],
+      "hi": [
+        "बिंदुसार",
+        "बृहद्रथ",
+        "अशोक",
+        "चंद्रगुप्त मौर्य"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Chandragupta Maurya founded the Maurya Empire in 321 BC with the help of Chanakya after overthrowing the Nanda dynasty.",
+      "hi": "चंद्रगुप्त मौर्य ने चाणक्य के सहयोग से नंद वंश का अंत कर 321 ईसा पूर्व में मौर्य साम्राज्य की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p14_1_4",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Mauryan rulers conquered the Deccan?",
+      "hi": "निम्नलिखित में से किस मौर्य राजा ने दक्कन की विजय प्राप्त की थी?"
+    },
+    "options": {
+      "en": [
+        "Ashoka",
+        "Chandragupta",
+        "Bindusara",
+        "Kunala"
+      ],
+      "hi": [
+        "अशोक",
+        "चंद्रगुप्त",
+        "बिंदुसार",
+        "कुणाल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mauryan founder Chandragupta Maurya conquered South India (Deccan). This is confirmed by Ashokan inscriptions, Jain traditions, and Tamil literary sources.",
+      "hi": "मौर्य साम्राज्य के संस्थापक चंद्रगुप्त मौर्य ने दक्षिण भारत (दक्कन) की विजय प्राप्त की थी। इस संदर्भ में अशोक के अभिलेखों, जैन एवं तमिल साक्ष्यों से जानकारी प्राप्त होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p14_2_5",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "The text in which Chandragupta Maurya has been specifically described is-",
+      "hi": "जिस ग्रंथ में चंद्रगुप्त मौर्य का विशिष्ट रूप से वर्णन हुआ है, वह है-"
+    },
+    "options": {
+      "en": [
+        "Bhasa",
+        "Shudraka",
+        "Vishakhadatta",
+        "Ashvaghosha"
+      ],
+      "hi": [
+        "भास",
+        "शूद्रक",
+        "विशाखदत्त",
+        "अश्वघोष"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Vishakhadatta's Mudrarakshasa provides detailed information about Chandragupta Maurya. In this text, he is referred to as 'Vrishala' and 'Kuhlina'.",
+      "hi": "विशाखदत्त कृत 'मुद्राराक्षस' से चंद्रगुप्त मौर्य के विषय में विस्तृत सूचना प्राप्त होती है। इस ग्रंथ में चंद्रगुप्त को 'वृषल' तथा 'कुलहीन' भी कहा गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p14_3_6",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Megasthenes was an ambassador of -",
+      "hi": "मेगस्थनीज दूत था -"
+    },
+    "options": {
+      "en": [
+        "Seleucus",
+        "Alexander",
+        "Darius",
+        "Greeks",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सेल्यूकस का",
+        "सिकंदर का",
+        "डेरियस का",
+        "यूनानियों का",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Megasthenes was a Greek ambassador sent by Seleucus Nicator to the royal court of Chandragupta Maurya. Prior to this, he had served as Seleucus's ambassador at the court of the satrap of Arachosia.",
+      "hi": "मेगस्थनीज, सेल्यूकस 'निकेटर' द्वारा चंद्रगुप्त मौर्य की राजसभा में भेजा गया यूनानी राजदूत था। इसके पूर्व वह अराकोसिया के क्षत्रप के राजदरबार में सेल्यूकस का राजदूत रह चुका था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p14_4_7",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Into how many classes did Megasthenes divide Indian society?",
+      "hi": "मेगस्थनीज ने भारतीय समाज को कितनी श्रेणियों में विभाजित किया?"
+    },
+    "options": {
+      "en": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "hi": [
+        "चार",
+        "पांच",
+        "छ:",
+        "सात"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In his book 'Indica', Megasthenes divided Indian society into seven classes: philosophers, farmers, herdsmen, artisans, soldiers, overseers, and councillors.",
+      "hi": "मेगस्थनीज ने अपनी पुस्तक इंडिका में भारतीय समाज को सात श्रेणियों में विभाजित किया है- (1) दार्शनिक, (2) कृषक, (3) पशुपालक, (4) शिल्पकार और व्यवसायी, (5) योद्धा, (6) निरीक्षक तथा (7) मंत्री एवं उपदेशक।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p14_5_8",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "The source that contains a description of the administration of Pataliputra is -",
+      "hi": "वह स्रोत जिसमें पाटलिपुत्र के प्रशासन का वर्णन उपलब्ध है, है-"
+    },
+    "options": {
+      "en": [
+        "Divyavadana",
+        "Arthashastra",
+        "Indica",
+        "Ashokan Inscription"
+      ],
+      "hi": [
+        "दिव्यावदान",
+        "अर्थशास्त्र",
+        "इंडिका",
+        "अशोक शिलालेख"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The administration of Pataliputra is detailed in Megasthenes's 'Indica'. Megasthenes mentioned a municipal board consisting of six committees of five members each.",
+      "hi": "पाटलिपुत्र नगर का प्रशासन मेगस्थनीज की इंडिका में प्राप्त होता है। मेगस्थनीज ने पाटलिपुत्र के नगर परिषद की पांच-पांच सदस्यों वाली 6 समितियों का उल्लेख किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p14_6_9",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Event/Location)<br>A. Cholaganga Lake<br>B. Appointment of Dharma Mahamatra<br>C. Assembly of Prayag<br>D. Sudarshana Lake<br>List-II (Related Person)<br>1. Chandragupta Maurya<br>2. Harsha<br>3. Rajendra I<br>4. Ashoka",
+      "hi": "सूची-I को<br>सूची-II के साथ सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:<br>सूची-I (घटना/स्थान)<br>A. चोल गंगम झील<br>B. धर्म महामात्र की नियुक्ति<br>C. प्रयाग की सभा<br>D. सुदर्शन झील<br>सूची-II (संबंधित व्यक्ति)<br>1. चन्द्रगुप्त मौर्य<br>2. हर्षवर्धन<br>3. राजेन्द्र प्रथम<br>4. अशोक"
+    },
+    "options": {
+      "en": [
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-4, C-2, D-3",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "hi": [
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-4, C-2, D-3",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-3, C-1, D-4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Cholaganga Lake was associated with Rajendra I, Dharma Mahamatra was appointed by Ashoka, the Prayag assembly was held during the reign of Harsha, and Sudarshana Lake was commissioned/managed during the time of Chandragupta Maurya.",
+      "hi": "चोलगंगम झील राजेंद्र प्रथम से, धर्म महामात्र की नियुक्ति अशोक से, प्रयाग की सभा हर्षवर्धन से तथा सुदर्शन झील चंद्रगुप्त मौर्य से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p15_1_10",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which inscription proves that Chandragupta's influence extended to Western India?",
+      "hi": "अभिलेख, जिससे यह प्रमाणित होता है कि चंद्रगुप्त का प्रभाव पश्चिम भारत पर था, है-"
+    },
+    "options": {
+      "en": [
+        "Kalinga inscription",
+        "Ashoka's Girnar inscription",
+        "Rudradaman's Junagadh inscription",
+        "Ashoka's Sopara inscription"
+      ],
+      "hi": [
+        "कलिंग शिलालेख",
+        "अशोक का गिरनार शिलालेख",
+        "रुद्रदामन का जूनागढ़ शिलालेख",
+        "अशोक का सोपारा शिलालेख"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Rudradaman I's Junagadh inscription of 150 AD states that Pushyagupta, the provincial governor of Saurashtra for Chandragupta Maurya, built Sudarshana Lake, confirming Chandragupta's rule in Western India.",
+      "hi": "150 ई. के रुद्रदामन प्रथम के जूनागढ़ शिलालेख से ज्ञात होता है कि चंद्रगुप्त मौर्य के सौराष्ट्र के प्रांतीय राज्यपाल पुष्यगुप्त ने सुदर्शन झील बनवाई थी, जिससे पश्चिम भारत पर चंद्रगुप्त के आधिपत्य का प्रमाण मिलता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p15_2_11",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which inscription is the conquest of Kalinga described?",
+      "hi": "किस अभिलेख में कलिंग विजय का वर्णन है?"
+    },
+    "options": {
+      "en": [
+        "Maski inscription",
+        "Rudradaman inscription",
+        "Junagadh inscription",
+        "Hathigumpha inscription",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मास्की अभिलेख",
+        "रुद्रदामन अभिलेख",
+        "जूनागढ़ अभिलेख",
+        "हाथीगुम्फा अभिलेख",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Ashoka's conquest of Kalinga is mentioned in his 13th Major Rock Edict. Hathigumpha inscription is an autobiographical record of Chedi king Kharavela. Since the correct choice (13th Major Rock Edict) is not listed among options A to D, option E is correct.",
+      "hi": "अशोक की कलिंग विजय का उल्लेख उसके 13वें बृहद् शिलालेख से प्राप्त होता है। हाथीगुम्फा अभिलेख खारवेल का है। सही विकल्प विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p15_3_12",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which of the following regions was not included in Ashoka's empire?",
+      "hi": "निम्न में से कौन-सा क्षेत्र अशोक के साम्राज्य में सम्मिलित नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Afghanistan",
+        "Bihar",
+        "Sri Lanka",
+        "Kalinga"
+      ],
+      "hi": [
+        "अफगानिस्तान",
+        "बिहार",
+        "श्रीलंका",
+        "कलिंग"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sri Lanka was not part of Ashoka's empire. Ashoka's Second Rock Edict indicates his rule extended everywhere in India except Chola, Pandya, Satiyaputra, Keralaputra, and Tamraparni (Sri Lanka).",
+      "hi": "श्रीलंका अशोक के साम्राज्य में सम्मिलित नहीं था। अशोक के द्वितीय शिलालेख से स्पष्ट होता है कि चोल, पाण्ड्य, केरलपुत्र एवं ताम्रपर्णी को छोड़कर भारत में उसका अधिकार सर्वत्र था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p15_4_13",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Only the pillar where Ashoka declared himself the Emperor of Magadha is -",
+      "hi": "केवल वह स्तंभ, जिसमें अशोक ने स्वयं को मगध का सम्राट बताया है-"
+    },
+    "options": {
+      "en": [
+        "Maski Minor Pillar",
+        "Rummindei Pillar",
+        "Queen's Pillar",
+        "Bhabru Pillar"
+      ],
+      "hi": [
+        "मास्की का लघु स्तंभ",
+        "रुम्मिनदेई स्तंभ",
+        "क्वीन स्तंभ",
+        "भाब्रू स्तंभ"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In the Bhabru (Bairat) rock edict, Ashoka explicitly calls himself the Emperor of Magadha ('Priyadarsi Raja Magadhe Sangham abhivadya...'). This edict also proves Ashoka's adherence to Buddhism.",
+      "hi": "भाब्रू (बैराट) शिलालेख में अशोक ने स्वयं को मगध का सम्राट बताया है। यही अभिलेख अशोक को बौद्ध धर्मावलंबी भी प्रमाणित करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p15_5_14",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the core message of Ashoka's 'Dhamma'?",
+      "hi": "अशोक के ‘धम्म’ का मूल संदेश क्या है?"
+    },
+    "options": {
+      "en": [
+        "Loyalty to the king",
+        "Peace and non-violence",
+        "Respect for elders",
+        "Religious tolerance",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजा के प्रति वफादारी",
+        "शांति एवं अहिंसा",
+        "बड़ों का सम्मान",
+        "धार्मिक सहनशीलता",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Ashoka's Dhamma was a moral code encompassing peace, non-violence, respect for elders, religious tolerance, and doing good deeds. Since multiple options (peace, respect, tolerance) are part of it, 'More than one of the above' (option E) is correct.",
+      "hi": "अशोक का धम्म एक नैतिक संहिता थी जिसमें शांति और अहिंसा, बड़ों का सम्मान तथा धार्मिक सहनशीलता सभी निहित थे। अत: सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p15_6_15",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "By which name is Ashoka generally referred to in his inscriptions?",
+      "hi": "अपने शिलालेखों में अशोक सामान्यत: किस नाम से जाने जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "Chakravartin",
+        "Piyadassi",
+        "Dharmadeva",
+        "Dharmakirti",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "चक्रवर्ती",
+        "प्रियदर्शी",
+        "धर्मदेव",
+        "धर्मकीर्ति",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In most of his inscriptions, Ashoka is addressed with titles such as 'Devanampiya' (beloved of the gods) and 'Devanampiyadassi' (beloved of the gods and pleasant to behold).",
+      "hi": "अशोक के अधिकांश अभिलेखों में उसे 'देवानांपिय' तथा 'देवानांपियदसि' (देवताओं का प्रिय अथवा देखने में सुंदर) आदि उपाधियों से संबोधित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p15_7_16",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "What is the language used in Ashoka's inscriptions?",
+      "hi": "अशोक के शिलालेखों (Inscriptions) में प्रयुक्त भाषा है-"
+    },
+    "options": {
+      "en": [
+        "Sanskrit",
+        "Prakrit",
+        "Pali",
+        "Hindi"
+      ],
+      "hi": [
+        "संस्कृत",
+        "प्राकृत",
+        "पालि",
+        "हिंदी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Most of Ashoka's inscriptions are written in Prakrit language and Brahmi script, while two inscriptions (Shahbazgarhi and Mansehra) are in Kharoshthi script.",
+      "hi": "अशोक के अधिकांश अभिलेख प्राकृत भाषा एवं ब्राह्मी लिपि में लिखे गए हैं, जबकि शाहबाजगढ़ी तथा मानसेहरा की लिपि खरोष्ठी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
   }
 ];
