@@ -3270,5 +3270,58 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
       "en": "SIPRI calculates military equipment deliveries using a standardized unit called the 'Trend Indicator Value' (TIV) based on actual production costs rather than contract currency values, preventing currency fluctuations and inflation from distorting true volumes of conventional arms transferred.",
       "hi": "सिपरी (SIPRI) रक्षा सौदों की बदलती मुद्रा दरों के प्रभाव से बचने के लिए हथियारों के हस्तांतरण को डॉलर के बजाय 'ट्रेंड इंडिकेटर वैल्यू' (TIV) नामक एक मानकीकृत इकाई के आधार पर मापता है, जो उपकरणों की वास्तविक उत्पादन लागत पर आधारित होती है।"
     }
+  },
+  {
+    "id": "gc_history_p145_5_7",
+    "subject": "Current Affairs",
+    "topic": "International Relations",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which country is the three-day Thadingyut Festival celebrated?",
+      "hi": "थार्डिग्युट महोत्सव का तीन-दिवसीय उत्सव किस देश में मनाया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Chile",
+        "Nepal",
+        "Germany",
+        "Myanmar"
+      ],
+      "hi": [
+        "चिली",
+        "नेपाल",
+        "germany",
+        "म्यांमार"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Thadingyut Festival is celebrated in Myanmar as the Festival of Lights. It is a prestigious cultural and religious celebration.",
+      "hi": "थार्डिग्युट महोत्सव का आयोजन म्यांमार में किया जाता है। इस त्योहार को म्यांमार में प्रकाश महोत्सव के रूप में मनाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];

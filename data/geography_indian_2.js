@@ -271,5 +271,59 @@ window.STUDYHUB_SHARDS["geography_indian_2.js"] = [
       "hi": "स्विट्जरलैंड की भाषाई विविधता इतनी गहराई से जुड़ी हुई है कि इसकी मुद्रा, स्विस फ्रैंक पर भी देश का नाम चारों आधिकारिक भाषाओं में लिखा होता है। स्विस वाहनों और सिक्कों पर 'CH' संक्षिप्त नाम 'Confoederatio Helvetica' के लिए है, जो स्विस परिसंघ का लैटिन नाम है, जिसे चारों भाषाई समूहों के बीच तटस्थ रहने के लिए उपयोग किया जाता है।"
     },
     "subSubject": "Indian"
+  },
+  {
+    "id": "gc_history_p145_4_6",
+    "subject": "Geography",
+    "topic": "Indian States & Maps",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Match the following states with their popular dances:<br>A. Andhra Pradesh - 1. Bihu<br>B. Assam -<br>2. Burra<br>C. Himachal Pradesh -<br>3. Ghoomar<br>D. Rajasthan -<br>4. Nati<br>Select the correct match:",
+      "hi": "विभिन्न राज्य और उनके लोकप्रिय नृत्य इस प्रकार दिए गए हैं-<br>A. आंध्र प्रदेश - 1. बिहू<br>B. असम -<br>2. बुर्रा<br>C. हिमाचल प्रदेश -<br>3. घूमर<br>D. राजस्थान -<br>4. नटी<br>राज्य और नृत्य का शुद्ध मिलान क्या है?"
+    },
+    "options": {
+      "en": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-3, D-1"
+      ],
+      "hi": [
+        "(a) 1 2 3 4",
+        "(b) 2 1 3 4",
+        "(c) 2 1 4 3",
+        "(d) 2 4 3 1"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The correct matching of states and their popular dances is: Andhra Pradesh - Burra, Assam - Bihu, Himachal Pradesh - Nati, and Rajasthan - Ghoomar.",
+      "hi": "प्रश्नगत राज्यों एवं उनके लोकनृत्यों का सुमेलन इस प्रकार है- आंध्र प्रदेश - बुर्रा, असम - बिहू, हिमाचल प्रदेश - नटी, राजस्थान - घूमर।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Indian"
   }
 ];

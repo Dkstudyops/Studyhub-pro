@@ -7491,5 +7491,8202 @@ window.STUDYHUB_SHARDS["history_modern_2.js"] = [
       "hi": "• <b>हज़ारीबाग़ जेल से दीपावली की रात पलायन (9 नवंबर 1942):</b> जयप्रकाश नारायण और उनके पाँच साथियों (योगेंद्र शुक्ला, सूरज नारायण सिंह, गुलाब चंद गुप्ता, रामानंद मिश्र व शालिग्राम सिंह) ने दीपावली के उत्सव का लाभ उठाकर धोतियों की रस्सी से हज़ारीबाग़ सेंट्रल जेल की 17 फुट ऊँची दीवार फाँदी और नेपाल जाकर <i>आज़ाद दस्ता</i> की स्थापना की।<br>• <b>पटना सचिवालय के सात अमर शहीद (11 अगस्त 1942):</b> ज़िला मजिस्ट्रेट डब्ल्यू.जी. आर्चर की गोलीबारी में भी उमाकांत प्रसाद सिन्हा, रामानंद सिंह, सतीश प्रसाद झा, जगतपति कुमार, देवीपद चौधरी, राजेंद्र सिंह और रामगोविंद सिंह ने कदम पीछे नहीं हटाए और तिरंगा फहराते हुए बलिदान दिया; पटना का प्रसिद्ध <i>शहीद स्मारक</i> उन्हीं की स्मृति में निर्मित है।<br>• <b>उषा मेहता का भूमिगत कांग्रेस रेडियो:</b> मात्र 22 वर्ष की आयु में उषा मेहता ने अगस्त से नवंबर 1942 तक बंबई में 42.34 मीटर बैंड पर गुप्त रेडियो (<i>वॉइस ऑफ़ फ़्रीडम</i>) चलाया और पकड़े जाने से बचने के लिए सात अलग-अलग मकानों में ट्रांसमीटर बदलते हुए अनवरत प्रसारण किया।"
     },
     "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p121_1_13",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "During the Quit India Movement, 'Bakri ka Tapu' in Nepal Terai was the site where the All India Azad Dasta was formed by:",
+      "hi": "भारत छोड़ो आंदोलन के दौरान बकरी का टापू में अखिल भारतीय आजाद दस्ता का गठन किया था:"
+    },
+    "options": {
+      "en": [
+        "Ram Manohar Lohia",
+        "Usha Mehta",
+        "Chittu Pandey",
+        "Jayaprakash Narayan",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राम मनोहर लोहिया ने",
+        "उषा मेहता ने",
+        "चित्तू पांडेय ने",
+        "जयप्रकाश नारायण ने",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "During the Quit India Movement, Jayaprakash Narayan formed the 'All India Azad Dasta' at an island named 'Bakri ka Tapu' located in the Kosi river basin of the Nepal Terai to conduct sabotage activities against the British government.",
+      "hi": "भारत छोड़ो आंदोलन के दौरान जयप्रकाश नारायण ने नेपाल की तराई कोसी नदी के कछार में स्थित एक द्वीप 'बकरी का टापू' में 'अखिल भारतीय आजाद दस्ता' का गठन किया था, जिसका उद्देश्य सरकार के विरुद्ध तोड़-फोड़ की कार्रवाई करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p121_2_14",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Assertion (A): The Rashtriya Swayamsevak Sangh (RSS) kept away from the Quit India Movement of 1942.<br>Reason (R): It held the view that this movement would delay India's independence.<br>Select the correct answer using the code given below:",
+      "hi": "कथन (A)- राष्ट्रीय स्वयंसेवक संघ 1942 के भारत छोड़ो आंदोलन से पृथक रहा।<br>कारण (R)- इसका विचार था कि इस आंदोलन से भारत की स्वतंत्रता में देर होगी।<br>उपर्युक्त दोनों वक्तव्यों के संदर्भ में निम्नलिखित में कौन सही है?"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (A) की सही व्याख्या (R) करता है।",
+        "(A) और (R) दोनों सही हैं, परंतु (A) की सही व्याख्या (R) नहीं करता है।",
+        "(A) सत्य है, परंतु (R) असत्य है।",
+        "(A) असत्य है परंतु (R) सत्य है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Assertion (A) is true as the RSS stayed away from the Quit India Movement. However, Reason (R) is false because the organization's non-participation was based on its broader policy from 1940 to 1947 of not participating in any national movements against foreign rule, rather than the specific reason stated.",
+      "hi": "कथन (A) सत्य है किंतु कारण (R) असत्य है। राष्ट्रीय स्वयंसेवक संघ 1942 के भारत छोड़ो आंदोलन से पृथक रहा था, परंतु इसका कारण यह नहीं था कि इससे स्वतंत्रता में देर होगी, बल्कि वर्ष 1940 से 1947 तक के किसी भी राष्ट्रीय आंदोलन में संघ की कोई भूमिका नहीं थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p121_3_15",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "During the Quit India Movement, 'National Governments' were established at many places. Which of the following is not correctly matched?",
+      "hi": "भारत छोड़ो आंदोलन के दौरान बहुत से स्थानों पर 'राष्ट्रीय सरकारें' स्थापित की गईं। निम्नलिखित में से कौन-सा सही सुमेलित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Raiyati Sarkar - Kheda (Gujarat)",
+        "Prati Sarkar - Satara (Maharashtra)",
+        "Praja Mandal - Talcher (Odisha)",
+        "Jatiya Sarkar - Tamluk (Bengal)"
+      ],
+      "hi": [
+        "रैयती सरकार - खेड़ा (गुजरात)",
+        "प्रति सरकार - सतारा (महाराष्ट्र)",
+        "प्रजा मण्डल - तालछड़ (उड़ीसा)",
+        "जातीय सरकार - तामलुक (बंगाल)"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Raiyati Sarkar was established in Bardoli (Gujarat), not in Kheda, during the Quit India movement. Other pairings such as Prati Sarkar in Satara, Praja Mandal in Talcher, and Jatiya Sarkar in Tamluk are correctly matched parallel governments.",
+      "hi": "रैयती सरकार खेड़ा में नहीं बल्कि बारदोली (गुजरात) में स्थापित की गई थी। अन्य सभी विकल्प- प्रति सरकार (सतारा), प्रजा मंडल (तालछड़) और जातीय सरकार (तामलुक) सही सुमेलित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p121_4_1",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements about Subhas Chandra Bose:<br>1. He was elected as the President of the Indian National Congress at its Tripuri session in 1938.<br>2. In January 1941, he escaped from house arrest.<br>3. He formed the Provisional Government of Free India in Singapore on October 21, 1943.<br>Which of the statements given above are correct?",
+      "hi": "सुभाष चन्द्र बोस के बारे में निम्नलिखित में से कौन-से कथन सही हैं?<br>1. वह भारतीय राष्ट्रीय कांग्रेस के 1938 के त्रिपुरी सत्र में अध्यक्ष चुने गए।<br>2. जनवरी, 1941 में वह घर में नजरबंदी से भाग निकले।<br>3. उन्होंने सिंगापुर में 21 अक्टूबर, 1943 को भारत की अस्थाई सरकार गठित की।"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 2",
+        "Only 2 and 3",
+        "Only 1 and 3",
+        "1, 2 and 3"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Subhas Chandra Bose was elected President at the Haripura session in 1938, not the Tripuri session (which was in 1939). Statements 2 and 3 are correct as he escaped house arrest in January 1941 and established the Provisional Government of Free India in Singapore on October 21, 1943.",
+      "hi": "वर्ष 1938 में कांग्रेस का 51वां वार्षिक अधिवेशन हरिपुरा (गुजरात) में हुआ था, न कि त्रिपुरी में। हरिपुरा सत्र की अध्यक्षता सुभाष चंद्र बोस ने की थी, जबकि त्रिपुरी सत्र 1939 में हुआ था। कथन 2 और 3 सत्य हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p122_1_1",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding Subhash Chandra Bose:<br>1. He was elected as the President of the Indian National Congress at its 1938 Tripuri session.<br>2. In January 1941, he escaped from house arrest.<br>3. He formed the Provisional Government of Free India in Singapore on October 21, 1943.<br>Which of the statements given above is/are correct?",
+      "hi": "सुभाष चन्द्र बोस के बारे में निम्नलिखित में से कौन-से कथन सही हैं?<br>1. वह भारतीय राष्ट्रीय कांग्रेस के 1938 के त्रिपुरी सत्र में अध्यक्ष चुने गए।<br>2. जनवरी, 1941 में वह घर में नजरबंदी से भाग निकले।<br>3. उन्होंने सिंगापुर में 21 अक्टूबर, 1943 को भारत की अस्थाई सरकार गठित की।"
+    },
+    "options": {
+      "en": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Subhash Chandra Bose was elected President at the 1938 Haripura session, not Tripuri. He successfully escaped house arrest in January 1941 and established the Provisional Government of Free India in Singapore on October 21, 1943.",
+      "hi": "सुभाष चंद्र बोस 1938 के हरिपुरा अधिवेशन के अध्यक्ष चुने गए थे, त्रिपुरी के नहीं। वह जनवरी 1941 में नजरबंदी से भागे और 21 अक्टूबर 1943 को सिंगापुर में आजाद भारत की अस्थाई सरकार का गठन किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p122_2_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who established the Forward Bloc?",
+      "hi": "फॉरवर्ड ब्लॉक की स्थापना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Subhash Chandra Bose",
+        "Rajendra Prasad",
+        "Bhagat Singh",
+        "B. R. Ambedkar"
+      ],
+      "hi": [
+        "सुभाष चंद्र बोस",
+        "राजेंद्र प्रसाद",
+        "भगत सिंह",
+        "बी. आर. अम्बेडकर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Subhash Chandra Bose resigned from the presidency of the Congress in 1939 and founded the Forward Bloc. He later took command of the Azad Hind Fauj in 1943.",
+      "hi": "सुभाष चंद्र बोस ने 1939 में कांग्रेस की अध्यक्षता से त्यागपत्र देकर फॉरवर्ड ब्लॉक की स्थापना की थी। वर्ष 1943 में उन्होंने आजाद हिंद फौज की कमान संभाली।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p122_3_3",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "In which country was the honorific title 'Netaji' prefixed to the name of Subhash Chandra Bose?",
+      "hi": "सुभाष चंद्र बोस के नाम के पहले सम्मानसूचक ‘नेताजी’ किस देश में जोड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "India",
+        "Italy",
+        "Germany",
+        "Japan",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भारत",
+        "इटली",
+        "जर्मनी",
+        "जापान",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Subhash Chandra Bose was given the title 'Netaji' by the Indian soldiers of the Free India Legion (Indian Free Legion) stationed in Germany.",
+      "hi": "जर्मनी में स्थित भारतीय सैनिकों (Free India Legion) द्वारा सुभाष चंद्र बोस को 'नेताजी' की उपाधि/संबोधन दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p122_4_4",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "By whom was the Forward Bloc established?",
+      "hi": "फॉरवर्ड ब्लॉक किसके द्वारा स्थापित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Sardar Singhji Rana",
+        "Subhash Chandra Bose",
+        "Jayaprakash Narayan",
+        "Lakshmi Sahgal",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सरदारसिंहजी राणा",
+        "सुभाष चंद्र बोस",
+        "जयप्रकाश नारायण",
+        "लक्ष्मी सहगल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Subhash Chandra Bose founded the Forward Bloc in 1939 after resigning from the presidency of the Indian National Congress.",
+      "hi": "सुभाष चंद्र बोस ने 1939 में कांग्रेस की अध्यक्षता से त्यागपत्र देकर फॉरवर्ड ब्लॉक की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p122_5_5",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Who took over the leadership of Azad Hind Fauj and gave the famous battle cry of 'Chalo Delhi'?",
+      "hi": "किसने आजाद हिन्द फौज का नेतृत्व संभाला और ‘चलो दिल्‍ली’ की प्रसिद्ध लड़ाई का नारा दिया था?"
+    },
+    "options": {
+      "en": [
+        "Ras Bihari Bose",
+        "Mohan Singh",
+        "Shah Nawaz Khan",
+        "Subhash Chandra Bose"
+      ],
+      "hi": [
+        "रास बिहारी बोस",
+        "मोहन सिंह",
+        "शाह नवाज खान",
+        "सुभाष चन्द्र बोस"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Subhash Chandra Bose took over the leadership of the Indian National Army (INA) from Ras Bihari Bose and gave the famous slogan 'Chalo Delhi'.",
+      "hi": "सुभाष चंद्र बोस ने आजाद हिंद फौज का नेतृत्व संभालते हुए 'चलो दिल्ली' का प्रसिद्ध नारा दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p122_6_6",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which event or events shocked British Prime Minister Clement Attlee, leading him to declare that the edifice of British imperialism had received a major blow?",
+      "hi": "किस घटना/किन घटनाओं ने ब्रिटिश प्रधानमंत्री क्‍लीमेंट एटली को सदमा पहुंचाया‚ जिसने घोषणा की कि ब्रिटिश साम्राज्यवाद की इमारत को एक बड़ा झटका लगा?"
+    },
+    "options": {
+      "en": [
+        "Failure of the Cabinet Mission",
+        "Mutiny of the Royal Indian Navy",
+        "Unacceptability of the Cripps Mission",
+        "Military campaign of Azad Hind Fauj and Royal Indian Navy revolt",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कैबिनेट मिशन की विफलता",
+        "शाही भारतीय जल सेना का विद्रोह",
+        "क्रिप्स मिशन की अस्वीकार्यता",
+        "आजाद हिंद फौज का सैन्य अभियान और शाही भारतीय जल सेना का विद्रोह",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The military campaign of the Indian National Army (INA) and the Royal Indian Navy revolt shook the British administration, prompting Prime Minister Clement Attlee to acknowledge the severe blow to British rule.",
+      "hi": "आजाद हिंद फौज के सैन्य अभियान तथा शाही भारतीय जल सेना के विद्रोह से ब्रिटिश प्रधानमंत्री क्लीमेंट एटली को गहरा सदमा पहुंचा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p122_7_7",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Indian National Army (INA) established?",
+      "hi": "भारतीय राष्ट्रीय सेना (I.N.A.) की स्थापना किस वर्ष में हुई?"
+    },
+    "options": {
+      "en": [
+        "1940",
+        "1941",
+        "1942",
+        "1943"
+      ],
+      "hi": [
+        "1940",
+        "1941",
+        "1942",
+        "1943"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indian National Army (Azad Hind Fauj) was formally organized as a military unit on July 15, 1942, under the leadership of Captain Mohan Singh, following the Bangkok Conference.",
+      "hi": "व्यावहारिक रूप से सैन्य इकाई के रूप में इंडियन नेशनल आर्मी (आजाद हिंद फौज) का गठन 15 जुलाई, 1942 को कैप्टन मोहन सिंह के नेतृत्व में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p123_1_8",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following persons helped Subhash Chandra Bose in creating the INA in Singapore in 1943?",
+      "hi": "निम्नलिखित व्यक्तियों में से किसने वर्ष 1943 में सुभाष चंद्र बोस को सिंगापुर में आई.एन.ए. बनाने में सहायता की?"
+    },
+    "options": {
+      "en": [
+        "General Cariappa",
+        "General Mohan Singh",
+        "General Manekshaw",
+        "General G.S. Arora"
+      ],
+      "hi": [
+        "जनरल करियप्पा",
+        "जनरल माेहन सिंह",
+        "जनरल मानेकशॉ",
+        "जनरल जी.एस. अरोड़ा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "General Mohan Singh played a foundational role along with Rash Behari Bose in organizing the Indian National Army (INA) and assisting Subhash Chandra Bose in Singapore in 1943.",
+      "hi": "जनरल मोहन सिंह ने 1943 में सिंगापुर में रास बिहारी बोस के साथ मिलकर आजाद हिंद फौज (INA) के गठन और सुभाष चंद्र बोस की सहायता करने में महत्वपूर्ण भूमिका निभाई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p123_2_9",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Indian National Army (INA)?",
+      "hi": "‘भारतीय राष्ट्रीय सेना’ (आई.एन.ए.) के संस्थापक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Subhash Chandra Bose",
+        "Mohan Singh",
+        "Lala Lajpat Rai",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सुभाष चंद्र बोस",
+        "मोहन सिंह",
+        "लाला लाजपत राय",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Indian National Army (INA) was originally conceptualized and founded under the leadership of Captain Mohan Singh on July 15, 1942.",
+      "hi": "भारतीय राष्ट्रीय सेना (INA) का प्रारंभिक गठन 15 जुलाई, 1942 को कैप्टन मोहन सिंह के नेतृत्व में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p123_3_10",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Whose brain-child was the INA and who founded it?",
+      "hi": "आई.एन.ए. किसके दिमाग की उपज थी और किसने इसकी स्थापना की?"
+    },
+    "options": {
+      "en": [
+        "Subhash Chandra Bose",
+        "Mohan Singh",
+        "Chandrashekhar",
+        "Bhagat Singh"
+      ],
+      "hi": [
+        "सुभाष चंद्र बोस",
+        "मोहन सिंह",
+        "चंद्रशेखर",
+        "भगत सिंह"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The concept of the Indian National Army was conceived by Captain Mohan Singh, who also led its initial formation in 1942.",
+      "hi": "भारतीय राष्ट्रीय सेना की स्थापना कैप्टन मोहन सिंह के विचारों और प्रयासों का परिणाम थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p123_4_11",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who among the following were the lawyers who appeared in defense of INA trials held in Delhi in 1945-46?",
+      "hi": "इनमें से 1945-46 में दिल्‍ली में हुए आई.एन.ए. के मुकदमों के पक्ष में पेश हुए वकील थे-"
+    },
+    "options": {
+      "en": [
+        "Dr. Rajendra Prasad",
+        "Bhulabhai Desai",
+        "K.M. Munshi",
+        "Sardar Patel",
+        "More than one of the above"
+      ],
+      "hi": [
+        "डॉ. राजेंद्र प्रसाद",
+        "भूलाभाई देसाई",
+        "के.एम. मुंशी",
+        "सरदार पटेल",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The famous INA trials at the Red Fort in 1945 were defended by a defense team led by Bhulabhai Desai along with Kailash Nath Katju, Tej Bahadur Sapru, and Jawaharlal Nehru. Since multiple defense lawyers were involved, the correct option is 'More than one of the above'.",
+      "hi": "1945 में लाल किले में हुए आई.एन.ए. के प्रसिद्ध मुकदमों की पैरवी भूलाभाई देसाई, कैलाश नाथ काटजू, सर तेज बहादुर सप्रू और जवाहरलाल नेहरू ने की थी। एक से अधिक वकील शामिल होने के कारण सही विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p123_5_12",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "In 1943, the Azad Hind Fauj came into existence in:",
+      "hi": "वर्ष 1943 में आजाद हिंद फौज अस्तित्व में आई-"
+    },
+    "options": {
+      "en": [
+        "Japan",
+        "Then Burma",
+        "Singapore",
+        "Then Malaya"
+      ],
+      "hi": [
+        "जापान में",
+        "तत्कालीन बर्मा में",
+        "सिंगापुर में",
+        "तत्कालीन मलय में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The reorganization and command of the Azad Hind Fauj under Subhash Chandra Bose took place in Singapore in 1943.",
+      "hi": "सुभाष चंद्र बोस के नेतृत्व में वर्ष 1943 में आजाद हिंद फौज का पुनर्गठन सिंगापुर द्वीप पर किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p123_6_13",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "In 1943, Azad Hind Fauj (INA) came into existence in:",
+      "hi": "1943 में आजाद हिंद फौज (I.N.A.) अस्तित्व में आई-"
+    },
+    "options": {
+      "en": [
+        "Japan",
+        "Then Burma",
+        "Singapore",
+        "Then Malaya"
+      ],
+      "hi": [
+        "जापान में",
+        "तत्कालीन बर्मा में",
+        "सिंगापुर में",
+        "तत्कालीन मलाया में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Subhash Chandra Bose assumed the supreme command of the INA in Singapore in July 1943.",
+      "hi": "वर्ष 1943 में सुभाष चंद्र बोस द्वारा सिंगापुर में आजाद हिंद फौज का नेतृत्व ग्रहण किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p123_7_14",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "How many countries, including Japan, recognized the Provisional Government of Free India established by Subhash Chandra Bose in October 1943?",
+      "hi": "अक्टूबर, 1943 में सुभाष चंद्र बोस द्वारा स्थापित स्वतंत्र भारत की अस्थायी सरकार को जापान सहित कितने देशों ने मान्यता प्रदान की थी?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "10",
+        "9"
+      ],
+      "hi": [
+        "4",
+        "5",
+        "10",
+        "9"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Provisional Government of Free India (Arzi Hukumat-e-Azad Hind), established by Subhash Chandra Bose in October 1943, was officially recognized by 9 countries, mostly Axis powers and Japanese-supported governments.",
+      "hi": "अक्टूबर 1943 में सुभाष चंद्र बोस द्वारा गठित आजाद हिंद की अस्थायी सरकार को कुल नौ देशों (जापान, जर्मनी, इटली, थाईलैंड, बर्मा, फिलीपींस, मंचुकुओ, वांग जिंगवेई शासन तथा क्रोएशिया) ने मान्यता दी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p124_1_15",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who came forward to organize the Provisional Government of Free India outside the country?",
+      "hi": "देश के बाहर स्वतंत्र भारत की अस्थायी सरकार को संगठित करने में कौन आगे बढ़ा?"
+    },
+    "options": {
+      "en": [
+        "Ras Bihari Bose",
+        "Raja Mahendra Pratap",
+        "Subhas Chandra Bose",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "रास बिहारी बोस",
+        "राजा महेंद्र प्रताप",
+        "सुभाष चंद्र बोस",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Provisional Government of Free India (Azad Hind Government) was established in Singapore on October 21, 1943, by expatriate Indians under the leadership of Subhas Chandra Bose.",
+      "hi": "21 अक्टूबर, 1943 को स्वतंत्र भारत की अनंतिम सरकार की स्थापना सिंगापुर में निर्वासित भारतीयों द्वारा सुभाष चंद्र बोस के नेतृत्व में की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p124_2_16",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "The formation of the Azad Hind Government was announced on:",
+      "hi": "आजाद हिंद सरकार के निर्माण की घोषणा की गई-"
+    },
+    "options": {
+      "en": [
+        "January 26, 1930",
+        "August 8, 1942",
+        "October 21, 1943",
+        "February 18, 1946"
+      ],
+      "hi": [
+        "26 जनवरी, 1930 को",
+        "8 अगस्त, 1942 को",
+        "21 अक्टूबर, 1943 को",
+        "18 फरवरी, 1946 को"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Subhas Chandra Bose announced the formation of the Provisional Government of Free India (Azad Hind Government) in Singapore on October 21, 1943.",
+      "hi": "सुभाष चंद्र बोस द्वारा 21 अक्टूबर, 1943 को सिंगापुर में आजाद हिंद सरकार (अनंतिम सरकार) के निर्माण की घोषणा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p124_3_17",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Subhas Chandra Bose renamed the Nicobar Islands as:",
+      "hi": "सुभाष चंद्र बोस ने निकोबार द्वीप को नया नाम.........दिया था।"
+    },
+    "options": {
+      "en": [
+        "Swaraj Island",
+        "Shaheed Island",
+        "Balidan Island",
+        "Navodaya Island",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "स्वराज द्वीप",
+        "शहीद द्वीप",
+        "बलिदान द्वीप",
+        "नवोदय द्वीप",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In November 1943, Japan handed over the administration of the Andaman and Nicobar Islands to Subhas Chandra Bose's Azad Hind Government. Netaji renamed Nicobar as 'Swaraj Island' and Andaman as 'Shaheed Island'.",
+      "hi": "नवंबर 1943 में जापान ने अंडमान और निकोबार द्वीप सुभाष चंद्र बोस की आजाद हिंद सरकार को सौंप दिए। नेताजी सुभाष चंद्र बोस ने निकोबार को 'स्वराज' और अंडमान को 'शहीद' द्वीप नाम दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p124_4_18",
+    "subject": "History",
+    "topic": "Indian National Army (INA)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who among the following is not associated with the Indian National Army (INA)?",
+      "hi": "निम्नलिखित में से कौन आजाद हिंद फौज (आईएनए) से जुड़ा नहीं है?"
+    },
+    "options": {
+      "en": [
+        "S.A. Dange",
+        "Prem Singh Sahgal",
+        "Shahnawaz Khan",
+        "General Mohan Singh"
+      ],
+      "hi": [
+        "एस.ए. डांगे",
+        "प्रेम सिंह सहगल",
+        "शहनवाज खान",
+        "जनरल मोहन सिंह"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Prem Kumar Sahgal, Shahnawaz Khan, and General Mohan Singh were closely associated with the Indian National Army (INA), whereas Sripad Amrit Dange (S.A. Dange) was a prominent leader of the Communist movement in India.",
+      "hi": "प्रेम कुमार सहगल, शहनवाज खान और जनरल मोहन सिंह का संबंध आजाद हिंद फौज से था, जबकि श्रीपद अमृत डांगे (एस.ए. डांगे) का संबंध भारत के कम्युनिस्ट आंदोलन से था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p124_5_19",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The Royal Indian Navy Mutiny, also known as the Bombay Mutiny, took place in which year?",
+      "hi": "रॉयल इंडियन नेवी विद्रोह, जिसे बॉम्बे विद्रोह के नाम से भी जाना जाता है, किस वर्ष में हुआ था?"
+    },
+    "options": {
+      "en": [
+        "1942",
+        "1946",
+        "1930",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1942",
+        "1946",
+        "1930",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Royal Indian Navy (RIN) mutiny, also known as the Bombay Mutiny, took place in February 1946 when ratings (sailors) went on a hunger strike starting February 18, 1946.",
+      "hi": "रॉयल इंडियन नेवी (RIN) विद्रोह, जिसे बॉम्बे विद्रोह के नाम से भी जाना जाता है, वर्ष 1946 में हुआ था। 18 फरवरी, 1946 को लगभग 1100 भारतीय नौसेना के सैनिकों (नाविकों) ने भूख हड़ताल की घोषणा कर दी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p124_6_20",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "At the meeting of the Congress Working Committee held in Allahabad, one of the members succeeded in gaining a majority in favor of his proposal for guerrilla warfare against Japan due to his firm anti-Nazi, anti-Fascist, and anti-Imperialist stance regarding India. He was:",
+      "hi": "इलाहाबाद में संपन्न कांग्रेस कार्यकारिणी समिति की बैठक में, निम्नलिखित सदस्यों में से एक सदस्य भारत के नाजीवाद, फासीवाद तथा साम्राज्यवाद विरोधी निश्चित रुख के कारण जापान के विरुद्ध गुरिल्ला युद्ध की अपनी योजना के पक्ष में बहुमत जुटाने में सक्षम हुए, वे थे-"
+    },
+    "options": {
+      "en": [
+        "Subhas Chandra Bose",
+        "Sarojini Naidu",
+        "Maulana Azad",
+        "Jawaharlal Nehru"
+      ],
+      "hi": [
+        "सुभाष चंद्र बोस",
+        "सरोजिनी नायडू",
+        "मौलाना आजाद",
+        "जवाहरलाल नेहरू"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Pandit Jawaharlal Nehru secured a majority at the Allahabad session of the Congress Working Committee for his proposition advocating guerrilla warfare against Japan, rooted in his strong anti-fascist and anti-imperialist convictions.",
+      "hi": "पं. जवाहरलाल नेहरू ने भारत के नाजीवाद, फासीवाद तथा साम्राज्यवाद विरोधी निश्चित रुख के कारण जापान के विरुद्ध गुरिल्ला युद्ध की अपनी योजना के पक्ष में इलाहाबाद (प्रयागराज) में हुई कांग्रेस कार्यकारिणी समिति की बैठक में बहुमत प्राप्त किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p124_7_1",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The Cabinet Mission was sent to India for which of the following?<br>1. To establish a national government<br>2. To prepare a constitutional arrangement for the transfer of power<br>3. To work out the details of Jinnah's demand for Pakistan<br>Select the correct answer using the code given below:",
+      "hi": "कैबिनेट मिशन निम्नलिखित में से किसके लिए भारत भेजा गया था?<br>1. एक राष्ट्रीय सरकार की स्थापना के लिए<br>2. सत्ता के हस्तांतरण के लिए एक संवैधानिक व्यवस्था तैयार करने के लिए<br>3. पाकिस्तान के लिए जिन्ना की मांग के ब्यौरों पर काम करने के लिए<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "3 only",
+        "1 only",
+        "2 only",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 3",
+        "केवल 1",
+        "केवल 2",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Cabinet Mission (1946), headed by Lord Pethick-Lawrence along with Stafford Cripps and A.V. Alexander, was sent to India primarily to formulate a constitutional framework and machinery for the peaceful transfer of power.",
+      "hi": "कैबिनेट मिशन (1946 ई.) जिसके अध्यक्ष भारत मंत्री लॉर्ड पैथिक लॉरेंस तथा दो अन्य सदस्य स्टैफोर्ड क्रिप्स एवं ए.वी. अलेक्जेंडर थे, को भारत में सत्ता के हस्तांतरण के लिए एक संवैधानिक व्यवस्था तैयार करने के लिए भेजा गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_1_2",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who headed the Cabinet Mission?",
+      "hi": "कैबिनेट मिशन की अध्यक्षता किसके द्वारा की गई?"
+    },
+    "options": {
+      "en": [
+        "Lord Attlee",
+        "Stafford Cripps",
+        "Clement Attlee",
+        "Sir P. Lawrence"
+      ],
+      "hi": [
+        "लॉर्ड एटली",
+        "स्टैफोर्ड क्रिप्स",
+        "क्लीमेंट एटली",
+        "सर पी. लॉरेंस"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Cabinet Mission was headed by Lord Pethick-Lawrence, Secretary of State for India. Other members included Sir Stafford Cripps and A.V. Alexander.",
+      "hi": "कैबिनेट मिशन की अध्यक्षता भारत के राज्य सचिव लॉर्ड पैथिक लॉरेंस द्वारा की गई थी। इसके अन्य दो सदस्य स्टैफोर्ड क्रिप्स और ए.वी. अलेक्जेंडर थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_2_3",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The Cabinet Mission arrived in India in:",
+      "hi": "कैबिनट मिशन भारत में आया-"
+    },
+    "options": {
+      "en": [
+        "February 1942",
+        "March 1942",
+        "April 1942",
+        "May 1942",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "फरवरी, 1942",
+        "मार्च, 1942",
+        "अप्रैल, 1942",
+        "मई, 1942",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Cabinet Mission arrived in Karachi on March 23, 1946, and reached Delhi on March 24, 1946. Since March 1946 is not among the single choices A, B, C, or D, the correct option is 'None of the above'.",
+      "hi": "कैबिनेट मिशन 23 मार्च, 1946 को कराची आया और 24 मार्च, 1946 को दिल्ली पहुंचा। चूंकि मार्च 1946 विकल्पों (a) से (d) में नहीं है, अत: सही उत्तर 'उपर्युक्त में से कोई नहीं' होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_3_4",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was not a member of the Cabinet Mission sent to India in 1946?",
+      "hi": "इनमें से कौन 1946 ई. में भारत भेजे गए कैबिनेट मिशन का एक सदस्य नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Sir Stafford Cripps",
+        "Ramsay MacDonald",
+        "A.V. Alexander",
+        "Lord Pethick-Lawrence",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सर स्टैफोर्ड क्रिप्स",
+        "रैम्ज़े मैक्डोनाल्ड",
+        "ए.वी. अलेक्जेंडर",
+        "लॉर्ड पैथिक लॉरेंस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Cabinet Mission of 1946 consisted of Lord Pethick-Lawrence, Sir Stafford Cripps, and A.V. Alexander. Ramsay MacDonald was not a member.",
+      "hi": "1946 के कैबिनेट मिशन में लॉर्ड पैथिक लॉरेंस, स्टैफोर्ड क्रिप्स और ए.वी. अलेक्जेंडर शामिल थे। रैम्ज़े मैक्डोनाल्ड इसके सदस्य नहीं थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_4_5",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was not a member of the Cabinet Mission?",
+      "hi": "इनमें से कौन कैबिनेट मिशन के सदस्य नहीं थे?"
+    },
+    "options": {
+      "en": [
+        "Pethick-Lawrence",
+        "Wavell",
+        "Stafford Cripps",
+        "A.V. Alexander",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पैथिक लॉरेंस",
+        "वेवेल",
+        "स्टैफोर्ड क्रिप्स",
+        "ए.वी. अलेक्जेंडर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Wavell was the Viceroy of India at that time and was not a member of the Cabinet Mission.",
+      "hi": "लॉर्ड वेवेल उस समय भारत के वायसराय थे और वह कैबिनेट मिशन के सदस्य नहीं थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_6_7",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which Congress President held talks with both the Cripps Mission and Lord Wavell?",
+      "hi": "वह कौन-सा कांग्रेस अध्यक्ष था, जिसने क्रिप्स मिशन व लॉर्ड वेवेल दोनों से वार्ताएं की?"
+    },
+    "options": {
+      "en": [
+        "Abul Kalam Azad",
+        "Jawaharlal Nehru",
+        "J.B. Kripalani",
+        "C. Rajagopalachari"
+      ],
+      "hi": [
+        "अबुल कलाम आजाद",
+        "जवाहरलाल नेहरू",
+        "जे.बी. कृपलानी",
+        "सी. राजगोपालाचारी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Maulana Abul Kalam Azad remained the President of the Indian National Congress from 1940 to 1946 and conducted negotiations with both the Cripps Mission and Lord Wavell.",
+      "hi": "मौलाना अबुल कलाम आजाद वर्ष 1940 से 1946 तक कांग्रेस के अध्यक्ष रहे और उन्होंने क्रिप्स मिशन तथा लॉर्ड वेवेल दोनों से वार्ताएं की थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_7_1",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who was the Finance Minister in the Interim Government?",
+      "hi": "अंतरिम सरकार में वित्त मंत्री कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Liaquat Ali Khan",
+        "Sardar Patel",
+        "M.A. Jinnah",
+        "Jawaharlal Nehru",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लियाकत अली खान",
+        "सरदार पटेल",
+        "एम.ए. जिन्ना",
+        "जवाहरलाल नेहरू",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the reconstituted Interim Government (October 1946), Liaquat Ali Khan held the Finance portfolio, Sardar Patel held Home, and Jawaharlal Nehru held External Affairs and Commonwealth Relations.",
+      "hi": "पुनर्गठित अंतरिम सरकार (अक्टूबर, 1946) में लियाकत अली खान के पास वित्त विभाग, सरदार पटेल के पास गृह तथा जवाहरलाल नेहरू के पास विदेश मामले एवं राष्ट्रमंडल विभाग था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_8_2",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which portfolio was held by Dr. Rajendra Prasad in the Interim Government formed in 1946?",
+      "hi": "वर्ष 1946 में बनी अंतरिम सरकार में डॉ. राजेंद्र प्रसाद के पास कौन-सा विभाग था?"
+    },
+    "options": {
+      "en": [
+        "Defence",
+        "Home",
+        "Food and Agriculture",
+        "None of the above"
+      ],
+      "hi": [
+        "प्रतिरक्षा",
+        "गृह",
+        "खाद्य एवं कृषि",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Following the announcement of August 24, 1946, the Interim Government took office on September 2, 1946, in which Dr. Rajendra Prasad was given the Food and Agriculture portfolio.",
+      "hi": "24 अगस्त, 1946 की घोषणा के तहत 2 सितंबर, 1946 को गठित अंतरिम सरकार में डॉ. राजेंद्र प्रसाद के पास खाद्य एवं कृषि विभाग था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_9_3",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which portfolio was held by Rajendra Prasad in the Interim Government formed in 1946?",
+      "hi": "वर्ष 1946 में बनी अंतरिम सरकार में राजेंद्र प्रसाद के पास कौन-सा विभाग था?"
+    },
+    "options": {
+      "en": [
+        "Finance",
+        "Defence",
+        "Home",
+        "Food and Agriculture",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वित्त",
+        "रक्षा",
+        "गृह",
+        "खाद्य एवं कृषि",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Dr. Rajendra Prasad held the Food and Agriculture portfolio in the Interim Government established in September 1946.",
+      "hi": "सितंबर 1946 में गठित अंतरिम सरकार में डॉ. राजेंद्र प्रसाद को खाद्य एवं कृषि विभाग सौंपा गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p125_10_4",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "To whom was the Labour portfolio assigned in the cabinet of the Interim Government formed in 1946?",
+      "hi": "1946 ई. में गठित अंतरिम सरकार के मंत्रिमंडल में श्रम विभाग किसे सौंपा गया था?"
+    },
+    "options": {
+      "en": [
+        "Jagjivan Ram",
+        "Dr. Rajendra Prasad",
+        "Dr. Anugrah Narayan Sinha",
+        "Syed Ali Zaheer",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जगजीवन राम",
+        "डॉ. राजेंद्र प्रसाद",
+        "डॉ. अनुग्रह नारायण सिंह",
+        "सैयद अली जहीर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Jagjivan Ram was given the Labour portfolio in the Interim Government constituted in September 1946.",
+      "hi": "सितंबर 1946 में गठित अंतरिम सरकार के मंत्रिमंडल में जगजीवन राम को श्रम विभाग सौंपा गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p126_1_5",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Who was given the Department of Princely States in the National Interim Government?",
+      "hi": "राष्ट्रीय अंतरिम सरकार में रियासतों का विभाग किसे दिया गया था?"
+    },
+    "options": {
+      "en": [
+        "V.P. Menon",
+        "Sardar Vallabhbhai Patel",
+        "Krishnashahi",
+        "C. Rajagopalachari",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वी.पी. मेनन",
+        "सरदार वल्लभभाई पटेल",
+        "कृष्णाशाही",
+        "सी. राजगोपालाचारी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Sardar Vallabhbhai Patel held the Department of Princely States (States Department), Home, Information and Broadcasting portfolios in the interim government. V.P. Menon served as his secretary.",
+      "hi": "सरदार वल्लभभाई पटेल को अंतरिम सरकार में देशी रियासतों (राज्य विभाग), गृह, सूचना एवं प्रसारण विभाग दिया गया था। वी.पी. मेनन ने उनके सचिव के रूप में जिम्मेदारी संभाली थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p126_2_1",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "When did Prime Minister Attlee announce the withdrawal of British rule from India?",
+      "hi": "20 फरवरी, 1947 को प्रधानमंत्री एटली ने भारत से ब्रिटिश शासन को कब तक वापस लेने की घोषणा की थी?"
+    },
+    "options": {
+      "en": [
+        "June 1948",
+        "August 1947",
+        "January 1948",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जून, 1948",
+        "अगस्त, 1947",
+        "जनवरी, 1948",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "On February 20, 1947, Prime Minister Clement Attlee announced in the House of Commons that the British would transfer power to Indians by June 1948.",
+      "hi": "20 फरवरी, 1947 को प्रधानमंत्री एटली ने हाउस ऑफ कॉमन्स के समक्ष बयान दिया कि जून, 1948 तक उनका भारतीयों को सत्ता हस्तांतरित करने का इरादा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p126_3_2",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "When was the Indian Independence Bill passed in the House of Lords in England?",
+      "hi": "इंग्लैंड में लॉर्ड्स के सदन में भारतीय स्वतंत्रता विधेयक कब पारित हुआ था?"
+    },
+    "options": {
+      "en": [
+        "14 July 1947",
+        "15 July 1947",
+        "16 July 1947",
+        "14 August 1947",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "14 जुलाई, 1947",
+        "15 जुलाई, 1947",
+        "16 जुलाई, 1947",
+        "14 अगस्त, 1947",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indian Independence Bill was introduced in Parliament on July 4, 1947. It was passed by the House of Commons on July 15 and by the House of Lords on July 16, 1947, receiving royal assent on July 18, 1947.",
+      "hi": "4 जुलाई, 1947 को ब्रिटिश संसद में भारतीय स्वतंत्रता विधेयक पेश किया गया। 15 जुलाई, 1947 को 'हाउस ऑफ कॉमन्स' द्वारा तथा 16 जुलाई, 1947 को 'हाउस ऑफ लॉर्ड्स' द्वारा इस विधेयक को पारित कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p126_4_3",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who led the two boundary commissions established in 1947 to draw international boundaries between India and Pakistan?",
+      "hi": "इनमें से किसने 1947 में भारत और पाकिस्तान के बीच अंतरराष्ट्रीय सीमाएं खींचने के लिए स्थापित की गई दो सीमा आयोगों का नेतृत्व किया था?"
+    },
+    "options": {
+      "en": [
+        "Cyril Radcliffe",
+        "A.P. Moon",
+        "A.V. Alexander",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सिरिल रेडक्लिफ",
+        "ए.पी. मून",
+        "ए.वी. अलेक्जेंडर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sir Cyril Radcliffe chaired both the Bengal and Punjab Boundary Commissions established on June 30, 1947, to demarcate the borders between India and Pakistan.",
+      "hi": "30 जून, 1947 को बंगाल सीमा आयोग और पंजाब सीमा आयोग बनाया गया। इन आयोगों का अध्यक्ष सिरिल रेडक्लिफ को बनाया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p126_5_4",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Under whose chairmanship was the States Department established?",
+      "hi": "राज्य विभाग की स्थापना किसकी अध्यक्षता में की गई?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "J.L. Nehru",
+        "G.B. Pant",
+        "Sardar Patel",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "जे.एल. नेहरू",
+        "जी.बी. पंत",
+        "सरदार पटेल",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Lord Mountbatten announced that the States Department would handle matters relating to princely states. Jawaharlal Nehru entrusted this responsibility to Sardar Patel, who took charge on July 5, 1947.",
+      "hi": "नेहरू ने रियासतों के एकीकरण के लिए 'स्टेट्स डिपार्टमेंट' का कार्यभार सरदार पटेल को सौंपा। सरदार पटेल ने 5 जुलाई, 1947 को कार्यभार संभाला और वी.पी. मेनन ने उनके सचिव के रूप में जिम्मेदारी संभाली।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p126_6_5",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who was the President of the Indian National Congress at the time of the partition of India?",
+      "hi": "भारत के विभाजन के समय भारतीय राष्ट्रीय कांग्रेस का अध्यक्ष कौन था?"
+    },
+    "options": {
+      "en": [
+        "J.B. Kripalani",
+        "Jawaharlal Nehru",
+        "Maulana Abul Kalam Azad",
+        "C. Rajagopalachari",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जे.बी. कृपलानी",
+        "जवाहरलाल नेहरू",
+        "मौलाना अबुल कलाम आजाद",
+        "सी. राजगोपालाचारी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Acharya J.B. Kripalani was the President of the Indian National Congress during the independence and partition of India in 1947.",
+      "hi": "भारत के विभाजन के समय आचार्य जे.बी. कृपलानी भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p127_1_1",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which year was the 'Regulating Act' passed?",
+      "hi": "किस साल ‘रेग्युलेटिंग एक्ट’ पारित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "1757 AD",
+        "1765 AD",
+        "1773 AD",
+        "1793 AD"
+      ],
+      "hi": [
+        "ई.स. 1757",
+        "ई.स. 1765",
+        "ई.स. 1773",
+        "ई.स. 1793"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The British Parliament passed the Regulating Act in 1773 AD to curb widespread corruption and misrule in the East India Company. Under this act, Warren Hastings was made the first Governor-General of Bengal.",
+      "hi": "ब्रिटिश संसद ने कंपनी में व्याप्त भ्रष्टाचार एवं कुप्रशासन को दूर करने के लिए रेग्युलेटिंग एक्ट, 1773 पारित किया। इसके तहत वारेन हेस्टिंग्स को बंगाल का प्रथम गवर्नर-जनरल बनाया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p127_2_2",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The Regulating Act was passed in -",
+      "hi": "रेग्युलेटिंग एक्ट पारित किया गया-"
+    },
+    "options": {
+      "en": [
+        "1773",
+        "1774",
+        "1785",
+        "1793"
+      ],
+      "hi": [
+        "1773 में",
+        "1774 में",
+        "1785 में",
+        "1793 में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Regulating Act was enacted by the British Parliament in 1773 AD to regulate the affairs of the East India Company in India.",
+      "hi": "रेग्युलेटिंग एक्ट 1773 ई. में ब्रिटिश संसद द्वारा पारित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p127_3_3",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Under which of the following acts did Lord Cornwallis get the power to override his Council's decisions?",
+      "hi": "निम्नलिखित में से किस अधिनियम के तहत लॉर्ड कार्नवालिस को अपनी कौन्सिल के फैसलों को रद्द करने का अधिकार मिला था?"
+    },
+    "options": {
+      "en": [
+        "Regulating Act",
+        "Act of 1786",
+        "Charter Act of 1793",
+        "Charter Act of 1813"
+      ],
+      "hi": [
+        "रेग्युलेटिंग एक्ट",
+        "1786 का एक्ट",
+        "1793 का चार्टर एक्ट",
+        "1813 का चार्टर एक्ट"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Cornwallis wanted the powers of both Governor-General and Commander-in-Chief. According to the Act of 1786, this demand was accepted, granting him the power to override his council's decisions in special circumstances.",
+      "hi": "कार्नवालिस गवर्नर जनरल तथा मुख्य सेनापति दोनों की शक्तियां लेना चाहता था। 1786 के एक्ट के अनुसार, इसे स्वीकार कर लिया गया तथा विशेष अवस्था में अपनी परिषद के निर्णयों को रद्द करने तथा अपने निर्णय को लागू करने का अधिकार भी गवर्नर जनरल को दे दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p127_4_4",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "When was Pitt's India Act passed by the British Parliament?",
+      "hi": "पिट्स इंडिया एक्ट ब्रिटिश संसद द्वारा कब पारित हुआ था?"
+    },
+    "options": {
+      "en": [
+        "1783 AD",
+        "1833 AD",
+        "1784 AD",
+        "1853 AD"
+      ],
+      "hi": [
+        "1783 ई. में",
+        "1833 ई. में",
+        "1784 ई. में",
+        "1853 ई. में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Pitt's India Act was passed in 1784 AD. It established the Board of Control to manage the civil, military, and revenue affairs of the company in India and reduced the number of Governor-General's council members to three.",
+      "hi": "पिट्स इंडिया एक्ट 1784 ई. में पारित किया गया था। इसके मुख्य प्रावधानों में कंपनी के नागरिक, सैन्य और राजस्व मामलों को देखने के लिए बोर्ड ऑफ कंट्रोल की स्थापना तथा गवर्नर-जनरल की परिषद के सदस्यों को घटाकर तीन करना शामिल था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p128_1_5",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "When was the competitive examination system for civil services accepted in principle?",
+      "hi": "नागरिक सेवाओं के लिए प्रतियोगी परीक्षा प्रणाली को सिद्धांततः स्वीकार किया गया-"
+    },
+    "options": {
+      "en": [
+        "In 1833",
+        "In 1853",
+        "In 1858",
+        "In 1882"
+      ],
+      "hi": [
+        "(a) 1833 में",
+        "(b) 1853 में",
+        "(c) 1858 में",
+        "(d) 1882 में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Charter Act of 1853 introduced open competitive examinations for civil services, ensuring that recruitment would be based on merit without discrimination.",
+      "hi": "चार्टर एक्ट, 1853 के द्वारा नागरिक सेवाओं में नियुक्तियों हेतु प्रतियोगी परीक्षाओं की प्रणाली को शुरू करने का प्रावधान किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p128_2_6",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which of the following acts was the system of separate electorates introduced in India?",
+      "hi": "निम्न में से किस अधिनियम में भारत में पृथक निर्वाचन मंडल का आरंभ किया?"
+    },
+    "options": {
+      "en": [
+        "Regulating Act, 1773",
+        "Charter Act, 1833",
+        "Pitts India Act, 1784",
+        "Indian Councils Act, 1909",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) रेग्युलेटिंग अधिनियम, 1773",
+        "(b) चार्टर अधिनियम, 1833",
+        "(c) पिट इंडिया अधिनियम, 1784",
+        "(d) भारतीय परिषद अधिनियम, 1909",
+        "(e) उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Indian Councils Act, 1909 (Morley-Minto Reforms) introduced separate electorates for Muslims in British India, legalizing communal representation.",
+      "hi": "भारतीय परिषद अधिनियम, 1909 (मिंटो-मॉर्ले सुधार) द्वारा मुसलमानों के लिए पृथक निर्वाचन मंडल की व्यवस्था कर सांप्रदायिक प्रतिनिधित्व की शुरुआत की गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p128_3_7",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "By which act was the office of High Commissioner for India created?",
+      "hi": "भारतीय उच्चायुक्त के पद का सृजन किस अधिनियम से हुआ?"
+    },
+    "options": {
+      "en": [
+        "Indian Councils Act, 1909",
+        "Government of India Act, 1919",
+        "Government of India Act, 1935",
+        "Indian Independence Act, 1947",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) भारतीय काउंसिल अधिनियम, 1909",
+        "(b) भारत सरकार अधिनियम, 1919",
+        "(c) भारत सरकार अधिनियम, 1935",
+        "(d) भारतीय स्वतंत्रता अधिनियम, 1947",
+        "(e) उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Government of India Act, 1919 provided for the appointment of a High Commissioner for India in London to relieve the Secretary of State of some of his workload.",
+      "hi": "भारत सरकार अधिनियम, 1919 के तहत भारत के राज्य सचिव के कार्यभार को कम करने के लिए लंदन में 'भारतीय उच्चायुक्त' के पद का सृजन किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p128_4_8",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The Montagu-Chelmsford Report formed the basis of:",
+      "hi": "मांटेग्यू-चेम्सफोर्ड की रिपोर्ट-"
+    },
+    "options": {
+      "en": [
+        "The Indian Councils Act, 1909",
+        "The Government of India Act, 1919",
+        "The Government of India Act, 1935",
+        "The Indian Independence Act, 1947"
+      ],
+      "hi": [
+        "(a) भारतीय परिषद अधिनियम, 1909 का आधार बनी",
+        "(b) भारत सरकार अधिनियम, 1919 का आधार बनी",
+        "(c) भारत सरकार अधिनियम, 1935 का आधार बनी",
+        "(d) भारतीय स्वतंत्रता अधिनियम, 1947 का आधार बनी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The report prepared by Secretary of State Edwin Montagu and Viceroy Lord Chelmsford served as the foundation for the Government of India Act, 1919, which introduced dyarchy in the provinces.",
+      "hi": "राज्य सचिव एडविन मांटेग्यू और वायसराय लॉर्ड चेम्सफोर्ड की रिपोर्ट भारत सरकार अधिनियम, 1919 का आधार बनी जिसके तहत प्रांतों में द्वैध शासन लागू किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p128_5_9",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who was the Prime Minister of England when the Montagu-Chelmsford Act was passed in 1919?",
+      "hi": "वर्ष 1919 में जब मॉन्टेग्यू-चेम्सफोर्ड अधिनियम पास हुआ था, तब इंग्लैंड का प्रधानमंत्री कौन था?"
+    },
+    "options": {
+      "en": [
+        "David Lloyd George",
+        "George Hamilton",
+        "Sir Samuel Hoare",
+        "Lord Salisbury",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) लॉयड जॉर्ज",
+        "(b) जॉर्ज हैमिल्टन",
+        "(c) सर सैमुअल हौर",
+        "(d) लॉर्ड सैलिशबरी",
+        "(e) उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "David Lloyd George served as the Prime Minister of the United Kingdom from 1916 to 1922, including the year 1919 when the Montagu-Chelmsford reforms were enacted.",
+      "hi": "वर्ष 1919 में जब मॉन्टेग्यू-चेम्सफोर्ड अधिनियम पारित हुआ था, तब डेविड लॉयड जॉर्ज ब्रिटेन के प्रधानमंत्री थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p128_6_10",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "About which Act did Jawaharlal Nehru remark, \"We were given a car with all brakes, but no engine\"?",
+      "hi": "किस अधिनियम के बारे में जवाहरलाल नेहरू ने कहा था कि \"हमें एक ऐसी कार दी गई थी जिसमें सब ब्रेक थे, किंतु इंजन नहीं था?\""
+    },
+    "options": {
+      "en": [
+        "Act of 1858",
+        "Act of 1909",
+        "Act of 1919",
+        "Act of 1935",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) 1858 का अधिनियम",
+        "(b) 1909 का अधिनियम",
+        "(c) 1919 का अधिनियम",
+        "(d) 1935 का अधिनियम",
+        "(e) उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Jawaharlal Nehru made this critical statement regarding the Government of India Act, 1935, comparing its restrictive federal provisions to a car with brakes but no engine.",
+      "hi": "जवाहरलाल नेहरू ने भारत सरकार अधिनियम, 1935 के संदर्भ में यह टिप्पणी की थी कि यह एक ऐसी कार थी जिसमें ब्रेक तो थे परंतु इंजन नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p128_7_11",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following acts was not a historical milestone in the development of the constitution during the British rule?",
+      "hi": "ब्रिटिश शासनकाल में संविधान के विकास में कौन-सा कानून ऐतिहासिक नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Regulating Act, 1773",
+        "Charter Act, 1833",
+        "Government of India Act, 1919",
+        "Protection of Civil Rights Act, 1955",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "(a) रेग्युलेटिंग एक्ट, 1773",
+        "(b) चार्टर एक्ट, 1833",
+        "(c) गवर्नमेंट ऑफ इंडिया एक्ट, 1919",
+        "(d) प्रोटेक्शन ऑफ सिविल राइट्स एक्ट, 1955",
+        "(e) उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Protection of Civil Rights Act was passed by the independent Indian Parliament in 1955, whereas the other three acts were enacted during the British colonial period.",
+      "hi": "प्रोटेक्शन ऑफ सिविल राइट्स एक्ट, 1955 स्वतंत्र भारत की संसद द्वारा पारित किया गया था, जबकि अन्य सभी अधिनियम ब्रिटिश शासनकाल से संबंधित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p129_1_12",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who called the Government of India Act, 1935 as the 'Charter of Slavery'?",
+      "hi": "भारत सरकार अधिनियम, 1935 को किसने 'गुलामी का चार्टर' बताया?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "Netaji Subhash Chandra Bose",
+        "Maulana Hasrat Mohani",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "नेताजी सुभाष चंद्र बोस",
+        "मौलाना हसरत मोहानी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "During the annual session of the Congress held in Lucknow on 12 April 1936, Pandit Jawaharlal Nehru described the Government of India Act, 1935 as the 'Charter of Slavery'. The Act provided for the establishment of an All-India Federation and a bicameral legislature at the centre.",
+      "hi": "लखनऊ में आयोजित कांग्रेस के वार्षिक अधिवेशन के दौरान 12 अप्रैल, 1936 को अपने अध्यक्षीय भाषण में पं. जवाहरलाल नेहरू ने भारत सरकार अधिनियम, 1935 को गुलामी का चार्टर कहा था। इस अधिनियम में एक अखिल भारतीय संघ की स्थापना और केंद्र में द्विसदनीय विधानमंडल के गठन का प्रावधान किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p129_2_13",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was abolished by the Government of India Act, 1935?",
+      "hi": "भारत सरकार अधिनियम, 1935 ने समाप्त की-"
+    },
+    "options": {
+      "en": [
+        "Provincial Autonomy",
+        "Provincial Dyarchy",
+        "Federal structure of India",
+        "Responsible Central Government"
+      ],
+      "hi": [
+        "प्रांतीय स्वायत्तता",
+        "प्रांतीय द्वैध-शासन व्यवस्था",
+        "भारत की संघीय संरचना",
+        "जिम्मेदार केंद्रीय सरकार"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Government of India Act, 1935 abolished provincial dyarchy and introduced provincial autonomy, thereby ending the distinction between reserved and transferred subjects and establishing responsible government in the provinces.",
+      "hi": "भारत सरकार अधिनियम, 1935 ने प्रांतीय द्वैध-शासन व्यवस्था समाप्त करके प्रांतीय स्वायत्तता लागू की, फलस्वरूप आरक्षित एवं हस्तांतरित विषयों में भेद समाप्त हो गया। कुछ आरक्षणों सहित प्रांतों में उत्तरदायी सरकार स्थापित हो गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p129_3_14",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a feature of the Government of India Act, 1935?",
+      "hi": "निम्नलिखित में से कौन भारत सरकार अधिनियम, 1935 की एक विशेषताओं में नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Reconstitution of the Governor-General's Executive Council",
+        "Provincial Autonomy",
+        "Evaluation of the Act of 1935",
+        "Proposal for an All-India Federation"
+      ],
+      "hi": [
+        "गवर्नर जनरल के कार्यकारिणी परिषद का पुनर्गठन",
+        "प्रांतीय स्वायत्तता",
+        "1935 के अधिनियम का मूल्यांकन",
+        "भारत के संघ का प्रस्ताव"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Evaluation of the 1935 Act was not a feature of the Act itself. Features included the proposal for an All-India Federation, provincial autonomy, establishment of a federal court, division of powers between the centre and provinces, and abolition of dyarchy in provinces.",
+      "hi": "भारत सरकार अधिनियम, 1935 की विशेषताओं में भारत के संघ का प्रस्ताव, गवर्नर जनरल की कार्यकारिणी परिषद का पुनर्गठन तथा प्रांतीय स्वायत्तता शामिल थे, परंतु 1935 के अधिनियम के मूल्यांकन का प्रावधान इसमें नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p129_4_15",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which Act gave shape to the two new independent states of India and Pakistan for the partition of India?",
+      "hi": "किस अधिनियम ने भारत के विभाजन के लिए दो नये स्वतंत्र भारत और पाकिस्तान के राज्यों को मूर्तिरूप दिया था?"
+    },
+    "options": {
+      "en": [
+        "Government of India Act, 1919",
+        "Government of India Act, 1935",
+        "Indian Independence Act, 1947",
+        "None of the above"
+      ],
+      "hi": [
+        "भारत सरकार अधिनियम, 1919",
+        "भारत सरकार अधिनियम, 1935",
+        "भारतीय स्वतन्त्रता अधिनियम, 1947",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indian Independence Act, 1947, passed by the British Parliament, formally approved the partition of British India and provided a legal basis for the creation of two new independent dominions, India and Pakistan, effective from 15 August 1947.",
+      "hi": "ब्रिटिश संसद द्वारा पारित भारतीय स्वतन्त्रता अधिनियम, 1947 ने ही औपचारिक रूप से ब्रिटिश भारत के विभाजन को स्वीकृति दी और दो नये स्वतंत्र राज्यों/डोमिनियन भारत और पाकिस्तान के गठन को विधिक आधार प्रदान किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p129_6_17",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "01.07.2024",
+      "shift": "July"
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "July",
+    "q": {
+      "en": "The Muddiman Committee was appointed to report on the working of which of the following?",
+      "hi": "मुद्दीमन कमेटी को किसकी कार्यप्रणाली पर रिपोर्ट देने के लिए नियुक्त किया था?"
+    },
+    "options": {
+      "en": [
+        "Communal Representation",
+        "Dyarchy system",
+        "Federalism",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "साम्प्रदायिक प्रतिनिधित्व",
+        "द्वैध-प्रणाली",
+        "संघवाद",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Muddiman Committee was appointed in 1924 under the chairmanship of Alexander Muddiman to discuss and investigate the issues relating to the dyarchy system established under the Government of India Act, 1919.",
+      "hi": "मुद्दीमन समिति की नियुक्ति वर्ष 1924 में अलेक्जेंडर मुद्दीमन के नेतृत्व में हुई थी। इस समिति को भारत सरकार अधिनियम, 1919 के तहत स्थापित संविधान पर द्वैध-शासन के मुद्दे पर चर्चा व जांच के लिए नियुक्त किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p130_1_1",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Name the Principal of M.A.O. College, Aligarh who promoted Muslim communalism in the last decades of the 19th century?",
+      "hi": "एम.ए.ओ. कॉलेज, अलीगढ़ के प्रधानाचार्य का नाम बताइए जिसने 19वीं सदी के अन्तिम दशकों में मुस्लिम साम्प्रदायिकतावाद को बढ़ावा दिया था?"
+    },
+    "options": {
+      "en": [
+        "Dunlop Smith",
+        "Minto",
+        "William Morris",
+        "Theodore Beck"
+      ],
+      "hi": [
+        "डनलप स्मिथ",
+        "मिन्टो",
+        "विलियम मौरिस",
+        "थियोडोर बेक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "M.A.O. College, Aligarh was founded by Sir Syed Ahmed Khan. In the last decades of the 19th century, when Muslim separatist tendencies emerged, Theodore Beck, the Principal of M.A.O. College, played a major role in promoting them.",
+      "hi": "एम.ए.ओ. कॉलेज, अलीगढ़ की स्थापना सर सैयद अहमद ख़ां ने की थी। उन्‍नसवीं सदी के अन्तिम दशकों में यहां जो 'मुस्लिम अलगाववादी' प्रवृत्तियां उभरीं, उन्हें प्रोत्साहित करनेवाले व्यक्तियों में एम.ए.ओ. कॉलेज, अलीगढ़ के प्रधानाचार्य थियोडोर बेक प्रमुख रहे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p130_2_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following events of modern Indian history:<br>1. Execution of Raja Nandakumar<br>2. Treaty of Salbai<br>3. Battle of Wandiwash<br>4. Death of Tipu Sultan<br>Which of the following is the correct chronological order of the above events?",
+      "hi": "आधुनिक भारतीय इतिहास की निम्नलिखित घटनाओं पर विचार कीजिए।<br>1. राजा नंदकुमार को मृत्युदण्ड<br>2. सालबाई की संधि<br>3. वन्दिवाश की लड़ाई<br>4. टीपू सुल्तान की मृत्यु<br>निम्नलिखित में से उपर्युक्त घटनाओं का सही कालानुक्रमिक क्रम कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "2-3-4-1",
+        "3-1-2-4",
+        "2-4-1-3",
+        "3-2-1-4"
+      ],
+      "hi": [
+        "2-3-4-1",
+        "3-1-2-4",
+        "2-4-1-3",
+        "3-2-1-4"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Battle of Wandiwash took place in 1760; Raja Nandakumar was executed in 1775; the Treaty of Salbai was signed in 1782; and Tipu Sultan died in 1799 during the Fourth Anglo-Mysore War. Thus, the correct chronological order is 3-1-2-4.",
+      "hi": "वान्‍डीवाश की लड़ाई 1760 ई. में हुई; राजा नंदकुमार को 1775 ई. में फांसी दी गई; सालबाई की संधि 1782 ई. में हुई; तथा टीपू सुल्तान की मृत्यु 1799 ई. में हुई। अत: सही कालानुक्रम 3-1-2-4 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p130_3_3",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements regarding Queen Elizabeth II of the United Kingdom is correct?",
+      "hi": "यूनाइटेड किंगडम की महारानी एलिजाबेथ द्वितीय के संबंध में, निम्नलिखित में से कौन-सा कथन सही है?"
+    },
+    "options": {
+      "en": [
+        "She reigned for 70 years and died at the age of 96.",
+        "She reigned for 68 years and died at the age of 94.",
+        "She reigned for 72 years and died at the age of 92.",
+        "She reigned for 66 years and died at the age of 90."
+      ],
+      "hi": [
+        "उन्होंने 70 वर्षों तक शासन किया और 96 वर्ष की आयु में उनकी मृत्यु हो गई।",
+        "उन्होंने 68 वर्षों तक शासन किया और 94 वर्ष की आयु में उनकी मृत्यु हो गई।",
+        "उन्होंने 72 वर्षों तक शासन किया और 92 वर्ष की आयु में उनकी मृत्यु हो गई।",
+        "उन्होंने 66 वर्षों तक शासन किया और 90 वर्ष की आयु में उनकी मृत्यु हो गई।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Queen Elizabeth II of the United Kingdom passed away on September 8, 2022, at the age of 96. She ascended the throne in 1952 and reigned for 70 years and 214 days.",
+      "hi": "8 सितंबर, 2022 को यूनाइटेड किंगडम की महारानी क्वीन एलिजाबेथ द्वितीय की 96 वर्ष की आयु में मृत्यु हो गई। उन्होंने वर्ष 1952 में सत्ता संभाली थी और 70 वर्ष, 214 दिन तक शासन किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p130_4_4",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Queen Victoria was appointed as the Empress of India in-",
+      "hi": "महारानी विक्टोरिया को भारत की साम्राज्ञी नियुक्त किया गया-"
+    },
+    "options": {
+      "en": [
+        "1858",
+        "1876",
+        "1877",
+        "1885"
+      ],
+      "hi": [
+        "1858 में",
+        "1876 में",
+        "1877 में",
+        "1885 में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Royal Titles Act was passed by the British Parliament in April 1876. Under this act, Queen Victoria was proclaimed as the Empress of India at the Delhi Durbar on January 1, 1877.",
+      "hi": "राजसी उपाधि अधिनियम (Royal Titles Act), 1876 ब्रिटिश संसद द्वारा अप्रैल, 1876 में पारित किया गया। इस अधिनियम के तहत महारानी विक्टोरिया को 1 जनवरी, 1877 को दिल्ली दरबार में भारत की साम्राज्ञी घोषित किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p130_5_5",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "When did Queen Victoria become the Empress of India under the Royal Titles Act?",
+      "hi": "रॉयल शीर्षक अधिनियम के अंतर्गत रानी विक्टोरिया भारत की महारानी कब बनी?"
+    },
+    "options": {
+      "en": [
+        "1875",
+        "1874",
+        "1877",
+        "1876"
+      ],
+      "hi": [
+        "1875",
+        "1874",
+        "1877",
+        "1876"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the Royal Titles Act passed in April 1876, Queen Victoria was officially proclaimed as the Empress of India on January 1, 1877.",
+      "hi": "अप्रैल 1876 में पारित राजसी उपाधि अधिनियम के तहत, महारानी विक्टोरिया को 1 जनवरी 1877 को भारत की साम्राज्ञी घोषित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p131_2_7",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Indian to protest against political reforms?",
+      "hi": "राजनैतिक सुधारों को लेकर विरोध करने वाले पहले भारतीय कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Dadabhai Naoroji",
+        "Surendranath Banerjee",
+        "Ram Mohan Roy",
+        "Bal Gangadhar Tilak"
+      ],
+      "hi": [
+        "दादाभाई नौरोजी",
+        "सुरेंद्रनाथ",
+        "राममोहन राय",
+        "बाल गंगाधर तिलक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Raja Ram Mohan Roy was the first Indian to protest against political reforms. He wrote several essays on human rights and the development of democratic values. Bipin Chandra Pal noted that political freedom in India was first advocated by Raja Ram Mohan Roy.",
+      "hi": "राजनैतिक सुधारों को लेकर विरोध करने वाले पहले भारतीय राजा राममोहन राय थे। उन्होंने मानव अधिकारों एवं लोकतांत्रिक मूल्यों के विकास पर कई लेख लिखे। बिपिन चंद्र पाल ने लिखा है कि भारत में राजनीतिक स्वतंत्रता का संदेश सबसे पहले राजा राममोहन राय ने दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p131_3_8",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who first raised the demand for 'Complete Independence' (Purna Swaraj) in 1921?",
+      "hi": "किसने 1921 में पहली बार 'पूर्ण स्वतंत्रता' की मांग को उठाया था?"
+    },
+    "options": {
+      "en": [
+        "Maulana Mohammad Ali",
+        "Pandit Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Maulana Hasrat Mohani"
+      ],
+      "hi": [
+        "मौलाना मोहम्मद अली",
+        "पंडित जवाहरलाल नेहरू",
+        "महात्मा गांधी",
+        "मौलाना हसरत मोहानी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 1921 Ahmedabad session of the Congress was presided over by Hakim Ajmal Khan due to C.R. Das being in jail. In this session, Maulana Hasrat Mohani first raised the demand for 'Complete Independence', though Mahatma Gandhi opposed it.",
+      "hi": "वर्ष 1921 के अहमदाबाद में हुए कांग्रेस अधिवेशन की अध्यक्षता सी.आर. दास के जेल में होने के कारण हकीम अजमल खां ने की थी। इस अधिवेशन में सर्वप्रथम मौलाना हसरत मोहानी ने 'पूर्ण स्वतंत्रता' की मांग उठाई थी, परंतु गांधी जी ने इस मांग का विरोध किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p131_4_9",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The slogan of the French Revolution - Liberty, Equality and .......... inspired the whole world.",
+      "hi": "फ्रांसीसी क्रांति के नारे - स्वतंत्रता, समानता और .......... ने पूरी दुनिया को प्रेरित किया था।"
+    },
+    "options": {
+      "en": [
+        "Fraternity",
+        "Justice",
+        "Simplicity",
+        "Freedom"
+      ],
+      "hi": [
+        "भाईचारा",
+        "न्याय",
+        "सरलता",
+        "आजादी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The slogan of equality, liberty and fraternity was a gift of the French Revolution, which inspired not only France but the entire world. The French Revolution began on July 14, 1789, during the reign of King Louis XVI.",
+      "hi": "समानता, स्वतंत्रता एवं बंधुत्व (भाईचारा) का नारा फ्रांस की राज्य क्रांति की देन है, जिसने न केवल फ्रांस अपितु पूरी दुनिया को प्रभावित किया। उल्लेखनीय है कि फ्रांसीसी क्रांति की शुरुआत 14 जुलाई, 1789 को हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p131_5_10",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who was the bitterest critic of Sir Syed Ahmed Khan?",
+      "hi": "सर सैयद अहमद खां के सबसे कटु आलोचक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Jamaluddin Afghani",
+        "C.F. Andrews",
+        "Maulvi Zakaullah",
+        "Shibli Nomani",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जमालुद्दीन अफगानी",
+        "सी.एफ. एंड्रूज",
+        "मौलवी जकाुल्लाह",
+        "शिवली नोमानी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Jamaluddin Afghani was the harshest critic of Sir Syed Ahmed Khan. Sir Syed Ahmed Khan opposed the Congress and founded the United Indian Patriotic Association in 1888 along with Raja Shiv Prasad Singh of Banaras.",
+      "hi": "सर सैयद अहमद खां के सबसे कटु आलोचक जमालुद्दीन अफगानी थे। सैयद अहमद खां ने कांग्रेस की स्थापना का विरोध किया और उसके विरोध में बनारस के राजा शिव प्रसाद सिंह के साथ मिलकर 1888 ई. में 'यूनाइटेड इंडियन पैट्रियाटिक एसोसिएशन' की स्थापना की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p131_6_11",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following pairs is correct?<br>i. 1905 - Partition of Bengal<br>ii. 1908 - Split in Congress<br>iii. 1919 - Rowlatt Satyagraha",
+      "hi": "निम्नलिखित में से कौन-सा युग्म सही है?<br>i. 1905 - बंगाल का विभाजन<br>ii. 1908 - कांग्रेस में फूट<br>iii. 1919 - रॉलेट सत्याग्रह"
+    },
+    "options": {
+      "en": [
+        "i, ii and iii",
+        "ii and iii",
+        "i and iii",
+        "i and ii"
+      ],
+      "hi": [
+        "i, ii तथा iii",
+        "ii तथा iii",
+        "i तथा iii",
+        "i तथा ii"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Partition of Bengal took place in 1905, and the Rowlatt Satyagraha was launched in 1919. The split in the Congress occurred at the Surat session in 1907. Therefore, only pairs (i) and (iii) are correctly matched.",
+      "hi": "बंगाल विभाजन 1905 में तथा रॉलेट सत्याग्रह 1919 में हुआ था। कांग्रेस में फूट या कांग्रेस विभाजन 1907 के सूरत अधिवेशन में हुआ था। अत: केवल युग्म (i) व (iii) सुमेलित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p131_7_12",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who presided over the Banaras Hindu Mahasabha session of August 1923?",
+      "hi": "अगस्त, 1923 के बनारस हिंदू महासभा के अधिवेशन की अध्यक्षता की-"
+    },
+    "options": {
+      "en": [
+        "Swami Shraddhanand",
+        "Rajendra Prasad",
+        "Lala Lajpat Rai",
+        "Pandit Madan Mohan Malaviya"
+      ],
+      "hi": [
+        "स्वामी श्रद्धानंद",
+        "राजेंद्र प्रसाद",
+        "लाला लाजपत राय",
+        "पंडित मदन मोहन मालवीय"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Pandit Madan Mohan Malaviya was one of the prominent leaders of the Hindu Mahasabha and presided over its Banaras session in 1923. He also edited prominent newspapers like 'Abhyudaya', 'The Leader', and 'Hindustan'.",
+      "hi": "पंडित मदन मोहन मालवीय हिंदू महासभा के सबसे प्रतिष्ठित नेताओं में से थे और उन्होंने वर्ष 1923 में बनारस में आयोजित हिंदू महासभा के अधिवेशन की अध्यक्षता की थी। इन्होंने हिंदी और अंग्रेजी में 'अभ्युदय' तथा 'द लीडर' का प्रकाशन आरंभ किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p131_8_13",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who was Mahatma Gandhi's secretary during the Noakhali movement?",
+      "hi": "नोआखली काल में महात्मा गांधी के सचिव कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Nirmal Kumar Bose",
+        "Mahadev Desai",
+        "Pyarelal",
+        "Vallabhbhai Patel"
+      ],
+      "hi": [
+        "निर्मल कुमार बोस",
+        "महादेव देसाई",
+        "प्यारे लाल",
+        "वल्लभभाई पटेल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the communal violence in the Noakhali region of Bengal, renowned Bengali anthropologist and Gandhian leader Nirmal Kumar Bose served as Mahatma Gandhi's private secretary and interpreter.",
+      "hi": "बंगाल के नोआखली क्षेत्र में फैले हिंसा के दौर में महात्मा गांधी के निजी सचिव प्रसिद्ध बंगाली मानवशास्त्री और गांधीवादी नेता निर्मल कुमार बोस थे। उन्होंने बंगाल में महात्मा गांधी के दुभाषिए के रूप में भी कार्य किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p132_1_14",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What was proposed in the Bombay Plan?",
+      "hi": "बंबई योजना में प्रस्ताव था-"
+    },
+    "options": {
+      "en": [
+        "Rapid rate of economic development",
+        "Equal distribution",
+        "Relinquishment of some capitalist features",
+        "Employee/worker welfare scheme",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "तीव्र आर्थिक विकास दर का",
+        "समान वितरण का",
+        "कुछ पूंजीवादी विशेषताओं के परित्याग का",
+        "कर्मचारी/कामगार कल्याण योजना का",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Bombay Plan was presented in 1944 by a group of prominent Indian industrialists. It proposed rapid economic development through import substitution and industrialization, along with some capitalist features like state intervention and public enterprises for planned development, leading to option (e) as the correct choice.",
+      "hi": "‘बंबई योजना’ (Bombay Plan) वर्ष 1944 में प्रमुख भारतीय उद्योगपतियों द्वारा प्रस्तुत की गई थी। इस योजना के तहत आयात प्रतिस्थापन और औद्योगीकरण आधारित प्रस्तावों के माध्यम से तीव्र आर्थिक विकास तथा राज्य द्वारा हस्तक्षेप और सार्वजनिक उपक्रमों की आवश्यकता के रूप में कुछ पूंजीवादी विशेषताओं का परित्याग भी परिलक्षित होता है, अतः विकल्प (e) सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p132_2_15",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In which year was the first Census started in India?",
+      "hi": "भारत में प्रथम जनगणना किस वर्ष प्रारंभ की गई थी?"
+    },
+    "options": {
+      "en": [
+        "1872",
+        "1901",
+        "1911",
+        "1921",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1872",
+        "1901",
+        "1911",
+        "1921",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the British rule, the first census in India was conducted in 1872 during the reign of Lord Mayo. However, the first regular and systematic census started in 1881 during the tenure of Lord Ripon.",
+      "hi": "अंग्रेजों के शासनकाल में सर्वप्रथम जनगणना लॉर्ड मेयो के शासन काल में 1872 ई. में कराई गई थी, किंतु जनगणना का क्रमवार आकलन अर्थात प्रथम नियमित जनगणना वर्ष 1881 में लॉर्ड रिपन के शासन काल से मानी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p132_3_16",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which Dogra General led a successful military campaign into parts of Ladakh, Baltistan and Tibet between 1834 and 1841?",
+      "hi": "किस डोगरा जनरल ने 1834 और 1841 के बीच लद्दाख, बाल्टिस्तान और तिब्बत के कुछ हिस्सों में सफल सैन्य अभियान का नेतृत्व किया था?"
+    },
+    "options": {
+      "en": [
+        "Mehan Singh",
+        "Gulab Singh",
+        "Mehta Basti Ram",
+        "Zorawar Singh"
+      ],
+      "hi": [
+        "मेहन सिंह",
+        "गुलाब सिंह",
+        "मेहता बस्ती राम",
+        "जोरावर सिंह"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Zorawar Singh, the general of Dogra ruler Gulab Singh of Jammu and Kashmir and governor of Kishtwar, led successful military campaigns into Ladakh, Baltistan and Tibet between 1834 and 1841. He was killed in action during the western Tibet campaign in 1841.",
+      "hi": "जम्मू और कश्मीर के डोगरा शासक गुलाब सिंह के सेनानायक और किश्तवाड़ के गवर्नर जोरावर सिंह ने 1834 और 1841 के बीच लद्दाख, बाल्टिस्तान और तिब्बत के कुछ हिस्सों में सफल सैन्य अभियान का नेतृत्व किया था। वे 1841 ई. में पश्चिमी तिब्बत अभियान के दौरान युद्ध में मारे गए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p132_4_17",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements are correct?<br>I. Laik Ali was the President of the Nizam's Executive Council.<br>II. Operation Polo against Hyderabad lasted for 48 hours.<br>III. The State of Jammu and Kashmir signed the Instrument of Accession on 15-08-1947.<br>IV. Shah Nawaz Bhutto was the last Diwan of Junagadh State.<br>V. K.M. Munshi was appointed by the Government of India as its agent in Hyderabad.",
+      "hi": "निम्न कथनों में से कौन-से कथन सही हैं?<br>I. लईक अली निजाम के एक्जीक्यूटिव काउंसिल के प्रेसीडेंट थे।<br>II. हैदराबाद के खिलाफ 'ऑपरेशन पोलो' 48 घंटे तक चला था।<br>III. कश्मीर राज्य ने इंस्ट्रूमेंट ऑफ एक्सेसन से 15-08-1947 के दिन हस्ताक्षरित किए थे।<br>IV. शाह नवाज भुट्टो जूनागढ़ स्टेट के आखिरी दीवान थे।<br>V. के.एम. मुंशी को भारत सरकार ने हैदराबाद में अपने एजेंट के रूप में नियुक्त किया था।"
+    },
+    "options": {
+      "en": [
+        "Only I, IV and V",
+        "Only I, II and III",
+        "Only II, III and IV",
+        "Only I, II, III and IV",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "केवल I, IV और V",
+        "केवल I, II और III",
+        "केवल II, III और IV",
+        "केवल I, II, III और IV",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mir Laik Ali was the Prime Minister (President of Executive Council) of Hyderabad. Operation Polo lasted for about 5 days in September 1948. Jammu and Kashmir signed the Instrument of Accession on October 26, 1947. Shah Nawaz Bhutto was the last Diwan of Junagadh, and K.M. Munshi was India's Agent-General in Hyderabad. Thus statements I, IV, and V are correct.",
+      "hi": "मीर लईक अली हैदराबाद के निजाम के एक्जीक्यूटिव काउंसिल के अध्यक्ष (प्रधानमंत्री) थे। 'ऑपरेशन पोलो' सितंबर 1948 में लगभग 5 दिनों तक चला था। कश्मीर के महाराजा हरि सिंह ने 26 अक्टूबर 1947 को विलय-पत्र पर हस्ताक्षर किए थे। शाह नवाज भुट्टो जूनागढ़ के दीवान और के.एम. मुंशी हैदराबाद में भारत सरकार के एजेंट जनरल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p132_5_18",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who said, \"As long as this third power, or England, is here, our communal differences will continue to trouble us\"?",
+      "hi": "किसने कहा, ''जब तक यह तीसरी शक्ति, अथवा इंग्लैंड यहां है, हमारे सांप्रदायिक मतभेद हमें परेशान करते रहेंगे''?"
+    },
+    "options": {
+      "en": [
+        "Dr. Rajendra Prasad",
+        "Maulana Abul Kalam Azad",
+        "Jawaharlal Nehru",
+        "Vinayak Damodar Savarkar",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "डॉ. राजेंद्र प्रसाद",
+        "मौलाना अबुल कलाम आजाद",
+        "जवाहरलाल नेहरू",
+        "विनायक दामोदर सावरकर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The above statement was made by Mahatma Gandhi during an interview given to Louis Fisher. Since Mahatma Gandhi's name is not among the given options (a) to (d), the correct option is (e).",
+      "hi": "उपर्युक्त कथन महात्मा गांधी का है, जो उन्होंने लुई फिशर को दिए गए साक्षात्कार में कहा था। विकल्पों में महात्मा गांधी का नाम न होने के कारण सही उत्तर विकल्प (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p132_6_19",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following events during the Indian freedom struggle:<br>1. Home Rule Movement<br>2. Surat Split<br>3. Kheda Satyagraha<br>4. Morley-Minto Reforms<br>Which of the following is the correct chronological order of the above events?",
+      "hi": "भारत के स्वतंत्रता संग्राम के दौरान निम्नलिखित घटनाओं पर विचार कीजिए-<br>1. होमरूल आंदोलन<br>2. सूरत विभाजन<br>3. खेड़ा सत्याग्रह<br>4. मिंटो-मॉर्ले सुधार<br>ऊपर दी गई घटनाओं का निम्नलिखित में से कौन-सा सही कालानुक्रमिक क्रम है?"
+    },
+    "options": {
+      "en": [
+        "2 - 3 - 1 - 4",
+        "1 - 3 - 2 - 4",
+        "2 - 4 - 1 - 3",
+        "1 - 4 - 2 - 3"
+      ],
+      "hi": [
+        "2 – 3 – 1 – 4",
+        "1 – 3 – 2 – 4",
+        "2 – 4 – 1 – 3",
+        "1 – 4 – 2 – 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The chronological order of the events is: Surat Split (1907), Morley-Minto Reforms (1909), Home Rule Movement (1916), and Kheda Satyagraha (1918). Therefore, the correct sequence is 2 - 4 - 1 - 3.",
+      "hi": "इन घटनाओं का कालानुक्रम इस प्रकार है: सूरत विभाजन (1907), मिंटो-मॉर्ले सुधार (1909), होमरूल आंदोलन (1916), और खेड़ा सत्याग्रह (1918)। अतः सही क्रम 2 - 4 - 1 - 3 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p133_1_20",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "What is the objective of the Antyodaya Programme?",
+      "hi": "अंत्योदय कार्यक्रम का उद्देश्य है-"
+    },
+    "options": {
+      "en": [
+        "Development of minorities",
+        "Upliftment of Dalits",
+        "Assistance to the poorest of the poor",
+        "Complete eradication of poverty"
+      ],
+      "hi": [
+        "अल्पसंख्यकों का विकास",
+        "दलितों की उन्नति",
+        "गरीबों में सबसे गरीब की सहायता",
+        "गरीबी का पूर्ण उन्मूलन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The primary objective of the Antyodaya Programme is to assist the poorest of the poor in society. The concept of Antyodaya was propounded by Mahatma Gandhi, considering the welfare of the most vulnerable person as the benchmark for evaluation.",
+      "hi": "अंत्योदय कार्यक्रम का उद्देश्य गरीबों में सबसे गरीब की सहायता करना है। अंत्योदय के विचार को गांधी जी ने प्रतिपादित किया था तथा समाज के सबसे गरीब एवं कमजोर व्यक्ति के कल्याण को नीति के मूल्यांकन का पैमाना माना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p133_2_21",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "2024",
+      "shift": "July 2024"
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "July 2024",
+    "q": {
+      "en": "\"He was that great unifier in India who not only made others tolerant, but also made them accept mutual responsibility among their friends and companions.\" Who said this?",
+      "hi": "‘‘भारत में वह महान एकता कर्त्ता था जिसने केवल दूसरों को सहिष्णु ही नहीं बनाया, अपितु उनको अपने मित्रों और साथियों में आपसी जिम्मेदारी के साथ भी स्वीकार्य करवाया था’’ यह किसने कहा?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Subhash Chandra Bose",
+        "Rajendra Prasad",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बालगंगाधर तिलक",
+        "सुभाष चंद्र बोस",
+        "राजेंद्र प्रसाद",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "This statement was made by Pt. Jawaharlal Nehru regarding Mahatma Gandhi, making 'None of the above' the correct choice since Nehru is not listed in options A, B, or C.",
+      "hi": "प्रश्नगत कथन पं. जवाहर लाल नेहरू का है, जिसमें उन्होंने महात्मा गांधी के बारे में कहा है। विकल्पों में नेहरू का नाम न होने के कारण सही उत्तर विकल्प (e) होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p133_3_22",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following industrialists served as the treasurer of the AICC for a long time and also went to jail in 1930?",
+      "hi": "निम्न उद्योगपतियों में से कौन-से व्यक्ति लंबे समय तक ए.आई.सी.सी. के खजांची रहे तथा सन् 1930 में जेल भी गए?"
+    },
+    "options": {
+      "en": [
+        "G. D. Birla",
+        "Jamnalal Bajaj",
+        "J. R. D. Tata",
+        "Bulchand Hirachand"
+      ],
+      "hi": [
+        "जी.डी. बिड़ला",
+        "जमनालाल बजाज",
+        "जे.आर.डी. टाटा",
+        "बालचंद हीराचंद"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Seth Jamnalal Bajaj was a close associate of Mahatma Gandhi and served as the treasurer of the All India Congress Committee (AICC) for a long time. He participated in the Nagpur Flag Satyagraha (1923) and was imprisoned during the Civil Disobedience Movement in 1930.",
+      "hi": "सेठ जमनालाल बजाज गांधीजी के निकट सहयोगियों में से थे और लंबे समय तक अखिल भारतीय कांग्रेस कमेटी (AICC) के कोषाध्यक्ष रहे थे। वे वर्ष 1923 में नागपुर झंडा सत्याग्रह और वर्ष 1930 में सविनय अवज्ञा आंदोलन के दौरान जेल गए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p133_4_23",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Ambabai, a freedom fighter, belonged to which state of India?",
+      "hi": "अंबाबाई, एक स्वतंत्रता सेनानी, भारत के किस राज्य की थीं?"
+    },
+    "options": {
+      "en": [
+        "Madhya Pradesh",
+        "Kerala",
+        "Andhra Pradesh",
+        "Karnataka"
+      ],
+      "hi": [
+        "मध्य प्रदेश",
+        "केरल",
+        "आंध्र प्रदेश",
+        "कर्नाटक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ambabai was born in 1889 in the erstwhile Mysore State (now Karnataka). She played an active role in the freedom struggle in South India and led picketing protests against foreign cloth and liquor shops in Udupi.",
+      "hi": "अंबाबाई का जन्म 1889 ई. में तत्कालीन मैसूर राज्य (अब कर्नाटक) में हुआ था। उन्होंने स्वतंत्रता आंदोलन में दक्षिण भारत में महत्वपूर्ण भूमिका निभाई तथा उडुपी में विदेशी कपड़ों और शराब की दुकानों के खिलाफ धरना-प्रदर्शन का नेतृत्व किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p133_5_24",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "In which year was Surendranath Banerjee removed from the Indian Civil Service?",
+      "hi": "सुरेंद्रनाथ बनर्जी को किस वर्ष भारतीय सिविल सर्विसेज से हटाया गया?"
+    },
+    "options": {
+      "en": [
+        "1874 AD",
+        "1877 AD",
+        "1885 AD",
+        "1892 AD",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1874 ई.",
+        "1877 ई.",
+        "1885 ई.",
+        "1892 ई.",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Surendranath Banerjee was the second Indian to pass the ICS examination. Due to procedural irregularities during his tenure as Assistant Magistrate in Sylhet, he was dismissed from service in 1874.",
+      "hi": "सुरेंद्रनाथ बनर्जी द्वितीय भारतीय थे, जिन्होंने आई.सी.एस. परीक्षा उत्तीर्ण की थी। सिलहट में असिस्टेंट मजिस्ट्रेट के पद पर रहते हुए प्रक्रियात्मक अनियमितताओं के कारण उन्हें वर्ष 1874 ई. में पद से हटाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p133_6_25",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "\"Therefore, the Government of India always runs with consent and often on the instructions of the Chamber of Commerce and it is called the 'White Man's Burden'.\" Who said this?",
+      "hi": "‘‘अतः सदैव सहमति के साथ और अक्सर वाणिज्य मंडल के निर्देशों पर भारत सरकार चलती है और इसे ‘व्हाइट मैन्स बर्डेन’ कहा जाता है।’’ यह किसने कहा था?"
+    },
+    "options": {
+      "en": [
+        "Bankim Chandra Chatterjee",
+        "Mahatma Gandhi",
+        "Sachchidananda Sinha",
+        "Rajendra Prasad",
+        "More than one of the above"
+      ],
+      "hi": [
+        "बंकिम चंद्र चटर्जी",
+        "महात्मा गांधी",
+        "सच्चिदानंद सिन्हा",
+        "राजेंद्र प्रसाद",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "This famous critical statement regarding the British administration in India and its subservience to commercial interests was made by Dr. Sachchidananda Sinha.",
+      "hi": "प्रश्नगत कथन डॉ. सच्चिदानंद सिन्हा द्वारा कहा गया था, जो ब्रिटिश शासन की वाणिज्यिक नीतियों पर आधारित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p133_7_26",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who was a supporter of socialism and wanted to overthrow British rule, princely states, landlordism, and capitalism in 1933?",
+      "hi": "समाजवाद का समर्थक कौन था और 1933 में ब्रिटिश शासन, देशी राज्यों, जमींदारवाद और पूंजीवाद को उखाड़ फेंकना चाहता था?"
+    },
+    "options": {
+      "en": [
+        "Rajendra Prasad",
+        "Jawaharlal Nehru",
+        "Bhulabhai Desai",
+        "Sardar Patel",
+        "More than one of the above"
+      ],
+      "hi": [
+        "राजेंद्र प्रसाद",
+        "जवाहरलाल नेहरू",
+        "भूलाभाई देसाई",
+        "सरदार पटेल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Jawaharlal Nehru was a staunch supporter of socialism influenced by the Soviet Union. In 1933, he explicitly advocated for the abolition of British rule, princely states, landlordism, and capitalism.",
+      "hi": "जवाहरलाल नेहरू समाजवाद के प्रमुख समर्थक थे और उन्होंने वर्ष 1933 में ब्रिटिश शासन, देशी राज्यों, जमींदारवाद और पूंजीवाद को उखाड़ फेंकने का विचार व्यक्त किया था। उनका समाजवाद सोवियत संघ की व्यवस्था से अत्यधिक प्रभावित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p134_1_27",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How did the study of history in the late 19th century help create a sense of nationalism in India?",
+      "hi": "19वीं शताब्दी के अंत में इतिहास के अध्ययन ने भारत में राष्ट्रीयता की भावना पैदा करने में किस प्रकार मदद की?"
+    },
+    "options": {
+      "en": [
+        "By urging people to change the pathetic conditions under British rule and fight",
+        "By reinterpreting history and refuting the depiction by the British of Indians as backward, primitive and incapable of self-rule",
+        "By writing about India's glorious past and urging people to take pride in their achievements",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ब्रिटिश शासन के तहत दयनीय स्थितियों को बदलने और संघर्ष करने के लिए लोगों से आग्रह",
+        "इतिहास की पुनर्व्याख्या करके और अंग्रेजों द्वारा भारतीयों को पिछड़ा, आदिम और खुद पर शासन करने में असमर्थ के रूप में चित्रित करने का खंडन करके",
+        "भारत के गौरवशाली अतीत के बारे में लिखकर और लोगों से उनकी उपलब्धियों पर गर्व करने का आग्रह करके",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "All the given statements correctly explain how historical studies helped foster national consciousness and pride during the late 19th century in India.",
+      "hi": "विकल्पगत सभी कथनों ने 19वीं शताब्दी के अंत में इतिहास के अध्ययन ने भारत में राष्ट्रीयता की भावना पैदा करने में सहायता दी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p134_2_28",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Arrange the following events in chronological order during British rule:<br>A. Dandi March<br>B. Simon Commission<br>C. Poona Pact<br>D. Gandhi-Irwin Pact",
+      "hi": "ब्रिटिश शासन के दौरान निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए–<br>A. दांडी मार्च<br>B. साइमन आयोग<br>C. पूना समझौता<br>D. गांधी-इरविन समझौता"
+    },
+    "options": {
+      "en": [
+        "B A C D",
+        "B A D C",
+        "D C A B",
+        "D C B A"
+      ],
+      "hi": [
+        "B A C D",
+        "B A D C",
+        "D C A B",
+        "D C B A"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The years of the events are: Simon Commission formation (1927), Dandi March (1930), Gandhi-Irwin Pact (March 1931), and Poona Pact (September 1932). Thus, the correct chronological order is B, A, D, C.",
+      "hi": "प्रश्नगत घटनाओं का वर्ष इस प्रकार है– दांडी मार्च (1930), साइमन आयोग गठन (1927), पूना समझौता (1932), गांधी-इरविन समझौता (1931)। तदनुसार, सही कालानुक्रम BADC है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p134_3_29",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "\".......A turning point in Jawaharlal's 'intellectual development' came with his active participation against colonial oppression and imperialism at the Brussels Congress in February 1927.\" Who wrote these words?",
+      "hi": "\"....... जवाहरलाल के ‘बौद्धिक विकास’ में फरवरी, 1927 में ब्रुसेल्स कांग्रेस में औपनिवेशिक दमन और साम्राज्यवाद के विरुद्ध उनकी सक्रिय भागीदारी के साथ एक मोड़ आया।\" ये शब्द किसने लिखे?"
+    },
+    "options": {
+      "en": [
+        "S. Gopal",
+        "B.R. Nanda",
+        "Michael Brecher",
+        "B.N. Pandey",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "एस. गोपाल",
+        "बी.आर. नंदा",
+        "माइकल ब्रेचर",
+        "बी.एन.पाण्डे",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "This notable observation regarding Jawaharlal Nehru's intellectual evolution and his engagement with international anti-imperialism was written by biographer S. Gopal.",
+      "hi": "जवाहरलाल के ‘बौद्धिक विकास’ में फरवरी, 1927 में ब्रुसेल्स कांग्रेस में औपनिवेशिक दमन और साम्राज्यवाद के विरुद्ध उनकी सक्रिय भागीदारी से संबंधित यह कथन इतिहासकार एस. गोपाल का है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p134_4_30",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following events happened earliest?",
+      "hi": "कौन-सी घटना सबसे पहले हुई?"
+    },
+    "options": {
+      "en": [
+        "Proposal of Quit India Movement",
+        "Arrival of Cripps Mission",
+        "Arrival of Lord Wavell as Governor-General",
+        "Arrival of Cabinet Mission",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "भारत छोड़ो आंदोलन का प्रस्ताव",
+        "क्रिप्स मिशन का आगमन",
+        "गवर्नर जनरल के पद पर लॉर्ड वेवेल का आगमन",
+        "कैबिनेट मिशन का आगमन",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Cripps Mission arrived in March 1942, Quit India proposal was in August 1942, Lord Wavell arrived in October 1943, and Cabinet Mission arrived in March 1946. Therefore, Cripps Mission arrived first.",
+      "hi": "क्रिप्स मिशन का आगमन मार्च 1942, भारत छोड़ो आंदोलन प्रस्ताव अगस्त 1942, लॉर्ड वेवेल का आगमन अक्टूबर 1943 तथा कैबिनेट मिशन का आगमन मार्च 1946 में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p134_5_31",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Match the following:<br>A. Bardoli - 1. Maharashtra<br>B. Chauri-Chaura -<br>2. Gujarat<br>C. Yerwada -<br>3. West Bengal<br>D. Noakhali -<br>4. Uttar Pradesh<br>Select the correct code:",
+      "hi": "सुमेलित करिए–<br>A. बारदोली - 1. महाराष्ट्र<br>B. चौरी-चौरा -<br>2. गुजरात<br>C. यरवदा -<br>3. पश्चिम बंगाल<br>D. नोआखली -<br>4. उत्तर प्रदेश<br>कूट :"
+    },
+    "options": {
+      "en": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "More than one of the above"
+      ],
+      "hi": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bardoli is in Gujarat (A-2), Chauri-Chaura is in Uttar Pradesh (B-4), Yerwada Jail is in Maharashtra (C-1), and Noakhali is in Bangladesh (historically part of Bengal, not West Bengal, D-3). Option (c) correctly matches these locations.",
+      "hi": "बारदोली गुजरात में (A-2), चौरी-चौरा उत्तर प्रदेश में (B-4), यरवदा महाराष्ट्र में (C-1) तथा नोआखली वर्तमान बांग्लादेश में (D-3) स्थित है। सही सुमेलन विकल्प (c) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p134_6_32",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Dadabhai Naoroji, the first Indian to be elected to the British House of Commons, contested election on the ticket of which party?",
+      "hi": "ब्रिटिश हाउस ऑफ कॉमन्स में चुने जाने वाले दादाभाई नौरोजी प्रथम भारतीय थे, जिन्होंने इस दल के टिकट पर चुनाव लड़ा -"
+    },
+    "options": {
+      "en": [
+        "Liberal Party",
+        "Labour Party",
+        "Conservative Party",
+        "Communist Party",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "उदारवादी दल",
+        "मजदूर दल",
+        "कंजर्वेटिव दल",
+        "साम्यवादी दल",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Dadabhai Naoroji was elected to the British House of Commons from Central Finsbury in 1892 as a candidate of the Liberal Party.",
+      "hi": "दादाभाई नौरोजी ब्रिटिश हाउस ऑफ कॉमन्स के लिए वर्ष 1892 में लिबरल (उदारवादी) पार्टी के टिकट पर फिंसबरी सेंट्रल निर्वाचन क्षेत्र से निर्वाचित होने वाले पहले भारतीय थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p135_1_33",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "11th-12th",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "11th-12th",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who among the following became the unofficial ambassador of India in England?",
+      "hi": "इनमें से कौन इंग्लैंड में भारत के अनाधिकारिक दूत बने?"
+    },
+    "options": {
+      "en": [
+        "Surendranath Banerjee",
+        "Dadabhai Naoroji",
+        "Swami Vivekananda",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सुरेंद्रनाथ बनर्जी",
+        "दादाभाई नौरोजी",
+        "स्वामी विवेकानंद",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dadabhai Naoroji is known as the unofficial ambassador of India in England. To convey the Indian perspective to the British public, he founded the East India Association in 1866.",
+      "hi": "दादाभाई नौरोजी को इंग्लैंड में भारत के अनाधिकारिक दूत के रूप में जाना जाता है। उन्होंने भारतीय दृष्टिकोण को ब्रिटिश जनता तक पहुंचाने के उद्देश्य से 1866 ई. में ‘ईस्ट इंडिया एसोसिएशन’ की स्थापना की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p135_2_34",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Which famous Indian was known as 'Gurudev'?",
+      "hi": "कौन-से प्रसिद्ध भारतीय ‘गुरुदेव’ के नाम से जाने जाते थे?"
+    },
+    "options": {
+      "en": [
+        "Rabindranath Tagore",
+        "C. Rajagopalachari",
+        "Lala Lajpat Rai",
+        "B. R. Ambedkar",
+        "None of the above"
+      ],
+      "hi": [
+        "रबींद्रनाथ टैगोर",
+        "सी. राजगोपालाचारी",
+        "लाला लाजपत राय",
+        "बी.आर. अंबेडकर",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Rabindranath Tagore was awarded the Nobel Prize in Literature in 1913 for the English translation of his poetry collection 'Gitanjali' (Song Offerings). He was popularly known as 'Gurudev'.",
+      "hi": "रबींद्रनाथ टैगोर को वर्ष 1913 में उनके गीतों की पुस्तिका ‘गीतांजलि’ के अंग्रेजी अनुवाद 'सांग ऑफरिंग्‍स' के लिए साहित्य का नोबेल पुरस्कार प्रदान किया गया। वे ‘गुरुदेव’ के नाम से जाने जाते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p135_3_35",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Who gave the slogan 'Jai Jawan, Jai Kisan'?",
+      "hi": "‘जय जवान, जय किसान’ का नारा किसने दिया?"
+    },
+    "options": {
+      "en": [
+        "Lal Bahadur Shastri",
+        "Subhas Chandra Bose",
+        "Devi Lal",
+        "Morarji Desai",
+        "None of the above"
+      ],
+      "hi": [
+        "लाल बहादुर शास्त्री ने",
+        "सुभाष चंद्र बोस ने",
+        "देवीलाल ने",
+        "मोरारजी देसाई ने",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The famous slogan 'Jai Jawan, Jai Kisan' was given by former Prime Minister of India, Lal Bahadur Shastri.",
+      "hi": "‘जय जवान, जय किसान’ का प्रसिद्ध नारा भारत के भूतपूर्व प्रधानमंत्री लाल बहादुर शास्त्री ने दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p135_4_36",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which woman made the maximum contribution to Indian politics after 1947?",
+      "hi": "भारतीय राजनीति में 1947 के बाद किस महिला ने सर्वाधिक योगदान दिया?"
+    },
+    "options": {
+      "en": [
+        "Aruna Asaf Ali",
+        "Kamla Rani Singh",
+        "Tarkeshwari Sinha",
+        "Rabri Devi",
+        "None of the above"
+      ],
+      "hi": [
+        "अरुणा आसफ अली",
+        "कमला रानीसिंह",
+        "तारकेश्वरी सिन्हा",
+        "राबड़ी देवी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Aruna Asaf Ali was a prominent freedom fighter who played a leading role in the 1942 Quit India underground movement and remained actively involved in post-independence Indian politics and social work.",
+      "hi": "अरुणा आसफ अली एक राष्ट्रवादी और स्वतन्त्रता सेनानी थीं। वर्ष 1942 के भारत छोड़ो आंदोलन में वे और सुचेता कृपलानी भूमिगत आंदोलन की दो प्रमुख महिला संगठनकर्त्री थीं, जिन्होंने 1947 के बाद भी भारतीय राजनीति में सक्रिय योगदान दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p135_5_37",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Name the scholar from Deoband who played an important role in the freedom movement:",
+      "hi": "देवबंद के उस विद्वान का नाम बताइए, जिन्होंने स्वतंत्रता आंदोलन में महत्वपूर्ण भूमिका निभाई-"
+    },
+    "options": {
+      "en": [
+        "Abul Kalam Azad",
+        "Muhammad Ali Jinnah",
+        "Badruddin Tyabji",
+        "Chirag Ali",
+        "None of the above"
+      ],
+      "hi": [
+        "अबुल कलाम आजाद",
+        "मोहम्मद अली जिन्ना",
+        "बдрुद्दीन तैय्यबजी",
+        "चिराग अली",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Maulana Abul Kalam Azad was associated with the Deoband movement, served as the President of the Indian National Congress from 1940 to 1946, and wrote the famous book 'India Wins Freedom'.",
+      "hi": "अबुल कलाम आजाद देवबंद आंदोलन से संबंधित थे। वे वर्ष 1940 से 1946 तक कांग्रेस के अध्यक्ष रहे तथा ‘इंडिया विन्स फ्रीडम’ उनकी प्रसिद्ध पुस्तक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p135_6_38",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "What was the common relation between Katherine Mayo, Aldous Huxley, Charles Andrews, and William Digby?",
+      "hi": "कैथरीन मेयो, ‘एल्डस हक्सले’, चार्ल्स एंड्रूज और विलियम डिग्बी के बीच आम रिश्ता क्या था?"
+    },
+    "options": {
+      "en": [
+        "They wrote commentaries on the condition of India during British rule.",
+        "They were supporters of the Indian National Movement.",
+        "They were opponents of the Indian National Movement.",
+        "They were friends of Mahatma Gandhi.",
+        "None of the above"
+      ],
+      "hi": [
+        "उन्होंने ब्रिटिश शासन के दौरान भारत की हालत पर टिप्पणियां लिखीं।",
+        "वे भारतीय राष्ट्रीय आंदोलन के समर्थक थे।",
+        "वे भारतीय राष्ट्रीय आंदोलन के विरोधी थे।",
+        "वे महात्मा गांधी के दोस्त थे।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Katherine Mayo (author of 'Mother India'), Aldous Huxley, Charles Andrews, and William Digby (author of 'Prosperous British India') all wrote commentaries and accounts reflecting upon the condition of India under British rule.",
+      "hi": "कैथरीन मेयो, ‘एल्डस हक्सले’, चार्ल्स एंड्रूज और विलियम डिग्बी ने ब्रिटिश शासन के दौरान भारत की हालत पर टिप्पणियां लिखीं। मदर इंडिया की लेखिका कैथरीन मेयो थीं और विलियम डिग्बी ने ‘प्रासपरस ब्रिटिश इंडिया’ लिखी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p136_1_39",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Rajani Palme Dutt said, \"They fight against imperialism and also collaborate with it.\" Regarding which political alliance did he say this?",
+      "hi": "रजनी पाम दत्त ने कहा, \"वे साम्राज्यवाद से लड़ते भी थे और सहयोग भी करते हैं।\" उन्होंने किस राजनैतिक गठबंधन के बारे में यह कहा?"
+    },
+    "options": {
+      "en": [
+        "Indian National Congress",
+        "Communist Party of India",
+        "Swaraj Party",
+        "Hindustan Socialist Republican Association",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भारतीय राष्ट्रीय कांग्रेस",
+        "भारतीय कम्युनिस्ट पार्टी",
+        "स्वराज पार्टी",
+        "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Rajani Palme Dutt made this statement regarding the Indian National Congress, highlighting its dual strategy of struggle and compromise during the freedom movement.",
+      "hi": "रजनी पाम दत्त ने यह वक्तव्य भारतीय राष्ट्रीय कांग्रेस के संबंध में दिया था, जिसमें स्वतंत्रता आंदोलन के दौरान इसके संघर्ष और समझौते की दोहरी रणनीति को रेखांकित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p136_3_41",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who was the leader of the Non-Alignment Movement?",
+      "hi": "गुटनिरपेक्ष आंदोलन (Non-Alignment Movement) का नेता कौन था?"
+    },
+    "options": {
+      "en": [
+        "China",
+        "India",
+        "Pakistan",
+        "Indonesia"
+      ],
+      "hi": [
+        "चीन",
+        "भारत",
+        "पाकिस्तान",
+        "इंडोनेशिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Non-Aligned Movement was initiated on India's initiative under the leadership of Jawaharlal Nehru along with leaders like Tito, Nasser, Nkrumah, and Sukarno.",
+      "hi": "गुटनिरपेक्ष आंदोलन को भारत की पहल पर जवाहरलाल नेहरू, मार्शल टीटो, कर्नल नासिर, क्वामेन क्रूमाह और सुकर्णो के सहयोग से शुरू किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p136_4_42",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which principle was presented by Nehru ji to establish peace and mutual cooperation in the world?",
+      "hi": "विश्व में शांति और आपसी सहयोग स्थापित करने के लिए नेहरू जी ने कौन-सा सिद्धांत प्रस्तुत किया?"
+    },
+    "options": {
+      "en": [
+        "Non-Alignment",
+        "Panchsheel",
+        "Peaceful Coexistence",
+        "None of the above"
+      ],
+      "hi": [
+        "गुट निरपेक्षता",
+        "पंचशील",
+        "शांतिपूर्ण सहअस्तित्व",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Nehru played a foundational role in the Non-Alignment Movement (NAM) to foster global peace and cooperation.",
+      "hi": "वैश्विक शांति और आपसी सहयोग को बढ़ावा देने के लिए नेहरू जी ने गुटनिरपेक्षता के सिद्धांत को प्रमुखता से प्रस्तुत किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p136_5_43",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Mother Teresa's birthplace was:",
+      "hi": "मदर टेरेसा की जन्मभूमि थी-"
+    },
+    "options": {
+      "en": [
+        "Albania",
+        "France",
+        "Greece",
+        "Italy"
+      ],
+      "hi": [
+        "अल्बानिया",
+        "फ्रांस",
+        "ग्रीस",
+        "इटली"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mother Teresa was of Albanian descent, born in Skopje (now in North Macedonia) on August 26, 1910.",
+      "hi": "मदर टेरेसा अल्बानिया मूल की थीं, जिनका जन्म 26 अगस्त, 1910 को स्कोपजे (वर्तमान उत्तर मैसेडोनिया) में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p136_6_44",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The religious congregation established by Mother Teresa is called:",
+      "hi": "मदर टेरेसा के द्वारा स्थापित धर्म संघ कहलाता है-"
+    },
+    "options": {
+      "en": [
+        "Sisters of Charity",
+        "Missionaries of Charity",
+        "Organization of Love",
+        "Charity for All"
+      ],
+      "hi": [
+        "सिस्टर्स ऑफ चैरिटी (Sisters of Charity)",
+        "मिशनरीज ऑफ चैरिटी (Missionaries of Charity)",
+        "ऑर्गनाइजेशन ऑफ लव (Organization of Love)",
+        "चैरिटी फॉर ऑल (Charity for All)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mother Teresa established the 'Missionaries of Charity' in 1950 in Kolkata to serve the poor, sick, and destitute.",
+      "hi": "मदर टेरेसा ने गरीबों, बीमारों और दीन-दुखियों की सेवा के लिए 1950 में कोलकाता में 'मिशनरीज ऑफ चैरिटी' की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p136_7_45",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The National Library of India began its journey with the inauguration of which institution?",
+      "hi": "भारत के राष्ट्रीय पुस्तकालय ने अपनी यात्रा किसके उद्घाटन के साथ शुरू की?"
+    },
+    "options": {
+      "en": [
+        "Calcutta Public Library in March 1838",
+        "Calcutta Public Library in March 1836",
+        "Calcutta Public Library in March 1837",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मार्च, 1838 में कलकत्ता पब्लिक लाइब्रेरी",
+        "मार्च, 1836 में कलकत्ता पब्लिक लाइब्रेरी",
+        "मार्च, 1837 में कलकत्ता पब्लिक लाइब्रेरी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The National Library of India traces its roots back to the Calcutta Public Library, which was established and opened in March 1836.",
+      "hi": "भारत के राष्ट्रीय पुस्तकालय की स्थापना की शुरुआत मार्च 1836 में कलकत्ता पब्लिक लाइब्रेरी के रूप में हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p137_1_46",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "What is the main feature of Panchsheel?",
+      "hi": "पंचशील की मुख्य विशेषता है-"
+    },
+    "options": {
+      "en": [
+        "Non-Alignment",
+        "Economic cooperation and development",
+        "Development of cultural relations",
+        "Friendship and peaceful co-existence among countries"
+      ],
+      "hi": [
+        "निर्गुटता (Non-Alignment)",
+        "आर्थिक सहयोग एवं विकास",
+        "सांस्कृतिक संबंधों का विकास",
+        "देशों के मध्य मित्रता और शांतिपूर्ण सह-अस्तित्व"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Panchsheel Agreement between India and China was signed on April 29, 1954, incorporating five principles including mutual respect for territorial integrity, non-aggression, non-interference, equality and mutual benefit, and peaceful co-existence.",
+      "hi": "भारत-चीन के मध्य पंचशील समझौता 29 अप्रैल, 1954 को हस्ताक्षरित हुआ था, जिसके पांच सिद्धांतों में प्रादेशिक अखंडता का सम्मान, अनाक्रमण, आंतरिक मामलों में अहस्तक्षेप, समानता तथा शांतिपूर्ण सह-अस्तित्व शामिल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p137_2_47",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which agreement failed to resolve border issues between India and China, eventually leading to conflict?",
+      "hi": "कौन-सा समझौता भारत और चीन के बीच सीमा मुद्दों को हल करने में विफल रहा, जिससे अंततः संघर्ष हुआ?"
+    },
+    "options": {
+      "en": [
+        "Shimla Agreement",
+        "Tashkent Agreement",
+        "Panchsheel Agreement",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "शिमला समझौता",
+        "ताशकंद समझौता",
+        "पंचशील समझौता",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Panchsheel Agreement was signed in 1954 to promote trade and cultural ties between India and China, but it failed to resolve border disputes, leading to the 1962 war between the two nations.",
+      "hi": "पंचशील समझौता 1954 में व्यापार और सांस्कृतिक संपर्क बढ़ाने के लिए हस्ताक्षरित हुआ था, परंतु यह सीमा संबंधी मुद्दों को हल करने में असफल रहा जिससे वर्ष 1962 में भारत-चीन युद्ध हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p137_4_49",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Organization) —<br>List-II (Headquarters)<br>I. Swadeshi Sevak Home — A. Vancouver<br>II. United India House — B. Seattle<br>III. Yugantar Ashram — C. San Francisco<br>IV. INA or Azad Hind Fauj — D. Rangoon",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए:<br>सूची-I (संगठन) —<br>सूची-II (मुख्यालय)<br>I. स्वदेशी सेवक होम — A. वैंकूवर<br>II. यूनाइटेड इंडिया हाउस — B. सियाटल<br>III. युगांतर आश्रम — C. सैन फ्रांसिस्को<br>IV. INA या आजाद हिंद फौज — D. रंगून"
+    },
+    "options": {
+      "en": [
+        "I-D, II-C, III-A, IV-B",
+        "I-D, II-C, III-B, IV-A",
+        "I-C, II-D, III-A, IV-B",
+        "I-A, II-B, III-C, IV-D"
+      ],
+      "hi": [
+        "I-D, II-C, III-A, IV-B",
+        "I-D, II-C, III-B, IV-A",
+        "I-C, II-D, III-A, IV-B",
+        "I-A, II-B, III-C, IV-D"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Swadeshi Sevak Home was headquartered in Vancouver, United India House in Seattle, Yugantar Ashram in San Francisco, and the INA (Azad Hind Fauj) initially headquartered in Singapore was later shifted to Rangoon (Yangon).",
+      "hi": "स्वदेशी सेवक होम का मुख्यालय वैंकूवर, यूनाइटेड इंडिया हाउस का सियाटल, युगांतर आश्रम का सैन फ्रांसिस्को तथा आजाद हिंद फौज (INA) का मुख्यालय रंगून (शुरु में सिंगापुर) में था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p137_5_50",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Political Organization) —<br>List-II (Founder)<br>I. Khaksar — A. Subhas Chandra Bose<br>II. Socialist Party — B. Inayatullah Mashriqi<br>III. Independent Labour Party — C. Jayaprakash Narayan<br>IV. Forward Bloc — D. B.R. Ambedkar",
+      "hi": "निम्नलिखित को सुमेलित करके सही कूटों का चयन कीजिए:<br>सूची-I (राजनीतिक संगठन) —<br>सूची-II (संस्थापक)<br>I. खाकसार — A. सुभाष चंद्र बोस<br>II. सोशलिस्ट पार्टी — B. इनायतुल्लाह मशरिकी<br>III. इंडेपेंडेन्ट लेबर पार्टी — C. जयप्रकाश नारायण<br>IV. फारवर्ड ब्लाक — D. बी.आर. अंबेडकर"
+    },
+    "options": {
+      "en": [
+        "I-B, II-D, III-A, IV-C",
+        "I-B, II-C, III-D, IV-A",
+        "I-C, II-D, III-A, IV-B",
+        "I-D, II-C, III-B, IV-A"
+      ],
+      "hi": [
+        "I-B, II-D, III-A, IV-C",
+        "I-B, II-C, III-D, IV-A",
+        "I-C, II-D, III-A, IV-B",
+        "I-D, II-C, III-B, IV-A"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Khaksar was founded by Inayatullah Mashriqi, Socialist Party by Jayaprakash Narayan, Independent Labour Party by B.R. Ambedkar, and Forward Bloc by Subhas Chandra Bose.",
+      "hi": "खाकसार आंदोलन के संस्थापक इनायतुल्लाह मशरिकी, सोशलिस्ट पार्टी के जयप्रकाश नारायण, इंडेपेंडेन्ट लेबर पार्टी के बी.आर. अंबेडकर तथा फारवर्ड ब्लाक के सुभाष चंद्र बोस थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p138_2_2",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which one of the following is not correctly matched?<br>Person — Associated with",
+      "hi": "निम्नलिखित में से कौन एक सही सुमेलित नहीं है?<br>व्यक्ति — संबंधित रहे"
+    },
+    "options": {
+      "en": [
+        "James Augustus Hicky — Calcutta Chronicle",
+        "Dayanand Saraswati — Satyarth Prakash",
+        "Ramaswami Naicker — Justice Party",
+        "Jyotirao Phule — Satyashodhak Samaj"
+      ],
+      "hi": [
+        "जेम्स ऑगस्टस हिक्की — केलकटा क्रोनिकल",
+        "दयानन्द सरस्वती — सत्यार्थ प्रकाश",
+        "रामास्वामी नैकर — जस्टिस पार्टी",
+        "ज्योतिराव फूले — सत्यशोधक समाज"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "James Augustus Hicky published India's first printed newspaper, 'Hicky's Bengal Gazette' (or The Original Calcutta General Advertiser) in 1780. He was not associated with the Calcutta Chronicle.",
+      "hi": "जेम्स ऑगस्टस हिक्की ने 1780 ई. में 'हिक्कीज़ बंगाल गजट' नामक साप्ताहिक समाचार-पत्र निकाला था। उनका संबंध 'कलकत्ता क्रॉनिकल' से नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p138_3_3",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "'Satyarth Prakash' was written by:",
+      "hi": "'सत्यार्थ प्रकाश' की रचना की गई थी-"
+    },
+    "options": {
+      "en": [
+        "Rajaram Mohan Roy",
+        "Mahatma Gandhi",
+        "Swami Vivekananda",
+        "Swami Dayanand Saraswati"
+      ],
+      "hi": [
+        "राजा राममोहन राय द्वारा",
+        "महात्मा गांधी द्वारा",
+        "स्वामी विवेकानंद द्वारा",
+        "स्वामी दयानंद सरस्वती द्वारा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Satyarth Prakash is a famous book written by Swami Dayanand Saraswati, the founder of Arya Samaj (1875). It contains his philosophical and social ideas.",
+      "hi": "सत्यार्थ प्रकाश प्रसिद्ध ग्रंथ स्वामी दयानंद सरस्वती द्वारा रचित है, जिन्होंने 1875 ई. में बंबई में आर्य समाज की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p138_4_4",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following books was written by Tilak?",
+      "hi": "निम्नलिखित में से कौन-सी पुस्तक तिलक ने लिखी है?"
+    },
+    "options": {
+      "en": [
+        "India in Transition",
+        "Gita Rahasya",
+        "Gokhale: My Political Guru",
+        "Discovery of India"
+      ],
+      "hi": [
+        "इंडिया इन ट्रांजिशन",
+        "गीता रहस्य",
+        "गोखले : माई पॉलिटिकल गुरु",
+        "डिस्कवरी ऑफ इंडिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "'Gita Rahasya' was authored by Bal Gangadhar Tilak during his imprisonment in Mandalay Jail, Burma.",
+      "hi": "'गीता रहस्य' पुस्तक बाल गंगाधर तिलक द्वारा मांडले जेल में कारावास के दौरान लिखी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p139_1_5",
+    "subject": "History",
+    "topic": "Political Thinkers & Books",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What was the name of the first book of Raja Ram Mohan Roy published in 1815?",
+      "hi": "1815 में प्रकाशित राजा राममोहन राय की पहली पुस्तक का नाम क्या था?"
+    },
+    "options": {
+      "en": [
+        "Vedant Granth",
+        "Tuhfat-ul-Muwahhidin",
+        "Bharati Vilas",
+        "Shakuntalam",
+        "None of the above"
+      ],
+      "hi": [
+        "वेदांत ग्रंथ",
+        "तुहफत-उल-मुवाहिदीन",
+        "भारती विलास",
+        "शाकुंतलम्",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Raja Ram Mohan Roy's first book was 'Tuhfat-ul-Muwahhidin', written in 1803-04 and published in 1805 in Persian with an Arabic introduction. His 'Vedant Granth' was published in 1815, hence 1815 was not the year of his first publication.",
+      "hi": "राजा राममोहन राय की प्रथम पुस्तक 'तुहफत-उल-मुवाहिदीन' थी, जिसका प्रकाशन 1805 ई. में हुआ था। इनकी अन्य पुस्तक 'वेदांत ग्रंथ' का प्रकाशन 1815 ई. में हुआ था, अतः 1815 में प्रकाशित होने वाली यह उनकी पहली पुस्तक नहीं थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p139_2_6",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who translated the Bengali play 'Nil Darpan' into English?",
+      "hi": "बांग्ला नाटक नीलदर्पण का अंग्रेजी अनुवाद किसने किया था?"
+    },
+    "options": {
+      "en": [
+        "Dinabandhu Mitra",
+        "James Long",
+        "Antonio Gramsci",
+        "Michael Madhusudan Dutt",
+        "More than one of the above"
+      ],
+      "hi": [
+        "दीनबंधु मित्र",
+        "जेम्स लांग",
+        "अन्टोनियो ग्राम्स्की",
+        "माइकल मधुसूदन दत्त",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The English translation of Dinabandhu Mitra's play 'Nil Darpan' was published in 1861 without naming the translator, credited only as 'Translated from the Bengali by a Native'. The publication was supervised by James Long, while contemporary scholars believe Michael Madhusudan Dutt was the translator.",
+      "hi": "दीनबंधु मित्र के नाटक 'नील दर्पण' का अंग्रेजी अनुवाद बिना अनुवादक का नाम बताए 1861 में प्रकाशित हुआ था। इसके अंग्रेजी संस्करण को प्रकाशित करने वाले जेम्स लांग थे, जबकि समकालीन विद्वानों की मान्यता थी कि इसके अनुवादक माइकल मधुसूदन दत्त थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p139_3_7",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who founded 'Amrita Bazar Patrika'?",
+      "hi": "‘अमृत बाजार पत्रिका’ की स्थापना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Girish Chandra Ghosh",
+        "Harish Chandra Mukherjee",
+        "S. N. Banerjee",
+        "Sisir Kumar Ghosh"
+      ],
+      "hi": [
+        "गिरीश चंद्र घोष",
+        "हरीश चंद्र मुखर्जी",
+        "एस.एन. बनर्जी",
+        "शिशिर कुमार घोष"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Amrita Bazar Patrika was founded in 1868 by Motilal Ghosh and Sisir Kumar Ghosh. Initially published in Bengali, it converted into an English newspaper overnight to escape the Vernacular Press Act of 1878.",
+      "hi": "‘अमृत बाजार पत्रिका’ की स्थापना मोतीलाल घोष तथा शिशिर कुमार घोष द्वारा 1868 ई. में की गई थी। देशी भाषा प्रेस अधिनियम, 1878 से बचने के लिए यह रातों-रात अंग्रेजी भाषा में रूपांतरित हो गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p139_4_8",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The publication of Dadabhai Naoroji's book 'Poverty and Un-British Rule in India' in 1901 played a helpful role in:",
+      "hi": "1901 में दादाभाई नौरोजी की पुस्तक ‘पावर्टी एंड अन-ब्रिटिश रूल इन इंडिया’ के प्रकाशन में सहायक भूमिका निभाई गई।"
+    },
+    "options": {
+      "en": [
+        "Highlighting India's economic exploitation by British colonialism",
+        "Advocating the eradication of the caste system",
+        "Propagating the idea of separate electorates for Muslims",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ब्रिटिश उपनिवेशवाद द्वारा भारत के आर्थिक शोषण पर प्रकाश डालना",
+        "जाति व्यवस्था के उन्मूलन की वकालत करना",
+        "मुसलमानों के लिए अलग निर्वाचन क्षेत्र के विचार का प्रचार करना",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Dadabhai Naoroji's book 'Poverty and Un-British Rule in India' (1901) shed light on the economic drain of India caused by British colonial rule. He is widely known as the 'Grand Old Man of India'.",
+      "hi": "वर्ष 1901 में दादाभाई नौरोजी की पुस्तक ‘पावर्टी एंड अन-ब्रिटिश रूल इन इंडिया’ ब्रिटिश उपनिवेशवाद द्वारा भारत के आर्थिक शोषण पर प्रकाश डालती है। दादाभाई नौरोजी को भारत के ‘ग्रैण्ड ओल्ड मैन’ के नाम से भी जाना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p139_5_9",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre Re-Exam",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre Re-Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "By whom was the book 'Poverty and Un-British Rule in India' published in 1901?",
+      "hi": "‘पावर्टी एंड अन-ब्रिटिश रूल इन इंडिया’ पुस्तक 1901 में किसके द्वारा प्रकाशित की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Dadabhai Naoroji",
+        "S. N. Banerjee",
+        "R. C. Dutt",
+        "Firozeshah Mehta"
+      ],
+      "hi": [
+        "दादाभाई नौरोजी",
+        "एस.एन. बनर्जी",
+        "आर.सी. दत्त",
+        "फीरोजशाह मेहता"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The famous book 'Poverty and Un-British Rule in India' was authored and published by Dadabhai Naoroji in 1901, detailing his famous Drain Theory.",
+      "hi": "‘पावर्टी एंड अन-ब्रिटिश रूल इन इंडिया’ पुस्तक 1901 में दादाभाई नौरोजी द्वारा प्रकाशित की गई थी जिसमें धन के बहिर्गमन के सिद्धांत का प्रतिपादन किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p140_1_10",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'Poverty and Un-British Rule in India'?",
+      "hi": "पुस्तक ‘पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया’ किसने लिखी?"
+    },
+    "options": {
+      "en": [
+        "R.C. Dutt",
+        "Dadabhai Naoroji",
+        "Bipin Chandra Pal",
+        "Lajpat Rai",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "आर.सी. दत्त",
+        "दादाभाई नौरोजी",
+        "बिपिन चंद्र पाल",
+        "लाजपत राय",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The book 'Poverty and Un-British Rule in India' was authored by Dadabhai Naoroji, published in 1901, highlighting the economic exploitation of India by British colonial rule.",
+      "hi": "पुस्तक ‘पावर्टी एंड अन-ब्रिटिश रूल इन इंडिया’ के लेखक दादाभाई नौरोजी थे, जिसे 1901 में प्रकाशित किया गया था। यह पुस्तक ब्रिटिश औपनिवेशवाद द्वारा भारत के आर्थिक शोषण पर प्रकाश डालती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p140_3_12",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "During the Indian freedom movement, through which newspaper were intense nationalist ideas propagated?",
+      "hi": "भारत के स्वतंत्रता आंदोलन के दौरान गहन राष्ट्रवादी विचारों को किस समाचार-पत्र के द्वारा प्रचारित किया जाता था?"
+    },
+    "options": {
+      "en": [
+        "Amrita Bazar Patrika",
+        "Pioneer",
+        "Statesman",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अमृत बाजार पत्रिका",
+        "पायनियर",
+        "स्टेटसमैन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Amrita Bazar Patrika was one of the most powerful newspapers used to promote national awakening against colonial rule. It was started in 1868 by two brothers, Sisir Kumar Ghosh and Motilal Ghosh.",
+      "hi": "अमृत बाजार पत्रिका औपनिवेशिक शासन के खिलाफ राष्ट्रीय जागृति के प्रचार के लिए उभरे सबसे शक्तिशाली समाचार पत्रों में से एक थी, जिसे 1868 में शिशिर कुमार घोष और मोतीलाल घोष ने शुरू किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p140_4_13",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The national journal 'Young India' was started by-",
+      "hi": "‘द यंग इण्डिया’, एक राष्ट्रीय पत्र, को प्रारम्भ किया था-"
+    },
+    "options": {
+      "en": [
+        "Annie Besant",
+        "Mahatma Gandhi",
+        "Bal Gangadhar Tilak",
+        "Maulana Abul Kalam Azad",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एनी बेसेन्ट",
+        "महात्मा गांधी",
+        "बाल गंगाधर तिलक",
+        "मौलाना अबुल कलाम आजाद",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "'Young India' was an English weekly journal edited by Mahatma Gandhi between 1919 and 1931. The BPSC cancelled/withdrew this question due to a slight discrepancy in the printed name ('The Young India' instead of 'Young India').",
+      "hi": "‘यंग इंडिया’ एक अंग्रेज़ी साप्ताहिक राष्ट्रीय पत्रिका थी जिसका संपादन 1919–1931 के बीच महात्मा गांधी द्वारा किया गया था। प्रश्न में ‘द यंग इंडिया’ लिखे जाने के कारण बिहार लोक सेवा आयोग ने इस प्रश्न को हटा दिया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p140_5_14",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following newspapers was NOT associated with revolutionary activities?",
+      "hi": "क्रांतिकारी गतिविधियों के साथ कौन-सी पत्रिका जुड़ी हुई नहीं थी?"
+    },
+    "options": {
+      "en": [
+        "Sandhya",
+        "Yugantar",
+        "Ghadar",
+        "Young India",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "संध्या",
+        "युगांतर",
+        "गदर",
+        "यंग इंडिया",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "'Young India' was edited by Mahatma Gandhi, who championed non-violent struggle and was not associated with revolutionary militant activities. Journals like Yugantar, Sandhya, and Ghadar were linked with the revolutionary movement.",
+      "hi": "‘यंग इंडिया’ पत्रिका का संपादन महात्मा गांधी ने किया था जो अहिंसक आंदोलन के समर्थक थे, अतः यह क्रांतिकारी गतिविधियों से जुड़ी नहीं थी। युगांतर, संध्या और गदर पत्रिकाएं क्रांतिकारी गतिविधियों से संबंधित थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p140_6_15",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Who started the journal 'Bahishkrut Bharat'?",
+      "hi": "‘बहिष्कृत भारत’ जर्नल किसने शुरू किया था?"
+    },
+    "options": {
+      "en": [
+        "Jyotiba Phule",
+        "Karsandas Mulji",
+        "Bal Gangadhar Tilak",
+        "Babasaheb Ambedkar",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ज्योतिबा फुले",
+        "करसनदास मुलजी",
+        "बाल गंगाधर तिलक",
+        "बाबा साहेब अम्बेडकर",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Dr. B.R. Ambedkar started the Marathi fortnightly 'Bahishkrut Bharat' on April 3, 1927, to voice the grievances and uplift the marginalized untouchable communities in Bombay.",
+      "hi": "डॉ. भीमराव अम्बेडकर ने 3 अप्रैल, 1927 को बंबई से मराठी पाक्षिक ‘बहिष्कृत भारत’ आरंभ किया था जिसका उद्देश्य समाज के शोषित और अछूतों की समस्याओं को रखना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p140_7_16",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "The article series 'New Lamps for Old' (1893-94) criticized the Indian National Congress for being out of touch with the 'proletariat' class. Who was the author of these articles?",
+      "hi": "‘New Lamps for Old’ लेख-श्रृंखला (1893-94) में ‘सर्वहारा-वर्ग’ के साथ संपर्क से बाहर होने के लिए कांग्रेस की आलोचना की गई थी। इन लेखों का लेखक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Aurobindo Ghosh",
+        "A.O. Hume",
+        "G.K. Gokhale",
+        "B.G. Tilak",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अरबिंद घोष",
+        "ए.ओ. ह्यूम",
+        "जी.के. गोखले",
+        "बी.जी. तिलक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Aurobindo Ghosh wrote the famous 'New Lamps for Old' article series in 1893-94 in the newspaper 'Indu Prakash', severely criticizing the moderate policies and approach of the Indian National Congress.",
+      "hi": "तत्कालीन भारतीय परिस्थितियों एवं कांग्रेस के नरम रुख व नीतियों के कारण अरबिंद घोष ने अपनी प्रसिद्ध लेख-श्रृंखला ‘New Lamps for Old’ में कांग्रेस की आलोचना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_1_17",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who wrote 'New Lamps for Old'?",
+      "hi": "‘‘न्यू लैम्पस फॉर द ओल्ड’’ किसने लिखा है?"
+    },
+    "options": {
+      "en": [
+        "Surendranath",
+        "Aurobindo Ghosh",
+        "Motilal Ghosh",
+        "More than one of the above"
+      ],
+      "hi": [
+        "सुरेंद्रनाथ",
+        "अरबिन्दो घोष",
+        "मोतीलाल घोष",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Aurobindo Ghosh wrote the article series 'New Lamps for Old' (1893-94) criticizing the Congress for its moderate policies.",
+      "hi": "कांग्रेस की नरम नीतियों की आलोचना करते हुए 'New Lamps for Old' (1893-94) लेख-श्रृंखला अरबिंदो घोष द्वारा लिखी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_2_18",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who was the editor of 'Hindu Patriot'?",
+      "hi": "हिंदू पैट्रियाट का संपादक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Harish Chandra Mukherjee",
+        "Dinabandhu Mitra",
+        "Babul Mani",
+        "Navinchandra Sen",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "हरिश्चंद्र मुखर्जी",
+        "दीनबंधु मित्र",
+        "बाबुल मणि",
+        "नवीनचंद्र सेन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The weekly newspaper 'Hindu Patriot' was founded in 1853 under Madhusudan Ray, with Girish Chandra Ghosh as its first editor, later succeeded by Harish Chandra Mukherjee.",
+      "hi": "'हिंदू पैट्रियाट' साप्ताहिक समाचार पत्र की स्थापना 1853 में हुई थी। इसके प्रथम संपादक गिरीश चंद्र घोष थे और बाद में हरिश्चंद्र मुखर्जी इसके संपादक बने।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_3_19",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'India for Indians'?",
+      "hi": "‘इंडिया फॉर इंडियंस’ किताब किसने लिखी?"
+    },
+    "options": {
+      "en": [
+        "C.R. Das",
+        "M.G. Ranade",
+        "V.D. Savarkar",
+        "S.N. Banerjee",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सी. आर. दास",
+        "एम.जी. रानाडे",
+        "वी.डी. सावरकर",
+        "एस.एन. बनर्जी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The famous book 'India for Indians' during the Indian freedom movement was written by Chittaranjan Das (C.R. Das).",
+      "hi": "भारतीय स्वतंत्रता आंदोलन के दौरान चर्चित पुस्तक 'इंडिया फॉर इंडियंस' के लेखक चितरंजन दास (सी.आर. दास) थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_4_20",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of the book 'Unhappy India'?",
+      "hi": "‘अनहैप्पी इंडिया’ पुस्तक के लेखक कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Annie Besant",
+        "Lala Lajpat Rai",
+        "A.O. Hume",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "एनी बेसेंट",
+        "लाला लाजपत राय",
+        "ए.ओ. ह्यूम",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The book 'Unhappy India' was authored by Lala Lajpat Rai. Bal Gangadhar Tilak edited 'Kesari' and 'Maratha', while Annie Besant edited 'Commonweal' and 'New India'.",
+      "hi": "'अनहैप्पी इंडिया' पुस्तक के लेखक लाला लाजपत राय हैं। बाल गंगाधर तिलक ने 'केसरी' और 'मराठा' तथा एनी बेसेंट ने 'कॉमनवील' और 'न्यू इंडिया' पत्रों का संपादन किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_5_21",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which journal was edited by Abul Kalam Azad?",
+      "hi": "अबुल कलाम आज़ाद के द्वारा किस पत्रिका को संपादित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Zamindar",
+        "The Comrade",
+        "Al-Hilal",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जमींदार",
+        "द कॉमरेड",
+        "अल-हिलाल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Al-Hilal was edited by Maulana Abul Kalam Azad, who served as independent India's first Education Minister. 'Zamindar' and 'Comrade' were associated with Sirajuddin and Maulana Mohammad Ali Jauhar respectively.",
+      "hi": "'अल-हिलाल' का संपादन मौलाना अबुल कलाम आजाद द्वारा किया गया था जो स्वतंत्र भारत के पहले शिक्षामंत्री थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_6_22",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of 'India Wins Freedom'?",
+      "hi": "‘इंडिया विन्स फ्रीडम’ (India Wins Freedom) के लेखक हैं-"
+    },
+    "options": {
+      "en": [
+        "Jawaharlal Nehru",
+        "Abul Kalam Azad",
+        "Sarojini Naidu",
+        "Nayantara Sahgal"
+      ],
+      "hi": [
+        "जवाहरलाल नेहरू",
+        "अबुल कलाम आजाद",
+        "सरोजिनी नायडू",
+        "नयनतारा सहगल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "India Wins Freedom is an autobiographical book written by Maulana Abul Kalam Azad detailing India's freedom struggle and partition.",
+      "hi": "'इंडिया विन्स फ्रीडम' मौलाना अबुल कलाम आजाद की प्रसिद्ध आत्मकथात्मक पुस्तक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_7_23",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'India Divided'?",
+      "hi": "पुस्तक, ‘इंडिया डिवाइडेड’ किसने लिखी?"
+    },
+    "options": {
+      "en": [
+        "Rajendra Prasad",
+        "Maulana Abul Kalam Azad",
+        "Penderel Moon",
+        "Amba Prasad",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजेंद्र प्रसाद",
+        "मौलाना अबुल कलाम आजाद",
+        "पेंडेरेल मून",
+        "अंबा प्रसाद",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The book 'India Divided' was written by Dr. Rajendra Prasad, India's first President, and was published in January 1946.",
+      "hi": "'इंडिया डिवाइडेड' पुस्तक के लेखक भारत के प्रथम राष्ट्रपति डॉ. राजेंद्र प्रसाद हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p141_9_25",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who founded the newspaper 'The Hindu' in 1878, which played an influential role in shaping public opinion during the Indian national movement?",
+      "hi": "1878 में ‘द हिन्दू’ अखबार की स्थापना किसने की, जो भारतीय राष्ट्रीय आंदोलन के दौरान जनमत को आकार देने में प्रभावशाली रहा?"
+    },
+    "options": {
+      "en": [
+        "G. Subramania Iyer",
+        "Veeraraghavachari",
+        "Mahatma Gandhi",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जी. सुब्रमण्यम अय्यर",
+        "वीरराघवाचार्य",
+        "महात्मा गांधी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "'The Hindu' was founded in Madras in 1878 by a group of six young nationalists under the leadership of G. Subramania Iyer. It started as a weekly and became a daily newspaper in 1889.",
+      "hi": "'द हिन्दू' की स्थापना 1878 में जी. सुब्रमण्यम अय्यर के नेतृत्व में मद्रास में युवा राष्ट्रवादियों द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_1_26",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Books):<br>i. History of the Freedom Movement in India<br>ii. History of the Freedom Movement in Bihar<br>iii. Anand Math<br>iv. Precepts of Jesus<br>v. The Indian Mussalmans<br>List-II (Authors):<br>A. Tara Chand<br>B. W.W. Hunter<br>C. Raja Ram Mohan Roy<br>D. Father Bulcke<br>E. K.K. Datta<br>F. Bankim Chandra Chatterjee",
+      "hi": "स्तंभ-I में अंकित नामों का स्तंभ-II में अंकित नामों से सुमेल करें-<br>स्तंभ-I (पुस्तकें):<br>i. हिस्ट्री ऑफ द फ्रीडम मूवमेंट इन इंडिया<br>ii. हिस्ट्री ऑफ द फ्रीडम मूवमेंट इन बिहार<br>iii. आनन्द मठ<br>iv. प्रीसेप्ट्‌स ऑफ जीसस<br>v. इंडियन मुसलमान्स<br>स्तंभ-II (लेखक):<br>A. ताराचंद<br>B. डब्ल्यू.डब्ल्यू. हंटर<br>C. राजा राममोहन राय<br>D. फादर बुल्के<br>E. के.के.दत्ता<br>F. बंकिम चंद्र चटर्जी"
+    },
+    "options": {
+      "en": [
+        "i-A, ii-D, iii-F, iv-C, v-B",
+        "i-B, ii-D, iii-F, iv-B, v-A",
+        "i-A, ii-E, iii-F, iv-C, v-B",
+        "None of the above"
+      ],
+      "hi": [
+        "i-A, ii-D, iii-F, iv-C, v-B",
+        "i-B, ii-D, iii-F, iv-B, v-A",
+        "i-A, ii-E, iii-F, iv-C, v-B",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "History of the Freedom Movement in India was written by Tara Chand. Anand Math was authored by Bankim Chandra Chatterjee based on the Sannyasi Rebellion. Precepts of Jesus was written by Raja Ram Mohan Roy, The Indian Mussalmans by W.W. Hunter, and History of the Freedom Movement in Bihar by K.K. Datta.",
+      "hi": "'हिस्ट्री ऑफ द फ्रीडम मूवमेंट इन इंडिया' ताराचंद द्वारा लिखित है। 'आनंद मठ' बंकिम चंद्र चटर्जी द्वारा रचित है जिसका कथानक संन्यासी विद्रोह पर आधारित है। 'प्रीसेप्ट्‌स ऑफ जीसस' राजा राममोहन राय की कृति है, 'द इंडियन मुसलमान्स' डब्ल्यू.डब्ल्यू. हंटर की रचना है एवं के.के. दत्ता ने 'हिस्ट्री ऑफ द फ्रीडम मूवमेंट इन बिहार' की रचना की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_2_27",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who was the author of the book 'Indian Unrest'?",
+      "hi": "‘इंडियन अनरेस्ट’ का लेखक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Dadabhai Naoroji",
+        "Annie Besant",
+        "Lala Lajpat Rai",
+        "Valentine Chirol"
+      ],
+      "hi": [
+        "दादाभाई नौरोजी",
+        "एनी बेसेंट",
+        "लाला लाजपत राय",
+        "वेलेन्टाइन शिरोल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The book 'Indian Unrest' was written by Valentine Chirol. He called Bal Gangadhar Tilak the 'Father of Indian Unrest', prompting Tilak to file a defamation suit against him.",
+      "hi": "‘इंडियन अनरेस्ट’ के लेखक वेलेन्टाइन शिरोल थे। इन्होंने ही बाल गंगाधर तिलक को 'भारत में अशांति का जन्मदाता' कहा था, जिसके फलस्‍वरूप तिलक ने इन पर मानहानि का मुकदमा दायर किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_3_28",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of the novel 'Durgeshnandini'?",
+      "hi": "उपन्यास ‘दुर्गेश नंदिनी’ के लेखक हैं-"
+    },
+    "options": {
+      "en": [
+        "Rabindranath Tagore",
+        "Taraknath Gangopadhyay",
+        "Swarna Kumari",
+        "Bankim Chandra Chatterjee"
+      ],
+      "hi": [
+        "रबींद्रनाथ टैगोर",
+        "तारकनाथ गंगोपाध्याय",
+        "स्वर्ण कुमारी",
+        "बंकिम चंद्र चटर्जी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Durgeshnandini was written by Bankim Chandra Chatterjee and published in 1865. It was Bankim Chandra's first Bengali novel, which gave a new direction to Bengali literature.",
+      "hi": "‘दुर्गेश नंदिनी’ के लेखक बंकिम चंद्र चटर्जी हैं। यह उपन्यास 1865 ई. में प्रकाशित हुआ था और यह बंकिम चंद्र का बंगाली भाषा में प्रकाशित पहला उपन्यास था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_4_29",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Who composed the 'Jhanda Geet' (Flag Song)?",
+      "hi": "‘झंडा गीत’ किसने लिखा है?"
+    },
+    "options": {
+      "en": [
+        "Rabindranath Tagore",
+        "Bankim Chandra Chatterjee",
+        "Maithili Sharan Gupt",
+        "Shyamlal Parshad"
+      ],
+      "hi": [
+        "रबींद्रनाथ टैगोर",
+        "बंकिम चंद्र चटर्जी",
+        "मैथिलीशरण गुप्त",
+        "श्यामलाल पार्षद"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The credit for composing the patriotic 'Jhanda Geet' ('Vijay Vishwa Tiranga Pyara') goes to Shyamlal Gupta 'Parshad'.",
+      "hi": "‘झंडा गीत’ की रचना का श्रेय श्यामलाल गुप्त 'पार्षद' को प्राप्त है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_5_30",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Who was the composer of the song 'Vande Mataram'?",
+      "hi": "‘वंदे मातरम्’ गीत के रचनाकार थे-"
+    },
+    "options": {
+      "en": [
+        "Bankim Chandra Chatterjee",
+        "Sarojini Naidu",
+        "Rabindranath Tagore",
+        "Jai Shankar Prasad"
+      ],
+      "hi": [
+        "बंकिम चंद्र चटर्जी",
+        "सरोजिनी नायडू",
+        "रबीन्द्रनाथ टैगोर",
+        "जयशंकर प्रसाद"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The song 'Vande Mataram' was composed by the famous Bengali writer Bankim Chandra Chatterjee. It was published in his novel 'Anand Math' and was first sung at the 1896 Calcutta session of the Indian National Congress.",
+      "hi": "‘वंदे मातरम्’ गीत के रचनाकार प्रसिद्ध बांग्ला लेखक बंकिम चंद्र चटर्जी थे। यह गीत बाद में 'आनन्द मठ' उपन्यास में प्रकाशित हुआ तथा 1896 ई. के कांग्रेस के कलकत्ता अधिवेशन में इसे पहली बार गाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_6_31",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": "CDPO"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "CDPO",
+    "q": {
+      "en": "'Vande Mataram' was a part of which novel by Bankim Chandra Chatterjee, which inspired millions of Indians for patriotism?",
+      "hi": "‘वंदे मातरम्’ बंकिम चंद्र चटर्जी के कौन-से उपन्यास का भाग था, जिसने लाखों भारतीयों को देशभक्ति के लिए प्रोत्साहित किया-"
+    },
+    "options": {
+      "en": [
+        "Swarajya",
+        "Shakuntala",
+        "Anand Math",
+        "Gita Rahasya"
+      ],
+      "hi": [
+        "स्वराज्य",
+        "शकुंतला",
+        "आनंद मठ",
+        "गीता रहस्य"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "'Vande Mataram' was published as part of Bankim Chandra Chatterjee's famous novel 'Anand Math', which was based on the Sannyasi Rebellion and served as a major inspiration for freedom fighters.",
+      "hi": "'वंदे मातरम्' बंकिम चंद्र चटर्जी के प्रसिद्ध उपन्यास 'आनंद मठ' का भाग था, जिसकी पृष्ठभूमि संन्यासी विद्रोह पर आधारित है और जिसने भारतीयों में देशभक्ति की भावना जगाई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_7_32",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who was the author of the book 'Mahatma Gandhi and Bihar: Some Reminiscences'?",
+      "hi": "महात्मा गांधी एंड बिहार : सम रेमिनिसंसेस के लेखक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Dr. Rajendra Prasad",
+        "J.P. Narayan",
+        "Karpoori Thakur",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डॉ. राजेंद्र प्रसाद",
+        "जे.पी. नारायण",
+        "कर्पूरी ठाकुर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The book 'Mahatma Gandhi and Bihar: Some Reminiscences' was written by Dr. Rajendra Prasad. His other notable works include 'Satyagraha in Champaran', 'India Divided', and 'At the Feet of Mahatma Gandhi'.",
+      "hi": "'महात्मा गांधी एंड बिहार : सम रेमिनिसंसेस' पुस्तक के लेखक डॉ. राजेंद्र प्रसाद हैं। उनकी अन्य प्रमुख कृतियों में 'सत्याग्रह इन चंपारण', 'इंडिया डिवाइडेड' तथा 'एट द फीट ऑफ महात्मा गांधी' शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p142_8_33",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of the book 'A Gallery of Rascals'?",
+      "hi": "ए गैलरी ऑफ रास्कल्स पुस्तक के लेखक कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Arundhati Roy",
+        "Ruskin Bond",
+        "Vikram Seth",
+        "Toni Morrison",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अरुंधति रॉय",
+        "रस्किन बॉण्ड",
+        "विक्रम सेठ",
+        "टोनी मॉरिसन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The book 'A Gallery of Rascals: My Favourite Tales of Rogues, Rapscallions & Ne'er-Do-Wells' was authored by Ruskin Bond. He is a globally renowned Indian author writing in English.",
+      "hi": "'ए गैलरी ऑफ रास्कल्स' नामक पुस्तक के लेखक प्रसिद्ध भारतीय अंग्रेजी लेखक रस्किन बॉण्ड हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p143_1_34",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'Desher Katha'?",
+      "hi": "‘देशेर कथा’ पुस्तक किसने लिखी थी?"
+    },
+    "options": {
+      "en": [
+        "Sakharam Ganesh Deuskar",
+        "Rajendra Prasad",
+        "Nivaran Chandra",
+        "Murali Mohan Prasad",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सखाराम गणेश देवस्कर",
+        "राजेंद्र प्रसाद",
+        "निवारण चंद्र",
+        "मुरली मोहन प्रसाद",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "'Desher Katha' (Talk of the Country) was a revolutionary Bengali book written by the great revolutionary thinker and author Sakharam Ganesh Deuskar. It was published in the year 1904.",
+      "hi": "‘देशेर कथा’ (देश की बात) महान क्रांतिकारी चिंतक एवं लेखक सखाराम गणेश देवस्कर द्वारा लिखित क्रांतिकारी विचारों से युक्त बांग्ला पुस्तक है। इसका प्रकाशन वर्ष 1904 में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p143_2_35",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam",
+      "date": "2024",
+      "shift": "Pre"
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Pre",
+    "q": {
+      "en": "Who is the author of the famous book 'Gulamgiri'?",
+      "hi": "प्रसिद्ध पुस्तक गुलामगिरी के लेखक कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Jyotirao Phule",
+        "Ramaswamy Naicker Periyar",
+        "B.R. Ambedkar",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "ज्योतिबा फुले",
+        "रामास्वामी नायकर पेरियार",
+        "बी.आर. अंबेडकर",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "'Gulamgiri' was written by Jyotirao Phule in 1873 to promote the welfare of lower castes and dalits by criticizing Brahmanical dominance through Satyashodhak Samaj.",
+      "hi": "‘गुलामगिरी’ पुस्तक की रचना ज्योतिबा फुले ने 1873 ई. में दलितों और निम्न जाति के लोगों के कल्याण और ब्राह्मण-विरोधी गतिविधियों के प्रसार हेतु की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p143_3_36",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam",
+      "date": "2024",
+      "shift": "Pre"
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Pre",
+    "q": {
+      "en": "Match<br>List-I (Authors) with<br>List-II (Books on 1857) and select the correct answer using the code given below:<br>List-I<br>a. V.D. Savarkar<br>b. S.N. Sen<br>c. Eric Stokes<br>d. S.B. Chowdhury<br>List-II<br>i. First War of Independence<br>ii. The Peasant and the Raj<br>iii. Civil Rebellion in the Indian Mutinies<br>iv. Eighteen Fifty-Seven",
+      "hi": "लेखकों की<br>सूची- I को 1857 की पुस्तकों की<br>सूची-II से मिलाएं और नीचे दिए गए कोड में उत्तर चुनें:<br>सूची- I<br>a. वी.डी. सावरकर<br>b. एस.एन. सेन<br>c. एरिक स्टोक्स<br>d. एस.बी. चौधरी<br>सूची- II<br>i. प्रथम स्वतंत्रता संग्राम<br>ii. किसान और राज<br>iii. नागरिक विद्रोह और भारतीय विद्रोह में<br>iv. अठारह सौ सत्तावन"
+    },
+    "options": {
+      "en": [
+        "(a) iv, (b) ii, (c) i, (d) iii",
+        "(a) ii, (b) iii, (c) i, (d) iv",
+        "(a) i, (b) iv, (c) ii, (d) iii",
+        "None of the above"
+      ],
+      "hi": [
+        "(a) iv, (b) ii, (c) i, (d) iii",
+        "(a) ii, (b) iii, (c) i, (d) iv",
+        "(a) i, (b) iv, (c) ii, (d) iii",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "V.D. Savarkar wrote 'The First War of Independence, 1857', S.N. Sen wrote 'Eighteen Fifty-Seven', Eric Stokes wrote 'The Peasant and the Raj', and S.B. Chowdhury wrote 'Civil Rebellion in the Indian Mutinies'.",
+      "hi": "वी.डी. सावरकर ने 'द फर्स्ट वॉर ऑफ इंडिपेंडेंस, 1857', एस.एन. सेन ने 'अठारह सौ सत्तावन', एरिक स्टोक्स ने 'किसान और राज' तथा एस.बी. चौधरी ने 'नागरिक विद्रोह और भारतीय विद्रोह' पुस्तक लिखी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p143_5_38",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the famous book 'Indira: India's Most Powerful Prime Minister'?",
+      "hi": "प्रसिद्ध पुस्तक, ‘इंदिरा : इंडियाज मोस्ट पावरफुल प्राइम मिनिस्टर’ किसके द्वारा लिखी गई है?"
+    },
+    "options": {
+      "en": [
+        "Rajendra Saxena",
+        "Nandan Nilekani",
+        "A.J. Fein",
+        "Sagarika Ghose",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजेंद्र सक्सेना",
+        "नंदन नीलेकणि",
+        "ए.जे. फिन",
+        "सागरिका घोष",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The book 'Indira: India's Most Powerful Prime Minister' was written by Sagarika Ghose. She has also authored a book titled 'Atal Bihari Vajpayee'.",
+      "hi": "प्रसिद्ध पुस्तक, ‘‘इंदिरा : इंडियाज मोस्ट पावरफुल प्राइम मिनिस्टर’’ सागरिका घोष के द्वारा लिखी गई है। सागरिका घोष के द्वारा ‘अटल बिहारी वाजपेयी’ नामक पुस्तक भी लिखी गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p143_6_39",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'Conflicts of Interest: My Journey through India's Green Movement'?",
+      "hi": "‘कॉन्फ्लिक्ट्स ऑफ इंटरेस्ट : माई जर्नी थ्रू इंडियाज ग्रीन मूवमेंट’ किसके द्वारा लिखी गई है?"
+    },
+    "options": {
+      "en": [
+        "Sanjay Manjrekar",
+        "Sunita Narain",
+        "Rajiv Mehrishi",
+        "Rajal Gupta",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "संजय मांजरेकर",
+        "सुनीता नारायण",
+        "राजीव महर्षि",
+        "राजल गुप्ता",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The book 'Conflicts of Interest: My Journey through India's Green Movement' was written by environmentalist and political activist Sunita Narain.",
+      "hi": "‘‘कॉन्फ्लिक्ट्स ऑफ इंटरेस्ट : माई जर्नी थ्रू इंडियाज ग्रीन मूवमेंट’’ पुस्तक सुनीता नारायण के द्वारा लिखी गई है। सुनीता नारायण एक पर्यावरणविद् एवं राजनीतिक कार्यकर्ता हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p143_7_40",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'Nineteen Eighty-Four'?",
+      "hi": "पुस्तक ‘नाइनटीन एट्टी फोर’ किसके द्वारा लिखी गई है?"
+    },
+    "options": {
+      "en": [
+        "R.K. Narayan",
+        "Khushwant Singh",
+        "George Orwell",
+        "None of the above"
+      ],
+      "hi": [
+        "आर.के. नारायण",
+        "खुशवंत सिंह",
+        "जॉर्ज ऑरवेल",
+        "कोई भी नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The famous dystopian novel 'Nineteen Eighty-Four' was written by the English author George Orwell.",
+      "hi": "पुस्तक ‘नाइनटीन एट्टी फोर’ प्रसिद्ध अंग्रेजी लेखक जॉर्ज ऑरवेल के द्वारा लिखी गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p143_8_41",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Who wrote 'Autobiography of An Unknown Indian'?",
+      "hi": "‘ऑटोबायोग्राफी ऑफ एन अननोन इंडियन’ (Autobiography of An Unknown Indian) किसने लिखा है?"
+    },
+    "options": {
+      "en": [
+        "Nirad C. Chaudhuri",
+        "Khushwant Singh",
+        "Kamala Das",
+        "Balwant Gargi"
+      ],
+      "hi": [
+        "नीरद सी. चौधरी ने",
+        "खुशवंत सिंह ने",
+        "कमला दास ने",
+        "बलवंत गार्गी ने"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "'The Autobiography of An Unknown Indian' is a book published in 1951 written by the Indian author Nirad C. Chaudhuri, portraying his early life in Kishoreganj and intellectual development.",
+      "hi": "‘द ऑटोबायोग्राफी ऑफ एन अननोन इंडियन’ भारतीय लेखक नीरद सी. चौधरी द्वारा वर्ष 1951 में प्रकाशित आत्मकथात्मक पुस्तक है, जिसमें उनके मानसिक और बौद्धिक विकास का चित्रण किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p144_1_42",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of 'Business as unusual'?",
+      "hi": "अनिता रॉडिक किसकी लेखिका हैं?"
+    },
+    "options": {
+      "en": [
+        "The Untold Story",
+        "Business as usual",
+        "Business as unusual",
+        "Tears and Smiles"
+      ],
+      "hi": [
+        "दि अनटोल्ड स्टोरी (The Untold Story)",
+        "बिजनेस ऐज यूजुअल (Business as usual)",
+        "बिजनेस ऐज अनयूजुअल (Business as unusual)",
+        "टियर्स एंड स्माइल्स (Tears and Smiles)"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Anita Roddick wrote 'Business as unusual', which was published in the year 2000. Her other works include 'Body and Soul' (with Russell Miller), 'Take It Personally', and 'A Revolution in Kindness'.",
+      "hi": "अनिता रॉडिक (Anita Roddick) ने 'बिजनेस ऐज अनयूजुअल' की रचना की थी। इसका प्रकाशन वर्ष 2000 में किया गया था। अनिता रौडिक की अन्य कृतियां 'Body and Soul', 'Take It Personally', 'A Revolution in Kindness' आदि हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p144_2_43",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of the book 'Life Divine'?",
+      "hi": "‘लाइफ डिवाइन’ (Life Divine) नामक पुस्तक के लेखक हैं-"
+    },
+    "options": {
+      "en": [
+        "S. Radhakrishnan",
+        "Mulk Raj Anand",
+        "Aurobindo Ghosh",
+        "Swami Vivekananda"
+      ],
+      "hi": [
+        "एस. राधाकृष्णन",
+        "मुल्कराज आनन्द",
+        "अरविंद घोष",
+        "स्वामी विवेकानंद"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "'The Life Divine' is a book written by Aurobindo Ghosh in 2 parts divided into 56 chapters. In this book, Sri Aurobindo presented a synthesis of Western thought and Eastern mysticism based on his intuition.",
+      "hi": "‘द लाइफ डिवाइन’ अरविंद घोष द्वारा 2 भागों में लिखित 56 अध्यायों में विभक्त पुस्तक है। इस पुस्तक में अरविंद घोष ने अपने अंतर्ज्ञान के आधार पर पश्चिमी विचार एवं पूर्वी अध्यात्मवाद का संश्लेषण प्रस्तुत किया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p144_3_44",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of 'The Moor's Last Sigh'?",
+      "hi": "‘द मूर्स लास्ट साइ’ के लेखक हैं-"
+    },
+    "options": {
+      "en": [
+        "Peg Tyre",
+        "Salman Rushdie",
+        "P.G. Wodehouse",
+        "Mary Higgins Clark"
+      ],
+      "hi": [
+        "पेग टायर",
+        "सलमान रुश्दी",
+        "पी. जी. उडहाउस",
+        "मेरी हिगिंस क्लार्क"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The author of 'The Moor's Last Sigh' is Salman Rushdie, who is of Indian origin. It was published in the year 1995.",
+      "hi": "‘द मूर्स लास्ट साइ’ (The Moor's Last Sigh) के लेखक भारतीय मूल के सलमान रुश्दी हैं। इसका प्रकाशन वर्ष 1995 में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p144_4_45",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements regarding the book 'Triumph of the Spirit' is true?",
+      "hi": "‘ट्रायम्फ ऑफ दि स्पिरिट’ नामक रचना संबंधी निम्नांकित कथनों में कौन सत्य है?"
+    },
+    "options": {
+      "en": [
+        "Its author is Romi Dev.",
+        "It contains details of Kapil Dev's playing career.",
+        "Its formal release was done by renowned painter M.F. Husain.",
+        "All of the above."
+      ],
+      "hi": [
+        "इसकी रचयिता रोमी देव हैं।",
+        "इसमें कपिल देव के खेल-जीवन का विवरण है।",
+        "इसका औपचारिक विमोचन सुप्रसिद्ध चित्रकार एम. एफ. हुसैन के हाथों हुआ।",
+        "उपर्युक्त सभी।"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "'Triumph of the Spirit' was written by Romi Dev, wife of Kapil Dev, and published by Allied Publishers in 1994. The book detailing Kapil Dev's sporting life was launched by painter M.F. Husain.",
+      "hi": "ट्रायम्फ ऑफ दि स्पिरिट (Triumph of the Spirit) को कपिल देव की पत्नी रोमी देव ने लिखा था, जिसे एलाइड पब्लिशर्स (Allied Publishers) ने वर्ष 1994 में प्रकाशित किया था। कपिल देव के खेल-जीवन का विवरण देने वाली इस पुस्तक का विमोचन एम. एफ. हुसैन ने किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p144_5_46",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Author's Name) with<br>List-II (Book's Name) and select the correct answer using the code given below:<br>List-I<br>A. Charles Dickens<br>B. Salman Rushdie<br>C. Shashi Tharoor<br>D. Khushwant Singh<br>List-II<br>1. A Christmas Carol<br>2. Midnight's Children<br>3. The Company of Women<br>4. The Great Indian Novel",
+      "hi": "सूची - I और<br>सूची - II का मिलान कीजिए और सूची के नीचे दिए गए कोड (Code) का उपयोग करके सही उत्तर चुनिए।<br>सूची - I (लेखक का नाम)<br>A. चार्ल्स डिकेंस<br>B. सलमान रुश्दी<br>C. शशि थरूर<br>D. खुशवंत सिंह<br>सूची - II (पुस्तक का नाम)<br>1. ए क्रिसमस कैरोल<br>2. मिडनाइट चिल्ड्रेन<br>3. द कंपनी ऑफ वुमेन<br>4. द ग्रेट इंडियन नॉवेल"
+    },
+    "options": {
+      "en": [
+        "A-1, B-3, C-2, D-4",
+        "A-1, B-2, C-4, D-3",
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "hi": [
+        "A-1, B-3, C-2, D-4",
+        "A-1, B-2, C-4, D-3",
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-2, C-3, D-1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct matches are: Charles Dickens - A Christmas Carol, Salman Rushdie - Midnight's Children, Shashi Tharoor - The Great Indian Novel, and Khushwant Singh - The Company of Women.",
+      "hi": "सही सुमेलन इस प्रकार है: चार्ल्स डिकेंस - ए क्रिसमस कैरोल, सलमान रुश्दी - मिडनाइट चिल्ड्रेन, शशि थरूर - द ग्रेट इंडियन नॉवेल, खुशवंत सिंह - द कंपनी ऑफ वुमेन।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p145_1_3",
+    "subject": "History",
+    "topic": "Bihar Special (Ancient & Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Where was the last Kumbh Mela of the 20th century celebrated?",
+      "hi": "20वीं शताब्दी का आखिरी कुंभ मेला कहां मनाया गया?"
+    },
+    "options": {
+      "en": [
+        "Allahabad",
+        "Ayodhya",
+        "Haridwar",
+        "Varanasi"
+      ],
+      "hi": [
+        "इलाहाबाद",
+        "अयोध्या",
+        "हरिद्वार",
+        "वाराणसी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The last Kumbh Mela of the 20th century was held in Haridwar in the year 1998. In India, Kumbh Melas are also held at Allahabad (now Prayagraj), Nashik, and Ujjain apart from Haridwar.",
+      "hi": "20वीं शताब्दी का आखिरी कुंभ मेला हरिद्वार में वर्ष 1998 में आयोजित हुआ था। भारत में हरिद्वार के अतिरिक्त अन्य तीन स्थानों-इलाहाबाद (अब प्रयागराज), नासिक और उज्जैन में कुंभ मेले का आयोजन होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p145_3_5",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who painted 'Bharat Mata', famous for its historical values?",
+      "hi": "ऐतिहासिक मूल्यों के लिए प्रसिद्ध ‘भारत माता’ को किसने पेंट किया था?"
+    },
+    "options": {
+      "en": [
+        "Abanindranath Tagore",
+        "Satyendranath Tagore",
+        "Surendranath Banerjee",
+        "Rabindranath Tagore"
+      ],
+      "hi": [
+        "अभिंद्रनाथ टैगोर",
+        "सत्येंद्रनाथ टैगोर",
+        "सुरेंद्रनाथ बैनर्जी",
+        "रबींद्रनाथ टैगोर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "'Bharat Mata' is a painting created in 1905 by the famous Indian painter Abanindranath Tagore, who was the nephew of Nobel laureate Rabindranath Tagore.",
+      "hi": "'भारत माता' प्रसिद्ध भारतीय चित्रकार अबनींद्रनाथ या अभिंद्रनाथ टैगोर (साहित्य में नोबल पुरस्कार विजेता रबींद्रनाथ टैगोर के भतीजे) द्वारा वर्ष 1905 में चित्रित एक पेंटिंग है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p147_4_19",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "2024",
+      "shift": "July"
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "July",
+    "q": {
+      "en": "The National Library of India began its journey with the inauguration of which of the following?",
+      "hi": "भारत के राष्ट्रीय पुस्तकालय ने अपनी यात्रा किसके उद्घाटन के साथ शुरू की?"
+    },
+    "options": {
+      "en": [
+        "Calcutta Public Library in March 1838",
+        "Calcutta Public Library in March 1836",
+        "Calcutta Public Library in March 1837",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मार्च, 1838 में कलकत्ता पब्लिक लाइब्रेरी",
+        "मार्च, 1836 में कलकत्ता पब्लिक लाइब्रेरी",
+        "मार्च, 1837 में कलकत्ता पब्लिक लाइब्रेरी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The history of the National Library began with early efforts to organize collections of documents, starting with the establishment of the Calcutta Public Library on March 21, 1836.",
+      "hi": "राष्ट्रीय पुस्तकालय का इतिहास दस्तावेजों के संग्रह को व्यवस्थित करने के पहले प्रयासों से शुरू हुआ। राष्ट्रीय पुस्तकालय का इतिहास 21 मार्च, 1836 में कलकत्ता पब्लिक लाइब्रेरी के गठन के साथ शुरू हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p147_6_21",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The 'Statue of Liberty' is built in:",
+      "hi": "‘स्टेच्यू ऑफ लिबर्टी’ बना हुआ है-"
+    },
+    "options": {
+      "en": [
+        "France",
+        "Spain",
+        "England",
+        "United States of America"
+      ],
+      "hi": [
+        "फ्रांस में",
+        "स्पेन में",
+        "इंग्लैंड में",
+        "संयुक्त राज्य अमेरिका में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Statue of Liberty was constructed in France and gifted to the United States on October 28, 1886, as a symbol of Franco-American friendship. It is located on Liberty Island in New York Harbor.",
+      "hi": "'स्टैचू ऑफ लिबर्टी' का निर्माण फ्रांस में हुआ था। इसे फ्रांस द्वारा अमेरिका की स्वतंत्रता की सौवीं वर्षगांठ के अवसर पर 28 अक्टूबर, 1886 को संयुक्त राज्य अमेरिका को भेंट-स्वरूप प्रदान किया गया था और यह न्यूयॉर्क बंदरगाह के लिबर्टी आईलैंड पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
   }
 ];

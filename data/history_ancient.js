@@ -12278,5 +12278,172 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
       "hi": "• <b>तिब्बती संबंध:</b> ओदंतपुरी तिब्बत में बौद्ध धर्म के प्रसार में अपनी भूमिका के लिए ऐतिहासिक रूप से महत्वपूर्ण है; तिब्बत का पहला बौद्ध मठ, 'साम्ये', ओदंतपुरी महाविहार के वास्तुशिल्प लेआउट के आधार पर बनाया गया था।<br>• <b>वास्तुकला विरासत:</b> पुरातात्विक साक्ष्य बताते हैं कि ओदंतपुरी एक पहाड़ी पर बनाया गया था, जो ध्यान और विद्वतापूर्ण एकांत की सुविधा के लिए मठवासी संस्थानों को ऊंचे, शांत स्थानों पर रखने की प्राचीन भारतीय परंपरा को दर्शाता है।"
     },
     "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p137_3_48",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Director-General of ASI (Archaeological Survey of India)?",
+      "hi": "ए.एस.आई. के पहले निदेशक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "John Marshall",
+        "R.D. Banerjee",
+        "Alexander Cunningham",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जॉन मार्शल",
+        "आर.डी. बनर्जी",
+        "अलेक्जेंडर कनिंघम",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Archaeological Survey of India (ASI) is responsible for archaeological research and conservation of cultural monuments in India. Alexander Cunningham played a vital role in its establishment and became its first Director-General.",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण (ASI) देश में पुरातात्विक अनुसंधान और स्मारकों के संरक्षण के लिए जिम्मेदार है। अलेक्जेंडर कनिंघम ने इसकी स्थापना में महत्वपूर्ण भूमिका निभाई थी और वे इसके पहले महानिदेशक बने।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p138_1_1",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Choose the correct statement:",
+      "hi": "सही कथन चुनें-"
+    },
+    "options": {
+      "en": [
+        "Aryabhatiya is a mathematical text.",
+        "The text Lilavati is authored by Brahmagupta.",
+        "Panchasiddhantika is a text of the seventh century.",
+        "Zero is not considered a number in Ganita Sara Sangraha."
+      ],
+      "hi": [
+        "आर्यभट्टीय एक गणितीय ग्रंथ है।",
+        "लीलावती नामक ग्रंथ ब्रह्मगुप्त कृत है।",
+        "पंचसिद्धांतिका सातवीं सदी का ग्रंथ है।",
+        "गणित सार-संग्रह में शून्य को संख्या नहीं माना गया है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Aryabhatiya is a famous mathematical and astronomical text written by Aryabhata. Lilavati was composed by Bhaskara II, and Panchasiddhantika was written by Varahamihira in the 6th century.",
+      "hi": "आर्यभट्टीयम् महान खगोलशास्त्री और गणितज्ञ आर्यभट्ट द्वारा रचित गणित संबंधी ग्रंथ है। लीलावती के रचनाकार भास्कर-II हैं, जबकि पंचसिद्धांतिका वराहमिहिर द्वारा रची गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p144_7_2",
+    "subject": "History",
+    "topic": "Bihar Special (Ancient & Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In which state of India is the Chitrakoot temple located?",
+      "hi": "भारत के किस राज्य में चित्रकूट मंदिर स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Chhattisgarh",
+        "Odisha",
+        "Madhya Pradesh",
+        "Uttar Pradesh",
+        "More than one of the above"
+      ],
+      "hi": [
+        "छत्तीसगढ़",
+        "ओडिशा",
+        "मध्य प्रदेश",
+        "उत्तर प्रदेश",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Chitrakoot spans across both Madhya Pradesh and Uttar Pradesh. Since options include both Madhya Pradesh and Uttar Pradesh, the question is starred by BPSC with the correct choice being multiple valid states.",
+      "hi": "चित्रकूट क्षेत्र मध्य प्रदेश और उत्तर प्रदेश दोनों राज्यों की सीमा पर फैला हुआ है। इस प्रकार एकाधिक विकल्प सही होने के कारण आयोग द्वारा इसे स्टार-चिह्नित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
   }
 ];

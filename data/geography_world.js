@@ -7684,5 +7684,62 @@ window.STUDYHUB_SHARDS["geography_world.js"] = [
       "hi": "मेकांग नदी वास्तव में स्वर्णिम त्रिकोण की जलीय सीमा बनाती है—उत्तरी थाईलैंड के प्रसिद्ध 'सोप रुआक' (Sop Ruak) व्यूपॉइंट पर खड़े होकर एक व्यक्ति एक ही नज़र में म्यांमार और लाओस दोनों को देख सकता है। रोचक परीक्षा तथ्य यह भी है कि <b>मेकांग नदी</b> को यूरोप की डैन्यूब नदी की तरह कई देशों से गुजरने के कारण 'पूर्व की डैन्यूब' (Danube of the East) भी कहा जाता है—यह चीन, म्यांमार, लाओस, थाईलैंड, कंबोडिया और वियतनाम (कुल 6 देशों) से होकर बहती है।"
     },
     "subSubject": "World"
+  },
+  {
+    "id": "gc_history_p147_5_20",
+    "subject": "Geography",
+    "topic": "Countries & Capitals",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Where is the largest stadium in the world located?",
+      "hi": "संसार का सबसे बड़ा स्टेडियम अवस्थित है-"
+    },
+    "options": {
+      "en": [
+        "Brazil",
+        "Czechoslovakia",
+        "Germany",
+        "United States of America",
+        "More than one of the above"
+      ],
+      "hi": [
+        "ब्राजील में",
+        "चेकोस्लाविया में",
+        "जर्मनी में",
+        "संयुक्त राष्ट्र अमेरिका में",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to Guinness World Records and Olympic websites, Rungrado 1st of May Stadium in Pyongyang, North Korea, is one of the largest stadiums, while the Narendra Modi Stadium in Motera, Gujarat, India is the world's largest cricket stadium. Since options provided in historical context vary or need modern alignment, this is asterisked.",
+      "hi": "गिनीज वर्ल्ड रिकॉर्ड्स और ओलंपिक की वेबसाइट के अनुसार उत्तर कोरिया के प्योंगयांग में स्थित 'Rungrado 1st of May' फुटबॉल का सबसे बड़ा स्टेडियम है तथा विश्व का सबसे बड़ा क्रिकेट स्टेडियम नरेंद्र मोदी स्टेडियम मोटेरा, गुजरात में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "World"
   }
 ];

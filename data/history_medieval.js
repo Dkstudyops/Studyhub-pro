@@ -7910,5 +7910,547 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
       "hi": "• <b>दास व्यापार का केंद्र:</b> हुगली पर अपने कब्जे के दौरान, पुर्तगाली अक्सर स्थानीय ग्रामीणों और यहाँ तक कि बंगाल के बच्चों का अपहरण कर लेते थे और उन्हें हिंद महासागर के बाजारों में गुलामों के रूप में बेचते थे, जिससे उन्हें आतंक से जुड़े 'फिरंगी' (विदेशी) होने की प्रतिष्ठा मिली।<br>• <b>1632 की घेराबंदी का किस्सा:</b> जब शाहजहाँ ने हमले का आदेश दिया, तो पुर्तगाली अपनी नौसैनिक सुरक्षा को लेकर इतने आश्वस्त थे कि उन्होंने शुरू में मुगल अल्टीमेटम को नजरअंदाज कर दिया; हालाँकि, मुगल सेना ने नदी की घेराबंदी कर दी, जिससे पुर्तगालियों को भागने या मृत्युदंड का सामना करने के लिए मजबूर होना पड़ा, जिसने बंगाल डेल्टा में उनके प्रभुत्व को प्रभावी ढंग से समाप्त कर दिया।"
     },
     "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p143_4_37",
+    "subject": "History",
+    "topic": "Books & Authors (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of 'Udwant Prakash'?",
+      "hi": "‘उदवंत प्रकाश’ के लेखक हैं-"
+    },
+    "options": {
+      "en": [
+        "Mauli Kavi",
+        "Bodhraj",
+        "Parmal",
+        "Vidyapati",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मौली कवि",
+        "बोधराज",
+        "परमल",
+        "विद्यापति",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "'Udwant Prakash' is an 18th-century work written by Mauli Kavi. He also authored two other works, 'Udwant Vinod' and 'Baan Singh'.",
+      "hi": "‘उदवंत प्रकाश’ 18वीं सदी की रचना है जिसके रचनाकार मौली कवि थे। मौली कवि ने दो अन्य रचनाओं ‘उदवंत विनोद’ एवं ‘बाण सिंह’ की भी रचना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p144_6_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "What is the name of the 16th-century stepwell that has been recently conserved by the Archaeological Survey of India (ASI) in collaboration with World Monuments Fund India?",
+      "hi": "उस 16वीं सदी की बावड़ी का नाम क्या है, जिसे भारतीय पुरातत्व सर्वेक्षण ने हाल ही में वर्ल्ड मॉन्युमेंट्स फंड इंडिया के सहयोग से संरक्षित किया है?"
+    },
+    "options": {
+      "en": [
+        "Agrasen ki Baoli",
+        "Rajon ki Baoli",
+        "Chowki Bawadi",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अग्रसेन की बावली",
+        "राजों की बावली",
+        "चौकी बावड़ी",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Rajon ki Baoli, located in the Mehrauli Archaeological Park in Delhi, is a four-tiered stepwell built around 1506 AD during the reign of Sikandar Lodi, representing an excellent example of Lodi-era architecture and water-management techniques.",
+      "hi": "दिल्ली के मेहरौली पुरातात्विक उद्यान में स्थित राजों की बावली लगभग 1506 ई. के आस-पास सिकंदर लोदी के काल में निर्मित चार-स्तरीय सीढ़ीदार कुआं है, जो लोदी काल की स्थापत्य एवं जल संरचना तकनीक का उत्कृष्ट उदाहरण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p145_2_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Who built Jantar Mantar?",
+      "hi": "जंतर-मंतर का निर्माण किया था-"
+    },
+    "options": {
+      "en": [
+        "Akbar",
+        "Shah Jahan",
+        "Shivaji",
+        "Maharaja Jai Singh"
+      ],
+      "hi": [
+        "अकबर ने",
+        "शाहजहां ने",
+        "शिवाजी ने",
+        "महाराजा जयसिंह ने"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Jantar Mantar located in Jaipur was built by Sawai Raja Jai Singh. He built five astronomical observatories at Delhi, Mathura, Ujjain, Varanasi, and Jaipur.",
+      "hi": "जयपुर स्थित जंतर-मंतर का निर्माण सवाई राजा जयसिंह ने किया था। सवाई जयसिंह ने ज्योतिष एवं नक्षत्र विज्ञान के अनुसंधान हेतु पांच वेधशालाएं दिल्ली, मथुरा, उज्जैन, वाराणसी व जयपुर में बनवाईं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p145_6_8",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "District Art & Culture Officer",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "District Art & Culture Officer",
+    "difficulty": "Moderate",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Which of the following monument-state pairs is correct?<br>I. Tomb of Sheikh Chilli - Haryana<br>II. Chitradurga Fort - Karnataka<br>Select the correct answer using the code given below:",
+      "hi": "स्मारक - राज्य का निम्नलिखित में से कौन-सा युग्म सही है?<br>I. शेखचिल्ली का मकबरा - हरियाणा<br>II. चित्रदुर्ग किला - कर्नाटक<br>नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "Both I and II",
+        "Only I",
+        "Only II",
+        "Neither I nor II"
+      ],
+      "hi": [
+        "I तथा II दोनों",
+        "केवल I",
+        "केवल II",
+        "न ही I ना ही II"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Tomb of Sheikh Chilli is located in Thanesar in Kurukshetra district of Haryana, while Chitradurga Fort is located in Chitradurga district of Karnataka.",
+      "hi": "शेखचिल्ली का मकबरा हरियाणा राज्य के कुरुक्षेत्र जनपद के थानेसर में स्थित है, जबकि चित्रदुर्ग का किला कर्नाटक राज्य के चित्रदुर्ग जिले में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p145_7_9",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In which Indian state is the Barabati Fort located?",
+      "hi": "बाराबती किला किस भारतीय राज्य में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Maharashtra",
+        "West Bengal",
+        "Odisha"
+      ],
+      "hi": [
+        "केरल",
+        "महाराष्ट्र",
+        "पश्चिम बंगाल",
+        "ओडिशा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Barabati Fort is located in the Indian state of Odisha. It is situated in the Cuttack region of Odisha.",
+      "hi": "बाराबती किला भारत के ओडिशा राज्य में स्थित है। यह ओडिशा के 'कटक क्षेत्र' में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p146_1_13",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states celebrates the Gangaur festival?",
+      "hi": "निम्नलिखित में से, कौन-सा राज्य गणगौर त्योहार मनाता है?"
+    },
+    "options": {
+      "en": [
+        "Rajasthan",
+        "Arunachal Pradesh",
+        "Goa",
+        "Karnataka"
+      ],
+      "hi": [
+        "राजस्थान",
+        "अरुणाचल प्रदेश",
+        "गोवा",
+        "कर्नाटक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Gangaur festival is celebrated in Rajasthan. It falls on the third day of the bright half of the month of Chaitra, where young girls and women worship Lord Shiva and Goddess Parvati.",
+      "hi": "गणगौर त्योहार राजस्थान में मनाया जाता है। यह चैत्र महीने के शुक्ल पक्ष की तृतीया को आता है, इस दिन लड़कियां व महिलाएं शिवजी और पार्वती जी की पूजा करती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p146_2_14",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC District Art & Culture Officer",
+      "stage": "",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC District Art & Culture Officer"
+    ],
+    "stage": "",
+    "difficulty": "Hard",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding Hoysala art:<br>1. The Hoysala style (1050 - 1300 AD) developed in the southern region of Karnataka.<br>2. The beginning of Hoysala art can be considered in the early Chalukya temples at Aihole, Badami and Pattadakal.<br>3. An important monument planning this art is the Kesava Temple located in Belur.<br>4. Apart from the architectural plan, the Hoysala style acquired some more specific features. For example, chloritic schist was abandoned due to more convenient sandstone.<br>Which of the above statements is/are correct?",
+      "hi": "होयसल कला के संबंध में निम्नलिखित कथनों पर विचार करें:<br>1. होयसल शैली (1050 - 1300 ई.) कर्नाटक के दक्षिणी क्षेत्र में विकसित हुई।<br>2. होयसल कला की शुरुआत एहोल, बादामी और पट्टडकल में आरंभिक चालुक्य मंदिरों में मानी जा सकती है।<br>3. इस कला को नियोजित करने वाला एक महत्वपूर्ण स्मारक बेलूर में स्थित केशव मंदिर है।<br>4. वास्तुशिल्प योजना के अलावा, होयसल शैली ने कुछ अधिक विशिष्ट विशेषताओं को प्राप्त किया। उदाहरण के लिए, अधिक सुविधाजनक रेतीले पत्थर के कारण क्लोरीटिक शीस्ट को त्याग दिया गया।<br>दिए गए उपर्युक्त कथनों में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 3 और 4",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Statements 1, 2, and 3 are correct. Hoysala temples are characterized by soapstone (chloritic schist) ornamentation rather than abandoning it, because soapstone is softer and easier to carve than sandstone (making statement 4 incorrect).",
+      "hi": "कथन 1, 2 और 3 सही हैं। होयसल मंदिर अलंकरण में सेलखड़ी (क्लोरीटिक शीस्ट) का प्रयोग अधिकता में किया गया है, सेलखड़ी पत्थर की अपेक्षा नरम होता है, अतः कथन 4 गलत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p146_3_15",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements about festivals and fairs in India:<br>1. The main attraction of the Pooram festival held in Trichur, Kerala is a grand procession of caparisoned elephants.<br>2. Bihu festival is celebrated in Assam.<br>3. Kartigai is celebrated on the day of Kartik Purnima in parts of Andhra Pradesh, Tamil Nadu, and Kerala.<br>4. The famous Pushkar Fair is held in the Jaisalmer district of Rajasthan.",
+      "hi": "भारत में उत्सव और मेलों के बारे में निम्नलिखित कथनों पर विचार कीजिए:<br>1. केरल के त्रिचूर में आयोजित पूरम उत्सव का मुख्य आकर्षण भव्य रूप से सजाए गए हाथियों की परेड है।<br>2. असम में बिहू त्योहार मनाया जाता है।<br>3. कार्तिगई आंध्र प्रदेश, तमिलनाडु और केरल के कुछ हिस्सों में कार्तिक पूर्णिमा के दिन मनाया जाता है।<br>4. राजस्थान के जैसलमेर जिले में प्रसिद्ध पुष्कर मेला लगता है।"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "1, 2 and 4",
+        "2, 3 and 4",
+        "1, 3 and 4"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "1, 2 और 4",
+        "2, 3 और 4",
+        "1, 3 और 4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Statements 1, 2, and 3 are correct. The famous Pushkar Fair is held in the Ajmer district of Rajasthan, not in Jaisalmer, making statement 4 incorrect.",
+      "hi": "कथन 1, 2 और 3 सही हैं। प्रसिद्ध पुष्कर मेला राजस्थान के अजमेर जिले में लगता है, जैसलमेर में नहीं, अतः कथन 4 असत्य है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p147_2_17",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is a classical dance form of Assam state?",
+      "hi": "निम्नलिखित में से कौन-सा असम राज्य का शास्त्रीय नृत्य रूप है?"
+    },
+    "options": {
+      "en": [
+        "Gotipua",
+        "Rouf",
+        "Sattriya",
+        "Chhau"
+      ],
+      "hi": [
+        "गोटिपुआ",
+        "रोउफ",
+        "सत्रीया",
+        "छऊ"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sattriya is the classical dance form of Assam, introduced in the 15th century by the great Vaishnavite saint and reformer Srimanta Sankardev to spread Neo-Vaishnavism. It is one of the eight principal classical Indian dance forms.",
+      "hi": "असम का शास्त्रीय नृत्य 'सत्रीया' है। इसे असम के महान वैष्णव संत और सुधारक महापुरुष श्रीमंत शंकरदेव द्वारा नव-वैष्णववाद का प्रचार करने के लिए प्रस्तुत किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p147_3_18",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "In whose honor was the 'Maghar Mahotsav' started in the year?",
+      "hi": "संत कबीर के सम्मान में 'मगहर महोत्सव' प्रारंभ किया गया था, वर्ष-"
+    },
+    "options": {
+      "en": [
+        "1987",
+        "1985",
+        "1990",
+        "1975"
+      ],
+      "hi": [
+        "1987 में",
+        "1985 में",
+        "1990 में",
+        "1975 में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Maghar Mahotsav was initiated in 1987 at Maghar, the death place of the great Bhakti saint Sant Kabir, who gave the message of humanity to the world.",
+      "hi": "विश्व को मानवता का संदेश देने वाले महान भक्ति संत कबीर की मृत्युस्थली मगहर में वर्ष 1987 में मगहर महोत्सव का आयोजन आरंभ हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
   }
 ];
