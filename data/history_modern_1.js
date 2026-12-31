@@ -1,5 +1,5 @@
 window.STUDYHUB_SHARDS = window.STUDYHUB_SHARDS || {};
-window.STUDYHUB_SHARDS["history_modern.js"] = [
+window.STUDYHUB_SHARDS["history_modern_1.js"] = [
   {
     "id": "bpsc_aso_73",
     "subject": "History",
@@ -4867,6 +4867,14376 @@ window.STUDYHUB_SHARDS["history_modern.js"] = [
     "whyCorrect": {
       "en": "The 1857 revolt started in Meerut. On April 24, 1857, 85 out of 90 soldiers of the 3rd Bengal Native Cavalry refused to use the greased cartridges, leading to the rebellion.",
       "hi": "1857 की क्रांति मेरठ से प्रारंभ हुई। 24 अप्रैल, 1857 को तीसरी बंगाल नेटिव कैवेलरी के 90 में से 85 सैनिकों ने चर्बी लगे कारतूसों के खिलाफ बगावत कर दी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p61_1_3",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The revolt of 1857 AD started first from-",
+      "hi": "1857 ई. का विद्रोह सर्वप्रथम प्रारंभ हुआ-"
+    },
+    "options": {
+      "en": [
+        "Barrackpore",
+        "Meerut",
+        "Delhi",
+        "Jhansi"
+      ],
+      "hi": [
+        "बैरकपुर से",
+        "मेरठ से",
+        "दिल्‍ली से",
+        "झांसी से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The revolt of 1857 started from Meerut on May 10, 1857, when the soldiers rebelled after the court-martial of their comrades.",
+      "hi": "1857 का विद्रोह 10 मई, 1857 को मेरठ से शुरू हुआ, जब सैनिकों ने अपने साथियों के कोर्ट-मार्शल के बाद विद्रोह कर दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p61_2_4",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not a reason for making the East India Company soldiers rebellious?",
+      "hi": "निम्न में से कौन-सा ईस्ट इंडिया कंपनी के सिपाहियों को विद्रोही बनाने का कारण नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Efforts of company officials to spread Christianity",
+        "Order to soldiers to travel by ship",
+        "Stopping of allowances",
+        "Incompetence of officials",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ईसाई धर्म फैलाने के लिए कंपनी के अधिकारियों के प्रयास",
+        "जहाज पर यात्रा करने के लिए सिपाहियों को आदेश",
+        "भत्ते की रोकथाम",
+        "अधिकारियों की अक्षमता",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The incompetence of officials was not a direct cause of the 1857 revolt. Factors like the attempt to spread Christianity, the order to travel by sea, and the stoppage of allowances were the primary reasons for the soldiers' discontent.",
+      "hi": "अधिकारियों की अक्षमता 1857 के विद्रोह का प्रत्यक्ष कारण नहीं थी। ईसाई धर्म फैलाने के प्रयास, समुद्र यात्रा का आदेश और भत्तों की रोकथाम सिपाहियों के असंतोष के मुख्य कारण थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p61_3_5",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Under whose leadership did the 1857 revolt proceed in Lucknow?",
+      "hi": "1857 का विद्रोह लखनऊ में किसके नेतृत्व में आगे बढ़ा?"
+    },
+    "options": {
+      "en": [
+        "Begum of Awadh",
+        "Tatya Tope",
+        "Rani Lakshmibai",
+        "Nana Saheb"
+      ],
+      "hi": [
+        "बेगम ऑफ अवध",
+        "तात्या टोपे",
+        "रानी लक्ष्मीबाई",
+        "नाना साहब"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The revolt in Lucknow (Awadh) began on May 30, 1857, and was led by Begum Hazrat Mahal of Awadh.",
+      "hi": "लखनऊ (अवध) में विद्रोह का प्रारंभ 30 मई, 1857 को हुआ और इसका नेतृत्व अवध की बेगम हजरत महल ने किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p61_4_6",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who among the following actively participated in the 1857 revolt?",
+      "hi": "इनमें से किसने 1857 के विद्रोह में सक्रिय भाग लिया था?"
+    },
+    "options": {
+      "en": [
+        "Nana Saheb (Kanpur)",
+        "Begum Hazrat Mahal (Lucknow)",
+        "Maulvi Ahmadullah (Faizabad)",
+        "Begum Zeenat Mahal (Delhi)",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नाना साहेब (कानपुर)",
+        "बेगम हजरत महल (लखनऊ)",
+        "मौलवी अहमदुल्‍लाह (फैजाबाद)",
+        "बेगम जीनत महल (दिल्‍ली)",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Nana Saheb, Begum Hazrat Mahal, and Maulvi Ahmadullah all actively participated in the 1857 revolt. Begum Zeenat Mahal's role was controversial, but since multiple options are correct, the answer is 'More than one of the above'.",
+      "hi": "नाना साहेब, बेगम हजरत महल और मौलवी अहमदुल्‍लाह सभी ने 1857 के विद्रोह में सक्रिय भाग लिया था। बेगम जीनत महल की भूमिका विवादास्पद थी, लेकिन चूंकि एक से अधिक विकल्प सही हैं, इसलिए उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p61_5_7",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who among the following did not rebel against the control of the English East India Company?",
+      "hi": "इनमें से किसने अंग्रेजी ईस्ट इंडिया कंपनी के कंट्रोल के खिलाफ बगावत नहीं की?"
+    },
+    "options": {
+      "en": [
+        "King of Vizianagaram",
+        "Nizam of Hyderabad",
+        "Poligars of Tamil Nadu",
+        "Diwan Velu Thampi of Travancore"
+      ],
+      "hi": [
+        "विजयनगरम का राजा",
+        "हैदराबाद का निजाम",
+        "तमिलनाडु के पोलिगार",
+        "त्रावणकोर के दीवान वेलू थम्पी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Nizam of Hyderabad never rebelled against the East India Company. The King of Vizianagaram, the Poligars of Tamil Nadu, and Diwan Velu Thampi of Travancore all led rebellions against British rule.",
+      "hi": "हैदराबाद के निजाम ने कभी भी ईस्ट इंडिया कंपनी के खिलाफ बगावत नहीं की। विजयनगरम के राजा, तमिलनाडु के पोलिगारों और त्रावणकोर के दीवान वेलू थम्पी ने ब्रिटिश शासन के खिलाफ विद्रोह किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p61_6_8",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was the staunchest enemy of the British in the 1857 revolt?",
+      "hi": "निम्नलिखित में से कौन 1857 के विद्रोह में अंग्रेजों का सबसे कट्टर दुश्मन था?"
+    },
+    "options": {
+      "en": [
+        "Maulvi Ahmadullah Shah",
+        "Maulvi Imdadullah",
+        "Maulana Fazl-e-Haq Khairabadi",
+        "Nawab Liaquat Ali"
+      ],
+      "hi": [
+        "मौलवी अहमदुल्‍लाह शाह",
+        "मौलवी इंदादुल्‍लाह",
+        "मौलाना फजलेहक खैराबादा",
+        "नवाब लियाकत अली"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Maulvi Ahmadullah Shah led the revolt in Faizabad and was considered the staunchest enemy of the British. The British government had placed a reward of 50,000 rupees for his arrest.",
+      "hi": "मौलवी अहमदुल्‍लाह शाह ने फैजाबाद में विद्रोह का नेतृत्व किया और उन्हें अंग्रेजों का सबसे कट्टर दुश्मन माना जाता था। ब्रिटिश सरकार ने उनकी गिरफ्तारी के लिए 50,000 रुपये का इनाम रखा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p62_1_9",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which Urdu poet witnessed the 1857 revolt?",
+      "hi": "1857 के विद्रोह को किस उर्दू कवि ने देखा था?"
+    },
+    "options": {
+      "en": [
+        "Mir Taqi Mir",
+        "Zauq",
+        "Ghalib",
+        "Iqbal"
+      ],
+      "hi": [
+        "मीर तकी मीर",
+        "जोक",
+        "गालिब",
+        "इकबाल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mirza Ghalib was a famous Urdu poet who personally witnessed the events of the 1857 revolt in Delhi.",
+      "hi": "मिर्जा गालिब एक प्रसिद्ध उर्दू कवि थे जिन्होंने 1857 के विद्रोह की घटनाओं को दिल्ली में स्वयं अपनी आंखों से देखा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p62_2_10",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Whose name is associated with the 1857 movement?",
+      "hi": "निम्नलिखित में से किसका नाम 1857 ई. के आंदोलन से जुड़ा है?"
+    },
+    "options": {
+      "en": [
+        "Bhagat Singh",
+        "Tatya Tope",
+        "B.G. Tilak",
+        "G.K. Gokhale"
+      ],
+      "hi": [
+        "भगत सिंह",
+        "तात्या तोपे",
+        "बी.जी. तिलक",
+        "जी.के. गोखले"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Tatya Tope (Ramchandra Pandurang) was a prominent leader of the 1857 revolt. He played a key role in Kanpur alongside Nana Saheb and was later executed in April 1859.",
+      "hi": "तात्या टोपे (रामचंद्र पांडुरंग) 1857 के विद्रोह के प्रमुख नेता थे। उन्होंने नाना साहब के साथ कानपुर में महत्वपूर्ण भूमिका निभाई थी और अप्रैल 1859 में उन्हें फांसी दे दी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p62_3_11",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Where did the death of Rani Lakshmibai of Jhansi occur?",
+      "hi": "झांसी की रानी लक्ष्मीबाई की मृत्यु कहां पर हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Lucknow",
+        "Kanpur",
+        "Gwalior",
+        "Jhansi",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लखनऊ",
+        "कानपुर",
+        "ग्वालियर",
+        "झांसी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Rani Lakshmibai died in Gwalior, where her tomb is also located. She was born in Varanasi and her childhood name was Manu.",
+      "hi": "रानी लक्ष्मीबाई की मृत्यु ग्वालियर में हुई थी, जहाँ उनकी समाधि स्थित है। उनका जन्म वाराणसी में हुआ था और उनके बचपन का नाम मनु था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p62_4_12",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following classes did not participate in the 1857 revolt?<br>i. Agricultural laborers<br>ii. Moneylenders<br>iii. Peasants<br>iv. Zamindars<br>Choose your answer from the following codes:",
+      "hi": "निम्नलिखित वर्गों में किसने 1857 के विद्रोह में भाग नहीं लिया?<br>i. खेतिहर मजदूर<br>ii. साहूकार<br>iii. कृषक<br>iv. जमींदार<br>निम्नलिखित कूटों से अपना उत्तर चुनें:"
+    },
+    "options": {
+      "en": [
+        "Only i",
+        "i and ii",
+        "Only ii",
+        "ii and iv"
+      ],
+      "hi": [
+        "केवल i",
+        "i एवं ii",
+        "केवल ii",
+        "ii एवं iv"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Many moneylenders and large zamindars did not participate in the revolt; in fact, many supported the British to protect their interests. The rural population often targeted moneylenders during the uprising.",
+      "hi": "कई साहूकारों और बड़े जमींदारों ने विद्रोह में भाग नहीं लिया; वास्तव में, कई लोगों ने अपने हितों की रक्षा के लिए अंग्रेजों का समर्थन किया। ग्रामीण जनता अक्सर विद्रोह के दौरान साहूकारों को निशाना बनाती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p62_5_13",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Under whose leadership did the 1857 revolt progress in Lucknow?",
+      "hi": "1857 का विद्रोह लखनऊ में किसके नेतृत्व में आगे बढ़ा?"
+    },
+    "options": {
+      "en": [
+        "Begum of Awadh",
+        "Tatya Tope",
+        "Rani Lakshmibai",
+        "Nana Saheb"
+      ],
+      "hi": [
+        "बेगम ऑफ अवध",
+        "तात्या टोपे",
+        "रानी लक्ष्मीबाई",
+        "नाना साहब"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The revolt in Lucknow (Awadh) began on May 30, 1857, under the leadership of Begum Hazrat Mahal (Begum of Awadh). She declared her minor son Birjis Qadir as the Nawab.",
+      "hi": "लखनऊ (अवध) में विद्रोह का प्रारंभ 30 मई, 1857 को बेगम हजरत महल (बेगम ऑफ अवध) के नेतृत्व में हुआ। उन्होंने अपने अल्पवयस्क पुत्र बिरजिस कादिर को नवाब घोषित किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p62_6_14",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "41th BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "What was the main reason for the failure of the 1857 revolt?",
+      "hi": "1857 का विद्रोह मुख्यत: किस कारण से असफल रहा?"
+    },
+    "options": {
+      "en": [
+        "Lack of Hindu-Muslim unity",
+        "Lack of a common plan and central organization",
+        "Limited area of its influence",
+        "Participation of Zamindars"
+      ],
+      "hi": [
+        "हिंदू-मुस्लिम एकता की कमी",
+        "किसी सामान्य योजना और केंद्रीय संगठन की कमी",
+        "इसके प्रभाव का सीमित क्षेत्र",
+        "जमींदारों की सहभागिता"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The primary reason for the failure of the 1857 revolt was the lack of a common plan and a centralized organization among the rebels.",
+      "hi": "1857 के विद्रोह की असफलता का मुख्य कारण विद्रोहियों के बीच किसी सामान्य योजना और केंद्रीय संगठन का अभाव था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p63_1_15",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following were the causes for the failure of the Revolt of 1857?<br>1. Military superiority of the British<br>2. Lack of any unified program and ideology among the rebels<br>3. Lack of support from all sections of society<br>Select the correct answer using the code given below:",
+      "hi": "1857 के विद्रोह की विफलता के निम्नलिखित में से कौन-से कारण थे?<br>1. अंग्रेजों की सैन्य श्रेष्ठता<br>2. विद्रोहियों के पास कोई एकीकृत कार्यक्रम एवं विचारधारा नहीं थी<br>3. समाज के सभी वर्गों से समर्थन का अभाव था<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "Only 2 and 3",
+        "Only 1 and 2",
+        "All of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Revolt of 1857 failed due to several factors, including the military superiority of the British, lack of a unified program, centralized organization, and ideology among the rebels, and the absence of support from many Indian rulers and upper classes.",
+      "hi": "1857 का विद्रोह अंग्रेजों की सैन्य श्रेष्ठता, विद्रोहियों के पास किसी सुनियोजित और एकीकृत कार्यक्रम तथा विचारधारा के अभाव, और समाज के सभी वर्गों से समर्थन न मिलने के कारण असफल रहा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p63_2_16",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>Assertion (A): The First War of Independence in 1857 failed to secure freedom from the British Government.<br>Reason (R): Bahadur Shah Zafar did not get public support and rulers of most of the important princely states kept away from helping him.<br>Select the correct answer from the code given below:",
+      "hi": "विचार कीजिए-<br>कथन (A) - 1857 में प्रथम स्वतंत्रता संग्राम ब्रिटिश सरकार से स्वतंत्रता प्राप्त करने में असफल रहा।<br>कारण (R) - बहादुरशाह जफर के नेतृत्व को जनसहयोग नहीं मिला था और अधिकांश महत्वपूर्ण रियाساतों के शासक उनका साथ देने से कतरा गए।<br>नीचे दिए गए कोड में से सही उत्तर चुनिए-"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "hi": [
+        "दोनों (A) और (R) सत्य हैं और (R), (A) का सही स्पष्टीकरण है।",
+        "दोनों (A) और (R) सत्य हैं, परंतु (R), (A) का सही स्पष्टीकरण नहीं है।",
+        "(A) सत्य है और (R) असत्य है।",
+        "(A) असत्य है, परंतु (R) सत्य है।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Both Assertion (A) and Reason (R) are true. The 1857 revolt failed to achieve independence because it lacked widespread unified leadership and active cooperation from major Indian rulers, many of whom aided the British instead.",
+      "hi": "कथन (A) और कारण (R) दोनों सत्य हैं तथा कारण (R), कथन (A) की सही व्याख्या करता है क्योंकि विद्रोहियों को केंद्रीय संगठन और अधिकांश रियासतों का सहयोग नहीं मिल पाया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p63_3_17",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "When did Queen Victoria announce taking the Indian administration under the control of the British Crown?",
+      "hi": "महारानी विक्टोरिया ने भारतीय प्रशासन को ब्रिटिश ताज के नियंत्रण में लेने की घोषणा कब की थी?"
+    },
+    "options": {
+      "en": [
+        "November 1, 1858",
+        "December 31, 1857",
+        "January 6, 1858",
+        "November 17, 1859"
+      ],
+      "hi": [
+        "1 नवंबर, 1858",
+        "31 दिसंबर, 1857",
+        "6 जनवरी, 1858",
+        "17 नवंबर, 1859"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Following the suppression of the 1857 revolt, Queen Victoria issued a proclamation on November 1, 1858, transferring the governance of India directly from the East India Company to the British Crown.",
+      "hi": "1857 की क्रांति के दमन के पश्चात् 1 नवंबर, 1858 को महारानी विक्टोरिया ने भारतीय प्रशासन को सीधे ब्रिटिश क्राउन के नियंत्रण में लेने की घोषणा की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p63_4_18",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "On which date was Queen Victoria's Proclamation issued?",
+      "hi": "निम्नलिखित में से किस तिथि को रानी विक्टोरिया की उद्घोषणा जारी हुई?"
+    },
+    "options": {
+      "en": [
+        "November 1, 1857",
+        "March 27, 1858",
+        "November 1, 1858",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1 नवंबर, 1857",
+        "27 मार्च, 1858",
+        "1 नवंबर, 1858",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Queen Victoria's Proclamation was officially issued on November 1, 1858, ending Company rule in India and establishing direct Crown rule under a Viceroy.",
+      "hi": "रानी विक्टोरिया की ऐतिहासिक उद्घोषणा 1 नवंबर, 1858 को जारी की गई थी, जिसके तहत भारत का शासन सीधे ब्रिटिश संसद के अधीन कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p63_5_19",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "After the Revolt of 1857, the British government recruited soldiers from which of the following regions?",
+      "hi": "1857 के विद्रोह के बाद ब्रिटिश सरकार ने सिपाहियों का चयन किन प्रांतों से किया-"
+    },
+    "options": {
+      "en": [
+        "Brahmins of Uttar Pradesh and Bihar",
+        "Bengalis and Odias in the East",
+        "Gorkhas, Sikhs, and Punjabis from the North province",
+        "Madras Presidency and Marathas"
+      ],
+      "hi": [
+        "उत्तर प्रदेश एवं बिहार के ब्राह्मण",
+        "पूर्व में बंगाली एवं उड़िया",
+        "गोरखा, सिख एवं पंजाबी उत्तर प्रांत से",
+        "मद्रास प्रेसीडेंसी एवं मराठा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "After 1857, the British shifted their recruitment policy away from high-caste Hindus of Awadh and Bihar, favoring groups deemed 'martial races' such as Gorkhas, Sikhs, and Punjabis from northern provinces.",
+      "hi": "1857 के विद्रोह के बाद ब्रिटिश सरकार ने बंगाल, बिहार और अवध के उच्च जाति के सैनिकों के स्थान पर गोरखा, सिख तथा पंजाब के उत्तर प्रांत के लोगों को सेना में अधिक महत्व दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p64_1_20",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "40th BPSC (Pre)",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "40th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who among the following termed the 1857 revolt as a 'conspiracy'?",
+      "hi": "निम्नलिखित में किसने 1857 के विद्रोह को एक ‘षड्यंत्र’ की संज्ञा दी?"
+    },
+    "options": {
+      "en": [
+        "Sir James Outram and W. Taylor",
+        "Sir John Kaye",
+        "Sir John Lawrence",
+        "T.R. Holmes"
+      ],
+      "hi": [
+        "सर जेम्स आउट्रम और डब्ल्यू. टेलर",
+        "सर जॉन के",
+        "सर जॉन लॉरेन्स",
+        "टी.आर. होल्म्स"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sir James Outram and W. Taylor described the 1857 revolt as a result of a Hindu-Muslim conspiracy. Outram believed it was a Muslim conspiracy to take advantage of Hindu grievances.",
+      "hi": "सर जेम्स आउट्रम और डब्ल्यू. टेलर ने 1857 के विद्रोह को हिंदू-मुस्लिम षड्यंत्र का परिणाम बताया है। आउट्रम का विचार था कि यह मुस्लिम षड्यंत्र था जिसमें हिंदू शिकायतों का लाभ उठाया जाए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p64_2_21",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "67th BPSC (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "67th BPSC (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who described the 1857 revolt as the 'First War of Indian Independence'?",
+      "hi": "1857 के विद्रोह को किसके द्वारा ‘प्रथम भारतीय स्वतंत्रता संग्राम’ के रूप में वर्णित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "V.D. Savarkar",
+        "Bal Gangadhar Tilak",
+        "R.C. Majumdar",
+        "Dadabhai Naoroji",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वी.डी. सावरकर",
+        "बाल गंगाधर तिलक",
+        "आर.सी. मजूमदार",
+        "दादाभाई नौरोजी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "V.D. Savarkar in his book 'The Indian War of Independence 1857' termed the 1857 revolt as a planned war of independence and the first war of Indian independence.",
+      "hi": "वी.डी. सावरकर ने अपनी पुस्तक 'The Indian War of Independence 1857' में 1857 के विद्रोह को सुनियोजित स्वतंत्रता संग्राम तथा प्रथम भारतीय स्वतंत्रता संग्राम की संज्ञा दी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p64_5_24",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "45th BPSC (Pre)",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "45th BPSC (Pre)",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which commission is associated with the reorganization of the Indian Army after the suppression of the 1857 revolt?",
+      "hi": "निम्नलिखित में कौन-सा आयोग 1857 के विद्रोह के दमन के बाद भारतीय फौज के नव संगठन से संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Public Service Commission",
+        "Peel Commission",
+        "Hunter Commission",
+        "Simon Commission"
+      ],
+      "hi": [
+        "पब्लिक सर्विस आयोग",
+        "पील आयोग",
+        "हंटर आयोग",
+        "साइमन कमीशन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Peel Commission was constituted after the 1857 revolt to reorganize the Indian Army. It recommended a policy of mixing different castes and communities in regiments.",
+      "hi": "1857 के विद्रोह के दमन के बाद भारतीय फौज के नव संगठन के लिए पील आयोग का गठन किया गया था। इसने रेजिमेंटों में विभिन्न जाति समुदायों को मिश्रित रखने की सिफारिश की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p64_6_25",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "65th BPSC Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "65th BPSC Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who said that 'The event of 1857 started as a struggle for religion and ended as a war of independence'?",
+      "hi": "किसने कहा था कि ‘‘1857 की घटना का प्रारंभ धर्म के संघर्ष के रूप में हुआ था और उस घटना का अंत स्वतंत्रता संग्राम के रूप में हुआ’’?"
+    },
+    "options": {
+      "en": [
+        "Dr. S.N. Sen",
+        "Ashok Mehta",
+        "V.D. Savarkar",
+        "Dr. R.C. Majumdar",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "डॉ. एस.एन. सेन",
+        "अशोक मेहता",
+        "वी.डी. सावरकर",
+        "डॉ. आर.सी. मजूमदार",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Dr. S.N. Sen stated that the 1857 event began as a religious struggle and concluded as a war of independence.",
+      "hi": "डॉ. एस.एन. सेन के अनुसार, 1857 की घटना का प्रारंभ धर्म के संघर्ष के रूप में हुआ था और उस घटना का अंत स्वतंत्रता संग्राम के रूप में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p64_7_26",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Leaders) with<br>List-II (Regions) and select the correct answer using the code given below:<br>List-I (Leaders) ---<br>List-II (Regions)<br>a. Kunwar Singh --- i. Faizabad<br>b. Hazrat Mahal --- ii. Bareilly<br>c. Khan Bahadur --- iii. Jagdishpur",
+      "hi": "नेताओं की<br>सूची- I को उनके क्षेत्र की<br>सूची- II के साथ सुमेलित करें और नीचे दिए गए कोड से चयनित उत्तर दें:<br>सूची- I (नेता) ---<br>सूची- II (क्षेत्र)<br>a. कुंवर सिंह --- i. फैजाबाद<br>b. हजरत महल --- ii. बरेली<br>c. खान बहादुर --- iii. जगदीशपुर"
+    },
+    "options": {
+      "en": [
+        "a-iii, b-i, c-ii",
+        "a-iii, b-ii, c-i",
+        "a-i, b-ii, c-iii",
+        "a-ii, b-i, c-iii"
+      ],
+      "hi": [
+        "a-iii, b-i, c-ii",
+        "a-iii, b-ii, c-i",
+        "a-i, b-ii, c-iii",
+        "a-ii, b-i, c-iii"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Kunwar Singh led the revolt in Jagdishpur, Hazrat Mahal in Lucknow (often associated with Awadh/Faizabad region in specific contexts), and Khan Bahadur Khan led in Bareilly.",
+      "hi": "कुंवर सिंह ने जगदीशपुर से, हजरत महल ने लखनऊ (अवध) से और खान बहादुर खान ने बरेली से 1857 के विद्रोह का नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p65_1_26",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Leaders) with<br>List-II (Their regions) and select the correct answer using the code given below:<br>List-I (Leaders) ---<br>List-II (Regions)<br>a. Kunwar Singh --- i. Faizabad<br>b. Hazrat Mahal --- ii. Bareilly<br>c. Khan Bahadur --- iii. Jagdishpur<br>d. Maulvi Ahmadullah --- iv. Lucknow",
+      "hi": "नेताओं की<br>सूची- I को उनके क्षेत्र की<br>सूची- II के साथ सुमेलित करें और नीचे दिए गए कोड से चयनित उत्तर दें:<br>सूची- I (नेता) ---<br>सूची- II (क्षेत्र)<br>a. कुंवर सिंह --- i. फैजाबाद<br>b. हजरत महल --- ii. बरेली<br>c. खान बहादुर --- iii. जगदीशपुर<br>d. मौलवी अहमदुल्ला --- iv. लखनऊ"
+    },
+    "options": {
+      "en": [
+        "a-iv, b-i, c-ii, d-iii",
+        "a-ii, b-i, c-iii, d-iv",
+        "a-iii, b-iv, c-ii, d-i",
+        "None of the above"
+      ],
+      "hi": [
+        "a-iv, b-i, c-ii, d-iii",
+        "a-ii, b-i, c-iii, d-iv",
+        "a-iii, b-iv, c-ii, d-i",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Kunwar Singh led the revolt in Jagdishpur, Hazrat Mahal in Lucknow, Khan Bahadur in Bareilly, and Maulvi Ahmadullah in Faizabad.",
+      "hi": "कुंवर सिंह ने जगदीशपुर, हजरत महल ने लखनऊ, खान बहादुर ने बरेली और मौलवी अहमदुल्ला ने फैजाबाद में विद्रोह का नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p65_2_1",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What was the 'Indigo Revolt' about?",
+      "hi": "'नील विद्रोह' किसके बारे में था?"
+    },
+    "options": {
+      "en": [
+        "The ryots did not want to grow indigo, but were being forced to do so.",
+        "The ryots wanted to grow indigo, but were being forcibly stopped.",
+        "The ryots did not want to grow indigo, but were being forced to do so at an invalid price.",
+        "A rebel movement with a blue flag.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रैयत नील की खेती नहीं करना चाह रहे थे, पर जबरदस्ती करवाई जा रही थी।",
+        "रैयत नील की खेती करना चाह रहे थे, पर उन्हें जबरदस्ती रोका जा रहा था।",
+        "रैयत नील की खेती नहीं करना चाह रहे थे, पर उनसे एक अमान्य मूल्य पर जबरदस्ती करवाई जा रही थी।",
+        "नीले रंग के झंडे वाला एक विद्रोही आंदोलन।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indigo Revolt (1859-60) was a peasant movement in Bengal where farmers were forced by European planters to grow indigo instead of rice at unfair prices.",
+      "hi": "नील विद्रोह (1859-60) बंगाल में किसानों का एक आंदोलन था, जहाँ यूरोपीय बागान मालिक किसानों को चावल के बजाय नील की खेती करने के लिए मजबूर करते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p65_3_2",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who among the following were the leaders of the Indigo Revolt?",
+      "hi": "निम्नलिखित में से कौन नील विद्रोह के नेता थे?"
+    },
+    "options": {
+      "en": [
+        "Buddhu Bhagat and Jhindari Monak",
+        "Digambar Biswas and Vishnu Charan Biswas",
+        "Dinabandhu Mitra and Madhusudan Dutt",
+        "Birsa Munda and Gaya Munda"
+      ],
+      "hi": [
+        "बुद्धू भगत और झिंडारी मोनाक",
+        "दिगंबर बिश्वास और विष्णुचरण बिश्वास",
+        "दीनबंधु मित्र और मधुसूदन दत्त",
+        "बिरसा मुंडा और गया मुंडा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Digambar Biswas and Vishnu Charan Biswas were the prominent leaders who led the Indigo Revolt in Bengal.",
+      "hi": "दिगंबर बिश्वास और विष्णुचरण बिश्वास वे प्रमुख नेता थे जिन्होंने बंगाल में नील विद्रोह का नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p65_4_3",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the famous play 'Nil Darpan', which depicts the oppression of indigo farmers?",
+      "hi": "प्रसिद्ध नाटक 'नील दर्पण', जिसमें इंडिगो की खेती करने वाले किसानों के दमन का चित्रण किया गया, की रचना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Sharat Chandra Chatterjee",
+        "Rabindranath Tagore",
+        "Barindra Ghosh",
+        "Dinabandhu Mitra",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "शरतचंद्र चटर्जी",
+        "रबींद्रनाथ टैगोर",
+        "बारींद्र घोष",
+        "दीनबंधु मित्र",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Dinabandhu Mitra wrote the play 'Nil Darpan' in 1860 to highlight the atrocities committed by indigo planters against farmers.",
+      "hi": "दीनबंधु मित्र ने 1860 में 'नील दर्पण' नाटक लिखा था, जिसमें नील बागान मालिकों द्वारा किसानों पर किए गए अत्याचारों को उजागर किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p65_5_4",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997-98",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Who was the author of the book 'Nil Darpan' written on the plight of indigo farmers?",
+      "hi": "नील कृषकों की दुर्दशा पर लिखी गई पुस्तक 'नील दर्पण' के लेखक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Bankim Chandra Chatterjee",
+        "Dinabandhu Mitra",
+        "Sharat Chandra Chatterjee",
+        "Rabindranath Tagore"
+      ],
+      "hi": [
+        "बंकिम चंद्र चटर्जी",
+        "दीनबंधु मित्र",
+        "शरत चंद्र चटर्जी",
+        "रबींद्रनाथ ठाकुर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dinabandhu Mitra is the author of the play 'Nil Darpan', which depicts the exploitation of indigo farmers.",
+      "hi": "दीनबंधु मित्र 'नील दर्पण' नाटक के लेखक हैं, जो नील किसानों के शोषण का चित्रण करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p65_6_5",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the play 'Nil Darpan' describing the condition of indigo farmers in Bengal and Bihar?",
+      "hi": "बंगाल व बिहार के नील कृषकों की दशा का वर्णन करते हुए 'नील दर्पण' नाटक किसके द्वारा लिखा गया?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "Acharya Kripalani",
+        "Dinabandhu Mitra",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "आचार्य कृपलानी",
+        "दीनबंधु मित्र",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Dinabandhu Mitra wrote 'Nil Darpan' to expose the exploitation of indigo farmers by European planters.",
+      "hi": "दीनबंधु मित्र ने यूरोपीय बागान मालिकों द्वारा नील किसानों के शोषण को उजागर करने के लिए 'नील दर्पण' लिखा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_1_6",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which rebellion is mentioned in Bankim Chandra Chatterjee's novel, Anandmath?",
+      "hi": "बंकिम चंद्र चटर्जी का उपन्यास, आनंदमठ में किस विद्रोह का उल्लेख है?"
+    },
+    "options": {
+      "en": [
+        "Sannyasi",
+        "Pagalpanthi",
+        "Indigo",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "संन्यासी",
+        "पागलपंथी",
+        "नील",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The plot of Bankim Chandra Chatterjee's novel 'Anandmath' is based on the Sannyasi rebellion. The song 'Vande Mataram' was also published in this book.",
+      "hi": "बंकिम चंद्र चटर्जी की कृति 'आनंद मठ' का कथानक संन्यासी विद्रोह पर आधारित है। 'वंदे मातरम' गीत इसी पुस्तक में प्रकाशित हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_2_7",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which rebellion is mentioned in Bankim Chandra Chattopadhyay's Anandmath?",
+      "hi": "बंकिम चंद्र चट्टोपाध्याय के आनन्दमठ में किस विद्रोह का उल्लेख है?"
+    },
+    "options": {
+      "en": [
+        "Sannyasi",
+        "Santhal",
+        "Indigo",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "संन्यासी",
+        "सन्थाल",
+        "नील",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The novel 'Anandmath' is based on the background of the Sannyasi rebellion.",
+      "hi": "आनंदमठ उपन्यास संन्यासी विद्रोह की पृष्ठभूमि पर आधारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_3_8",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which rebellion is mentioned in Bankim Chandra Chatterjee's 'Anand Math'?",
+      "hi": "बंकिम चंद्र चटर्जी के 'आनंद मठ' में किस विद्रोह का उल्लेख है?"
+    },
+    "options": {
+      "en": [
+        "Sannyasi",
+        "Kuka",
+        "Santhal",
+        "Indigo",
+        "More than one of the above/None of the above"
+      ],
+      "hi": [
+        "संन्यासी",
+        "कूका",
+        "संथाल",
+        "नील",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bankim Chandra Chatterjee's 'Anand Math' is based on the Sannyasi rebellion.",
+      "hi": "बंकिम चंद्र चटर्जी का 'आनंद मठ' संन्यासी विद्रोह पर आधारित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_4_9",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who established the Ramosi Krishak Jatha in Maharashtra?",
+      "hi": "महाराष्ट्र में रामोसी कृषक जत्था किसने स्थापित किया था?"
+    },
+    "options": {
+      "en": [
+        "Justice Ranade",
+        "Gopal Krishna Gokhale",
+        "Vasudev Balwant Phadke",
+        "Jyotiba Phule"
+      ],
+      "hi": [
+        "न्यायमूर्ति रानाडे",
+        "गोपालकृष्ण गोखले",
+        "वासुदेव बलवन्त फड़के",
+        "ज्योतिबा फुले"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Vasudev Balwant Phadke (1845-83) organized the Ramosi tribe of the Bombay Presidency into a trained militant force.",
+      "hi": "वासुदेव बलवन्त फड़के (1845-83) ने बंबई प्रेसीडेंसी के रामोसी जनजाति के लोगों को संगठित करके प्रशिक्षित लड़ाकू बल में परिवर्तित किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_5_10",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which geographical area did the Ramosi rebellion correctly take place?",
+      "hi": "रामोसी विद्रोह सही रूप में किस भौगोलिक इलाके में हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Western India",
+        "Eastern Ghats",
+        "Eastern India",
+        "Western Ghats"
+      ],
+      "hi": [
+        "पश्चिमी भारत",
+        "पूर्वी घाट",
+        "पूर्वी भारत",
+        "पश्चिमी घाट"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Ramosi tribe living in the Western Ghats revolted in 1822 under the leadership of Sardar Chittur Singh.",
+      "hi": "पश्चिमी घाट में रहने वाले रामोसी जनजाति के लोगों ने 1822 ई. में सरदार चित्तूर सिंह के नेतृत्व में विद्रोह किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_6_11",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Where did the Baghera rebellion take place?",
+      "hi": "बघेरा विद्रोह कहां हुआ?"
+    },
+    "options": {
+      "en": [
+        "Surat",
+        "Poona",
+        "Calicut",
+        "Baroda"
+      ],
+      "hi": [
+        "सूरत",
+        "पूना",
+        "कालीकट",
+        "बड़ौदा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Baghera rebellion took place in 1818 in Baroda against the British government due to excessive tax collection attempts by the Gaekwads.",
+      "hi": "बघेरा विद्रोह 1818 ई. में बड़ौदा में हुआ था, जो अंग्रेजी सरकार और बड़ौदा के गायकवाड़ों द्वारा अधिक कर वसूलने के प्रयासों के विरुद्ध था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_7_12",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who founded the 'Pagal Panth'?",
+      "hi": "'पागल पंथ' की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Bulleh Shah",
+        "Karam Shah",
+        "Yaduvendra Singh",
+        "Swami Sahajanand"
+      ],
+      "hi": [
+        "बुल्ले शाह",
+        "करम शाह",
+        "यदुवेंद्र सिंह",
+        "स्वामी सहजानंद"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Pagal Panth was a semi-religious sect founded by Karam Shah, primarily involving the Garo tribe in the Sherpur and Mymensingh regions of Bengal.",
+      "hi": "पागल पंथ एक अर्द्ध-धार्मिक संप्रदाय था जिसकी शुरुआत करम शाह ने की थी, यह मुख्य रूप से बंगाल के शेरपुर और मयमन सिंह क्षेत्र की गारो जनजाति से संबंधित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p66_8_13",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Name the tribe that revolted against the British for banning the practice of human sacrifice.",
+      "hi": "मानव बलि प्रथा का निषेध करने के कारण अंग्रेजों के विरुद्ध विद्रोह करने वाली जनजाति का नाम-"
+    },
+    "options": {
+      "en": [
+        "Kuki",
+        "Khond",
+        "Oraon",
+        "Naikda"
+      ],
+      "hi": [
+        "कूकी",
+        "खोंड",
+        "उरांव",
+        "नाइकदा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Khond tribe revolted against the British because they opposed the suppression of the human sacrifice practice (Meriah sacrifice).",
+      "hi": "खोंड जनजाति ने मानव बलि प्रथा (मेरियाह बलि) को रोकने के ब्रिटिश प्रयासों के विरोध में विद्रोह किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p67_1_14",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which tribal leader was involved in the tribal rebellion against British officials in the Garo Hills region of present-day Meghalaya at the end of the 19th century?",
+      "hi": "19वीं सदी के अंत में वर्तमान मेघालय के गारो हिल्स क्षेत्र में ब्रिटिश अधिकारियों के खिलाफ आदिवासी विद्रोह में कौन-सा आदिवासी नेता शामिल था?"
+    },
+    "options": {
+      "en": [
+        "Jadunath Sharma",
+        "Tikendrajit Singh",
+        "Rani Gaidinliu",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जदुनाथ शर्मा",
+        "टिकेन्द्रजीत सिंह",
+        "रानी गाइदिन्ल्यू",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Pa Togan Sangma was the Garo tribal leader who led the rebellion against British officials in the Garo Hills region in the late 19th century. He was martyred while fighting with immense courage and bravery in December 1872.",
+      "hi": "पा तोगन संगमा एक गारो आदिवासी नेता थे, जिन्होंने 19वीं सदी के अंत में वर्तमान मेघालय के गारो हिल्स क्षेत्र में ब्रिटिश अधिकारियों के खिलाफ विद्रोह किया था। दिसंबर 1872 में वे वीरतापूर्वक लड़ते हुए शहीद हो गए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p67_2_15",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who opposed the exploitative forces against the new tax system?",
+      "hi": "किसने कर की नई व्यवस्था के विरुद्ध शोषणकारी शक्तियों का विरोध किया?"
+    },
+    "options": {
+      "en": [
+        "Tribes of Khandesh in 1856",
+        "Santhals of Bihar in 1855-56",
+        "Tribes of Chotanagpur in 1850",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1856 में खानदेश की जनजातियों ने",
+        "1855-56 में बिहार के संथालियों ने",
+        "1850 में छोटानागपुर की जनजातियों ने",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Santhals of Bihar opposed the exploitative forces against the new tax system imposed by the British in 1855-56. The main causes of the Santhal rebellion were heavy taxation, moneylender exploitation, and colonial revenue systems.",
+      "hi": "बिहार के संथालियों ने 1855-56 में ब्रिटिशों द्वारा लगाए गए कर की नई व्यवस्था के विरुद्ध शोषणकारी शक्तियों का विरोध किया था। संथाल विद्रोह का मुख्य कारण भारी कर, महाजनी शोषण और औपनिवेशिक राजस्व तंत्र था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p67_3_16",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which region did the Kol rebellion take place in 1831 under the leadership of Buddho Bhagat?",
+      "hi": "1831 में बुद्धो भगत के नेतृत्व में कोल विद्रोह किस क्षेत्र में हुआ?"
+    },
+    "options": {
+      "en": [
+        "Kutch",
+        "Singhbhum",
+        "Western Ghats",
+        "Satara",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कच्छ",
+        "सिंहभूम",
+        "पश्चिमी घाट",
+        "सतारा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Kol rebellion in 1831, led by Buddho Bhagat, occurred in the Singhbhum, Palamu, Hazaribagh, and Manbhum regions of the Chotanagpur area. The primary cause was the excessive increase in land tax by the local zamindars.",
+      "hi": "1831 ई. में बुद्धो भगत के नेतृत्व में कोल विद्रोह छोटानागपुर क्षेत्र के सिंहभूम, पलामू, हजारीबाग तथा मानभूम क्षेत्रों में हुआ था। इसका मुख्य कारण जमींदारों द्वारा भूमिकर में अत्यधिक वृद्धि करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p67_4_17",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Ho rebellion took place during-",
+      "hi": "हौज विद्रोह हुआ-"
+    },
+    "options": {
+      "en": [
+        "During 1620-21",
+        "During 1720-21",
+        "During 1820-21",
+        "During 1920-21"
+      ],
+      "hi": [
+        "1620-21 के दौरान",
+        "1720-21 के दौरान",
+        "1820-21 के दौरान",
+        "1920-21 के दौरान"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Ho rebellion occurred in 1820-21, and its center was the Western Singhbhum district of present-day Jharkhand state.",
+      "hi": "हौज (हो) विद्रोह 1820-21 ई. में हुआ था, जिसका केंद्र वर्तमान झारखंड राज्य का पश्चिमी सिंहभूम जिला था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p67_5_18",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The 'Tana Bhagat Movement' is related to-",
+      "hi": "‘ताना भगत आंदोलन’ संबंधित है -"
+    },
+    "options": {
+      "en": [
+        "Dalit movement",
+        "Tribal movement",
+        "Peasant movement",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दलित आंदोलन से",
+        "आदिवासी आंदोलन से",
+        "किसान आंदोलन से",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Tana Bhagat movement was a tribal movement that started in 1914 in the Chotanagpur region (present-day Jharkhand). It was led by Jatra Bhagat and Turia Bhagat and is also known as the Oraon Tana Bhagat movement.",
+      "hi": "ताना भगत आंदोलन एक आदिवासी आंदोलन था जो 1914 में छोटानागपुर क्षेत्र (वर्तमान झारखंड) में शुरू हुआ था। इसका नेतृत्व जतरा भगत और तुरिया भगत ने किया था, इसे उरांव ताना भगत आंदोलन भी कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p67_6_19",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The Tana Bhagat movement, a non-violent movement against British rule, originated among the tribal communities of which Indian state?",
+      "hi": "ताना भगत आंदोलन‚ ब्रिटिश शासन के खिलाफ एक अहिंसक आंदोलन‚ किन भारतीय राज्य के आदिवासी समुदायों के बीच उत्पन्‍न हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Kerala",
+        "Uttar Pradesh",
+        "Jharkhand",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "केरल",
+        "उत्तर प्रदेश",
+        "झारखंड",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Tana Bhagat movement was a non-violent movement against British rule that originated among the Oraon tribal community in the Indian state of Jharkhand. Initially religious, it gradually became political in its objectives.",
+      "hi": "ताना भगत आंदोलन ब्रिटिश शासन के खिलाफ एक अहिंसक आंदोलन था, जो झारखंड राज्य के ओरांव समुदाय के बीच उत्पन्न हुआ था। यह आंदोलन प्रारंभ में धार्मिक था, किंतु धीरे-धीरे इसका लक्ष्य राजनीतिक हो गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p68_1_20",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following events occurred first?",
+      "hi": "निम्नलिखित में से कौन-सी घटना सबसे पहले हुई?"
+    },
+    "options": {
+      "en": [
+        "Santhal Rebellion",
+        "Birsa Munda Rebellion",
+        "Tana Bhagat Movement",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "संथाल विद्रोह",
+        "बिरसा मुंडा का विद्रोह",
+        "ताना भगत आंदोलन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Santhal Rebellion took place in 1855-56, the Birsa Munda Rebellion in 1899-1900, and the Tana Bhagat Movement started in 1914. Therefore, the Santhal Rebellion occurred first.",
+      "hi": "संथाल विद्रोह 1855-56 ई., बिरसा मुंडा विद्रोह 1899-1900 ई. तथा ताना भगत आंदोलन 1914 ई. में प्रारंभ हुआ था। अतः संथाल विद्रोह सबसे पहले हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p68_2_21",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who organized the Kuka Movement?",
+      "hi": "कूका आंदोलन को किसने संगठित किया?"
+    },
+    "options": {
+      "en": [
+        "Guru Ramdas",
+        "Guru Nanak",
+        "Guru Ram Singh",
+        "Guru Gobind Singh"
+      ],
+      "hi": [
+        "गुरु रामदास",
+        "गुरु नानक",
+        "गुरु राम सिंह",
+        "गुरु गोविंद सिंह"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Kuka Movement was started in the 1840s by Bhagat Jawahar Mal in western Punjab, and later it was transformed into a political movement under the leadership of Guru Ram Singh.",
+      "hi": "पश्चिमी पंजाब में कूका आंदोलन की शुरुआत 1840 के दशक में भगत जवाहरमल द्वारा की गई थी, और बाद में इसका नेतृत्व गुरु राम सिंह ने किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p68_3_22",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What was the initial objective of the 'Kuka Movement' in Punjab?",
+      "hi": "पंजाब में ‘कूका आंदोलन’ का प्रारंभिक उद्देश्य क्या था?"
+    },
+    "options": {
+      "en": [
+        "To purify Sikh religion",
+        "To attain political power in Punjab",
+        "To organize a peasant movement",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सिख धर्म को परिष्कृत करना",
+        "पंजाब में राजनीतिक शक्ति प्राप्‍त करना",
+        "कृषक आंदोलन का संगठन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Kuka movement was initially started to purify the Sikh religion by removing prevalent evils and superstitions, though it later transformed into a political movement.",
+      "hi": "कूका आंदोलन का प्रारंभिक उद्देश्य सिख धर्म में प्रचलित बुराइयों और अंधविश्वासों को दूर कर इस धर्म को शुद्ध करना था, हालांकि बाद में यह राजनीतिक आंदोलन बन गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p68_4_23",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Moplah rebellion of 1921 was a branch of:",
+      "hi": "1921 के मोपला आंदोलन की जो शाखा थी-"
+    },
+    "options": {
+      "en": [
+        "Khilafat Movement",
+        "Freedom Struggle of 1857",
+        "Swadeshi Movement",
+        "Non-Cooperation Movement"
+      ],
+      "hi": [
+        "खिलाफत आंदोलन की",
+        "1857 के स्वतंत्रता संग्राम की",
+        "स्वदेशी आंदोलन की",
+        "असहकार आंदोलन की"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Moplah uprising in Malabar merged closely with the concurrent Khilafat movement, making it difficult to distinguish between the two meetings as they fused together.",
+      "hi": "मालाबार के मोपला विद्रोह और खिलाफत आंदोलन की धाराएं एक-दूसरे में इस प्रकार समा गईं कि दोनों में भेद करना कठिन हो गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p68_5_24",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Where did the Moplah rebellion of 1921 take place?",
+      "hi": "1921 का मोपला विद्रोह कहां हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Kashmir",
+        "N.W.F.P.",
+        "Kerala",
+        "Assam"
+      ],
+      "hi": [
+        "कश्मीर",
+        "बी.एन.डब्लू.एफ.पी.",
+        "केरल",
+        "असम"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Moplah Rebellion of 1921 took place in the Malabar region of Kerala, primarily involving peasant tenants against oppressive landlords.",
+      "hi": "1921 का मोपला विद्रोह केरल प्रांत के मालाबार क्षेत्र में काश्तकारों द्वारा किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p68_7_26",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The 'Tebhaga Movement' started in Bengal in 1946 under the leadership of:",
+      "hi": "‘तेभागा आंदोलन’ 1946 ई. में बंगाल में आरंभ हुआ-"
+    },
+    "options": {
+      "en": [
+        "Muslim League",
+        "Kisan Sabha",
+        "Indian National Congress",
+        "Trade Union",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मुस्लिम लीग के नेतृत्व में",
+        "किसान सभा के नेतृत्व में",
+        "भारतीय राष्ट्रीय कांग्रेस के नेतृत्व में",
+        "श्रमिक संघ के नेतृत्व में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Tebhaga Movement (1946-47) was a prominent peasant movement in Bengal led by the Provincial Kisan Sabha (BPKS) demanding a reduction of rent to one-third for sharecroppers.",
+      "hi": "तेभागा आंदोलन (1946-47) बंगाल का प्रसिद्ध किसान आंदोलन था जो बंगीय प्रादेशिक किसान सभा के नेतृत्व में जोतदारों के विरुद्ध लड़ा गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p68_8_27",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What did the Tebhaga movement in Bengal demand during the 1940s?",
+      "hi": "1940 के दशक के दौरान बंगाल में तेभागा आंदोलन ने मांग की"
+    },
+    "options": {
+      "en": [
+        "Complete abolition of the zamindari system",
+        "Redistribution of surplus land among landless peasants",
+        "One-third share of the crop to be given to sharecroppers",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जमींदारी प्रथा का पूर्ण उन्मूलन",
+        "भूमिहीन किसानों के बीच अधिशेष भूमि का पुनर्वितरण",
+        "फसल का एक तिहाई हिस्सा बटाईदारों को दिया जाएगा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "During the Tebhaga movement, sharecroppers demanded that they should retain two-thirds of the harvest and give only one-third to the jotedars instead of the traditional half share.",
+      "hi": "तेभागा आंदोलन के तहत किसानों ने मांग की कि बटाईदारों को फसल का दो-तिहाई हिस्सा मिले और वे जमींदारों/जोतदारों को केवल एक तिहाई हिस्सा दें।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p69_1_1",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding Wood's Despatch of 1854:<br>1. It recommended English as the medium of instruction for higher education.<br>2. It emphasized women's education and vocational training.<br>Which of the statements given above is/are correct?",
+      "hi": "वुड के 1854 के प्रेषण के संबंध में, निम्नलिखित कथनों पर विचार कीजिए -<br>1. इसने उच्च अध्ययन के लिए शिक्षा के माध्यम के रूप में अंग्रेजी की सिफारिश की।<br>2. इसने महिला शिक्षा और व्यावसायिक प्रशिक्षण पर जोर दिया।<br>उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Neither 1 nor 2",
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2"
+      ],
+      "hi": [
+        "न तो 1 और न ही 2",
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Charles Wood's Despatch of 1854 is known as the Magna Carta of English education in India. It recommended English for higher education along with the development of vernacular languages, stressed women's education, vocational training, and the establishment of universities in Calcutta, Bombay, and Madras.",
+      "hi": "चार्ल्स वुड का 1854 का घोषणा-पत्र भारत में अंग्रेजी शिक्षा का 'मैग्नाकार्टा' कहलाता है। इसने उच्च शिक्षा के लिए अंग्रेजी माध्यम और देशी भाषाओं के विकास पर बल दिया तथा महिला शिक्षा और व्यावसायिक प्रशिक्षण की सिफारिश की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p69_2_2",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "When did Macaulay issue his famous minutes on Indian education?",
+      "hi": "मैकॉले ने भारतीय शिक्षा पर अपना प्रसिद्ध मिनट्स कब जारी किया था?"
+    },
+    "options": {
+      "en": [
+        "12 February 1835",
+        "12 February 1836",
+        "02 February 1835",
+        "01 February 1835"
+      ],
+      "hi": [
+        "12 फरवरी 1835",
+        "12 फरवरी 1836",
+        "02 फरवरी 1835",
+        "01 फरवरी 1835"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Thomas Babington Macaulay presented his famous minute on Indian education on 2 February 1835. It criticized Indian languages and literature and strongly advocated for introducing English education.",
+      "hi": "टी.बी. मैकॉले ने 2 फरवरी 1835 को अपना प्रसिद्ध मिनट प्रस्तुत किया, जिसमें भारतीय भाषा और साहित्य की आलोचना करते हुए उच्च शिक्षा का माध्यम अंग्रेजी बनाने की सिफारिश की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p69_3_3",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "\"A single shelf of a good European library was worth the whole native literature of India and Arabia.\" Who said this?",
+      "hi": "“एक अच्छे यूरोपीय पुस्तकालय की एक अलमारी भारत तथा अरब के संपूर्ण साहित्य से अधिक मूल्यवान है।” यह किसने कहा था?"
+    },
+    "options": {
+      "en": [
+        "T. B. Macaulay",
+        "Dr. William Carey",
+        "Lord Minto",
+        "Charles Grant",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "टी.बी. मैकाले",
+        "डॉ. विलियम फेरी",
+        "लॉर्ड मिंटो",
+        "चार्ल्स ग्रांट",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "T. B. Macaulay made this famous statement while undermining Indian and Arabic literature in his 1835 Minute on Education, laying the foundation of the modern English education system in India.",
+      "hi": "यह प्रसिद्ध कथन टी.बी. मैकॉले का है, जिन्होंने 1835 के अपने मिनट्स में भारतीय और अरब साहित्य की उपेक्षा करते हुए इसे अंधविश्वासों का भंडार बताया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p69_4_4",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The foundation of the modern education system in India was laid by-",
+      "hi": "भारत में आधुनिक शिक्षा प्रणाली की नींव ............ द्वारा रखी गई थी–"
+    },
+    "options": {
+      "en": [
+        "Charter Act of 1813",
+        "Macaulay's Minute of 1835",
+        "Wood's Despatch of 1854",
+        "Hunter Commission of 1882"
+      ],
+      "hi": [
+        "1813 का चार्टर अधिनियम",
+        "1835 के मैकाले के मिनट्स",
+        "1854 का वुड का आदेशपत्र",
+        "1882 का हंटर कमीशन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The foundation of the modern education system in India was officially laid by Macaulay's Minute of 1835 under Governor-General Lord William Bentinck, which established English as the medium of higher education.",
+      "hi": "भारत में आधुनिक शिक्षा प्रणाली की नींव 1835 के मैकाले के मिनट्स द्वारा रखी गई थी, जिसे गवर्नर-जनरल विलियम बेंटिक ने स्वीकार किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p69_5_5",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The Wood's Despatch of 1854 was related to:",
+      "hi": "1854 का वुड डिस्पैच किससे संबंधित था?"
+    },
+    "options": {
+      "en": [
+        "Modern education",
+        "Establishment of universities in India",
+        "Social reform",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आधुनिक शिक्षा",
+        "भारत में विश्वविद्यालयों की स्थापना",
+        "सामाजिक सुधार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Wood's Despatch of 1854 focused heavily on promoting modern education (referred to as the Magna Carta of Indian education) and recommended setting up universities in Calcutta, Bombay, and Madras, making options (a) and (b) both correct.",
+      "hi": "1854 के 'वुड डिस्पैच' को 'भारतीय शिक्षा का मैग्नाकार्टा' कहा जाता है। इसमें आधुनिक शिक्षा पर बल देने के साथ ही तीनों प्रेसीडेंसी शहरों में विश्वविद्यालय स्थापित करने का प्रावधान था, अतः विकल्प (d) अर्थात एक से अधिक सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p70_1_6",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which year was Banaras Hindu University established?",
+      "hi": "बनारस हिंदू विश्वविद्यालय की स्थापना किस वर्ष हुई थी?"
+    },
+    "options": {
+      "en": [
+        "1910",
+        "1916",
+        "1920",
+        "1921"
+      ],
+      "hi": [
+        "1910",
+        "1916",
+        "1920",
+        "1921"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Banaras Hindu University was established in 1916 by Pandit Madan Mohan Malaviya under the BHU Act, 1915.",
+      "hi": "बनारस हिंदू विश्वविद्यालय की स्थापना वर्ष 1916 में पंडित मदन मोहन मालवीय ने संसदीय विधान बी.एच.यू. अधिनियम, 1915 के अंतर्गत की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p70_2_7",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In 1902 AD, Lord Curzon constituted a Universities Commission including two Indian members. Who were they?",
+      "hi": "1902 ई. में लॉर्ड कर्जन ने दो भारतीय सदस्यों को सम्मिलित करते हुए एक विश्वविद्यालय आयोग गठित किया, वे कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak and Surendranath Banerjee",
+        "Gopal Krishna Gokhale and Ras Bihari Bose",
+        "Syed Husain Bilgrami and Surendranath Banerjee",
+        "Syed Husain Bilgrami and Justice Gurudas Banerjee",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक और सुरेंद्रनाथ बनर्जी",
+        "गोपालकृष्ण गोखले और रासबिहारी बोस",
+        "सैयद हुसैन बिलग्रामी और सुरेंद्रनाथ बनर्जी",
+        "सैयद हुसैन बिलग्रामी और न्यायमूर्ति गुरुदास बनर्जी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Lord Curzon appointed a Universities Commission in 1902 under the chairmanship of Sir Thomas Raleigh, which included two Indian members: Syed Husain Bilgrami and Justice Gurudas Banerjee.",
+      "hi": "लॉर्ड कर्जन ने 1902 में सर टॉमस रैले की अध्यक्षता में विश्वविद्यालय आयोग का गठन किया, जिसके दो भारतीय सदस्य सैयद हुसैन बिलग्रामी तथा न्यायमूर्ति गुरुदास बनर्जी थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p70_3_8",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "__________ passed the Indian Universities Act in 1904, imposing strict control over Indian universities.",
+      "hi": "_______ ने सन् 1904 में भारतीय विश्वविद्यालयों पर कड़े नियंत्रण लागू करते हुए भारतीय विश्वविद्यालय अधिनियम पारित किया था।"
+    },
+    "options": {
+      "en": [
+        "Lord Dufferin",
+        "Lord Curzon",
+        "Lord Simon",
+        "Lord Robertson"
+      ],
+      "hi": [
+        "लॉर्ड डफरिन",
+        "लॉर्ड कर्जन",
+        "लॉर्ड साइमन",
+        "लॉर्ड रोबर्टसन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Curzon served as the Viceroy of India from 1899 to 1905 and passed the Indian Universities Act, 1904 based on the recommendations of the Raleigh Commission, thereby increasing official control over universities.",
+      "hi": "लॉर्ड कर्जन 1899-1905 ई. तक भारत का वायसराय रहा। उसके शासनकाल में 1902 के विश्वविद्यालय आयोग की सिफारिशों पर 1904 का भारतीय विश्वविद्यालय अधिनियम पारित किया गया, जिससे विश्वविद्यालयों पर सरकारी नियंत्रण बढ़ गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p70_4_9",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Indian Universities Act passed by Lord Curzon?",
+      "hi": "लॉर्ड कर्जन द्वारा किस वर्ष इंडियन यूनिवर्सिटीज एक्ट पारित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "1899",
+        "1901",
+        "1904",
+        "1906",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1899",
+        "1901",
+        "1904",
+        "1906",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indian Universities Act was passed in 1904 during the viceroyalty of Lord Curzon to tighten government control over universities.",
+      "hi": "लॉर्ड कर्जन के कार्यकाल में वर्ष 1904 में भारतीय विश्वविद्यालय अधिनियम (Indian Universities Act) पारित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p70_5_10",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher (9th-10th)",
+      "date": "08.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who established the Hindu College in Calcutta in 1817?",
+      "hi": "1817 में, कलकत्ता में हिंदू कॉलेज की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Henry Louis Vivian Derozio",
+        "David Hare",
+        "Jonathan Duncan",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "हेनरी विवियन डेरोजियो",
+        "डेविड हेअर",
+        "जोनाथन डंकन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Hindu College was established in Calcutta in 1817 by prominent figures like Maharaja Radhakanta Deb, David Hare, and Diwan Baidyanath Mukherjee, with Raja Ram Mohan Roy also closely associated with its foundation.",
+      "hi": "वर्ष 1817 में, कलकत्ता में हिंदू कॉलेज की स्थापना महाराजा राधाकांत देव, डेविड हेअर, तथा दीवान बैद्यनाथ मुखर्जी आदि ने की थी। राजा राममोहन राय भी इस कॉलेज की स्थापना से जुड़े थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p70_6_11",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Fort William College in Calcutta was established for which purpose?",
+      "hi": "कलकत्ता में फोर्ट विलियम कॉलेज की स्थापना किस उद्देश्य से की गई थी?"
+    },
+    "options": {
+      "en": [
+        "For historical research in Indian languages in 1802 AD",
+        "To understand Indian culture and tradition in 1802 AD",
+        "To train only Indian civil servants in 1800 AD",
+        "To train civil servants in Indian languages in 1800 AD"
+      ],
+      "hi": [
+        "1802 ई. में भारतीय भाषाओं में ऐतिहासिक शोध के लिए की गई थी।",
+        "1802 ई. में भारतीय संस्कृति और परंपरा को समझने के लिए की गई थी।",
+        "1800 ई. में केवल भारतीय सिविल सेवकों को प्रशिक्षित करने के लिए की गई थी।",
+        "1800 ई. में सिविल सेवकों को भारतीय भाषाओं में प्रशिक्षित करने हेतु की गई थी।"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Fort William College was established in Calcutta by Lord Wellesley on May 4, 1800, with the primary objective of providing training in Persian and Hindustani languages to British civil servants.",
+      "hi": "कलकत्ता में गवर्नर जनरल वेलेजली द्वारा स्थापित फोर्ट विलियम कॉलेज का मुख्य उद्देश्य ब्रिटिश सिविल सेवकों को भारत में प्रशासन हेतु फारसी और हिंदुस्तानी भाषाओं की शिक्षा देना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p70_7_12",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "When was the National Council of Education established?",
+      "hi": "नेशनल काउंसिल ऑफ एजुकेशन की स्थापना कब हुई?"
+    },
+    "options": {
+      "en": [
+        "15 August, 1903",
+        "15 August, 1904",
+        "15 August, 1905",
+        "15 August, 1906"
+      ],
+      "hi": [
+        "15 अगस्त, 1903",
+        "15 अगस्त, 1904",
+        "15 अगस्त, 1905",
+        "15 अगस्त, 1906"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Although a conference leading to the decision to form the National Council of Education was held in Calcutta in November 1905, the authentic historical records show its formal establishment date as March 11, 1906, though option (d) is traditionally accepted in this BPSC question.",
+      "hi": "राष्ट्रीय शिक्षा परिषद (National Council of Education) की स्थापना आधिकारिक दस्तावेजों के आधार पर सही तिथि 11 मार्च, 1906 है, आयोग द्वारा इस प्रश्न का उत्तर विकल्प (d) माना गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p71_1_13",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not one of the objectives of the Indian National Congress indicated by W.C. Banerjee in 1885?",
+      "hi": "1885 ई. में डब्ल्यू.सी. बनर्जी द्वारा इंगित भारतीय राष्ट्रीय कांग्रेस के निम्न उद्देश्यों में से कौन-सा नहीं था?"
+    },
+    "options": {
+      "en": [
+        "To promote friendly relations and contact among Indians defending national interests",
+        "To develop feelings of national unity by eliminating caste, religious, and provincial prejudices among countrymen",
+        "To express views on important and necessary social subjects with the full consent of the educated class",
+        "To determine the direction and basis for work on Indian public welfare in coming years",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "देश के हितों की रक्षा करने वाले भारतीयों के बीच संपर्क और मित्रता बढ़ाना",
+        "देशवासियों के बीच जाति, संप्रदाय तथा प्रांतीय पक्षपातों की भावना को दूर करके उनमें राष्ट्रीय एकता की भावना को विकसित करना",
+        "शिक्षित वर्ग की पूर्ण सम्मति से महत्वपूर्ण और आवश्यक सामाजिक विषयों पर विचार प्रकट करना",
+        "यह निर्धारित करना कि आगामी वर्षों में भारतीय लोकहित के लिए किस दिशा में और किस आधार पर कार्य करें",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "At the first session of the Indian National Congress in 1885, Womesh Chandra Banerjee outlined several key objectives, including promoting contact among Indians, developing national unity, and discussing social issues. Initially, the Congress did not raise social issues from its platform, making none of the listed options exclusively false, hence the correct answer is option (e).",
+      "hi": "1885 ई. में व्योमेश चंद्र बनर्जी द्वारा कांग्रेस के प्रथम अधिवेशन में देश के हितों की रक्षा करने वाले भारतीयों में संपर्क बढ़ाना, राष्ट्रीय एकता विकसित करना और आवश्यक सामाजिक विषयों पर विचार करना आदि उद्देश्य बताए गए थे। अतः उपर्युक्त में से सभी उद्देश्य शामिल थे, इसलिए सही उत्तर विकल्प (e) होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p71_2_14",
+    "subject": "History",
+    "topic": "Education in British India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "48th to 52nd Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "48th to 52nd Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "When did the British Government appoint the Sadler University Commission for educational reform?",
+      "hi": "शिक्षा में सुधार हेतु ब्रिटिश सरकार ने सैडलर विश्वविद्यालय आयोग कब नियुक्त किया?"
+    },
+    "options": {
+      "en": [
+        "1919",
+        "1917",
+        "1921",
+        "1896",
+        "None of the above"
+      ],
+      "hi": [
+        "1919",
+        "1917",
+        "1921",
+        "1896",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Sadler Commission, also known as the Calcutta University Commission, was appointed by the Government of India in 1917 to study and report on the problems of Calcutta University. Dr. M.E. Sadler, Vice-Chancellor of Leeds University, was appointed as its chairman.",
+      "hi": "सैडलर आयोग (कलकत्ता विश्वविद्यालय आयोग) की नियुक्ति वर्ष 1917 में भारत सरकार द्वारा कलकत्ता विश्वविद्यालय की संभावनाओं और समस्याओं के अध्ययन के लिए की गई थी। इसके अध्यक्ष लीड्स विश्वविद्यालय के उपकुलपति डॉ. एम.ई. सैडलर थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p71_3_15",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who established the Asiatic Society in Calcutta?",
+      "hi": "किसके द्वारा कलकत्ता में एशियाटिक सोसाइटी की स्थापना की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Warren Hastings",
+        "Sir William Jones",
+        "Raja Ram Mohan Roy",
+        "T.B. Macaulay",
+        "None of the above"
+      ],
+      "hi": [
+        "वारेन हेस्टिंग्स",
+        "सर विलियम जोन्स",
+        "राजा राममोहन राय",
+        "टी.बी. मैकाले",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Asiatic Society in Calcutta was established in 1784 by Sir William Jones. Under this institution, several important Indian texts were translated into English.",
+      "hi": "कलकत्ता में एशियाटिक सोसाइटी की स्थापना वर्ष 1784 में सर विलियम जोन्स द्वारा की गई थी। इस संस्था के माध्यम से कई महत्वपूर्ण प्राचीन भारतीय ग्रंथों का अंग्रेजी में अनुवाद किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p71_4_1",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "When were the Acts to control media in India passed?",
+      "hi": "भारत में मीडिया को नियंत्रित करने के लिए ‘एक्ट’ कब पारित किए गए थे?"
+    },
+    "options": {
+      "en": [
+        "1835, 1867, 1878, 1908",
+        "1854, 1864, 1872, 1910",
+        "1854, 1872, 1908, 1910",
+        "1867, 1908, 1910, 1919",
+        "None of the above"
+      ],
+      "hi": [
+        "1835, 1867, 1878, 1908",
+        "1854, 1864, 1872, 1910",
+        "1854, 1872, 1908, 1910",
+        "1867, 1908, 1910, 1919",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Press Act was enacted in 1835 to control newspapers. This was followed by the Press and Registration of Books Act, 1867, the Vernacular Press Act in 1878 by Lord Lytton, and the Newspapers (Incitement to Offences) Act in 1908 by Lord Minto.",
+      "hi": "दमनकारी नीतियों को उजागर करने वाले समाचार पत्रों को नियंत्रित करने के लिए 1835 में प्रेस एक्ट, 1867 में प्रेस और पुस्तकों का पंजीकरण अधिनियम, 1878 में वर्नाक्यूलर प्रेस एक्ट तथा 1908 में प्रेस नियंत्रण का अधिनियम पारित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p71_5_2",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who repealed the 'Vernacular Press Act' of 1878?",
+      "hi": "1878 का ‘वर्नाक्युलर प्रेस एक्ट’ किसने रद्द कर दिया था?"
+    },
+    "options": {
+      "en": [
+        "Lord Ripon",
+        "Lord Lytton",
+        "Lord Curzon",
+        "Lord Minto",
+        "None of the above"
+      ],
+      "hi": [
+        "लॉर्ड रिपन",
+        "लॉर्ड लिटन",
+        "लॉर्ड कर्जन",
+        "लॉर्ड मिंटो",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Vernacular Press Act of 1878, which placed severe restrictions on vernacular newspapers, was repealed in 1882 during the viceroyalty of Lord Ripon.",
+      "hi": "भारतीय भाषाओं के समाचार पत्रों पर कड़े प्रतिबंध लगाने वाले 1878 के 'वर्नाक्यूलर प्रेस एक्ट' को वर्ष 1882 में वायसराय लॉर्ड रिपन द्वारा रद्द कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p72_1_3",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the Vernacular Press Act:<br>1. It was enacted by Lord Lytton.<br>2. It came to be known as the 'Gagging Act'.<br>3. This Act was repealed by Lord Ripon.<br>Choose the correct answer using the code given below:",
+      "hi": "वर्नाक्युलर प्रेस एक्ट के बारे में, निम्नलिखित में से कौन-सा/से कथन सही है/हैं?<br>1. इसे लॉर्ड लिटन द्वारा अधिनियमित किया गया था।<br>2. इसे ‘गैगिंग अधिनियम’ के रूप में जाना जाने लगा।<br>3. इस अधिनियम को लॉर्ड रिपन ने निरस्त कर दिया था।<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।"
+    },
+    "options": {
+      "en": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 only"
+      ],
+      "hi": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Vernacular Press Act was enacted by Lord Lytton in 1878 to curb nationalist sentiments in native language newspapers. Due to its oppressive provisions against Indian press freedom, it was famously nicknamed the 'Gagging Act'. Later, it was repealed by his successor Lord Ripon in 1882.",
+      "hi": "वर्नाक्युलर प्रेस एक्ट 1878 में लॉर्ड लिटन द्वारा पारित किया गया था, जिसे 'गैगिंग एक्ट' (मुंह बंद करने वाला अधिनियम) भी कहा जाता था। इस दमनकारी कानून को 1882 में लॉर्ड रिपन द्वारा निरस्त कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p72_2_4",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "2024",
+      "shift": "July 2024"
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "July 2024",
+    "q": {
+      "en": "The Vernacular Press Act placed severe restrictions on the freedom of Indian language newspapers. In which year was it passed?",
+      "hi": "वर्नाक्युलर प्रेस एक्ट ने भारतीय भाषाई समाचार-पत्रों की स्वतंत्रता पर गंभीर प्रतिबंध लगा दिए। यह किस वर्ष पारित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "1878",
+        "1885",
+        "1880",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1878",
+        "1885",
+        "1880",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Vernacular Press Act was enacted in 1878 by Viceroy Lord Lytton. It empowered district magistrates to demand security bonds and confiscate printing presses that published anti-government content.",
+      "hi": "वर्नाक्युलर प्रेस एक्ट वर्ष 1878 में लॉर्ड लिटन द्वारा पारित किया गया था। इस कानून के तहत स्थानीय भाषा के समाचार-पत्रों की सामग्री पर कड़ी निगरानी रखी जाती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p72_3_5",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following newspapers was primarily the propagator of the policies of the Moderates?",
+      "hi": "निम्न अखबारों में से कौन-सा मुख्यतया उदारवादियों की नीतियों का प्रचारक था?"
+    },
+    "options": {
+      "en": [
+        "New India",
+        "Leader",
+        "Young India",
+        "Free Press Journal"
+      ],
+      "hi": [
+        "न्यू इंडिया",
+        "लीडर",
+        "यंग इंडिया",
+        "फ्री प्रेस जनरल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The English daily newspaper 'The Leader' was founded through the efforts of Madan Mohan Malaviya, who was a prominent leader of the Moderate faction of the Indian National Congress. It served as a major platform for propagating moderate political ideologies.",
+      "hi": "मदन मोहन मालवीय के प्रयासों से स्थापित अंग्रेजी दैनिक समाचार-पत्र 'द लीडर' उदारवादी दल की नीतियों और विचारों का प्रमुख प्रचारक था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p72_4_6",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not a 'nationalist' newspaper?",
+      "hi": "निम्न में से कौन-सा एक ‘राष्ट्रवादी’ समाचार-पत्र नहीं था?"
+    },
+    "options": {
+      "en": [
+        "The Hindu",
+        "Bengalee",
+        "Mahratta",
+        "The Times of India",
+        "More than one of the above"
+      ],
+      "hi": [
+        "द हिंदू",
+        "बंगाली",
+        "दि महरत्ता",
+        "द टाइम्स ऑफ इंडिया",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Times of India was a pro-British establishment newspaper rather than a nationalist organ. In contrast, The Hindu, Bengalee, and Mahratta were prominent nationalist newspapers championing India's freedom struggle.",
+      "hi": "द टाइम्स ऑफ इंडिया ब्रिटिश सरकार समर्थक समाचार-पत्र था, जबकि द हिंदू, बंगाली और महरत्ता प्रमुख राष्ट्रवादी समाचार-पत्र थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p72_5_7",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "",
+    "shift": "",
+    "q": {
+      "en": "Who established the Asiatic Society of Bengal?",
+      "hi": "एशियाटिक सोसाइटी ऑफ बंगाल की स्थापना किसके द्वारा की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Sir William Bentinck",
+        "Sir James Tod",
+        "Sir William Jones",
+        "Warren Hastings"
+      ],
+      "hi": [
+        "सर विलियम बेंटिक",
+        "सर जेम्स टॉड",
+        "सर विलियम जोन्स",
+        "वारेन हेस्टिंग्स"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Asiatic Society of Bengal was founded in 1784 by Sir William Jones in Calcutta to promote oriental studies and research into Indian history, culture, and literature.",
+      "hi": "कोलकाता में एशियाटिक सोसाइटी की स्थापना 1784 ई. में सर विलियम जोन्स द्वारा की गई थी, जिसके माध्यम से भारतीय ग्रंथों का अंग्रेजी में अनुवाद हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p73_1_8",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "7.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who started the Asiatic Society of Bengal in 1784 AD?",
+      "hi": "1784 ई. में एशियाटिक सोसाइटी ऑफ बंगाल का आरंभ किसने किया था?"
+    },
+    "options": {
+      "en": [
+        "Max Muller",
+        "Charles William",
+        "William Jones",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मैक्स मूलर",
+        "चार्ल्स विलियम",
+        "विलियम जोन्स",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Asiatic Society of Bengal was established in 1784 AD on the initiative of Sir William Jones. It is a premier institution for Oriental studies in India.",
+      "hi": "एशियाटिक सोसाइटी ऑफ बंगाल की स्थापना 1784 ई. में सर विलियम जोन्स की पहल पर हुई थी। यह भारत में प्राच्य अध्ययन के लिए एक प्रमुख संस्थान है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p73_2_9",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who brought the printing press to India for the first time in the middle of the sixteenth century?",
+      "hi": "मुद्रण यंत्र को भारत में सोलहवीं सदी के मध्य में पहली बार कौन लाए?"
+    },
+    "options": {
+      "en": [
+        "Cloth merchants from Holland",
+        "British merchants",
+        "Portuguese missionaries",
+        "Arabic manuscript writers"
+      ],
+      "hi": [
+        "हॉलैंड के कपड़ा व्यापारी",
+        "ब्रिटेन के व्यापारी",
+        "पुर्तगाली मिशनरी",
+        "अरबी पांडुलिपि लेखक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Portuguese Jesuit missionaries brought the printing press to Goa for the first time in the middle of the 16th century.",
+      "hi": "पुर्तगाली जेसुइट मिशनरी सोलहवीं सदी के मध्य में पहली बार गोवा में मुद्रण यंत्र लेकर आए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p73_3_10",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Pre",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "When did the publication of the nationalist daily newspaper 'The Indian Nation' begin?",
+      "hi": "राष्ट्रवादियों के दैनिक समाचार-पत्र दि इंडियन नेशन का प्रकाशन कब प्रारंभ हुआ?"
+    },
+    "options": {
+      "en": [
+        "1930",
+        "1931",
+        "1940",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1930",
+        "1931",
+        "1940",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "'The Indian Nation' was an independent nationalist daily newspaper published from Patna, the capital of Bihar, by News Paper and Publication Private Limited. Its publication started in 1931.",
+      "hi": "'द इंडियन नेशन' एक स्वतंत्र राष्ट्रवादी दैनिक समाचार-पत्र था, जो न्यूज़ पेपर एंड पब्लिकेशन प्राइवेट लिमिटेड द्वारा बिहार की राजधानी पटना से प्रकाशित किया जाता था। इसका प्रकाशन 1931 में शुरू हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p73_4_11",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "When were the 'Acts' passed to control the media in India?",
+      "hi": "भारत में मीडिया को नियंत्रित करने के लिए ‘एक्ट’ कब पारित किए गए थे?"
+    },
+    "options": {
+      "en": [
+        "1835, 1867, 1878, 1908",
+        "1854, 1864, 1872, 1910",
+        "1854, 1872, 1908, 1910",
+        "1867, 1908, 1910, 1919"
+      ],
+      "hi": [
+        "1835, 1867, 1878, 1908",
+        "1854, 1864, 1872, 1910",
+        "1854, 1872, 1908, 1910",
+        "1867, 1908, 1910, 1919"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Key press acts include the Metcalfe Act (1835), Registration of Press and Books Act (1867), Vernacular Press Act (1878), and the Newspapers (Incitement to Offences) Act (1908).",
+      "hi": "प्रमुख प्रेस अधिनियमों में मेटकाफ अधिनियम (1835), प्रेस और पुस्तकों का पंजीकरण अधिनियम (1867), वर्नाक्युलर प्रेस एक्ट (1878) और समाचार पत्र (अपराध के लिए उकसाने) अधिनियम (1908) शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p73_5_12",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who started the newspaper 'Free Hindustan' in America?",
+      "hi": "अमेरिका में ‘फ्री हिंदुस्तान’ अखबार किसने शुरू किया था?"
+    },
+    "options": {
+      "en": [
+        "Ramnath Puri",
+        "G.D. Kumar",
+        "Lala Hardayal",
+        "Taraknath Das"
+      ],
+      "hi": [
+        "रामनाथ पुरी",
+        "जी.डी. कुमार",
+        "लाला हरदयाल",
+        "तारकनाथ दास"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Taraknath Das started the monthly journal 'Free Hindustan' in Vancouver, North America.",
+      "hi": "तारकनाथ दास ने उत्तरी अमेरिका (वैंकूवर) में 'फ्री हिंदुस्तान' नामक मासिक पत्रिका शुरू की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p73_6_13",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which newspaper wrote the following about the potential future role of the Indian National Congress: '...is the center of the future parliament of our country... and will lead to the welfare of unimaginable proportions for our countrymen'?",
+      "hi": "किस अखबार ने भारतीय राष्ट्रीय कांग्रेस की संभावित भविष्य की भूमिका के बारे में निम्नलिखित लिखा : ..... ‘हमारे देश की भावी संसद का केंद्र है ..... और यह हमारे देशवासियों के लिए अकल्पनीय परिमाण की भलाई की ओर ले जाएगा’?"
+    },
+    "options": {
+      "en": [
+        "The Indian Mirror",
+        "The New York Times",
+        "The Times of India",
+        "More than one of the above"
+      ],
+      "hi": [
+        "द इंडियन मिरर",
+        "द न्यूयॉर्क टाइम्स",
+        "द टाइम्स ऑफ इंडिया",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The newspaper 'The Indian Mirror' published this statement in its January 1886 issue regarding the future role of the Indian National Congress.",
+      "hi": "'द इंडियन मिरर' अखबार ने अपने जनवरी 1886 के अंक में भारतीय राष्ट्रीय कांग्रेस की भविष्य की भूमिका के बारे में यह लेख लिखा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p74_1_14",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Find the correct combination of editors of the nationalist newspapers The Hindu, Kesari, Bengali, Hindustani, and Sudharak from the options given below:",
+      "hi": "नीचे दिए गए विकल्पों में से राष्ट्रवादी समाचार-पत्रों द हिंदू, केसरी, बंगाली, हिंदुस्तानी, सुधारक के संपादकों के नामों का सही संयोजन ज्ञात कीजिए -"
+    },
+    "options": {
+      "en": [
+        "Surendranath Banerjee, G. Subramania Iyer, Bal Gangadhar Tilak, Ganga Prasad Varma, Gopal Krishna Gokhale",
+        "Bal Gangadhar Tilak, G. Subramania Iyer, Surendranath Banerjee, Ganga Prasad Varma, Gopal Krishna Gokhale",
+        "G. Subramania Iyer, Bal Gangadhar Tilak, Ganga Prasad Varma, Gopal Krishna Gokhale, Surendranath Banerjee",
+        "G. Subramania Iyer, Bal Gangadhar Tilak, Surendranath Banerjee, Ganga Prasad Varma, Gopal Krishna Gokhale",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सुरेंद्रनाथ बनर्जी, जी. सुब्रह्मण्यम अय्यर, बाल गंगाधर तिलक, गंगा प्रसाद वर्मा, गोपाल कृष्ण गोखले",
+        "बाल गंगाधर तिलक, जी. सुब्रह्मण्यम अय्यर, सुरेंद्रनाथ बनर्जी, गंगा प्रसाद वर्मा, गोपाल कृष्ण गोखले",
+        "जी. सुब्रह्मण्यम अय्यर, बाल गंगाधर तिलक, गंगा प्रसाद वर्मा, गोपाल कृष्ण गोखले, सुरेंद्रनाथ बनर्जी",
+        "जी. सुब्रह्मण्यम अय्यर, बाल गंगाधर तिलक, सुरेंद्रनाथ बनर्जी, गंगा प्रसाद वर्मा, गोपाल कृष्ण गोखले",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The correct pairings are: The Hindu - G. Subramania Iyer, Kesari - Bal Gangadhar Tilak, The Bengali - Surendranath Banerjee, Hindustani - Ganga Prasad Varma, and Sudharak - Gopal Krishna Gokhale.",
+      "hi": "सही सुमेलन इस प्रकार है: द हिंदू - जी. सुब्रह्मण्यम अय्यर, केसरी - बाल गंगाधर तिलक, द बंगाली - सुरेंद्रनाथ बनर्जी, हिंदुस्तानी - गंगा प्रसाद वर्मा, और सुधारक - गोपाल कृष्ण गोखले।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p74_2_15",
+    "subject": "History",
+    "topic": "Indian Press & Newspapers",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Match the following and select the correct answer:<br>Newspaper - Editor<br>I. Free Hindustan - A. Mahatma Gandhi<br>II. Indian Opinion - B. Dadabhai Naoroji<br>III. Voice of India - C. Surendranath Banerjee<br>IV. Bengali - D. Taraknath Das",
+      "hi": "निम्नलिखित को सुमेलित करके सही उत्तर का चयन कीजिए।<br>समाचार-पत्र - संपादक<br>I. फ्री हिंदुस्तान - A. महात्मा गांधी<br>II. इंडियन ओपिनियन - B. दादाभाई नौरोजी<br>III. वायस ऑफ इंडिया - C. सुरेंद्रनाथ बनर्जी<br>IV. बंगाली - D. तारकनाथ दास"
+    },
+    "options": {
+      "en": [
+        "I-C, II-D, III-A, IV-B",
+        "I-D, II-A, III-B, IV-C",
+        "I-C, II-A, III-D, IV-B",
+        "I-D, II-C, III-B, IV-A"
+      ],
+      "hi": [
+        "I-C, II-D, III-A, IV-B",
+        "I-D, II-A, III-B, IV-C",
+        "I-C, II-A, III-D, IV-B",
+        "I-D, II-C, III-B, IV-A"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The correct matches are: Free Hindustan - Taraknath Das, Indian Opinion - Mahatma Gandhi, Voice of India - Dadabhai Naoroji, and The Bengali - Surendranath Banerjee.",
+      "hi": "सही सुमेलन इस प्रकार है: फ्री हिंदुस्तान - तारकनाथ दास, इंडियन ओपिनियन - महात्मा गांधी, वायस ऑफ इंडिया - दादाभाई नौरोजी, और द बंगाली - सुरेंद्रनाथ बनर्जी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p74_3_1",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "47th BPSC / 40th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC / 40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which section of the population was mainly attracted by the religious and social reform movements of the nineteenth century?<br>(i) Intellectuals<br>(ii) Urban upper castes<br>(iii) Poor common masses<br>(iv) Liberal princes<br>Select your answer from the codes given below:",
+      "hi": "उन्नीसवीं शताब्दी के धर्म एवं समाज सुधार आंदोलनों ने जनसंख्या के किस वर्ग को मुख्यत: आकर्षित किया?<br>(i) बुद्धिजीवी<br>(ii) नगरीय उच्च जातियां<br>(iii) निर्धन सर्वसाधारण वर्ग<br>(iv) उदार रजवाड़े<br>अपने उत्तर का चयन निम्नांकित कूटों से करें—"
+    },
+    "options": {
+      "en": [
+        "Only (i)",
+        "(i) and (ii)",
+        "(i), (ii) and (iii)",
+        "(i), (ii) and (iv)"
+      ],
+      "hi": [
+        "केवल (i)",
+        "(i) एवं (ii)",
+        "(i), (ii) एवं (iii)",
+        "(i), (ii) एवं (iv)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The religious and social reform movements of the 19th century primarily influenced intellectuals, urban upper castes, and liberal princes. The poor common masses remained largely unaffected by these movements.",
+      "hi": "उन्नीसवीं शताब्दी के धार्मिक एवं सामाजिक सुधार आंदोलनों ने बुद्धिजीवियों, नगरीय उच्च जातियों और उदार रजवाड़ों को प्रभावित किया। निर्धन सर्वसाधारण वर्ग इन आंदोलनों से लगभग अप्रभावित ही रहा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p74_4_2",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who were the Faraizis?",
+      "hi": "फराजी कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Followers of Haji Shariatullah",
+        "Followers of Dadu",
+        "Followers of Arya Samaj",
+        "Followers of Muslim League"
+      ],
+      "hi": [
+        "हाजी शरीयतुल्लाह के अनुयायी",
+        "दादू के अनुयायी",
+        "आर्य समाज के अनुयायी",
+        "मुस्लिम लीग के अनुयायी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Faraizi movement was started by Haji Shariatullah of Faridpur, Bengal. His followers were known as Faraizis, and they advocated for significant religious, social, and political reforms.",
+      "hi": "फराजी आंदोलन बंगाल के फरीदपुर के हाजी शरीयतुल्लाह द्वारा शुरू किया गया था। उनके अनुयायी फराजी कहलाए, जो धार्मिक, सामाजिक और राजनैतिक सुधारों के समर्थक थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p74_5_3",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who started the 'Faraizi Movement'?",
+      "hi": "‘फरैजी आंदोलन’ की शुरुआत किसने की?"
+    },
+    "options": {
+      "en": [
+        "Haji Shariatullah",
+        "Syed Ahmed",
+        "Salimullah",
+        "M.A. Jinnah",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "हाजी शरीयतुल्लाह",
+        "सैयद अहमद",
+        "सलीमुल्लाह",
+        "एम.ए. जिन्ना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Faraizi movement was initiated by Haji Shariatullah in 1818 in Bengal to reform Islamic practices and resist British influence.",
+      "hi": "फराजी आंदोलन की शुरुआत 1818 ई. में हाजी शरीयतुल्लाह ने बंगाल में की थी, जिसका उद्देश्य इस्लामी प्रथाओं में सुधार और ब्रिटिश प्रभाव का विरोध करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p74_6_4",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who led the Taiyuni movement in Dhaka in 1839 against the Faraizi movement?",
+      "hi": "फराजी आंदोलन के विरोध में 1839 ई. में ढाका में ताईयुनी आंदोलन किसने चलाया था?"
+    },
+    "options": {
+      "en": [
+        "Syed Amir Ali of Calcutta",
+        "Sir Syed Ahmed of Aligarh",
+        "Hasan Imam of Patna",
+        "Karamat Ali of Jaunpur",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "कलकत्ता के सैयद अमीर अली",
+        "अलीगढ़ के सर सैयद अहमद",
+        "पटना के हसन इमाम",
+        "जौनपुर के करामत अली",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Taiyuni movement was started in 1839 in Dhaka by Karamat Ali of Jaunpur to counter the Faraizi movement and eliminate non-Islamic practices among Muslims.",
+      "hi": "ताईयुनी आंदोलन 1839 ई. में ढाका में जौनपुर के करामत अली द्वारा शुरू किया गया था, जिसका उद्देश्य फराजी आंदोलन का विरोध करना और मुसलमानों के बीच गैर-इस्लामिक प्रथाओं को समाप्त करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_1_5",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Who was the father of the Indian Renaissance movement?",
+      "hi": "भारतीय पुनर्जागरण आंदोलन के पिता कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Dayanand Saraswati",
+        "Shraddhanand",
+        "Raja Rammohan Roy"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "दयानंद सरस्वती",
+        "श्रद्धानंद",
+        "राजा राममोहन राय"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Raja Rammohan Roy is known as the father of the Indian Renaissance, the prophet of Indian nationalism, and the father of modern India.",
+      "hi": "राजा राममोहन राय को भारतीय पुनर्जागरण का पिता, भारतीय राष्ट्रवाद का पैगंबर और आधुनिक भारत का पिता कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_2_6",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who is called the 'Prophet of New India'?",
+      "hi": "‘नवभारत का पैगंबर’ कौन कहलाता है?"
+    },
+    "options": {
+      "en": [
+        "Raja Rammohan Roy",
+        "Dayanand Saraswati",
+        "Dadabhai Naoroji",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "राजा राममोहन राय",
+        "दयानंद सरस्वती",
+        "दादाभाई नौरोजी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Raja Rammohan Roy is referred to as the 'Prophet of New India' (Navbharat ka Paigambar) due to his pioneering role in social and religious reforms.",
+      "hi": "राजा राममोहन राय को सामाजिक और धार्मिक सुधारों में उनकी अग्रणी भूमिका के कारण 'नवभारत का पैगंबर' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_3_7",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was the founder of 'Atmiya Sabha'?",
+      "hi": "निम्नलिखित में कौन ‘आत्मीय सभा’ के संस्थापक थे?"
+    },
+    "options": {
+      "en": [
+        "Raja Rammohan Roy",
+        "Swami Dayanand Saraswati",
+        "Swami Vivekananda",
+        "Aurobindo Ghosh"
+      ],
+      "hi": [
+        "राजा राममोहन राय",
+        "स्वामी दयानंद सरस्वती",
+        "स्वामी विवेकानंद",
+        "अरबिंद घोष"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Raja Rammohan Roy founded the Atmiya Sabha in 1815 to propagate monotheism in Hinduism and oppose idol worship.",
+      "hi": "राजा राममोहन राय ने हिंदू धर्म में एकेश्वरवाद का प्रचार करने और मूर्तिपूजा का विरोध करने के लिए 1815 में आत्मीय सभा की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_4_8",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Brahmo Samaj was established in the year-",
+      "hi": "ब्रह्म समाज की स्थापना हुई थी‚ वर्ष-"
+    },
+    "options": {
+      "en": [
+        "1827",
+        "1829",
+        "1831",
+        "1843",
+        "None of the above"
+      ],
+      "hi": [
+        "1827",
+        "1829",
+        "1831",
+        "1843",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Raja Rammohan Roy established 'Brahma Sabha' on August 20, 1828, which was later known as Brahmo Samaj. Since 1828 is not in the options, the question is starred.",
+      "hi": "राजा राममोहन राय ने 20 अगस्त 1828 को 'ब्रह्म सभा' की स्थापना की थी, जिसे बाद में ब्रह्म समाज के नाम से जाना गया। चूंकि 1828 विकल्पों में नहीं है, इसलिए प्रश्न को स्टार-चिह्नित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_5_9",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Brahmo Samaj was established by Raja Rammohan Roy in-",
+      "hi": "राजा राममोहन राय द्वारा ब्रह्म समाज की स्थापना की गई-"
+    },
+    "options": {
+      "en": [
+        "1816 AD",
+        "1820 AD",
+        "1828 AD",
+        "1830 AD"
+      ],
+      "hi": [
+        "1816 ई. में",
+        "1820 ई. में",
+        "1828 ई. में",
+        "1830 ई. में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Raja Rammohan Roy established the Brahma Sabha in 1828, which later became the Brahmo Samaj.",
+      "hi": "राजा राममोहन राय ने 1828 में ब्रह्म सभा की स्थापना की थी, जो बाद में ब्रह्म समाज बना।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_6_10",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who declared 'Sati' illegal?",
+      "hi": "‘सती’ को गैर-कानूनी किसने घोषित किया?"
+    },
+    "options": {
+      "en": [
+        "Warren Hastings",
+        "William Bentinck",
+        "Cornwallis",
+        "Curzon",
+        "More than one of the above"
+      ],
+      "hi": [
+        "वॉरेन हेस्टिंग्स",
+        "विलियम बेंटिक",
+        "कार्नवालिस",
+        "कर्जन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord William Bentinck banned the Sati practice through the Bengal Sati Regulation, 1829 (Regulation XVII).",
+      "hi": "लॉर्ड विलियम बेंटिक ने बंगाल सती विनियमन, 1829 (नियम-17) के माध्यम से सती प्रथा पर प्रतिबंध लगा दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_7_11",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of 'Prarthana Samaj'?",
+      "hi": "‘प्रार्थना समाज’ के संस्थापक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Atmaram Pandurang",
+        "Tilak",
+        "Annie Besant",
+        "Ras Bihari Ghosh"
+      ],
+      "hi": [
+        "आत्माराम पांडुरंग",
+        "तिलक",
+        "एनी बेसेंट",
+        "रासबिहारी घोष"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Prarthana Samaj was founded in 1867 in Bombay by Atmaram Pandurang with the inspiration of Acharya Keshav Chandra Sen.",
+      "hi": "प्रार्थना समाज की स्थापना 1867 में बंबई में आचार्य केशव चंद्र सेन की प्रेरणा से आत्माराम पांडुरंग द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_8_12",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "During the Indian freedom struggle, who founded the Prarthana Samaj?",
+      "hi": "भारतीय स्वतंत्रता संग्राम के दौरान‚ प्रार्थन ा समाज की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Atmaram Pandurang",
+        "Gopal Hari Deshmukh",
+        "Ishwar Chandra Vidyasagar",
+        "Keshav Chandra Sen"
+      ],
+      "hi": [
+        "आत्माराम पांडुरंग",
+        "गोपाल हरि देशमुख",
+        "ईश्वरचंद विद्यासागर",
+        "केशवचंद्र सेन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Atmaram Pandurang founded the Prarthana Samaj in 1867 in Bombay.",
+      "hi": "आत्माराम पांडुरंग ने 1867 में बंबई में प्रार्थना समाज की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p75_9_13",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who was the best representative of 'New-Hinduism' in the latter half of the nineteenth century?",
+      "hi": "उन्‍नीसवीं शताब्दी के उत्तरार्द्ध में ‘नव हिंदूवाद‚ (New-Hinduism) के सर्वश्रेष्ठ प्रतिनिधि थे-"
+    },
+    "options": {
+      "en": [
+        "Ramakrishna Paramhansa",
+        "Swami Vivekananda",
+        "Bankim Chandra Chatterjee",
+        "Raja Rammohan Roy"
+      ],
+      "hi": [
+        "रामकृष्ण परमहंस",
+        "स्वामी विवेकानंद",
+        "बंकिम चंद्र चटर्जी",
+        "राजा राममोहन राय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Swami Vivekananda is considered the best representative of New-Hinduism, who established the Ramakrishna Mission in 1897.",
+      "hi": "स्वामी विवेकानंद को नव-हिंदूवाद का सर्वश्रेष्ठ प्रतिनिधि माना जाता है, जिन्होंने 1897 में रामकृष्ण मिशन की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p76_1_14",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "27.12.2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who among the following participated in the Parliament of Religions held in Chicago in 1893?",
+      "hi": "इनमें से किसने 1893 में शिकागो में आयोजित धर्म संसद में भाग लिया?"
+    },
+    "options": {
+      "en": [
+        "Dayanand Saraswati",
+        "Swami Vivekananda",
+        "Mahatma Gandhi",
+        "Raja Rammohan Roy",
+        "More than one of the above"
+      ],
+      "hi": [
+        "दयानंद सरस्वती",
+        "स्वामी विवेकानंद",
+        "महात्मा गांधी",
+        "राजा राममोहन राय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Swami Vivekananda represented India at the Parliament of the World's Religions in Chicago in 1893. His speech introduced Indian culture and philosophy to the Western world.",
+      "hi": "स्वामी विवेकानंद ने 1893 में शिकागो में आयोजित विश्व धर्म संसद में भारत का प्रतिनिधित्व किया था। उनके भाषण ने पश्चिमी दुनिया के सामने भारतीय संस्कृति और दर्शन को प्रस्तुत किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p76_2_15",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "In which year did Swami Vivekananda establish the Ramakrishna Mission?",
+      "hi": "स्वामी विवेकानंद ने रामकृष्ण मिशन की स्थापना की, वर्ष-"
+    },
+    "options": {
+      "en": [
+        "1861",
+        "1891",
+        "1893",
+        "1897"
+      ],
+      "hi": [
+        "1861 में",
+        "1891 में",
+        "1893 में",
+        "1897 में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Swami Vivekananda established the Ramakrishna Mission on May 1, 1897, in memory of his guru, Ramakrishna Paramhansa.",
+      "hi": "स्वामी विवेकानंद ने 1 मई, 1897 ई. में अपने गुरु रामकृष्ण परमहंस की स्मृति में रामकृष्ण मिशन की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p76_3_16",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "19.07.2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "By whom was the spiritual direction of nationalism popularized?",
+      "hi": "राष्ट्रवाद की आध्यात्मिक दिशा किसके द्वारा लोकप्रिय बनाई?"
+    },
+    "options": {
+      "en": [
+        "Swami Shraddhanand",
+        "Raja Rammohan Roy",
+        "Swami Vivekananda",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "स्वामी श्रद्धानंद",
+        "राजा राममोहन राय",
+        "स्वामी विवेकानंद",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Swami Vivekananda adopted a spiritual approach to nationalism. Subhash Chandra Bose called him the 'Spiritual Father of the Modern Nationalist Movement'.",
+      "hi": "स्वामी विवेकानंद ने राष्ट्रवाद के प्रति आध्यात्मिक दृष्टिकोण अपनाया था। सुभाष चंद्र बोस ने उन्हें 'आधुनिक राष्ट्रवादी आंदोलन का आध्यात्मिक पिता' कहा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p76_4_17",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was established by Dayanand Saraswati?",
+      "hi": "दयानंद सरस्वती द्वारा स्थापित है-"
+    },
+    "options": {
+      "en": [
+        "Brahmo Samaj",
+        "Arya Samaj",
+        "Prarthana Samaj",
+        "Bahujan Samaj"
+      ],
+      "hi": [
+        "ब्रह्म समाज",
+        "आर्य समाज",
+        "प्रार्थना समाज",
+        "बहुजन समाज"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dayanand Saraswati founded the Arya Samaj in 1875 in Bombay. Its main objective was to revive the ancient Vedic religion.",
+      "hi": "दयानंद सरस्वती ने 1875 ई. में बंबई में आर्य समाज की स्थापना की थी। इसका मुख्य उद्देश्य प्राचीन वैदिक धर्म की पुनः स्थापना करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p76_5_18",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Arya Samaj established by Swami Dayanand?",
+      "hi": "स्वामी दयानंद द्वारा आर्य समाज की स्थापना की गई-"
+    },
+    "options": {
+      "en": [
+        "1820",
+        "1828",
+        "1830",
+        "1875"
+      ],
+      "hi": [
+        "1820 ई. में",
+        "1828 ई. में",
+        "1830 ई. में",
+        "1875 ई. में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Swami Dayanand Saraswati founded the Arya Samaj in 1875 in Bombay.",
+      "hi": "स्वामी दयानंद सरस्वती ने 1875 ई. में बंबई में आर्य समाज की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p76_6_19",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "14.02.2021",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who established the 'Arya Samaj'?",
+      "hi": "‘आर्य समाज’ की स्थापना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Ranade",
+        "Ramabai Pandita",
+        "Dayanand Saraswati",
+        "Swami Vivekananda",
+        "More than one of the above"
+      ],
+      "hi": [
+        "रानाडे",
+        "रामाबाई पंडिता",
+        "दयानंद सरस्वती",
+        "स्वामी विवेकानंद",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Arya Samaj was founded by Swami Dayanand Saraswati in 1875.",
+      "hi": "आर्य समाज की स्थापना 1875 में स्वामी दयानंद सरस्वती द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p77_2_21",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who founded the 'Satyashodhak Samaj'?",
+      "hi": "‘सत्यशोधक समाज’ की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Dayanand Saraswati",
+        "Jyotiba Phule",
+        "Gandhiji",
+        "Dr. Baba Saheb Ambedkar",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "दयानंद सरस्वती",
+        "ज्योतिबा फुले",
+        "गांधीजी",
+        "डॉ. बाबा साहेब अंबेडकर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Jyotiba Phule founded the Satyashodhak Samaj in 1873 to promote social justice and equality for lower castes.",
+      "hi": "1873 ई. में सत्यशोधक समाज की स्थापना ज्योतिबा फुले ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p77_3_22",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The women's movement in India started with the inspiration of:",
+      "hi": "भारत में नारी-आंदोलन इनकी प्रेरणा से प्रारंभ हुआ-"
+    },
+    "options": {
+      "en": [
+        "Padmabai Ranade",
+        "Annie Besant",
+        "Sarojini Naidu",
+        "Jyotiba Phule"
+      ],
+      "hi": [
+        "पद्माबाई रानाडे",
+        "एनी बेसेंट",
+        "सरोजिनी नायडू",
+        "ज्योतिबा फुले"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the options, the women's movement in India started with the inspiration of Jyotiba Phule, who opened the first school for girls in 1848. Ramabai Ranade is also considered a source of inspiration for the women's movement in modern India, and the commission had starred this question as the options were ambiguous.",
+      "hi": "प्रश्नगत विकल्पों के अनुसार भारत में नारी-आंदोलन ज्योतिबा फुले की प्रेरणा से प्रारंभ हुआ। आधुनिक भारत में महिला आंदोलन की प्रेरणा स्रोत रमाबाई रानाडे रही हैं, लेकिन बिहार लोक सेवा आयोग ने इसे तारांकित किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p77_4_23",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Who founded the 'Theosophical Society'?",
+      "hi": "‘थियोसोफिकल सोसाइटी’ की स्थापना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Madam H.P. Blavatsky",
+        "Raja Rammohan Roy",
+        "Mahatma Gandhi",
+        "Swami Vivekananda"
+      ],
+      "hi": [
+        "मैडम एच.पी. ब्लावट्स्की",
+        "राजा राममोहन राय",
+        "महात्मा गांधी",
+        "स्वामी विवेकानंद"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Theosophical Society was founded in 1875 in New York by Madam H.P. Blavatsky, Colonel Olcott, and William Quan Judge. Its headquarters were later established at Adyar near Madras in 1882.",
+      "hi": "‘थियोसोफिकल सोसाइटी’ की स्थापना 1875 ई. में न्यूयॉर्क में मैडम एच.पी. ब्लावट्स्की, कर्नल अल्कॉट एवं विलियम क्वान जज द्वारा की गई थी। इसका मुख्यालय 1882 ई. में मद्रास के पास अडयार में स्थापित किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p77_6_25",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Identify the correct combination for Prarthana Samaj, Young India, Lokhitwadi, Satyashodhak Samaj, and Rahnumai Mazdayasan Sabha:<br>Select the correct answer using the code given below:",
+      "hi": "प्रार्थना समाज, यंग इंडिया, लोकहितवादी, सत्यशोधक समाज, रहनुमाई मजदायसन सभा के लिए निम्न विकल्पों में से सही संयोजन पहचानिए-"
+    },
+    "options": {
+      "en": [
+        "Gopal Hari Deshmukh, Atmaram Pandurang, Mohandas Karamchand Gandhi, Jyotiba Phule, Naoroji Furdonji",
+        "Atmaram Pandurang, Mohandas Karamchand Gandhi, Gopal Hari Deshmukh, Jyotiba Phule, Naoroji Furdonji",
+        "Atmaram Pandurang, Jyotiba Phule, Mohandas Karamchand Gandhi, Gopal Hari Deshmukh, Naoroji Furdonji",
+        "Naoroji Furdonji, Atmaram Pandurang, Mohandas Karamchand Gandhi, Gopal Hari Deshmukh, Jyotiba Phule",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गोपाल हरि देशमुख, आत्माराम पांडुरंग, मोहनदास करमचंद गांधी, ज्योतिबा फुले, नौरोजी फुरदोनजी",
+        "आत्माराम पांडुरंग, मोहनदास करमचंद गांधी, गोपाल हरि देशमुख, ज्योतिबा फुले, नौरोजी फुरदोनजी",
+        "आत्माराम पांडुरंग, ज्योतिबा फुले, मोहनदास करमचंद गांधी, गोपाल हरि देशमुख, नौरोजी फुरदोनजी",
+        "नौरोजी फुरदोनजी, आत्माराम पांडुरंग, मोहनदास करमचंद गांधी, गोपाल हरि देशमुख, ज्योतिबा फुले",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Prarthana Samaj was founded by Atmaram Pandurang (1867), Young India was associated with Mahatma Gandhi, Gopal Hari Deshmukh was known as 'Lokhitwadi', Satyashodhak Samaj was founded by Jyotiba Phule (1873), and Rahnumai Mazdayasan Sabha was founded by Naoroji Furdonji (1851).",
+      "hi": "प्रार्थना समाज की स्थापना आत्माराम पांडुरंग (1867) ने की, यंग इंडिया महात्मा गांधी से संबंधित है, गोपाल हरि देशमुख ‘लोकहितवादी’ थे, सत्यशोधक समाज की स्थापना ज्योतिबा फुले (1873) ने की और रहनुमाई मजदायसन सभा की स्थापना नौरोजी फुरदोनजी (1851) ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p77_7_26",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "'Nai-Dhobi Band' was a form of social boycott, which in 1919:",
+      "hi": "‘नाई-धोबी बंद’ सामाजिक बायकाट का एक स्वरूप था, जो 1919 में-"
+    },
+    "options": {
+      "en": [
+        "Was started by farmers in Pratapgarh district",
+        "Was a movement started by sadhus for the upliftment of lower castes",
+        "Was a step taken by landlords against lower castes in villages",
+        "Was a movement by lower castes against contractors"
+      ],
+      "hi": [
+        "किसानों द्वारा प्रतापगढ़ जिले में चलाया गया था",
+        "साधुओं द्वारा चलाया गया आंदोलन जिससे निम्न जाति के लोगों का उद्धार हो सके",
+        "जमींदारों द्वारा गांव के निम्न जाति के विरुद्ध उठाया गया कदम",
+        "निम्न जाति द्वारा ठेकेदारों के विरुद्ध उठाया गया आंदोलन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 'Nai-Dhobi Band' (barber-washerman strike) was a social boycott movement started by farmers in the Pratapgarh district of Uttar Pradesh in 1919 to protest against the oppressive practices of landlords.",
+      "hi": "‘नाई-धोबी बंद’ सामाजिक बहिष्कार का एक स्वरूप था, जिसे 1919 में उत्तर प्रदेश के प्रतापगढ़ जिले में किसानों द्वारा जमींदारों के अत्याचारों के विरुद्ध चलाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p78_1_26",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The 'Nai-Dhobi Band' was a form of social boycott that took place in 1919 in-",
+      "hi": "'नाई-धोबी बंद' सामाजिक बायकाट का एक स्वरूप था, जो 1919 में-"
+    },
+    "options": {
+      "en": [
+        "Pratapgarh district by the farmers",
+        "An agitation led by sadhus for the upliftment of lower castes",
+        "A step taken by landlords against the lower castes of the village",
+        "An agitation by lower castes against contractors"
+      ],
+      "hi": [
+        "किसानों द्वारा प्रतापगढ़ जिले में चलाया गया था",
+        "साधुओं द्वारा चलाया गया आंदोलन जिससे निम्न जाति के लोगों का उद्धार हो सके",
+        "जमींदारों द्वारा गांव के निम्न जाति के विरुद्ध उठाया गया कदम",
+        "निम्न जाति द्वारा ठेकेदारों के विरुद्ध उठाया गया आंदोलन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 'Nai-Dhobi Band' was a social boycott movement organized by farmers in Pratapgarh district in 1919. It was later strengthened by the leadership of Baba Ramchandra.",
+      "hi": "'नाई-धोबी बंद' 1919 में प्रतापगढ़ जिले के किसानों द्वारा संगठित एक सामाजिक बहिष्कार आंदोलन था। बाद में बाबा रामचंद्र के नेतृत्व में यह आंदोलन और अधिक मजबूत हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p78_2_27",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Due to the demand for the right to enter temples, severe riots occurred in Tirunelveli in 1899, caused by which community?",
+      "hi": "किसके द्वारा मंदिरों में प्रवेश के अधिकार की मांग की प्रस्तुति के कारण 1899 में तिरुनेलवेली में भयंकर दंगे हुए थे?"
+    },
+    "options": {
+      "en": [
+        "Okaling",
+        "Nadar",
+        "Mahar",
+        "Pali"
+      ],
+      "hi": [
+        "ओकालिंग",
+        "नाडार",
+        "महार",
+        "पाली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In June 1899, severe riots occurred in Tirunelveli, Tamil Nadu, as the Nadar community had been demanding the right to worship in temples for a long time. The conflict escalated between the Nadar and Maravan communities.",
+      "hi": "जून 1899 में तिरुनेलवेली (तमिलनाडु) में भयंकर दंगे हुए थे, क्योंकि नाडार समुदाय लंबे समय से मंदिर में पूजा के अधिकार की मांग कर रहा था। यह दंगा नाडार और मरावर समुदाय के बीच संघर्ष के कारण हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p78_3_28",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was Saradamani?",
+      "hi": "शारदामणि कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Wife of Raja Rammohan Roy",
+        "Wife of Ramakrishna Paramahansa",
+        "Mother of Vivekananda",
+        "Daughter of Keshab Chandra Sen"
+      ],
+      "hi": [
+        "राजा राममोहन राय की पत्नी",
+        "रामकृष्ण परमहंस की पत्नी",
+        "विवेकानंद की मां",
+        "केशवचंद्र सेन की पुत्री"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Saradamani Mukhopadhyay, known as Sarada Devi, was married to Ramakrishna Paramahansa in 1859 when she was about 5 years old.",
+      "hi": "शारदामणि मुखोपाध्याय, जिन्हें शारदा देवी के नाम से जाना जाता है, का विवाह 1859 ई. में लगभग 5 वर्ष की आयु में रामकृष्ण परमहंस से हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p78_4_29",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "'Satyarth Prakash' was written by-",
+      "hi": "'सत्यार्थ प्रकाश' की रचना की गई थी-"
+    },
+    "options": {
+      "en": [
+        "Raja Rammohan Roy",
+        "Mahatma Gandhi",
+        "Swami Vivekananda",
+        "Swami Dayanand Saraswati"
+      ],
+      "hi": [
+        "राजा राममोहन राय द्वारा",
+        "महात्मा गांधी द्वारा",
+        "स्वामी विवेकानंद द्वारा",
+        "स्वामी दयानंद सरस्वती द्वारा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Swami Dayanand Saraswati, who founded the Arya Samaj in 1875, authored the famous book 'Satyarth Prakash'.",
+      "hi": "स्वामी दयानंद सरस्वती ने 1875 ई. में बंबई में आर्य समाज की स्थापना की थी। उनके विचार उनकी प्रसिद्ध पुस्तक 'सत्यार्थ प्रकाश' में वर्णित हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p78_5_30",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who founded the 'Poona Sarvajanik Sabha'?",
+      "hi": "'पूना सार्वजनिक सभा' की स्थापना की थी-"
+    },
+    "options": {
+      "en": [
+        "Mahadev Govind Ranade in 1858",
+        "Mahadev Govind Ranade in 1870",
+        "Pandita Ramabai Ranade in 1870",
+        "Surendranath Banerjee in 1870",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1858 ई. में महादेव गोविंद रानाडे ने",
+        "1870 ई. में महादेव गोविंद रानाडे ने",
+        "1870 ई. में पंडिता रमाबाई रानाडे ने",
+        "1870 ई. में सुरेंद्रनाथ बनर्जी ने",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Poona Sarvajanik Sabha was founded in 1870 with the cooperation of S.H. Sathe, S.H. Chiplunkar, and G.V. Joshi. M.G. Ranade joined in 1871 and provided exceptional leadership.",
+      "hi": "'पूना सार्वजनिक सभा' की स्थापना 1870 ई. में एस.एच. साठे, एस.एच. चिपलुणकर, जी.वी. जोशी आदि के सहयोग से की गई थी। रानाडे 1871 ई. में इससे जुड़े और इसे विलक्षण नेतृत्व प्रदान किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p78_6_31",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Who founded the Servants of India Society in 1905?",
+      "hi": "वर्ष 1905 में सर्वेंट्स ऑफ इंडिया सोसाइटी की स्थापना किसके द्वारा की गई?"
+    },
+    "options": {
+      "en": [
+        "Surendranath Banerjee",
+        "Bipin Chandra Pal",
+        "Mahadev Govind Ranade",
+        "Gopal Krishna Gokhale",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सुरेंद्रनाथ बनर्जी",
+        "बिपिन चंद्र पाल",
+        "महादेव गोविंद रानाडे",
+        "गोपाल कृष्ण गोखले",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905 to train missionaries for the service of India and to promote the interests of the Indian people constitutionally.",
+      "hi": "गोपाल कृष्ण गोखले ने 1905 ई. में पूना में भारत सेवक समाज (Servants of India Society) की स्थापना की, जिसका उद्देश्य भारत सेवा के लिए प्रचारक तैयार करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p78_7_32",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who founded the 'Bharat Sevak Samaj' (Servants of India Society)?",
+      "hi": "'भारत सेवक समाज' की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Lala Lajpat Rai",
+        "Bipin Chandra Pal",
+        "Gopal Krishna Gokhale",
+        "Bhagat Singh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लाला लाजपत राय",
+        "बिपिनचंद्र पाल",
+        "गोपाल कृष्ण गोखले",
+        "भगत सिंह",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Gopal Krishna Gokhale founded the Servants of India Society (Bharat Sevak Samaj) in 1905.",
+      "hi": "गोपाल कृष्ण गोखले ने 1905 ई. में भारत सेवक समाज (Servants of India Society) की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p79_1_33",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Organization) -<br>List-II (Founder)<br>A. Servants of India Society - 1. Debendranath Tagore<br>B. Tattvabodhini Sabha -<br>2. Gopal Krishna Gokhale<br>C. Atmiya Sabha -<br>3. Rammohan Roy<br>-<br>4. Keshab Chandra Sen",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:<br>सूची-I (संस्था) -<br>सूची-II (संस्थापक)<br>A. भारत सेवक समाज - 1. देबेन्द्रनाथ टैगोर<br>B. तत्त्वबोधिनी सभा -<br>2. गोपाल कृष्ण गोखले<br>C. आत्मीय सभा -<br>3. राममोहन राय<br>-<br>4. केशवचन्द्र सेन"
+    },
+    "options": {
+      "en": [
+        "A-2, B-1, C-3",
+        "A-2, B-4, C-3",
+        "A-1, B-2, C-3",
+        "A-1, B-4, C-3"
+      ],
+      "hi": [
+        "A-2, B-1, C-3",
+        "A-2, B-4, C-3",
+        "A-1, B-2, C-3",
+        "A-1, B-4, C-3"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Servants of India Society was founded by Gopal Krishna Gokhale in 1905. Tattvabodhini Sabha was founded by Debendranath Tagore in 1839. Atmiya Sabha was established by Raja Rammohan Roy in 1815.",
+      "hi": "भारत सेवक समाज की स्थापना गोपाल कृष्ण गोखले ने 1905 में की थी। तत्त्वबोधिनी सभा की स्थापना देबेन्द्रनाथ टैगोर ने 1839 में की थी। आत्मीय सभा की स्थापना राजा राममोहन राय ने 1815 में की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p79_2_34",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Match the list of social reformers (List-I) with their societies (List-II) and select the correct answer from the code given below:<br>List-I -<br>List-II<br>a. Brahmo Samaj - i. Vishnu Shastri Pandit<br>b. Ramakrishna Mission - ii. Swami Vivekananda<br>c. Servants of India Society - iii. Raja Rammohan Roy<br>d. Widow Remarriage Society - iv. Gopal Krishna Gokhale",
+      "hi": "समाज सुधारकों की<br>सूची-I को उनके समाजों की<br>सूची-II से सुमेलित करें और नीचे दिए गए कोड से उत्तर चुनें:<br>सूची-I -<br>सूची-II<br>a. ब्रह्म समाज - i. विष्णु शास्त्री पंडित<br>b. रामकृष्ण मिशन - ii. स्वामी विवेकानंद<br>c. सर्वेंट्स ऑफ इंडिया सोसाइटी - iii. राजा राममोहन राय<br>d. विधवा विवाह समाज - iv. गोपाल कृष्ण गोखले"
+    },
+    "options": {
+      "en": [
+        "a-iii, b-i, c-ii, d-iv",
+        "a-iii, b-ii, c-iv, d-i",
+        "a-iii, b-ii, c-i, d-iv",
+        "None of the above"
+      ],
+      "hi": [
+        "a-iii, b-i, c-ii, d-iv",
+        "a-iii, b-ii, c-iv, d-i",
+        "a-iii, b-ii, c-i, d-iv",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Brahmo Samaj was founded by Raja Rammohan Roy. Ramakrishna Mission was established by Swami Vivekananda. Servants of India Society was founded by Gopal Krishna Gokhale. Widow Remarriage Society was associated with Vishnu Shastri Pandit.",
+      "hi": "ब्रह्म समाज की स्थापना राजा राममोहन राय ने की थी। रामकृष्ण मिशन की स्थापना स्वामी विवेकानंद ने की थी। सर्वेंट्स ऑफ इंडिया सोसाइटी की स्थापना गोपाल कृष्ण गोखले ने की थी। विधवा विवाह समाज विष्णु शास्त्री पंडित से संबंधित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p79_3_1",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who founded the Bombay Presidency Association?",
+      "hi": "बंबई प्रेसीडेंसी एसोसिएशन की स्थापना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Ferozeshah Mehta",
+        "K.T. Telang",
+        "W.C. Banerjee",
+        "Tayabji",
+        "More than one of the above"
+      ],
+      "hi": [
+        "फिरोजशाह मेहता",
+        "के.टी. तैलंग",
+        "डब्ल्यू.सी. बनर्जी",
+        "तैयबजी",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Bombay Presidency Association was founded in 1885 by Ferozeshah Mehta, K.T. Telang, and Badruddin Tyabji. Since multiple founders are listed, the correct answer is 'More than one of the above'.",
+      "hi": "बंबई प्रेसीडेंसी एसोसिएशन की स्थापना 1885 में फिरोजशाह मेहता, के.टी. तैलंग और बदरुद्दीन तैयबजी ने की थी। चूंकि इसमें एक से अधिक संस्थापक शामिल हैं, इसलिए सही उत्तर 'उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p79_4_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Indian Association?",
+      "hi": "भारत संघ (Indian Association) के संस्थापक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Dadabhai Naoroji",
+        "Bal Gangadhar Tilak",
+        "A.O. Hume",
+        "Surendranath Banerjee"
+      ],
+      "hi": [
+        "दादाभाई नौरोजी",
+        "बाल गंगाधर तिलक",
+        "ए.ओ. ह्यूम",
+        "सुरेंद्रनाथ बनर्जी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Indian Association was founded in Calcutta on July 26, 1876, by Surendranath Banerjee with the support of Anand Mohan Bose.",
+      "hi": "इंडियन एसोसिएशन की स्थापना 26 जुलाई, 1876 को कलकत्ता में सुरेंद्रनाथ बनर्जी ने आनंद मोहन बोस के सहयोग से की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p79_5_3",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who led the Indian Association?",
+      "hi": "इंडियन एसोसिएशन का नेतृत्व किसने किया था?"
+    },
+    "options": {
+      "en": [
+        "Surendranath Banerjee",
+        "Anand Mohan Bose",
+        "Dwarkanath Ganguly",
+        "R.C. Dutt",
+        "More than one of the above"
+      ],
+      "hi": [
+        "सुरेंद्रनाथ बनर्जी",
+        "आनंद मोहन बोस",
+        "द्वारकानाथ गांगुली",
+        "आर.सी. दत्त",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Indian Association was founded by both Surendranath Banerjee and Anand Mohan Bose, and both were key leaders of the organization.",
+      "hi": "इंडियन एसोसिएशन की स्थापना सुरेंद्रनाथ बनर्जी और आनंद मोहन बोस दोनों ने मिलकर की थी, और दोनों ही इस संस्था के प्रमुख नेता थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p79_6_4",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who founded the Indian Association in 1876?",
+      "hi": "1876 ई. में इंडियन एसोसिएशन की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Surendranath Banerjee",
+        "Chittaranjan Das",
+        "W.C. Banerjee",
+        "Aurobindo Ghosh",
+        "None of the above"
+      ],
+      "hi": [
+        "सुरेंद्रनाथ बनर्जी",
+        "चितरंजन दास",
+        "डब्ल्यू.सी. बनर्जी",
+        "अरबिंद घोष",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Indian Association was established in 1876 by Surendranath Banerjee and Anand Mohan Bose.",
+      "hi": "इंडियन एसोसिएशन की स्थापना 1876 में सुरेंद्रनाथ बनर्जी और आनंद मोहन बोस द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_1_5",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Which was the most prominent organization before the National Congress?",
+      "hi": "राष्ट्रीय कांग्रेस से पूर्व सबसे प्रमुख संस्था थी-"
+    },
+    "options": {
+      "en": [
+        "Bengal British India Society",
+        "East India Association",
+        "Young Bengal Association",
+        "Indian Association of Calcutta"
+      ],
+      "hi": [
+        "बंगाल ब्रिटिश इंडिया सोसाइटी",
+        "ईस्ट इंडिया एसोसिएशन",
+        "यंग बंगाल एसोसिएशन",
+        "इंडियन एसोसिएशन ऑफ कलकत्ता"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Indian Association of Calcutta, founded in 1876 by Surendranath Banerjee and Ananda Mohan Bose, was the most significant political organization before the Indian National Congress.",
+      "hi": "1876 में सुरेंद्रनाथ बनर्जी और आनंद मोहन बोस द्वारा स्थापित इंडियन एसोसिएशन ऑफ कलकत्ता, भारतीय राष्ट्रीय कांग्रेस से पूर्व की सबसे महत्वपूर्ण राजनीतिक संस्था थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_2_6",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Madras Mahajan Sabha established?",
+      "hi": "मद्रास महाजन सभा की स्थापना की गई, वर्ष-"
+    },
+    "options": {
+      "en": [
+        "1880",
+        "1881",
+        "1882",
+        "1883",
+        "None of the above"
+      ],
+      "hi": [
+        "1880 में",
+        "1881 में",
+        "1882 में",
+        "1883 में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Madras Mahajan Sabha was established in May 1884 by M. Veeraraghavachari, G. Subramaniam Iyer, P. Anandacharlu, and S. Ramaswami Mudaliar. Since 1884 is not in the options, the question is starred.",
+      "hi": "मद्रास महाजन सभा की स्थापना मई 1884 में एम. वीरराघवाचारी, जी. सुब्रमण्यम अय्यर, पी. आनंद चारलू और एस. रामास्वामी मुदलियार द्वारा की गई थी। 1884 विकल्प में न होने के कारण इसे स्टार-चिह्नित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_3_7",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Match the list of pre-Congress organizations (List-I) with their leaders (List-II) and select the correct answer using the code given below:<br>List-I (Organization) ---<br>List-II (Leader)<br>a. Indian Association --- i. Dadabhai Naoroji<br>b. Madras Mahajan Sabha --- ii. M. Veeraraghavachari<br>c. Bombay Presidency Association --- iii. Justice Ranade<br>d. Poona Sarvajanik Sabha --- iv. Surendranath Banerjee",
+      "hi": "कांग्रेस-पूर्व संगठनों की<br>सूची-I को उनके नेताओं की<br>सूची-II से मिलाएं और नीचे दिए गए कोड से उत्तर चुनें:<br>सूची-I (संगठन) ---<br>सूची-II (नेता)<br>a. इंडियन एसोसिएशन --- i. दादाभाई नौरोजी<br>b. मद्रास महाजन सभा --- ii. एम. वीरराघवाचारी<br>c. बॉम्बे प्रेसीडेंसी एसोसिएशन --- iii. जस्टिस रानाडे<br>d. पूना सार्वजनिक सभा --- iv. सुरेंद्रनाथ बनर्जी"
+    },
+    "options": {
+      "en": [
+        "a-iv, b-ii, c-i, d-iii",
+        "a-ii, b-iii, c-i, d-iv",
+        "a-i, b-iv, c-ii, d-iii",
+        "None of the above"
+      ],
+      "hi": [
+        "a-iv, b-ii, c-i, d-iii",
+        "a-ii, b-iii, c-i, d-iv",
+        "a-i, b-iv, c-ii, d-iii",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The correct matches are: Indian Association (Surendranath Banerjee), Madras Mahajan Sabha (M. Veeraraghavachari), Bombay Presidency Association (Pherozeshah Mehta), and Poona Sarvajanik Sabha (Mahadev Govind Ranade).",
+      "hi": "सही सुमेलन है: इंडियन एसोसिएशन (सुरेंद्रनाथ बनर्जी), मद्रास महाजन सभा (एम. वीरराघवाचारी), बॉम्बे प्रेसीडेंसी एसोसिएशन (फिरोजशाह मेहता) और पूना सार्वजनिक सभा (महादेव गोविंद रानाडे)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_4_1",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "How many delegates participated in the first session of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के प्रथम अधिवेशन में कितने प्रतिनिधियों ने भाग लिया?"
+    },
+    "options": {
+      "en": [
+        "52",
+        "62",
+        "72",
+        "82"
+      ],
+      "hi": [
+        "52",
+        "62",
+        "72",
+        "82"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The first session of the Indian National Congress was held in December 1885 at Gokuldas Tejpal Sanskrit College, Bombay, with 72 delegates participating.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस का प्रथम अधिवेशन दिसंबर 1885 में बंबई के गोकुलदास तेजपाल संस्कृत कॉलेज में आयोजित हुआ था, जिसमें कुल 72 प्रतिनिधियों ने भाग लिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_5_2",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "At which place was the first session of the Indian National Congress held in 1885?",
+      "hi": "1885 ई. में भारतीय राष्ट्रीय कांग्रेस का प्रथम अधिवेशन किस स्थान पर हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Calcutta",
+        "Bombay",
+        "Jaipur",
+        "Madras"
+      ],
+      "hi": [
+        "कलकत्ता",
+        "बंबई",
+        "जयपुर",
+        "मद्रास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The first session of the Indian National Congress was held in Bombay in 1885 under the presidency of W.C. Banerjee.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस का प्रथम अधिवेशन 1885 में बंबई में व्योमेश चंद्र बनर्जी (डब्ल्यू.सी. बनर्जी) की अध्यक्षता में आयोजित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_6_3",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Indian National Congress established?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना की गई, वर्ष-"
+    },
+    "options": {
+      "en": [
+        "1865",
+        "1867",
+        "1885",
+        "1887"
+      ],
+      "hi": [
+        "1865 में",
+        "1867 में",
+        "1885 में",
+        "1887 में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Indian National Congress was established in 1885 by A.O. Hume.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_7_4",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who established the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना की थी-"
+    },
+    "options": {
+      "en": [
+        "A.O. Hume",
+        "Mahatma Gandhi",
+        "Sachchidananda Sinha",
+        "None of the above"
+      ],
+      "hi": [
+        "ए.ओ. ह्यूम ने",
+        "महात्मा गांधी ने",
+        "सच्चिदानन्द सिन्हा",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Indian National Congress was founded in 1885 by A.O. Hume, a retired British officer.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में एक अवकाश प्राप्त अंग्रेज अधिकारी ए.ओ. ह्यूम द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p80_8_5",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के संस्थापक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "William Adam",
+        "A.O. Hume",
+        "Ras Bihari Bose",
+        "Motilal Nehru",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "विलियम एडम",
+        "ए.ओ. ह्यूम",
+        "रासबिहारी बोस",
+        "मोतीलाल नेहरू",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "A.O. Hume is credited as the founder of the Indian National Congress.",
+      "hi": "ए.ओ. ह्यूम को भारतीय राष्ट्रीय कांग्रेस का संस्थापक माना जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_1_6",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The founder of the Indian National Congress was a -",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के संस्थापक थे, एक -"
+    },
+    "options": {
+      "en": [
+        "Non-official civil servant",
+        "Scientist",
+        "Social worker",
+        "Military commander"
+      ],
+      "hi": [
+        "असैनिक सेवक",
+        "विज्ञानी",
+        "सामाजिक कार्यकर्ता",
+        "मिलिट्री कमांडर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Allan Octavian Hume (A.O. Hume), who founded the Indian National Congress in 1885, was a retired British civil servant (non-official civil servant).",
+      "hi": "ए.ओ. ह्यूम, जिन्होंने 1885 में भारतीय राष्ट्रीय कांग्रेस की स्थापना की थी, एक अवकाश प्राप्त अंग्रेज (असैनिक) सिविल सेवक थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_2_7",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "Where was the first session of the Indian National Congress held?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस का प्रथम अधिवेशन कहां हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Calcutta",
+        "Lahore",
+        "Mumbai",
+        "Pune"
+      ],
+      "hi": [
+        "कलकत्ता",
+        "लाहौर",
+        "मुंबई",
+        "पुणे"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The first session of the Indian National Congress was held in Bombay (Mumbai) from December 28-30, 1885, at Gokuldas Tejpal Sanskrit College.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस का प्रथम अधिवेशन 28-30 दिसंबर, 1885 को बंबई (मुंबई) स्थित गोकुलदास तेजपाल संस्कृत कॉलेज में आयोजित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_3_8",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who presided over the second session of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के दूसरे अधिवेशन की अध्यक्षता किसने की?"
+    },
+    "options": {
+      "en": [
+        "Ganesh Agarkar",
+        "Surendranath Banerjee",
+        "Dadabhai Naoroji",
+        "Ferozeshah Mehta"
+      ],
+      "hi": [
+        "गणेश आगरकर",
+        "सुरेंद्रनाथ बनर्जी",
+        "दादाभाई नौरोजी",
+        "फिरोजशाह मेहता"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The second session of the Indian National Congress was held in 1886 at Calcutta, and it was presided over by Dadabhai Naoroji.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस का दूसरा अधिवेशन 1886 ई. में कलकत्ता में हुआ, जिसकी अध्यक्षता दादाभाई नौरोजी ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_4_9",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who was the first woman president of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की प्रथम महिला अध्यक्ष कौन थीं?"
+    },
+    "options": {
+      "en": [
+        "Kasturba Gandhi",
+        "Annie Besant",
+        "Sarojini Naidu",
+        "Bhakti Lakshmi Desai",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कस्तूरबा गांधी",
+        "श्रीमती एनी बेसेंट",
+        "सरोजिनी नायडू",
+        "भक्ति लक्ष्मी देसाई",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Annie Besant was the first woman president of the Indian National Congress, presiding over the 1917 Calcutta session. Sarojini Naidu was the first Indian woman president (1925).",
+      "hi": "एनी बेसेंट भारतीय राष्ट्रीय कांग्रेस की पहली महिला अध्यक्ष थीं (1917, कलकत्ता)। सरोजिनी नायडू कांग्रेस की प्रथम भारतीय महिला अध्यक्ष थीं (1925, कानपुर)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_5_10",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which year did an Indian woman become the president of the Indian National Congress?",
+      "hi": "किस वर्ष में एक भारतीय महिला भारतीय राष्ट्रीय कांग्रेस की अध्यक्ष बनी थीं?"
+    },
+    "options": {
+      "en": [
+        "1917",
+        "1918",
+        "1920",
+        "1924",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1917",
+        "1918",
+        "1920",
+        "1924",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Sarojini Naidu became the first Indian woman president of the Congress in 1925 at the Kanpur session. Since 1925 is not listed among options A to D, the correct choice is (e) None of the above / More than one of the above.",
+      "hi": "सरोजिनी नायडू वर्ष 1925 में कानपुर में हुए कांग्रेस अधिवेशन की प्रथम भारतीय महिला अध्यक्ष बनी थीं। विकल्पों में 1925 न होने के कारण सही उत्तर (e) उपर्युक्त में से कोई नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_6_11",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Indian woman president of the Indian National Congress?",
+      "hi": "इंडियन नेशनल कांग्रेस की प्रथम भारतीय महिला अध्यक्ष कौन थीं?"
+    },
+    "options": {
+      "en": [
+        "Annie Besant",
+        "Sucheta Kripalani",
+        "Sarojini Naidu",
+        "Indira Gandhi"
+      ],
+      "hi": [
+        "श्रीमती एनी बेसेंट",
+        "सुचेता कृपलानी",
+        "सरोजिनी नायडू",
+        "इंदिरा गांधी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sarojini Naidu was the first Indian woman to preside over the Indian National Congress session held in Kanpur in 1925.",
+      "hi": "सरोजिनी नायडू वर्ष 1925 के कानपुर अधिवेशन में कांग्रेस की अध्यक्षता करने वाली प्रथम भारतीय महिला थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_8_13",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "How many Muslim delegates participated in the second session of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के द्वितीय सम्मेलन में कितने मुस्लिम प्रतिनिधियों ने भाग लिया था?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "33",
+        "30",
+        "41",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "2",
+        "33",
+        "30",
+        "41",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The second session of the Congress was held in Calcutta in 1886 under the presidency of Dadabhai Naoroji, where 33 Muslim delegates participated out of 436 total delegates.",
+      "hi": "कांग्रेस के दूसरे अधिवेशन (1886, कलकत्ता) में कुल 436 प्रतिनिधियों ने भाग लिया था, जिनमें मुस्लिम प्रतिनिधियों की संख्या 33 थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_9_14",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Muslim president of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के पहले मुस्लिम अध्यक्ष कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Hasrat Mohani",
+        "Badruddin Tyabji",
+        "Maulana Azad",
+        "More than one of the above"
+      ],
+      "hi": [
+        "हसरत मोहानी",
+        "बदरुद्दीन तैयबजी",
+        "मौलाना आजाद",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Badruddin Tyabji was the first Muslim president of the Indian National Congress, presiding over the third session held in Madras in 1887.",
+      "hi": "बदरुद्दीन तैयबजी भारतीय राष्ट्रीय कांग्रेस के पहले मुस्लिम अध्यक्ष थे, जिन्हें 1887 के मद्रास अधिवेशन के लिए चुना गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p81_10_15",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "",
+    "shift": "",
+    "q": {
+      "en": "Who was the second Muslim president of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के द्वितीय मुस्लिम अध्यक्ष कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Abul Kalam Azad",
+        "Zakir Husain",
+        "Rahimtulla Mohammad Sayani",
+        "Badruddin Tyabji"
+      ],
+      "hi": [
+        "अबुल कलाम आजाद",
+        "जाकिर हुसैन",
+        "रहीमतुल्ला मोहम्मद सयानी",
+        "बदरुद्दीन तैयबजी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Rahimtulla Mohammad Sayani served as the second Muslim president of the Indian National Congress during the 1896 Calcutta session.",
+      "hi": "रहीमतुल्ला मोहम्मद सयानी भारतीय राष्ट्रीय कांग्रेस के दूसरे मुस्लिम अध्यक्ष थे (1896, कलकत्ता अधिवेशन)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p82_1_16",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which session of the Indian National Congress was presided over by Mahatma Gandhi?",
+      "hi": "महात्मा गांधी ने भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन की अध्यक्षता की थी?"
+    },
+    "options": {
+      "en": [
+        "1922",
+        "1924",
+        "1928",
+        "1930",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1922",
+        "1924",
+        "1928",
+        "1930",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi presided over the 39th annual session of the Indian National Congress held at Belgaum in December 1924. In this session, emphasis was given to constructive work and the Gandhi-Nehru-Das Pact was approved.",
+      "hi": "दिसंबर 1924 में बेलगांव में कांग्रेस के 39वें वार्षिक अधिवेशन की अध्यक्षता महात्मा गांधी ने की थी। इस अधिवेशन में गांधीजी के रचनात्मक कार्यों पर बल दिया गया तथा गांधी-नेहरू-दास समझौता अनुमोदित किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p82_2_17",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "''The foundation of the Indian National Congress on the basis of Safety Valve Theory was to save the British government from dangers.'' Which leader expressed this view?",
+      "hi": "सुरक्षा वाल्व सिद्धांत (Safety Valve Principle) के आधार पर भारतीय राष्ट्रीय कांग्रेस की स्थापना ब्रिटिश सरकार को खतरों से बचाने के लिए थी। उपर्युक्त विचार किस नेता के थे?"
+    },
+    "options": {
+      "en": [
+        "C. Rajagopalachari",
+        "Lala Lajpat Rai",
+        "Bipin Chandra Pal",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "सी. राजगोपालाचारी",
+        "लाला लाजपत राय",
+        "बिपिन चंद्र पाल",
+        "इनमें से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Extremist leader Lala Lajpat Rai used the Safety Valve Theory in his book 'Young India'. He believed that the British used the Congress organization to protect the British government from threats.",
+      "hi": "सुरक्षा वाल्व सिद्धांत का उपयोग गरम दल के नेता लाला लाजपत राय ने अपनी पुस्तक 'यंग इंडिया' में किया था। उनका मानना था कि अंग्रेजों ने कांग्रेस संगठन का उपयोग ब्रिटिश सरकार को खतरों से बचाने के लिए किया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p82_3_18",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who said that ''The Congress movement was neither inspired by the people, nor was it devised or planned by them''?",
+      "hi": "किसने कहा था कि कांग्रेस आंदोलन न तो लोगों द्वारा प्रेरित था, न ही यह उनके द्वारा सोचा या योजनाबद्ध किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Lord Dufferin",
+        "Sir Syed Ahmed",
+        "Lord Curzon",
+        "Lala Lajpat Rai"
+      ],
+      "hi": [
+        "लॉर्ड डफरिन",
+        "सर सैयद अहमद",
+        "लॉर्ड कर्जन",
+        "लाला लाजपत राय"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Lala Lajpat Rai wrote in his book 'Young India' that the Congress movement was neither inspired by the people nor was it conceived or planned by them.",
+      "hi": "लाला लाजपत राय ने अपनी पुस्तक 'यंग इंडिया' में लिखा है कि कांग्रेस आंदोलन न तो लोगों द्वारा प्रेरित था, न ही यह उनके द्वारा सोचा या योजनाबद्ध किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p82_4_19",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who wrote: ''I believe that Congress is tottering to its fall and one of my great ambitions while in India is to assist it to a peaceful demise''?",
+      "hi": "मुझे विश्वास है कि कांग्रेस अपने विनाश की तरफ जा रही है और मेरी यह बड़ी इच्छा भारत में रहते होगी कि इसके शांतिप्रिय निधन के लिए इसका सहायक बनूं। यह किसने लिखा?"
+    },
+    "options": {
+      "en": [
+        "Lord Lytton",
+        "Lord Dufferin",
+        "Lord Curzon",
+        "Lord Minto",
+        "More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड लिटन",
+        "लॉर्ड डफरिन",
+        "लॉर्ड कर्जन",
+        "लॉर्ड मिंटो",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lord Curzon, the most vocal proponent of suppressing the Congress, wrote in a letter to the Secretary of State for India on November 18, 1900, expressing his strong desire to help the Congress meet a peaceful end.",
+      "hi": "लॉर्ड कर्जन ने 18 नवंबर, 1900 को भारत के राज्य सचिव को लिखे पत्र में कहा था कि मुझे विश्वास है कि कांग्रेस अपने विनाश की तरफ जा रही है और मेरी यह बड़ी इच्छा भारत में रहते होगी कि इसके शांतिप्रिय निधन के लिए इसका सहायक बनूं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p82_5_20",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Teacher",
+      "date": "08.12.2023",
+      "shift": "9th-10th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "9th-10th",
+    "q": {
+      "en": "Who among the following said that ''The Congress is tottering to its fall, and one of my great ambitions, while in India, is to assist it to a peaceful demise''?",
+      "hi": "इनमें से किसने कहा था कि कांग्रेस का महल लड़खड़ा रहा है और भारत में रहते हुए मेरी एक बड़ी महत्वाकांक्षा यह है कि मैं शांति के साथ इसे मरने में सहयोग दे सकूं?"
+    },
+    "options": {
+      "en": [
+        "Dufferin",
+        "Minto",
+        "Curzon",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "डफरिन",
+        "मिन्टो",
+        "कर्जन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "This statement was made by Lord Curzon during his tenure as Viceroy of India, reflecting his objective to weaken and dismantle the Indian National Congress.",
+      "hi": "यह प्रसिद्ध कथन भारत के तत्कालीन वायसराय लॉर्ड कर्जन का है, जो कांग्रेस के प्रति ब्रिटिश दमनकारी नीति को दर्शाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p82_6_21",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Rani Palme Dutt said, ''They used to fight against imperialism and also cooperate with it.'' Regarding which political coalition did he make this statement?",
+      "hi": "रजनी पाम दत्त ने कहा, वे साम्राज्यवाद से लड़ते भी थे और सहयोग भी करते। उन्होंने किस राजनैतिक गठबंधन के बारे में यह कहा?"
+    },
+    "options": {
+      "en": [
+        "Indian National Congress",
+        "Communist Party of India",
+        "Swaraj Party",
+        "Hindustan Socialist Republican Association",
+        "More than one of the above"
+      ],
+      "hi": [
+        "भारतीय राष्ट्रीय कांग्रेस",
+        "भारतीय कम्युनिस्ट पार्टी",
+        "स्वराज पार्टी",
+        "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Rani Palme Dutt made this remark about the Indian National Congress, highlighting its dual strategy of opposing British imperialism while occasionally cooperating with the British administration under specific circumstances.",
+      "hi": "रजनी पाम दत्त ने यह कथन भारतीय राष्ट्रीय कांग्रेस के संदर्भ में कहा था, जो कांग्रेस द्वारा साम्राज्यवाद के विरुद्ध संघर्ष के साथ-साथ विभिन्न अवसरों पर अंग्रेजों के साथ सहयोग करने की नीति को रेखांकित करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p83_1_22",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who called the 1897 Amravati session of the Indian National Congress a 'three-day tamasha'?",
+      "hi": "1897 के भारतीय राष्ट्रीय कांग्रेस के अमरावती अधिवेशन को किसने ‘तीन-दिवसीय तमाशा’ कहा था?"
+    },
+    "options": {
+      "en": [
+        "Jatindranath Banerjee",
+        "Satish Mukherjee",
+        "Ashwini Kumar Dutt",
+        "Harkishan Lal",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जतींद्रनाथ बनर्जी",
+        "सतीश मुखर्जी",
+        "अश्विनी कुमार दत्त",
+        "हरकिशन लाल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Ashwini Kumar Dutt referred to the 1897 Amravati session of the Indian National Congress as a 'three-day tamasha' due to its superficial nature and lack of substantial outcomes.",
+      "hi": "अश्विनी कुमार दत्त ने वर्ष 1897 के भारतीय राष्ट्रीय कांग्रेस के अमरावती अधिवेशन को इसकी सतही प्रकृति और ठोस परिणामों के अभाव के कारण ‘तीन-दिवसीय तमाशा’ कहा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p83_2_23",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": "56th to 59th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "56th to 59th",
+    "q": {
+      "en": "In the early years of the twentieth century, the process of split in the Congress began on -",
+      "hi": "बीसवीं सदी के प्रारंभिक वर्षों में कांग्रेस में विभाजन की प्रक्रिया शुरू हुई-"
+    },
+    "options": {
+      "en": [
+        "Strategies of the Congress movement",
+        "Objectives of the Congress movement",
+        "Participation of people in the Congress movement",
+        "All of the above"
+      ],
+      "hi": [
+        "कांग्रेस आंदोलन की रणनीतियों पर",
+        "कांग्रेस आंदोलन के उद्देश्यों पर",
+        "कांग्रेस आंदोलन में लोगों की भागीदारी पर",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The split in the Congress during the early 20th century was caused by a combination of factors including disagreements over strategies, objectives, and mass participation, ultimately leading to the Surat split in 1907.",
+      "hi": "बीसवीं सदी के प्रारंभिक वर्षों में कांग्रेस में विभाजन का मुख्य कारण नरमपंथियों द्वारा रणनीतियों, उद्देश्यों और आम जनता को साथ रख पाने में असफल होना था, जिसके परिणामस्वरूप 1907 के सूरत अधिवेशन में कांग्रेस का विभाजन हो गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p83_3_24",
+    "subject": "History",
+    "topic": "Home Rule Movement (1916)",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "TRE-3",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who was the President of the Indian National Congress during the 1916 Lucknow session, where agreements between the Congress and the Extremists were signed?",
+      "hi": "1916 के लखनऊ सत्र के दौरान भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन थे, जहां कांग्रेस और गरम दल ने समझौते पर हस्ताक्षर किए गए थे?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Ambika Charan Mazumdar",
+        "Annie Besant",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "अम्बिका चरण मजूमदार",
+        "एनी बेसेन्ट",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Ambika Charan Mazumdar presided over the 1916 Lucknow session of the Indian National Congress, which witnessed the reunion of the Moderate and Extremist factions and the historic Lucknow Pact with the Muslim League.",
+      "hi": "वर्ष 1916 के लखनऊ सत्र के दौरान भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष अम्बिका चरण मजूमदार थे, इसी अधिवेशन में गरम दल का कांग्रेस में पुन: प्रवेश तथा कांग्रेस-मुस्लिम लीग समझौता हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p83_4_25",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The Congress took an important stance on the Montagu-Chelmsford Reforms in 1918, which led to the breakaway of old moderate remnants (Sapru, Jayakar, and Chintamani), who formed -",
+      "hi": "1918 में मोंटफोर्ड सुधारों पर कांग्रेस ने एक महत्वपूर्ण रुख अपनाया, जिसके कारण पुराने उदारवादी अवशेष (सप्रू, जयकर और चिंतामणि) टूट गए, जिन्होंने गठन किया-"
+    },
+    "options": {
+      "en": [
+        "The Indian National Liberal Federation",
+        "The Servants of India Society",
+        "The Swaraj Party",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "इंडियन नेशनल लिबरल फेडरेशन का",
+        "भारत सेवक समाज का",
+        "स्वराज पार्टी का",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Differences over the Montagu-Chelmsford Report split the moderates from the Congress in 1918; under Surendranath Banerjee's leadership, they formed the Indian National Liberal Federation in 1919.",
+      "hi": "मोंटफोर्ड रिपोर्ट को लेकर कांग्रेस के अंदर मतभेद के कारण उदारवादियों ने वर्ष 1918 में कांग्रेस से अलग होकर सुरेंद्रनाथ बनर्जी के नेतृत्व में वर्ष 1919 में ‘इंडियन नेशनल लिबरल फेडरेशन’ की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p83_5_26",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In which of its working committee meetings did the Congress adopt a policy of abolishing land ownership?",
+      "hi": "अपने किस कार्यकारिणी कमेटी में कांग्रेस ने भू-स्वामित्व को समाप्त करने की नीति अपनाई?"
+    },
+    "options": {
+      "en": [
+        "Working Committee, 1937",
+        "Working Committee, 1942",
+        "Working Committee, 1945",
+        "Working Committee, 1946",
+        "None of the above"
+      ],
+      "hi": [
+        "कार्यकारिणी कमेटी, 1937",
+        "कार्यकारिणी कमेटी, 1942",
+        "कार्यकारिणी कमेटी, 1945",
+        "कार्यकारिणी कमेटी, 1946",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Working Committee of the Indian National Congress adopted the policy of abolishing land ownership in 1937, initiating tenancy bills in provinces like United Provinces and Bihar.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की कार्यकारिणी कमेटी ने वर्ष 1937 में भू-स्वामित्व को समाप्त करने की नीति अपनाई और संयुक्त प्रांत तथा बिहार में काश्तकारी बिल पारित किए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p83_6_27",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who was elected as the President of the Indian National Congress in 1938?",
+      "hi": "1938 में भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष निर्वाचित हुए-"
+    },
+    "options": {
+      "en": [
+        "Abul Kalam Azad",
+        "Subhas Chandra Bose",
+        "Pattabhi Sitaramayya",
+        "J.B. Kripalani",
+        "None of the above"
+      ],
+      "hi": [
+        "अबुल कलाम आजाद",
+        "सुभाष चंद्र बोस",
+        "पट्टाभि सीतारमैय्या",
+        "जे.बी. कृपलानी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Subhas Chandra Bose was elected as the President of the Indian National Congress at the Haripura session in 1938.",
+      "hi": "वर्ष 1938 के हरिपुरा अधिवेशन के लिए सुभाष चंद्र बोस को भारतीय राष्ट्रीय कांग्रेस का अध्यक्ष निर्वाचित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p84_1_28",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "70th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "When Subhash Chandra Bose resigned in 1939, who became the president of the Indian National Congress?",
+      "hi": "1939 में जब सुभाष चंद्र बोस ने इस्तीफा दिया तब भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन बने?"
+    },
+    "options": {
+      "en": [
+        "Rajendra Prasad",
+        "Abul Kalam Azad",
+        "Jawaharlal Nehru",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "राजेंद्र प्रसाद",
+        "अबुल कलाम आजाद",
+        "जवाहर लाल नेहरू",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Following Subhash Chandra Bose's resignation at the Tripuri session in April 1939, Dr. Rajendra Prasad was elected as the new President of the Indian National Congress.",
+      "hi": "अप्रैल 1939 में त्रिपुरी अधिवेशन में सुभाष चंद्र बोस के इस्तीफे के बाद डॉ. राजेंद्र प्रसाद को भारतीय राष्ट्रीय कांग्रेस का नया अध्यक्ष चुना गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p84_2_29",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In which year was Subhash Chandra Bose the president of the Indian National Congress?",
+      "hi": "सुभाष चंद्र बोस किस वर्ष भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष थे?"
+    },
+    "options": {
+      "en": [
+        "1939",
+        "1937",
+        "1938",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1939",
+        "1937",
+        "1938",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Subhash Chandra Bose served as the Congress president twice: first elected unopposed at the Haripura session in 1938 and again at the Tripuri session in 1939.",
+      "hi": "सुभाष चंद्र बोस ने दो बार कांग्रेस अध्यक्ष पद संभाला: वर्ष 1938 के हरिपुरा अधिवेशन में और वर्ष 1939 के त्रिपुरी अधिवेशन में।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p84_3_30",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the Congress president who held talks with both the Cripps Mission and Lord Wavell?",
+      "hi": "वह कौन-सा कांग्रेस अध्यक्ष था, जिसने क्रिप्स मिशन व लॉर्ड वेवेल दोनों से वार्ताएं कीं?"
+    },
+    "options": {
+      "en": [
+        "Abul Kalam Azad",
+        "Jawaharlal Nehru",
+        "J. B. Kripalani",
+        "C. Rajagopalachari"
+      ],
+      "hi": [
+        "अबुल कलाम आजाद",
+        "जवाहरलाल नेहरू",
+        "जे.बी. कृपलानी",
+        "सी. राजगोपालाचारी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Maulana Abul Kalam Azad served as the Congress president from 1940 to 1946, holding crucial negotiations with both the Cripps Mission in 1942 and Lord Wavell in 1945.",
+      "hi": "मौलाना अबुल कलाम आजाद वर्ष 1940 से 1946 तक कांग्रेस अध्यक्ष रहे और उन्होंने वर्ष 1942 में क्रिप्स मिशन तथा वर्ष 1945 में लॉर्ड वेवेल से वार्ता की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p84_4_31",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who was the president of the Indian National Congress at the time of India's independence?",
+      "hi": "भारत के विभाजन के समय भारतीय राष्ट्रीय कांग्रेस का अध्यक्ष कौन था?"
+    },
+    "options": {
+      "en": [
+        "J. B. Kripalani",
+        "Jawaharlal Nehru",
+        "Maulana Abul Kalam Azad",
+        "C. Rajagopalachari",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "जे.बी. कृपलानी",
+        "जवाहरलाल नेहरू",
+        "मौलाना अबुल कलाम आजाद",
+        "सी. राजगोपालाचारी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Acharya J. B. Kripalani was elected president at the Meerut session in November 1946 and continued to hold office when India gained independence in August 1947.",
+      "hi": "आचार्य जे.बी. कृपलानी नवंबर 1946 के मेरठ अधिवेशन में कांग्रेस अध्यक्ष चुने गए थे और स्वतंत्रता के समय भी वे इसी पद पर आसीन थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p84_5_32",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who presided over the Delhi session of the Indian National Congress in 1947?",
+      "hi": "सन 1947 के भारतीय राष्ट्रीय कांग्रेस के दिल्ली अधिवेशन की अध्यक्षता किसने की?"
+    },
+    "options": {
+      "en": [
+        "J. B. Kripalani",
+        "Rajendra Prasad",
+        "Abul Kalam Azad",
+        "Jawaharlal Nehru"
+      ],
+      "hi": [
+        "जे.बी. कृपलानी",
+        "राजेंद्र प्रसाद",
+        "अबुल कलाम आजाद",
+        "जवाहरलाल नेहरू"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "A special session of the Congress was held in Delhi on June 14-15, 1947. Although J.B. Kripalani was the regular president, Dr. Rajendra Prasad presided over this historic meeting to discuss the Mountbatten Plan.",
+      "hi": "14-15 जून 1947 को दिल्ली में आयोजित कांग्रेस के विशेष सत्र की अध्यक्षता डॉ. राजेंद्र प्रसाद ने की थी, हालांकि उस समय आचार्य जे.बी. कृपलानी कांग्रेस के अध्यक्ष थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p84_6_33",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "At the meeting of the Congress Working Committee held in Allahabad (April-May 1942), who succeeded in gaining a majority in favor of his plan for guerrilla warfare against Japan due to a firm anti-Nazi, anti-fascist, and anti-imperialist stance?",
+      "hi": "इलाहाबाद में संपन्न कांग्रेस कार्यकारिणी समिति की बैठक (अप्रैल-मय 1942) में, निम्नलिखित सदस्यों में से एक सदस्य भारत के नाजीवाद, फॉसीवाद तथा साम्राज्यवाद विरोधी निश्चित रुख के कारण जापान के विरुद्ध गुरिल्ला युद्ध की अपनी योजना के पक्ष में बहुमत जुटाने में सक्षम हुए, वे थे-"
+    },
+    "options": {
+      "en": [
+        "Subhash Chandra Bose",
+        "Sarojini Naidu",
+        "Maulana Azad",
+        "Jawaharlal Nehru"
+      ],
+      "hi": [
+        "सुभाष चंद्र बोस",
+        "सरोजिनी नायडू",
+        "मौलाना आजाद",
+        "जवाहरलाल नेहरू"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Pandit Jawaharlal Nehru successfully won majority support at the Allahabad committee meeting on May 13, 1942, advocating for guerrilla warfare against Japan based on an uncompromising opposition to fascism, nazism, and imperialism.",
+      "hi": "पंडित जवाहरलाल नेहरू ने भारत के नाजीवाद, फासीवाद तथा साम्राज्यवाद विरोधी रुख के कारण 13 मई 1942 को इलाहाबाद में हुई कांग्रेस कार्यकारिणी समिति की बैठक में अपनी योजना के पक्ष में बहुमत प्राप्त किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p84_7_34",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which session of the Indian National Congress were resolutions related to Fundamental Rights passed for the first time?",
+      "hi": "निम्नलिखित में से भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में पहली बार मौलिक अधिकारों से संबंधित प्रस्ताव पारित किए गए थे?"
+    },
+    "options": {
+      "en": [
+        "Karachi Session - 1931",
+        "Surat Session - 1907",
+        "Gaya Session - 1922",
+        "None of the above"
+      ],
+      "hi": [
+        "कराची अधिवेशन - 1931",
+        "सूरत अधिवेशन - 1907",
+        "गया अधिवेशन - 1922",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Karachi session of Congress held in March 1931 under the presidency of Sardar Vallabhbhai Patel passed resolutions on fundamental rights and national economic programs for the first time.",
+      "hi": "सरदार वल्लभभाई पटेल की अध्यक्षता में 29-31 मार्च 1931 को हुए कांग्रेस के कराची अधिवेशन में पहली बार मौलिक अधिकारों और राष्ट्रीय आर्थिक कार्यक्रमों से संबद्ध प्रस्ताव पारित किए गए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p85_1_1",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which Indian leader in Congress first accused the Moderates of using the 'Safety-Valve Theory'?",
+      "hi": "कांग्रेस में किस भारतीय नेता ने प्रथम बार उदारवादियों पर 'सुरक्षित-वाल्व सिद्धांत' का प्रयोग करने का आक्षेप लगाया था?"
+    },
+    "options": {
+      "en": [
+        "Bipin Chandra Pal",
+        "Lala Lajpat Rai",
+        "Bal Gangadhar तिलक",
+        "Dadabhai Naoroji"
+      ],
+      "hi": [
+        "बिपिन चंद्र पाल",
+        "लाला लाजपत राय",
+        "बाल गंगाधर तिलक",
+        "दादाभाई नौरोजी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lala Lajpat Rai first used the safety-valve theory in his book Young India published in 1916, accusing the moderate leaders of running Congress as a safety valve for British rulers.",
+      "hi": "लाला लाजपत राय ने वर्ष 1916 में प्रकाशित अपनी पुस्तक Young India में सबसे पहले सुरक्षित-वाल्व सिद्धांत का प्रयोग कर कांग्रेस के नरमपंथी नेताओं पर आरोप लगाया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p85_2_2",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Most of the moderate leaders were from:",
+      "hi": "अधिकतर नरमपंथी नेता थे-"
+    },
+    "options": {
+      "en": [
+        "Rural areas",
+        "Urban areas",
+        "Both rural and urban areas",
+        "Punjab"
+      ],
+      "hi": [
+        "ग्रामीण क्षेत्रों से",
+        "शहरी क्षेत्रों से",
+        "ग्रामीण तथा शहरी क्षेत्रों दोनों से",
+        "पंजाब से"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Most of the moderate leaders like Dadabhai Naoroji, Pherozeshah Mehta, and Surendranath Banerjee were associated with urban areas and hailed from educated middle-class backgrounds.",
+      "hi": "अधिकांश नरमपंथी नेता यथा दादाभाई नौरोजी, फिरोजशाह मेहता आदि शहरी क्षेत्रों से संबद्ध थे और उनका संपर्क बड़े-बड़े नगरों तक सीमित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p85_3_3",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was not an extremist leader?",
+      "hi": "निम्न में कौन उग्रपंथी नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Madanlal",
+        "Udham Singh",
+        "Gopal Krishna Gokhale"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "मदनलाल",
+        "उधम सिंह",
+        "गोपालकृष्ण गोखले"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Gopal Krishna Gokhale belonged to the moderate faction of the Indian National Congress and believed in peaceful and constitutional methods.",
+      "hi": "गोपालकृष्ण गोखले उदारवादी खेमे से संबद्ध थे तथा वे साधन और साध्य दोनों की पवित्रता में विश्वास करते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p85_4_4",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The Indian national movement came under the influence of extremists after:",
+      "hi": "भारतीय राष्ट्रीय आंदोलन गरमपंथियों के प्रभावाधीन आया-"
+    },
+    "options": {
+      "en": [
+        "After 1906",
+        "After 1909",
+        "After 1914",
+        "After 1919"
+      ],
+      "hi": [
+        "1906 के बाद",
+        "1909 के बाद",
+        "1914 के बाद",
+        "1919 के बाद"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "After 1906, the influence of the extremist faction led by Bal Gangadhar Tilak, Lala Lajpat Rai, Bipin Chandra Pal, and Aurobindo Ghosh increased significantly within the Congress.",
+      "hi": "वर्ष 1906 के बाद भारतीय राजनीति में कांग्रेस के भीतर गरम दल का प्रभाव बढ़ा, जिसका नेतृत्व लाल-बाल-पाल और अरबिंद घोष ने किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p85_5_5",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following leaders was associated with the extremist faction of Congress?",
+      "hi": "निम्नलिखित में से कौन-सा नेता कांग्रेस के गरम दल से संबंधित था?"
+    },
+    "options": {
+      "en": [
+        "Aurobindo Ghosh",
+        "Dadabhai Naoroji",
+        "G.K. Gokhale",
+        "S.N. Banerjee"
+      ],
+      "hi": [
+        "अरबिंद घोष",
+        "दादाभाई नौरोजी",
+        "जी.के. गोखले",
+        "एस.एन. बनर्जी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Aurobindo Ghosh was one of the prominent extremist leaders and among the four pillars of the extremist faction along with Lal, Bal, and Pal.",
+      "hi": "अरबिंद घोष कांग्रेस के गरम दल के चार प्रमुख स्तंभों (लाला लाजपत राय, बाल गंगाधर तिलक, बिपिन चंद्र पाल और अरबिंद घोष) में से एक थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p85_6_6",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who propounded the theory of 'Passive Resistance'?",
+      "hi": "‘निष्क्रिय विरोध’ के सिद्धांत का प्रतिपादन किसने किया?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "Bipin Chandra Pal",
+        "Bal Gangadhar Tilak",
+        "Aurobindo Ghosh"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "बिपिनचंद्र पाल",
+        "बाल गंगाधर तिलक",
+        "अरबिंद घोष"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "A series of articles on 'Passive Resistance' written by Aurobindo Ghosh were published in the newspaper 'Bande Mataram' in April 1907.",
+      "hi": "‘निष्क्रिय प्रतिरोध’ (Passive Resistance) पर लेखों की श्रृंखला अप्रैल 1907 के मध्य 'वंदे मातरम' समाचार-पत्र में अरबिंद घोष द्वारा प्रकाशित हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_1_7",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was not known as a Moderate in the national movement?",
+      "hi": "राष्ट्रीय आंदोलन में निम्न में से किसको नरमदलीय के तौर पर नहीं जाना जाता था?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Dadabhai Naoroji",
+        "M.G. Ranade",
+        "Gopal Krishna Gokhale"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "दादाभाई नौरोजी",
+        "एम.जी. रानाडे",
+        "गोपाल कृष्ण गोखले"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bal Gangadhar Tilak was one of the principal pillars of extremism and a prominent extremist leader who criticized the Congress policy of mendicancy. Dadabhai Naoroji and Gopal Krishna Gokhale were prominent Moderate leaders, whereas M.G. Ranade was a social reformer.",
+      "hi": "बाल गंगाधर तिलक उग्रवाद के चार प्रमुख स्तंभों में से एक थे और उन्होंने कांग्रेस की अननय-विनय नीति की आलोचना की थी। दादाभाई नौरोजी तथा गोपालकृष्ण गोखले नरमदलीय नेता थे, जबकि एम.जी. रानाडे समाज सुधारक थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_2_8",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Bal Gangadhar Tilak came to be known as 'Lokmanya Tilak' when-",
+      "hi": "बाल गंगाधर तिलक ‘लोकमान्य तिलक’ के नाम से जाने जाने लगे, जब-"
+    },
+    "options": {
+      "en": [
+        "He became a popular teacher",
+        "He started a popular newspaper",
+        "The government implicated him in the Rand Murder Case",
+        "He started Shivaji and Ganpati festivals",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वे एक लोकप्रिय शिक्षक बने",
+        "उन्होंने एक लोकप्रिय अखबार शुरू किया",
+        "सरकार ने उन्हें रैंड मर्डर केस में अभियुक्त बनाया",
+        "उन्होंने शिवाजी और गणपति उत्सव शुरू किया",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The British government implicated Bal Gangadhar Tilak in the murder case of Pune's Plague Commissioner W.C. Rand and Lt. Ayerst, sentencing him to 18 months of rigorous imprisonment. Not a single event, but multiple nationalist activities and sacrifices earned him the title of 'Lokmanya'. Since multiple nationalist efforts contributed to his title rather than a single direct choice among options A-D, this question is starred.",
+      "hi": "ब्रिटिश सरकार ने बाल गंगाधर तिलक को पुणे के तत्कालीन प्लेग कमिश्नर रैंड तथा लेफ्टिनेंट आयर्स्ट की हत्या के मामले में अभियुक्त बनाया था। किसी एक घटना से नहीं, बल्कि अनेक राष्ट्रवादी कार्यों के बाद तिलक को ‘लोकमान्य’ की उपाधि दी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_3_9",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "\"Swaraj is my birthright, and I shall have it.\" Who said this?",
+      "hi": "‘‘स्वराज मेरा जन्मसिद्ध अधिकार है, और मैं इसे लेकर रहूंगा।’’ किसने कहा था?"
+    },
+    "options": {
+      "en": [
+        "Bipin Chandra Pal",
+        "Aurobindo Ghosh",
+        "Bal Gangadhar Tilak",
+        "Subhas Chandra Bose",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बिपिनचंद्र पाल",
+        "अरविंद घोष",
+        "बाल गंगाधर तिलक",
+        "सुभाष चंद्र बोस",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The famous slogan \"Swaraj is my birthright and I shall have it\" was popularized by Bal Gangadhar Tilak during the Home Rule Movement. It is believed that his close associate Joseph Baptista originally coined the phrase in Marathi.",
+      "hi": "प्रसिद्ध नारा \"स्वराज मेरा जन्मसिद्ध अधिकार है, और मैं इसे लेकर रहूंगा\" बाल गंगाधर तिलक द्वारा दिया गया था जिसे उन्होंने जन-जन तक पहुँचाया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_4_10",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "'Swaraj is my birthright, and I shall have it' this statement is related to:",
+      "hi": "‘स्वराज मेरा जन्मसिद्ध अधिकार है, और मैं इसे लेकर रहूंगा’ यह वक्तव्य किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Lala Lajpat Rai",
+        "Mahatma Gandhi",
+        "Bal Gangadhar Tilak",
+        "Subhas Chandra Bose"
+      ],
+      "hi": [
+        "लाला लाजपत राय",
+        "महात्मा गांधी",
+        "बाल गंगाधर तिलक",
+        "सुभाष चंद्र बोस"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "This famous quote belongs to Lokmanya Bal Gangadhar Tilak, who asserted the right to self-rule during India's freedom struggle.",
+      "hi": "यह प्रसिद्ध कथन लोकमान्य बाल गंगाधर तिलक से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_5_11",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "\"Swaraj is my birthright, I shall have it.\" Who said?",
+      "hi": "‘‘स्वराज मेरा जन्मसिद्ध अधिकार है, मैं इसे पाकर रहूंगा।’’ किसने कहा?"
+    },
+    "options": {
+      "en": [
+        "M.K. Gandhi",
+        "Jawaharlal Nehru",
+        "Bal Gangadhar Tilak",
+        "Bhagat Singh"
+      ],
+      "hi": [
+        "एम.के. गांधी",
+        "जवाहरलाल नेहरू",
+        "बाल गंगाधर तिलक",
+        "भगत सिंह"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bal Gangadhar Tilak raised this powerful slogan to demand complete self-governance from the British administration.",
+      "hi": "बाल गंगाधर तिलक ने ब्रिटिश शासन के विरुद्ध स्वराज की मांग करते हुए यह नारा दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_6_12",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "'Swaraj is our birthright and we shall have it' - this slogan was given by _______.",
+      "hi": "‘स्वराज्य हमारा जन्मसिद्ध अधिकार है और हम इसे लेकर रहेंगे’- यह नारा _______ ने दिया था।"
+    },
+    "options": {
+      "en": [
+        "Lala Lajpat Rai",
+        "Mahatma Gandhi",
+        "Bal Gangadhar Tilak",
+        "Jawaharlal Nehru"
+      ],
+      "hi": [
+        "लाला लाजपत राय",
+        "महात्मा गांधी",
+        "बाल गंगाधर तिलक",
+        "जवाहरलाल नेहरू"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bal Gangadhar Tilak is credited with giving this iconic declaration that galvanized the Indian nationalist movement.",
+      "hi": "यह प्रसिद्ध नारा बाल गंगाधर तिलक द्वारा दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_7_13",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "In 1908, Bal Gangadhar Tilak was imprisoned for:",
+      "hi": "1908 में बाल गंगाधर तिलक को जेल हुई-"
+    },
+    "options": {
+      "en": [
+        "5 years",
+        "6 years",
+        "7 years",
+        "8 years"
+      ],
+      "hi": [
+        "5 वर्ष की",
+        "6 वर्ष की",
+        "7 वर्ष की",
+        "8 वर्ष की"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In 1908, Bal Gangadhar Tilak was tried for sedition on the basis of articles published in 'Kesari' and sentenced to 6 years of exile along with a fine of Rs. 1000, and was sent to Mandalay Jail in Myanmar.",
+      "hi": "वर्ष 1908 में बाल गंगाधर तिलक को 'केसरी' में प्रकाशित लेखों के आधार पर राजद्रोह का मुकदमा चलाकर 6 वर्ष के निर्वासन और 1000 रु. जुर्माने की सजा के साथ मांडले जेल भेज दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p86_8_14",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The method of agitation of the Moderate leaders of Congress was:",
+      "hi": "कांग्रेस के नरम दल के नेताओं की आंदोलन की पद्धति थी-"
+    },
+    "options": {
+      "en": [
+        "Non-cooperation",
+        "Constitutional agitation",
+        "Favorable disruption",
+        "Bill legislation"
+      ],
+      "hi": [
+        "असहयोग",
+        "राजावांमबध्य आंदोलन",
+        "अनुकूल प्रविघटन",
+        "अविधेयक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Moderate faction of the Indian National Congress relied on constitutional agitation, prayers, petitions, and protests within the framework of law to press their demands before the British government.",
+      "hi": "कांग्रेस के नरम दल के नेताओं की आंदोलन की पद्धति संवैधानिक सुधारों की मांग और प्रार्थना-याचिका (राजवांमबध्य आंदोलन) पर आधारित थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p87_1_1",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which year did V.D. Savarkar get elected as the President of the Hindu Mahasabha?",
+      "hi": "किस वर्ष में वी.डी. सावरकर हिंदू महासंघ के अध्यक्ष निर्वाचित हुए?"
+    },
+    "options": {
+      "en": [
+        "1938",
+        "1916",
+        "1935",
+        "1919",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1938",
+        "1916",
+        "1935",
+        "1919",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "V.D. Savarkar served as the President of the Hindu Mahasabha from 1937 to 1943. Since none of the individual years (1938, 1916, 1935, 1919) represents the start or sole term correctly, the commission marked option (e) 'More than one of the above' or 'None of the above' as correct according to official keys.",
+      "hi": "वी.डी. सावरकर वर्ष 1937 से 1943 ई. के मध्य तक हिंदू महासभा के अध्यक्ष थे। चूंकि कोई भी विकल्प सही वर्ष का एकल प्रतिनिधित्व नहीं करता, आयोग ने इस प्रश्न का उत्तर 'उपर्युक्त में से एक से अधिक' / 'कोई नहीं' माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p87_2_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who established the 'Revolutionary Society' in 1904, whose objective was to carry out armed revolution against British rule?",
+      "hi": "1904 में ‘रिवोल्युशनरी सोसायटी’ की स्थापना किसने की, जिसका उद्देश्य ब्रिटिश शासन के विरुद्ध सशस्त्र क्रांति करना था?"
+    },
+    "options": {
+      "en": [
+        "Vinayak Damodar Savarkar",
+        "Lala Har Dayal",
+        "Bipin Chandra Pal",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विनायक दामोदर सावरकर",
+        "लाला हरदयाल",
+        "विपिन चंद्र पाल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In 1904, 'Abhinav Bharat Society' (Young India Society) was established by Vinayak Damodar Savarkar and his associates. It originated from the 'Mitra Mela' founded in 1899 and aimed to organize armed revolution against British rule.",
+      "hi": "वर्ष 1904 में विनायक दामोदर सावरकर और उनके अन्य सहयोगियों द्वारा 'अभिनव भारत सोसायटी' की स्थापना की गई थी। इस सोसायटी का उद्देश्य ब्रिटिश शासन के विरुद्ध सशस्त्र क्रांति करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p87_3_3",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": "53rd to 55th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "53rd to 55th",
+    "q": {
+      "en": "Who is associated with 'Abhinav Bharat'?",
+      "hi": "‘अभिनव भारत’ से कौन संबंधित हैं?"
+    },
+    "options": {
+      "en": [
+        "V.D. Savarkar",
+        "C.R. Das",
+        "B.G. Tilak",
+        "S.C. Bose"
+      ],
+      "hi": [
+        "वी.डी. सावरकर",
+        "सी.आर. दास",
+        "बी.जी. तिलक",
+        "एस.सी. बोस"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Vinayak Damodar Savarkar founded 'Abhinav Bharat' in 1904, which evolved from the Mitra Mela organization established in 1899.",
+      "hi": "विनायक दामोदर सावरकर ने 1904 में 'अभिनव भारत' की स्थापना की थी, जो 1899 में स्थापित 'मित्र मेला' का ही परिवर्तित रूप था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p87_4_4",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who organized a secret society named 'Abhinav Bharat' in India to counter the British?",
+      "hi": "भारत में ‘अभिनव भारत’ नामक एक गुप्त संगठन (Secret Society) अंग्रेजों का मुकाबला करने के लिए किसने संगठित किया था?"
+    },
+    "options": {
+      "en": [
+        "Mangal Pandey",
+        "Bhagat Singh",
+        "V.D. Savarkar",
+        "Khudiram Bose"
+      ],
+      "hi": [
+        "मंगल पांडे",
+        "भगत सिंह",
+        "वी.डी. सावरकर",
+        "खुदीराम बोस"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "V.D. Savarkar organized the secret society 'Abhinav Bharat' in 1904 to foster revolutionary activities against British rule in India.",
+      "hi": "ब्रिटिश शासन के विरुद्ध सशस्त्र संघर्ष के लिए वी.डी. सावरकर ने 1904 में 'अभिनव भारत' नामक गुप्त संगठन की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p87_5_5",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not associated with the Kakori Conspiracy?",
+      "hi": "निम्नलिखित में से कौन काकोरी कांड से संबंधित नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Ram Prasad Bismil",
+        "Surya Sen",
+        "Rajendra Lahiri",
+        "Ashfaqulla Khan"
+      ],
+      "hi": [
+        "रामप्रसाद बिस्मिल",
+        "सूर्यसेन",
+        "राजेंद्र लाहिड़ी",
+        "अशफाकउल्लाह"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Surya Sen was a prominent revolutionary associated with the Chittagong armoury raid, not the Kakori Conspiracy. Ram Prasad Bismil, Rajendra Lahiri, and Ashfaqulla Khan were key figures in the Kakori Train Action (1925).",
+      "hi": "सूर्यसेन चटगांव शस्त्रागार लूट कांड से संबंधित थे, जबकि रामप्रसाद बिस्मिल, राजेंद्र लाहिड़ी और अशफाकउल्ला खां काकोरी कांड (1925) से संबंधित थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p87_6_6",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who started the Hindustani Seva Dal in the mid-1920s?",
+      "hi": "1920 के मध्य में हिंदुस्तानी सेवा दल की शुरुआत किसने की?"
+    },
+    "options": {
+      "en": [
+        "Jawaharlal Nehru",
+        "Subhas Chandra Bose",
+        "N.S. Hardikar",
+        "N.G. Ranga",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जवाहरलाल नेहरू",
+        "सुभाष चंद्र बोस",
+        "एन.एस. हार्डिकर",
+        "एन.जी. रंगा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hindustani Seva Dal was founded by freedom fighter and Congress leader Dr. N.S. Hardikar in 1923 to train volunteers to serve the national movement.",
+      "hi": "हिंदुस्तानी सेवा दल की शुरुआत स्वतंत्रता सेनानी एवं कांग्रेस नेता डॉ. एन.एस. हार्डिकर ने वर्ष 1923 में की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p87_7_7",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The revival of revolutionary activities in Indian politics during the period 1923-28 was due to:",
+      "hi": "1923-28 के काल में भारतीय राजनीति में क्रांतिकारी कार्यविधियों की पुनरावृत्ति (Revival) का कारण था-"
+    },
+    "options": {
+      "en": [
+        "Growing influence of leaders like Har Dayal and Lajpat Rai",
+        "Suspension of the Non-Cooperation Movement by Gandhiji",
+        "Impact of foreign events",
+        "Rejection of Indian demands by the British"
+      ],
+      "hi": [
+        "हरदयाल और लाजपत राय जैसे नेताओं का बढ़ता हुआ प्रभाव",
+        "गांधीजी द्वारा असहयोग आंदोलन का स्थगन",
+        "विदेशी घटनाओं का प्रभाव",
+        "भारतीयों की मांगों को अंग्रेजों द्वारा अस्वीकार किया जाना"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Following the sudden suspension of the Non-Cooperation Movement by Mahatma Gandhi in February 1922 after the Chauri Chaura incident, many disillusioned young nationalists turned towards revolutionary methods, leading to a revival of revolutionary activities during 1923-28.",
+      "hi": "चौरी-चौरा कांड के पश्चात गांधीजी द्वारा असहयोग आंदोलन अचानक स्थगित किए जाने से उत्पन्न निराशा के कारण देश के युवा क्रांतिकारियों ने सशस्त्र संघर्ष की राह चुनी, जिससे 1923-28 के दौरान क्रांतिकारी गतिविधियों का पुनरुत्थान हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p88_1_8",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "In which year was the 'Hindustan Republican Association' established?",
+      "hi": "किस वर्ष 'हिंदुस्तान रिपब्लिकन एसोसिएशन' की स्थापना हुई?"
+    },
+    "options": {
+      "en": [
+        "1920",
+        "1924",
+        "1928",
+        "1930"
+      ],
+      "hi": [
+        "1920",
+        "1924",
+        "1928",
+        "1930"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Hindustan Republican Association (HRA) was founded in October 1924 in Kanpur by Sachindra Sanyal, Ramprasad Bismil, and others. Later in September 1928, it was reorganized under the leadership of Chandrashekhar Azad and renamed Hindustan Socialist Republican Association (HSRA).",
+      "hi": "अक्टूबर 1924 में कानपुर में शचींद्र सान्याल, रामप्रसाद बिस्मिल आदि ने क्रांतिकारी संस्था 'हिंदुस्तान रिपब्लिकन एसोसिएशन' की स्थापना की थी। सितंबर 1928 में चंद्रशेखर आजाद के नेतृत्व में इसका नाम बदलकर 'हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन' रखा गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p88_2_9",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which revolutionaries were sentenced to death in the 'Kakori Train Conspiracy Case'?",
+      "hi": "‘काकोरी ट्रेन डकैती कांड’ में किन क्रांतिकारियों को फांसी की सजा दी गई थी?"
+    },
+    "options": {
+      "en": [
+        "Ramprasad Bismil and Ashfaqulla",
+        "Veer Savarkar and Vasudeo Chapekar",
+        "Prafulla Chandra Chaki and Khudiram Bose",
+        "Surya Sen and Udham Singh",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "रामप्रसाद बिस्मिल और अशफाक उल्लाह",
+        "वीर सावरकर और वासुदेव चापेकर",
+        "प्रफुल्लचंद्र चाकी और खुदीराम बोस",
+        "सूर्य सेन और उधम सिंह",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the Kakori Train Action of August 9, 1925, 43 revolutionaries were arrested. Ramprasad Bismil, Ashfaqulla Khan, Roshan Singh, and Rajendra Lahiri were sentenced to death, while Chandrashekhar Azad managed to escape.",
+      "hi": "9 अगस्त, 1925 को हुए काकोरी ट्रेन एक्शन कांड में 43 क्रांतिकारियों को गिरफ्तार किया गया था, जिसमें रामप्रसाद बिस्मिल, अशफाक उल्ला खान, रोशन सिंह तथा राजेंद्र लाहिड़ी को फांसी हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p88_3_10",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was one of the founding leaders of the Hindustan Socialist Republican Association?",
+      "hi": "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन के संस्थापक नेताओं में एक थे-"
+    },
+    "options": {
+      "en": [
+        "B. R. Ambedkar",
+        "Bhagat Singh",
+        "Subhas Chandra Bose",
+        "Jayaprakash Narayan"
+      ],
+      "hi": [
+        "बी.आर. अंबेडकर",
+        "भगत सिंह",
+        "सुभाष चंद्र बोस",
+        "जय प्रकाश नारायण"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Hindustan Socialist Republican Association (HSRA) was reorganized in September 1928 at Ferozshah Kotla ground in Delhi under the leadership of Chandrashekhar Azad, with key members including Bhagat Singh, Sukhdev, and Vijay Kumar Sinha.",
+      "hi": "सितंबर 1928 में फिरोजशाह कोटला मैदान (दिल्ली) में चंद्रशेखर आजाद के नेतृत्व में H.R.A. का नाम बदलकर 'हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन' (H.S.R.A.) रखा गया, जिसके प्रमुख नेताओं में भगत सिंह भी शामिल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p88_4_11",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the following lines: 'Sarfaroshi ki tamanna ab hamare dil mein hai, dekhna hai zor kitna baazu-e-kaatil mein hai'?",
+      "hi": "निम्नलिखित पंक्तियों को किसने लिखा? ‘‘सरफरोशी की तमन्ना अब हमारे दिल में है, देखना है जोर कितना बाजू-ए-कातिल में है।’’"
+    },
+    "options": {
+      "en": [
+        "Bismil",
+        "Rajguru",
+        "Bhagat Singh",
+        "Azad"
+      ],
+      "hi": [
+        "बिस्मिल",
+        "राजगुरु",
+        "भगत सिंह",
+        "आजाद"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "These famous patriotic lines were written by the poet Bismil Azimabadi (real name Syed Shah Mohammad Hasan), born in Patna, and published in 1921 in the journal 'Sabah'.",
+      "hi": "उपर्युक्त गजल की पंक्तियां शायर बिस्मिल अजीमाबादी (वास्तविक नाम सैय्यद शाह मोहम्मद हसन) की थीं, जिनका जन्म पटना में हुआ था और यह वर्ष 1921 में पत्रिका 'सबाह' में छपी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p88_5_12",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who is the composer of the famous song 'Sarfaroshi ki Tamanna Ab Hamare Dil Mein Hai'?",
+      "hi": "प्रसिद्ध गीत ‘सरफरोशी की तमन्ना अब हमारे दिल में है’ के रचयिता कौन हैं?"
+    },
+    "options": {
+      "en": [
+        "Surya Sen",
+        "Chandrashekhar Azad",
+        "Sardar Bhagat Singh",
+        "Ramprasad Bismil",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सूर्य सेन",
+        "चंद्रशेखर आजाद",
+        "सरदार भगत सिंह",
+        "रामप्रसाद बिस्मिल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The ghazal was originally penned by Bismil Azimabadi, and it was popularized and closely associated with Ramprasad Bismil and freedom fighters. Because the original author is Bismil Azimabadi (not listed as Ramprasad Bismil in option D), BPSC marked option (e) as the correct answer.",
+      "hi": "यह प्रसिद्ध गजल बिस्मिल अजीमाबादी द्वारा लिखी गई थी। चूंकि विकल्प में बिस्मिल अजीमाबादी का नाम नहीं है, अतः आयोग ने इसका सही उत्तर 'उपर्युक्त में से कोई नहीं' (e) माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p88_6_13",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who raised the slogan 'Inquilab Zindabad'?",
+      "hi": "‘इंकलाब जिंदाबाद’ का नारा किसने दिया?"
+    },
+    "options": {
+      "en": [
+        "Iqbal",
+        "M. K. Gandhi",
+        "Bhagat Singh",
+        "S. C. Bose"
+      ],
+      "hi": [
+        "इकबाल",
+        "एम.के. गांधी",
+        "भगत सिंह",
+        "एस.सी. बोस"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The famous slogan 'Inquilab Zindabad' was originally coined by Hasrat Mohani, but it was popularized by Bhagat Singh and his associates.",
+      "hi": "प्रसिद्ध नारा इंकलाब जिंदाबाद हसरत मोहानी द्वारा दिया गया था, जबकि भगत सिंह ने इसे लोकप्रिय बनाया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p88_7_14",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "School Teacher/Headmaster",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who gave the famous slogan 'Inquilab Zindabad'?",
+      "hi": "मशहूर नारा ‘इंकलाब जिंदाबाद’ किसने दिया?"
+    },
+    "options": {
+      "en": [
+        "Hakim Ajmal Khan",
+        "Chandrashekhar Azad",
+        "Hasrat Mohani",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "हकीम अजमल खान",
+        "चंद्रशेखर आजाद",
+        "हसरत मोहानी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Hasrat Mohani originally coined the slogan 'Inquilab Zindabad', which was later widely popularized by Bhagat Singh during the freedom struggle.",
+      "hi": "इंकलाब जिंदाबाद का मूल नारा स्वतंत्रता सेनानी एवं उर्दू कवि हसरत मोहानी द्वारा दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_1_15",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "When were Bhagat Singh, Rajguru and Sukhdev hanged?",
+      "hi": "भगत सिंह, राजगुरु तथा सुखदेव को कब फांसी दी गई?"
+    },
+    "options": {
+      "en": [
+        "March 23, 1931",
+        "March 23, 1932",
+        "March 23, 1933",
+        "March 23, 1934"
+      ],
+      "hi": [
+        "23 मार्च, 1931",
+        "23 मार्च, 1932",
+        "23 मार्च, 1933",
+        "23 मार्च, 1934"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bhagat Singh, Sukhdev and Rajguru were convicted in the Lahore Conspiracy Case and hanged to death on March 23, 1931. Their execution plunged the entire nation into profound grief.",
+      "hi": "लाहौर षड्यंत्र कांड के अंतर्गत भगत सिंह, राजगुरु और सुखदेव को फांसी की सजा सुनाई गई थी तथा 23 मार्च, 1931 को तीनों को फांसी दे दी गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_2_16",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "On which date were Sukhdev, Bhagat Singh and Rajguru hanged?",
+      "hi": "सुखदेव, भगत सिंह तथा राजगुरु को किस तारीख को फांसी दी गई थी?"
+    },
+    "options": {
+      "en": [
+        "November 12, 1930",
+        "March 23, 1931",
+        "September 7, 1931",
+        "March 4, 1931",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "12 नवंबर, 1930",
+        "23 मार्च, 1931",
+        "7 सितंबर, 1931",
+        "4 मार्च, 1931",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhagat Singh, Sukhdev and Rajguru were executed on March 23, 1931, following the Lahore Conspiracy Case verdict.",
+      "hi": "लाहौर षड्यंत्र कांड के निर्णय के पश्चात भगत सिंह, सुखदेव और राजगुरु को 23 मार्च, 1931 को फांसी दी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_3_17",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What was the age of Bhagat Singh at the time he threw a bomb in the Assembly against the government?",
+      "hi": "सरकार के विरोध में असेम्बली में बम फेंकने के समय भगत सिंह की उम्र क्या थी?"
+    },
+    "options": {
+      "en": [
+        "21 years",
+        "Slightly more than 21 years",
+        "25 years",
+        "Slightly more than 25 years",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "21 साल",
+        "21 साल से थोड़ा ज्यादा",
+        "25 साल",
+        "25 साल से थोड़ा ज्यादा",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhagat Singh was born on September 28, 1907. He threw a bomb in the Central Legislative Assembly on April 8, 1929, making his age approximately 21 years and 6 months at that time.",
+      "hi": "भगत सिंह का जन्म 28 सितंबर, 1907 को हुआ था। उन्होंने 8 अप्रैल, 1929 को केंद्रीय विधानसभा में बम फेंका था, अतः उस समय उनकी आयु 21 वर्ष 6 माह (21 वर्ष से थोड़ा ज्यादा) थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_4_18",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "TRE-3",
+      "date": "03.07.2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "TRE-3",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who threw the harmless bombs in the Central Legislative Assembly?",
+      "hi": "केंद्रीय विधानसभा में हानिरहित बम किसने फेंके?"
+    },
+    "options": {
+      "en": [
+        "Jatin Das",
+        "Chandrashekhar Azad",
+        "Batukeshwar Dutt",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जतिन दास",
+        "चंद्रशेखर आजाद",
+        "बटुकेश्वर दत्त",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "On April 8, 1929, Bhagat Singh and Batukeshwar Dutt threw harmless smoke bombs in the Central Legislative Assembly to protest against repressive acts.",
+      "hi": "8 अप्रैल, 1929 को भगत सिंह तथा बटुकेश्वर दत्त ने केंद्रीय विधानसभा में बहरी सरकार को जगाने के लिए हानिरहित बम फेंके थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_5_19",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The Anushilan Samiti was-",
+      "hi": "‘अनुशीलन समिति’ थी-"
+    },
+    "options": {
+      "en": [
+        "Dedicated to the upliftment of women",
+        "Promoting widow remarriage",
+        "Interested in the welfare of workers",
+        "A revolutionary organization"
+      ],
+      "hi": [
+        "नारी उत्थान के प्रति समर्पित",
+        "विधवा विवाह को प्रोत्साहित करने वाली",
+        "मजदूरों के कल्याण में रुचि रखने वाली",
+        "एक क्रांतिकारी संगठन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Anushilan Samiti was a prominent secret revolutionary organization active in Bengal in the early 20th century.",
+      "hi": "अनुशीलन समिति बंगाल का एक प्रमुख क्रांतिकारी संगठन था, जिसकी स्थापना बंगाल में क्रांतिकारी गतिविधियों को संचालित करने के लिए हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_6_20",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The Chittagong Armoury Raid plan was formulated by-",
+      "hi": "चिटगांव शस्त्र छापामारी की योजना बनाई गई थी-"
+    },
+    "options": {
+      "en": [
+        "Surya Sen",
+        "Chandan Dutta",
+        "Vidhan Ghosh",
+        "Jatin Das",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सूर्य सेन",
+        "चंदन दत्ता",
+        "विधान घोष",
+        "जतिन दास",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Chittagong Armoury Raid on April 18, 1930, was planned and led by Surya Sen, popularly known as 'Masterda', along with members of the Indian Republican Army.",
+      "hi": "चटगांव शस्त्रागार धावे की योजना क्रांतिकारी सूर्य सेन (मास्टर दा) द्वारा बनाई गई थी, जिन्होंने इंडियन रिपब्लिकन आर्मी की स्थापना कर 18 अप्रैल, 1930 को अंग्रेजों के विरुद्ध संघर्ष का नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_7_21",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who is associated with the 'Chittagong Armoury Raid'?",
+      "hi": "‘चटगांव शस्त्रागार धावे’ से कौन संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Rash Behari Bose",
+        "Chandrashekhar Azad",
+        "Batukeshwar Dutt",
+        "Surya Sen",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "रासबिहारी बोस",
+        "चंद्रशेखर आजाद",
+        "बटुकेश्वर दत्त",
+        "सूर्य सेन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Surya Sen led the Chittagong Armoury Raid in April 1930 under the banner of the Indian Republican Army.",
+      "hi": "चटगांव शस्त्रागार कांड का नेतृत्व सूर्य सेन ने किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p89_8_22",
+    "subject": "History",
+    "topic": "Extremist Phase & Nationalist Quotes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The reason for the revival of revolutionary activities in Indian politics during the period 1923-28 was-",
+      "hi": "वर्ष 1923-28 के काल में भारतीय राजनीति में क्रांतिकारी गतिविधियों की पुनरावृत्ति (Revival) का कारण था-"
+    },
+    "options": {
+      "en": [
+        "Increasing influence of leaders like Hardayal and Lajpat Rai",
+        "Suspension of the Non-Cooperation Movement by Gandhiji",
+        "Impact of foreign events",
+        "Rejection of Indian demands by the British"
+      ],
+      "hi": [
+        "हरदयाल और लाजपत राय जैसे नेताओं का बढ़ता हुआ प्रभाव",
+        "गांधीजी द्वारा असहयोग आंदोलन का स्थगन",
+        "विदेशी घटनाओं का प्रभाव",
+        "भारतीयों की मांगों को अंग्रेजों द्वारा अस्वीकार किया जाना"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The sudden suspension of the Non-Cooperation Movement by Mahatma Gandhi in 1922 left a political vacuum and disillusioned many nationalist youth, leading to the resurgence of revolutionary extremism.",
+      "hi": "वर्ष 1922 में चौरी-चौरा कांड के बाद महात्मा गांधी द्वारा असहयोग आंदोलन के अचानक स्थगन से युवा राष्ट्रवादियों का मोहभंग हुआ, जिसके परिणामस्वरूप देश में क्रांतिकारी गतिविधियों की पुनरावृत्ति हुई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p90_1_1",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of 'India House' in London?",
+      "hi": "लंदन में ‘इंडिया हाउस’ के संस्थापक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Shyamji Krishnavarma",
+        "Rasbihari Bose",
+        "Ramchandra",
+        "Taraknath Das",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "श्यामजी कृष्ण वर्मा",
+        "रासबिहारी बोस",
+        "रामचंद्र",
+        "तारकनाथ दास",
+        "उपर्युक्त में से एक से अधिक/उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Shyamji Krishnavarma founded the Indian Home Rule Society and India House in London in February 1905. He also started publishing a journal named 'The Sociologist'. Due to strict government surveillance in London, he later moved to Paris and then Geneva.",
+      "hi": "फरवरी 1905 में लंदन में श्यामजी कृष्ण वर्मा ने इंडियन होम रूल सोसाइटी और 'इंडिया हाउस' की स्थापना की थी। उन्होंने 'द इंडियन सोशियोलॉजिस्ट' नामक समाचार-पत्र का प्रकाशन भी प्रारंभ किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p90_2_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who established the Abhinav Bharat Society in London in 1906 AD?",
+      "hi": "वर्ष 1906 ई. में लंदन में अभिनव भारत सोसाइटी की स्थापना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Vinayak Damodar Savarkar",
+        "Shyamji Krishnavarma",
+        "Sohan Singh",
+        "P. M. Bapat",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "विनायक दामोदर सावरकर",
+        "श्यामजी कृष्ण वर्मा",
+        "सोहन सिंह",
+        "पी.एम. बापट",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Vinayak Damodar Savarkar established a branch of Abhinav Bharat Society in London in 1906 after forming the 'Free India Society' earlier that year to organize Indian youth.",
+      "hi": "वर्ष 1906 में लंदन पहुंचने के उपरांत विनायक दामोदर सावरकर ने अभिनव भारत सोसाइटी की एक शाखा स्थापित की तथा 'फ्री इंडिया सोसाइटी' का गठन किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p90_3_3",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of 'Abhinav Bharat' in London?",
+      "hi": "लंदन में ‘अभिनव भारत’ का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Vinayak Damodar Savarkar",
+        "P. M. Bapat",
+        "Shyamji Krishnavarma",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "विनायक दामोदर सावरकर",
+        "पी. एम. बापट",
+        "श्यामजी कृष्ण वर्मा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Vinayak Damodar Savarkar founded the branch of Abhinav Bharat in London in 1906.",
+      "hi": "लंदन में अभिनव भारत सोसाइटी की स्थापना विनायक दामोदर सावरकर द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p90_4_4",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who has been called the 'Mother of Indian Revolution'?",
+      "hi": "‘भारतीय क्रांति की जननी’ किसे कहा गया है?"
+    },
+    "options": {
+      "en": [
+        "Annie Besant",
+        "Snehalata Wadekar",
+        "Sarojini Naidu",
+        "Madam Bhikaji Rustam Cama",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "श्रीमती एनी बेसेंट",
+        "स्नेहलता वाडेकर",
+        "सरोजिनी नायडू",
+        "मैडम भीकाजी रुस्तम कामा",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Madam Bhikaji Cama unfurled the Indian tricolour flag at the International Socialist Conference in Stuttgart, Germany on August 22, 1907. She is widely known as the 'Mother of Indian Revolution'.",
+      "hi": "मैडम भीकाजी कामा ने 22 अगस्त 1907 को जर्मनी के स्टुटगार्ट में आयोजित अंतरराष्ट्रीय सोशलिस्ट सम्मेलन में भारतीय तिरंगा ध्वज फहराया था। इन्हें 'भारतीय क्रांति की मां' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p90_5_5",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Where did Madam Cama unfurl India's tricolour freedom flag?",
+      "hi": "मैडम कामा ने भारत के त्रिरंगी स्वतंत्रता ध्वज को कहां फहराया था?"
+    },
+    "options": {
+      "en": [
+        "Paris",
+        "London",
+        "Stuttgart",
+        "Geneva",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "पेरिस",
+        "लंदन",
+        "स्टुटगार्ट",
+        "जिनेवा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Madam Cama unfurled the tricolour flag at Stuttgart in Germany in 1907 during the International Socialist Conference.",
+      "hi": "मैडम कामा ने 1907 में जर्मनी के स्टुटगार्ट में अंतरराष्ट्रीय सोशलिस्ट सम्मेलन के दौरान भारत का तिरंगा ध्वज फहराया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p90_6_6",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "56th to 59th Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "56th to 59th Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Where did Madam Cama unfurl the first tricolour flag in 1907?",
+      "hi": "मैडम कामा ने 1907 में प्रथम तिरंगा ध्वज कहां फहराया था?"
+    },
+    "options": {
+      "en": [
+        "London",
+        "Paris",
+        "Moscow",
+        "Stuttgart"
+      ],
+      "hi": [
+        "लंदन",
+        "पेरिस",
+        "मॉस्को",
+        "स्टुटगार्ट"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Madam Cama hoisted the Indian national flag at Stuttgart, Germany in 1907, becoming the first person to fly the Indian flag on foreign soil at an international forum.",
+      "hi": "मैडम कामा ने 1907 में जर्मनी के स्टुटगार्ट शहर में पहली बार विदेशी धरती पर भारतीय तिरंगा ध्वज फहराया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p91_1_7",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who was given capital punishment on the charge of the assassination of Curzon Wyllie?",
+      "hi": "कर्जन वाइली की हत्या के आरोप में किसे मृत्युदंड दिया गया?"
+    },
+    "options": {
+      "en": [
+        "Madan Lal Dhingra",
+        "Udham Singh",
+        "Bhagat Singh",
+        "Manmath Nath",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मदनलाल धींगरा",
+        "उधम सिंह",
+        "भगत सिंह",
+        "मन्मथनाथ",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Madan Lal Dhingra shot dead Curzon Wyllie in London on July 1, 1909. Curzon Wyllie served as the Political Aide-de-Camp to the Secretary of State for India, and Dhingra was hanged for this act on August 17, 1909.",
+      "hi": "कर्जन वाइली की हत्या 1 जुलाई, 1909 को लंदन में मदन लाल धींगरा ने गोली मारकर की थी। वाइली ने भारत के राज्य सचिव के राजनीतिक सहायक के रूप में कार्य किया था और 17 अगस्त, 1909 को मदन लाल धींगरा को फांसी दी गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p91_2_8",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Who got the opportunity to become a professor of philosophy at Stanford University in California in 1911?",
+      "hi": "1911 में कैलिफोर्निया विश्वविद्यालय में भारतीय दर्शन-शास्त्र के प्रोफेसर बनने का किसे अवसर मिला?"
+    },
+    "options": {
+      "en": [
+        "Sohan Singh Bhakna",
+        "Birendranath Chattopadhyay",
+        "Har Dayal",
+        "Shyamji Krishna Varma",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सोहन सिंह भकना",
+        "वीरेन्द्रनाथ चट्टोपाध्याय",
+        "हरदयाल",
+        "श्यामजी कृष्ण वर्मा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Har Dayal was an eminent Indian revolutionary and scholar. He was appointed to teach Indian philosophy and Sanskrit at Stanford University located in the state of California, USA.",
+      "hi": "लाला हरदयाल एक भारतीय क्रांतिकारी और विद्वान थे। इन्हें अमेरिका के कैलिफ़ोर्निया राज्य में स्थित स्टैनफोर्ड विश्वविद्यालय में भारतीय दर्शन-शास्त्र और संस्कृत पढ़ाने के लिए नियुक्त किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p91_3_9",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The Ghadar Party was established in the year-",
+      "hi": "गदर पार्टी की स्थापना हुई, वर्ष-"
+    },
+    "options": {
+      "en": [
+        "1907",
+        "1913",
+        "1917",
+        "1920",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1907 में",
+        "1913 में",
+        "1917 में",
+        "1920 में",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The 'Hindi Association of the Pacific Coast' was established in 1913 under the leadership of Sohan Singh Bhakna in Portland, USA, with its headquarters in San Francisco. It published a journal named 'Ghadar', which led to the organization being known as the Ghadar Party.",
+      "hi": "वर्ष 1913 में सोहन सिंह भाखना के नेतृत्व में पोर्टलैंड, संयुक्त राज्य अमेरिका में 'हिंदुस्तान एसोसिएशन ऑफ दि पैसिफिक कोस्ट' की स्थापना हुई, जिसका मुख्यालय सैन फ्रांसिस्को में था और इसके द्वारा 'गदर' अखबार निकालने के कारण इसे गदर पार्टी कहा जाने लगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p91_4_10",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who were the leaders of the Ghadar Movement, a revolutionary movement whose objective was to overthrow British rule in India?",
+      "hi": "गदर आंदोलन, एक क्रांतिकारी आंदोलन जिसका उद्देश्य भारत में ब्रिटिश शासन को उखाड़ फेंकना था, के नेता कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Lala Lajpat Rai",
+        "Kartar Singh Sarabha",
+        "Bhagat Singh",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "लाला लाजपत राय",
+        "करतार सिंह सराभा",
+        "भगत सिंह",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Ghadar Party was founded by prominent leaders like Sohan Singh Bhakna, Lala Har Dayal, Kartar Singh Sarabha, and others to wage an armed struggle against British colonial rule in India.",
+      "hi": "गदर पार्टी के प्रमुख नेताओं में सोहन सिंह भाखना, लाला हरदयाल और करतार सिंह सराभा जैसे क्रांतिकारी शामिल थे जिन्होंने ब्रिटिश शासन को उखाड़ने का प्रयास किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p91_6_12",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Where was the Ghadar Party founded?",
+      "hi": "गदर पार्टी की स्थापना कहां पर हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Germany",
+        "United States of America",
+        "France",
+        "England",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जर्मनी",
+        "संयुक्त राज्य अमेरिका",
+        "फ्रांस",
+        "इंग्लैंड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Ghadar Party was founded in the United States of America in 1913 to organize Indian diaspora for the armed overthrow of British colonial administration.",
+      "hi": "गदर पार्टी की स्थापना संयुक्त राज्य अमेरिका में वर्ष 1913 में की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p91_7_13",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was/were associated with the 'Zimmermann Plan'?",
+      "hi": "‘जिम्मरमैन योजना’ से संबंधित व्यक्ति था/थे-"
+    },
+    "options": {
+      "en": [
+        "Lala Har Dayal",
+        "Bhupen Dutt",
+        "Virendranath Chattopadhyay",
+        "All of the above",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लाला हरदयाल",
+        "भूपेन दत्त",
+        "वीरेंद्रनाथ चट्टोपाध्याय",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "During World War I, Indian revolutionaries formulated a plan with German assistance to secure arms and ammunition, known as the Hindu-German Conspiracy or the Zimmermann Plan. Lala Har Dayal, Bhupendranath Dutt, and Virendranath Chattopadhyay were all associated with this initiative and the Berlin Committee.",
+      "hi": "प्रथम विश्व युद्ध के दौरान जर्मन सहायता से हथियार मंगाने की 'जिम्मरमैन योजना' या 'हिंदू-जर्मन षड्यंत्र' से लाला हरदयाल, भूपेंद्रनाथ दत्त और वीरेंद्रनाथ चट्टोपाध्याय सभी संबंधित थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p91_8_14",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What was the most important reason for the outbreak of the Ghadar Revolution?",
+      "hi": "गदर क्रांति छिड़ने का सबसे महत्वपूर्ण कारण क्या था?"
+    },
+    "options": {
+      "en": [
+        "Arrest of Lala Har Dayal",
+        "Komagata Maru incident",
+        "Outbreak of the First World War",
+        "Execution of Kartar Singh Sarabha",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लाला हरदयाल की गिरफ्तारी",
+        "कामागाटामारू घटना",
+        "प्रथम महायुद्ध का शुरू होना",
+        "करतार सिंह सराभा को फांसी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The outbreak of the First World War provided Indian revolutionaries abroad with a golden opportunity to launch an armed rebellion against the British Empire under the Ghadar movement by taking advantage of Britain's preoccupation in the war.",
+      "hi": "प्रथम महायुद्ध का शुरू होना गदर क्रांति के छिड़ने का सबसे प्रमुख और महत्वपूर्ण अवसर बना, क्योंकि क्रांतिकारियों ने ब्रिटेन की व्यस्तता का लाभ उठाकर विद्रोह की योजना बनाई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p92_1_1",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who said the following regarding the partition of Bengal: 'The partition fell upon us like a bomb'?",
+      "hi": "बंगाल विभाजन के विषय में किसने कहा था, ‘‘विभाजन हमारे ऊपर बम की तरह गिरा’’?"
+    },
+    "options": {
+      "en": [
+        "Surendranath Banerjee",
+        "Gopal Krishna Gokhale",
+        "Bipin Chandra Pal",
+        "Chittaranjan Das",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सुरेंद्रनाथ बनर्जी",
+        "गोपाल कृष्ण गोखले",
+        "बिपिनचंद्र पाल",
+        "चित्तरंजन दास",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Surendranath Banerjee remarked regarding the partition of Bengal that 'The partition fell upon us like a bomb'. The partition of Bengal was announced and executed during the viceroyalty of Lord Curzon.",
+      "hi": "बंगाल विभाजन के विषय में सुरेंद्रनाथ बनर्जी ने कहा था, ‘‘विभाजन की घोषणा हमारे ऊपर बम की तरह गिरा।’’ बंगाल विभाजन लॉर्ड कर्जन के काल में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p92_2_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "When was the partition of Bengal announced?",
+      "hi": "बंगाल-विभाजन की घोषणा की गई -"
+    },
+    "options": {
+      "en": [
+        "19 July 1905",
+        "7 August 1905",
+        "15 August 1905",
+        "16 October 1905",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "19 जुलाई, 1905 को",
+        "7 अगस्त, 1905 को",
+        "15 अगस्त, 1905 को",
+        "16 अक्टूबर, 1905 को",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The formal announcement of the partition of Bengal was made on 19 July 1905. It officially came into effect on 16 October 1905.",
+      "hi": "बंगाल विभाजन की औपचारिक घोषणा 19 जुलाई, 1905 को की गई थी। यह विभाजन 16 अक्टूबर, 1905 को प्रभावी हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p92_3_3",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "Teacher",
+      "date": "15-12-2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "When did the partition of Bengal come into effect?",
+      "hi": "बंगाल का विभाजन प्रभावी हुआ-"
+    },
+    "options": {
+      "en": [
+        "14 October 1905",
+        "15 October 1905",
+        "16 October 1905",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "14 अक्टूबर, 1905 को",
+        "15 अक्टूबर, 1905 को",
+        "16 अक्टूबर, 1905 को",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The partition of Bengal officially came into effect on 16 October 1905. On this day, Rabindranath Tagore suggested observing 'Raksha Bandhan' as a symbol of unity.",
+      "hi": "बंगाल विभाजन 16 अक्टूबर, 1905 को प्रभावी हुआ। इस दिन को रवीन्द्रनाथ टैगोर ने ‘रक्षाबंधन’ के रूप में मनाने की सलाह दी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_1_4",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which movement started as a counter-blow to the partition of Bengal?",
+      "hi": "बंगाल विभाजन के प्रत्याघात के रूप में कौन-सा आंदोलन शुरू हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Non-Cooperation Movement",
+        "Civil Disobedience Movement",
+        "Swadeshi Movement",
+        "Purna Swaraj Movement",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "असहयोग आंदोलन",
+        "सविनय अवज्ञा आंदोलन",
+        "स्वदेशी आंदोलन",
+        "पूर्ण स्वराज आंदोलन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Swadeshi Movement was launched as a direct protest against the partition of Bengal announced by Lord Curzon. It emphasized self-reliance, boycott of British goods, national education, and promotion of indigenous industries.",
+      "hi": "लॉर्ड कर्जन द्वारा घोषित बंगाल विभाजन के विरोध में स्वदेशी आंदोलन शुरू किया गया था। इस आंदोलन में आत्मनिर्भरता, ब्रिटिश वस्तुओं के बहिष्कार, राष्ट्रीय शिक्षा और स्वदेशी उद्योगों को बढ़ावा देने पर जोर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_2_5",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "During which event did the Swadeshi Movement take place in India?",
+      "hi": "भारत में स्वदेशी आंदोलन किस दौरान हुआ?"
+    },
+    "options": {
+      "en": [
+        "Gandhiji's Champaran Satyagraha",
+        "Agitation against the partition of Bengal",
+        "Rebellion against the Rowlatt Act",
+        "Non-Cooperation Movement",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "गांधीजी का चंपारण सत्याग्रह",
+        "बंगाल-विभाजन के विरुद्ध आंदोलन",
+        "रौलेट एक्ट के विरुद्ध विद्रोह",
+        "असहयोग आंदोलन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Swadeshi Movement in India occurred as a protest against the partition of Bengal in 1905, marking a major milestone in the Indian freedom struggle.",
+      "hi": "भारत में स्वदेशी आंदोलन 1905 में बंगाल विभाजन के विरोध के रूप में हुआ था, जो भारतीय स्वतंत्रता संग्राम में एक प्रमुख मील का पत्थर साबित हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_3_6",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "During which of the following were 'Swadeshi' and 'Boycott' adopted as methods of struggle for the first time?",
+      "hi": "प्रथम बार संघर्ष के तरीकों के रूप में स्वदेशी एवं बहिष्कार किसके दौरान अपनाए गए थे?"
+    },
+    "options": {
+      "en": [
+        "Home Rule Movement",
+        "Arrival of Simon Commission in India",
+        "Partition of Bengal",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "होमरूल आंदोलन",
+        "साइमन कमीशन के भारत आगमन",
+        "बंगाल विभाजन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Swadeshi and Boycott were adopted as primary methods of struggle for the first time during the anti-partition movement of Bengal in 1905 to put economic pressure on the British government.",
+      "hi": "ब्रिटिश सरकार पर आर्थिक दबाव बनाने के लिए 1905 में बंगाल के विभाजन विरोधी आंदोलन के दौरान पहली बार संघर्ष के तरीकों के रूप में स्वदेशी और बहिष्कार को अपनाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_4_7",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC TRE",
+      "stage": "School Teacher",
+      "date": "08-12-2023",
+      "shift": "9th-10th"
+    },
+    "exams": [
+      "BPSC TRE"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "9th-10th",
+    "q": {
+      "en": "When were 'Swadeshi' and 'Boycott' adopted as methods of struggle for the first time in India?",
+      "hi": "प्रथम बार संघर्ष के तरीकों के रूप में ‘स्वदेशी’ एवं ‘बहिष्कार’ भारत में कब अपनाया गया?"
+    },
+    "options": {
+      "en": [
+        "Partition of Bengal",
+        "Home Rule Movement",
+        "Non-Cooperation Movement",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बंगाल विभाजन",
+        "होमरूल आंदोलन",
+        "असहयोग आंदोलन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The methods of Swadeshi and Boycott were first extensively used in India as tools of political agitation during the agitation against the partition of Bengal in 1905.",
+      "hi": "भारत में राजनीतिक आंदोलन के उपकरणों के रूप में स्वदेशी और बहिष्कार के तरीकों का सबसे पहले व्यापक उपयोग 1905 में बंगाल विभाजन के विरोध के दौरान किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_5_8",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which movement was started after the partition of Bengal?",
+      "hi": "बंग-भंग के बाद कौन-सा आंदोलन शुरू हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Civil Disobedience Movement",
+        "Swadeshi Movement",
+        "Quit India Movement",
+        "Non-Cooperation Movement",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सविनय अवज्ञा आंदोलन",
+        "स्वदेशी आंदोलन",
+        "भारत छोड़ो आंदोलन",
+        "असहयोग आंदोलन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Swadeshi Movement was launched immediately following the partition of Bengal as an expression of national resentment against British policies.",
+      "hi": "ब्रिटिश नीतियों के खिलाफ राष्ट्रीय आक्रोश की अभिव्यक्ति के रूप में बंगाल विभाजन के तुरंत बाद स्वदेशी आंदोलन शुरू किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_6_9",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the Viceroy of India at the time of the partition of Bengal in 1905?",
+      "hi": "वर्ष 1905 में बंगाल के विभाजन के समय भारत का वायसराय कौन था?"
+    },
+    "options": {
+      "en": [
+        "Lord Canning",
+        "General Dyer",
+        "Lord Wellesley",
+        "Lord Curzon",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड कैनिंग",
+        "जनरल डायर",
+        "लॉर्ड वेलेजली",
+        "लॉर्ड कर्जन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Lord Curzon served as the Viceroy of India from 1899 to 1905 and ordered the partition of Bengal, which came into effect on October 16, 1905.",
+      "hi": "लॉर्ड कर्जन 1899 से 1905 तक भारत के वायसराय रहे और उन्होंने बंगाल विभाजन का आदेश दिया, जो 16 अक्टूबर 1905 को प्रभावी हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_7_10",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "During which of the following periods did the 'Swadeshi Movement' rise in India?",
+      "hi": "इनमें से किस काल में ‘स्वदेशी आंदोलन’ का भारत में उत्थान हुआ?"
+    },
+    "options": {
+      "en": [
+        "Protest against Jallianwala Bagh tragedy",
+        "Anti-partition movement of Bengal",
+        "Mahatma Gandhi's Champaran Satyagraha",
+        "Protest movement against Rowlatt Act",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जलियांवाला बाग त्रासदी का विरोध",
+        "बंगाल के विभाजन का विरोधी आंदोलन",
+        "गांधीजी का चंपारण सत्याग्रह",
+        "रौलेट एक्ट विरोधी आंदोलन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Swadeshi Movement emerged and gained momentum in India as a powerful protest against the British decision to partition Bengal.",
+      "hi": "बंगाल को विभाजित करने के ब्रिटिश निर्णय के विरुद्ध एक शक्तिशाली विरोध के रूप में भारत में स्वदेशी आंदोलन का उदय हुआ और गति पकड़ी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p93_8_11",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "In which year was the partition of Bengal made by Lord Curzon in 1905 annulled?",
+      "hi": "लॉर्ड कर्जन द्वारा 1905 में किया गया बंगाल विभाजन किस वर्ष रद्द हुआ?"
+    },
+    "options": {
+      "en": [
+        "1911",
+        "1904",
+        "1906",
+        "1907",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1911",
+        "1904",
+        "1906",
+        "1907",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The partition of Bengal was annulled at the Delhi Durbar in December 1911 during the visit of King George V and Queen Mary, where it was also announced that the capital would be shifted from Calcutta to Delhi.",
+      "hi": "दिसंबर 1911 में सम्राट जॉर्ज पंचम और महारानी मैरी के भारत आगमन पर आयोजित दिल्ली दरबार में बंगाल विभाजन को रद्द कर दिया गया, और कलकत्ता की जगह दिल्ली को नई राजधानी बनाने की घोषणा की गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p94_1_12",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Bengal was partitioned in the year 1905, following the protest against which it was divided again in -",
+      "hi": "बंगाल वर्ष 1905 में विभाजित हुआ, जिसके विरोध के फलस्वरूप यह दुबारा विभाजित हुआ-"
+    },
+    "options": {
+      "en": [
+        "1906",
+        "1916",
+        "1911",
+        "1909"
+      ],
+      "hi": [
+        "1906 में",
+        "1916 में",
+        "1911 में",
+        "1909 में"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The partition of Bengal announced in 1905 by Lord Curzon was annulled in December 1911 during the Delhi Durbar by King George V, and a new partition was enacted to separate Bihar and Orissa, shifting the capital to Delhi.",
+      "hi": "लॉर्ड कर्जन द्वारा 1905 में घोषित बंगाल विभाजन को दिसंबर 1911 में दिल्ली दरबार में ब्रिटिश सम्राट जॉर्ज पंचम द्वारा रद्द कर दिया गया तथा बंगाल, बिहार एवं उड़ीसा को पुनर्गठित किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p94_2_13",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "During whose tenure was the partition of Bengal revoked?",
+      "hi": "बंगाल के विभाजन को किसके कार्यकाल में वापिस लिया गया था?"
+    },
+    "options": {
+      "en": [
+        "Lord Minto",
+        "Lord Harding",
+        "Lord Curzon",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "लॉर्ड मिन्टो",
+        "लॉर्ड हार्डिंग",
+        "लॉर्ड कर्जन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The partition of Bengal was revoked during the tenure of Lord Harding II in 1911, and the announcement was made at the Delhi Durbar.",
+      "hi": "लॉर्ड हार्डिंग द्वितीय के कार्यकाल में 1911 ई. में बंगाल के विभाजन को रद्द कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p94_3_1",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following leaders presided over the Calcutta Congress session in 1906?",
+      "hi": "निम्नलिखित में से किस नेता ने 1906 में कलकत्ता कांग्रेस अधिवेशन की अध्यक्षता की थी?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Gopal Krishna Gokhale",
+        "Aurobindo Ghosh",
+        "Dadabhai Naoroji"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "गोपाल कृष्ण गोखले",
+        "अरबिन्द घोष",
+        "दादाभाई नौरोजी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 1906 Calcutta session of the Indian National Congress was presided over by Dadabhai Naoroji, where resolutions on Swaraj, Swadeshi, Boycott, and National Education were adopted.",
+      "hi": "वर्ष 1906 में भारतीय राष्ट्रीय कांग्रेस के कलकत्ता अधिवेशन की अध्यक्षता दादाभाई नौरोजी ने की थी, जहाँ स्वराज, स्वदेशी, बहिष्कार और राष्ट्रीय शिक्षा से संबंधित प्रस्ताव पारित किए गए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p94_4_2",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who unfurled the flag of Swaraj for India at the Calcutta session of the Indian National Congress (INC) held in 1906?",
+      "hi": "1906 में आयोजित भारतीय राष्ट्रीय कांग्रेस (आई.एन.सी.) के कलकत्ता अधिवेशन में भारत के लिए स्वराज का झंडा किसके द्वारा फहराया गया था?"
+    },
+    "options": {
+      "en": [
+        "G.K. Gokhale",
+        "A.O. Hume",
+        "Dadabhai Naoroji",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जी.के. गोखले",
+        "ए.ओ. ह्यूम",
+        "दादाभाई नौरोजी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "During the 1906 Calcutta session presided over by Dadabhai Naoroji, the flag of Swaraj was unfurled by Dadabhai Naoroji himself.",
+      "hi": "1906 के कलकत्ता अधिवेशन में दादाभाई नौरोजी ने कांग्रेस की अध्यक्षता की और स्वराज का झंडा फहराया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p94_5_3",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The Congress passed the 'Swaraj' resolution in the year 1905. The objective of the resolution was -",
+      "hi": "कांग्रेस ने 'स्वराज' प्रस्ताव वर्ष 1905 में पारित किया। प्रस्ताव का उद्देश्य था-"
+    },
+    "options": {
+      "en": [
+        "The right to make a constitution for oneself, but this did not happen",
+        "To ensure self-government",
+        "Responsible government",
+        "Self-government (Rule of self)",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अपने लिए संविधान बनाने का अधिकार, परंतु ऐसा नहीं हुआ",
+        "स्व-शासन सुनिश्चित करना",
+        "उत्तरदायी सरकार",
+        "स्वयं की सरकार",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "This question was starred by BPSC due to ambiguity between options like self-government and self-rule interpretations in early nationalist terminology.",
+      "hi": "इस प्रश्न को आयोग द्वारा तारांकित (*) किया गया है क्योंकि इसके विकल्पों में समानता थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p94_6_1",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who among the following founded the All India Muslim League?",
+      "hi": "निम्नलिखित में किसने ऑल इंडिया मुस्लिम लीग की स्थापना की थी?"
+    },
+    "options": {
+      "en": [
+        "Sir Syed Ahmed Khan",
+        "Sir Mohammad Iqbal",
+        "Aga Khan",
+        "Nawab Salimullah Khan"
+      ],
+      "hi": [
+        "सर सैयद अहमद खां",
+        "सर मोहम्मद इकबाल",
+        "आगा खां",
+        "नवाब सलीमुल्लाह खान"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The All India Muslim League was formally proposed and established under the leadership of Nawab Salimullah Khan of Dhaka during the meeting in December 1906, with Aga Khan as its first president.",
+      "hi": "अखिल भारतीय मुस्लिम लीग के गठन का प्रस्ताव ढाका के नवाब सलीमुल्लाह खान द्वारा दिसंबर 1906 में पारित कराया गया था, तथा आगा खान इसके प्रथम अध्यक्ष बनाए गए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p94_7_2",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "When did the Muslim League accept the objective of self-government under the British Empire?",
+      "hi": "साम्राज्य के अंतर्गत स्वशासन नामक उद्देश्य को मुस्लिम लीग ने कब स्वीकार किया?"
+    },
+    "options": {
+      "en": [
+        "1906",
+        "1913",
+        "1939",
+        "1946",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1906",
+        "1913",
+        "1939",
+        "1946",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In 1913, the Muslim League changed its goal to self-government under the British crown, largely influenced by leaders like Muhammad Ali Jinnah.",
+      "hi": "वर्ष 1913 में मुस्लिम लीग ने ब्रिटिश साम्राज्य के अधीन स्वशासन के लक्ष्य को स्वीकार किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p95_1_3",
+    "subject": "History",
+    "topic": "Indian National Congress",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "When did the Muslim League start holding its annual sessions on a regular basis?",
+      "hi": "मुस्लिम लीग ने अपना वार्षिक अधिवेशन नियमित रूप से प्रारंभ किया था-"
+    },
+    "options": {
+      "en": [
+        "From 1916 AD",
+        "From 1919 AD",
+        "From 1924 AD",
+        "From 1925 AD",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1916 ई. से",
+        "1919 ई. से",
+        "1924 ई. से",
+        "1925 ई. से",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "All India Muslim League was established in December 1906 in Dhaka. After holding annual sessions in Karachi (1907) and Amritsar (1908), the Muslim League began holding its sessions irregularly across various cities of the country, making option (e) correct.",
+      "hi": "अखिल भारतीय मुस्लिम लीग की स्थापना दिसंबर 1906 में ढाका में हुई थी। वर्ष 1907 में कराची तथा 1908 में अमृतसर में वार्षिक अधिवेशन के पश्चात मुस्लिम लीग के अधिवेशन देश के विभिन्न शहरों में अनियमित रूप से आयोजित होते रहे, अतः विकल्प (e) सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p95_2_4",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "What did the Muslim deputation that met Minto in Shimla in 1906 pray for?",
+      "hi": "1906 ई. में मिंटो से शिमला में मिले मुसलमानों के शिष्टमंडल ने प्रार्थना की-"
+    },
+    "options": {
+      "en": [
+        "Separate electorate for Muslims",
+        "Joint electorate",
+        "Giving more representation to Hindus",
+        "Giving special representation to Muslims through nomination"
+      ],
+      "hi": [
+        "मुसलमानों के लिए पृथक निर्वाचक वर्ग",
+        "संयुक्त निर्वाचक वर्ग",
+        "हिंदुओं को अधिक प्रतिनिधित्व देने के लिए",
+        "मुसलमानों को मनोनयन द्वारा विशेष प्रतिनिधित्व देने के लिए"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "On October 1, 1906, a Muslim deputation led by Aga Khan met the then Viceroy Lord Minto at Shimla. The deputation demanded a distinct status for Muslims in elections to provincial, central, and local bodies.",
+      "hi": "1 अक्टूबर, 1906 को आगा खां के नेतृत्व में मुसलमानों का एक शिष्टमंडल तत्कालीन वायसराय लॉर्ड मिंटो से शिमला में मिला। शिष्टमंडल ने प्रांतीय, केंद्रीय व स्थानीय निकायों में निर्वाचन हेतु मुसलमानों के लिए विशिष्ट स्थिति की मांग की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p95_3_1",
+    "subject": "History",
+    "topic": "Constitutional Development",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following acts introduced separate electorates in India?",
+      "hi": "निम्न में से किस अधिनियम ने भारत में पृथक निर्वाचक मंडल का आरंभ किया?"
+    },
+    "options": {
+      "en": [
+        "Regulating Act, 1773",
+        "Charter Act, 1833",
+        "Pitt's India Act, 1784",
+        "Indian Councils Act, 1909",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "रेग्युलेटिंग अधिनियम, 1773",
+        "चार्टर अधिनियम, 1833",
+        "पिट इंडिया अधिनियम, 1784",
+        "भारतीय परिषद अधिनियम, 1909",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Indian Councils Act, 1909 (Morley-Minto Reforms) introduced a system of communal representation in British India, which included provisions for a separate electorate for Muslims.",
+      "hi": "भारतीय परिषद अधिनियम, 1909 (मार्ले-मिंटो सुधार, 1909) द्वारा ब्रिटिश भारत में सांप्रदायिक प्रतिनिधित्व की व्यवस्था की गई, जिसके अंतर्गत मुसलमानों के लिए पृथक निर्वाचन मंडल की व्यवस्था करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p95_4_1",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "When was the capital of India shifted from Calcutta to Delhi?",
+      "hi": "भारत की राजधानी कलकत्ता से दिल्ली कब बदली गई?"
+    },
+    "options": {
+      "en": [
+        "1912 AD",
+        "1916 AD",
+        "1920 AD",
+        "1908 AD"
+      ],
+      "hi": [
+        "1912 ई. में",
+        "1916 ई. में",
+        "1920 ई. में",
+        "1908 ई. में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the year 1912, the capital of India was shifted from Calcutta to Delhi, though the announcement for the transfer of the capital was made in 1911.",
+      "hi": "वर्ष 1912 में भारत की राजधानी कलकत्ता से दिल्ली स्थानांतरित की गई। ध्यातव्य है कि राजधानी परिवर्तन की घोषणा वर्ष 1911 में की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p95_5_2",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "When did the British shift the capital to Delhi?",
+      "hi": "अंग्रेजों ने राजधानी को दिल्ली कब स्थानांतरित किया?"
+    },
+    "options": {
+      "en": [
+        "1912",
+        "1913",
+        "1911",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1912",
+        "1913",
+        "1911",
+        "उपर्युक्त में एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The British officially shifted the imperial capital from Calcutta to Delhi in 1912, following the declaration made during the Delhi Durbar in 1911.",
+      "hi": "वर्ष 1912 में अंग्रेजों ने भारत की राजधानी कलकत्ता से दिल्ली स्थानांतरित की, जिसकी घोषणा 1911 में की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p95_6_1",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who raised the question of indigo cultivators of Bihar in the 1916 Lucknow Session of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के 1916 के लखनऊ अधिवेशन में किसने बिहार के नील उगाने वालों का प्रश्न प्रस्तुत किया था?"
+    },
+    "options": {
+      "en": [
+        "Rajkumar Shukla",
+        "Dr. Rajendra Prasad",
+        "J.B. Kripalani",
+        "Sachchidananda Sinha",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजकुमार शुक्ल",
+        "डॉ. राजेंद्र प्रसाद",
+        "जे.बी. कृपलानी",
+        "संपूर्णानंद सिन्हा",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "At the 1916 Lucknow Session, Rajkumar Shukla informed Mahatma Gandhi about the plight of indigo cultivators in Champaran and invited him there, while Brajkishore Prasad proposed the resolution to investigate planters' atrocities.",
+      "hi": "1916 के लखनऊ अधिवेशन में राजकुमार शुक्ल ने गांधी जी को चंपारण के नील उत्पादक किसानों की समस्या से अवगत कराया तथा ब्रज किशोर प्रसाद ने जांच समिति बनाने का प्रस्ताव रखा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p96_1_2",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher/Headmaster",
+      "date": "09.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher/Headmaster",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which session of the Indian National Congress did the Champaran issue become a subject of discussion?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में चंपारण समस्या, चर्चा का विषय बना?"
+    },
+    "options": {
+      "en": [
+        "Calcutta, 1911",
+        "Patna, 1912",
+        "Ramgarh, 1940",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कलकत्ता, 1911",
+        "पटना, 1912",
+        "रामगढ़, 1940",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Champaran issue was discussed during the 1916 Lucknow session of the Indian National Congress, where Rajkumar Shukla drew Mahatma Gandhi's attention to the plight of indigo cultivators. Since the Lucknow session is not among options (a), (b), or (c), the correct choice is none of the above (e).",
+      "hi": "चंपारण समस्या पर चर्चा भारतीय राष्ट्रीय कांग्रेस के 1916 के लखनऊ अधिवेशन में हुई थी, जहाँ राजकुमार शुक्ल ने महात्मा गांधी को नील उत्पादक किसानों की समस्याओं से अवगत कराया था। चूँकि लखनऊ अधिवेशन विकल्प (a), (b) या (c) में से कोई नहीं है, इसलिए सही उत्तर 'उपर्युक्त में से कोई नहीं' (e) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p96_2_3",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "When did the Lucknow Pact take place?",
+      "hi": "लखनऊ समझौता हुआ था?"
+    },
+    "options": {
+      "en": [
+        "In 1915",
+        "In 1916",
+        "In 1917",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1915 में",
+        "1916 में",
+        "1917 में",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The annual session of the Indian National Congress was held in Lucknow in 1916 under the presidency of Ambica Charan Mazumdar. An agreement was reached between the Congress and the Muslim League, as well as between the Moderates and Extremists.",
+      "hi": "वर्ष 1916 में भारतीय राष्ट्रीय कांग्रेस का वार्षिक अधिवेशन लखनऊ में आयोजित किया गया था, जिसकी अध्यक्षता अंबिका चरण मजूमदार ने की थी। इस अधिवेशन में कांग्रेस एवं मुस्लिम लीग के मध्य तथा गरम दल एवं नरम दल के मध्य समझौता हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p96_3_4",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "When were the Lucknow Pact signed by the Muslim League and the Indian National Congress?",
+      "hi": "मुस्लिम लीग और भारतीय राष्ट्रीय कांग्रेस द्वारा लखनऊ संधि पर हस्ताक्षर कब किए गए थे?"
+    },
+    "options": {
+      "en": [
+        "1919",
+        "1925",
+        "1916",
+        "1905"
+      ],
+      "hi": [
+        "1919",
+        "1925",
+        "1916",
+        "1905"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Lucknow Pact between the Muslim League and the Indian National Congress was signed during the 1916 Congress session held in Lucknow. This pact gave Congress recognition to the separate electorate demand of the Muslim League.",
+      "hi": "मुस्लिम लीग और भारतीय राष्ट्रीय कांग्रेस द्वारा लखनऊ समझौते पर हस्ताक्षर वर्ष 1916 के कांग्रेस अधिवेशन के दौरान हुआ था। इस समझौते द्वारा कांग्रेस ने मुस्लिम लीग के पृथक निर्वाचन के मुद्दे को स्वीकार किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p96_4_1",
+    "subject": "History",
+    "topic": "Home Rule Movement (1916)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who among the following did not contribute to the establishment of the Home Rule League?",
+      "hi": "निम्नलिखित में किसका योगदान होमरूल लीग की स्थापना में नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Bal Gangadhar Tilak",
+        "Annie Besant",
+        "S. Subramania Iyer",
+        "T. S. Olcott"
+      ],
+      "hi": [
+        "बाल गंगाधर तिलक",
+        "एनी बेसेंट",
+        "एम. सुब्रह्मण्यम अय्यर",
+        "टी. एस. ऑल्कॉट"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "H. S. Olcott was associated with the Theosophical Society, not the Home Rule League. Bal Gangadhar Tilak in April 1916 and Annie Besant in September 1916 founded Home Rule Leagues, and S. Subramania Iyer was also associated with Annie Besant's league.",
+      "hi": "एच. एस. ऑल्कॉट होमरूल लीग से नहीं, बल्कि थियोसोफिकल सोसाइटी से संबद्ध थे। बाल गंगाधर तिलक ने अप्रैल 1916 और एनी बेसेंट ने सितंबर 1916 में होमरूल लीग आरंभ किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p96_5_2",
+    "subject": "History",
+    "topic": "Home Rule Movement (1916)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "In which session were the Home Rule supporters able to successfully demonstrate their political strength?",
+      "hi": "किस अधिवेशन में होमरूल समर्थक अपनी राजनीतिक शक्ति का सफलतापूर्वक प्रदर्शन कर सके?"
+    },
+    "options": {
+      "en": [
+        "1916 Lucknow session of Congress",
+        "1920 All India Trade Union session in Bombay",
+        "1918 First A.U.P. Kisan Sabha",
+        "1938 Joint A.I.T.U.C. and N.F.T.U. meeting in Nagpur"
+      ],
+      "hi": [
+        "कांग्रेस का 1916 का लखनऊ अधिवेशन",
+        "1920 का बंबई में होने वाला ऑल इंडिया ट्रेड यूनियन अधिवेशन",
+        "1918 में होने वाला प्रथम ए.यू.पी. किसान सभा",
+        "1938 में नागपुर का संयुक्त ए.आई.टी.यू.सी. और एन.एफ.टी.यू. सभा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 1916 Lucknow session of the Indian National Congress provided a great platform for Home Rule League members to showcase their strength. Tilak's supporters booked a special train known as the 'Congress Special' or 'Home Rule Special' to travel to Lucknow.",
+      "hi": "1916 के लखनऊ अधिवेशन में होमरूल लीग के सदस्यों को अपनी ताकत दिखाने का अच्छा मौका मिला। उनके समर्थकों ने लखनऊ पहुँचने के लिए एक ट्रेन आरक्षित की जिसे 'कांग्रेस स्पेशल' या 'होमरूल स्पेशल' कहा गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p96_6_3",
+    "subject": "History",
+    "topic": "Home Rule Movement (1916)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The Home Rule movement marked the beginning of a new phase in India's freedom struggle because-",
+      "hi": "होमरूल आंदोलन भारत के स्वतंत्रता संग्राम के एक नए चरण का आरंभ का द्योतक था, क्योंकि-"
+    },
+    "options": {
+      "en": [
+        "It put forward a concrete scheme of self-government for the country before the people.",
+        "The leadership of the movement came into the hands of Gandhiji.",
+        "Hindus and Muslims started a joint struggle.",
+        "It re-established a reunion between extremists and moderates."
+      ],
+      "hi": [
+        "इसने देश के सामने स्वशासन (Self-government) की एक ठोस योजना रखी।",
+        "आंदोलन का नेतृत्व गांधीजी के हाथ में आ गया।",
+        "हिंदुओं और मुसलमानों ने एक संयुक्त संघर्ष प्रारंभ किया।",
+        "इसने अतिवादियों और उदारवादियों के बीच पुनर्मेल स्थापित किया।"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Both Home Rule leaders, Tilak and Annie Besant, defined Swaraj as responsible government and administration at local, provincial, and central levels within the British Empire, similar to self-governing British colonies like Canada and Australia.",
+      "hi": "होमरूल आंदोलन के दोनों नेताओं तिलक एवं एनी बेसेंट की निगाह में स्वराज का अर्थ ब्रिटिश साम्राज्य के अंतर्गत स्थानीय, प्रांतीय एवं केंद्रीय स्तर पर उत्तरदायी शासन एवं प्रशासन की स्थापना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p97_1_1",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which of the following colleges did Gandhiji study?",
+      "hi": "निम्न में से किस कॉलेज में गांधीजी ने पढ़ाई की थी?"
+    },
+    "options": {
+      "en": [
+        "Samaldas College, Bhavnagar",
+        "Dharmedrasinhji College, Rajkot",
+        "Gujarat College, Ahmedabad",
+        "Bahauddin College, Junagadh",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "शामलदास कॉलेज, भावनगर",
+        "धर्मेंद्रसिंहजी कॉलेज, राजकोट",
+        "गुजरात कॉलेज, अहमदाबाद",
+        "बहाउद्दीन कॉलेज, जूनागढ़",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi passed his matriculation examination from Alfred High School, Rajkot. After that, he enrolled in Samaldas Arts College in Bhavnagar, Gujarat, and later completed his law studies from University College London.",
+      "hi": "महात्मा गांधी ने अपनी 10वीं की परीक्षा राजकोट के अल्फ्रेड हाई स्कूल से उत्तीर्ण की थी। इसके उपरांत उन्होंने भावनगर स्थित शामलदास आर्ट कॉलेज में अपना नामांकन करवाया और बाद में यूनिवर्सिटी कॉलेज लंदन से विधि (Law) की पढ़ाई पूरी की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p97_2_2",
+    "subject": "History",
+    "topic": "Indian National Congress Sessions",
+    "source": {
+      "exam": "BPSC TRE 2.0",
+      "stage": "School Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 2.0"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who was the 'political guru' of Mahatma Gandhi?",
+      "hi": "महात्मा गांधी के ‘राजनीतिक गुरु’ कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Dadabhai Naoroji",
+        "M.G. Ranade",
+        "Surendranath Banerjee",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "दादाभाई नौरोजी",
+        "एम.जी. रानाडे",
+        "सुरेंद्रनाथ बनर्जी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi considered Gopal Krishna Gokhale as his political guru. Since none of the given options (Dadabhai Naoroji, M.G. Ranade, Surendranath Banerjee) is Gopal Krishna Gokhale, the correct answer is 'None of the above' (Option E).",
+      "hi": "महात्मा गांधी गोपाल कृष्ण गोखले को अपना राजनीतिक गुरु मानते थे। चूँकि दिए गए विकल्पों में गोपाल कृष्ण गोखले शामिल नहीं हैं, अतः सही उत्तर 'उपर्युक्त में से कोई नहीं' (विकल्प E) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p97_3_3",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Who first used the term 'Sarvodaya'?",
+      "hi": "‘सर्वोदय’ शब्द का प्रयोग सर्वप्रथम किसने किया था?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "Pandit Nehru",
+        "Vinoba Bhave",
+        "Jayaprakash Narayan"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "पंडित नेहरू",
+        "विनोबा भावे",
+        "जयप्रकाश नारायण"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The term 'Sarvodaya' was first used by Mahatma Gandhi in 1908 in his Gujarati translation of John Ruskin's book 'Unto This Last'. It means the upliftment and progress of all.",
+      "hi": "‘सर्वोदय’ शब्द का प्रयोग सर्वप्रथम महात्मा गांधी ने वर्ष 1908 में जॉन रस्किन की पुस्तक ‘अन टू दिस लास्ट’ के गुजराती अनुवाद में किया था। इसका अर्थ सबका उत्थान होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p97_4_4",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "To resolve whose legal dispute was Mahatma Gandhi invited to South Africa in 1893?",
+      "hi": "किसकी कानूनी समस्या के समाधान हेतु महात्मा गांधी को 1893 में दक्षिण अफ्रीका बुलाया गया था?"
+    },
+    "options": {
+      "en": [
+        "Sheikh Abdullah of Kashmir",
+        "Titu Meer of Bengal",
+        "Imdad Imam of Bihar",
+        "Dada Abdullah of Gujarat",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कश्मीर के शेख अब्दुल्ला",
+        "बंगाल के तीतू मीर",
+        "बिहार के इमदाद इमाम",
+        "गुजरात के दादा अब्दुल्ला",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi went to South Africa in 1893 to handle a legal case for Dada Abdullah, a Gujarati Muslim merchant operating his business there.",
+      "hi": "दक्षिण अफ्रीका में व्यापार करने वाले एक गुजराती व्यापारी दादा अब्दुल्ला के मुकदमे को देखने के लिए गांधीजी वर्ष 1893 में दक्षिण अफ्रीका गए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p97_5_5",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was Mahatma Gandhi's first satyagraha movement in India in which he used Civil Disobedience?",
+      "hi": "निम्न में से कौन-सा भारत में गांधीजी का प्रथम सत्याग्रह आंदोलन था, जिसमें उन्होंने सविनय अवज्ञा का प्रयोग किया?"
+    },
+    "options": {
+      "en": [
+        "Champaran",
+        "Kheda",
+        "Ahmedabad",
+        "Rowlatt Satyagraha",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "चंपारण",
+        "खेड़ा",
+        "अहमदाबाद",
+        "रौलेट सत्याग्रह",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Champaran Satyagraha of 1917 was Mahatma Gandhi's first satyagraha movement in India against the oppressive Tinkathia system, where he successfully employed civil disobedience.",
+      "hi": "चंपारण आंदोलन (1917) भारत में गांधीजी का प्रथम सत्याग्रह आंदोलन था, जिसमें उन्होंने तिनकठिया पद्धति के विरोध स्वरूप सविनय अवज्ञा का प्रयोग किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_1_6",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was Mahatma Gandhi's first Satyagraha movement in India?",
+      "hi": "निम्‍น में से महात्‍मा गांधी का भारत में पहला सत्‍याग्रह कौन-सा था?"
+    },
+    "options": {
+      "en": [
+        "Ahmedabad",
+        "Bardoli",
+        "Champaran",
+        "Individual",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अहमदाबाद",
+        "बारदोली",
+        "चंपारण",
+        "वैयक्तिक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi's first successful Satyagraha movement in India was the Champaran Satyagraha, launched in 1917 in Bihar against the oppressive Tinkathia system imposed on indigo cultivators.",
+      "hi": "महात्मा गांधी द्वारा भारत में प्रारंभ किया गया पहला सफल सत्याग्रह आंदोलन वर्ष 1917 का चंपारण सत्याग्रह था, जो नील की खेती करने वाले किसानों के शोषण के विरुद्ध शुरू किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_2_7",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Who invited Gandhiji to come to Champaran?",
+      "hi": "गांधीजी को चंपारण आने का आमंत्रण किसने दिया था?"
+    },
+    "options": {
+      "en": [
+        "Rajkumar Shukla",
+        "Rajendra Prasad",
+        "Jayaprakash Narayan",
+        "Krishna Sahay",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजकुमार शुक्ल",
+        "राजेंद्र प्रसाद",
+        "जयप्रकाश नारायण",
+        "कृष्ण सहाय",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Rajkumar Shukla, a farmer from Champaran, met Gandhiji in Lucknow in 1916 and requested him to visit Champaran to look into the plight of indigo cultivators.",
+      "hi": "चंपारण के एक किसान राजकुमार शुक्ल ने वर्ष 1916 में लखनऊ में गांधीजी से भेंट की और उन्हें चंपारण आने का आग्रह किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_3_8",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who drew Gandhiji's attention towards the plight of indigo farmers in Champaran?",
+      "hi": "चंपारण में इंडिगो के किसानों की दशा की ओर गांधीजी का ध्यान किसने आकर्षित किया था?"
+    },
+    "options": {
+      "en": [
+        "Rajendra Prasad",
+        "Anugrah Narayan Sinha",
+        "Acharya Kripalani",
+        "Rajkumar Shukla",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजेंद्र प्रसाद",
+        "अनुग्रह नारायण सिन्हा",
+        "आचार्य कृपलानी",
+        "राजकुमार शुक्ल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Rajkumar Shukla drew the attention of Mahatma Gandhi to the exploitation and miserable condition of the indigo peasants in Champaran.",
+      "hi": "राजकुमार शुक्ल ने चंपारण के नील किसानों के शोषण और उनकी दयनीय स्थिति की ओर महात्मा गांधी का ध्यान आकर्षित किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_4_9",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who drew Gandhiji's attention toward the exploitation of peasants by European indigo planters?",
+      "hi": "किसने यूरोपियन नील बागान मालिकों द्वारा किसानों के शोषण की तरफ गांधीजी का ध्यान आकर्षित किया था?"
+    },
+    "options": {
+      "en": [
+        "Baba Ramchandra",
+        "Rajkumar Shukla",
+        "Swami Sahajanand Saraswati",
+        "Sri Krishna Sinha",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बाबा रामचंद्र",
+        "राजकुमार शुक्ल",
+        "स्वामी सहजानंद सरस्वती",
+        "श्री कृष्ण सिन्हा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Rajkumar Shukla played a pivotal role in informing Mahatma Gandhi about the atrocities committed by European indigo planters against the peasants in Champaran.",
+      "hi": "राजकुमार शुक्ल ने चंपारण में यूरोपीय नील बागान मालिकों द्वारा किसानों पर किए जा रहे अत्याचारों की जानकारी महात्मा गांधी को दी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_5_10",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Teacher (9th-10th)",
+      "date": "26.08.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Teacher (9th-10th)",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who entreated Gandhiji especially to come to Champaran and see the pathetic condition of the farmers there?",
+      "hi": "गांधीजी को विशेष रूप से चंपारण आने और वहां के कृषकों की दयनीय स्थिति को देखने हेतु किसने अनुग्रह किया था?"
+    },
+    "options": {
+      "en": [
+        "Brajkishore Prasad",
+        "Rajkumar Shukla",
+        "Sukhram Ganesh",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बृजकिशोर प्रसाद",
+        "राजकुमार शुक्ल",
+        "सुखराम गणेश",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Rajkumar Shukla earnestly requested and persuaded Gandhiji to visit Champaran to witness the hardships faced by the cultivators due to the Tinkathia system.",
+      "hi": "राजकुमार शुक्ल ने गांधीजी से विशेष अनुरोध किया था कि वे चंपारण आकर किसानों की समस्याओं का प्रत्यक्ष निरीक्षण करें।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_6_11",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "School Teacher",
+      "date": "07.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "School Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who had taken the decision to persuade Gandhiji to come to Champaran?",
+      "hi": "चंपारण आने के लिए किसने गांधीजी को राजी करने के लिए निर्णय लिया था?"
+    },
+    "options": {
+      "en": [
+        "S.N. Sinha",
+        "Rajkumar Shukla",
+        "Surendranath Banerjee",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "एस.एन. सिन्हा",
+        "राजकुमार शुक्ल",
+        "सुरेंद्रनाथ बनर्जी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "It was Rajkumar Shukla who took the initiative and resolved to convince Mahatma Gandhi to visit Champaran to help the distressed farmers.",
+      "hi": "राजकुमार शुक्ल ने ही महात्मा गांधी को चंपारण आने के लिए मनाने का दृढ़ संकल्प लिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_7_12",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "School teacher/Headmaster",
+      "date": "10.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "School teacher/Headmaster",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which leader was persuaded by Rajkumar Shukla to come to Bihar and provide leadership to their movement?",
+      "hi": "राजकुमार शुक्ल ने किस नेता को बिहार आने और उनके आंदोलन को नेतृत्व प्रदान करने के लिए राजी किया?"
+    },
+    "options": {
+      "en": [
+        "Jawaharlal Nehru",
+        "J.B. Kripalani",
+        "Rajendra Prasad",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "जवाहरलाल नेहरू",
+        "जे.बी. कृपलानी",
+        "राजेंद्र प्रसाद",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Rajkumar Shukla persuaded Mahatma Gandhi to come to Bihar to lead the Champaran Satyagraha. Since Mahatma Gandhi is not listed among options (a) to (c), the correct choice is none of the above.",
+      "hi": "राजकुमार शुक्ल ने महात्मा गांधी को बिहार आने और चंपारण आंदोलन का नेतृत्व करने के लिए राजी किया था। विकल्प में महात्मा गांधी का नाम न होने के कारण सही उत्तर 'उपर्युक्त में से कोई नहीं' होगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_8_13",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "CDPO (Pre)",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "CDPO (Pre)",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which event brought fame to Mahatma Gandhi upon his return from South Africa?",
+      "hi": "महात्मा गांधी की दक्षिण अफ्रीका से वापसी पर इनमें से किस घटना के कारण उनको प्रसिद्धि मिली?"
+    },
+    "options": {
+      "en": [
+        "Champaran Satyagraha",
+        "Dandi March",
+        "Being called a Naked Fakir",
+        "Bardoli Satyagraha",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "चंपारण सत्याग्रह",
+        "दांडी यात्रा",
+        "नंगा साधू (Naked Fakir) कहे जाने पर",
+        "बारदोली सत्याग्रह",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi achieved widespread fame and established his leadership in India through the phenomenal success of the Champaran Satyagraha in 1917, which was his first major campaign in the country.",
+      "hi": "भारत लौटने के पश्चात वर्ष 1917 के चंपारण सत्याग्रह की अपार सफलता ने महात्मा गांधी को राष्ट्रीय स्तर पर ख्याति दिलाई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p98_9_14",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Where was the Satyagraha movement started for the first time in India by Gandhiji in Bihar?",
+      "hi": "गांधीजी द्वारा भारत में पहली बार सत्याग्रह आंदोलन बिहार में कहां प्रारंभ किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Patna",
+        "Gaya",
+        "Madhubani",
+        "Champaran",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पटना",
+        "गया",
+        "मधुबनी",
+        "चंपारण",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi launched his maiden Satyagraha movement in India in 1917 in the Champaran district of Bihar.",
+      "hi": "महात्मा गांधी द्वारा भारत में अपना पहला सत्याग्रह आंदोलन वर्ष 1917 में बिहार के चंपारण जिले में प्रारंभ किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_1_15",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In which place of Bihar did Gandhiji make his first satyagraha?",
+      "hi": "बिहार के कौन-से स्थान में गांधीजी ने अपना प्रथम सत्याग्रह किया था?"
+    },
+    "options": {
+      "en": [
+        "Champaran",
+        "Chhapra",
+        "Bettiah",
+        "Patna"
+      ],
+      "hi": [
+        "चंपारण",
+        "छपरा",
+        "बेतिया",
+        "पटना"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi launched his first successful satyagraha in India at Champaran district in Bihar in the year 1917 against the oppressive Tinkathia system enforced by European indigo planters.",
+      "hi": "महात्मा गांधी ने भारत में अपना पहला सफल सत्याग्रह वर्ष 1917 में बिहार के चंपारण जिले में यूरोपीय नील बागान मालिकों द्वारा थोपी गई तिनकठिया प्रथा के विरुद्ध शुरू किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_2_16",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who was the national leader of the Champaran Indigo Movement?",
+      "hi": "चंपारण नील आंदोलन के राष्ट्रीय नेता कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "Birsa Munda",
+        "Baba Ramchandra",
+        "Ram Singh"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "बिरसा मुंडा",
+        "बाबा रामचंद्र",
+        "राम सिंह"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi was the supreme national leader of the Champaran Satyagraha (1917), which was his first major political movement in India after returning from South Africa.",
+      "hi": "दक्षिण अफ्रीका से लौटने के बाद भारत में महात्मा गांधी चंपारण सत्याग्रह (1917) के प्रमुख राष्ट्रीय नेता थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_3_17",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The Champaran movement was mainly against which of the following?",
+      "hi": "चंपारण आंदोलन मुख्यत: किसके विरोध में था?"
+    },
+    "options": {
+      "en": [
+        "Land revenue",
+        "Cash crop",
+        "Agricultural policy of British Government",
+        "Land grant",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "भू-राजस्व",
+        "नकदी फसल",
+        "ब्रिटिश सरकार की कृषि नीति",
+        "भू-अनुदान",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Champaran movement was primarily against the forced cultivation of cash crops, specifically indigo under the Tinkathia system, where peasants were forced to cultivate indigo on 3/20th of their land.",
+      "hi": "चंपारण आंदोलन मुख्य रूप से नकदी फसल (विशेषकर तिनकठिया प्रणाली के तहत नील) की जबरन खेती के विरोध में था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_4_18",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Gandhiji's Champaran Satyagraha was related to:",
+      "hi": "गांधीजी का चंपारण सत्याग्रह किससे जुड़ा था?"
+    },
+    "options": {
+      "en": [
+        "Ijaredari",
+        "Tinkathia",
+        "Jenmis",
+        "None of the above"
+      ],
+      "hi": [
+        "इजारेदारी",
+        "तिनकठिया",
+        "जेनमीस",
+        "उपर्युक्त में से कोई भी नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Gandhiji's Champaran Satyagraha was directly associated with the Tinkathia system, under which tenant farmers were bound to cultivate indigo on 3/20th part of their land.",
+      "hi": "गांधीजी का चंपारण सत्याग्रह तिनकठिया पद्धति से जुड़ा हुआ था, जिसके तहत किसानों को अपनी भूमि के 3/20 वें भाग पर नील की खेती करना अनिवार्य था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_5_19",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What fraction of land was kept reserved for indigo cultivation under the Tinkathia system in Bihar?",
+      "hi": "बिहार में तिनकठिया पद्धति में नील की खेती के लिए भूमि का कितना भाग अमानत रखा जाता था?"
+    },
+    "options": {
+      "en": [
+        "01/10",
+        "01/03",
+        "03/20",
+        "03/25",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "01/10",
+        "01/03",
+        "03/20",
+        "03/25",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the Tinkathia system in Champaran, Bihar, peasants were legally bound by European planters to cultivate indigo on 3/20th (three-twentieths) part of their total landholdings.",
+      "hi": "बिहार के चंपारण में तिनकठिया पद्धति के अंतर्गत किसानों को अपनी कुल भूमि के 3/20 वें हिस्से पर नील की खेती करना अनिवार्य था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_6_20",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Gandhiji entered Indian politics from:",
+      "hi": "गांधीजी ने भारतीय राजनीति में प्रवेश किया-"
+    },
+    "options": {
+      "en": [
+        "Champaran Movement",
+        "Kheda Movement",
+        "Non-Cooperation Movement",
+        "Rowlatt Act Movement"
+      ],
+      "hi": [
+        "चंपारण आंदोलन से",
+        "खेड़ा आंदोलन से",
+        "असहयोग आंदोलन से",
+        "रौलट एक्ट आंदोलन से"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi made his phenomenal entry into active Indian national politics through the Champaran Movement in 1917, marking his first successful grassroots campaign in India.",
+      "hi": "महात्मा गांधी ने वर्ष 1917 के चंपारण आंदोलन के माध्यम से भारतीय राजनीति में प्रवेश किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_7_21",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "In which peasant movement did Mahatma Gandhi participate for the first time?",
+      "hi": "महात्मा गांधी ने सर्वप्रथम किस किसान आंदोलन में भाग लिया?"
+    },
+    "options": {
+      "en": [
+        "Kheda",
+        "Champaran",
+        "Bardoli",
+        "Baroda"
+      ],
+      "hi": [
+        "खेड़ा",
+        "चंपारण",
+        "बारदोली",
+        "बारोडा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi first participated in and led a peasant movement in India at Champaran in 1917 on the invitation of Rajkumar Shukla.",
+      "hi": "महात्मा गांधी ने भारत में सर्वप्रथम वर्ष 1917 में चंपारण किसान आंदोलन में भाग लिया और उसका नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_8_22",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who led the Champaran Satyagraha in 1917?",
+      "hi": "1917 में चंपारण सत्याग्रह का नेतृत्व किसने किया?"
+    },
+    "options": {
+      "en": [
+        "Jawaharlal Nehru",
+        "Subhash Chandra Bose",
+        "Sardar Patel",
+        "Mahatma Gandhi"
+      ],
+      "hi": [
+        "जवाहरलाल नेहरू",
+        "सुभाष चंद्र बोस",
+        "सरदार पटेल",
+        "महात्मा गांधी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Champaran Satyagraha of 1917 was successfully led by Mahatma Gandhi, addressing the grievances of exploited indigo cultivators.",
+      "hi": "वर्ष 1917 के चंपारण सत्याग्रह का नेतृत्व महात्मा गांधी ने किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_9_23",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The appointment of Champaran Agrarian Committee resulted from an agreement between whom?",
+      "hi": "चम्पारन कृषि कमेटी की नियुक्ति में किसके बीच समझौता हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Indian Government and Gandhiji",
+        "Indian Government and Rajkumar Shukla",
+        "Indian Government and Rajendra Prasad",
+        "Indian Government and Anugrah Narayan Singh"
+      ],
+      "hi": [
+        "भारतीय सरकार और गांधीजी",
+        "भारतीय सरकार और राज कुमार शुक्‍ल",
+        "भारतीय सरकार और राजेंद्र प्रसाद",
+        "भारतीय सरकार और अनुग्रह नारायण सिंह"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Champaran Agrarian Committee was formed following an agreement between Mahatma Gandhi and the colonial provincial government of Bihar and Orissa to investigate the grievances of peasants under the Tinkathia system.",
+      "hi": "चंपारण कृषि कमेटी का गठन महात्मा गांधी और तत्कालीन सरकार के बीच हुए समझौते के परिणामस्वरुप तिनकठिया प्रथा से पीड़ित किसानों की शिकायतों की जांच के लिए किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p99_10_24",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What step did the British Government take to resolve the issue in response to the mass Champaran movement?",
+      "hi": "चंपारण आंदोलन के जन आंदोलन की प्रतिक्रिया में ब्रिटिश सरकार ने इस मुद्दे के समाधान के लिए कौन-सा कदम उठाया?"
+    },
+    "options": {
+      "en": [
+        "Appointed Mahatma Gandhi as the Governor of Champaran",
+        "Imposed strict curfew and martial law in the region",
+        "Established the Champaran Agrarian Committee",
+        "Declared Champaran an independent state"
+      ],
+      "hi": [
+        "महात्मा गांधी को चंपारण का राज्यपाल नियुक्त किया",
+        "क्षेत्र में सख्त कर्फ्यू लागू किया और मार्शल लॉ लगाया",
+        "चंपारण कृषि समिति की स्थापना की",
+        "चंपारण को एक स्वतंत्र राज्य घोषित किया"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "To resolve the agrarian crisis during the 1917 Champaran Satyagraha, the British government appointed the Champaran Agrarian Committee, with Mahatma Gandhi serving as one of its members.",
+      "hi": "चंपारण सत्याग्रह (1917) के समाधान के लिए ब्रिटिश सरकार ने जांच समिति (चंपारण कृषि समिति) नियुक्त की, जिसमें महात्मा गांधी को एक सदस्य के रूप में चुना गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p100_1_25",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "When was Mahatma Gandhi prosecuted for the Champaran Satyagraha?",
+      "hi": "महात्मा गांधी पर चंपारण सत्याग्रह के लिए कब अभियोग चलाया गया था?"
+    },
+    "options": {
+      "en": [
+        "1916",
+        "1917",
+        "1918",
+        "1919",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1916",
+        "1917",
+        "1918",
+        "1919",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi was prosecuted for the Champaran Satyagraha in the year 1917. He launched his first major satyagraha experiment in the Champaran district of Bihar in 1917.",
+      "hi": "वर्ष 1917 में महात्मा गांधी पर चंपारण सत्याग्रह के लिए अभियोग चलाया गया था। गांधीजी ने सत्याग्रह का पहला बड़ा प्रयोग वर्ष 1917 में बिहार के चंपारण जिले में किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p100_2_26",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Who was not associated with the Champaran movement?",
+      "hi": "चंपारण आंदोलन से कौन संबंधित नहीं था?"
+    },
+    "options": {
+      "en": [
+        "Rajendra Prasad",
+        "Anugrah Narayan Sinha",
+        "J.B. Kripalani",
+        "Jayaprakash Narayan"
+      ],
+      "hi": [
+        "राजेंद्र प्रसाद",
+        "अनुग्रह नारायण सिन्हा",
+        "जे.बी. कृपलानी",
+        "जयप्रकाश नारायण"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "During the Champaran movement (1917), Mahatma Gandhi was accompanied by Rajendra Prasad, Anugrah Narayan Sinha, J.B. Kripalani, Mahadev Desai, Narhari Parekh, etc. Jayaprakash Narayan was not associated with the Champaran movement.",
+      "hi": "चंपारण आंदोलन (1917) में गांधीजी का साथ राजकुमार शुक्ल, राजेंद्र प्रसाद, अनुग्रह नारायण सिन्हा, जे.बी. कृपलानी, महादेव देसाई, नरहरि पारेख आदि ने दिया था। जयप्रकाश नारायण चंपारण आंदोलन से संबंधित नहीं थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p100_3_27",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Who is not associated with the Champaran Satyagraha of 1917?",
+      "hi": "ई. स. 1917 के चंपारण सत्याग्रह से कौन संबंधित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "J.B. Kripalani",
+        "Rajkumar Shukla",
+        "Rajendra Prasad",
+        "Ram Manohar Lohia",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "जे.बी. कृपलानी",
+        "राजकुमार शुक्ल",
+        "राजेंद्र प्रसाद",
+        "राम मनोहर लोहिया",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ram Manohar Lohia was not associated with the Champaran Satyagraha of 1917. Prominent leaders like Rajendra Prasad, J.B. Kripalani, and Rajkumar Shukla actively participated in it.",
+      "hi": "राम मनोहर लोहिया वर्ष 1917 के चंपारण सत्याग्रह से संबंधित नहीं थे, जबकि राजेंद्र प्रसाद, जे.बी. कृपलानी और राजकुमार शुक्ल इससे जुड़े प्रमुख नेता थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p100_4_28",
+    "subject": "History",
+    "topic": "Champaran Satyagraha",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "If the farmers wanted exemption from indigo cultivation, which compensation tax did they have to pay?",
+      "hi": "यदि नील की खेती करने से छूट चाहते, तो नील के किसानों को कौन-सा क्षतिपूर्ति कर देना पड़ता था?"
+    },
+    "options": {
+      "en": [
+        "Batta",
+        "Jizya",
+        "Tawan",
+        "Nazrana",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बट्टा",
+        "जजिया",
+        "तवान",
+        "नजराना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Farmers were forced to cultivate indigo on at least 3/20th of their land and sell it at fixed prices by European owners, known as the Tinkathia system. To get exemption from indigo cultivation, farmers had to pay a compensation tax known as 'Tawan'.",
+      "hi": "किसानों को अपनी जमीन के कम-से-कम 3/20 भाग पर नील की खेती करना तथा यूरोपीय मालिकों द्वारा तय दामों पर उन्हें बेचना पड़ता था। इसे तिनकठिया पद्धति कहा जाता था। इससे छूट पाने के लिए किसानों को 'तवान' नामक क्षतिपूर्ति कर देना पड़ता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p100_5_29",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who participated in the Satyagraha led by Gandhiji in Ahmedabad in 1917-18?",
+      "hi": "1917-18 में अहमदाबाद में गांधीजी द्वारा चलाए गए सत्याग्रह में किसने हिस्सा लिया था?"
+    },
+    "options": {
+      "en": [
+        "Peasant class",
+        "Industrial workers",
+        "Public",
+        "Labourers"
+      ],
+      "hi": [
+        "कृषक वर्ग",
+        "औद्योगिक कर्मी",
+        "जनता",
+        "मजदूर"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Following the success of Champaran, Gandhiji's next major intervention was in 1918 at a cotton textile mill in Ahmedabad concerning a dispute between mill owners and labourers regarding plague bonus increases.",
+      "hi": "चंपारण की सफलता के बाद गांधीजी का अगला प्रयोग वर्ष 1918 में अहमदाबाद की एक कॉटन टेक्सटाइल मिल में मिल मालिक और मजदूरों के बीच बोनस बढ़ाने को लेकर चल रहे विवाद में हस्तक्षेप करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p100_6_30",
+    "subject": "History",
+    "topic": "Gandhian Era",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who intervened in the dispute between the mill owners and workers of Ahmedabad in 1918?",
+      "hi": "1918 में अहमदाबाद के मिल-मालिकों और मजदूरों के मध्य विवाद में किसने हस्तक्षेप किया था?"
+    },
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "Vallabhbhai Patel",
+        "Jamsetji Tata",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "वल्लभभाई पटेल",
+        "जमशेदजी टाटा",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mahatma Gandhi intervened in the Ahmedabad mill strike in 1918 to resolve the dispute over plague bonus and wage increases between mill owners and workers.",
+      "hi": "वर्ष 1918 में अहमदाबाद के मिल-मालिकों और मजदूरों के मध्य प्लेग बोनस व वेतन विवाद में महात्मा गांधी ने हस्तक्षेप किया था।"
     },
     "whyWrong": {
       "en": "",
