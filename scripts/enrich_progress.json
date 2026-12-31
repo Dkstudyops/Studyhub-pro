@@ -1,5 +1,5 @@
 {
-  "schema_version": "360_deep_mentor_v5.5_tavily_editorial",
+  "schema_version": "360_deep_mentor_v5.6_history_aware_editorial",
   "enriched_count": 2060,
   "enriched_ids": [
     "bpsc_aedo_p2_2026_1",
@@ -2063,7 +2063,7 @@
     "q_1796741744223_98",
     "q_1796741744223_99"
   ],
-  "dynamic_refreshed_count": 136,
+  "dynamic_refreshed_count": 147,
   "dynamic_refreshed_ids": [
     "bpsc_aedo_p2_2026_17",
     "bpsc_aedo_p2_2026_18",
@@ -2094,6 +2094,10 @@
     "bpsc_aedo_p3_2026_51",
     "bpsc_aedo_p3_2026_53",
     "bpsc_aedo_p3_2026_54",
+    "bpsc_aedo_p3_2026_67",
+    "bpsc_aedo_p3_2026_68",
+    "bpsc_aedo_p3_2026_70",
+    "bpsc_aedo_p3_2026_82",
     "bpsc_aso_104",
     "bpsc_aso_116",
     "bpsc_aso_117",
@@ -2113,6 +2117,12 @@
     "bpsc_aso_82",
     "bpsc_aso_89",
     "bpsc_aso_91",
+    "bpsc_ghatnachakra_science_p06_98_p24_1_6",
+    "bpsc_ghatnachakra_science_p06_98_p24_3_1",
+    "bpsc_ghatnachakra_science_p06_98_p24_4_2",
+    "bpsc_ghatnachakra_science_p06_98_p25_8_1",
+    "bpsc_ghatnachakra_science_p06_98_p28_4_18",
+    "bpsc_ghatnachakra_science_p06_98_p92_6_14",
     "gc_geography_p21_6_1",
     "gc_geography_p22_2_4",
     "gc_geography_p22_5_7",
@@ -2146,6 +2156,7 @@
     "gc_geography_p66_1_1",
     "gc_geography_p67_1_1",
     "gc_geography_p67_7_2",
+    "gc_geography_p71_3_17",
     "gc_geography_p7_3_1",
     "gc_geography_p8_10_10",
     "gc_polity_p22_1_8",
