@@ -3308,20 +3308,20 @@ window.STUDYHUB_SHARDS["current_affairs.js"] = [
     },
     "correct": 3,
     "whyCorrect": {
-      "en": "The Thadingyut Festival is celebrated in Myanmar as the Festival of Lights. It is a prestigious cultural and religious celebration.",
-      "hi": "थार्डिग्युट महोत्सव का आयोजन म्यांमार में किया जाता है। इस त्योहार को म्यांमार में प्रकाश महोत्सव के रूप में मनाया जाता है।"
+      "en": "• <b>Thadingyut Festival:</b> The Festival of Lights celebrated across <b>Myanmar</b> on the full moon day of the lunar month of Thadingyut (around October), lasting for three official national public holiday days.<br>• <b>Religious Significance:</b> It marks the conclusion of <b>Vassa (Buddhist Lent)</b>, a three-month rainy-season retreat observed by Theravada Buddhist monks.<br>• <b>Tradition and Observance:</b> Commemorating Lord Buddha's descent from the <i>Tavatimsa</i> heavenly realm back to earth, people light up homes, pagodas, and streets with lanterns, candles, and electric bulbs, while paying respect to parents, elders, and teachers through the act of <i>Gadaw</i>.",
+      "hi": "• <b>थार्डिग्युट महोत्सव:</b> यह <b>म्यांमार</b> में थार्डिग्युट चंद्र माह (अक्टूबर) की पूर्णिमा को मनाया जाने वाला तीन दिवसीय भव्य दीपोत्सव (Festival of Lights) है, जो वहाँ राष्ट्रीय सार्वजनिक अवकाश होता है।<br>• <b>धार्मिक महत्व:</b> यह उत्सव थेरवाद बौद्ध भिक्षुओं के तीन महीने के वर्षाकालीन आध्यात्मिक प्रवास यानी <b>वास्सा (बौद्ध लेंट)</b> की समाप्ति का प्रतीक है।<br>• <b>परंपरा व मान्यता:</b> यह भगवान बुद्ध के <i>तावतिंसा</i> स्वर्ग से पृथ्वी पर पुनः अवतरण की स्मृति में मनाया जाता है; इस दौरान लोग घरों, बौद्ध पैगोडा और सड़कों को दीयों व लालटेनों से सजाते हैं तथा बुजुर्गों व शिक्षकों के प्रति सम्मान (गदाव) व्यक्त करते हैं।"
     },
     "whyWrong": {
-      "en": "",
-      "hi": ""
+      "en": "• <b>Option A (Chile):</b> South American nation known for festivals like <i>Fiestas Patrias</i> and the <i>Fiesta de La Tirana</i>, unrelated to Theravada Buddhist traditions.<br>• <b>Option B (Nepal):</b> Celebrates <i>Tihar</i> (Deepawali) and <i>Buddha Jayanti</i>, but the specific three-day Thadingyut festival is native to Myanmar.<br>• <b>Option C (Germany):</b> European country renowned for cultural events such as <i>Oktoberfest</i>, having no cultural connection to Buddhist Lent celebrations.",
+      "hi": "• <b>विकल्प A (चिली):</b> दक्षिण अमेरिकी देश जहाँ <i>फिएस्टास पैट्रियास</i> और <i>ला तिराना</i> मनाए जाते हैं; इसका बौद्ध परंपराओं से कोई संबंध नहीं है।<br>• <b>विकल्प B (नेपाल):</b> नेपाल में <i>तिहार</i> (दीपावली) और <i>बुद्ध जयंती</i> मनाई जाती है, लेकिन थार्डिग्युट विशेष रूप से म्यांमार का राष्ट्रीय पर्व है।<br>• <b>विकल्प C (जर्मनी):</b> यूरोपीय देश जो <i>ओकतोबरफेस्ट</i> (Oktoberfest) के लिए प्रसिद्ध है; इसका बौद्ध लेंट की परंपरा से कोई संबंध नहीं है।"
     },
     "keyTakeaway": {
-      "en": "",
-      "hi": ""
+      "en": "<b>360° Revision Capsule:</b><br>• <b>Major Myanmar Festivals:</b> <i>Thingyan</i> (Water Festival marking Burmese New Year in April), <i>Thadingyut</i> (Festival of Lights marking end of Lent in October), and <i>Tazaungdaing</i> (Hot-air balloon and light festival in November).<br>• <b>Buddhist Calendar Cycle:</b> <i>Wasodaw</i> begins Buddhist Lent (around July), during which monks remain within their monasteries, and <i>Thadingyut</i> concludes it.<br><b>Confusion Killer:</b><br>• <b>Thadingyut</b> (Myanmar Light Festival marking end of Lent in October) vs <b>Loy Krathong</b> (Thailand's festival of floating lantern baskets in November) vs <b>Tihar</b> (Nepal's 5-day festival of lights and animals during Diwali).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Confusing Southeast Asian Buddhist Light Festivals</b> [BPSC / CDS]<br><b>Myth:</b> Aspirants equate all Southeast Asian lantern/light festivals with Thailand or Sri Lanka.<br><b>Reality:</b> <b>Thadingyut</b> is exclusively the festival of Myanmar, whereas <b>Loy Krathong</b> and <b>Yi Peng</b> belong to Thailand, and <b>Esala Perahera</b> belongs to Kandy, Sri Lanka.",
+      "hi": "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>म्यांमार के प्रमुख सांस्कृतिक उत्सव:</b> <i>थिंग्यान</i> (अप्रैल में बर्मी नववर्ष पर जल महोत्सव), <i>थार्डिग्युट</i> (अक्टूबर में बौद्ध लेंट की समाप्ति पर दीपोत्सव), और <i>ताज़ाउंगदाइंग</i> (नवंबर में हॉट-एयर बैलून दीपोत्सव)।<br>• <b>बौद्ध कैलेंडर चक्र:</b> <i>वासो</i> के साथ बौद्ध लेंट की शुरुआत (जुलाई) होती है जिसमें भिक्षु विहारों में साधना करते हैं, और <i>थार्डिग्युट</i> के साथ इसका समापन होता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>थार्डिग्युट</b> (म्यांमार का दीपोत्सव, अक्टूबर में लेंट समाप्ति) बनाम <b>लोई क्राथोंग</b> (थाईलैंड का तैरती टोकरी और दीपों का उत्सव, नवंबर) बनाम <b>तिहार</b> (नेपाल का 5-दिवसीय दीपोत्सव)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: दक्षिण-पूर्व एशिया के दीपोत्सवों में भ्रम</b> [BPSC / CDS]<br><b>भ्रम:</b> छात्र सभी बौद्ध लालटेन/दीपोत्सवों को थाईलैंड या श्रीलंका का त्योहार मान लेते हैं।<br><b>सत्य:</b> <b>थार्डिग्युट</b> म्यांमार का विशिष्ट राष्ट्रीय पर्व है, जबकि <b>लोई क्राथोंग</b> थाईलैंड का तथा <b>एसाला पेराहेरा</b> श्रीलंका (कैंडी) का प्रसिद्ध उत्सव है।"
     },
     "didYouKnow": {
-      "en": "",
-      "hi": ""
+      "en": "During Thadingyut, the traditional custom of <i>Gadaw</i> requires younger generations to kneel and bow three times to their elders, parents, and teachers to seek forgiveness for any wrongdoing committed during the year, in return receiving blessings and pocket money.",
+      "hi": "थार्डिग्युट के दौरान <i>गदाव</i> (Gadaw) की पारंपरिक रस्म निभाई जाती है, जिसमें युवा अपने माता-पिता, बुजुर्गों और शिक्षकों के सामने तीन बार झुककर पूरे वर्ष में हुई गलतियों की क्षमा मांगते हैं और बदले में उन्हें आशीर्वाद तथा उपहार मिलता है।"
     }
   }
 ];
