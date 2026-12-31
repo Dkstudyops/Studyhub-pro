@@ -2063,7 +2063,7 @@
     "q_1796741744223_98",
     "q_1796741744223_99"
   ],
-  "dynamic_refreshed_count": 94,
+  "dynamic_refreshed_count": 108,
   "dynamic_refreshed_ids": [
     "bpsc_aedo_p2_2026_17",
     "bpsc_aedo_p2_2026_18",
@@ -2075,6 +2075,9 @@
     "bpsc_aedo_p3_2026_37",
     "bpsc_aedo_p3_2026_38",
     "bpsc_aedo_p3_2026_45",
+    "bpsc_aedo_p3_2026_46",
+    "bpsc_aedo_p3_2026_51",
+    "bpsc_aedo_p3_2026_53",
     "bpsc_aedo_p3_2026_54",
     "bpsc_aso_117",
     "bpsc_aso_12",
@@ -2132,6 +2135,15 @@
     "gc_polity_p41_2_5",
     "gc_polity_p41_3_6",
     "gc_polity_p41_4_7",
+    "gc_polity_p41_5_1",
+    "gc_polity_p42_1_3",
+    "gc_polity_p42_2_4",
+    "gc_polity_p42_3_5",
+    "gc_polity_p42_4_6",
+    "gc_polity_p42_5_7",
+    "gc_polity_p42_6_8",
+    "gc_polity_p42_7_9",
+    "gc_polity_p42_8_10",
     "gc_polity_p44_1_1",
     "gc_polity_p45_3_2",
     "gc_polity_p45_4_3",
@@ -2156,8 +2168,10 @@
     "q_1796741744223_68",
     "q_1796741744223_73",
     "q_1796741744223_8",
+    "q_1796741744223_84",
     "q_1796741744223_88",
     "q_1796741744223_91",
+    "q_1796741744223_92",
     "q_1796741744223_96"
   ]
 }
