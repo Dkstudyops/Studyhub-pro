@@ -23,7 +23,7 @@ RAW_DIR = ROOT / "raw_pdfs"
 DONE_DIR = ROOT / "done_pdfs"
 PROGRESS_FILE = ROOT / "scripts" / "progress.json"
 
-PAGES_PER_CHUNK = 1       # 1 page per call = highest OCR accuracy on 2-column Question Banks
+PAGES_PER_CHUNK = 1       # 1 target page per call + previous page reference (Sliding Window)
 AGENT_MODE = os.environ.get("AGENT_MODE", "smart_route").strip().lower()
 if AGENT_MODE not in ("smart_route", "auto_hybrid", "full_power", "lite_micro"):
     AGENT_MODE = "smart_route"
@@ -465,14 +465,24 @@ def format_bilingual_rich(obj) -> dict:
     return {"en": cleaned, "hi": cleaned}
 
 
-def extract_pdf_chunk_bytes(pdf_path: Path, start_page: int, end_page: int) -> bytes:
+def extract_sliding_window_bytes(pdf_path: Path, target_page: int) -> tuple[bytes, bool]:
+    """
+    Sliding Window PDF builder (0 extra API calls!):
+      - For Page 1 (target_page == 0): sends [Page 1] only -> has_prev_context = False
+      - For Page N (target_page > 0): sends [Page N-1 (Reference), Page N (Target)] -> has_prev_context = True
+    Ensures any question split across two pages is stitched seamlessly!
+    """
     reader = PdfReader(str(pdf_path))
+    total = len(reader.pages)
     writer = PdfWriter()
-    for p in range(start_page, min(end_page, len(reader.pages))):
-        writer.add_page(reader.pages[p])
+    has_prev_context = target_page > 0
+    if has_prev_context and (target_page - 1) < total:
+        writer.add_page(reader.pages[target_page - 1])
+    if target_page < total:
+        writer.add_page(reader.pages[target_page])
     buf = io.BytesIO()
     writer.write(buf)
-    return buf.getvalue()
+    return buf.getvalue(), has_prev_context
 
 
 def parse_json_array(raw_text: str) -> list:
@@ -696,15 +706,19 @@ def sanitize_and_merge(
             clean_q["subSubject"] = infer_sub_subject(clean_q)
 
         dedupe_key = _plain_dedupe_key(clean_q["q"])
-        existing_idx = id_to_idx.get(q_id)
-        if existing_idx is None and dedupe_key in text_to_idx:
-            existing_idx = text_to_idx[dedupe_key]
+        existing_by_id = id_to_idx.get(q_id)
+        existing_by_text = text_to_idx.get(dedupe_key) if dedupe_key else None
 
-        if existing_idx is not None:
-            if _is_already_enriched(master[existing_idx]):
+        # Sliding-window safety: if this exact question already exists from an earlier page, skip cleanly to preserve its ID!
+        if existing_by_id is None and existing_by_text is not None:
+            skipped_dup += 1
+            continue
+
+        if existing_by_id is not None:
+            if _is_already_enriched(master[existing_by_id]):
                 skipped_dup += 1
                 continue
-            master[existing_idx] = clean_q
+            master[existing_by_id] = clean_q
             updated += 1
         else:
             id_to_idx[q_id] = len(master)
@@ -716,10 +730,11 @@ def sanitize_and_merge(
     return added, updated, skipped_dup
 
 
-# ================= AGENT 1: 1-CALL/PAGE PRECISION PDF EXTRACTOR =================
+# ================= AGENT 1: SLIDING-WINDOW PRECISION PDF EXTRACTOR =================
 def run_precision_extract(
     switcher: CleanModelSwitcher,
     pdf_bytes: bytes,
+    has_prev_context: bool,
     deadline_ts: float,
     fallback_exam: str,
     fallback_year: str,
@@ -748,17 +763,28 @@ def run_precision_extract(
             f"{json.dumps(existing_topics, ensure_ascii=False)}\n"
         )
 
+    if has_prev_context:
+        window_rule = """SLIDING-WINDOW 2-PAGE EXTRACTION RULE (CRITICAL — ZERO SPLIT-QUESTION LOSS):
+This attached mini-PDF contains 2 pages:
+- **PDF PAGE 1 = PREVIOUS PAGE (CONTEXT / REFERENCE ONLY):** Already processed earlier. DO NOT re-extract MCQs whose question, options, AND answer were already complete on PDF Page 1!
+- **PDF PAGE 2 = TARGET PAGE (EXTRACT THIS PAGE):** Read left column top-to-bottom, then right column top-to-bottom, and extract:
+  (a) **SPLIT / CARRY-OVER QUESTION FIRST:** If a question started near the bottom of PDF Page 1 (e.g., first line(s) of stem or partial options on Page 1) and its remaining stem, options, or answer key finishes at the top of PDF Page 2, **STITCH BOTH PARTS TOGETHER** into ONE complete, intact MCQ! (If the top of PDF Page 2 contains ONLY leftover explanation lines of a question whose stem + options + answer were already complete on Page 1, ignore those leftover explanation lines.)
+  (b) **ALL COMPLETE MCQs ON PDF PAGE 2:** Extract every complete MCQ that starts and finishes on PDF Page 2.
+  (c) **BOTTOM CUT-OFF:** If the very last question at the bottom of PDF Page 2 is cut off onto the next page (missing options or answer key), DO NOT guess or fabricate — leave it for the next step where it will be stitched automatically."""
+    else:
+        window_rule = """SINGLE-PAGE EXTRACTION RULE (FIRST PAGE OF PDF):
+Read left column top-to-bottom, then right column top-to-bottom, and extract EVERY complete MCQ on this page.
+If the very last question at the bottom of the page is cut off onto page 2 (missing options or answer key), DO NOT guess or fabricate — leave it for page 2 where it will be stitched automatically."""
+
     prompt = f"""You are Agent 1 (Precision PYQ PDF Extractor & Classifier) for StudyHub Pro (Default commission: {fallback_exam}).
-Read ALL complete MCQs on this single PDF page (2-column layout: read left column top-to-bottom, then right column top-to-bottom).
 Your ONLY job is 100% accurate extraction, clean bilingual formatting (`en` + natural Devanagari `hi`), answer-key verification, and subject/subSubject/topic tagging.
 (Deep 360° explanations & Examiner's Trap Zone will be added separately by Agent 2 — do NOT write long essays here!)
+
+{window_rule}
 {subj_hint_note}{carry_note}{topics_note}
 STRICT EXTRACTION RULES:
-1. ZERO-SKIP RULE (EXCEPT COMPLETELY DEAD OLD CURRENT AFFAIRS):
-   - Extract EVERY complete MCQ on this page — keep ALL History, Polity, Geography, Economy, Science, and conceptual/statistical PYQs (even older ones like 1990s coastline/census/mineral/amendment questions, because Agent 2 will update their explanations with current data).
-   - Skip ONLY:
-     (a) Orphan explanation text at the very top of a column left over from the previous page.
-     (b) Completely obsolete one-off old Current Affairs trivia from pre-2020 with ZERO static syllabus value (e.g. "Who won the 1998 Filmfare Award?", "What was the fiscal deficit estimate in the 1996-97 Bihar budget?", "Who was the chief guest on Republic Day 2004?").
+1. STRICT 100% ZERO-SKIP RULE (EXTRACT EVERY COMPLETE MCQ):
+   - Extract EVERY SINGLE complete MCQ (including stitched carry-over questions) — keep ALL History, Polity, Geography, Economy, Science, and Current Affairs PYQs regardless of year (even older 1990s/2000s/pre-2020 questions, awards, budgets, surveys, or dated facts MUST be extracted completely — NEVER skip any question based on year!).
 2. CLEAN QUESTION STEM — NEVER DUPLICATE OPTIONS INSIDE `q`:
    - Put ONLY the question stem (and numbered statements / Assertion-Reason / Match List-I & List-II) inside `q.en` and `q.hi`. NEVER copy `(a)... (b)... (c)... (d)...` answer choices into `q`!
    - NEVER merge numbered statements, Assertion-Reason, or Match-the-Following into a single cramped paragraph. Separate with `<br>`:
@@ -837,7 +863,7 @@ def main():
 
     print(
         f"📊 Master Bank: {len(master)} Qs | Queued PDFs: {len(pdfs)} | "
-        f"Mode: [{AGENT_MODE}] (Extractor on {switcher.tier_label}) | Max Pages This Run: {MAX_PAGES_PER_RUN}",
+        f"Mode: [{AGENT_MODE}] (Sliding-Window Extractor on {switcher.tier_label}) | Max Pages This Run: {MAX_PAGES_PER_RUN}",
         flush=True,
     )
 
@@ -879,16 +905,18 @@ def main():
 
                 end_page = min(page + PAGES_PER_CHUNK, total_pages)
                 existing_topics = get_existing_topics_by_subject(master)
+                chunk_bytes, has_prev_context = extract_sliding_window_bytes(pdf_path, page)
+                win_lbl = f"Ref p.{page} + Target p.{page + 1}" if has_prev_context else f"Target p.{page + 1}"
                 print(
-                    f"  🤖 [{switcher.tier_label}] Reading {fname} page {page + 1}/{total_pages} [{switcher.active_model}]...",
+                    f"  🤖 [{switcher.tier_label}] Reading {fname} [{win_lbl}/{total_pages}] [{switcher.active_model}]...",
                     flush=True,
                 )
-                chunk_bytes = extract_pdf_chunk_bytes(pdf_path, page, end_page)
 
                 try:
                     extracted, used_model = run_precision_extract(
                         switcher,
                         chunk_bytes,
+                        has_prev_context,
                         deadline_ts,
                         fallback_exam,
                         fallback_year,
@@ -905,6 +933,7 @@ def main():
                         extracted, used_model = run_precision_extract(
                             switcher,
                             chunk_bytes,
+                            has_prev_context,
                             deadline_ts,
                             fallback_exam,
                             fallback_year,
