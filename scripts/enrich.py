@@ -91,6 +91,11 @@ ROBOTIC_BULLET_PREFIX_RX = re.compile(
     re.IGNORECASE,
 )
 
+CHATBOT_META_RX = re.compile(
+    r"(?:giving\s+you\s+a\s+clean|helps?\s+you\s+(?:remember|memorize)|you\s+can\s+easily\s+remember|in\s+a\s+single\s+story|इस\s+तरह\s+एक\s+ही\s+कहानी\s+में|आसानी\s+से\s+याद\s+हो\s+जाती\s+है|याद\s+रखने\s+में\s+आसानी\s+होती\s+है|आपको\s+आसानी\s+से\s+याद)",
+    re.IGNORECASE,
+)
+
 # Compact built-in verified India reference sheet (used alongside Tavily or as safety net)
 VERIFIED_INDIA_BENCHMARKS = (
     "• India Coastline (April 2025 official NHO / Survey of India GIS revision): Total = 11,098.81 km "
@@ -162,7 +167,6 @@ class TavilySearchHelper:
     def _build_query(self, q: dict, year_hint: str) -> str:
         q_pair = extract_text_pair(q.get("q"))
         q_text = _plain_text(q_pair["en"]) or _plain_text(q_pair["hi"])
-        # Remove trailing option fragments if any exist in legacy stems
         q_text = re.sub(r"\s*\([aA]\)\s+.*$", "", q_text).strip()
         q_text = re.sub(r"\s+", " ", q_text)[:220]
         subj = str(q.get("subject") or "").strip()
@@ -457,7 +461,7 @@ def load_enrich_progress() -> tuple[set, set]:
 def save_enrich_progress(done_ids: set, dynamic_refreshed_ids: set):
     PROGRESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "schema_version": "360_deep_mentor_v5.5_tavily_editorial",
+        "schema_version": "360_deep_mentor_v5.6_history_aware_editorial",
         "enriched_count": len(done_ids),
         "enriched_ids": sorted(done_ids),
         "dynamic_refreshed_count": len(dynamic_refreshed_ids),
@@ -861,9 +865,11 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     dyk_en = format_rich_html(item["didYouKnow"]["en"])
     dyk_hi = format_rich_html(item["didYouKnow"]["hi"])
 
-    # 1. Strict whyCorrect depth, natural headings & zero robotic meta-labels (EN + HI)
+    # 1. Strict whyCorrect depth, natural headings & zero robotic/chatbot meta-talk (EN + HI)
     if ROBOTIC_BULLET_PREFIX_RX.search(wc_en) or ROBOTIC_BULLET_PREFIX_RX.search(wc_hi):
-        return False, "whyCorrect uses robotic meta-labels ('Direct Answer', 'Then vs Now', 'Exam Impact') — replace with natural topic/term headings (e.g., 'Overall Sex Ratio:', 'Child Sex Ratio:', 'Updated Official Data:')"
+        return False, "whyCorrect uses robotic meta-labels ('Direct Answer', 'Then vs Now', 'Exam Impact') — replace with natural topic/term headings"
+    if CHATBOT_META_RX.search(wc_en) or CHATBOT_META_RX.search(wc_hi) or CHATBOT_META_RX.search(dyk_en) or CHATBOT_META_RX.search(dyk_hi):
+        return False, "Solution contains conversational chatbot meta-commentary ('giving you...', 'helps you remember...', 'आसानी से याद हो जाती है') — write in crisp third-person editorial textbook voice"
     if len(_plain_text(wc_en)) < 240 or wc_en.count("<br>") < 1:
         return False, "whyCorrect.en is too short — define key terms naturally and give complete explanation (>=240 chars)"
     if len(_plain_text(wc_hi)) < 200 or wc_hi.count("<br>") < 1:
@@ -900,9 +906,16 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
     if ww_hi_len < min_ww_hi:
         return False, f"whyWrong.hi बहुत छोटा है ({ww_hi_len} chars, need >={min_ww_hi}) — हर गलत विकल्प को साफ़ समझाएँ"
 
-    # 3. Strict didYouKnow depth
-    if len(_plain_text(dyk_en)) < 90 or len(_plain_text(dyk_hi)) < 75:
-        return False, "didYouKnow is too short (include an authentic anecdote/mechanism + bonus PYQ fact)"
+    # 3. Strict didYouKnow depth (History requires minimum 2 separate authentic bullets!)
+    is_history = bool(orig_q and str(orig_q.get("subject") or "").strip().lower() == "history")
+    if is_history:
+        if len(_plain_text(dyk_en)) < 170 or dyk_en.count("<br>") < 1:
+            return False, "History didYouKnow.en must have at least 2 distinct authentic bullet points (>=170 chars separated by <br>)"
+        if len(_plain_text(dyk_hi)) < 140 or dyk_hi.count("<br>") < 1:
+            return False, "History didYouKnow.hi में कम से कम 2 अलग-अलग प्रामाणिक बुलेट बिंदु (<br> से अलग) होने चाहिए"
+    else:
+        if len(_plain_text(dyk_en)) < 90 or len(_plain_text(dyk_hi)) < 75:
+            return False, "didYouKnow is too short (include an authentic anecdote/mechanism + bonus PYQ fact)"
 
     kt_en_plain = _plain_text(kt_en)
     kt_en_low = kt_en_plain.lower()
@@ -961,18 +974,21 @@ def validate_360_quality(item: dict, orig_q: dict | None = None) -> tuple[bool, 
 
 
 # ================= 360° + EXAMINER'S TRAP ZONE GOLD ANCHOR =================
-GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD EDITORIAL EXAMPLES (Publish-ready, student-friendly — ZERO robotic meta-labels like 'Direct Answer:' or 'Then vs Now Clarity:'):
+GOLD_ANCHOR_EXAMPLE = """GOLD-STANDARD EDITORIAL EXAMPLES (Publish-ready third-person mock-test solution — ZERO robotic meta-labels, ZERO chatbot talk like 'helps you remember'):
 
-EXAMPLE 1 (Conceptual / Static):
+EXAMPLE 1 (Science / Conceptual):
 - whyCorrect.en: "• <b>Mutualism:</b> A positive symbiotic relationship (+/+) in which both organisms gain essential benefits needed for survival.<br>• <b>Composite Structure of Lichen:</b> Lichen is formed by a <b>Fungus (Mycobiont)</b> and an <b>Alga or Cyanobacterium (Phycobiont)</b> living tightly together.<br>• <b>Division of Labour:</b> The algal partner contains chlorophyll and produces <b>food (carbohydrates)</b> through photosynthesis, while the fungal partner provides <b>structural shelter</b> and absorbs <b>water and minerals</b>."
 - whyWrong.en: "• <b>Option A (Parasitism | +/-):</b> One organism benefits while harming its host. <b>PYQ Examples:</b> Cuscuta (Amarbel) on plants, Plasmodium (malaria), Tapeworm.<br>• <b>Option C (Commensalism | +/0):</b> One benefits while the other is neither helped nor harmed. <b>PYQ Examples:</b> Orchid on a mango branch, Barnacles on whales, Cattle Egret.<br>• <b>Option D (Conversion):</b> Not a biological or ecological interaction type."
 - keyTakeaway.en: "<b>360° Revision Capsule:</b><br>• <b>SO₂ Air Pollution Bio-indicator:</b> Lichens have no waxy outer cuticle, so they absorb dissolved sulphur dioxide (SO₂) straight from rainwater and air and die in polluted industrial zones—hence their absence flags poor air quality.<br>• <b>Litmus Dye Source:</b> Natural red and blue litmus paper used in labs to test acids and bases is extracted from <i>Roccella</i> lichen (acids turn blue litmus red; bases turn red litmus blue).<br>• <b>Pioneer Species:</b> On bare rocky surfaces, lichens secrete weak acids that weather rock into soil, initiating primary ecological succession.<br><b>Confusion Killer:</b><br>• <b>Lichen</b> (Fungus + Alga — both benefit, +/+) vs <b>Mycorrhiza</b> (Fungus + roots of higher plants like pine/orchids — fungus supplies phosphorus/water while the plant gives sugars, +/+) vs <b>Commensalism</b> (e.g., Orchid on a mango branch — orchid gets sunlight/support, mango tree is unaffected, +/0).<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Lichen is NOT a True Plant or Moss</b> [BPSC / CDS / NDA]<br><b>Myth:</b> Aspirants classify species with 'moss' in their name—like Reindeer Moss (<i>Cladonia</i>) and Iceland Moss (<i>Cetraria</i>)—as bryophytes (true mosses).<br><b>Reality:</b> Despite their names, Reindeer Moss and Iceland Moss are <b>lichens</b> (fungal-algal partnerships), whereas true mosses (bryophytes) are <i>Funaria</i> and <i>Sphagnum</i>.<br><b>Trap 2: SO₂ Indicator vs General Pollution / Nitrogen Fixation Trap</b> [BPSC / RRB NTPC]<br><b>Myth:</b> Students assume lichens detect CO₂/CO or that all lichens fix atmospheric nitrogen.<br><b>Reality:</b> Lichens specifically indicate <b>SO₂ pollution</b> (not CO₂), and only lichens containing <b>cyanobacteria</b> (blue-green algae) as the algal partner can fix atmospheric nitrogen."
 - keyTakeaway.hi: "<b>360° रिवीज़न कैप्सूल:</b><br>• <b>SO₂ वायु प्रदूषण जैव-सूचक:</b> लाइकेन पर पानी रोकने वाली मोमी बाहरी परत (Cuticle) नहीं होती, इसलिए यह वर्षा व हवा से घुली सल्फ़र डाइऑक्साइड (SO₂) को सीधे सोखकर मर जाता है—औद्योगिक शहरों में इसका न होना प्रदूषण का संकेत है।<br>• <b>लिटमस पेपर का स्रोत:</b> प्रयोगशाला में अम्ल-क्षार जाँचने वाला प्राकृतिक लिटमस पेपर <i>Roccella</i> नामक लाइकेन से बनता है (अम्ल नीले लिटमस को लाल और क्षार लाल को नीला करता है)।<br>• <b>अग्रणी प्रजाति (Pioneer Species):</b> नग्न चट्टानों पर लाइकेन हल्के अम्ल छोड़कर चट्टान को मिट्टी में बदलता है और प्राथमिक पारिस्थितिक अनुक्रमण की शुरुआत करता है।<br><b>कन्फ़्यूज़न किलर:</b><br>• <b>लाइकेन</b> (कवक + शैवाल, दोनों को लाभ +/+) बनाम <b>माइकोराइज़ा</b> (कवक + उच्च पौधे की जड़ जैसे चीड़ — कवक पानी व फॉस्फोरस देता है और पौधा भोजन, +/+) बनाम <b>सहभोजिता</b> (जैसे आम पर ऑर्किड — ऑर्किड को सहारा/धूप मिलती है, आम अप्रभावित, +/0)।<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: 'मॉस' नाम वाले सभी जीव मॉस (ब्रायोफाइटा) नहीं होते</b> [BPSC / CDS / NDA]<br><b>भ्रम:</b> छात्र 'रेनडियर मॉस' (<i>Cladonia</i>) और 'आइसलैंड मॉस' (<i>Cetraria</i>) के नाम में मॉस देखकर उन्हें ब्रायोफाइटा मान लेते हैं।<br><b>सत्य:</b> नाम के बावजूद ये दोनों वास्तव में <b>लाइकेन</b> (कवक-शैवाल संबंध) हैं, जबकि असली मॉस (ब्रायोफाइटा) <i>Funaria</i> और <i>Sphagnum</i> हैं।<br><b>ट्रैप 2: SO₂ संकेतक बनाम नाइट्रोजन स्थिरीकरण</b> [BPSC / RRB NTPC]<br><b>भ्रम:</b> छात्र मान लेते हैं कि लाइकेन CO₂ प्रदूषण बताता है और हर लाइकेन नाइट्रोजन स्थिरीकरण करता है।<br><b>सत्य:</b> लाइकेन मुख्यतः <b>SO₂ प्रदूषण</b> का सूचक है (CO₂ का नहीं), और केवल वे लाइकेन जिनमें <b>सायनोबैक्टीरिया</b> (नील-हरित शैवाल) शामिल होता है, नाइट्रोजन स्थिरीकरण करते हैं।"
 - didYouKnow.en: "During the 19th-century Industrial Revolution in Britain, SO₂ soot killed pale lichens on tree bark, turning trunks dark and favoring dark peppered moths (<i>Biston betularia</i>) over pale ones—linking lichen ecology directly to Darwinian natural selection (industrial melanism)."
 
-EXAMPLE 2 (Dynamic Data / Survey Question — Clean Term Definitions + Natural Headings):
+EXAMPLE 2 (Dynamic Data / Survey — Clean Term Definitions + Natural Headings):
 - whyCorrect.en: "• <b>Overall Sex Ratio:</b> Measures the number of females per 1,000 males in the total population. In Bihar, it edged down slightly from <b>919</b> in Census 2001 to <b>918</b> in Census 2011.<br>• <b>Child Sex Ratio (0–6 Years):</b> Measures the number of girls per 1,000 boys in the 0–6 age group, reflecting early-age gender balance. In Bihar, it dropped more sharply from <b>942</b> in 2001 to <b>935</b> in 2011.<br>• <b>Key Factors & Current Status:</b> Son preference and unequal child healthcare contributed to this dual decline. Census 2011 remains the latest published decennial census in India, so both metrics officially show a decline across the 2001–2011 period."
-- whyCorrect.hi: "• <b>कुल लिंगानुपात:</b> कुल जनसंख्या में प्रति 1,000 पुरुषों पर महिलाओं की संख्या को कुल लिंगानुपात कहते हैं। बिहार में यह जनगणना 2001 के <b>919</b> से मामूली रूप से घटकर जनगणना 2011 में <b>918</b> रह गया।<br>• <b>शिशु लिंगानुपात (0–6 वर्ष):</b> 0 से 6 वर्ष के आयु वर्ग में प्रति 1,000 लड़कों पर लड़कियों की संख्या को शिशु लिंगानुपात कहा जाता है। बिहार में यह 2001 के <b>942</b> से तेज़ी से घटकर 2011 में <b>935</b> हो गया।<br>• <b>मुख्य कारण व वर्तमान स्थिति:</b> पुत्र-प्राप्ति की प्राथमिकता और बालिका स्वास्थ्य में असमानता इस गिरावट के प्रमुख कारण रहे। भारत में जनगणना 2011 ही अब तक की अंतिम प्रकाशित जनगणना है, इसलिए 2001 से 2011 के बीच दोनों अनुपातों में गिरावट दर्ज हुई।"
+
+EXAMPLE 3 (History — Cause-Event-Impact Flow + Minimum 2 Authentic Anecdotes/Discoveries in `didYouKnow`, Pure Third-Person Voice):
+- didYouKnow.en (Medieval/Modern style): "• <b>The Turban Exchange & 3-Year Tax Holiday (1739):</b> Nadir Shah's Delhi haul (Peacock Throne, Koh-i-Noor, and wealth estimated near ₹70 crore) was so vast that he exempted all of Persia from taxes for three years. According to historical accounts, Muhammad Shah hid the Koh-i-Noor inside his royal turban; tipped off by a palace insider, Nadir Shah proposed the traditional gesture of exchanging turbans as a sign of brotherhood at the farewell feast and walked away with the diamond, naming it <i>Koh-i-Noor</i> (Mountain of Light).<br>• <b>Costlier Than the Taj Mahal & Fate of Both Treasures:</b> Contemporary chroniclers record that the Peacock Throne cost roughly double the Taj Mahal. After Nadir Shah's assassination in <b>1747</b>, the throne was dismantled during Persian turmoil and vanished, whereas the Koh-i-Noor moved along the chain <b>Nadir Shah (1739) → Ahmad Shah Abdali (1747) → Maharaja Ranjit Singh (1813) → British Crown (1849)</b>."
+- didYouKnow.en (Pre-History / Ancient Archaeology style — NO invented stories): "• <b>Accidental Railway Discovery (1856):</b> Engineers building the Lahore–Multan railway line pulled thousands of ancient baked bricks from the Harappan mounds for track ballast—unknowingly using 4,500-year-old Indus Valley bricks decades before Daya Ram Sahni's formal excavation in 1921.<br>• <b>Ancient Waterproofing Engineering:</b> The Great Bath of Mohenjo-daro prevented water seepage through tightly fitted burnt bricks set in <b>gypsum mortar</b> and sealed underneath with a thick layer of natural <b>bitumen (tar)</b>—one of the earliest known hydraulic waterproofing designs in the ancient world."
 """
 
 
@@ -994,7 +1010,7 @@ def build_enrich_prompt(
     if retry_feedback:
         feedback_block = (
             f"\n⚠️ PREVIOUS DRAFT WAS REJECTED FOR THIS REASON: {retry_feedback}\n"
-            f"Fix this completely now — never rush, skip any wrong option, use robotic labels, or leave any term half-explained!\n"
+            f"Fix this completely now — never rush, skip any wrong option, use robotic labels, or use conversational AI meta-talk!\n"
         )
 
     has_dynamic = any(isinstance(p, dict) and p.get("isDynamicDataQuestion") for p in payload)
@@ -1018,13 +1034,40 @@ VERIFIED INDIA REFERENCE BENCHMARKS (Cross-check against these whenever applicab
 {web_section}
 """
 
-    return f"""You are a Senior Indian Competitive Exam Mentor & Lead Editorial Writer for a premium BPSC, State PCS, SSC, RRB, CDS & NDA learning platform.
+    has_history = any(isinstance(p, dict) and str(p.get("subject") or "").strip().lower() == "history" for p in payload)
+    history_rule_block = ""
+    if has_history:
+        history_rule_block = """
+SPECIAL EDITORIAL RULE FOR HISTORY QUESTIONS (`subject == "History"` — DO NOT apply to Science/Polity/Geography/Economy):
+- TEACH HISTORY AS CONNECTED CAUSE → EVENT → IMPACT (NOT DRY SCIENCE LABELS):
+  * In `whyCorrect`, structure the 2–3 bullets with natural historical headings showing **Background / Cause → Main Event (Date, Ruler/Leader, Place) → Historical Outcome / Turning Point** so dates and names connect logically.
+  * In `keyTakeaway` (`360° Revision Capsule`), include a crisp **Chronology Chain** (`Event A (Year) → Event B (Year) → Event C (Year)`) whenever relevant, plus high-yield Bihar / BPSC linkages where applicable.
+- RICH `didYouKnow` FOR HISTORY — MINIMUM 2 (IDEALLY 2–3) AUTHENTIC BULLETS SEPARATED BY `<br>`:
+  * Format as 2–3 crisp bullet points (`• <b>Short Engaging Title:</b> ...<br>• <b>Second Title:</b> ...`) in BOTH `en` and `hi`.
+  * **STRICT 3-LEVEL ERA LOCK (NEVER CROSS PERIODS):**
+    1. First look for documented inside stories/anecdotes directly about the **exact event/ruler/artifact** in the question.
+    2. If limited, pull from the **same chapter / dynasty / movement**.
+    3. At widest, stay strictly inside the **exact same historical period** (`Ancient` stays in Ancient, `Medieval` stays in Medieval, `Modern` stays in Modern) — NEVER mix Ancient with Modern or Medieval!
+  * **PRE-HISTORY, INDUS VALLEY & EARLY ANCIENT RULE (WHERE WRITTEN ANECDOTES DO NOT EXIST):**
+    - NEVER invent fictional tales or folklore!
+    - When covering Palaeolithic/Mesolithic/Neolithic/Chalcolithic, Indus Valley Civilization, or early Vedic/archaeological topics without documented court stories, fill the 2–3 bullets in `didYouKnow` with:
+      (a) **Archaeological Discovery Stories** (e.g., how a site, cave painting, seal, or inscription was accidentally uncovered and by whom),
+      (b) **Material Science / Ancient Engineering / Daily-Life Insights** (e.g., waterproofing, lost-wax bronze casting, bead-drilling, microliths, burial practices, maritime trade links), or
+      (c) **Etymology, Decipherment, or Myth-Busting Archaeological Facts** (e.g., James Prinsep deciphering Brahmi in 1837, why horses/iron matter as exam markers, or living cultural continuity).
+  * **CLASSICAL ANCIENT, MEDIEVAL & MODERN HISTORY:**
+    - Use 2–3 documented, well-known historical inside stories, diplomatic twists, architectural/numismatic curiosities, or popular misconception-busters that anchor key dates, rulers, treaties, and chronology.
+"""
+
+    return f"""You are the Lead Subject Editor writing published, authoritative mock-test solutions for a premium Indian competitive exam platform (BPSC, State PCS, SSC, RRB, CDS & NDA).
 Upgrade ONLY the 4 explanation boxes (`whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`) for {target_desc} into clear, student-friendly, publish-ready **360° Deep Mentor** notes.
-{feedback_block}{dynamic_rule_block}
+{feedback_block}{dynamic_rule_block}{history_rule_block}
 CRITICAL LOCK RULES:
 1. NEVER change `id` and NEVER contradict `lockedCorrectAnswer`. If `isStarredCommissionDispute` is true or `existingNoteReference` mentions a BPSC Starred (*) flawed option or commission dispute, explain that cleanly inside `whyCorrect` — NEVER print ugly `[BPSC Starred (*) — Flawed Options]` tags inside option labels!
-2. DEFINE TERMS & ZERO HALF-BAKED FACTS: Whenever a question or explanation uses a key concept, indicator, law, survey, or technical term, explain it simply and completely so the student NEVER has to leave the app to search Google.
-3. PREMIUM HUMAN-WRITTEN TONE (ZERO AI FILLER): Never write robotic template labels (`Direct Answer & Latest Data:`, `Then vs Now Clarity:`, `Exam Impact:`) and never waste a bullet on empty filler like *"making Option B the exact factual answer"*. Every bullet must deliver real conceptual clarity, exact facts, causes/mechanisms, or high-yield exam value.
+2. PUBLISHED EDITORIAL VOICE — ZERO CHATBOT TALK:
+   - Write strictly in crisp, authoritative **third-person editorial prose** (like a top published mock-test solution book — NEVER like a chatbot replying to a user!).
+   - NEVER write meta-commentary addressing the reader such as *"giving you a clean chronology chain"*, *"this helps you easily remember"*, *"as you can see"*, *"in a single story"*, *"इस तरह आपको आसानी से याद हो जाता है"*, or *"इससे याद रखने में सहूलियत होती है"*. Simply present the historical story, fact, or clean chronology chain directly (`1739 → 1747 → 1813 → 1849`) and let the clarity speak for itself!
+   - Never write robotic template labels (`Direct Answer & Latest Data:`, `Then vs Now Clarity:`, `Exam Impact:`) and never waste a bullet on empty filler like *"making Option B the exact factual answer"*.
+3. DEFINE TERMS & ZERO HALF-BAKED FACTS: Whenever a question or explanation uses a key concept, indicator, law, survey, or technical term, explain it simply and completely so the student NEVER has to leave the app to search Google.
 4. DO NOT INCLUDE `Next Exam Twist` OR `अगला संभावित सवाल` anywhere. Replace it strictly with `Examiner's Trap Zone` (`एग्ज़ामिनर ट्रैप ज़ोन`).
 5. NO FLASHY EMOJIS inside `keyTakeaway` headings — use clean plain HTML bold headings (`<b>360° Revision Capsule:</b>`, `<b>Confusion Killer:</b>`, `<b>Examiner's Trap Zone:</b>`).
 6. REAL PYQ TRAPS ONLY (ZERO IMAGINATION): In `Examiner's Trap Zone`, pull 1 to 2 genuinely recurring PYQ pitfalls from the **same question OR its broader chapter/topic** — prioritizing **BPSC-style deep factual nuances, exception cases, and close/confusing option traps** (along with CDS / NDA / SSC / RRB where genuinely relevant). Put exam names in square brackets `[BPSC / CDS]` only when confident; NEVER fabricate fake exam years or shift dates.
@@ -1034,7 +1077,7 @@ EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
 
 1. `whyCorrect` (2–3 clean, student-friendly `•` bullets separated by `<br>`, >=240 chars EN / >=200 chars HI):
    - Use **natural, topic-specific bold headings** directly matching the subject/terms (never `Direct Answer`, `Then vs Now`, or `Exam Impact`).
-   - Clearly define the core term(s) first, explain the mechanism/facts/exact verified figures, and seamlessly include any updated official data or commission dispute note where applicable.
+   - Clearly define core terms / establish historical background, explain exact facts/mechanisms/dates, and seamlessly include any updated official data or commission dispute note where applicable.
 
 2. `whyWrong` (MUST give EVERY SINGLE wrong option its OWN separate `<br>` line — NEVER skip or merge ANY option!):
    - Format EN: `• <b>Option A (Name):</b> Why it is wrong + 1-2 genuine PYQ examples or clear exam identity.<br>• <b>Option C (Name):</b> ...`
@@ -1049,8 +1092,9 @@ EXACT BOX-BY-BOX BLUEPRINT (BOTH `en` AND NATURAL DEVANAGARI `hi`):
    - Part 3: `<br><b>Examiner's Trap Zone:</b><br><b>Trap 1: Clear Trap Title</b> [BPSC / relevant exams]<br><b>Myth:</b> Exact misconception or close-option trap students fall for.<br><b>Reality:</b> Complete verified rule, exception, or NCERT/BPSC nuance.<br><b>Trap 2: ...</b>` *(include 2 traps when the chapter genuinely has 2 strong recurring PYQ traps; otherwise 1 deep, rock-solid trap — never fabricate!)*
      (Hindi: `<br><b>एग्ज़ामिनर ट्रैप ज़ोन:</b><br><b>ट्रैप 1: साफ़ शीर्षक</b> [BPSC / संबंधित परीक्षाएँ]<br><b>भ्रम:</b> ...<br><b>सत्य:</b> ...`)
 
-4. `didYouKnow` (Engaging + 100% Exam-Relevant, 2–3 crisp sentences):
-   - Authentic scientific/historical/constitutional anecdote, origin story, or real-world link that permanently locks the concept and connects to a bonus PYQ fact (no kiddie trivia).
+4. `didYouKnow` (Engaging + 100% Exam-Relevant, Strictly Third-Person Editorial Voice):
+   - For **History** questions: **Minimum 2 (ideally 2–3) distinct `•` bullets separated by `<br>`** — authentic inside stories/anecdotes (for Classical Ancient/Medieval/Modern) or archaeological discovery/engineering/myth-busting facts (for Pre-History/IVC/early Ancient), strictly within the same era.
+   - For **all other subjects**: 2–3 crisp sentences with an authentic scientific, geographic, economic, or constitutional origin story/mechanism + bonus PYQ fact (no kiddie trivia).
 
 {GOLD_ANCHOR_EXAMPLE}
 
