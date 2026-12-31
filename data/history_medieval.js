@@ -1156,5 +1156,6759 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
       "hi": "• <b>कागज की क्रांति:</b> जैनुल आबिदीन ने दो विद्वानों को विशेष रूप से समरकंद भेजा ताकि वे कागज बनाने और जिल्दसाजी की कला सीख सकें, जिसे उन्होंने कश्मीर में शुरू किया और स्थानीय साहित्यिक संस्कृति में क्रांति ला दी।<br>• <b>चिकित्सकों का संरक्षण:</b> उन्होंने एक अत्यंत परिष्कृत दरबार बनाए रखा, जिसमें श्रीभट्ट और मंसूर बिन अहमद जैसे प्रसिद्ध चिकित्सक शामिल थे, और एक अस्पताल (दार-उल-शिफा) की स्थापना की जहाँ धर्म की परवाह किए बिना सभी प्रजा को मुफ्त इलाज प्रदान किया जाता था।"
     },
     "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p31_1_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was given the first Iqta by Mohammad Ghori in India?",
+      "hi": "भारत में मोहम्मद गोरी ने किसको प्रथम अक्ता प्रदान किया था?"
+    },
+    "options": {
+      "en": [
+        "Tajuddin Yildoz",
+        "Qutb-ud-din Aibak",
+        "Shams-ud-din Iltutmish",
+        "Nasir-ud-din Qubacha"
+      ],
+      "hi": [
+        "ताजुद्दीन यल्दोज",
+        "कुतुबुद्दीन ऐबक",
+        "शम्सुद्दीन इल्तुतमिश",
+        "नासिरुद्दीन कुबाचा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Following his victories, Mohammad Ghori established the Iqta system in northern India and granted the first Iqta to Qutb-ud-din Aibak. Aibak administered the conquered territories of northern India as Ghori's representative from 1192 to 1206 AD.",
+      "hi": "गोरी की विजयों के बाद शीघ्र ही उत्तर भारत में अक्ता प्रथा स्थापित हो गई। भारत में मुहम्मद गोरी ने कुतुबुद्दीन ऐबक को प्रथम अक्ता प्रदान किया था, जिसने 1192-1206 ई. तक गोरी के प्रतिनिधि के रूप में उत्तरी भारत के विजित भागों का प्रशासन संभाला।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p31_2_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "When was Mohammad Ghori defeated by the Chalukyas of Gujarat?",
+      "hi": "मुहम्मद गोरी गुजरात के चालुक्यों द्वारा कब पराजित हुआ था?"
+    },
+    "options": {
+      "en": [
+        "1192 AD",
+        "1191 AD",
+        "1185 AD",
+        "1178 AD",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "1192 ई.",
+        "1191 ई.",
+        "1185 ई.",
+        "1178 ई.",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Mohammad Ghori invaded Gujarat in 1178 AD, where he was decisively defeated by the Chalukya (Solanki) ruler Mularaja II and his mother Nayaka Devi near Kasahrada at the foot of Mount Abu. This was Ghori's first defeat in India.",
+      "hi": "मुहम्मद गोरी ने 1178 ई. में गुजरात पर आक्रमण किया, जहाँ माउंट आबू के पास कसाहरादा के मैदान में चालुक्य शासक मूलराज-II और उसकी माता नायका देवी के नेतृत्व में सोलंकी सेना ने उसे पराजित कर दिया। यह मुहम्मद गोरी की भारत में पहली हार थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p31_3_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the first ruler of the Slave Dynasty in India?",
+      "hi": "गुलाम वंश का प्रथम शासक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Qutb-ud-din Aibak",
+        "Razia",
+        "Balban"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "कुतुबुद्दीन ऐबक",
+        "रजिया",
+        "बलबन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Qutb-ud-din Aibak (1206-10 AD) was the founder and first ruler of the Slave Dynasty in India. He belonged to the Aibak Turk tribe and never formally assumed the title of Sultan, ruling with the titles of Malik and Sipahsalar.",
+      "hi": "कुतुबुद्दीन ऐबक (1206-10 ई.) भारत में गुलाम वंश का प्रथम शासक था। वह ऐबक तुर्क जनजाति का था और उसने कभी औपचारिक रूप से 'सुल्तान' की उपाधि धारण नहीं की, बल्कि 'मलिक' और 'सिपहसालार' की पदवियों से संतोष किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p31_4_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "What was the capital of Qutb-ud-din Aibak?",
+      "hi": "कुतुबुद्दीन ऐबक की राजधानी थी-"
+    },
+    "options": {
+      "en": [
+        "Lahore",
+        "Delhi",
+        "Ajmer",
+        "Lakhnauti"
+      ],
+      "hi": [
+        "लाहौर",
+        "दिल्‍ली",
+        "अजमेर",
+        "लखनौती"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Following the death of Mohammad Ghori in 1206 AD, Qutb-ud-din Aibak ascended the throne at Lahore, which served as his capital. Due to ongoing threats from rival commanders like Tajuddin Yildoz, Aibak remained stationed in Lahore and never shifted his capital to Delhi.",
+      "hi": "मुहम्मद गोरी की मृत्यु (1206 ई.) के बाद कुतुबुद्दीन ऐबक ने लाहौर में सत्ता ग्रहण की और लाहौर ही उसकी राजधानी रही। यल्दौज और कुबाचा की तरफ से निरंतर बने खतरों के कारण उसे कभी दिल्ली आने का अवसर नहीं मिला।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p31_5_3",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which Muslim ruler's empire was considered a part of Dar-ul-Islam?",
+      "hi": "मुस्लिम शासक, जिसका साम्राज्य दार-उल-इस्लाम का एक भाग माना जाता था, था-"
+    },
+    "options": {
+      "en": [
+        "Balban",
+        "Razia",
+        "Iltutmish",
+        "Nasir-ud-Din",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बलबन",
+        "रजिया",
+        "इल्तुतमिश",
+        "नासिर-उद्-दीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In 1229 AD, the Khalifa of Baghdad granted the investiture (Khilat) to Shams-ud-din Iltutmish, officially bringing the Delhi Sultanate under the suzerainty of the Abbasid Caliphate and making it a formal part of Dar-ul-Islam.",
+      "hi": "इल्तुतमिश के काल में 1229 ई. में बगदाद के खलीफा ने इल्तुतमिश को खिल्लत प्रदान की, जिसके बाद दिल्ली सल्तनत सैद्धांतिक रूप से बगदाद के खलीफा के अधीन दार-उल-इस्लाम का एक भाग बन गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p32_1_4",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who did Iltutmish appoint as his first governor in Bihar?",
+      "hi": "इल्तुतमिश ने बिहार में अपना प्रथम सूबेदार नियुक्त किया था-"
+    },
+    "options": {
+      "en": [
+        "Aiwaz",
+        "Nasiruddin Mahmud",
+        "Alimardan",
+        "Malik Jani"
+      ],
+      "hi": [
+        "ऐवाज",
+        "नासिरुद्दीन महमूद",
+        "अलीमर्दान",
+        "मलिक जानी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "After capturing Bihar Sharif and Barh, Iltutmish defeated Hisamuddin Aiwaz near Teliagarhi in the Rajmahal hills. Following a treaty between the two parties, Iltutmish appointed Malik Jani as the new governor of Bihar in place of Aiwaz.",
+      "hi": "इल्तुतमिश ने बिहार शरीफ एवं बाढ़ पर अधिकार कर राजमहल की पहाड़ियों में तेलियागढ़ी के समीप हिसामुद्दीन ऐवाज और शाही सेना के मध्य युद्ध हुआ। मिनहाज के अनुसार, अंतत: दोनों पक्षों के मध्य संधि हो गई। इल्तुतमिश ने ऐवाज के स्थान पर मलिक जानी को बिहार का सूबेदार नियुक्त किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p32_2_5",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who said about Balban that 'his theories of kingship were based on the principles of prestige, power and justice'?",
+      "hi": "‘‘राजत्व के उसके सिद्धांत प्रतिष्ठा, शक्ति और न्याय के सिद्धांतों पर आधारित थे।’’ बलबन के बारे में ये शब्द किसने कहा?"
+    },
+    "options": {
+      "en": [
+        "A.B.M. Habibullah",
+        "Zia-ud-Din Barani",
+        "Stanley Lane-Poole",
+        "R.P. Tripathi",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ए.बी.एम. हबीबुल्लाह",
+        "जिया-उद्-दीन बरनी",
+        "स्टैनले लेन-पूल",
+        "आर.पी. त्रिपाठी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Dr. R.P. Tripathi in his book 'Some Aspects of Muslim Administration' stated that Balban's theory of kingship was based on prestige, power, and justice, drawing references from Zia-ud-Din Barani's accounts.",
+      "hi": "डॉ. आर.पी. त्रिपाठी ने अपनी पुस्तक 'Some Aspect of Muslim Administrator' में बलबन के राजत्व की अवधारणा को समझते हुए कहा है कि 'राजत्व के उसके सिद्धांत प्रतिष्ठा, शक्ति और न्याय के सिद्धांतों पर आधारित थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p32_3_6",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Muslim ruler to propound the Theory of Kingship similar to the Theory of Divine Right of Kings?",
+      "hi": "वह प्रथम मुस्लिम शासक कौन था, जिसने शासन के सिद्धांत (Theory Of Kingship) को राजाओं के ईश्वरीय अधिकार सिद्धांत (Theory Of Divine Right) के समान प्रतिपादित किया था?"
+    },
+    "options": {
+      "en": [
+        "Aibak",
+        "Iltutmish",
+        "Balban",
+        "Alauddin",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ऐबक",
+        "इल्तुतमिश",
+        "बलबन",
+        "अलाउद्दीन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Ghiyas-ud-din Balban was the first Muslim ruler in India to propound the divine right theory of kingship, declaring the Sultan as the shadow of God (Zil-i-Ilahi) on earth.",
+      "hi": "बलबन प्रथम मुस्लिम शासक था, जिसने शासन के सिद्धांत को राजाओं के ईश्वरीय अधिकार सिद्धांत के समान प्रतिपादित किया था। इसके अनुसार, सुल्तान पृथ्वी पर ईश्वर का प्रतिनिधि (नियाबत-ए-खुदाई) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p32_4_7",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who was the first to use the term 'Zill-il-Lah'?",
+      "hi": "जिल्लिल्लाह शब्द का प्रयोग सबसे पहले किसके द्वारा किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Alauddin Khilji",
+        "Akbar",
+        "Balban",
+        "Iltutmish"
+      ],
+      "hi": [
+        "अलाउद्दीन खिल्जी",
+        "अकबर",
+        "बलबन",
+        "इल्तुतमिश"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Ghiyas-ud-din Balban introduced the concept of 'Zill-il-Lah' or 'Zill-i-Ilahi', meaning the Shadow of God on Earth, as part of his divine theory of kingship.",
+      "hi": "बलबन ने अपने राजत्व सिद्धांत के तहत 'जिल्लिल्लाह' यानी ईश्वर के प्रतिबिंब (पृथ्वी पर ईश्वर का प्रतिनिधि) की अवधारणा को प्रतिपादित किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p32_5_8",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which Delhi Sultan adopted the policy of 'Blood and Iron'?",
+      "hi": "किस दिल्ली सुल्तान ने ‘रक्त एवं लौह’ की नीति अपनाई?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Balban",
+        "Alauddin Khalji",
+        "Muhammad bin Tughluq",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद बिन तुगलक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Ghiyas-ud-din Balban followed the stern policy of 'Blood and Iron' to suppress internal revolts and secure his authority against rebellious nobles and Mongols.",
+      "hi": "ग्यासुद्दीन बलबन ने सल्तनत में विद्रोहियों का दमन करने और अपनी सत्ता को सुदृढ़ बनाने के लिए कठोर 'रक्त एवं लौह' की नीति अपनाई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p32_6_9",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Tughril Khan revolted during the reign of whom?",
+      "hi": "तुगरिल खां ने किसके शासनकाल के दौरान विद्रोह किया था?"
+    },
+    "options": {
+      "en": [
+        "Balban",
+        "Alauddin Khalji",
+        "Firuz Tughluq",
+        "Khizr Khan",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "फिरोज तुगलक",
+        "खिज्र खां",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Tughril Khan, the governor of Bengal appointed by Balban, revolted and declared himself independent under the title of Sultan Mughisuddin. Balban personally led a military campaign and crushed the rebellion.",
+      "hi": "बलबन के शासनकाल में बंगाल के सूबेदार तुगरिल खां ने विद्रोह किया और सुल्तान मुगीसुद्दीन की उपाधि धारण कर खुद को स्वतंत्र घोषित कर दिया, जिसे अंततः बलबन ने दबा दिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p33_1_10",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who among the following introduced the Persian festival of Nowruz in India?",
+      "hi": "इनमें से किसने भारत में फारसी त्योहार नौरोज की शुरुआत की?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Firoz Shah Tughlaq",
+        "Alauddin Khalji",
+        "Balban"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "फिरोज शाह तुगलक",
+        "अलाउद्दीन खिलजी",
+        "बलबन"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ghiyas-ud-din Balban (1266-1287 AD) introduced the practice of celebrating the Iranian festival of Nowruz in India. He also introduced the Persian court customs of 'Sijda' and 'Paibos'.",
+      "hi": "गयासुद्दीन बलबन (1266-1287 ई.) ने भारत में ईरानी त्योहार नौरोज को मानने की प्रथा आरंभ की। उसने अपने दरबार में 'सिजदा' तथा 'पायबोस' प्रथा की भी शुरुआत की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p33_2_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Khalji Dynasty)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the first ruler of the Khalji dynasty?",
+      "hi": "खिलजी वंश का प्रथम शासक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Jalaluddin Khalji",
+        "Alauddin Khalji",
+        "Balban",
+        "Razia Sultan"
+      ],
+      "hi": [
+        "जलालुद्दीन खिलजी",
+        "अलाउद्दीन खिलजी",
+        "बलबन",
+        "रजिया सुल्तान"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Jalaluddin Khalji founded the Khalji dynasty in 1290 AD. He got his coronation done in the incomplete Kilokhari (Kilugarhi) palace built by Kaikubad.",
+      "hi": "जलालुद्दीन खिलजी ने 1290 ई. में खिलजी वंश की स्थापना की। उसने अपना राज्याभिषेक 1290 ई. में कैकुबाद द्वारा बनवाए गए अपूर्णकिलोखरी के महल में करवाया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p33_3_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who wrote these words: \"Alauddin was the first Turkish Sultan of Delhi who can be credited with bringing religion under the control of the state and introducing elements which theoretically make the state secular\"?",
+      "hi": "“अलाउद्दीन दिल्ली का प्रथम तुर्की सुल्तान था, जिसे धर्म को राज्य के अधीन लाने का और ऐसे घटकों से परिचय कराने का श्रेय जाता है, जो सैद्धांतिक रूप में राज्य को धर्म-निरपेक्ष बनाते हैं।” ये शब्द किसने लिखे?"
+    },
+    "options": {
+      "en": [
+        "Wolseley Haig",
+        "K.S. Lal",
+        "A.L. Srivastava",
+        "Zia-ud-din Barani",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वूल्जले हेग",
+        "के.एस.लाल",
+        "ए.एल. श्रीवास्तव",
+        "जिया-उद्-दीन बरनी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Dr. A.L. Srivastava wrote in his book 'The Sultanate of Delhi (711-1526 A.D.)' that Alauddin Khalji was the first Turkish Sultan of Delhi to subordinate religion to the state.",
+      "hi": "ए.एल. श्रीवास्तव ने अपनी पुस्तक ‘द सल्तनत ऑफ देलही’ में अलाउद्दीन खिलजी के बारे में यह कथन लिखा है कि वह दिल्ली का प्रथम तुर्की सुल्तान था जिसने धर्म को राज्य के अधीन किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p33_4_3",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Regarding which Sultan did Barani say: \"When he attained Kingship, he was completely independent of the rules and orders of Shariat\"?",
+      "hi": "“जब उसने राजत्व (Kingship) प्राप्त किया, तो वह शरियत के नियमों और आदेशों से पूर्णतया स्वतंत्र था।” बरनी ने यह कथन किस सुल्तान के लिए कहा?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Balban",
+        "Alauddin Khalji",
+        "Muhammad bin Tughlaq"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद तुगलक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Ziauddin Barani made this statement regarding Alauddin Khalji, who was the first Sultan of Delhi to establish state control over religion and govern independently of Ulema influence.",
+      "hi": "जियाउद्दीन बरनी ने उक्त कथन अलाउद्दीन खिलजी के लिए कहा है, जो धर्म को राजनीति से मुक्त रखने और उलेमा वर्ग के प्रभाव से स्वतंत्र रहने वाला पहला सुल्तान था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p33_5_4",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "41st BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "41st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which of Alauddin Khalji's famous generals died while fighting against the Mongols?",
+      "hi": "अलाउद्दीन खिलजी के प्रसिद्ध सेनापतियों में किसकी मंगोलों के विरुद्ध लड़ते हुए मृत्यु हुई?"
+    },
+    "options": {
+      "en": [
+        "Zafar Khan",
+        "Nusrat Khan",
+        "Alp Khan",
+        "Ulugh Khan"
+      ],
+      "hi": [
+        "जफर खां",
+        "नुसरत खां",
+        "अल्प खां",
+        "उलुग खां"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Zafar Khan, a prominent and valiant general of Alauddin Khalji, died bravely while fighting against the Mongol invaders.",
+      "hi": "अलाउद्दीन का प्रसिद्ध सेनापति जफर खां मंगोलों के विरुद्ध लड़ता हुआ मारा गया, जो अपने समय का श्रेष्ठ और साहसी सेनापति था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p33_6_5",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The name of Queen Padmini is associated with Alauddin's conquest of Chittor. What is the name of her husband?",
+      "hi": "रानी पद्मिनी का नाम अलाउद्दीन की चित्तौड़ विजय से जोड़ा जाता है। उनके पति का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Maharana Pratap Singh",
+        "Ranjit Singh",
+        "Raja Man Singh",
+        "Rana Ratan Singh"
+      ],
+      "hi": [
+        "महाराणा प्रताप सिंह",
+        "रणजीत सिंह",
+        "राजा मान सिंह",
+        "राणा रतन सिंह"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Queen Padmini's tale is based on the epic poem 'Padmavat' written by Malik Muhammad Jayasi in 1540 AD, according to which she was the wife of Rana Ratan Singh of Chittor.",
+      "hi": "पद्मिनी की कहानी का आधार 1540 ई. में मलिक मुहम्मद जायसी द्वारा लिखित काव्य-पुस्तक 'पद्मावत' है, जिसके अनुसार वह चित्तौड़ के राणा रतन सिंह की पत्नी थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p33_7_6",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the ruler of Chittor at the time of Alauddin Khalji's invasion?",
+      "hi": "अलाउद्दीन खिलजी के आक्रमण के समय चित्तौड़ का शासक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Malik Kafur",
+        "Rana Ratan Singh",
+        "Ramchandra Dev",
+        "Prataprudra Dev"
+      ],
+      "hi": [
+        "मलिक काफूर",
+        "राणा रतन सिंह",
+        "रामचंद्र देव",
+        "प्रतापरुद्र देव"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Rana Ratan Singh was the ruler of Chittor when Alauddin Khalji invaded and besieged the fort in 1303 AD.",
+      "hi": "अलाउद्दीन खिलजी के चित्तौड़ आक्रमण (1303 ई.) के समय वहाँ के शासक राणा रतन सिंह थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p34_1_7",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Who was the ruler of Devagiri at the time of Alauddin Khalji's invasion?",
+      "hi": "अलाउद्दीन खिलजी के आक्रमण के समय देवगिरि का शासक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Ramchandra Dev",
+        "Pratap Rudradev",
+        "Malik Kafur",
+        "Rana Ratan Singh"
+      ],
+      "hi": [
+        "रामचंद्र देव",
+        "प्रताप रुद्रदेव",
+        "मलिक काफूर",
+        "राणा रतन सिंह"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "At the time of Alauddin Khalji's invasion, Ramchandra Dev was the Yadav ruler of Devagiri. After defeating him, Alauddin forced him to pay annual tribute, later sending Malik Kafur when payments stopped.",
+      "hi": "अलाउद्दीन खिलजी के आक्रमण के समय देवगिरि का यादव वंशी शासक रामचंद्र देव था। रामचंद्र देव के वार्षिक कर देना बंद करने पर अलाउद्दीन ने मलिक काफूर के नेतृत्व में सेना भेजी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p34_2_8",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "During the reign of which Sultan did Khalisa land develop on a large scale?",
+      "hi": "किस सुल्तान के काल में खालिसा भूमि अधिक पैमाने में विकसित हुई?"
+    },
+    "options": {
+      "en": [
+        "Ghiyasuddin Balban",
+        "Alauddin Khalji",
+        "Muhammad-bin-Tughlaq",
+        "Firoz Shah Tughlaq"
+      ],
+      "hi": [
+        "गयासुद्दीन बलबन",
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद-बिन-तुगलक",
+        "फिरोजशाह तुगलक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Alauddin Khalji confiscated lands held as milk, idrar, and endowments to establish a powerful and centralized state, which significantly expanded Khalisa land.",
+      "hi": "अलाउद्दीन ने मिल्क, इनाम तथा वक्फ के रूप में दी गई भूमि को छीनकर खालिसा भूमि को अधिक पैमाने पर विकसित किया ताकि एक शक्तिशाली और निरंकुश राज्य स्थापित हो सके।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p34_3_9",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which Sultan claimed half of the crop yield from land as revenue?",
+      "hi": "किस सुल्तान ने जमीन में फसल की नपाई का आधा राजस्व के रूप में दावा किया?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Balban",
+        "Alauddin Khalji",
+        "Muhammad bin Tughlaq",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद बिन तुगलक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Alauddin Khalji was the first Sultan of Delhi to fix land revenue at 50 percent (half) of the total produce, demanding it primarily in grain. Although Muhammad bin Tughlaq also levied 50 percent later, BPSC accepted Alauddin Khalji as the correct answer.",
+      "hi": "अलाउद्दीन खिलजी दिल्ली सल्तनत का पहला सुल्तान था जिसने उपज का 50 प्रतिशत भू-राजस्व के रूप में निश्चित किया। यद्यपि मुहम्मद बिन तुगलक के काल में भी दर इतनी ही थी, आयोग ने विकल्प (c) को सही माना।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p34_4_10",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who was appointed by Alauddin Khalji for the conquest of Dvarasamudra?",
+      "hi": "अलाउद्दीन खिलजी द्वारा द्वारसमुद्र की विजय के लिए किसे नियुक्त किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Alp Khan",
+        "Khizr Khan",
+        "Umar Khan",
+        "Malik Kafur",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अल्प खान",
+        "खिज्र खान",
+        "उमर खान",
+        "मलिक काफूर",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Malik Kafur was entrusted by Alauddin Khalji with the military campaign against Dvarasamudra, the capital of the Hoysala dynasty ruled by Veera Ballala III.",
+      "hi": "अलाउद्दीन खिलजी द्वारा होयसल की राजधानी द्वारसमुद्र की विजय के लिए मलिक काफूर को नियुक्त किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p34_5_11",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Sheikh Nizamuddin Auliya refused to meet which of the following Sultans?",
+      "hi": "निम्नलिखित में से किस सुल्तान से निजामुद्दीन औलिया ने भेंट करने से इनकार कर दिया था?"
+    },
+    "options": {
+      "en": [
+        "Jalaluddin Khalji",
+        "Alauddin Khalji",
+        "Ghiyasuddin Tughlaq",
+        "Muhammad bin Tughlaq"
+      ],
+      "hi": [
+        "जलालुद्दीन खिलजी",
+        "अलाउद्दीन खिलजी",
+        "गयासुद्दीन तुगलक",
+        "मुहम्मद बिन तुगलक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sufi saint Nizamuddin Auliya famously avoided meeting Sultans in his khanqah and refused to meet Jalaluddin Khalji, stating that his hospice had two doors for entry and exit.",
+      "hi": "शेख निजामुद्दीन औलिया ने सुल्तान जलालुद्दीन खिलजी द्वारा मिलने की इच्छा जताने पर यह कहते हुए मिलने से मना कर दिया था कि मेरी खानकाह में दो द्वार हैं, सुल्तान एक से प्रवेश करेगा तो मैं दूसरे से बाहर चला जाऊंगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p34_6_12",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Alauddin Khalji)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who introduced the 'Public Distribution System' during the Sultanate period?",
+      "hi": "सल्तनतकाल में ‘सार्वजनिक वितरण प्रणाली’ किसने प्रारंभ की थी?"
+    },
+    "options": {
+      "en": [
+        "Alauddin Khalji",
+        "Sikandar Lodi",
+        "Muhammad bin Tughlaq",
+        "Firoz Shah Tughlaq",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अलाउद्दीन खिलजी",
+        "सिकंदर लोदी",
+        "मुहम्मद बिन तुगलक",
+        "फिरोज शाह तुगलक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Alauddin Khalji introduced market control regulations and a pioneering public distribution system to maintain cheap grain prices and supply provisions during shortages.",
+      "hi": "सल्तनतकालीन शासक अलाउद्दीन खिलजी ने बाजार नियंत्रण एवं सैनिकों की सुविधा के लिए ‘सार्वजनिक वितरण प्रणाली’ प्रारंभ की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p35_1_13",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Khalji Dynasty)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Malik Kafur is also known as 'Hazar Dinari'. Who purchased him?",
+      "hi": "मलिक काफूर को ‘हजार दीनारी’ के नाम से भी जाना जाता है‚ इसे किसने खरीदा था?"
+    },
+    "options": {
+      "en": [
+        "Alauddin Khalji",
+        "Ghiyasuddin Tughlaq",
+        "Nusrat Khan",
+        "More than one of the above"
+      ],
+      "hi": [
+        "अलाउद्दीन खिलजी",
+        "गयासुद्दीन तुगलक",
+        "नुसरत खान",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Malik Kafur was captured by Nusrat Khan during Alauddin Khalji's Gujarat campaign in 1299 AD. Since his original owner had purchased him for 1,000 dinars, he came to be known as 'Hazar Dinari'.",
+      "hi": "लगभग 1299 ई. में अलाउद्दीन खिलजी के गुजरात अभियान के दौरान नुसरत खां ने दास मलिक काफूर को पकड़ा था। चूंकि उसके मालिक ने उसे हजार दीनार में खरीदा था, इसलिए उसे 'हजार-दीनारी' भी कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p35_2_14",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following opposed the power of the Khalifa?",
+      "hi": "इनमें से किसने खलीफा की शक्ति का विरोध किया?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Alauddin Khalji",
+        "Muhammad bin Tughlaq",
+        "Balban",
+        "None of the above"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद बिन तुगलक",
+        "बलबन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "None of the mentioned Sultans directly opposed the power of the Khalifa. Only Mubarak Khalji declared himself Khalifa and assumed the title of Khalifatullah.",
+      "hi": "विकल्पगत किसी भी सुल्तान ने खलीफा की शक्ति का विरोध नहीं किया था। केवल मुबारक खिलजी ने स्वयं को खलीफा घोषित किया तथा खलीफतुल्लाह की उपाधि धारण की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p35_3_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rulers reigned for the longest duration?",
+      "hi": "निम्नलिखित शासकों में से किसने सबसे अधिक समय तक शासन किया?"
+    },
+    "options": {
+      "en": [
+        "Alauddin Khalji",
+        "Muhammad bin Tughlaq",
+        "Bahlol Lodi",
+        "Balban"
+      ],
+      "hi": [
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद बिन तुगलक",
+        "बहलोल लोदी",
+        "बलबन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bahlol Lodi ruled for approximately 38 years, which was clearly longer than Alauddin Khalji (~20 years), Muhammad bin Tughlaq (~26 years), and Ghiyasuddin Balban (~20-21 years).",
+      "hi": "लोदी वंश के संस्थापक बहलोल लोदी का शासनकाल लगभग 38 वर्ष का है, जो अन्य दिए गए सभी शासकों (अलाउद्दीन खिलजी, मुहम्मद बिन तुगलक, बलबन) से स्पष्ट रूप से अधिक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p35_4_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Sultans provided employment to the unemployed?",
+      "hi": "निम्नलिखित में से किस सुल्तान ने बेरोजगारों को रोजगार दिलवाया?"
+    },
+    "options": {
+      "en": [
+        "Alauddin Khalji",
+        "Muhammad bin Tughlaq",
+        "Firoz Tughlaq",
+        "Sher Shah Suri"
+      ],
+      "hi": [
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद बिन तुगलक",
+        "फिरोज तुगलक",
+        "शेरशाह सूरी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Firoz Shah Tughlaq established an employment bureau (Rozgar Daftar) to help unemployed persons and provided jobs after thorough verification of qualifications.",
+      "hi": "फिरोज शाह तुगलक ने नियुक्ति के लिए एक रोजगार दफ्तर खोलकर तथा प्रत्येक मनुष्य के गुण एवं योग्यता की जांच के बाद अधिक-से-अधिक लोगों को नियुक्ति देकर बेकारी की समस्या को हल किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p35_5_3",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "45th BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "45th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "In whose court were there the maximum number of slaves among the Sultans?",
+      "hi": "निम्नलिखित में से किस सुल्तान के दरबार में सबसे अधिक गुलाम थे?"
+    },
+    "options": {
+      "en": [
+        "Balban",
+        "Alauddin Khalji",
+        "Muhammad bin Tughlaq",
+        "Firoz Tughlaq"
+      ],
+      "hi": [
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "मुहम्मद बिन तुगलक",
+        "फिरोज तुगलक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Firoz Tughlaq had a great fondness for slaves, whose number reached up to 180,000. He established a separate department called Diwan-i-Bandagan for their care.",
+      "hi": "फिरोज तुगलक को दासों का बहुत शौक था और उनके समय दासों की संख्या लगभग 1.8 लाख तक पहुंच गई थी। उनकी देखभाल के लिए 'दीवान-ए-बंदगान' विभाग का गठन किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p35_6_4",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "What was 'Dar-ul-Shafa' established by Firoz Tughlaq?",
+      "hi": "फिरोज तुगलक द्वारा स्थापित ‘दार-उल-शफा’ क्या था?"
+    },
+    "options": {
+      "en": [
+        "A charitable kitchen",
+        "A charitable hospital",
+        "A library",
+        "A guest house for pilgrims"
+      ],
+      "hi": [
+        "एक दानशाला",
+        "एक खैराती अस्पताल",
+        "एक पुस्तकालय",
+        "तीर्थयात्रियों के लिए एक अतिथिगृह"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Dar-ul-Shafa was a charitable hospital established by Sultan Firoz Shah Tughlaq to provide free medical treatment to the poor and needy.",
+      "hi": "फिरोज शाह तुगलक द्वारा स्थापित 'दार-उल-शफा' एक खैराती (दानिश) अस्पताल था, जहाँ गरीबों और जरूरतमंदों का मुफ्त इलाज किया जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p36_1_5",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Sultans took measures to improve the quality of fruits?",
+      "hi": "निम्नलिखित में से किस सुल्तान ने फलों की गुणवत्ता सुधारने के लिए उपाय किए?"
+    },
+    "options": {
+      "en": [
+        "Muhammad bin Tughlaq",
+        "Firoz Tughlaq",
+        "Sikandar Lodi",
+        "Sher Shah Suri"
+      ],
+      "hi": [
+        "मुहम्मद बिन तुगलक",
+        "फिरोज तुगलक",
+        "सिकंदर लोदी",
+        "शेरशाह सूरी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Firoz Shah Tughlaq was interested in horticulture and planted about 1200 new gardens near Delhi. He also took measures to improve the quality of fruits in these gardens.",
+      "hi": "फिरोज शाह तुगलक ने बागवानी में अपनी अभिरुचि के कारण दिल्ली के निकट लगभग 1200 नए बाग लगवाए तथा उसने बागों में फलों की गुणवत्ता सुधारने के भी उपाय किए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p36_2_6",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which Sultan of Delhi built the maximum number of canals?",
+      "hi": "दिल्ली के किस सुल्तान ने सबसे ज्यादा नहरों का निर्माण किया था?"
+    },
+    "options": {
+      "en": [
+        "Firoz Shah Tughlaq",
+        "Iltutmish",
+        "Balban",
+        "Sikandar Lodi",
+        "More than one of the above"
+      ],
+      "hi": [
+        "फिरोज शाह तुगलक",
+        "इल्तुतमिश",
+        "बलबन",
+        "सिकंदर लोदी",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Firoz Shah Tughlaq is famous for building the largest network of canals in India. He constructed five major canals for irrigation and was the first Sultan to impose the 'Haq-e-Sharb' irrigation tax.",
+      "hi": "फिरोज शाह तुगलक का शासनकाल भारत में नहरों के सबसे बड़े जाल का निर्माण करने के कारण प्रसिद्ध रहा। उसने सिंचाई के लिए पांच बड़ी नहरों का निर्माण कराया और 'हक्क-ए-शर्ब' नामक सिंचाई कर लगाने वाला दिल्ली का प्रथम सुल्तान था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p36_3_7",
+    "subject": "History",
+    "topic": "Delhi Sultanate (Tughlaq Dynasty)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which dynasty was established in India after the invasion of Timur?",
+      "hi": "तैमूर के आक्रमण के बाद भारत में किस वंश का राज स्थापित हुआ?"
+    },
+    "options": {
+      "en": [
+        "Lodi Dynasty",
+        "Sayyid Dynasty",
+        "Tughlaq Dynasty",
+        "Khalji Dynasty"
+      ],
+      "hi": [
+        "लोदी वंश",
+        "सैयद वंश",
+        "तुगलक वंश",
+        "खिलजी वंश"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Timur's invasion in 1398 AD weakened the Delhi Sultanate and the Tughlaq dynasty. After the death of Nasiruddin Mahmud Shah in 1412 AD, the Tughlaq dynasty ended, and Khizr Khan founded the Sayyid dynasty in 1414 AD.",
+      "hi": "तैमूर के आक्रमण (1398 ई.) ने दिल्ली सल्तनत एवं तुगलक वंश की शक्ति को अत्यंत कमजोर कर दिया। 1412 ई. में नासिरुद्दीन महमूद शाह की मृत्यु के साथ ही तुगलक वंश का अंत हो गया और 1414 ई. में खिज्र खां ने सैयद वंश की नींव डाली।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p36_4_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Sultans founded a city where Agra is now located?",
+      "hi": "निम्नलिखित में से किस सुल्तान ने एक नगर बसाया, जहां अब आगरा है?"
+    },
+    "options": {
+      "en": [
+        "Muhammad bin Tughlaq",
+        "Firoz Tughlaq",
+        "Bahlol Lodi",
+        "Sikandar Lodi"
+      ],
+      "hi": [
+        "मुहम्मद बिन तुगलक",
+        "फिरोज तुगलक",
+        "बहलोल लोदी",
+        "सिकंदर लोदी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Sikandar Lodi founded the city of Agra in 1504 AD on the banks of the Yamuna River to control the rulers of Rajasthan and made it his capital. He was a learned ruler who wrote poems under the pen name 'Gulrukhi'.",
+      "hi": "सिकंदर लोदी ने 1504 ई. में राजस्थान के शासकों पर नियंत्रण के उद्देश्य से यमुना नदी के किनारे आगरा नामक नवीन नगर बसाया और इसे अपनी राजधानी बनाया। वह 'गुलरुखी' उपनाम से कविताएं लिखता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p36_5_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who were the founders of the Vijayanagara Empire?",
+      "hi": "विजयनगर साम्राज्य के संस्थापक कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Devraya I",
+        "Krishnadevaraya",
+        "Harihar-Bukka",
+        "Veer Narasimharaya",
+        "More than one of the above"
+      ],
+      "hi": [
+        "देवराय प्रथम",
+        "कृष्णदेवराय",
+        "हरिहर-बुक्का",
+        "वीर नरसिंहराय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Vijayanagara Empire was founded in 1336 AD during the reign of Muhammad bin Tughlaq by two brothers, Harihar and Bukka. Its capital was Hampi, located on the banks of the Tungabhadra River.",
+      "hi": "विजयनगर साम्राज्य की स्थापना मुहम्मद-बिन-तुगलक के शासनकाल में 1336 ई. में हरिहर एवं बुक्का नामक दो भाइयों द्वारा की गई थी। इस राज्य की राजधानी हम्पी थी, जो कि तुंगभद्रा नदी के किनारे स्थित थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p36_6_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Identify the first ruler of Vijayanagara who snatched Goa from the Bahmanis?",
+      "hi": "विजयनगर के उस पहले शासक की पहचान करें, जिसने बहमनियों से गोवा को छीना?"
+    },
+    "options": {
+      "en": [
+        "Harihar I",
+        "Harihar II",
+        "Bukka I",
+        "Devraya II"
+      ],
+      "hi": [
+        "हरिहर I",
+        "हरिहर II",
+        "बुक्का I",
+        "देवराय II"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Harihar II was the ruler of the Vijayanagara Empire who successfully captured Goa from the Bahmani Sultanate.",
+      "hi": "हरिहर द्वितीय विजयनगर साम्राज्य का वह शासक था जिसने बहमनी सल्तनत से गोवा को छीना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p37_1_3",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which king of Vijayanagara did Krishna Deva Raya fight the battle of Golconda with?",
+      "hi": "विजयनगर के राजा कृष्णदेव राय ने गोलकुंडा का युद्ध किस राजा के साथ लड़ा था?"
+    },
+    "options": {
+      "en": [
+        "Quli Qutb Shah",
+        "Qutb-ud-din Aibak",
+        "Ismail Adil Khan",
+        "Gajapati"
+      ],
+      "hi": [
+        "कुली कुतुबशाह",
+        "कुतुबुद्दीन ऐबक",
+        "इस्माइल आदिल खान",
+        "गजपति"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "King Krishna Deva Raya of Vijayanagara fought the battle of Golconda against Sultan Quli Qutb Shah of Golconda. Quli Qutb Shah had established the Qutb Shahi dynasty in Golconda.",
+      "hi": "विजयनगर के राजा कृष्णदेव राय ने गोलकुंडा का युद्ध गोलकुंडा के सुल्तान कुली कुतुबशाह के साथ लड़ा था। कुली कुतुबशाह ने गोलकुंडा में कुतुबशाही वंश की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p37_2_4",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What was the main feature of the 'financial system' of the Vijayanagara Empire?",
+      "hi": "विजयनगर साम्राज्य के ‘वित्तीय व्यवस्था’ की मुख्य विशेषता क्या थी?"
+    },
+    "options": {
+      "en": [
+        "Surplus rent",
+        "Land revenue",
+        "Income from ports",
+        "Currency system"
+      ],
+      "hi": [
+        "अधिशेष लगान",
+        "भू-राजस्व",
+        "बंदरगाहों से आमदनी",
+        "मुद्रा प्रणाली"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Land revenue (known as 'Shist') was the main source of income for the Vijayanagara state. The land was surveyed, and typically 1/6th of the produce was collected as tax.",
+      "hi": "भू-राजस्व (जिसे 'शिष्ट' कहा जाता था) विजयनगर राज्य की आय का मुख्य स्रोत था। भूमि का सर्वेक्षण किया जाता था और सामान्यतः उपज का 1/6 भाग कर के रूप में लिया जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p37_3_5",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Where are the remains of the Vijayanagara Empire found?",
+      "hi": "विजयनगर साम्राज्य का अवशेष कहां मिलता है?"
+    },
+    "options": {
+      "en": [
+        "Bijapur",
+        "Golconda",
+        "Hampi",
+        "Baroda",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बीजापुर",
+        "गोलकुंडा",
+        "हम्पी",
+        "बड़ौदा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The ruins of Hampi (located in present-day Karnataka) represent the ancient capital of the Vijayanagara Empire. Hampi is also included in the UNESCO World Heritage Sites list.",
+      "hi": "हम्पी के खंडहर (वर्तमान कर्नाटक में अवस्थित) विजयनगर साम्राज्य की प्राचीन राजधानी का प्रतिनिधित्व करते हैं। हम्पी यूनेस्को की विश्व विरासत स्थलों की सूची में भी सम्मिलित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p37_4_6",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "During the reign of which king did the Persian traveler 'Abdur Razzaq' come to India?",
+      "hi": "फारसी यात्री ‘अब्दुर्दुज्र ्‍जाक’ भारत में किस राजा के शासनकाल में आया था?"
+    },
+    "options": {
+      "en": [
+        "Deva Raya I",
+        "Krishna Deva Raya I",
+        "Deva Raya II",
+        "Krishna Raya II",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "देवराय I",
+        "कृष्णदेवराय I",
+        "देवराय II",
+        "कृष्णराय II",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Persian ambassador Abdur Razzaq visited Vijayanagara during the reign of Deva Raya II (reign 1422-46 AD) of the Sangama dynasty.",
+      "hi": "फारसी राजदूत अब्दुर्रज्जाक संगम वंश के शासक देवराय II (कार्यकाल 1422-46 ई.) के शासनकाल में विजयनगर आया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p37_5_7",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of these famous rulers established a suburban settlement of Nagalapuram near Vijayanagara in the name of his mother?",
+      "hi": "इनमें से किस प्रसिद्ध शासक ने अपनी माता के नाम पर विजयनगर के पास नागालपुरम की एक उपनगरीय बस्ती की स्थापना की थी?"
+    },
+    "options": {
+      "en": [
+        "Krishna Deva Raya",
+        "Harihara",
+        "Bukka",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कृष्णदेवराय",
+        "हरिहर",
+        "बुक्‍का",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Krishna Deva Raya (1509-1529 AD) established Nagalapuram (Naglapuram) in Andhra Pradesh in the name of his mother Nagalamba.",
+      "hi": "कृष्णदेवराय (1509-1529 ई.) ने अपनी माता नागालम्बा के नाम पर नागालम्बपुरम, जिसे वर्तमान में नागालपुरम कहा जाता है, की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p37_6_8",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which famous battle took place in the year 1565?",
+      "hi": "सन् 1565 में कौन-सा प्रसिद्ध युद्ध हुआ था?"
+    },
+    "options": {
+      "en": [
+        "First Battle of Panipat",
+        "Second Battle of Panipat",
+        "Battle of Khanwa",
+        "Battle of Talikota",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पानीपत का प्रथम युद्ध",
+        "पानीपत का द्वितीय युद्ध",
+        "खानवा का युद्ध",
+        "तालीकोटा का युद्ध",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "In the Battle of Talikota (1565 AD), the combined armies of Bijapur, Ahmadnagar, Golconda, and Bidar defeated the Vijayanagara Empire. The actual site of the battle was between the villages of Rakshasi and Tangadi.",
+      "hi": "सन् 1565 में तालीकोटा के प्रसिद्ध युद्ध में बीजापुर, अहमदनगर, गोलकुंडा और बीदर की संयुक्त सेनाओं ने विजयनगर को पराजित किया। युद्ध का वास्तविक क्षेत्र राक्षसी एवं तंगड़ी नामक दो ग्रामों के बीच स्थित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p38_1_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": "60th to 62nd"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "60th to 62nd",
+    "q": {
+      "en": "The 'Diwan-i-Arz' department was related to -",
+      "hi": "‘दीवान-ए-अर्ज’ विभाग संबंधित था -"
+    },
+    "options": {
+      "en": [
+        "Royal correspondence",
+        "Foreign department",
+        "Defence department",
+        "Finance department",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "शाही पत्राचार से",
+        "विदेश विभाग से",
+        "रक्षा विभाग से",
+        "वित्त विभाग से",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Diwan-i-Arz was the military department of the Sultanate period, headed by 'Ariz-i-Mumalik'. He was responsible for the administration of military affairs and inspection of troops maintained by the Iqta holders.",
+      "hi": "‘दीवान-ए-अर्ज’ सल्तनत कालीन सैन्य विभाग था और इस विभाग का प्रमुख ‘आरिज-ए-मुमालिक’ कहलाता था। वह सैन्य मामलों के प्रशासन और इक्ता धारकों द्वारा रखी गई सैन्य टुकड़ियों के निरीक्षण के लिए जिम्मेदार था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p38_2_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": "40th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "40th",
+    "q": {
+      "en": "Which of the following indicates the tax levied on land produce?<br>i. Kharaj<br>ii. Khums<br>iii. Ushr<br>iv. Muktai<br>Select your answer using the codes given below:",
+      "hi": "निम्नलिखित में कौन भूमि उत्पाद पर लगने वाले कर को इंगित करता है?<br>i. खराज<br>ii. खुम्स<br>iii. उश्र<br>iv. मुक्तई<br>अपने उत्तर का चयन निम्नलिखित कूटों से करें:"
+    },
+    "options": {
+      "en": [
+        "Only (i)",
+        "(ii) and (iii)",
+        "(i), (ii) and (iii)",
+        "(i), (iii) and (iv)"
+      ],
+      "hi": [
+        "केवल (i)",
+        "(ii) एवं (iii)",
+        "(i), (ii) एवं (iii)",
+        "(i), (iii) एवं (iv)"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Kharaj, Ushr, and Muktai were taxes on land produce. Khums was not a land tax but a tax on war booty obtained from the enemy state.",
+      "hi": "खराज, उश्र और मुक्तई भूमि उत्पाद पर लगने वाले कर को इंगित करते हैं, जबकि खुम्स भूमि उत्पाद पर लगने वाला कर नहीं था, अपितु यह युद्ध में शत्रु-राज्य से लूट में प्राप्त धन था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p38_3_3",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": "39th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "39th",
+    "q": {
+      "en": "What was 'Zawabit' related to?",
+      "hi": "जवाबित का संबंध किससे था?"
+    },
+    "options": {
+      "en": [
+        "State laws",
+        "Laws controlling the Mansabdari system",
+        "Laws related to the mint",
+        "Agriculture related tax"
+      ],
+      "hi": [
+        "राज्य कानून से",
+        "मनसब प्रणाली को नियंत्रण करने वाले कानून से",
+        "टकसाल से संबंधित कानून से",
+        "कृषि संबंधित कर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the administrative terminology of the Sultanate period, 'Zawabit' referred to the laws of the state.",
+      "hi": "सल्तनतकालीन प्रशासनिक शब्दावली में जवाबित का संबंध राज्य के कानून से था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p38_4_4",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": "68th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "68th",
+    "q": {
+      "en": "During the Delhi Sultanate, the term 'Muqaddam or Chaudhary' was used for whom?",
+      "hi": "दिल्‍ली सल्तनत के दौरान ‘मुकद्दम या चौधरी’ पद का इस्तेमाल किनके लिए किया जाता था?"
+    },
+    "options": {
+      "en": [
+        "Village headman",
+        "Revenue officer",
+        "Village accountant",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गांव के सरपंच",
+        "राजस्व अधिकारी",
+        "गांव के लेखाकार",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the Delhi Sultanate, terms like 'Khut', 'Muqaddam', or 'Chaudhary' were used for the village headman, who also worked to collect revenue for the Sultanate.",
+      "hi": "दिल्‍ली सल्तनत के दौरान ‘खुत्त’ या ‘मुकद्दम’ या ‘चौधरी’ नामक शब्द गांव के सरपंच के लिए उपयोग में लाए जाते थे, जो सल्तनत के लिए राजस्व एकत्र करने का भी काम करते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p38_5_5",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": "39th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "39th",
+    "q": {
+      "en": "The coins of the Sultanate period - Tanka, Shashgani, and Jital were made of which metals?",
+      "hi": "सल्तनत काल के सिक्‍के-टंका, शशगनी एवं जीतल किन धातुओं के थे?"
+    },
+    "options": {
+      "en": [
+        "Silver, Copper",
+        "Gold, Silver, Copper",
+        "Silver, Zinc, Copper",
+        "Gold, Zinc, Copper"
+      ],
+      "hi": [
+        "चांदी, तांबा",
+        "सोना, चांदी, तांबा",
+        "चांदी, जस्ता, तांबा",
+        "सोना, जस्ता, तांबा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Iltutmish introduced the silver Tanka and copper Jital. Shashgani was also a silver coin. The ratio of Tanka to Jital was 1:48.",
+      "hi": "इल्तुतमिश ने चांदी का टंका और तांबे का जीतल प्रचलित किया। शशगनी भी चांदी का सिक्का था। टंका एवं जीतल का अनुपात 1:48 का था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p38_6_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": "56th to 59th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "56th to 59th",
+    "q": {
+      "en": "What is 'Dhai Din Ka Jhopra'?",
+      "hi": "‘ढाई दिन का झोपड़ा’ क्या है?"
+    },
+    "options": {
+      "en": [
+        "Mosque",
+        "Temple",
+        "Saint's hut",
+        "Minaret"
+      ],
+      "hi": [
+        "मस्जिद",
+        "मंदिर",
+        "संत की झोपड़ी",
+        "मीनार"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Qutb-ud-din Aibak built the 'Quwwat-ul-Islam' mosque in Delhi and the 'Dhai Din Ka Jhopra' mosque in Ajmer.",
+      "hi": "ऐबक ने दिल्‍ली में ‘कुव्वत-उल-इस्लाम’ और अजमेर में ‘ढाई दिन का झोपड़ा’ नामक मस्जिदों का निर्माण कराया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p38_7_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "67th"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "67th",
+    "q": {
+      "en": "By whom was the Qutub Minar completed?",
+      "hi": "कुतुबमीनार किसके द्वारा पूरा किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Qutb-ud-din Aibak",
+        "Ulugh Khan",
+        "Razia Sultan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "कुतुबुद्दीन ऐबक",
+        "उलुग खान",
+        "रजिया सुल्तान",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Qutb-ud-din Aibak started the construction of the Qutub Minar in Delhi, which was completed by Iltutmish.",
+      "hi": "कुतुबुद्दीन ऐबक ने दिल्ली में स्थित ‘कुतुबमीनार’ का निर्माण कार्य प्रारंभ किया, जिसे इल्तुतमिश ने पूरा करवाया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p39_1_3",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997-98",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which Sultan built the 'Alai Darwaza'?",
+      "hi": "‘अलाई दरवाजा’ का निर्माण किस सुल्तान ने करवाया?"
+    },
+    "options": {
+      "en": [
+        "Iltutmish",
+        "Balban",
+        "Alauddin Khalji",
+        "Firoz Tughlaq"
+      ],
+      "hi": [
+        "इल्तुतमिश",
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "फिरोज तुगलक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Alai Darwaza was built by Sultan Alauddin Khalji near the Qutub Minar. It was completed in 1311 AD using red sandstone and marble.",
+      "hi": "‘अलाई दरवाजा’ का निर्माण सुल्तान अलाउद्दीन खिलजी ने ‘कुतुबमीनार’ के निकट करवाया। इसका निर्माण लाल पत्थरों तथा संगमरमर के द्वारा हुआ और यह 1311 ई. में बनकर तैयार हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p39_2_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997-98",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Who was the author of 'Tabaqat-i-Nasiri'?",
+      "hi": "‘तबकात-ए-नासिरी’ का लेखक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Sheikh Jamaluddin",
+        "Al-Biruni",
+        "Minhaj-us-Siraj",
+        "Ziauddin Barani"
+      ],
+      "hi": [
+        "शेख जमालुद्दीन",
+        "अलबरूनी",
+        "मिनहाज-उस-सिराज",
+        "जियाउद्दीन बरनी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Minhaj-us-Siraj was the author of Tabaqat-i-Nasiri, which is dedicated to Sultan Nasiruddin. It contains 23 chapters and provides a direct account of Muhammad Ghori's conquest of India.",
+      "hi": "‘तबकात-ए-नासिरी’ का लेखक मिनहाज-उस-सिराज था, जो सुल्तान नासिरुद्दीन को समर्पित है। यह ग्रंथ 23 अध्यायों में है और इसमें मुहम्मद गोरी की भारत विजय का प्रत्यक्ष वर्णन मिलता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p39_3_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In what form is the account of the Moroccan traveler Ibn Battuta known?",
+      "hi": "मोरक्को के यात्री इब्नबतूता का वृत्तांत किस रूप में जाना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Rihla",
+        "Subh-ul-Ash",
+        "Tarikh-i-Rashidi",
+        "Riyaz-us-Salatin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "रिहला",
+        "सुबह-उल-अश",
+        "तारीख-ए-रशीदी",
+        "रियाज-उस-सलातीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Ibn Battuta, a traveler from Morocco, visited India during the reign of Muhammad bin Tughlaq. He wrote his travelogue in Arabic titled 'Rihla'.",
+      "hi": "इब्नबतूता अफ्रीका के मोरक्को का रहने वाला था, जो मुहम्मद बिन तुगलक के काल में दिल्ली आया। इसने अपना यात्रा वृत्तांत अरबी भाषा में 'रिहला' नामक पुस्तक में लिखा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p39_4_3",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who composed 'Barahmasa'?",
+      "hi": "‘बारहमासा’ की रचना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Amir Khusro",
+        "Isami",
+        "Malik Muhammad Jayasi",
+        "Raskhan"
+      ],
+      "hi": [
+        "अमीर खुसरो",
+        "इसामी",
+        "मलिक मोहम्मद जायसी",
+        "रसखान"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Malik Muhammad Jayasi composed 'Barahmasa'. His other notable works include 'Padmavat', 'Akharawat', and 'Akhiri Kalam'.",
+      "hi": "‘बारहमासा’ की रचना मलिक मोहम्मद जायसी ने की थी। जायसी की अन्य प्रमुख रचनाओं में ‘पद्मावत’, ‘अखरावट’ तथा ‘आखिरी कलाम’ शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p39_5_4",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC TRE 1.0",
+      "stage": "Teacher (11th-12th)",
+      "date": "2023-08-26",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 1.0"
+    ],
+    "stage": "Teacher (11th-12th)",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which great saint composed the book named 'Gyan Deepak'?",
+      "hi": "ज्ञान दीपक नामक पुस्तक की रचना किस महान संत ने की थी?"
+    },
+    "options": {
+      "en": [
+        "Salar Masud Ghazi",
+        "Dariya Saheb",
+        "Imam Shah Faqih",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सालार मसूद गाजी",
+        "दरिया साहेब",
+        "इमाम शाह फकीह",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Saint Dariya Saheb, who hailed from Bihar, composed the book 'Gyan Deepak'.",
+      "hi": "संत दरिया साहेब ने ‘ज्ञान दीपक’ नामक पुस्तक की रचना की थी। वे बिहार के रहने वाले थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p39_6_5",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who translated 'Chachnama' into Persian?",
+      "hi": "‘चचनामा’ का फारसी में अनुवाद किसके द्वारा किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Nuruddin Muhammad Aufi",
+        "Shams-i-Siraj",
+        "Muhammad Ali bin Abu Bakr Kufi",
+        "More than one of the above"
+      ],
+      "hi": [
+        "नूरुद्दीन मुहम्मद औफी",
+        "शम्स-ए-सिराज",
+        "मुहम्मद अली बिन अबू बकर कूफी",
+        "उपर्युक्त में एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Chachnama was originally written in Arabic and was translated into Persian by Muhammad Ali bin Abu Bakr Kufi. It provides a history of Sindh from 680 to 718 AD.",
+      "hi": "चचनामा मूलतः अरबी भाषा में लिखी गई पुस्तक है, जिसका फारसी अनुवाद मुहम्मद अली बिन अबू बकर कूफी ने किया था। इसमें 680-718 ईस्वी तक के सिंध के इतिहास का विवरण है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p39_7_6",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who wrote 'Tarikh-i-Firoz Shahi'?",
+      "hi": "‘तारीख-ए-फिरोज शाही’ किसके द्वारा लिखी गई थी?"
+    },
+    "options": {
+      "en": [
+        "Shams Siraj Afif",
+        "Yahya Sirhindi",
+        "Minhaj Siraj",
+        "Isami"
+      ],
+      "hi": [
+        "शम्स सिराज अफीफ",
+        "याह्या सरहिंदी",
+        "मिन्हाज सिराज",
+        "इसामी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Tarikh-i-Firoz Shahi was written by Shams Siraj Afif.",
+      "hi": "‘तारीख-ए-फिरोज शाही’ की रचना शम्स सिराज अफीफ द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p40_1_7",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "When did the use of paper begin in India?",
+      "hi": "भारत में कागज का प्रयोग कब से प्रारंभ हुआ?"
+    },
+    "options": {
+      "en": [
+        "12th Century",
+        "13th Century",
+        "14th Century",
+        "15th Century",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "12वीं शताब्दी",
+        "13वीं शताब्दी",
+        "14वीं शताब्दी",
+        "15वीं शताब्दी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The use of paper in India began around the 7th-8th century. By the 11th century, documents written on paper started appearing, and its use became common in manuscripts and royal records by the 12th-13th century. The Bihar Public Service Commission selected option (a) as the correct answer in its final answer key.",
+      "hi": "भारत में कागज का प्रथम प्रयोग लगभग सातवीं से आठवीं सदी के दौरान आरंभ हुआ। 11वीं शताब्दी तक कागज पर लिखे दस्तावेज मिलने लगे थे और 12वीं-13वीं सदी तक पांडुलिपियों में इसका प्रयोग स्पष्ट रूप से होने लगा था। बिहार लोक सेवा आयोग ने अपने अंतिम उत्तर पत्रक में विकल्प (a) को सही माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p40_2_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Bahmani Kingdom?",
+      "hi": "बहमनी राज्य का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Alauddin Hasan",
+        "Firoz Shah",
+        "Mahmud Gawan",
+        "Asaf Khan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अलाउद्दीन हसन",
+        "फिरोज शाह",
+        "महमूद गवां",
+        "आसफ खान",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Bahmani Kingdom was founded in 1347 AD by Zafar Khan, who assumed the title 'Alauddin Hasan Bahman Shah'. He made Gulbarga the capital of his newly established empire and named it 'Ahsanabad'.",
+      "hi": "बहमनी साम्राज्य की स्थापना 1347 ई. में जफर खां ने की थी, जिसने 'अलाउद्दीन हसन बहमन शाह' की उपाधि धारण की थी। उसने गुलबर्गा को अपनी राजधानी बनाया और उसका नाम 'अहसानाबाद' रखा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p40_3_1",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "To which order did Sheikh Bahauddin Zakariya belong?",
+      "hi": "शेख बहाउद्दीन जकारिया किस संप्रदाय के थे?"
+    },
+    "options": {
+      "en": [
+        "Suhrawardi Order",
+        "Rishi Order",
+        "Chishti Order",
+        "Firdausi Order",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सुहरावर्दी संप्रदाय",
+        "ऋषि संप्रदाय",
+        "चिश्ती संप्रदाय",
+        "फिरदौसी संप्रदाय",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sheikh Bahauddin Zakariya (1182-1262 AD) established the Suhrawardi order in India. Saints of this order did not consider wealth and property as obstacles in their spiritual path.",
+      "hi": "शेख बहाउद्दीन जकारिया (1182-1262 ई.) ने भारत में सुहरावर्दी संप्रदाय की शुरुआत की थी। इस संप्रदाय के संत धन और संपत्ति को साधना में बाधक नहीं मानते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p40_4_2",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "A common feature among all Bhakti saints was that they-",
+      "hi": "सभी भक्ति संतों के मध्य एक समान विशेषता थी, कि उन्होंने-"
+    },
+    "options": {
+      "en": [
+        "Wrote their compositions in the language understood by their devotees.",
+        "Rejected the authority of the priestly class.",
+        "Encouraged women to visit temples.",
+        "Encouraged idol worship.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अपनी वाणी को उसी भाषा में लिखा, जिसे उनके भक्त समझते थे।",
+        "पुरोहित वर्ग की सत्ता को नकारा।",
+        "स्त्रियों को मंदिर जाने को प्रोत्साहित किया।",
+        "मूर्तिपूजा को प्रोत्साहित किया।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bhakti saints contributed significantly to the development of regional languages like Hindi, Punjabi, Bengali, Telugu, Kannada, and Tamil. They preached in regional languages so that common people could easily understand their teachings.",
+      "hi": "भक्ति आंदोलन के संतों ने हिंदी, पंजाबी, बांग्ला, तेलुगू, कन्नड़, तमिल आदि क्षेत्रीय भाषाओं के विकास में योगदान दिया। वे अपने उपदेश क्षेत्रीय भाषाओं में देते थे ताकि आम लोग उन्हें आसानी से समझ सकें।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p40_5_3",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which region did the Nathpanthis, Siddhas, and Yogis popularize the Bhakti religion?",
+      "hi": "नाथपंथियों, सिद्धों और योगियों ने भक्ति धर्म को किस क्षेत्र में लोकप्रिय बनाया?"
+    },
+    "options": {
+      "en": [
+        "Western India",
+        "Northern India",
+        "Southern India",
+        "Eastern India",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पश्चिम भारत",
+        "उत्तर भारत",
+        "दक्षिण भारत",
+        "पूर्व भारत",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Nathpanthis, Siddhas, and Yogis popularized the Bhakti religion in Northern India. They advocated for attaining God through meditation, yoga, breathing exercises, and physical training, believing that salvation is possible through the realization of the formless.",
+      "hi": "नाथपंथियों, सिद्धों और योगियों ने भक्ति धर्म को उत्तर भारत में लोकप्रिय बनाया। उनका मानना था कि निराकार की प्राप्ति ध्यान, योगासन, श्वास और व्यायाम के माध्यम से संभव है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p41_1_4",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which Sufi Silsila was established in Bihar?",
+      "hi": "निम्नलिखित में से किस सूफी सिलसिले की स्थापना बिहार में हुई थी?"
+    },
+    "options": {
+      "en": [
+        "Qadiriyya",
+        "Firdawsiyya",
+        "Qalandar",
+        "Kuvariya"
+      ],
+      "hi": [
+        "कादरिया",
+        "फिरदोसिया",
+        "कलंदर",
+        "कुवरिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Firdawsiyya (Firdawsi) Silsila was established in Bihar. The most prominent Sufi saint associated with this order in India was Sheikh Sharfuddin Yahya Maneri, who was the main preacher of this order in Bihar.",
+      "hi": "फिरदोसिया (फिरदौसी) सिलसिला की स्थापना बिहार में हुई थी। भारत में इस सिलसिले से संबंधित सबसे प्रमुख सूफी शेख शर्फुद्दीन यहिया मनेरी थे, जो बिहार में इस सिलसिले के प्रमुख प्रचारक थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p41_2_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Mughal dynasty in India?",
+      "hi": "भारत में मुगल वंश का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Humayun",
+        "Aurangzeb",
+        "Akbar",
+        "Babur"
+      ],
+      "hi": [
+        "हुमायूं",
+        "औरंगजेब",
+        "अकबर",
+        "बाबर"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Babur was the founder of the Mughal dynasty. The Mughal rulers belonged to the Chagatai branch of the Turks, named after the second son of the famous Mongol leader Genghis Khan.",
+      "hi": "मुगल वंश का संस्थापक बाबर था। मुगल शासक वास्तव में तुर्की की चगताई नामक शाखा के थे, जिसका नाम प्रसिद्ध मंगोल नेता चंगेज खां के द्वितीय पुत्र के नाम पर पड़ा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p41_3_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What was the main reason for Babur's victory in the Battle of Panipat?",
+      "hi": "पानीपत के युद्ध में बाबर की जीत का मुख्य कारण क्या था?"
+    },
+    "options": {
+      "en": [
+        "His cavalry",
+        "His military skill",
+        "Tulugma system",
+        "Mutual discord among Afghans"
+      ],
+      "hi": [
+        "उसकी घुड़सवार सेना",
+        "उसकी सैन्य कुशलता",
+        "तुलगमा प्रथा",
+        "अफगानों की आपसी फूट"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The first Battle of Panipat took place on April 21, 1526, between Babur and Ibrahim Lodi. Babur won due to his superior military skill and strategy, despite having a smaller army than Lodi.",
+      "hi": "पानीपत की पहली लड़ाई 21 अप्रैल, 1526 को बाबर एवं इब्राहिम लोदी के बीच हुई, जिसमें अपनी सैन्य कुशलता के बल पर बाबर ने विजय प्राप्त की। बाबर की सैन्य संख्या लोदी सेना से कम थी, फिर भी उसकी कुशल सैन्य-नीति के चलते उसने विजय प्राप्त की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p41_4_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the reasons for Babur's arrival in India:<br>1. Arrival of gunpowder in the subcontinent.<br>2. Introduction of arch and dome in the region's architecture.<br>3. Establishment of the Timurid dynasty in the region.<br>4. Introduction of cannons in warfare.<br>Which of the above statements are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए-भारत में बाबर के आगमन के कारण<br>1. उपमहाद्वीप में बारूद का आगमन हुआ।<br>2. क्षेत्र की वास्तुकला में मेहराब और गुंबद का परिचय हुआ।<br>3. प्रदेश में तैमुरिड राजवंश की स्थापना हुई।<br>4. युद्ध में तोपों की शुरुआत हुई।<br>उपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "3 and 4",
+        "Only 1 and 2",
+        "1, 2 and 3",
+        "None of the above"
+      ],
+      "hi": [
+        "3 और 4",
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Babur's arrival led to the establishment of the Timurid dynasty and the introduction of cannons in Indian warfare. Gunpowder was already present in the subcontinent before Babur, and the use of arches and domes in architecture had started after the arrival of the Turks.",
+      "hi": "बाबर के आगमन के फलस्वरूप भारत में तैमूरी राजवंश की स्थापना हुई और युद्ध में तोपों की शुरुआत हुई। भारतीय उपमहाद्वीप में बारूद का आगमन बाबर से पूर्व हो चुका था, जबकि वास्तुकला में मेहराब तथा गुंबद का प्रयोग तुर्कों के आगमन के पश्चात ही प्रारंभ हो गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p41_5_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who among the following offered Humayun that if he was allowed to capture Bengal, he would surrender Bihar and pay an annual tribute of 10 lakh dinars?",
+      "hi": "इनमें से किसने हुमायूं को यह प्रस्ताव दिया था कि यदि उसे बंगाल पर अधिकार करने दिया गया तो वह बिहार को समर्पित कर देगा और 10 लाख दीनार की वार्षिक श्रद्धांजलि अर्पित करेगा?"
+    },
+    "options": {
+      "en": [
+        "Bahadur Shah",
+        "Sher Khan",
+        "Bairam Khan",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "बहादुर शाह",
+        "शेर खान",
+        "बैरम खान",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During the Bengal campaign, Sher Khan offered Humayun that he would surrender Bihar to him if he was allowed to capture Bengal, along with paying an annual tribute of 10 lakh dinars.",
+      "hi": "बंगाल अभियान के समय शेर खान ने हुमायूं को यह प्रस्ताव दिया था कि वह बिहार हुमायूं को सौंप देगा, यदि उसे बंगाल पर अधिकार करने दिया जाए, साथ ही वह 10 लाख दीनार की वार्षिक श्रद्धांजलि भी अर्पित करेगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p41_6_2",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of these rulers divided his military units into units of two hundred, two hundred fifty, and five hundred?",
+      "hi": "इन शासकों में से किसने अपनी सैन्य टुकड़ियों को दो सौ, दो सौ पचास एवं पांच सौ की इकाइयों में विभाजित किया था?"
+    },
+    "options": {
+      "en": [
+        "Bahlol Lodi",
+        "Sikandar Shah",
+        "Sher Shah",
+        "Islam Shah",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बहलोल लोदी",
+        "सिकंदर शाह",
+        "शेरशाह",
+        "इस्लाम शाह",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Islam Shah, the son of Sher Shah, divided his military units into units of fifty, two hundred, two hundred fifty, and five hundred. Since Islam Shah is the correct answer and is not listed as a single option, the correct choice is 'None of the above/More than one of the above'.",
+      "hi": "इस्लाम शाह, जो शेरशाह का पुत्र था, ने अपनी सैन्य टुकड़ियों को पचास, दो सौ, दो सौ पचास और पांच सौ की इकाइयों में विभाजित किया था। चूंकि इस्लाम शाह सही उत्तर है और वह अलग से विकल्प में नहीं है, इसलिए सही विकल्प 'उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक' है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p42_1_3",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "When did Humayun first attack the Chunar fort?",
+      "hi": "हुमायूं ने चुनार दुर्ग पर प्रथम बार आक्रमण कब किया?"
+    },
+    "options": {
+      "en": [
+        "1532 AD",
+        "1531 AD",
+        "1533 AD",
+        "1536 AD"
+      ],
+      "hi": [
+        "1532 ई.",
+        "1531 ई.",
+        "1533 ई.",
+        "1536 ई."
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Humayun first attacked the Chunar fort in 1532 AD. He besieged the fort for four months, after which Sher Khan accepted Humayun's suzerainty. Additionally, he attacked Kalinjar in 1531 AD.",
+      "hi": "हुमायूं ने चुनार दुर्ग पर प्रथम बार आक्रमण 1532 ई. में किया। उसने इस किले को चार महीने तक घेरे रखा, जिसके बाद शेर खां ने हुमायूं की अधीनता स्वीकार कर ली। इसके अतिरिक्त 1531 ई. में उसने कालिंजर पर आक्रमण किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p42_2_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who built the tomb for her emperor husband?",
+      "hi": "निम्नलिखित में से किसने अपने बादशाह पति के लिए मकबरे का निर्माण करवाया था?"
+    },
+    "options": {
+      "en": [
+        "Shah Begum",
+        "Haji Begum",
+        "Mumtaz Mahal Begum",
+        "Nur-un-Nisa Begum"
+      ],
+      "hi": [
+        "शाह बेगम ने",
+        "हाजी बेगम ने",
+        "मुमताज महल बेगम ने",
+        "नूरुन्‍निसा बेगम ने"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Haji Begum built the tomb of her husband Humayun in Delhi between 1565-72 AD. The design of this tomb was prepared by Mirak Mirza Ghiyas, an Iranian architect, and it is built mainly of red sandstone and white marble.",
+      "hi": "हाजी बेगम ने अपने पति हुमायूं के मकबरे का निर्माण दिल्ली में 1565-72 ई. में करवाया था। इस मकबरे का नक्शा मीरक मिर्जा गियास (ईरानी वास्तुकार) ने तैयार किया था और यह मुख्यत: लाल बलुआ पत्थर और सफेद संगमरमर से बना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p42_3_5",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Mark the correct chronological order of the four major battles fought by Humayun:",
+      "hi": "हुमायूं द्वारा लड़े गए चार प्रमुख युद्धों का तिथि अनुसार, सही क्रम अंकित करें:"
+    },
+    "options": {
+      "en": [
+        "Chausa, Devra, Kannauj, Sirhind",
+        "Devra, Kannauj, Chausa, Sirhind",
+        "Sirhind, Devra, Chausa, Kannauj",
+        "Devra, Chausa, Kannauj, Sirhind"
+      ],
+      "hi": [
+        "चौसा, देवरा, कन्‍नौज, सरहिंद",
+        "देवरा, कन्‍नौज, चौसा, सरहिंद",
+        "सरहिंद, देवरा, चौसा, कन्‍नौज",
+        "देवरा, चौसा, कन्‍नौज, सरहिंद"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The correct chronological order of Humayun's battles is: Devra (1532 AD), Chausa (1539 AD), Kannauj (1540 AD), and Sirhind (1555 AD).",
+      "hi": "हुमायूं द्वारा लड़े गए चार प्रमुख युद्धों का सही क्रम है: देवरा (1532 ई.), चौसा (1539 ई.), कन्‍नौज (1540 ई.) एवं सरहिंद (1555 ई.)।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p42_4_6",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Sultans first adopted the title of 'Hazrat-e-Ala' and later 'Sultan'?",
+      "hi": "निम्नलिखित में से किस सुल्तान ने पहले ‘हजरते-आला’ (Hazrat-e-Ala) की उपाधि अपनाई और बाद में ‘सुल्तान’ की?"
+    },
+    "options": {
+      "en": [
+        "Bahlol Lodi",
+        "Sikandar Lodi",
+        "Sher Shah Suri",
+        "Islam Shah Suri"
+      ],
+      "hi": [
+        "बहलोल लोदी",
+        "सिकंदर लोदी",
+        "शेरशाह सूरी",
+        "इस्लाम शाह सूरी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "After defeating Nusrat Shah, the ruler of Bengal, Sher Khan (Sher Shah Suri) adopted the title of 'Hazrat-e-Ala'. In 1539 AD, after defeating Humayun in the Battle of Chausa, he adopted the title of 'Sher Shah'.",
+      "hi": "बंगाल के शासक नुसरत शाह को पराजित करके शेर खां (शेरशाह सूरी) ने ‘हजरते-आला’ की उपाधि धारण की। 1539 ई. में चौसा के युद्ध में हुमायूं को पराजित करके उसने ‘शेरशाह’ की उपाधि धारण की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p42_5_7",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Where is the tomb of Sher Shah located?",
+      "hi": "शेरशाह का मकबरा कहां स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Sasaram",
+        "Maner",
+        "Sitamarhi",
+        "Pawapuri",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सासाराम",
+        "मनेर",
+        "सीतामढ़ी",
+        "पावापुरी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sher Shah's tomb is built on a high platform in the middle of a pond in Sasaram, Rohtas district, Bihar. Sher Shah died after being injured during the Kalinjar campaign (1545 AD).",
+      "hi": "शेरशाह का मकबरा बिहार के रोहतास जिले में सासाराम नामक स्थान पर एक तालाब के बीच ऊंचे चबूतरे पर बना है। कालिंजर युद्ध (1545 ई.) के दौरान घायल हो जाने से शेरशाह की मृत्यु हुई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p42_6_8",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The 'Zabti' system was the product of whom?",
+      "hi": "जब्ती प्रणाली किसकी उपज थी?"
+    },
+    "options": {
+      "en": [
+        "Ghiyasuddin Tughlaq",
+        "Sikandar Lodi",
+        "Sher Shah",
+        "Akbar"
+      ],
+      "hi": [
+        "गयासुद्दीन तुगलक",
+        "सिकंदर लोदी",
+        "शेरशाह",
+        "अकबर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Zabti was an important system of revenue assessment during the Mughal period. According to major historical sources and Abul Fazl, this system is considered to have started during the reign of Sher Shah.",
+      "hi": "जब्ती मुगलकालीन राजस्व निर्धारण की महत्‍वपूर्ण प्रणाली थी। प्रमुख ऐतिहासिक स्रोतों और अबुल फजल के विवरण के अनुसार, इस प्रणाली की शुरुआत शेरशाह के काल से मानी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p42_7_9",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "\"No government, not even the English, has shown as much wisdom as this Pathan.\" Who wrote these words about Sher Shah Suri?",
+      "hi": "‘‘किसी भी सरकार ने नहीं और अंग्रेजों ने भी नहीं जितना कि इस पठान ने काफी बुद्धिमत्ता का परिचय दिया।’’ शेरशाह सूरी के बारे में ये शब्द किसने लिखे?"
+    },
+    "options": {
+      "en": [
+        "H.G. Keene",
+        "K.R. Qanungo",
+        "W.H. Moreland",
+        "V.A. Smith",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "एच.जी. कीन",
+        "के. आर. कानूनगो",
+        "डब्ल्यू. एच. मोरलैंड",
+        "वी. ए. स्मिथ",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "These words were written by H.G. Keene regarding the administrative wisdom and intelligence of Sher Shah Suri.",
+      "hi": "ये शब्द शेरशाह सूरी की प्रशासनिक बुद्धिमत्ता के संदर्भ में एच.जी. कीन द्वारा लिखे गए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p43_1_10",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Where was the battle between Sher Shah and Humayun fought on 26 June, 1539?",
+      "hi": "26 जून, 1539 को शेरशाह और हुमायूं के बीच युद्ध कहां लड़ा गया था?"
+    },
+    "options": {
+      "en": [
+        "Teliagarhi",
+        "Rohtas",
+        "Chunar",
+        "Chausa",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "तेलियागढ़ी",
+        "रोहतास",
+        "चुनार",
+        "चौसा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Battle of Chausa was fought in 1539 AD between Sher Shah Suri and the Mughal ruler Humayun. Sher Shah Suri defeated Humayun and assumed the title of 'Farid al-Din Sher Shah'.",
+      "hi": "चौसा की लड़ाई 1539 ई. में शेरशाह सूरी और मुगल शासक हुमायूं के बीच हुई थी। शेरशाह सूरी ने हुमायूं को हराया और 'फरीद अल-दीन शेरशाह' की उपाधि धारण की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p43_2_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "\"After the unification of India, he wanted to unite the Middle East and Western Asia, which was an important step towards the establishment of a world empire.\" About which Mughal emperor did R.P. Tripathi write this?",
+      "hi": "\"भारत के एकीकरण के बाद वह मध्य-पूर्व और पश्चिमी एशिया को एक करना चाहता था, जो एक विश्व साम्राज्य की स्थापना की ओर एक महत्वपूर्ण कदम था।\" आर.पी. त्रिपाठी ने मुगलकालीन भारत के किस सम्राट के बारे में यह लिखा?"
+    },
+    "options": {
+      "en": [
+        "Babur",
+        "Sher Shah Suri",
+        "Akbar",
+        "Aurangzeb",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बाबर",
+        "शेरशाह सूरी",
+        "अकबर",
+        "औरंगजेब",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "R.P. Tripathi wrote this statement regarding the Mughal Emperor Akbar. He highlighted Akbar's vision of expanding his influence beyond India to the Middle East and Western Asia.",
+      "hi": "आर.पी. त्रिपाठी ने यह कथन मुगल सम्राट अकबर के संदर्भ में लिखा है। उन्होंने भारत के बाहर मध्य-पूर्व और पश्चिमी एशिया तक अपने प्रभाव के विस्तार की अकबर की महत्वाकांक्षा को रेखांकित किया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p43_3_2",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The famous Buland Darwaza at Fatehpur Sikri forms which entrance to the Jama Masjid?",
+      "hi": "फतेहपुर सीकरी स्थित प्रसिद्ध बुलंद दरवाजा जामा मस्जिद का कौन-सा प्रवेश द्वार बनता है?"
+    },
+    "options": {
+      "en": [
+        "Western",
+        "Eastern",
+        "Southern",
+        "Northern",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पश्चिमी",
+        "पूर्वी",
+        "दक्षिणी",
+        "उत्तरी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Buland Darwaza, located in Fatehpur Sikri, serves as the southern entrance to the Jama Masjid. It was constructed by the Mughal emperor Akbar.",
+      "hi": "फतेहपुर सीकरी स्थित प्रसिद्ध बुलंद दरवाजा जामा मस्जिद का दक्षिणी प्रवेश द्वार है। इसका निर्माण मुगल शासक अकबर ने करवाया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p43_4_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who was the commander of Maharana Pratap's army in the Battle of Haldighati?",
+      "hi": "हल्दी घाटी के युद्ध में महाराणा प्रताप की सेना के सेनापति कौन थे?"
+    },
+    "options": {
+      "en": [
+        "Amar Singh",
+        "Man Singh",
+        "Hakim Khan",
+        "Shakti Singh",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अमर सिंह",
+        "मान सिंह",
+        "हकीम खान",
+        "शक्ति सिंह",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Battle of Haldighati was fought in June 1576 between Maharana Pratap and the Mughal commanders Man Singh and Asaf Khan. Hakim Khan Sur led the vanguard of Rana's army.",
+      "hi": "हल्दी घाटी का युद्ध जून 1576 में महाराणा प्रताप और मुगल सेनापति मानसिंह एवं आसफ खां के मध्य लड़ा गया था। राणा की सेना के अग्रभाग का नेतृत्व हकीम खान सूर ने किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p43_5_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Muslim rulers abolished the pilgrimage tax?",
+      "hi": "निम्नलिखित में से किस मुस्लिम शासक ने तीर्थयात्रा-कर समाप्त कर दिया था?"
+    },
+    "options": {
+      "en": [
+        "Bahlol Lodi",
+        "Sher Shah",
+        "Humayun",
+        "Akbar",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बहलोल लोदी",
+        "शेरशाह",
+        "हुमायूं",
+        "अकबर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Akbar was the first Muslim emperor to adopt a policy of religious tolerance. He abolished the slavery system in 1562, the pilgrimage tax in 1563, and the Jizya tax in 1564.",
+      "hi": "अकबर पहला मुस्लिम सम्राट था जिसने धार्मिक सहिष्णुता की नीति अपनाई। उसने 1562 ई. में दास प्रथा, 1563 ई. में तीर्थयात्रा कर तथा 1564 ई. में जजिया कर को समाप्त कर दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p43_6_5",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Akbar annexed Bengal and Bihar into the Mughal Empire in:",
+      "hi": "अकबर ने बंगाल तथा बिहार को मुगल साम्राज्य में मिलाया-"
+    },
+    "options": {
+      "en": [
+        "1590 AD",
+        "1575 AD",
+        "1576 AD",
+        "1572 AD",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1590 ई.",
+        "1575 ई.",
+        "1576 ई.",
+        "1572 ई.",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "After the death of Suleman in 1572, his son Daud Khan declared independence. Akbar ordered Munim Khan to attack Daud, and by 1574, the Mughals established control over Bihar.",
+      "hi": "1572 ई. में सुलेमान की मृत्यु के बाद उसके पुत्र दाऊद खां ने स्वतंत्रता घोषित की। अकबर के आदेश पर मुनीम खां ने आक्रमण किया और 1574 ई. में बिहार पर मुगलों का आधिपत्य हो गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p44_1_6",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who started the Din-i-Ilahi?",
+      "hi": "दीन-ए-इलाही किसके द्वारा प्रारंभ किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Babur",
+        "Akbar",
+        "Jahangir",
+        "Shah Jahan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बाबर",
+        "अकबर",
+        "जहांगीर",
+        "शाहजहां",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Akbar founded 'Tauhid-i-Ilahi' or 'Din-i-Ilahi' in 1582 AD. It was a system of thought based on Sufi pantheism, with Abul Fazl as its chief priest.",
+      "hi": "अकबर ने 1582 ई. में 'तौहीद-ए-इलाही' या 'दीन-ए-इलाही' की स्थापना की। यह सूफी सर्वेश्वरवाद पर आधारित एक विचार पद्धति थी, जिसके प्रधान पुरोहित अबुल फजल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p44_2_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In whose reign did Sir Thomas Roe come to India?",
+      "hi": "किस मुगल शासक के समय में सर थॉमस रो भारत आया था?"
+    },
+    "options": {
+      "en": [
+        "Babur",
+        "Akbar",
+        "Jahangir",
+        "Shah Jahan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "बाबर",
+        "अकबर",
+        "जहांगीर",
+        "शाहजहां",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Sir Thomas Roe was the first ambassador sent by British King James I to the court of Jahangir. Before him, William Hawkins had visited the court as the first English representative of the East India Company.",
+      "hi": "सर थॉमस रो ब्रिटिश सम्राट जेम्स प्रथम द्वारा जहांगीर के दरबार में भेजा गया प्रथम राजदूत था। उससे पूर्व विलियम हॉकिंस ईस्ट इंडिया कंपनी के प्रतिनिधि के रूप में जहांगीर के दरबार में आया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p44_3_2",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Englishmen was honoured with the title of 'Khan' by Jahangir?",
+      "hi": "निम्नलिखित अंग्रेजों में किसे जहांगीर ने ‘खान’ की उपाधि से सम्मानित किया था?"
+    },
+    "options": {
+      "en": [
+        "Hawkins",
+        "Sir Thomas Roe",
+        "Edward Terry",
+        "None of the above"
+      ],
+      "hi": [
+        "हॉकिंस",
+        "सर टॉमस रो",
+        "एडवर्ड टेरी",
+        "उपर्युक्त में कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Emperor Jahangir granted William Hawkins the title of 'English Khan' and a mansab of 400.",
+      "hi": "सम्राट जहांगीर ने विलियम हॉकिंस को 'इंग्लिश खान' की उपाधि प्रदान की थी और उसे 400 का मनसब दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p44_4_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who built the tomb of Itmad-ud-Daula in Agra?",
+      "hi": "एत्मादुद्दौला का मकबरा आगरा में किसने बनवाया था?"
+    },
+    "options": {
+      "en": [
+        "Akbar",
+        "Jahangir",
+        "Nur Jahan",
+        "Shah Jahan"
+      ],
+      "hi": [
+        "अकबर",
+        "जहांगीर",
+        "नूरजहां",
+        "शाहजहां"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nur Jahan built the tomb of Itmad-ud-Daula in Agra between 1622-28 AD after the death of her father. It is the first Mughal tomb to use marble extensively and the 'Pietra Dura' style.",
+      "hi": "नूरजहां ने अपने पिता की मृत्यु के बाद 1622-28 ई. के मध्य आगरा में एत्मादुद्दौला का मकबरा बनवाया। यह पहला मुगलकालीन मकबरा है जिसमें बड़े पैमाने पर संगमरमर और 'पित्राड्यूरा' शैली का प्रयोग किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p44_5_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Pietra Dura is related to which of the following?",
+      "hi": "पर्चिनकारी (पित्राड्यूरा) निम्न में से किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Inlaying semi-precious stones in walls to create floral designs",
+        "Building slanted walls in minarets",
+        "Using arches in structures",
+        "Using marble in buildings",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "दीवारों में अर्द्ध-कीमती पत्थर जड़कर फूलों की नक्‍काशी करना",
+        "मीनारों में टेढ़ी दीवार बनाना",
+        "संरचना में मेहराब का इस्तेमाल करना",
+        "इमारतों में मार्बल का प्रयोग करना",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Pietra Dura (Parchinkari) involves inlaying semi-precious stones into walls to create floral patterns. It was first used in India in the tomb of Itmad-ud-Daula.",
+      "hi": "पर्चिनकारी (पित्राड्यूरा) दीवारों में अर्द्ध-कीमती पत्थर जड़कर फूलों की नक्काशी करने की कला है। भारत में इसका सर्वप्रथम प्रयोग एत्मादुद्दौला के मकबरे में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p44_6_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Who built the Red Fort of Delhi?",
+      "hi": "दिल्‍ली के लाल किले का निर्माण करवाया था-"
+    },
+    "options": {
+      "en": [
+        "Akbar",
+        "Nur Jahan",
+        "Jahangir",
+        "Shah Jahan"
+      ],
+      "hi": [
+        "अकबर",
+        "नूरजहां",
+        "जहांगीर",
+        "शाहजहां"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Shah Jahan established the city of Shahjahanabad in 1638 AD and built the Red Fort there. Its construction began in 1639 AD and was completed in about nine years.",
+      "hi": "शाहजहां ने 1638 ई. में शाहजहांनाबाद नगर की स्थापना की और वहां लाल किले का निर्माण करवाया। इसका निर्माण कार्य 1639 ई. में शुरू हुआ और लगभग नौ वर्षों में पूर्ण हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p45_1_2",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which of the following historians has called the reign of Shah Jahan as the 'Golden Age' of the Mughal period?",
+      "hi": "निम्नलिखित में किस इतिहासकार ने शाहजहां के शासनकाल को मुगलकाल का ‘स्वर्ण युग’ कहा है?"
+    },
+    "options": {
+      "en": [
+        "V.A. Smith",
+        "J.N. Sarkar",
+        "A.L. Srivastava",
+        "None of the above"
+      ],
+      "hi": [
+        "वी.ए. स्मिथ",
+        "जे.एन. सरकार",
+        "ए.एल. श्रीवास्तव",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Dr. A.L. Srivastava in his book 'Mughal Kalin Bharat' described Shah Jahan's reign as the 'Golden Age' of medieval Indian history, particularly in terms of architecture. Other historians like J.N. Sarkar and V.A. Smith do not support this view.",
+      "hi": "डॉ. ए.एल. श्रीवास्तव ने अपनी पुस्तक 'मुगलकालीन भारत' में शाहजहां के शासनकाल को मध्ययुगीन भारतीय इतिहास का 'स्वर्ण युग' कहा है, विशेषकर वास्तुकला के संदर्भ में। जे.एन. सरकार और वी.ए. स्मिथ जैसे अन्य इतिहासकार इस मत का समर्थन नहीं करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p45_2_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "What was the root cause of the conflict between the Shah of Iran and the Mughal rulers?",
+      "hi": "ईरान के शाह और मुगल शासकों के बीच झगड़े की जड़ क्या थी?"
+    },
+    "options": {
+      "en": [
+        "Kabul",
+        "Kandahar",
+        "Kunduz",
+        "Ghazni"
+      ],
+      "hi": [
+        "काबुल",
+        "कंधार",
+        "कुंदूज",
+        "गजनी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Kandahar was the root cause of conflict between the Shah of Iran and the Mughals. It was a matter of strategic, economic, and emotional prestige for both empires.",
+      "hi": "कंधार ईरान के शाह और मुगलों के बीच संघर्ष की मुख्य जड़ था। यह दोनों साम्राज्यों के लिए रणनीतिक, आर्थिक और भावनात्मक प्रतिष्ठा का विषय था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p45_3_1",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "What is the meaning of 'Jihad' launched by Aurangzeb?",
+      "hi": "औरंगजेब द्वारा चलाए ‘जिहाद’ का अर्थ है-"
+    },
+    "options": {
+      "en": [
+        "Dar-ul-Harb",
+        "Dar-ul-Islam",
+        "Holy War",
+        "Jizya"
+      ],
+      "hi": [
+        "दारुल-हर्ब",
+        "दारुल-इस्लाम",
+        "होली वॉर",
+        "जजिया"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Aurangzeb aimed to convert non-Islamic lands (Dar-ul-Harb) into an Islamic state (Dar-ul-Islam). He used the concept of Jihad to justify his religious policies and expansion.",
+      "hi": "औरंगजेब का उद्देश्य गैर-इस्लामी देशों (दारुल-हर्ब) को इस्लामी राज्य (दारुल-इस्लाम) में परिवर्तित करना था। उसने अपनी धार्मिक नीतियों और विस्तार को सही ठहराने के लिए जिहाद की अवधारणा का उपयोग किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p45_5_1",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "What was the meaning of the word 'Bantai' in the medieval period?",
+      "hi": "मध्यकाल में बंटाई शब्द का अर्थ था-"
+    },
+    "options": {
+      "en": [
+        "Religious tax",
+        "Method of revenue assessment",
+        "Wealth tax",
+        "Property tax"
+      ],
+      "hi": [
+        "धार्मिक कर",
+        "लगान निर्धारण का तरीका",
+        "धन कर",
+        "संपत्ति कर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In the medieval period, 'Bantai' was a method of revenue assessment where the actual produce was shared between the state and the farmer. Sher Shah Suri adopted three systems for revenue assessment: Nashq, Zabti, and Galla Bakshi or Bantai.",
+      "hi": "मध्यकाल में 'बंटाई' लगान निर्धारण की एक पद्धति थी जिसमें वास्तविक उपज का बंटवारा राज्य और किसान के बीच होता था। शेरशाह सूरी ने लगान निर्धारण के लिए नश्क, जब्ती और गल्ला बख्शी (बंटाई) जैसी प्रणालियां अपनाई थीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p45_6_2",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Who started the 'Do-Aspa and Sih-Aspa' system?",
+      "hi": "‘दो-अस्पा एवं सिह-अस्पा’ प्रथा किसने शुरू की थी?"
+    },
+    "options": {
+      "en": [
+        "Akbar",
+        "Jahangir",
+        "Shah Jahan",
+        "Aurangzeb"
+      ],
+      "hi": [
+        "अकबर",
+        "जहांगीर",
+        "शाहजहां",
+        "औरंगजेब"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Jahangir introduced the 'Do-Aspa and Sih-Aspa' system. Under this, Mansabdars were required to maintain more horses without increasing their 'Zat' rank.",
+      "hi": "जहांगीर ने 'दो-अस्पा एवं सिह-अस्पा' प्रथा शुरू की थी। इसके अंतर्गत मनसबदारों को बिना अपना 'जात' पद बढ़ाए अधिक घोड़े रखने पड़ते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p45_7_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In Mughal administration, who was the 'Muhtasib'?",
+      "hi": "मुगल प्रशासन में ‘मुहतसिब’ था-"
+    },
+    "options": {
+      "en": [
+        "Army officer",
+        "Head of Foreign Department",
+        "Officer of Public Conduct",
+        "Officer of Correspondence Department"
+      ],
+      "hi": [
+        "सेना अधिकारी",
+        "विदेश विभाग का मुख्य",
+        "लोक आचरण अधिकारी",
+        "पत्र-व्यवहार विभाग का अधिकारी"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In the Mughal administration, the 'Muhtasib' was an officer of the department for the inspection of public conduct. His duty was to maintain the high moral conduct of the subjects.",
+      "hi": "मुगल प्रशासन में 'मुहतसिब' जन आचरण के निरीक्षण विभाग का अधिकारी होता था। उसका कार्य प्रजा के आचरण को उच्च बनाए रखना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p46_1_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "In Mughal administration, 'Madad-e-Maash' refers to-",
+      "hi": "मुगल प्रशासन में 'मदद-ए-माश' इंगित करता है-"
+    },
+    "options": {
+      "en": [
+        "Toll Tax",
+        "Revenue-free granted land given to scholars",
+        "Pension given to military officers",
+        "Cultivation Tax"
+      ],
+      "hi": [
+        "चुंगी कर (Toll Tax)",
+        "विद्वानों को दी जाने वाली राजस्व मुक्त अनुदत्त भूमि",
+        "सैन्य अधिकारियों को दी जाने वाली पेंशन",
+        "बुवाई कर (Cultivation Tax)"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Madad-e-Maash was a revenue-free land grant given to scholars and religious persons in the Mughal administration. It was also known as 'Sayurghal' and was hereditary.",
+      "hi": "मुगल प्रशासन में विद्वानों एवं धार्मिक लोगों को दी जाने वाली राजस्व मुक्त अनुदान भूमि को 'मदद-ए-माश' कहा जाता था। इसे 'सयूरगाल' भी कहा जाता था और यह वंशानुगत होती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p46_2_5",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "In Mughal administration, who was the 'Chief Qazi'?",
+      "hi": "मुगल प्रशासन में 'मुख्य काजी' था-"
+    },
+    "options": {
+      "en": [
+        "Chief Justice",
+        "Military Officer",
+        "Head of Foreign Department",
+        "An officer of public conduct"
+      ],
+      "hi": [
+        "मुख्य न्यायाधीश",
+        "सैन्य अधिकारी",
+        "विदेशी विभाग का प्रमुख",
+        "लोक आचरण का एक पदाधिकारी"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The 'Chief Qazi' was known as Qazi-ul-Quzat, who was the head of the judicial department.",
+      "hi": "'मुख्य काजी' को काजी-उल-कुजात कहा जाता था, जो न्याय विभाग का प्रमुख होता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p46_3_6",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Why was the Mansabdari system implemented in medieval India?",
+      "hi": "मध्यकालीन भारत में मनसबदारी व्यवस्था क्यों लागू की गई थी?"
+    },
+    "options": {
+      "en": [
+        "To collect revenue",
+        "For easy recruitment of soldiers",
+        "To establish religious harmony",
+        "To ensure clean administration",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "राजस्व एकत्रित करने हेतु",
+        "सैनिकों की सुगमता से भर्ती हेतु",
+        "धार्मिक सद्भाव की स्थापना हेतु",
+        "स्वच्छ प्रशासन सुनिश्चित करने के लिए",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Mansabdari system was introduced by Akbar to manage military responsibilities. It shifted the responsibility of direct recruitment and maintenance of soldiers from the state to the Mansabdars.",
+      "hi": "मनसबदारी व्यवस्था अकबर द्वारा शुरू की गई थी। इसके माध्यम से राज्य ने सैनिकों की प्रत्यक्ष भर्ती और रख-रखाव का उत्तरदायित्व मनसबदारों पर डाल दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p46_4_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which Mughal ruler built factories for painting?",
+      "hi": "किस मुगल शासक ने चित्रकारी के लिए कारखाने बनवाए?"
+    },
+    "options": {
+      "en": [
+        "Humayun",
+        "Akbar",
+        "Jahangir",
+        "Shahjahan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "हुमायूं",
+        "अकबर",
+        "जहांगीर",
+        "शाहजहां",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Humayun established a workshop (Nigarkhana/Tasveerkhana) for painting. Akbar also established several painting workshops in Agra, Fatehpur Sikri, and Lahore. BPSC accepted option (b) in its official answer key.",
+      "hi": "हुमायूं ने चित्रकारी के लिए कारखाना (निगारखाना/तस्वीरखाना) बनवाया था। अकबर ने भी आगरा, फतेहपुर सीकरी और लाहौर में चित्रशालाएं स्थापित की थीं। बिहार लोक सेवा आयोग ने इस प्रश्न का उत्तर विकल्प (b) माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p46_5_2",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who painted the 'Dastan-e-Amir Hamza'?",
+      "hi": "'दास्तान-ए-अमीर हम्जा' का चित्रांकन किसके द्वारा किया गया?"
+    },
+    "options": {
+      "en": [
+        "Abdus Samad",
+        "Mansur",
+        "Mir Sayyid Ali",
+        "Abul Hasan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अब्दुस्समद",
+        "मंसूर",
+        "मीर सैयद अली",
+        "अबुल हसन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The painting of 'Dastan-e-Amir Hamza' was started under Humayun and completed under Akbar. It was done under the supervision of both Mir Sayyid Ali and Abdus Samad. Therefore, both (a) and (c) are correct.",
+      "hi": "'दास्तान-ए-अमीर हम्जा' का चित्रांकन हुमायूं के काल में शुरू हुआ और अकबर के काल में पूर्ण हुआ। यह मीर सैयद अली और अब्दुस्समद दोनों की देख-रेख में हुआ था, अतः (a) और (c) दोनों सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p46_6_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "In whose court did European painting enter?",
+      "hi": "यूरोपीय चित्रकारी (European paintings) का प्रवेश किसके दरबार में हुआ?"
+    },
+    "options": {
+      "en": [
+        "Humayun",
+        "Akbar",
+        "Jahangir",
+        "Shahjahan",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "हुमायूं",
+        "अकबर",
+        "जहांगीर",
+        "शाहजहां",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "European painting entered the Mughal court during the reign of Akbar, as he was the first to show interest in European art after coming into contact with Jesuit missionaries.",
+      "hi": "यूरोपीय चित्रकारी का प्रवेश अकबर के दरबार में हुआ, क्योंकि जेसुइट मिशनरियों के संपर्क में आने के बाद अकबर ने यूरोपीय कला में रुचि दिखाई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p47_1_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "60th to 62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "60th to 62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Daswant and Basawan were famous painters in the court of which Mughal Emperor?",
+      "hi": "‘दसवंत और बसावन’ प्रसिद्ध चित्रकार मुगल सम्राट के राजदरबारी थे -"
+    },
+    "options": {
+      "en": [
+        "Akbar",
+        "Jahangir",
+        "Shahjahan",
+        "Aurangzeb",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अकबर",
+        "जहांगीर",
+        "शाहजहां",
+        "औरंगजेब",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Daswant and Basawan were prominent painters during the reign of Akbar. Abul Fazl has mentioned their names in his book 'Ain-i-Akbari'.",
+      "hi": "दसवंत और बसावन अकबरकालीन चित्रकार थे। अबुल फजल ने अपनी पुस्तक 'आइने अकबरी' में इन चित्रकारों का उल्लेख किया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p47_2_5",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Under whose leadership did Mughal painting reach its zenith?",
+      "hi": "मुगल चित्रकला किसके नेतृत्व में अपने शीर्षबिंदु पर थी?"
+    },
+    "options": {
+      "en": [
+        "Jahangir",
+        "Humayun",
+        "Shahjahan",
+        "Akbar",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जहांगीर",
+        "हुमायूं",
+        "शाहजहां",
+        "अकबर",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Mughal painting reached its peak during the reign of Jahangir. He was a great connoisseur of art, and his period is known as the 'Golden Age of Mughal Painting'.",
+      "hi": "मुगल चित्रकला जहांगीर के काल में अपने शिखर पर पहुंच गई थी। जहांगीर चित्रकला का बड़ा कुशल पारखी था और उसके काल को 'मुगल चित्रकला का स्वर्ण युग' कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p47_3_1",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not written by Tulsidas?",
+      "hi": "निम्नलिखित में से कौन-सी एक तुलसीदास द्वारा नहीं लिखी गयी है?"
+    },
+    "options": {
+      "en": [
+        "Gitavali",
+        "Vinaypatrika",
+        "Sahityalahari",
+        "Kavitavali"
+      ],
+      "hi": [
+        "गीतावली",
+        "विनयपत्रिका",
+        "साहित्यलहरी",
+        "कवितावली"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Gitavali, Vinaypatrika, and Kavitavali were written by Tulsidas, while Sahityalahari was written by Surdas.",
+      "hi": "गीतावली, विनयपत्रिका तथा कवितावली की रचना तुलसीदास ने की है, जबकि साहित्य लहरी की रचना सूरदास ने की है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p47_4_2",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Who wrote 'Humayun-nama'?",
+      "hi": "‘हुमायूंनामा’ की रचना किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Babur",
+        "Humayun",
+        "Gulbadan Begum",
+        "Jahangir"
+      ],
+      "hi": [
+        "बाबर",
+        "हुमायूं",
+        "गुलबदन बेगम",
+        "जहांगीर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Humayun-nama was written by Gulbadan Begum, the daughter of Babur, in the Persian language.",
+      "hi": "बाबर की पुत्री गुलबदन बेगम ने हुमायूंनामा की रचना की थी, जो फारसी भाषा में है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p47_5_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Tabqat-i-Akbari, which is sometimes considered more reliable than Abul Fazl's Akbar-nama, was written by whom?",
+      "hi": "तबकात-ए-अकबरी, जिसे कभी-कभी अबुल फजल के अकबरनामा से अधिक विश्वसनीय माना जाता है, किसके द्वारा लिखा गया था?"
+    },
+    "options": {
+      "en": [
+        "Gulbadan Begum",
+        "Nizamuddin Ahmad",
+        "Abdul Hamid Lahori",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "गुलबदन बेगम",
+        "निजामुद्दीन अहमद",
+        "अब्दुल हामिद लाहौरी",
+        "उपर्युक्त में से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Tabqat-i-Akbari was written by Nizamuddin Ahmad. It plays a significant role in understanding the history of the Mughal period.",
+      "hi": "तबकात-ए-अकबरी की रचना निजामुद्दीन अहमद द्वारा की गई थी। मुगलकालीन इतिहास को जानने में इस रचना की महत्वपूर्ण भूमिका है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p47_6_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who wrote 'Ain-i-Akbari'?",
+      "hi": "‘आइन-ए-अकबरी’ किसके द्वारा लिखी गई थी?"
+    },
+    "options": {
+      "en": [
+        "Abdul Qadir",
+        "Akbar",
+        "Khwaja Nizamuddin",
+        "Abul Fazl",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अब्दुल कादिर",
+        "अकबर",
+        "ख्वाजा निजामुद्दीन",
+        "अबुल फजल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Ain-i-Akbari was written by Abul Fazl, one of the Navratnas of Akbar. It is the third volume of the Akbar-nama and provides an official account of the administration during Akbar's reign.",
+      "hi": "‘आइन-ए-अकबरी’ अकबर के नवरत्नों में से एक अबुल फजल द्वारा लिखी गई थी। यह ‘अकबरनामा’ के तीन भागों में से तीसरा भाग है और इसमें अकबरकालीन शासन व्यवस्था का आधिकारिक वृत्तांत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p48_1_5",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'Futuhat-i-Alamgiri'?",
+      "hi": "फुतुहात-ए-आलमगीरी किसके द्वारा लिखी गई थी?"
+    },
+    "options": {
+      "en": [
+        "Haridas",
+        "Ishwardas Nagar",
+        "Bhimsen",
+        "None of the above"
+      ],
+      "hi": [
+        "हरिदास",
+        "ईश्वरदास नागर",
+        "भीमसेन",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The book 'Futuhat-i-Alamgiri' was written by Ishwardas Nagar, who was a Mughal official in Jodhpur district for a long time. It provides significant insights into the reign of Aurangzeb up to 1698 AD.",
+      "hi": "फुतुहात-ए-आलमगीरी पुस्तक ईश्वरदास नागर द्वारा लिखी गई थी, जो लंबे समय तक जोधपुर जिले में एक मुगल अधिकारी थे। यह 1698 ई. तक औरंगजेब के शासनकाल की महत्वपूर्ण घटनाओं पर प्रकाश डालती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p48_2_6",
+    "subject": "History",
+    "topic": "Bhakti & Sufi Movements",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which language was 'Tuzuk-i-Babari' written?",
+      "hi": "'तुजुक-ए-बाबरी' किस भाषा में लिखा गया था?"
+    },
+    "options": {
+      "en": [
+        "Persian",
+        "Arabic",
+        "Turkish",
+        "Urdu"
+      ],
+      "hi": [
+        "फारसी",
+        "अरबी",
+        "तुर्की",
+        "उर्दू"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Babur wrote 'Tuzuk-i-Babari' (Baburnama) in his mother tongue, Chagatai Turkish. It was later translated into Persian during Akbar's reign by Abdur Rahim Khan-i-Khanan.",
+      "hi": "बाबर ने 'तुजुक-ए-बाबरी' (बाबरनामा) को अपनी मातृभाषा चगतई तुर्की में लिखा था। अकबर के शासनकाल में अब्दुर्रहीम खानखाना ने इसका फारसी में अनुवाद किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p48_3_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II:<br>List-I (Father) -<br>List-II (Son)<br>A. Babur - 1. Salim<br>B. Akbar -<br>2. Khusro<br>C. Shah Jahan -<br>3. Kamran<br>D. Jahangir -<br>4. Murad",
+      "hi": "सूची-I को<br>सूची-II के साथ सुमेलित कीजिए:<br>सूची-I (पिता) -<br>सूची-II (पुत्र)<br>A. बाबर - 1. सलीम<br>B. अकबर -<br>2. खुसरो<br>C. शाहजहां -<br>3. कामरान<br>D. जहांगीर -<br>4. मुराद"
+    },
+    "options": {
+      "en": [
+        "A-4, B-1, C-3, D-2",
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-1, C-2, D-4",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "hi": [
+        "A-4, B-1, C-3, D-2",
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-1, C-2, D-4",
+        "A-4, B-2, C-3, D-1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Babur's sons included Humayun, Kamran, Askari, and Hindal. Akbar's sons included Salim (Jahangir), Murad, and Daniyal. Shah Jahan's sons included Dara Shikoh, Shah Shuja, Aurangzeb, and Murad Bakhsh. Jahangir's sons included Khurram (Shah Jahan), Khusro, and Parvez.",
+      "hi": "बाबर के पुत्रों में हुमायूं, कामरान, अस्करी और हिंदाल थे। अकबर के पुत्र सलीम (जहांगीर), मुराद और दानियाल थे। शाहजहां के पुत्र दारा शिकोह, शाह शुजा, औरंगजेब और मुराद बख्श थे। जहांगीर के पुत्रों में खुर्रम (शाहजहां), खुसरो और परवेज शामिल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p48_4_2",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II:<br>List-I (Building) -<br>List-II (Builder)<br>A. Kabuli Bagh Mosque - 1. Qutubuddin Aibak<br>B. Adhai Din Ka Jhonpra -<br>2. Nur Jahan<br>C. Allahabad Fort -<br>3. Akbar<br>D. Tomb of Itmad-ud-Daula -<br>4. Babur",
+      "hi": "सूची-I को<br>सूची-II के साथ सुमेलित कीजिए:<br>सूची-I (इमारत) -<br>सूची-II (बनवाने वाला/वाली)<br>A. काबुली बाग मस्जिद - 1. कुतुबुद्दीन ऐबक<br>B. अढ़ाई दिन का झोपड़ा -<br>2. नूरजहां<br>C. इलाहाबाद का किला -<br>3. अकबर<br>D. एतमाद-उद-दौला का मकबरा -<br>4. बाबर"
+    },
+    "options": {
+      "en": [
+        "A-4, B-1, C-3, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-1, C-2, D-3",
+        "A-1, B-4, C-3, D-2"
+      ],
+      "hi": [
+        "A-4, B-1, C-3, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-1, C-2, D-3",
+        "A-1, B-4, C-3, D-2"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Kabuli Bagh Mosque was built by Babur in Panipat. Adhai Din Ka Jhonpra was built by Qutubuddin Aibak. Allahabad Fort was built by Akbar in 1583 AD. The tomb of Itmad-ud-Daula was built by Nur Jahan in memory of her father.",
+      "hi": "काबुली बाग मस्जिद बाबर द्वारा पानीपत में बनवाई गई थी। अढ़ाई दिन का झोपड़ा कुतुबुद्दीन ऐबक द्वारा निर्मित है। इलाहाबाद का किला 1583 ई. में अकबर द्वारा बनवाया गया था। एतमाद-उद-दौला का मकबरा नूरजहां ने अपने पिता की स्मृति में बनवाया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p48_5_3",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which of the following wars were the main opponents not correctly mentioned?<br>A. Battle of Haldighati - Maharana Pratap and Akbar<br>B. First Battle of Panipat - Babur and Ibrahim Lodi<br>C. Second Battle of Panipat - Tipu Sultan and Maratha",
+      "hi": "निम्नलिखित में से किस युद्ध में मुख्य विरोधियों का सही उल्लेख नहीं किया गया है?<br>A. हल्दीघाटी का युद्ध - महाराणा प्रताप और अकबर<br>B. पानीपत का प्रथम युद्ध - बाबर और इब्राहिम लोदी<br>C. पानीपत का द्वितीय युद्ध - टीपू सुल्तान और मराठा"
+    },
+    "options": {
+      "en": [
+        "A",
+        "B",
+        "C",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "A",
+        "B",
+        "C",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Second Battle of Panipat (1556) was fought between Akbar's army and Hemu (Samrat Hemchandra Vikramaditya), not Tipu Sultan and the Marathas.",
+      "hi": "पानीपत का द्वितीय युद्ध (1556) अकबर की सेना और हेमू (सम्राट हेमचंद्र विक्रमादित्य) के बीच लड़ा गया था, न कि टीपू सुल्तान और मराठों के बीच।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p49_1_4",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following ports was known as 'Babul Makka' (Gate of Mecca) during the Mughal period?",
+      "hi": "निम्नलिखित में से किस बंदरगाह को मुगल काल के दौरान बाबुल मक्‍का (मक्‍का का द्वार) कहा जाता था?"
+    },
+    "options": {
+      "en": [
+        "Broach",
+        "Calicut",
+        "Surat",
+        "Cambay"
+      ],
+      "hi": [
+        "ब्रोच",
+        "कालीकट",
+        "सूरत",
+        "कैम्बे"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "During the Mughal period, Surat was known as 'Babul Makka' because the pilgrimage to Mecca began from here. It was a major port and a gateway for trade with other Asian countries.",
+      "hi": "मुगल काल के दौरान सूरत को 'बाबुल मक्‍का' कहा जाता था क्योंकि मक्‍का की तीर्थयात्रा यहीं से शुरू होती थी। यह एक प्रमुख बंदरगाह था और अन्य एशियाई देशों के साथ व्यापार का प्रवेश द्वार था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p49_2_5",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Whose statement is this that 'In Akbar's reign, five thousand to twenty thousand people worked for forty years in the construction of the forty-pillared building in Allahabad'?",
+      "hi": "यह कथन किसका है कि ‘‘अकबर के शासन में इलाहाबाद में चालीस स्तंभयुक्त मंजिल के निर्माण में पांच हजार से बीस हजार लोगों ने चालीस साल तक काम किया था’’?"
+    },
+    "options": {
+      "en": [
+        "Manucci",
+        "Tavernier",
+        "William Finch",
+        "Abdul Hamid Lahori",
+        "More than one of the above"
+      ],
+      "hi": [
+        "मनूची",
+        "टैवर्नियर",
+        "विलियम फिंच",
+        "अब्दुल हामिद लाहौरी",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to William Finch, it took about 40 years to build the 'Palace of Forty Pillars' in Allahabad, and five thousand to twenty thousand people worked on its construction.",
+      "hi": "विलियम फिंच के अनुसार, इलाहाबाद स्थित 'पैलेस ऑफ फोर्टी पिलर्स' के निर्माण में लगभग 40 वर्ष लगे और इसके निर्माण हेतु पांच हजार से बीस हजार लोगों ने काम किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p49_3_1",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which Sikh Guru was born in Patna?",
+      "hi": "पटना में किस सिख गुरु का जन्म हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Nanak",
+        "Tegh Bahadur",
+        "Har Gobind",
+        "Gobind Singh"
+      ],
+      "hi": [
+        "नानक",
+        "तेग बहादुर",
+        "हरगोविंद",
+        "गोविंद सिंह"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Guru Gobind Singh, the tenth Guru of the Sikhs, was born in Patna, Bihar in 1666 AD.",
+      "hi": "सिखों के दसवें गुरु, गुरु गोविंद सिंह का जन्म 1666 ई. में पटना, बिहार में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p49_4_2",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The Sikh pilgrimage site 'Takht Sri Harimandir Ji Patna Sahib', which is considered the second most sacred Takht, is located in -",
+      "hi": "सिख तीर्थ स्थल ‘तख्त श्री हरिमंदिर जी पटना साहिब’ जिसे दूसरा सबसे पवित्र तख्त माना जाता है‚ स्थित है -"
+    },
+    "options": {
+      "en": [
+        "Bhagalpur",
+        "Gaya",
+        "Patna",
+        "More than one of the above"
+      ],
+      "hi": [
+        "भागलपुर",
+        "गया",
+        "पटना",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Sikh pilgrimage site 'Takht Sri Harimandir Ji Patna Sahib' (Harimandir Sahib) is located in Patna.",
+      "hi": "सिख तीर्थस्थल 'तख्त श्री हरिमंदिर जी पटना साहिब' (हरमिंदर साहिब) पटना में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p49_5_1",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Where was Shivaji's capital?",
+      "hi": "शिवाजी की राजधानी कहां थी?"
+    },
+    "options": {
+      "en": [
+        "Raigad",
+        "Sindhudurg",
+        "Poona",
+        "Kolhapur"
+      ],
+      "hi": [
+        "रायगढ़",
+        "सिंधु दुर्ग",
+        "पूना",
+        "कोल्हापुर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In 1674 AD, Shivaji had his coronation, assumed the title of 'Chhatrapati', and made 'Raigad' his capital.",
+      "hi": "1674 ई. में शिवाजी ने अपना राज्याभिषेक कराया, 'छत्रपति' की उपाधि धारण की और 'रायगढ़' को अपनी राजधानी बनाया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p49_6_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The 'Ashtapradhan' council of ministers assisted in the state administration of whom?",
+      "hi": "‘अष्टप्रधान’ मंत्रिपरिषद किसके राज्य प्रबंध में सहायता करती थी?"
+    },
+    "options": {
+      "en": [
+        "Babur",
+        "Akbar",
+        "Aurangzeb",
+        "Shivaji",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बाबर",
+        "अकबर",
+        "औरंगजेब",
+        "शिवाजी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Shivaji had established the 'Ashtapradhan' system for the administration of the Maratha state, which consisted of eight ministers including Peshwa, Amatya, Mantri, Sachiv, Sumant, Senapati, Panditrao, and Nyayadhish.",
+      "hi": "शिवाजी ने मराठा राज्य के प्रशासन के लिए 'अष्टप्रधान' की व्यवस्था की थी, जिसके अंतर्गत पेशवा, अमात्य, मंत्री, सचिव, सुमंत, सेनापति, पंडितराव एवं न्यायाधीश शामिल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p50_1_3",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Match the following regarding the Ashtapradhan system of Maratha rulers:<br>List-I (Officer) -<br>List-II (Department)<br>A. Sachiv - 1. Prime Minister<br>B. Peshwa -<br>2. Correspondence In-charge<br>C. Sumant -<br>3. Finance Minister<br>D. Amatya -<br>4. Foreign Minister",
+      "hi": "मराठा शासकों की अष्टप्रधान प्रणाली के संदर्भ में निम्नलिखित का मिलान करो -<br>सूची-I (अधिकारी) -<br>सूची-II (विभाग)<br>A. सचिव - 1. प्रधानमंत्री<br>B. पेशवा -<br>2. पत्राचार प्रभारी<br>C. सुमंत -<br>3. वित्त मंत्री<br>D. अमात्य -<br>4. विदेश मंत्री"
+    },
+    "options": {
+      "en": [
+        "A-2, B-1, C-4, D-3",
+        "A-1, B-2, C-3, D-4",
+        "A-3, B-4, C-1, D-2",
+        "More than one of the above"
+      ],
+      "hi": [
+        "A-2, B-1, C-4, D-3",
+        "A-1, B-2, C-3, D-4",
+        "A-3, B-4, C-1, D-2",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the Ashtapradhan system, Sachiv was in charge of correspondence, Peshwa was the Prime Minister, Sumant was the Foreign Minister, and Amatya was the Finance Minister.",
+      "hi": "अष्टप्रधान प्रणाली में, सचिव पत्राचार प्रभारी था, पेशवा प्रधानमंत्री था, सुमंत विदेश मंत्री था और अमात्य वित्त मंत्री था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p50_2_4",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who formed the Ashtapradhan?",
+      "hi": "अष्टप्रधान का गठन किसने किया था?"
+    },
+    "options": {
+      "en": [
+        "Chandragupta",
+        "Ashoka",
+        "Harshavardhana",
+        "Shivaji",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चंद्रगुप्त",
+        "अशोक",
+        "हर्षवर्धन",
+        "शिवाजी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Shivaji established the Ashtapradhan council of eight ministers to assist in the administration of the Maratha state.",
+      "hi": "शिवाजी ने मराठा राज्य के प्रशासन में सहायता के लिए आठ मंत्रियों की अष्टप्रधान परिषद की स्थापना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p50_3_5",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The 'Ashtapradhan' council of ministers was in-",
+      "hi": "‘अष्टप्रधान’ मंत्रिपरिषद थी-"
+    },
+    "options": {
+      "en": [
+        "Vijayanagara administration",
+        "Gupta administration",
+        "Chola administration",
+        "Maratha administration"
+      ],
+      "hi": [
+        "विजयनगर प्रशासन में",
+        "गुप्त प्रशासन में",
+        "चोल प्रशासन में",
+        "मराठा प्रशासन में"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Ashtapradhan was a council of eight ministers established by Chhatrapati Shivaji Maharaj for the administration of the Maratha Empire.",
+      "hi": "अष्टप्रधान छत्रपति शिवाजी महाराज द्वारा मराठा साम्राज्य के प्रशासन के लिए स्थापित आठ मंत्रियों की एक परिषद थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p50_4_6",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The 'Saranjami' system was related to?",
+      "hi": "सरंजामी प्रथा किससे संबंधित थी?"
+    },
+    "options": {
+      "en": [
+        "Maratha land revenue system",
+        "Talukdari system",
+        "Qutubshahi administration",
+        "None of the above"
+      ],
+      "hi": [
+        "मराठा भू-राजस्व प्रथा",
+        "तालुकदारी प्रथा",
+        "कुतुबशाही प्रशासन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Saranjami system was a land revenue administration system in the Maratha period where land was granted to Maratha jagirdars for their maintenance.",
+      "hi": "सरंजामी प्रथा मराठा काल में भू-राजस्व प्रशासन की एक प्रणाली थी, जिसमें मराठा जागीरदारों को उनके निर्वहन के लिए भूमि प्रदान की जाती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p50_5_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who was the last Mughal emperor to sit on the Peacock Throne?",
+      "hi": "मयूर सिंहासन पर बैठने वाला अंतिम मुगल सम्राट कौन था?"
+    },
+    "options": {
+      "en": [
+        "Shah Alam I",
+        "Muhammad Shah",
+        "Bahadur Shah",
+        "Jahandar Shah"
+      ],
+      "hi": [
+        "शाह आलम प्रथम",
+        "मुहम्मदशाह",
+        "बहादुर शाह",
+        "जहांदारशाह"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Muhammad Shah was the last Mughal emperor to sit on the Peacock Throne, which was taken away by Nadir Shah after his invasion in 1739.",
+      "hi": "मुहम्मदशाह मयूर सिंहासन पर बैठने वाला अंतिम मुगल सम्राट था, जिसे 1739 में नादिरशाह के आक्रमण के बाद वह अपने साथ ले गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p50_6_2",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which Mughal emperor was not allowed to enter Delhi by Wazir Ghaziuddin?",
+      "hi": "निम्नलिखित में से किस मुगल बादशाह को वजीर गाजीउद्दीन ने दिल्‍ली में दाखिल नहीं होने दिया था?"
+    },
+    "options": {
+      "en": [
+        "Alamgir II",
+        "Shah Alam II",
+        "Akbar II",
+        "Bahadur Shah II"
+      ],
+      "hi": [
+        "आलमगीर द्वितीय",
+        "शाह आलम द्वितीय",
+        "अकबर द्वितीय",
+        "बहादुर शाह द्वितीय"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Shah Alam II was kept out of Delhi by the court politics of Wazir Ghaziuddin and could only return to Delhi in 1772 with the help of the Marathas.",
+      "hi": "शाह आलम द्वितीय को वजीर गाजीउद्दीन की दरबारी गुटबाजी के कारण दिल्ली से बाहर रखा गया था और वह 1772 में मराठों की सहायता से ही दिल्ली लौट सका।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p50_7_3",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "It was said about the Mughal emperor Bahadur Shah Zafar that the limit of his empire was-",
+      "hi": "मुगल बादशाह बहादुरशाह जफर के बारे में कहा जाता था कि उसके साम्राज्य की सीमा थी-"
+    },
+    "options": {
+      "en": [
+        "From Chandni Chowk to Palam",
+        "From Delhi to Bihar",
+        "From Peshawar to Bihar",
+        "From Peshawar to Varanasi",
+        "None of the above"
+      ],
+      "hi": [
+        "चांदनी चौक से पालम",
+        "दिल्‍ली से बिहार",
+        "पेशावर से बिहार",
+        "पेशावर से वाराणसी",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The famous Persian saying 'Sultanat-e-Shah Alam, az Delhi ta Palam' refers to Shah Alam II, not Bahadur Shah Zafar. The BPSC cancelled this question.",
+      "hi": "फारसी भाषा की प्रसिद्ध कहावत 'सल्तनत-ए-शाह आलम, अज दिल्ली ता पालम' शाह आलम द्वितीय के बारे में थी, न कि बहादुरशाह जफर के बारे में। बिहार लोक सेवा आयोग ने इस प्रश्न को निरस्त कर दिया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p51_2_2",
+    "subject": "History",
+    "topic": "Bihar Special (Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who used Hooghly as a base for piracy in the Bay of Bengal?",
+      "hi": "बंगाल की खाड़ी में समुद्री डकैती हेतु हुगली का उपयोग कौन करता था?"
+    },
+    "options": {
+      "en": [
+        "Dutch",
+        "French",
+        "Portuguese",
+        "English",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "डच",
+        "फ्रांसीसी",
+        "पुर्तगाली",
+        "अंग्रेज",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Portuguese used Hooghly as a base for piracy and looting in the Bay of Bengal.",
+      "hi": "पुर्तगालियों द्वारा हुगली को बंगाल की खाड़ी में समुद्री लूटपाट के लिए अड्डे के रूप में इस्तेमाल किया जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
   }
 ];

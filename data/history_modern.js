@@ -1585,5 +1585,3301 @@ window.STUDYHUB_SHARDS["history_modern.js"] = [
       "hi": "सोवियत नियंत्रण के खिलाफ विरोध दर्ज करने के लिए, 23 अगस्त 1989 को लगभग बीस लाख लोगों ने लिथुआनिया, एस्टोनिया और लातविया में 600 किलोमीटर से अधिक लंबी मानव श्रृंखला बनाई थी—जिसे 'बाल्टिक वे' कहा जाता है—जो इतिहास के सबसे बड़े शांतिपूर्ण प्रदर्शनों में से एक बनी और लिथुआनिया की ऐतिहासिक घोषणा का मार्ग प्रशस्त किया।"
     },
     "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p45_4_2",
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which Mughal ruler first fought against the British?",
+      "hi": "सर्वप्रथम किस मुगल शासक ने ब्रिटिश के विरुद्ध संघर्ष किया था?"
+    },
+    "options": {
+      "en": [
+        "Jahangir",
+        "Aurangzeb",
+        "Shah Jahan",
+        "Bahadur Shah Zafar",
+        "More than one of the above"
+      ],
+      "hi": [
+        "जहांगीर",
+        "औरंगजेब",
+        "शाहजहां",
+        "बहादुरशाह जफर",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The first conflict between the Mughals and the British occurred in 1686 AD during the reign of Aurangzeb. Mughal Governor Shaista Khan expelled the British, including Job Charnock, from Hooghly.",
+      "hi": "मुगलों और अंग्रेजों के बीच पहला संघर्ष 1686 ई. में औरंगजेब के शासनकाल में हुआ था। मुगल गवर्नर शाइस्ता खान ने जॉब चारनॉक सहित अंग्रेजों को हुगली से खदेड़ दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p51_1_1",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Portuguese Viceroy in India?",
+      "hi": "पुर्तगाली उपनिवेश का प्रथम वायसराय भारत में कौन हुआ?"
+    },
+    "options": {
+      "en": [
+        "Diaz",
+        "Vasco da Gama",
+        "Almeida",
+        "Albuquerque"
+      ],
+      "hi": [
+        "डियाज",
+        "वास्कोडिगामा",
+        "अल्मीडा",
+        "अल्बुकर्क"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Francisco de Almeida came to India as the first Portuguese Viceroy and Governor in 1505 AD. He advocated the 'Blue Water Policy' to establish dominance in the Indian Ocean.",
+      "hi": "1505 ई. में फ्रांसिस्को द अल्मीडा भारत में प्रथम पुर्तगाली वायसराय एवं गवर्नर बनकर आया। उसने हिंद महासागर में प्रभुत्व स्थापित करने के लिए 'ब्लू वाटर पॉलिसी' (नीला जल की नीति) का प्रतिपादन किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p51_3_3",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Where did the British establish their first factory in India in 1613 AD?",
+      "hi": "भारत में 1613 ई. में अंग्रेजों ने अपनी पहली फैक्ट्री कहां स्थापित की थी?"
+    },
+    "options": {
+      "en": [
+        "Goa",
+        "Hooghly in Bengal",
+        "Arcot",
+        "Surat"
+      ],
+      "hi": [
+        "गोवा",
+        "बंगाल में हुगली",
+        "आरकोट",
+        "सूरत"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "After Captain Thomas Best defeated the Portuguese at Swally (near Surat) in 1612, the British established a permanent factory in Surat in 1613 with Jahangir's permission.",
+      "hi": "कैप्टन थॉमस बेस्ट द्वारा 1612 ई. में स्वाल्ली (सूरत के समीप) में पुर्तगालियों को हराने के बाद, अंग्रेजों ने जहांगीर की अनुमति से 1613 ई. में सूरत में स्थायी रूप से फैक्ट्री स्थापित की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p51_4_4",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which British officer defeated the Portuguese at the place called Swally (Sowlley)?",
+      "hi": "निम्नलिखित में किस अंग्रेज अधिकारी ने पुर्तगालियों को स्वाल्ली (Sowlley) के स्थान पर हराया था?"
+    },
+    "options": {
+      "en": [
+        "William Hawkins",
+        "Thomas Best",
+        "Thomas Roe",
+        "Josiah Child"
+      ],
+      "hi": [
+        "विलियम हॉकिंस",
+        "थॉमस बेस्ट",
+        "थॉमस रो",
+        "जोशिया चाइल्ड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Captain Thomas Best defeated the Portuguese at Swally (near Surat) in 1612 AD, which broke their monopoly.",
+      "hi": "कैप्टन थॉमस बेस्ट ने 1612 ई. में स्वाल्ली (सूरत के समीप) में पुर्तगालियों को हराकर उनके एकाधिकार को तोड़ा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p51_5_5",
+    "subject": "History",
+    "topic": "Anglo-Mysore Wars",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "What was the immediate cause of the First Carnatic War?",
+      "hi": "निम्नलिखित में से प्रथम कर्नाटक युद्ध का कौन-सा तात्कालिक कारण था?"
+    },
+    "options": {
+      "en": [
+        "Rivalry between the British and the French",
+        "War of Austrian Succession",
+        "Issue of the throne of Carnatic",
+        "Capture of French ships by the British"
+      ],
+      "hi": [
+        "अंग्रेज और फ्रांसीसियों के बीच प्रतिद्वंद्विता",
+        "ऑस्ट्रिया की राजगद्दी की जंग",
+        "कर्नाटक की राजगद्दी का मसला",
+        "अंग्रेजों द्वारा फ्रांसीसी जहाजों का अधिग्रहण"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The immediate cause of the First Carnatic War (1746-48) was the capture of some French ships by the British navy under the leadership of Commodore Curtis Barnett.",
+      "hi": "प्रथम कर्नाटक युद्ध (1746-48) का तात्कालिक कारण अंग्रेज कमोडोर कर्टिस बर्नेट के नेतृत्व में अंग्रेजी नौसेना द्वारा कुछ फ्रांसीसी जहाजों पर अधिकार कर लेना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p51_6_6",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Against whom was the famous Battle of Wandiwash of 1760 fought by the British?",
+      "hi": "1760 का प्रसिद्ध वांडीवाश का युद्ध अंग्रेजों द्वारा किसके खिलाफ लड़ा गया?"
+    },
+    "options": {
+      "en": [
+        "French",
+        "Spain",
+        "Mysore",
+        "Carnatic",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "फ्रांसीसी",
+        "स्पेन",
+        "मैसूर",
+        "कर्नाटक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Battle of Wandiwash (1760) was fought between the British and the French, in which the French were defeated.",
+      "hi": "वांडीवाश का युद्ध (1760) अंग्रेजों और फ्रांसीसियों के बीच लड़ा गया था, जिसमें फ्रांसीसियों की हार हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p52_1_7",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Identify the region from where the Europeans used to obtain the best quality saltpeter and opium.",
+      "hi": "उस क्षेत्र की पहचान करें, जहां से यूरोपवासियों को सर्वोत्तम शोरा और अफीम प्राप्त होता था-"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Gujarat",
+        "Bengal",
+        "Madras"
+      ],
+      "hi": [
+        "बिहार",
+        "गुजरात",
+        "बंगाल",
+        "मद्रास"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the British colonial period, Bihar was the primary source for the best quality saltpeter (used in gunpowder) and opium for European traders.",
+      "hi": "ब्रिटिश औपनिवेशिक काल के दौरान, बिहार यूरोपीय व्यापारियों के लिए सर्वोत्तम गुणवत्ता वाले शोरा (बारूद बनाने में प्रयुक्त) और अफीम का प्रमुख स्रोत था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p52_2_8",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which region of India was famous for opium production during the British rule?",
+      "hi": "अंग्रेजी शासनकाल में भारत का कौन-सा क्षेत्र अफीम उत्पादन हेतु प्रसिद्ध था?"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "South India",
+        "Gujarat",
+        "Assam"
+      ],
+      "hi": [
+        "बिहार",
+        "दक्षिणी भारत",
+        "गुजरात",
+        "असम"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Bihar was historically famous for the cultivation and production of opium under the British administration.",
+      "hi": "ब्रिटिश प्रशासन के अधीन अफीम की खेती और उत्पादन के लिए बिहार ऐतिहासिक रूप से प्रसिद्ध था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p52_3_9",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What was the main economic basis of the triangular trade between India, China, and England?",
+      "hi": "भारत, चीन और इंग्लैंड के बीच त्रिकोणीय व्यापार का मुख्य आर्थिक आधार क्या था?"
+    },
+    "options": {
+      "en": [
+        "Silk",
+        "Opium",
+        "Black pepper",
+        "More than one of the above"
+      ],
+      "hi": [
+        "रेशम",
+        "अफीम",
+        "काली मिर्च",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The British East India Company established a monopoly over opium cultivation in Bengal and Bihar to export it to China, balancing the trade deficit caused by the high demand for Chinese tea, silk, and porcelain in Britain.",
+      "hi": "ब्रिटिश ईस्ट इंडिया कंपनी ने बंगाल और बिहार में अफीम की खेती पर एकाधिकार स्थापित किया ताकि इसे चीन निर्यात किया जा सके, जिससे ब्रिटेन में चीनी चाय, रेशम और मिट्टी के बर्तनों की उच्च मांग के कारण उत्पन्न व्यापार घाटे को संतुलित किया जा सके।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p52_4_10",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Explorer) with<br>List-II (Birthplace) and select the correct answer using the code given below:<br>List-I (Explorer) ---<br>List-II (Birthplace)<br>A. Christopher Columbus --- 1. Portugal<br>B. Jacques Cartier ---<br>2. United Kingdom<br>C. Sir Francis Drake ---<br>3. Italy<br>D. Ferdinand Magellan ---<br>4. France",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:<br>सूची-I (खोजकर्ता) ---<br>सूची-II (जन्मस्थान)<br>A. क्रिस्टोफर कोलंबस --- 1. पुर्तगाल<br>B. जैक्स कार्टियर ---<br>2. यूनाइटेड किंगडम<br>C. सर फ्रांसिस ड्रेक ---<br>3. इटली<br>D. फर्डिनेंड मैगलन ---<br>4. फ्रांस"
+    },
+    "options": {
+      "en": [
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-4, D-3",
+        "A-3, B-4, C-1, D-2",
+        "A-1, B-4, C-2, D-3"
+      ],
+      "hi": [
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-4, D-3",
+        "A-3, B-4, C-1, D-2",
+        "A-1, B-4, C-2, D-3"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Christopher Columbus was born in Italy, Jacques Cartier in France, Sir Francis Drake in the United Kingdom, and Ferdinand Magellan in Portugal.",
+      "hi": "क्रिस्टोफर कोलंबस का जन्म इटली में, जैक्स कार्टियर का फ्रांस में, सर फ्रांसिस ड्रेक का यूनाइटेड किंगडम में और फर्डिनेंड मैगलन का पुर्तगाल में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p52_5_1",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which treaty was signed after the Battle of Buxar?",
+      "hi": "बक्सर की लड़ाई के बाद किस संधि पर हस्ताक्षर किए गए?"
+    },
+    "options": {
+      "en": [
+        "Treaty of Salbai",
+        "Treaty of Allahabad",
+        "Treaty of Sugauli",
+        "Treaty of Bassein"
+      ],
+      "hi": [
+        "सालबाई संधि",
+        "इलाहाबाद संधि",
+        "सुगौली संधि",
+        "बेसिन संधि"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Battle of Buxar (1764) ended with the Treaty of Allahabad (1765) signed between Robert Clive and the Mughal Emperor Shah Alam II, and between Clive and the Nawab of Awadh, Shuja-ud-Daula.",
+      "hi": "बक्सर की लड़ाई (1764) का समापन इलाहाबाद की संधि (1765) के साथ हुआ, जो रॉबर्ट क्लाइव और मुगल सम्राट शाह आलम द्वितीय के बीच, तथा क्लाइव और अवध के नवाब शुजाउद्दौला के बीच हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p52_6_2",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Who was appointed as the Deputy Diwan of Murshidabad by Robert Clive after the Treaty of Allahabad?",
+      "hi": "इलाहाबाद की संधि के बाद रॉबर्ट क्लाइव ने मुर्शिदाबाद का उप-दीवान किसे बनाया था?"
+    },
+    "options": {
+      "en": [
+        "Muhammad Reza Khan",
+        "Shitab Rai",
+        "Raja Durlabh",
+        "Sayyid Ghulam Hussain"
+      ],
+      "hi": [
+        "मुहम्मद रजा खान",
+        "शिताब राय",
+        "राय दुर्लभ",
+        "सैय्यद गुलाम हुसैन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Following the Treaty of Allahabad, Robert Clive appointed Muhammad Reza Khan as the Deputy Diwan of Bengal (Murshidabad) to manage revenue collection.",
+      "hi": "इलाहाबाद की संधि के बाद, रॉबर्ट क्लाइव ने राजस्व संग्रह का प्रबंधन करने के लिए मुहम्मद रजा खान को बंगाल (मुर्शिदाबाद) का उप-दीवान नियुक्त किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p53_1_3",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Emperor Shah Alam II granted the Diwani of Bengal, Bihar and Odisha to the East India Company on-",
+      "hi": "सम्राट शाह आलम द्वितीय ने ईस्ट इंडिया कंपनी को बंगाल, बिहार तथा उड़ीसा की दीवानी प्रदान की-"
+    },
+    "options": {
+      "en": [
+        "12 August, 1765",
+        "18 August, 1765",
+        "29 August, 1765",
+        "21 August, 1765"
+      ],
+      "hi": [
+        "12 अगस्त, 1765",
+        "18 अगस्त, 1765",
+        "29 अगस्त, 1765",
+        "21 अगस्त, 1765"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Under the first Treaty of Allahabad signed on 12 August 1765, Mughal Emperor Shah Alam II granted the permanent Diwani rights of Bengal, Bihar, and Odisha to the East India Company. In return, the Company agreed to pay 26 lakh rupees annually to the Emperor.",
+      "hi": "12 अगस्त 1765 को हस्ताक्षरित इलाहाबाद की प्रथम संधि के तहत, मुगल सम्राट शाह आलम द्वितीय ने ईस्ट इंडिया कंपनी को बंगाल, बिहार और उड़ीसा की दीवानी स्थायी रूप से प्रदान कर दी। इसके बदले में कंपनी ने सम्राट को 26 लाख रुपये वार्षिक देने का वादा किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p53_2_4",
+    "subject": "History",
+    "topic": "Bihar Special (Modern History)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Who introduced the dual system of government in Bengal?",
+      "hi": "बंगाल में द्विशासन प्रणाली किसके द्वारा लागू की गई?"
+    },
+    "options": {
+      "en": [
+        "Warren Hastings",
+        "William Bentinck",
+        "Robert Clive",
+        "Lord Curzon",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वॉरेन हेस्टिंग्स",
+        "विलियम बेंटिक",
+        "रॉबर्ट क्लाइव",
+        "लॉर्ड कर्जन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The dual system of government (Diarchy) in Bengal was introduced by Robert Clive in 1765. It was later abolished by Warren Hastings in 1772.",
+      "hi": "बंगाल में द्वैध शासन प्रणाली की शुरुआत रॉबर्ट क्लाइव द्वारा 1765 में की गई थी। इसे बाद में 1772 में वॉरेन हेस्टिंग्स द्वारा समाप्त कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p53_3_5",
+    "subject": "History",
+    "topic": "British Foreign Policy (Lord Wellesley)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Teacher",
+      "date": "15.12.2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "How did the British rule India for a long time?",
+      "hi": "अंग्रेजों ने भारत पर लंबे समय तक राज्य कैसे किया?"
+    },
+    "options": {
+      "en": [
+        "Due to the liberal policies of the Congress",
+        "Due to the arrest of Indian leaders",
+        "Due to the 'Divide and Rule' policy",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कांग्रेस की उदारवादी नीतियों के कारण",
+        "भारतीय नेताओं की गिरफ्तारी के कारण",
+        "‘बांटो और राज करो’ की नीति के कारण",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The primary reason for the British rule in India for nearly 200 years was their 'Divide and Rule' policy, which aimed to create divisions among the Indian population.",
+      "hi": "अंग्रेजों द्वारा भारत पर लगभग 200 वर्षों तक शासन करने का प्रमुख कारण उनकी 'बांटो और राज करो' की नीति थी, जिसका उद्देश्य भारतीय आबादी के बीच फूट डालना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p53_4_1",
+    "subject": "History",
+    "topic": "Anglo-Mysore Wars",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "Tipu Sultan made his capital at-",
+      "hi": "टीपू सुल्तान ने अपनी राजधानी बनाई-"
+    },
+    "options": {
+      "en": [
+        "Srirangapatnam",
+        "Mysore",
+        "Bangalore",
+        "Coimbatore"
+      ],
+      "hi": [
+        "श्रीरंगपट्टनम में",
+        "मैसूर में",
+        "बैंगलोर में",
+        "कोयम्बटूर में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Tipu Sultan established his capital at Srirangapatnam. He also planted a 'Tree of Liberty' there and maintained diplomatic relations with foreign powers like France, Mauritius, and Kabul.",
+      "hi": "टीपू सुल्तान ने श्रीरंगपट्टनम को अपनी राजधानी बनाया। उसने वहां 'स्वतंत्रता का वृक्ष' भी रोपा और फ्रांस, मॉरीशस तथा काबुल जैसी विदेशी शक्तियों के साथ राजनयिक संबंध बनाए रखे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p53_5_2",
+    "subject": "History",
+    "topic": "Anglo-Mysore Wars",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "In the year ........... the Treaty of Mangalore was signed between Tipu Sultan and the British East India Company.",
+      "hi": "वर्ष ........... में टीपू सुल्तान और ब्रिटिश ईस्ट इंडिया कंपनी के बीच मंगलुरू की संधि पर हस्ताक्षर किए गए थे।"
+    },
+    "options": {
+      "en": [
+        "1782",
+        "1792",
+        "1779",
+        "1784"
+      ],
+      "hi": [
+        "1782",
+        "1792",
+        "1779",
+        "1784"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Treaty of Mangalore was signed in 1784 between Tipu Sultan and the British East India Company, which brought an end to the Second Anglo-Mysore War (1780-84).",
+      "hi": "मंगलुरू की संधि 1784 में टीपू सुल्तान और ब्रिटिश ईस्ट इंडिया कंपनी के बीच हुई थी, जिसने द्वितीय आंग्ल-मैसूर युद्ध (1780-84) को समाप्त कर दिया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p53_6_3",
+    "subject": "History",
+    "topic": "Anglo-Mysore Wars",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "With whom did the British sign the Treaty of Srirangapatnam?",
+      "hi": "अंग्रेजों ने श्रीरंगपट्टनम की संधि किसके साथ की थी?"
+    },
+    "options": {
+      "en": [
+        "Hyder Ali",
+        "Dupleix",
+        "Tipu Sultan",
+        "Nandraj"
+      ],
+      "hi": [
+        "हैदर अली",
+        "डूप्ले",
+        "टीपू सुल्तान",
+        "नंदराज"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Third Anglo-Mysore War (1790-92) ended with the Treaty of Srirangapatnam in March 1792, signed between Lord Cornwallis (representing the British) and Tipu Sultan.",
+      "hi": "तृतीय आंग्ल-मैसूर युद्ध (1790-92) मार्च 1792 में श्रीरंगपट्टनम की संधि के साथ समाप्त हुआ, जो लॉर्ड कॉर्नवालिस (अंग्रेजों की ओर से) और टीपू सुल्तान के बीच हस्ताक्षरित हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p54_1_4",
+    "subject": "History",
+    "topic": "Anglo-Mysore Wars",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Ranjit Singh received the famous Koh-i-Noor diamond from-",
+      "hi": "रणजीत सिंह ने सुप्रसिद्ध कोहिनूर हीरा प्राप्त किया था-"
+    },
+    "options": {
+      "en": [
+        "Shah Shuja",
+        "Zaman Shah",
+        "Dost Mohammad",
+        "Sher Ali"
+      ],
+      "hi": [
+        "शाहशुजा से",
+        "जमां शाह से",
+        "दोस्त मोहम्मद से",
+        "शेर अली से"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Shah Shuja, the grandson of Ahmad Shah Abdali, sought help from Ranjit Singh to regain the throne of Kabul and gifted him the Koh-i-Noor diamond in 1809.",
+      "hi": "अहमदशाह अब्दाली का पौत्र शाहशुजा ने काबुल का राज्य प्राप्त करने के लिए रणजीत सिंह से सहायता मांगी और उन्हें कोह-ए-नूर (कोहिनूर) हीरा भेंट किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p54_2_5",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "When was the Punjab Land Alienation Act passed?",
+      "hi": "पंजाब भूमि हस्तांतरण अधिनियम कब पारित किया गया?"
+    },
+    "options": {
+      "en": [
+        "1850",
+        "1895",
+        "1900",
+        "1905",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1850",
+        "1895",
+        "1900",
+        "1905",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Punjab Land Alienation Act was passed in 1900 to restrict the transfer of land from farmers to non-farmers.",
+      "hi": "पंजाब भूमि हस्तांतरण अधिनियम वर्ष 1900 में पारित किया गया, जिससे कृषकों की भूमि का गैर-कृषकों के पास हस्तांतरित होना काफी हद तक प्रतिबंधित हो गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p54_3_6",
+    "subject": "History",
+    "topic": "Bihar Modern History",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Punjab Hindu Sabha established?",
+      "hi": "पंजाब हिंदू सभा की स्थापना किस वर्ष हुई थी?"
+    },
+    "options": {
+      "en": [
+        "1905",
+        "1909",
+        "1915",
+        "1917",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "1905",
+        "1909",
+        "1915",
+        "1917",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Punjab Hindu Sabha was established in 1909 in the Punjab province. Later, in 1915, the Hindu Mahasabha was formed, which was renamed the All India Hindu Mahasabha in 1921.",
+      "hi": "सबसे पहले पंजाब प्रांत में वर्ष 1909 में पंजाब हिंदू महासभा की स्थापना की गई थी। वर्ष 1921 में इस संस्था का नाम बदलकर 'अखिल भारतीय हिंदू महासभा' कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p54_4_1",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who was the first Governor-General of India?",
+      "hi": "भारत का प्रथम गवर्नर जनरल कौन था?"
+    },
+    "options": {
+      "en": [
+        "Lord Mayo",
+        "Lord Lytton",
+        "Lord Canning",
+        "Lord Dufferin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड मेयो",
+        "लॉर्ड लिटन",
+        "लॉर्ड कैनिंग",
+        "लॉर्ड डफरिन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Lord William Bentinck was made the first Governor-General of India in 1834. Warren Hastings was the first Governor-General of Bengal (1774).",
+      "hi": "1834 ई. में लॉर्ड विलियम बेंटिक को भारत का प्रथम गवर्नर जनरल बनाया गया। वॉरेन हेस्टिंग्स को 1774 ई. में बंगाल का प्रथम गवर्नर जनरल नियुक्त किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p54_5_2",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who was the founder of the British Empire in India?",
+      "hi": "भारत में ब्रिटिश साम्राज्य का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "C. Sleeman",
+        "Lord Minto",
+        "Lord Clive",
+        "Lord Mayo",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "सी. स्लीमैन",
+        "लॉर्ड मिंटो",
+        "लॉर्ड क्लाइव",
+        "लॉर्ड मेयो",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lord Clive is considered the founder of the British Empire in India, following his leadership in the Battle of Plassey in 1757.",
+      "hi": "भारत में ब्रिटिश साम्राज्य का संस्थापक लॉर्ड क्लाइव को माना जाता है। 23 जून, 1757 को हुई प्लासी की लड़ाई में विजेता अंग्रेजी सेना का नेतृत्वकर्ता लॉर्ड क्लाइव था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p54_6_3",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who among these is considered the founder of the British Empire in India?",
+      "hi": "इनमें से किसे भारत में ब्रिटिश साम्राज्य का संस्थापक माना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Lord Cornwallis",
+        "Warren Hastings",
+        "Lord Clive",
+        "Sir Thomas Roe"
+      ],
+      "hi": [
+        "लॉर्ड कॉर्नवालिस",
+        "वॉरेन हेस्टिंग्स",
+        "लॉर्ड क्लाइव",
+        "सर थॉमस रो"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lord Clive is recognized as the founder of the British Empire in India due to his victory in the Battle of Plassey.",
+      "hi": "भारत में ब्रिटिश साम्राज्य का संस्थापक लॉर्ड क्लाइव को माना जाता है, जिसने प्लासी की लड़ाई में अंग्रेजी सेना का नेतृत्व किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p54_7_4",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who is considered the father of Dyarchy?",
+      "hi": "द्वैध शासन का जनक किसे माना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Lord Clive",
+        "Hector Munro",
+        "Lord Macaulay",
+        "Sir Lionel Curtis",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड क्लाइव",
+        "हेक्टर मुनरो",
+        "लॉर्ड मैकाले",
+        "सर लियोनिल कर्टिस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Sir Lionel Curtis is considered the father of Dyarchy. Under the Government of India Act 1919, provincial subjects were divided into reserved and transferred subjects.",
+      "hi": "सर लियोनिल कर्टिस को ‘द्वैध शासन का जनक’ माना जाता है। भारत सरकार अधिनियम, 1919 के तहत प्रांतीय विषयों को आरक्षित और हस्तांतरित में विभाजित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p55_1_5",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who among the following abolished the Dual Government system in Bengal?",
+      "hi": "निम्नलिखित में किसने बंगाल में द्वैध-शासन प्रणाली (Dual Government) को समाप्त किया?"
+    },
+    "options": {
+      "en": [
+        "Robert Clive",
+        "Lord Cornwallis",
+        "Warren Hastings",
+        "None of the above"
+      ],
+      "hi": [
+        "रॉबर्ट क्लाइव",
+        "लॉर्ड कार्नवालिस",
+        "वॉरेन हेस्टिंग्स",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Court of Directors decided to end the dual government system in 1771. Warren Hastings implemented this decision in 1772 and took the management of Bengal, Bihar, and Odisha directly under the Company's control.",
+      "hi": "कोर्ट ऑफ डायरेक्टर्स ने 1771 ई. में दोहरी शासन प्रणाली को समाप्त करने का निर्णय लिया। वॉरेन हेस्टिंग्स ने 1772 ई. में इस निर्णय को लागू किया और बंगाल, बिहार तथा उड़ीसा के प्रबंध को सीधे कंपनी के नियंत्रण में ले लिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p55_2_6",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Under whose leadership was the eradication of Thugs carried out?",
+      "hi": "ठगों का उन्मूलन किसके नेतृत्व में हुआ था?"
+    },
+    "options": {
+      "en": [
+        "Lord Clive",
+        "Captain Sleeman",
+        "Lord Minto",
+        "Alexander Burnes",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड क्लाइव",
+        "कैप्टन स्लीमैन",
+        "लॉर्ड मिंटो",
+        "अलेक्जेंडर बर्न्स",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord William Bentinck appointed Captain William Henry Sleeman to take action against the Thugs. Between 1826 and 1835, he captured many Thugs, leading to the end of organized Thuggee by 1837.",
+      "hi": "लॉर्ड विलियम बेंटिक ने कैप्टन विलियम हेनरी स्लीमैन को ठगों के विरुद्ध कार्यवाही करने के लिए नियुक्त किया। 1826 से 1835 के मध्य उसने अनेक ठगों को बंदी बनाया, जिससे 1837 ई. के पश्चात संगठित रूप से ठगों का अंत हो गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p55_3_7",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who is credited with the eradication of Thuggee in India?",
+      "hi": "भारत में ठगी का उन्मूलन करने का श्रेय किसे प्राप्त है?"
+    },
+    "options": {
+      "en": [
+        "Earl of Dalhousie",
+        "Charles Metcalfe",
+        "W.T. Denison",
+        "W.H. Sleeman",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "अर्ल ऑफ डलहौजी",
+        "चार्ल्स मेटकाफ",
+        "डब्ल्यू.टी. डेनीसन",
+        "डब्ल्यू.एच. स्लीमैन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Captain W.H. Sleeman is credited with the eradication of the Thuggee system in India under the administration of Lord William Bentinck.",
+      "hi": "भारत में ठगी प्रथा के उन्मूलन का श्रेय कैप्टन डब्ल्यू.एच. स्लीमैन को प्राप्त है, जिन्होंने लॉर्ड विलियम बेंटिक के प्रशासन के दौरान यह कार्य किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p55_4_8",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "During which British Governor's time was the first railway line laid in India?",
+      "hi": "भारत में प्रथम रेलवे लाइन किस ब्रिटिश गवर्नर के समय बिछाई गई थी?"
+    },
+    "options": {
+      "en": [
+        "Lord Dalhousie",
+        "Lord Curzon",
+        "Lord Wellesley",
+        "Lord Lytton"
+      ],
+      "hi": [
+        "लॉर्ड डलहौजी",
+        "लॉर्ड कर्जन",
+        "लॉर्ड वेलेजली",
+        "लॉर्ड लिटन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The first railway line in India was laid in 1853 between Bombay and Thane during the tenure of Lord Dalhousie.",
+      "hi": "भारत में प्रथम रेलवे लाइन 1853 ई. में बंबई से थाणे के बीच लॉर्ड डलहौजी के समय बिछाई गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p55_5_9",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following social reforms were initiated by William Bentinck?<br>1. Abolition of Sati system<br>2. Abolition of Slavery<br>3. Removal of disability provision due to religious conversion<br>4. Suppression of organized gangs of Thugs<br>Select the correct answer using the code given below:",
+      "hi": "निम्न में से कौन-से सामाजिक सुधार विलियम बेंटिक ने प्रारंभ किए?<br>1. सती प्रथा का उन्मूलन<br>2. दास प्रथा का उन्मूलन<br>3. धर्म परिवर्तन के कारण अयोग्यता के प्रावधान को हटाना<br>4. ठगों के संगठित गिरोहों का दमन<br>नीचे दिए गए कूट से सही उत्तर का चयन कीजिए:"
+    },
+    "options": {
+      "en": [
+        "Only 1 and 2",
+        "Only 1, 3 and 4",
+        "Only 1, 2 and 4",
+        "Only 1, 2, 3 and 4",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "केवल 1 और 2",
+        "केवल 1, 3 और 4",
+        "केवल 1, 2 और 4",
+        "केवल 1, 2, 3 और 4",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lord William Bentinck abolished Sati in 1829 and suppressed the Thugs. The 1833 Charter Act provided for the abolition of slavery, though it was formally enacted later in 1843. The religious disability provision was removed in 1850.",
+      "hi": "लॉर्ड विलियम बेंटिक ने 1829 ई. में सती प्रथा का उन्मूलन किया और ठगों का दमन किया। 1833 के चार्टर एक्ट में दास प्रथा के उन्मूलन का प्रावधान था, हालांकि इसे औपचारिक रूप से 1843 में लागू किया गया। धर्म परिवर्तन संबंधी अयोग्यता का प्रावधान 1850 में हटाया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p55_6_10",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who declared 'Sati system' as illegal?",
+      "hi": "'सती प्रथा' को गैर-कानूनी किसने घोषित किया?"
+    },
+    "options": {
+      "en": [
+        "Warren Hastings",
+        "William Bentinck",
+        "Cornwallis",
+        "Curzon",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वॉरेन हेस्टिंग्स",
+        "विलियम बेंटिक",
+        "कॉर्नवालिस",
+        "कर्जन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord William Bentinck declared the Sati system illegal and abolished it in 1829.",
+      "hi": "लॉर्ड विलियम बेंटिक ने 1829 ई. में सती प्रथा को अपराध घोषित कर उसका उन्मूलन किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p56_1_11",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who was the Governor-General of India in 1857?",
+      "hi": "1857 में भारत का गवर्नर जनरल कौन था?"
+    },
+    "options": {
+      "en": [
+        "Wellesley",
+        "Dalhousie",
+        "Canning",
+        "Minto"
+      ],
+      "hi": [
+        "वेलेजली",
+        "डलहौजी",
+        "कैनिंग",
+        "मिंटो"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Lord Canning (1856-58) was the Governor-General of India during the 1857 revolt. He was the last Governor-General appointed by the Company and the first Viceroy of India under the British Crown (1858-62).",
+      "hi": "1857 के विद्रोह के समय लॉर्ड कैनिंग (1856-58 ई.) भारत का गवर्नर जनरल था। वह कंपनी द्वारा नियुक्त अंतिम गवर्नर जनरल तथा ब्रिटिश सम्राट के अधीन नियुक्त भारत का पहला वायसराय (1858-62 ई.) था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p56_2_12",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which Viceroy adopted an aggressive policy towards Afghanistan?",
+      "hi": "अफगानिस्तान के प्रति आक्रामक नीति किस वायसराय ने अपनाई थी?"
+    },
+    "options": {
+      "en": [
+        "Lord Mayo",
+        "Lord Lytton",
+        "Lord Dufferin",
+        "Lord Canning",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड मेयो",
+        "लॉर्ड लिटन",
+        "लॉर्ड डफरिन",
+        "लॉर्ड कैनिंग",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Lytton adopted an aggressive 'Forward Policy' towards Afghanistan after becoming Viceroy in 1876, replacing the previous policy of 'Masterly Inactivity'.",
+      "hi": "1876 ई. में लॉर्ड लिटन के वायसराय बनकर आने पर अफगानिस्तान के प्रति अपनाई गई नीति में परिवर्तन आया। कुशल अकर्मण्यता की नीति के स्थान पर अग्रगामी नीति का अनुसरण होने लगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p56_3_13",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Lord Lytton is not associated with which of the following?",
+      "hi": "लॉर्ड लिटन निम्नलिखित में से किससे संबंधित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Strachey Commission",
+        "Arms Act",
+        "Vernacular Press Act",
+        "Ilbert Bill"
+      ],
+      "hi": [
+        "स्ट्रैची कमीशन",
+        "शस्त्र अधिनियम",
+        "वर्नाक्युलर प्रेस ऐक्ट",
+        "इल्बर्ट बिल"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Lord Lytton was not associated with the Ilbert Bill controversy. The Ilbert Bill was introduced during the tenure of Viceroy Lord Ripon.",
+      "hi": "लॉर्ड लिटन, इल्बर्ट बिल विवाद से संबंधित नहीं थे। इल्बर्ट बिल वायसराय लॉर्ड रिपन के कार्यकाल में पेश किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p56_4_14",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which Viceroy decentralized the colonial economic structure in India?",
+      "hi": "किस वायसराय ने भारत में औपनिवेशिक आर्थिक संरचना का विकेंद्रीकरण किया?"
+    },
+    "options": {
+      "en": [
+        "Mayo",
+        "Curzon",
+        "Ripon",
+        "More than one of the above"
+      ],
+      "hi": [
+        "मेयो",
+        "कर्जन",
+        "रिपन",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Viceroy Lord Mayo (1869-72) issued a resolution on December 14, 1870, which first initiated the decentralization of the colonial economic structure and the division of central and provincial finances.",
+      "hi": "वायसराय लॉर्ड मेयो (1869-72 ई.) द्वारा 14 दिसंबर, 1870 को जारी संकल्प में सर्वप्रथम औपनिवेशिक आर्थिक संरचना के विकेंद्रीकरण की बात की गई तथा केंद्रीय और प्रांतीय वित्त के विभाजन की दिशा में पहला कदम उठाया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p56_5_15",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2021",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2021",
+    "shift": "",
+    "q": {
+      "en": "Who conquered Sindh and annexed it?",
+      "hi": "किसने सिंध विजित कर उसका अधिकरण (annexed) किया?"
+    },
+    "options": {
+      "en": [
+        "Wellington",
+        "Sleeman",
+        "Napier",
+        "Lawrence",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वेलिंगटन",
+        "स्लीमैन",
+        "नेपियर",
+        "लॉरेंस",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "During the tenure of Governor-General Lord Ellenborough (1842-1844), Sindh was completely merged into the British Empire by Charles Napier in 1843.",
+      "hi": "गवर्नर जनरल लॉर्ड एलेनबरो के काल (1842-1844 ई.) के दौरान 1843 ई. में चार्ल्स नेपियर द्वारा सिंध को पूर्ण रूप से ब्रिटिश साम्राज्य में मिला लिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p56_6_16",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Person) with<br>List-II (Subject) in the context of the colonial period of Indian history and select the correct answer using the code given below:<br>List-I (Person) ---<br>List-II (Subject)<br>A. MacDonald --- 1. Doctrine of Lapse<br>B. Linlithgow ---<br>2. Communal Award<br>C. Dalhousie ---<br>3. August Offer<br>D. Chelmsford ---<br>4. Dual Government",
+      "hi": "भारतीय इतिहास के औपनिवेशिक काल के संदर्भ में<br>सूची-I (व्यक्ति) को<br>सूची-II (विषय) के साथ सुमेलित कीजिए और कूट का प्रयोग करके सही उत्तर चुनिए:<br>सूची-I (व्यक्ति) ---<br>सूची-II (विषय)<br>A. मैकडोनाल्ड --- 1. डाक्ट्रिन ऑफ लैप्स<br>B. लिनलिथगो ---<br>2. कम्युनल अवॉर्ड<br>C. डलहौजी ---<br>3. अगस्त प्रस्ताव<br>D. चेम्सफोर्ड ---<br>4. द्वैध प्रशासन"
+    },
+    "options": {
+      "en": [
+        "A-3, B-2, C-1, D-4",
+        "A-3, B-2, C-4, D-1",
+        "A-2, B-3, C-1, D-4",
+        "A-2, B-3, C-4, D-1"
+      ],
+      "hi": [
+        "A-3, B-2, C-1, D-4",
+        "A-3, B-2, C-4, D-1",
+        "A-2, B-3, C-1, D-4",
+        "A-2, B-3, C-4, D-1"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The correct matches are: MacDonald - Communal Award, Linlithgow - August Offer, Dalhousie - Doctrine of Lapse, Chelmsford - Dual Government.",
+      "hi": "सही सुमेलन इस प्रकार है: मैकडोनाल्ड - कम्युनल अवॉर्ड, लिनलिथगो - अगस्त प्रस्ताव, डलहौजी - डाक्ट्रिन ऑफ लैप्स, चेम्सफोर्ड - द्वैध प्रशासन।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p56_7_17",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following states was not included under Lord Dalhousie's Doctrine of Lapse?",
+      "hi": "निम्नलिखित में से किस राज्य को लॉर्ड डलहौजी के हड़प नीति के तहत शामिल नहीं किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Nagpur",
+        "Jaipur",
+        "Sambalpur",
+        "Satara"
+      ],
+      "hi": [
+        "नागपुर",
+        "जयपुर",
+        "संभलपुर",
+        "सतारा"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Satara (1848), Sambalpur (1849), and Nagpur (1854) were annexed under the Doctrine of Lapse. Jaipur was not annexed under this policy.",
+      "hi": "सतारा (1848), संभलपुर (1849) और नागपुर (1854) को डलहौजी की हड़प नीति के तहत शामिल किया गया था। जयपुर इस नीति के तहत शामिल नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p57_1_18",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The policy of 'Ring-Fence' is related to-",
+      "hi": "'सुरक्षा प्रकोष्ठ' (Ring-Fence) की नीति संबंधित है-"
+    },
+    "options": {
+      "en": [
+        "Warren Hastings",
+        "Lord Dalhousie",
+        "Henry Lawrence",
+        "Lord Hastings"
+      ],
+      "hi": [
+        "वॉरेन हेस्टिंग्स",
+        "लॉर्ड डलहौजी",
+        "हेनरी लॉरेन्स",
+        "लॉर्ड हेस्टिंग्स"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Ring-Fence policy was associated with Warren Hastings and Wellesley. Its objective was to defend the company's own territories by creating buffer states around them.",
+      "hi": "सुरक्षा प्रकोष्ठ या घेरे की नीति (Ring-Fence Policy) से वॉरेन हेस्टिंग्स तथा वेलेजली संबंधित थे। इसका उद्देश्य अपने राज्य के चारों ओर मध्य राज्य (Buffer State) बनाकर अपने राज्य की रक्षा करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p57_2_19",
+    "subject": "History",
+    "topic": "British Foreign Policy (Lord Wellesley)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Maratha Sardar to accept the Subsidiary Alliance of Lord Wellesley?",
+      "hi": "लॉर्ड वेलेजली की सहायक संधि को स्वीकार करने वाला पहला मराठा सरदार था-"
+    },
+    "options": {
+      "en": [
+        "Peshwa Bajirao II",
+        "Raghuji Bhonsle",
+        "Daulat Rao Scindia",
+        "None of the above"
+      ],
+      "hi": [
+        "पेशवा बाजीराव II",
+        "रघुजी भोंसले",
+        "दौलत राव सिंधिया",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "After being defeated by Yashwant Holkar, Peshwa Bajirao II fled to Bassein and signed the 'Treaty of Bassein' with the British on December 31, 1802, accepting their subsidiary alliance.",
+      "hi": "जसवंत होल्कर द्वारा पराजित होने के बाद पेशवा बाजीराव द्वितीय ने बसीन में शरण ली और 31 दिसंबर, 1802 को अंग्रेजों से 'बसीन की संधि' की, जिसके तहत उसने अंग्रेजों की सहायक संधि स्वीकार कर ली।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p57_3_20",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Regarding Lord Mayo's 1870 resolution, which of the following statements are correct?<br>1. It was the first step to divide central and provincial finance.<br>2. Provincial governments were given the right to administer certain services.<br>3. It attempted to correct existing inequality.<br>4. It focused on the actual needs of the provinces.",
+      "hi": "लॉर्ड मेयो के 1870 के संकल्प के बारे में, निम्नलिखित में से कौन-से कथन सही हैं?<br>1. केंद्रीय और प्रांतीय वित्त को विभाजित करने वाला यह पहला कदम था।<br>2. प्रांतीय सरकारों को कुछ सेवाएं प्रशस्ति करने का अधिकार दिया गया।<br>3. इसने मौजूदा असमानता को सुधारने का प्रयास किया।<br>4. इसने प्रांतों की वास्तविक आवश्यकताओं पर ध्यान केंद्रित किया।"
+    },
+    "options": {
+      "en": [
+        "1, 2, 3 and 4",
+        "Only 1 and 2",
+        "Only 1, 3 and 4",
+        "Only 2, 3 and 4"
+      ],
+      "hi": [
+        "1, 2, 3 और 4",
+        "केवल 1 और 2",
+        "केवल 1, 3 और 4",
+        "केवल 2, 3 और 4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Lord Mayo's 1870 resolution, also known as the 'Charter of Provincial Governments', initiated the decentralization of financial administration, giving provinces autonomy over services like education and medical care.",
+      "hi": "लॉर्ड मेयो का 1870 का संकल्प, जिसे 'प्रांतीय सरकारों का चार्टर' भी कहा जाता है, ने वित्तीय विकेंद्रीकरण की शुरुआत की और प्रांतीय सरकारों को शिक्षा, चिकित्सा आदि सेवाओं के प्रशासन में स्वायत्तता दी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p57_4_21",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which of the following princely states was not annexed by the British into their territory?",
+      "hi": "निम्न में किस देशी रियासत को अंग्रेजों ने अपने क्षेत्र में नहीं मिलाया था?"
+    },
+    "options": {
+      "en": [
+        "Sindh",
+        "Gwalior",
+        "Awadh",
+        "Satara",
+        "More than one of the above"
+      ],
+      "hi": [
+        "सिंध",
+        "ग्वालियर",
+        "अवध",
+        "सतारा",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Gwalior was not annexed by the British. Sindh was annexed in 1843 under Lord Ellenborough, while Awadh (1856) and Satara (1849) were annexed under Lord Dalhousie's policies.",
+      "hi": "ग्वालियर रियासत को अंग्रेजों ने अपने क्षेत्र में नहीं मिलाया था। सिंध का विलय 1843 में लॉर्ड एलेनबरो के समय हुआ, जबकि अवध और सतारा का विलय लॉर्ड डलहौजी के काल में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p58_1_22",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which Viceroy was bombed on the occasion of his state entry into Delhi?",
+      "hi": "दिल्‍ली में उसके राजकीय प्रवेश के अवसर पर किस वायसराय पर एक बम फेंका गया था?"
+    },
+    "options": {
+      "en": [
+        "Lord Curzon",
+        "Lord Minto",
+        "Lord Hardinge",
+        "Lord Wavell"
+      ],
+      "hi": [
+        "लार्ड कर्जन",
+        "लार्ड मिन्‍टो",
+        "लार्ड हार्डिंग",
+        "लार्ड वेवेल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In 1912, during the state entry of Lord Hardinge II into the new capital Delhi, a bomb was thrown at his elephant-mounted howdah in Chandni Chowk. The attack was planned under the leadership of revolutionary Rash Behari Bose.",
+      "hi": "1911 में राजधानी दिल्ली स्थानांतरण के बाद 23 दिसंबर, 1912 को लॉर्ड हार्डिंग द्वितीय के दिल्ली प्रवेश के समय चांदनी चौक में उन पर बम फेंका गया था। इस हमले की योजना क्रांतिकारी रासबिहारी बोस के नेतृत्व में बनाई गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p58_2_23",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "During whose tenure as Viceroy of India were the great martyrs Bhagat Singh, Sukhdev, and Rajguru hanged?",
+      "hi": "भारत के वायसराय के रूप में किसके कार्यकाल में महान शहीद भगत सिंह, सुखदेव और राजगुरु को फांसी दी गई थी?"
+    },
+    "options": {
+      "en": [
+        "Lord Curzon",
+        "Lord Irwin",
+        "Lord Minto",
+        "Lord Chelmsford"
+      ],
+      "hi": [
+        "लॉर्ड कर्जन",
+        "लॉर्ड इर्विन",
+        "लॉर्ड मिंटो",
+        "लॉर्ड चेम्सफोर्ड"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhagat Singh, Sukhdev, and Rajguru were hanged on March 23, 1931, during the tenure of Lord Irwin (April 1926 – April 1931).",
+      "hi": "महान शहीद क्रांतिकारी भगत सिंह, सुखदेव और राजगुरु को वायसराय लॉर्ड इर्विन (कार्यकाल 3 अप्रैल, 1926-18 अप्रैल, 1931) के कार्यकाल में 23 मार्च, 1931 को फांसी दी गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p58_3_24",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Who established the Imperial Cadet Corps?",
+      "hi": "इम्पीरियल कैडेट कॉर्प्स की स्थापना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Lord Minto",
+        "Lord Curzon",
+        "Lord Lytton",
+        "Lord Ripon",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड मिंटो",
+        "लॉर्ड कर्जन",
+        "लॉर्ड लिटन",
+        "लॉर्ड रिपन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Curzon established the Imperial Cadet Corps in 1901. Its objective was to provide military training to the sons of native princes and feudal lords.",
+      "hi": "लॉर्ड कर्जन ने वर्ष 1901 में ‘इम्पीरियल कैडेट कॉर्प्स’ की स्थापना की। इसका उद्देश्य देशीय नरेशों के राजकुमारों एवं सामंतों के पुत्रों के लिए सैनिक शिक्षा का प्रबंध करना था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p58_4_25",
+    "subject": "History",
+    "topic": "Indian Independence (1947)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who greeted independent India's first Prime Minister Jawaharlal Nehru as a leader of great courage and foresight?",
+      "hi": "किसने स्वतंत्र भारत के प्रथम प्रधानमंत्री जवाहरलाल नेहरू का, साहस और दूरदर्शिता के एक उत्कृष्ट नेता के रूप में, अभिवादन किया?"
+    },
+    "options": {
+      "en": [
+        "Maulana Abul Kalam Azad",
+        "Lord Mountbatten",
+        "Sardar Patel",
+        "Clement Attlee",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "मौलाना अबुल कलाम आजाद",
+        "लॉर्ड माउंटबेटन",
+        "सरदार पटेल",
+        "क्‍लीमेंट एटली",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Mountbatten greeted Jawaharlal Nehru as a leader of great courage and foresight.",
+      "hi": "लॉर्ड माउंटबेटन ने स्वतंत्र भारत के प्रथम प्रधानमंत्री जवाहरलाल नेहरू का, साहस और दूरदर्शिता के एक उत्कृष्ट नेता के रूप में, अभिवादन किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p58_5_26",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "During the tenure of which Viceroy did the practice of conferring titles like 'Rai Bahadur' and 'Khan Bahadur' on Indians begin?",
+      "hi": "निम्न में से किस वायसराय के कार्यकाल में भारतीयों को ‘राय बहादुर’ और ‘खान बहादुर’ उपाधियां प्रदान करना प्रारंभ हुआ?"
+    },
+    "options": {
+      "en": [
+        "Lord Ripon",
+        "Lord Lytton",
+        "Lord Mayo",
+        "Lord Dufferin",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड रिपन",
+        "लॉर्ड लिटन",
+        "लॉर्ड मेयो",
+        "लॉर्ड डफरिन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The practice of conferring titles like 'Rai Bahadur' and 'Khan Bahadur' to loyal native rulers and landlords began after the 1857 revolt, with evidence dating back to 1859-1860. Since no specific Viceroy is credited with starting this in the options, the answer is 'None of the above/More than one of the above'.",
+      "hi": "1857 के विद्रोह के समय अंग्रेजों की सहायता करने वाले देशी शासकों और जमींदारों को विश्वासपात्र बनाने के लिए उपाधियां प्रदान की जाने लगीं। 1859 एवं 1860 ई. से इन उपाधियों को दिए जाने के साक्ष्य मिलते हैं, जो किसी एक वायसराय के कार्यकाल तक सीमित नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p58_6_27",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "46th BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "46th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Indian to take charge as Governor-General in independent India?",
+      "hi": "प्रथम भारतीय जिन्होंने स्वाधीन भारत में गवर्नर जनरल का पदभार ग्रहण किया था-"
+    },
+    "options": {
+      "en": [
+        "Jamnalal Bajaj",
+        "C. Rajagopalachari",
+        "Dr. Rajendra Prasad",
+        "M.A. Ansari"
+      ],
+      "hi": [
+        "जमनालाल बजाज",
+        "सी. राजगोपालाचारी",
+        "डॉ. राजेंद्र प्रसाद",
+        "एम.ए. अंसारी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "C. Rajagopalachari was the first Indian and the last Governor-General of independent India, serving from 1948 to 1950.",
+      "hi": "सी. राजगोपालाचारी वर्ष 1948-50 तक स्वतंत्र भारत के प्रथम भारतीय और अंतिम गवर्नर जनरल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p58_7_28",
+    "subject": "History",
+    "topic": "Governor-Generals & Viceroys",
+    "source": {
+      "exam": "53rd to 55th BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "53rd to 55th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Who was the first Indian Governor-General of independent India?",
+      "hi": "स्वतंत्र भारत के पहले भारतीय गवर्नर जनरल थे-"
+    },
+    "options": {
+      "en": [
+        "Rajagopalachari",
+        "Surendra Nath",
+        "Rajendra Prasad",
+        "B.R. Ambedkar"
+      ],
+      "hi": [
+        "राजगोपालाचारी",
+        "सुरेंद्र नाथ",
+        "राजेंद्र प्रसाद",
+        "बी.आर. अंबेडकर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "C. Rajagopalachari was the first Indian Governor-General of independent India.",
+      "hi": "सी. राजगोपालाचारी स्वतंत्र भारत के पहले भारतीय गवर्नर जनरल थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p59_2_2",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "With whom was the 'Permanent Settlement' made?",
+      "hi": "‘स्थायी बंदोबस्त’ किसके साथ किया गया?"
+    },
+    "options": {
+      "en": [
+        "With Zamindars",
+        "With rural communities",
+        "With Muqaddams",
+        "With farmers"
+      ],
+      "hi": [
+        "जमींदारों के साथ",
+        "ग्रामीण समुदायों के साथ",
+        "मुकद्दमों के साथ",
+        "किसानों के साथ"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In 1793, Lord Cornwallis introduced the Permanent Settlement system, also known as Istimrari, Jagirdari, Malguzari, or Biswedari. Under this system, Zamindars were declared as the owners of the land.",
+      "hi": "1793 ई. में लॉर्ड कार्नवालिस ने भू-राजस्व की स्थायी बंदोबस्त प्रणाली का प्रारंभ किया, इसे इस्तमरारी, जागीरदारी, मालगुजारी एवं बीसवेदारी आदि नामों से भी जाना जाता है। इस व्यवस्था के अंतर्गत जमींदारों को भू-स्वामी घोषित कर दिया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p59_3_3",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who started the Permanent Settlement system in Bengal?",
+      "hi": "किसने बंगाल में चिरस्थायी बंदोबस्त प्रणाली की शुरुआत की?"
+    },
+    "options": {
+      "en": [
+        "Holt Mackenzie",
+        "Lord Cornwallis",
+        "Warren Hastings",
+        "None of the above"
+      ],
+      "hi": [
+        "होल्ट मैकेंजी",
+        "लॉर्ड कार्नवालिस",
+        "वारन हेस्टिंग्स",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Lord Cornwallis introduced the Permanent Settlement system in 1793 in Bengal, Bihar, Odisha, and Varanasi.",
+      "hi": "लॉर्ड कार्नवालिस ने 1793 ई. में बंगाल, बिहार, उड़ीसा तथा वाराणसी में स्थायी बंदोबस्त प्रणाली की शुरुआत की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p59_4_4",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Where was the Ryotwari system first implemented?",
+      "hi": "रैयतवाड़ी व्यवस्था सर्वप्रथम कहां लागू की गई थी?"
+    },
+    "options": {
+      "en": [
+        "Gujarat",
+        "Madras",
+        "Bombay",
+        "Odisha",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "गुजरात",
+        "मद्रास",
+        "बंबई",
+        "उड़ीसा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Ryotwari system was first implemented experimentally in the Baramahal region of Tamil Nadu in the Madras Presidency by Alexander Read in 1792. Thomas Munro later extended it to the entire Madras Presidency.",
+      "hi": "रैयतवाड़ी व्यवस्था सर्वप्रथम मद्रास प्रेसीडेंसी में अलेक्जेंडर रीड के द्वारा 1792 ई. में तमिलनाडु के बारामहल क्षेत्र में लागू की गई थी। बाद में थॉमस मुनरो ने इसे पूरे मद्रास प्रेसीडेंसी में लागू किया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p59_5_5",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Who started the Ryotwari system in Madras?",
+      "hi": "मद्रास में रैयतवाड़ी पद्धति को किसने प्रारंभ किया था?"
+    },
+    "options": {
+      "en": [
+        "Lord Cornwallis",
+        "Thomas Munro",
+        "Lord William Bentinck",
+        "Lord Wellesley",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लॉर्ड कार्नवालिस",
+        "थॉमस मुनरो",
+        "लॉर्ड विलियम बेंटिक",
+        "लॉर्ड वेलेजली",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Thomas Munro was the key figure in implementing the Ryotwari system in the Madras Presidency after becoming its Governor in 1820.",
+      "hi": "थॉमस मुनरो ने 1820 ई. में मद्रास का गवर्नर बनने के बाद पूरे मद्रास प्रेसीडेंसी में रैयतवाड़ी पद्धति को लागू किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p59_6_6",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which system makes the farmer the owner of the land and responsible for paying land revenue to the government?",
+      "hi": "वह प्रथा, जिसके तहत किसान स्वयं भूमि का मालिक होता है और सरकार को भू-राजस्व के भुगतान के लिए जिम्मेदार माना जाता है?"
+    },
+    "options": {
+      "en": [
+        "Zamindari system",
+        "Ryotwari system",
+        "Mahalwari system",
+        "Dahsala system",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "जमींदारी प्रथा",
+        "रैयतवाड़ी प्रथा",
+        "महालवाड़ी प्रथा",
+        "दहसाला प्रथा",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Under the Ryotwari system, the farmer was recognized as the owner of the land and was directly responsible for paying land revenue to the government.",
+      "hi": "रैयतवाड़ी प्रथा के अंतर्गत किसान स्वयं भूमि का मालिक होता है और सरकार को भू-राजस्व के भुगतान के लिए सीधे जिम्मेदार होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p59_7_7",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Who started the Mahalwari settlement system in Bengal?",
+      "hi": "किसने बंगाल में महालवाड़ी बंदोबस्त प्रणाली की शुरुआत की?"
+    },
+    "options": {
+      "en": [
+        "Lord Hastings",
+        "Lord Cornwallis",
+        "Holt Mackenzie",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "लॉर्ड हेस्टिंग्स",
+        "लॉर्ड कार्नवालिस",
+        "होल्ट मैकेंजी",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In 1822, Holt Mackenzie introduced the Mahalwari system in the North-Western provinces of the Bengal Presidency.",
+      "hi": "1822 ई. में होल्ट मैकेंजी ने बंगाल प्रेसीडेंसी के उत्तर-पश्चिमी प्रांतों में भू-राजस्व की एक नई पद्धति 'महालवाड़ी' तैयार की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p60_1_8",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What was the forced labor or illegal cess demanded by the landlords from the farmers also known as?",
+      "hi": "जमींदारों द्वारा कृषक से मांगे गए बेगार या अवैध उपकर को किस नाम से भी जाना जाता था?"
+    },
+    "options": {
+      "en": [
+        "Vethi",
+        "Methi",
+        "Sathi",
+        "Biti",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वेथी",
+        "मेथी",
+        "साथी",
+        "बिति",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The forced labor or illegal cess demanded by landlords from farmers was known as Vethi. It refers to the practice of extracting work without wages, which is a form of unpaid forced labor.",
+      "hi": "जमींदारों द्वारा कृषक से मांगे गए बेगार या अवैध उपकर को वेथी कहा जाता था। लोगों से बिना मजदूरी के काम करवाने की प्रथा बेगार कहलाती है, जो एक प्रकार का अवैतनिक जबरन श्रम होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p60_2_9",
+    "subject": "History",
+    "topic": "British Commissions & Lord Curzon",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "What was included in the 'Home Charges' or the expenses of the Indian government in Britain?",
+      "hi": "होम चार्जेस या ब्रिटेन में भारतीय सरकार के खर्चे में समाहित थे-"
+    },
+    "options": {
+      "en": [
+        "Pension of British Indian officials",
+        "Military and other stores purchased in India",
+        "Guaranteed interest on railways",
+        "All of the above",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "ब्रिटिश भारतीय अधिकारियों की पेंशन",
+        "भारत में खरीदे गए सैन्य एवं अन्य भंडार",
+        "रेलवे के गारंटेड ब्याज",
+        "उपर्युक्त सभी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Home Charges included pensions of British Indian officials, military and other supplies provided to India, and guaranteed interest to railway investors. The option 'military and other stores purchased in India' is technically incorrect as these were purchased in England and supplied to India.",
+      "hi": "होम चार्जेस में ब्रिटिश भारतीय अधिकारियों की पेंशन, भारत को आपूर्ति की गई सैन्य और अन्य सामग्रियां तथा रेलवे निवेशकों को गारंटेड ब्याज शामिल थे। विकल्प में 'भारत में खरीदे गए सैन्य भंडार' त्रुटिपूर्ण है, सही यह है कि ये इंग्लैंड में खरीदे गए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p60_4_11",
+    "subject": "History",
+    "topic": "Indian Industries & Latitudes",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "In which year was the first cotton textile mill established in India?",
+      "hi": "भारत में पहली सूती कपड़ा मिल किस वर्ष स्थापित की गई थी?"
+    },
+    "options": {
+      "en": [
+        "1818",
+        "1861",
+        "1854",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "1818",
+        "1861",
+        "1854",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The first cotton textile mill in India was established in 1818 at Fort Gloster near Kolkata. However, this mill faced commercial failure and was subsequently closed.",
+      "hi": "भारत में पहली सूती कपड़ा मिल 1818 ई. में कोलकाता के पास फोर्ट ग्लास्टर में स्थापित की गई थी। हालांकि, यह मिल व्यावसायिक विफलता के कारण बंद हो गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p60_5_1",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "When was the Enfield rifle, which used greased cartridges, introduced in the British Indian Army?",
+      "hi": "अंग्रेजी भारतीय सेना में चर्बी वाले कारतूसों से चलने वाली एनफील्ड राइफल कब शामिल की गई?"
+    },
+    "options": {
+      "en": [
+        "November, 1856",
+        "December, 1856",
+        "January, 1857",
+        "February, 1857",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "नवंबर, 1856",
+        "दिसंबर, 1856",
+        "जनवरी, 1857",
+        "फरवरी, 1857",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "In December 1856, the government decided to replace the old Brown Bess musket with the new Enfield rifle. These rifles used greased cartridges containing cow and pig fat, which became the immediate cause of the 1857 revolt.",
+      "hi": "दिसंबर 1856 में सरकार ने पुरानी ब्राउन बेस बंदूक के स्थान पर नवीन एनफील्ड राइफल के प्रयोग का निश्चय किया। इन राइफलों में गाय और सूअर की चर्बी वाले कारतूसों का प्रयोग किया जाना था, जो 1857 के विद्रोह का तात्कालिक कारण बना।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
+  },
+  {
+    "id": "gc_history_p60_6_2",
+    "subject": "History",
+    "topic": "1857 Revolt & Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Where did the 1857 revolt first start?",
+      "hi": "1857 की क्रांति सर्वप्रथम कहां से प्रारंभ हुई?"
+    },
+    "options": {
+      "en": [
+        "Lucknow",
+        "Allahabad",
+        "Jhansi",
+        "Meerut",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "लखनऊ",
+        "इलाहाबाद",
+        "झांसी",
+        "मेरठ",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The 1857 revolt started in Meerut. On April 24, 1857, 85 out of 90 soldiers of the 3rd Bengal Native Cavalry refused to use the greased cartridges, leading to the rebellion.",
+      "hi": "1857 की क्रांति मेरठ से प्रारंभ हुई। 24 अप्रैल, 1857 को तीसरी बंगाल नेटिव कैवेलरी के 90 में से 85 सैनिकों ने चर्बी लगे कारतूसों के खिलाफ बगावत कर दी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Modern"
   }
 ];

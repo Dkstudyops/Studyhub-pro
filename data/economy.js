@@ -2688,5 +2688,60 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "Long before British colonial mechanization, ancient India was the world's undisputed textile superpower, exporting legendary fabrics like Dacca Muslin—so finely woven that a full 50-meter bolt could pass effortlessly through a standard finger ring—making the textile industry the backbone of India's ancient economy.",
       "hi": "ब्रिटिश औपनिवेशिक मशीनीकरण से बहुत पहले, प्राचीन भारत दुनिया महाशक्ति था और ढाका मलमल जैसे प्रसिद्ध वस्त्रों का निर्यात करता था—जो इतने बारीक बुने होते थे कि 50 मीटर लंबी मलमल की साड़ी आसानी से एक अंगूठी के अंदर से निकल सकती थी।"
     }
+  },
+  {
+    "id": "gc_history_p59_1_1",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Pre",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "What was the impact of railways on Indian industries during the colonial period?",
+      "hi": "औपनिवेशिक काल के दौरान रेलवे का भारतीय उद्योगों पर क्या प्रभाव पड़ा?"
+    },
+    "options": {
+      "en": [
+        "Hindered industrial development by promoting imports",
+        "Encouraged entrepreneurship in remote areas",
+        "Promoted industrial development by providing cheap transport",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "आयात को बढ़ावा देकर औद्योगिक विकास में बाधा डाली",
+        "दूरदराज के क्षेत्रों में उद्यमिता को प्रोत्साहित किया गया",
+        "सस्ता परिवहन प्रदान करके औद्योगिक विकास को बढ़ावा दिया",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The first train in India ran between Bombay and Thane in 1853. The development of railways during the colonial period promoted imports and hindered industrial development, negatively impacting Indian industries.",
+      "hi": "भारत में पहली रेल 1853 ई. में बांबे और थाणे के बीच चली थी। औपनिवेशिक काल के दौरान रेलवे के विकास से आयात को बढ़ावा मिला तथा औद्योगिक विकास में बाधा उत्पन्न हुई, फलस्वरूप भारतीय उद्योगों पर नकारात्मक प्रभाव पड़ा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
