@@ -772,5 +772,389 @@ window.STUDYHUB_SHARDS["history_medieval.js"] = [
       "hi": "शेरशाह सूरी ने 178 ग्रेन के चांदी के 'रुपया' और 380 ग्रेन के तांबे के 'दाम' की शुरुआत करके भारतीय मुद्रा प्रणाली को पुनर्गठित किया, जिसमें 1 रुपया = 64 दाम का अनुपात ब्रिटिश काल तक बना रहा।"
     },
     "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p23_5_3",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who were the patrons in the construction of Khajuraho temple architecture?",
+      "hi": "खजुराहो मंदिर स्थापत्य के निर्माण में सहयोगी थे-"
+    },
+    "options": {
+      "en": [
+        "Chandelas",
+        "Gurjara-Pratiharas",
+        "Chahamanas",
+        "Paramaras"
+      ],
+      "hi": [
+        "चंदेल",
+        "गुर्जर-प्रतिहार",
+        "चाहमान",
+        "परमार"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The famous temples of Khajuraho in Chhatarpur district of Madhya Pradesh were built by the Chandela rulers between the 10th and 11th centuries. The Kandariya Mahadeva Temple is the most prominent among them.",
+      "hi": "मध्य प्रदेश के छतरपुर जिले में स्थित खजुराहो के भव्य मंदिरों का निर्माण चंदेल राजाओं द्वारा 10वीं-11वीं शताब्दी के मध्य कराया गया था, जिसमें कंदरिया महादेव मंदिर सर्वप्रमुख है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p28_4_14",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of 'Prithviraj Raso'?",
+      "hi": "‘पृथ्वीराज रासो’ के लेखक हैं-"
+    },
+    "options": {
+      "en": [
+        "Kalhana",
+        "Bilhana",
+        "Jayanaka",
+        "Chand Bardai"
+      ],
+      "hi": [
+        "कल्हण",
+        "बिल्हण",
+        "जयानक",
+        "चंदबरदाई"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "'Prithviraj Raso' was composed by Chand Bardai, the court poet of Chahamana (Chauhan) ruler Prithviraj III (Raipithora).",
+      "hi": "'पृथ्वीराज रासो' की रचना चौहानवंशी शासक पृथ्वीराज III के दरबारी कवि चंदबरदाई ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p28_5_15",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "By whom was the book titled 'Prithviraj Raso' written?",
+      "hi": "‘पृथ्वीराज रासो’ नामक पुस्तक किसके द्वारा लिखी गई?"
+    },
+    "options": {
+      "en": [
+        "Kalidasa",
+        "Chand Bardai",
+        "Kalhana",
+        "Vishakhadatta"
+      ],
+      "hi": [
+        "कालिदास",
+        "चंदबरदाई",
+        "कल्हण",
+        "विशाखदत्त"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "'Prithviraj Raso' is an epic poem composed in Brajbhasha and Rajasthani by Chand Bardai detailing the life and exploits of Prithviraj Chauhan.",
+      "hi": "'पृथ्वीराज रासो' महाकाव्य की रचना चंदबरदाई द्वारा की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p29_4_1",
+    "subject": "History",
+    "topic": "Karkota Dynasty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Karnata dynasty?",
+      "hi": "कर्नाट वंश का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Nanyadeva",
+        "Narasimhadeva",
+        "Vijayadeva",
+        "Harideva",
+        "More than one of the above"
+      ],
+      "hi": [
+        "नान्यदेव",
+        "नरसिंहदेव",
+        "विजयदेव",
+        "हरिदेव",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The founder of the Karnata dynasty was Nanyadeva (1097-1147 AD). He established Simraongarh as the capital of Karnata, and his reign is known as the golden age of Mithila.",
+      "hi": "कर्नाट वंश के संस्थापक नान्यदेव (1097-1147 ई.) थे। उन्होंने सिमरॉवगढ़ को कर्नाट की राजधानी बनाया और उनके शासनकाल को ‘मिथिला का स्वर्णयुग’ कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p29_5_2",
+    "subject": "History",
+    "topic": "Karkota Dynasty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Who was the last ruler of the Karnata dynasty?",
+      "hi": "कर्नाट वंश का अंतिम शासक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Harisimhadeva",
+        "Ramsimha",
+        "Matisimha",
+        "Shyamsimha",
+        "More than one of the above"
+      ],
+      "hi": [
+        "हरिसिंह",
+        "रामसिंह",
+        "मतिसिंह",
+        "श्यामसिंह",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The last ruler of the Karnata dynasty was Harisimhadeva. He was a patron of art and literature and is credited with initiating the registration system in Mithila.",
+      "hi": "कर्नाट वंश के अंतिम शासक हरिसिंह देव थे। ये कला और साहित्य के संरक्षक थे तथा इन्होंने पंजीकरण व्यवस्था की शुरुआत की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p30_4_7",
+    "subject": "History",
+    "topic": "Bihar Special (Ancient & Medieval)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The development of Maithili language began during the reign of which of the following?",
+      "hi": "मैथिली भाषा का विकास निम्नलिखित में से किसके शासनकाल के दौरान शुरू हुआ?"
+    },
+    "options": {
+      "en": [
+        "Pithipati",
+        "Chero dynasty",
+        "Oiniwar dynasty",
+        "Karkota dynasty"
+      ],
+      "hi": [
+        "पिथिपति",
+        "चेरो राजवंश",
+        "ओइनिवार राजवंश",
+        "कर्नाट राजवंश"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The development of Maithili language took place during the reign of the Karnat dynasty (11th century to 14th century AD). The founder of the Karnat dynasty was Nanyadeva.",
+      "hi": "मैथिली भाषा का विकास कर्नाट राजवंश (11वीं शताब्दी ई. से 14वीं शताब्दी ई.) के शासन काल में हुआ था। कर्नाट वंश के संस्थापक नान्यदेव थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
+  },
+  {
+    "id": "gc_history_p30_6_9",
+    "subject": "History",
+    "topic": "Delhi Sultanate",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which Sultan was known by the name 'Akbar of Kashmir'?",
+      "hi": "‘कश्मीर का अकबर’ नाम से प्रसिद्ध सुल्तान था?"
+    },
+    "options": {
+      "en": [
+        "Sultan Shamsuddin Shah",
+        "Sultan Kutubuddin",
+        "Sultan Sikandar",
+        "Sultan Zain-ul-Abidin",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सुल्तान शमसुद्दीन शाह",
+        "सुल्तान कुतुबुद्दीन",
+        "सुल्तान सिकंदर",
+        "सुल्तान जैनुल आबिदीन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Sultan Zain-ul-Abidin is called the 'Akbar of Kashmir' due to his religious tolerance and social welfare activities similar to Akbar. He commissioned the translation of several important Sanskrit texts and patronized physicians like Shribhatta and Mansur bin Ahmad.",
+      "hi": "अकबर के समान धर्मसहिष्णु एवं सामाजिक कार्यों के लिए सुल्तान जैनुल आबिदीन को ‘कश्मीर का अकबर’ कहा जाता है। उसने संस्कृत के अनेक महत्वपूर्ण ग्रंथों का अनुवाद कराया तथा श्रीभट्ट और मंसूर बिन अहमद जैसे वैद्यों को संरक्षण प्रदान किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Medieval"
   }
 ];

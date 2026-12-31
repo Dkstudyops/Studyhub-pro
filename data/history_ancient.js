@@ -6953,5 +6953,5330 @@ window.STUDYHUB_SHARDS["history_ancient.js"] = [
       "hi": "• <b>दिल्ली-टोपरा स्तंभ की अनूठी खोज:</b> सुल्तान फिरोज शाह तुगलक ने टोपरा में अशोक के स्तंभ को खोजा और 1356 में 42 पहियों तथा 84 बैलों वाली एक विशाल गाड़ी पर लादकर उसे दिल्ली मंगवाया, जो जेम्स प्रिंसेप द्वारा इसकी ब्राह्मी लिपि पढ़ने से सदियों पहले की घटना है。<br>• <b>अफगानिस्तान में द्विभाषी कुंजी:</b> कंधार का द्विभाषी शिलालेख, जो ग्रीक और अरामाईक में लिखा गया था, ने आधुनिक पुरालेखविदों को प्राचीन मौर्य प्रशासनिक शब्दों को शास्त्रीय ग्रीक समकक्षों के साथ डिकोड करने के लिए एक महत्वपूर्ण द्विभाषी सेतु प्रदान किया。<br>• <b>राजकीय आत्म-गौरव का अभाव:</b> बाद के उन विजेताओं के विपरीत जो क्रूर नरसंहारों का बखान करते थे, अशोक के शिलालेख अनूठे रूप से स्वयं को <i>देवानांप्रिय</i> (देवताओं के प्रिय) कहते हैं और कलिंग युद्ध में हुए दुखों पर गहरा पश्चाताप व्यक्त करते हैं।"
     },
     "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_1_17",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which script is written on the pillar of Ashoka?",
+      "hi": "अशोक के स्तंभ पर कौन-सी लिपि लिखी गई है?"
+    },
+    "options": {
+      "en": [
+        "Brahmi",
+        "Samari",
+        "Pali",
+        "Sanskrit"
+      ],
+      "hi": [
+        "ब्राह्मी",
+        "सामरी",
+        "पालि",
+        "संस्कृत"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Most of Ashoka's inscriptions are written in the Prakrit language and Brahmi script. Only two inscriptions, Shahbazgarhi and Mansehra, are written in Kharosthi script.",
+      "hi": "अशोक के अधिकांश अभिलेख प्राकृत भाषा एवं ब्राह्मी लिपि में लिखे गए हैं। केवल दो अभिलेख-शाहबाजगढ़ी एवं मानसेहरा की लिपि ब्राह्मी न होकर खरोष्ठी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_2_18",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following scripts in ancient India was written from right to left?",
+      "hi": "प्राचीन भारत में निम्नलिखित में से कौन-सी एक लिपि दाईं ओर से बाईं ओर लिखी जाती थी?"
+    },
+    "options": {
+      "en": [
+        "Brahmi",
+        "Nandanagari",
+        "Sharda",
+        "Kharosthi"
+      ],
+      "hi": [
+        "ब्राह्मी",
+        "नंदनागरी",
+        "शारदा",
+        "खरोष्ठी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Kharosthi script in ancient India was written from right to left. It was primarily used in the north-western region of the Indian subcontinent.",
+      "hi": "प्राचीन भारत में खरोष्ठी लिपि दाएं से बाएं लिखी जाती थी। यह मुख्यत: उत्तर-पश्चिम भारत की लिपि थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_3_19",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following scripts of ancient India was written from right to left?",
+      "hi": "निम्नलिखित में से प्राचीन भारत की कौन-सी लिपि दाहिने से बाईं ओर लिखी जाती थी?"
+    },
+    "options": {
+      "en": [
+        "Brahmi",
+        "Sharda",
+        "Kharosthi",
+        "Nandanagari",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ब्राह्मी",
+        "शारदा",
+        "खरोष्ठी",
+        "नंदनागरी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Kharosthi script was written from right to left in ancient India, unlike Brahmi which was written from left to right.",
+      "hi": "प्राचीन भारत में खरोष्ठी लिपि दाएं से बाएं लिखी जाती थी, जबकि ब्राह्मी लिपि बाएं से दाएं लिखी जाती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_4_20",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Ashoka's inscriptions were first deciphered by:",
+      "hi": "अशोक के अभिलेखों को पहली बार इनके द्वारा पढ़ा गया था–"
+    },
+    "options": {
+      "en": [
+        "James Prinsep",
+        "Georg Bühler",
+        "Robert Sewell",
+        "Codrington"
+      ],
+      "hi": [
+        "जेम्स प्रिंसेप",
+        "व्यूलर",
+        "रॉबर्ट सेवेल",
+        "कॉडरिंगटन"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "James Prinsep successfully deciphered Ashoka's Brahmi inscriptions for the first time in 1837 when he read the Delhi-Topra pillar edict.",
+      "hi": "जेम्स प्रिंसेप ने 1837 ई. में सबसे पहले अशोक के दिल्ली-टोपरा अभिलेख (ब्राह्मी लिपि) को पढ़ने में सफलता प्राप्त की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_5_21",
+    "subject": "History",
+    "topic": "Ancient India (Ashokan Edicts)",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Who first deciphered the Brahmi script?",
+      "hi": "ब्राह्मी लिपि को सर्वप्रथम किसने पढ़ा?"
+    },
+    "options": {
+      "en": [
+        "A. Cunningham",
+        "A.H. Dani",
+        "Georg Bühler",
+        "James Prinsep"
+      ],
+      "hi": [
+        "ए. कनिंघम",
+        "ए.एच. दानी",
+        "व्यूलर",
+        "जेम्स प्रिंसेप"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "James Prinsep was the first scholar to successfully decipher the Brahmi script in 1837.",
+      "hi": "जेम्स प्रिंसेप वह पहले विद्वान थे जिन्होंने 1837 में ब्राह्मी लिपि को सबसे पहले पढ़ा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_7_23",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the last ruler of the Maurya dynasty?",
+      "hi": "मौर्य वंश का अंतिम शासक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Ashoka",
+        "Samudragupta",
+        "Brihadratha",
+        "Pushyamitra"
+      ],
+      "hi": [
+        "अशोक",
+        "समुद्रगुप्त",
+        "बृहद्रथ",
+        "पुष्यमित्र"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Brihadratha was the last ruler of the Maurya dynasty. He was assassinated by his commander-in-chief Pushyamitra Shunga in 184 BC.",
+      "hi": "अंतिम मौर्य शासक बृहद्रथ था, जिसकी हत्या उसके सेनापति पुष्यमित्र शुंग ने 184 ई.पू. में कर दी थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_8_24",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "The last Mauryan Emperor was:",
+      "hi": "अंतिम मौर्य सम्राट था-"
+    },
+    "options": {
+      "en": [
+        "Jalauka",
+        "Avanti Varma",
+        "Nandi Vardhana",
+        "Brihadratha"
+      ],
+      "hi": [
+        "जालौक",
+        "अवंति वर्मा",
+        "नंदि वर्धन",
+        "बृहद्रथ"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Brihadratha was the final ruler of the Maurya empire, overthrown and killed by Pushyamitra Shunga.",
+      "hi": "बृहद्रथ मौर्य वंश का अंतिम सम्राट था, जिसे उसके सेनापति पुष्यमित्र शुंग ने परास्त कर मारा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p16_9_25",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who among the following believed that the decline of the Mauryan Empire was largely justified due to the economic consequences of Ashoka's policy?",
+      "hi": "अशोक की नीति के आर्थिक परिणामों के कारण ही मौर्य साम्राज्य का पतन अधिकांशत: उचित था। इस तथ्य में किसने विश्वास किया?"
+    },
+    "options": {
+      "en": [
+        "Romila Thapar",
+        "D.N. Jha",
+        "V.A. Smith",
+        "H.C. Raychaudhuri",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "रोमिला थापर",
+        "डी.एन. झा",
+        "वी.ए. स्मिथ",
+        "एच.सी. रायचौधरी",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Renowned historian Romila Thapar propounded the view that the economic consequences of Ashoka's policies largely contributed to the decline of the Mauryan Empire.",
+      "hi": "प्रसिद्ध इतिहासकार रोमिला थापर का यह मत है कि अशोक की नीति के आर्थिक परिणामों के कारण ही मौर्य साम्राज्य का पतन हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p17_1_26",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which was the most famous center of education in the Mauryan period?",
+      "hi": "मौर्य काल में शिक्षा का सर्वाधिक प्रसिद्ध केंद्र था-"
+    },
+    "options": {
+      "en": [
+        "Vaishali",
+        "Nalanda",
+        "Taxila",
+        "Ujjain"
+      ],
+      "hi": [
+        "वैशाली",
+        "नालंदा",
+        "तक्षशिला",
+        "उज्जैन"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Taxila was the prominent center of Hindu and Buddhist education during the Mauryan period, where students came from all over the world to study. Nalanda emerged later as a major Buddhist center during the Gupta period.",
+      "hi": "तक्षशिला मौर्य काल में हिंदू एवं बौद्ध शिक्षा का प्रमुख केंद्र था, जहां विश्वभर से लोग पढ़ने आते थे। नालंदा की स्थापना गुप्तकाल में बौद्ध विहार के रूप में हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p17_2_1",
+    "subject": "History",
+    "topic": "Ancient India (Mauryan / Post-Mauryan)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following dynasties of ancient India:<br>1. Shunga<br>2. Mauryan<br>3. Kushana<br>4. Kanva<br>Which of the following is the correct chronological order of their rule?",
+      "hi": "प्राचीन भारत के निम्नलिखित राजवंशों पर विचार कीजिए।<br>1. शुंग<br>2. मौर्य<br>3. कुषाण<br>4. कण्व<br>निम्नलिखित में से उनके शासन का सही कालानुक्रमिक क्रम कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "2-1-4-3",
+        "1-2-3-4",
+        "2-3-1-4",
+        "2-1-3-4"
+      ],
+      "hi": [
+        "2-1-4-3",
+        "1-2-3-4",
+        "2-3-1-4",
+        "2-1-3-4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The chronological order of these ancient Indian dynasties is Mauryan (approx. 321-184 BCE) followed by Shunga (184-73 BCE), Kanva (73-28 BCE), and Kushana (1st to 3rd century CE).",
+      "hi": "इन प्राचीन राजवंशों का सही कालानुक्रम मौर्य (लगभग 321-184 ई.पू.) → शुंग (लगभग 184-73 ई.पू.) → कण्व (लगभग 73-28 ई.पू.) → कुषाण (प्रथम से तीसरी शताब्दी) है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p17_3_2",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Copperplate inscriptions indicate that the kings of Bihar in ancient times had contacts with-",
+      "hi": "ताम्रपत्र लेख दर्शाते हैं कि प्राचीन काल में बिहार के राजाओं का संपर्क था-"
+    },
+    "options": {
+      "en": [
+        "Burma",
+        "Thailand",
+        "Cambodia",
+        "Java-Sumatra"
+      ],
+      "hi": [
+        "बर्मा से",
+        "थाईलैंड से",
+        "कंबोडिया से",
+        "जावा-सुमात्रा से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Pala king Devapala granted five villages for the maintenance of a Buddhist monastery built at Nalanda at the request of the Sailendra king Balaputradeva of Java.",
+      "hi": "पालवंशी शासक देवपाल ने जावा के शैलेंद्र वंशी शासक बालपुत्रदेव के अनुरोध पर नालंदा में एक बौद्ध विहार बनवाने के लिए पांच गांव दान में दिए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p17_4_3",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who was the king of Suvarnabhumi who established a Buddhist monastery at Nalanda and requested Devapala through his envoy to grant five villages for its maintenance?",
+      "hi": "सुवर्णभूमि का वह राजा कौन था, जिसने नालंदा में एक बौद्ध विहार की स्थापना की तथा उसके रख-रखाव हेतु अपने दूत द्वारा देवपाल से पांच गांव दान में देने के लिए प्रार्थना की?"
+    },
+    "options": {
+      "en": [
+        "Dharanindra",
+        "Sangram Dhananjaya",
+        "Balaputradeva",
+        "Chudamanivarman",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "धरणीन्द्र",
+        "संग्राम धनंजय",
+        "बालपुत्रदेव",
+        "चूडामणिवर्मन",
+        "उपर्युक्त में से एक से अधिक / उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Balaputradeva, the Sailendra king of Suvarnabhumi (Java-Sumatra), requested the Pala king Devapala to grant five villages for the upkeep of the Nalanda monastery.",
+      "hi": "सुवर्णभूमि (जावा-सुमात्रा) के शैलेंद्र वंशी राजा बालपुत्रदेव ने पाल शासक देवपाल से नालंदा में निर्मित बौद्ध विहार के रख-रखाव के लिए पांच गांवों के दान की प्रार्थना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p17_5_4",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Ancient Site) —<br>List-II (Present State)<br>A. Karnasuvarna — 1. Maharashtra<br>B. Pragjyotisha —<br>2. Gujarat<br>C. Girnar —<br>3. West Bengal<br>D. Paithan (Pratishthana) —<br>4. Assam",
+      "hi": "सूची-I को<br>सूची-II के साथ सुमेलित कीजिए।<br>सूची-I (प्राचीन भारत के स्थल) —<br>सूची-II (वर्तमान में किस राज्य में)<br>A. कर्णसुवर्ण — 1. महाराष्ट्र<br>B. प्राग्ज्योतिष —<br>2. गुजरात<br>C. गिरनार —<br>3. पश्चिम बंगाल<br>D. प्रतिष्ठान —<br>4. असम<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए :"
+    },
+    "options": {
+      "en": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-3, B-2, C-4, D-1",
+        "A-4, B-2, C-1, D-3"
+      ],
+      "hi": [
+        "(a) 4 3 1 2",
+        "(b) 3 4 2 1",
+        "(c) 3 2 4 1",
+        "(d) 4 2 1 3"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Karnasuvarna is located in Murshidabad district of West Bengal, Pragjyotisha corresponds to Assam, Girnar is in Gujarat, and Pratishthana (Paithan) is on the banks of Godavari in Maharashtra.",
+      "hi": "कर्णसुवर्ण पश्चिम बंगाल के मुर्शिदाबाद में, प्राग्ज्योतिष असम में, गिरनार गुजरात में तथा प्रतिष्ठान (पैठन) महाराष्ट्र के छत्रपति संभाजीनगर (औरंगाबाद) ज़िले में स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p17_6_5",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "In which inscription are the various achievements of Rudradaman I described?",
+      "hi": "किस अभिलेख में रुद्रदामन प्रथम की विभिन्न उपलब्धियां वर्णित हैं?"
+    },
+    "options": {
+      "en": [
+        "Junagadh",
+        "Bhitari",
+        "Nasik",
+        "Sanchi"
+      ],
+      "hi": [
+        "(a) जूनागढ़",
+        "(b) भितरी",
+        "(c) नासिक",
+        "(d) सांची"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Junagadh rock inscription of Rudradaman I contains details of his achievements. The same rock also bears Ashoka's fourteen edicts and inscriptions of Skandagupta.",
+      "hi": "गुजरात के जूनागढ़ से रुद्रदामन प्रथम का प्रसिद्ध अभिलेख प्राप्त हुआ है, जिस पर अशोक के चौदह प्रज्ञापनों की प्रति और स्कंदगुप्त के लेख भी उत्कीर्ण हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_1_1",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Consider the following dynasties of ancient India:<br>1. Shunga<br>2. Maurya<br>3. Kushana<br>4. Kanva<br>Which of the following is the correct chronological order of their rule?",
+      "hi": "प्राचीन भारत के निम्नलिखित राजवंशों पर विचार कीजिए:<br>1. शुंग<br>2. मौर्य<br>3. कुषाण<br>4. कण्व<br>निम्नलिखित में से उनके शासन का सही कालानुक्रमिक क्रम कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "2-1-4-3",
+        "1-2-3-4",
+        "2-3-1-4",
+        "2-1-3-4"
+      ],
+      "hi": [
+        "2-1-4-3",
+        "1-2-3-4",
+        "2-3-1-4",
+        "2-1-3-4"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The chronological order of these ancient Indian dynasties is Maurya (321 BCE-184 BCE) followed by Shunga (184 BCE-73 BCE), Kanva (73 BCE-28 BCE), and Kushana (1st to 3rd century CE). Thus, the correct sequence is Maurya -> Shunga -> Kanva -> Kushana (2-1-4-3).",
+      "hi": "प्राचीन भारत के इन राजवंशों का कालानुक्रम इस प्रकार है: मौर्य (लगभग 321 ई.पू. से 184 ई.पू.), शुंग (लगभग 184 ई.पू. से 73 ई.पू.), कण्व (लगभग 73 ई.पू. से 28 ई.पू.) तथा कुषाण (पहली से तीसरी शताब्दी ईस्वी)। अतः सही क्रम 2-1-4-3 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_2_2",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Copperplate inscriptions indicate that the kings of Bihar in ancient times had contact with:",
+      "hi": "ताम्रपत्र लेख दर्शाते हैं कि प्राचीन काल में बिहार के राजाओं का संपर्क था-"
+    },
+    "options": {
+      "en": [
+        "Burma",
+        "Thailand",
+        "Cambodia",
+        "Java-Sumatra"
+      ],
+      "hi": [
+        "बर्मा से",
+        "थाईलैंड से",
+        "कंबोडिया से",
+        "जावा-सुमात्रा से"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Pala ruler Devapala was a follower of Buddhism and was called 'Paramasougat' in inscriptions. At the request of the Shailendra dynasty king Balputradeva of Java, he granted five villages for the construction of a Buddhist monastery at Nalanda.",
+      "hi": "पालवंशी शासक देवपाल बौद्ध मतानुयायी था और उसे लेखों में 'परमसौगात' कहा गया है। उसने जावा के शैलेंद्र वंशी शासक बालपुत्रदेव के अनुरोध पर नालंदा में बौद्ध विहार बनवाने के लिए पांच गांव दान में दिए थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_3_3",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who was the king of Suvarnabhumi who established a Buddhist monastery at Nalanda and requested Devapala through his ambassador to grant five villages for its maintenance?",
+      "hi": "सुवर्णभूमि का वह राजा कौन था, जिसने नालंदा में एक बौद्ध विहार की स्थापना की तथा उसके रख-रखाव हेतु अपने दूत द्वारा देवपाल से पांच गांव दान में देने के लिए प्रार्थना की?"
+    },
+    "options": {
+      "en": [
+        "Dharanindra",
+        "Sangram Dhananjaya",
+        "Balputradeva",
+        "Chudamani Varma",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "धरणीन्द्र",
+        "संग्राम धनंजय",
+        "बालपुत्रदेव",
+        "चूड़ामणिवर्मन",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Balputradeva, the Shailendra king of Suvarnabhumi (Java-Sumatra), sent an ambassador to the Pala king Devapala requesting him to grant five villages for the upkeep of the Buddhist monastery built at Nalanda.",
+      "hi": "सुवर्णभूमि (जावा-सुमात्रा) के शैलेंद्रवंशी शासक बालपुत्रदेव ने अपने दूत के माध्यम से पाल शासक देवपाल से नालंदा में निर्मित बौद्ध विहार के रख-रखाव के लिए पांच गांव दान देने की प्रार्थना की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_4_4",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II:<br>List-I (Ancient Site of India) —<br>List-II (Present State)<br>A. Karnasuvarna — 1. Maharashtra<br>B. Pragjyotisha —<br>2. Gujarat<br>C. Girnar —<br>3. West Bengal<br>D. Pratishthan —<br>4. Assam<br>Select the correct answer using the code given below:",
+      "hi": "सूची-I को<br>सूची-II के साथ सुमेलित कीजिए:<br>सूची-I (प्राचीन भारत के स्थल) —<br>सूची-II (वर्तमान में किस राज्य में)<br>A. कर्णसुवर्ण — 1. महाराष्ट्र<br>B. प्राग्ज्योतिष —<br>2. गुजरात<br>C. गिरनार —<br>3. पश्चिम बंगाल<br>D. प्रतिष्ठान —<br>4. असम<br>नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "options": {
+      "en": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-3, B-2, C-4, D-1",
+        "A-4, B-2, C-1, D-3"
+      ],
+      "hi": [
+        "(a) 4 3 1 2",
+        "(b) 3 4 2 1",
+        "(c) 3 2 4 1",
+        "(d) 4 2 1 3"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Karnasuvarna is located in Murshidabad district, West Bengal. Pragjyotisha/Kamarupa corresponds to Assam. Girnar is located in Gujarat, and Pratishthan (Paithan) is situated on the banks of the Godavari river in Chhatrapati Sambhajinagar district, Maharashtra.",
+      "hi": "कर्णसुवर्ण पश्चिम बंगाल के मुर्शिदाबाद जिले में स्थित है। प्राग्ज्योतिष असम से संबंधित है। गिरनार गुजरात में तथा प्रतिष्ठान (पैठन) महाराष्ट्र के छत्रपति संभाजीनगर (औरंगाबाद) जिले में गोदावरी नदी के तट पर स्थित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_6_6",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "According to the Sanskrit inscription composed around the second century, who repaired the Sudarshana lake, an artificial reservoir?",
+      "hi": "दूसरी शताब्दी के आस-पास रचित संस्कृत के शिलालेख के अनुसार, सुदर्शन झील, एक कृत्रिम जलाशय, की मरम्मत किसने की थी?"
+    },
+    "options": {
+      "en": [
+        "Harsa",
+        "Kanishka",
+        "Rudradaman",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "हर्ष",
+        "कनिष्क",
+        "रुद्रदामन",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Rudradaman I's Junagadh inscription (130-150 CE) provides information regarding the construction and repair of the dam of Sudarshana lake in Gujarat.",
+      "hi": "रुद्रदामन प्रथम (130-150 ई.) के जूनागढ़ अभिलेख से सुदर्शन झील के बांध के निर्माण तथा पुनर्निर्माण की सूचना प्राप्त होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_7_7",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who among the following first issued gold coins on a large scale?",
+      "hi": "इनमें से किसने सर्वप्रथम व्यापक पैमाने पर स्वर्ण मुद्रा का प्रचलन किया?"
+    },
+    "options": {
+      "en": [
+        "Pushyamitra Shunga",
+        "Menander",
+        "Vima Kadphises",
+        "Gautamiputra Satakarni",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पुष्यमित्र शुंग",
+        "मेनांडर",
+        "विम कडफिसेस",
+        "गौतमीपुत्र सातकर्णी",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The introduction of gold coins on a large scale by the Kushan rulers was their most important contribution to the Indian subcontinent. Kushan ruler Vima Kadphises is credited with the widespread issuance of gold coins.",
+      "hi": "कुषाण शासकों द्वारा व्यापक पैमाने पर स्वर्ण मुद्रा का प्रचलन प्रारंभ करना उनका सबसे महत्वपूर्ण योगदान था, और कुषाण शासक विम कडफिसेस को इसका श्रेय प्राप्त है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_8_8",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "A large number of lead coins were issued in the pre-Gupta period by:",
+      "hi": "पूर्वगुप्तकाल में सीसे के सिक्‍कों की एक बड़ी संख्या जारी की गई-"
+    },
+    "options": {
+      "en": [
+        "Satavahanas",
+        "Shakas",
+        "Kushanas",
+        "Mauryas",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सातवाहनों द्वारा",
+        "शकों द्वारा",
+        "कुषाणों द्वारा",
+        "मौर्यों द्वारा",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "In the pre-Gupta period, a large number of lead coins were issued by the Satavahana rulers. The Satavahana dynasty was founded by Simuk, and their capital was Pratishthan or Paithan.",
+      "hi": "पूर्व गुप्तकाल में सीसे के सिक्कों की एक बड़ी संख्या सातवाहन शासकों द्वारा जारी की गई थी, जिसकी स्थापना सिमुक ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_9_9",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which dynasty ruled India after the Shunga dynasty?",
+      "hi": "शुंग वंश के बाद किस वंश ने भारत पर राज किया?"
+    },
+    "options": {
+      "en": [
+        "Satavahana",
+        "Kushana",
+        "Kanva",
+        "Gupta"
+      ],
+      "hi": [
+        "सातवाहन",
+        "कुषाण",
+        "कनवा (कण्व)",
+        "गुप्त"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Devabhuti, the last ruler of the Shunga dynasty, was killed by his minister Vasudeva, who founded the Kanva (or Kanvayana) dynasty. Like the Shungas, this was also a Brahmana dynasty.",
+      "hi": "शुंग वंश का अंतिम राजा देवभूति अपने अमात्य वासुदेव द्वारा मारा गया, जिसने कण्व (कण्वारन) वंश की नींव डाली।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_10_1",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam",
+      "date": "2022",
+      "shift": "Pre"
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "Pre",
+    "q": {
+      "en": "Which Gupta ruler attained power by killing his elder brother?",
+      "hi": "किस गुप्त शासक ने अपने बड़े भाई की हत्या कर सत्ता प्राप्त की?"
+    },
+    "options": {
+      "en": [
+        "Shri Gupta",
+        "Samudragupta",
+        "Chandragupta II",
+        "Skandagupta",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "श्रीगुप्त",
+        "समुद्रगुप्त",
+        "चंद्रगुप्त द्वितीय",
+        "स्कंदगुप्त",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "After Samudragupta, Ramagupta became ruler, but due to his failure against Shaka invasions, his younger brother Chandragupta II killed him, married his wife Dhruvadevi, and defeated the Shakas.",
+      "hi": "समुद्रगुप्त के पश्चात रामगुप्त शासक बना, किंतु शकों के विरुद्ध सक्षम विरोध न कर पाने के कारण उसके भाई चंद्रगुप्त द्वितीय ने उसकी हत्या कर उसकी पत्नी ध्रुवदेवी से विवाह कर लिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_11_2",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who is called the 'Napoleon of Ancient India'?",
+      "hi": "‘प्राचीन भारत का नेपोलियन’ किसे कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Chandragupta Maurya",
+        "Pushyamitra",
+        "Kanishka",
+        "Samudragupta"
+      ],
+      "hi": [
+        "चंद्रगुप्त मौर्य",
+        "पुष्यमित्र",
+        "कनिष्क",
+        "समुद्रगुप्त"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Historian Vincent Smith, impressed by the military achievements and conquests of Samudragupta in his book 'Early History of India', described him as the 'Napoleon of India'.",
+      "hi": "इतिहासकार विंसेंट स्मिथ ने अपनी रचना 'द अर्ली हिस्ट्री ऑफ इंडिया' में समुद्रगुप्त की वीरता एवं विजयों से प्रभावित होकर उसे 'भारतीय नेपोलियन' की संज्ञा दी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p18_12_3",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "The Gupta emperor who defeated the 'Hunas' was:",
+      "hi": "गुप्त सम्राट, जिसने ‘हूणों’ को पराजित किया, था-"
+    },
+    "options": {
+      "en": [
+        "Samudragupta",
+        "Chandragupta II",
+        "Skandagupta",
+        "Ramagupta"
+      ],
+      "hi": [
+        "समुद्रगुप्त",
+        "चंद्रगुप्त द्वितीय",
+        "स्कंदगुप्त",
+        "रामगुप्त"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The first Huna invasion of India took place during the reign of Gupta emperor Skandagupta around 455 CE, where they were decisively defeated by Skandagupta.",
+      "hi": "हूणों का पहला भारतीय आक्रमण गुप्त सम्राट स्कंदगुप्त के शासनकाल में (लगभग 455 ई. में) हुआ था तथा स्कंदगुप्त के हाथों वे बुरी तरह परास्त हुए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p19_1_4",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of Nalanda University?",
+      "hi": "नालंदा विश्वविद्यालय का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Chandragupta Vikramaditya",
+        "Kumaragupta",
+        "Dharmapala",
+        "Pushyagupta"
+      ],
+      "hi": [
+        "चंद्रगुप्त विक्रमादित्य",
+        "कुमारगुप्त",
+        "धर्मपाल",
+        "पुष्यगुप्त"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to Hiuen Tsang, the founder of Nalanda University was Sakraditya, who is identified with the Gupta ruler Kumaragupta I (415-455 AD). He bore the famous title 'Mahendraditya'.",
+      "hi": "ह्वेनसांग के अनुसार, नालंदा विश्वविद्यालय का संस्थापक 'शक्रादित्य' था, जिसकी पहचान गुप्त शासक कुमारगुप्त प्रथम (415-455 ई.) से की जाती है। इनकी प्रसिद्ध उपाधि 'महेंद्रादित्य' थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p19_2_5",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "The era of the establishment of Nalanda University is -",
+      "hi": "नालंदा विश्वविद्यालय के स्थापना का युग है-"
+    },
+    "options": {
+      "en": [
+        "Maurya",
+        "Kushan",
+        "Gupta",
+        "Pala"
+      ],
+      "hi": [
+        "मौर्य",
+        "कुषाण",
+        "गुप्त",
+        "पाल"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nalanda University came into existence during the middle of the fifth century under the patronage of the Gupta rulers, specifically founded by Kumaragupta I.",
+      "hi": "पाँचवीं शताब्दी के मध्य, गुप्त शासकों के समय में नालंदा विश्वविद्यालय अस्तित्व में आया जिसकी स्थापना कुमारगुप्त प्रथम ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p19_3_6",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not a teacher at Nalanda University?",
+      "hi": "निम्नलिखित में से कौन नालंदा विश्वविद्यालय में आचार्य नहीं थे?"
+    },
+    "options": {
+      "en": [
+        "Nagarjuna",
+        "Kautilya",
+        "Shilabhadra",
+        "Shantirakshita"
+      ],
+      "hi": [
+        "नागार्जुन",
+        "कौटिल्य",
+        "शीलभद्र",
+        "शांतिरक्षित"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Kautilya (Chanakya) was a scholar of the 4th-3rd century BCE and served as the Prime Minister during the reigns of Chandragupta Maurya and Bindusara. He was associated with Takshashila, whereas Nalanda flourished during the Gupta period.",
+      "hi": "कौटिल्य (चाणक्य) चौथी-तीसरी शताब्दी ई.पू. के आचार्य तथा मौर्य सम्राट चंद्रगुप्त मौर्य तथा बिंदुसार के कार्यकाल में प्रधानमंत्री एवं अर्थशास्त्र के रचयिता थे। वे तक्षशिला से संबद्ध आचार्य थे, जबकि नालंदा का विकास गुप्त काल में हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p19_4_7",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Why was Nalanda University world famous?",
+      "hi": "नालंदा विश्वविद्यालय किसलिए विश्व प्रसिद्ध था?"
+    },
+    "options": {
+      "en": [
+        "Medical Science",
+        "Logic",
+        "Buddhist Philosophy",
+        "Chemistry"
+      ],
+      "hi": [
+        "चिकित्सा विज्ञान",
+        "तर्कशास्त्र",
+        "बौद्ध धर्म दर्शन",
+        "रसायन विज्ञान"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nalanda University was world-famous for the study of Buddhist philosophy. Chinese traveler Hiuen Tsang visited India to study here.",
+      "hi": "नालंदा विश्वविद्यालय बौद्ध दर्शन के अध्ययन के लिए विश्व प्रसिद्ध था। यहाँ पर अध्ययन के लिए चीनी यात्री ह्वेनसांग भारत आया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p19_5_8",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Given below are two statements, one labeled as<br>Assertion (A) and the other as<br>Reason (R):<br>Assertion (A): Nalanda Mahavihara declined by the end of the twelfth century.<br>Reason (R): Mahavihara stopped receiving royal patronage.<br>Select the correct answer from the following options:",
+      "hi": "नीचे दो वक्तव्य दिए गए हैं, जिनमें एक<br>कथन (A) और दूसरा<br>कारण (R) है, दोनों को ध्यानपूर्वक पढ़ें-<br>कथन (A) : बारहवीं शताब्दी के अंत तक नालंदा महाविहार का पतन हो गया।<br>कारण (R) : महाविहार को राजकीय प्रश्रय मिलना बंद हो गया था।<br>उपर्युक्त दोनों वक्तव्यों के संदर्भ में निम्नलिखित में से कौन सा/से सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "hi": [
+        "दोनों (A) और (R) सही हैं और (R), (A) की सही व्याख्या करता है।",
+        "दोनों (A) और (R) सही हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है।",
+        "(A) सही है, परंतु (R) गलत है।",
+        "(A) गलत है, परंतु (R) सही है।"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Nalanda declined primarily due to Muslim invasions in the late 12th century. Meanwhile, the Pala rulers patronized Vikramshila University, which also reduced Nalanda's relative importance, making (R) a true fact but not the correct explanation for its destruction.",
+      "hi": "बारहवीं सदी के अंतिम दशक में मुस्लिम आक्रमण के फलस्वरूप नालंदा महाविहार का पतन हो गया। बंगाल के पाल शासकों द्वारा विक्रमशिला विश्वविद्यालय को संरक्षण देने के फलस्वरूप नालंदा का महत्व घटने लगा था, अतः दोनों कथन सत्य हैं पर कारण सही व्याख्या नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p19_6_9",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements:<br>1. Faxian was a Chinese pilgrim who visited India during the reign of Harsha.<br>2. Xuanzang was a Chinese Buddhist monk who toured India during the reign of Chandragupta II.<br>Which of the statements given above is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए -<br>1. फाह्यान एक चीनी तीर्थयात्री था, जो हर्ष के शासनकाल के दौरान भारत आया था।<br>2. ह्वेनसांग एक चीनी बौद्ध भिक्षु थे, जिन्होंने चंद्रगुप्त द्वितीय के शासनकाल के दौरान भारत का दौरा किया था।<br>उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "None of the above"
+      ],
+      "hi": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Faxian visited India during the reign of Chandragupta II, while Xuanzang visited India during the reign of Emperor Harsha. Therefore, both statements 1 and 2 are incorrect.",
+      "hi": "फाह्यान चंद्रगुप्त द्वितीय के शासनकाल में भारत आया था, जबकि ह्वेनसांग सम्राट हर्ष के शासनकाल के दौरान भारत आया था। अतः दोनों कथन (1) और (2) गलत हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_1_10",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "The famous Chinese traveler Faxian visited India during the reign of whom?",
+      "hi": "प्रसिद्ध चीनी यात्री फाह्यान ने किसके शासनकाल में भारत की यात्रा की?"
+    },
+    "options": {
+      "en": [
+        "Chandragupta I",
+        "Chandragupta II",
+        "Ramagupta",
+        "Sri Gupta",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "चंद्रगुप्त I",
+        "चंद्रगुप्त II",
+        "रामगुप्त",
+        "श्रीगुप्त",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Faxian was a Chinese pilgrim who visited India during the reign of Chandragupta II (Vikramaditya) and wrote a detailed account of the life of the people.",
+      "hi": "फाह्यान एक चीनी यात्री था, जिसने चंद्रगुप्त द्वितीय के शासनकाल के दौरान भारत की यात्रा की थी और यहाँ के लोगों के जीवन का विस्तृत विवरण लिखा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_2_11",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "The Chinese traveler 'Song Yun' visited India from:",
+      "hi": "चीनी यात्री 'सुंग युन' ने भारत की यात्रा की थी-"
+    },
+    "options": {
+      "en": [
+        "515 AD to 520 AD",
+        "525 AD to 529 AD",
+        "545 AD to 552 AD",
+        "592 AD to 597 AD",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "515 ई. से 520 ई.",
+        "525 ई. से 529 ई.",
+        "545 ई. से 552 ई.",
+        "592 ई. से 597 ई.",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Chinese traveler Song Yun visited India from 518 AD to 521 AD and returned to China with a collection of Buddhist texts after three years of travel.",
+      "hi": "चीनी यात्री सुंग युन ने 518 ई. से 521 ई. तक भारत की यात्रा की थी तथा तीन वर्षों की यात्रा के उपरांत बौद्ध ग्रंथों की प्रतियां एकत्रित कर चीन लौटा था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_3_12",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The gradual decline of cities was an important feature of which period?",
+      "hi": "नगरों का क्रमिक पतन किस काल की एक महत्वपूर्ण विशेषता थी?"
+    },
+    "options": {
+      "en": [
+        "Gupta period",
+        "Pratihar period",
+        "Rashtrakuta period",
+        "Satavahana period"
+      ],
+      "hi": [
+        "गुप्तकाल",
+        "प्रतिहार युग",
+        "राष्ट्रकूट",
+        "सातवाहन युग"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the Gupta period, cities witnessed a gradual decline as many prosperous towns in the Gangetic valley were either abandoned or experienced urban decay.",
+      "hi": "गुप्तकाल में नगर क्रमिक पतन की ओर अग्रसर हुए और गंगा घाटी के अनेक समृद्ध नगरों का ह्रास होने लगा।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_4_13",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following ports was used for North Indian trade during the Gupta period?",
+      "hi": "निम्नलिखित में से कौन-सा बंदरगाह गुप्तकाल में उत्तर भारतीय व्यापार के लिए उपयोग किया जाता था?"
+    },
+    "options": {
+      "en": [
+        "Kalyan",
+        "Tamralipti",
+        "Bharuch",
+        "Cambay",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कल्याण",
+        "ताम्रलिप्ति",
+        "भड़ौच",
+        "कैम्बे",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "During the Gupta period, Tamralipti in Bengal was the main port for trade with South-East Asia, China, and Sri Lanka, while Bharuch, Kalyan, and Cambay served western trade.",
+      "hi": "गुप्तकाल में ताम्रलिप्ति बंगाल का प्रमुख बंदरगाह था, तथा भृगुकच्छ (भड़ौच), कल्याण और कैम्बे से भी पश्चिमी देशों के साथ समुद्री व्यापार होता था, अतः एक से अधिक विकल्प सही हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_5_14",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which ruling dynasty granted the maximum number of villages to temples and brahmans?",
+      "hi": "किस शासक वंश ने मंदिरों एवं ब्राह्मणों को सबसे अधिक ग्राम अनुदान में दिया था?"
+    },
+    "options": {
+      "en": [
+        "Gupta dynasty",
+        "Pal dynasty",
+        "Rashtrakuta dynasty",
+        "Pratihar dynasty"
+      ],
+      "hi": [
+        "गुप्त वंश",
+        "पाल वंश",
+        "राष्ट्रकूट",
+        "प्रतिहार"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The rulers of the Gupta dynasty made the highest number of land and village grants to temples and brahmans, transferring revenue rights along with the land.",
+      "hi": "गुप्त वंश के शासकों ने मंदिरों एवं ब्राह्मणों को सबसे अधिक ग्राम अनुदान में दिए थे, जिससे भूमि से उत्पन्न होने वाली आय भी ग्रहीता को सौंप दी जाती थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_6_15",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "42nd BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "42nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "What was the rate of land revenue in the Gupta period?",
+      "hi": "गुप्त युग में भूमि राजस्व की दर क्या थी?"
+    },
+    "options": {
+      "en": [
+        "1/4th of the produce",
+        "1/6th of the produce",
+        "1/8th of the produce",
+        "1/2 of the produce"
+      ],
+      "hi": [
+        "उपज का चौथा भाग",
+        "उपज का छठा भाग",
+        "उपज का आठवां भाग",
+        "उपज का आधा भाग"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During the Gupta period, cultivators paid one-sixth of their produce as land revenue, which was known as Bhagakara or Udranga.",
+      "hi": "गुप्त काल में कृषकों को अपनी उपज का छठा भाग (षष्ठांश) राजा को कर के रूप में देना पड़ता था, जिसे 'भागकर' अथवा 'उद्रंग' कहा जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_7_16",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is the rate of land revenue in the Dharmashastras?",
+      "hi": "धर्मशास्त्रों में भू-राजस्व की दर क्या है?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "1/4",
+        "1/6",
+        "1/8"
+      ],
+      "hi": [
+        "1/3",
+        "1/4",
+        "1/6",
+        "1/8"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "According to almost all ancient Dharmashastras, the standard rate of land revenue was fixed at one-sixth (1/6th) of the total agricultural produce.",
+      "hi": "प्रायः सभी धर्मशास्त्रों में भू-राजस्व की निर्धारित दर 1/6 (उपज का छठा भाग) थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_8_17",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "62nd BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": ""
+    },
+    "exams": [
+      "62nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2016",
+    "shift": "",
+    "q": {
+      "en": "Which type of land was called 'Aprahat'?",
+      "hi": "किस प्रकार की भूमि को ‘अप्रहत’ कहा जाता था?"
+    },
+    "options": {
+      "en": [
+        "Uncultivated forest land",
+        "Irrigated land",
+        "Dense forest land",
+        "Cultivated land",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बिना जोती हुई जंगली भूमि",
+        "सिंचित भूमि",
+        "घने जंगल वाली भूमि",
+        "जोती हुई भूमि",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Uncultivated virgin land where farming had not been done was termed as 'Aprahat' in the Gupta revenue administration system.",
+      "hi": "बिना जोती हुई भूमि (वह भूमि जिस पर खेती न की गई हो) को गुप्तकालीन राजस्व व्यवस्था में 'अप्रहत भूमि' कहा जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p20_9_18",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Consider the types of land according to Amarakosha:<br>(A) Urvara - Fertile<br>(B) Maru - Desert<br>(C) Shadbala - Grass<br>(D) Devamatrika - Rain-fed<br>Which of the following is/are correct?",
+      "hi": "अमरकोश के अनुसार भूमि के प्रकारों पर विचार करें -<br>(A) उर्वरा-उपजाऊ<br>(B) मरु-रेगिस्तान<br>(C) शादबला-घास<br>(D) देवमातृक-वर्षा से सिंचित<br>निम्न में से कौन-सा सही है?"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (B)",
+        "Both (C) and (D)",
+        "(B), (C) and (D)",
+        "More than one of the above"
+      ],
+      "hi": [
+        "(A) और (B) दोनों",
+        "(C) और (D) दोनों",
+        "(B), (C) और (D)",
+        "उपर्युक्त में एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the ancient lexicon Amarakosha, various classifications of land are mentioned including Urvara (fertile), Maru (desert), Shadbala (grassy), and Devamatrika (rain-fed), making multiple options correct.",
+      "hi": "अमरकोश के अनुसार उर्वरा (उपजाऊ), मरु (रेगिस्तान), शादबला (घास वाली भूमि) तथा देवमातृक (वर्षा पर आधारित सिंचित भूमि) सभी वर्गीकरण सही हैं, अतः एक से अधिक विकल्प सही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p21_1_19",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who was the author of the famous Allahabad Prasasti?",
+      "hi": "प्रसिद्ध 'इलाहाबाद प्रशस्ति' का लेखक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Kalidasa",
+        "Harishena",
+        "Ravikirti",
+        "Shudraka",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कालिदास",
+        "हरिषेण",
+        "रविकीर्ति",
+        "शूद्रक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The author of the Allahabad Prasasti was Harishena. He composed a eulogistic account of Samudragupta on the Ashoka pillar at Allahabad (Prayagraj).",
+      "hi": "प्रसिद्ध इलाहाबाद प्रशस्ति का लेखक हरिषेण था। हरिषेण ने इलाहाबाद के अशोक स्तंभ पर समुद्रगुप्त के विषय में प्रशंसात्मक वर्णन प्रस्तुत किया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p21_2_20",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "The rulers of which of the following dynasties have been called 'Sripamvatiya' in the Puranas?",
+      "hi": "निम्नलिखित में से किस वंश के शासकों को पुराणों में 'श्रीपर्वतीय' कहा गया है?"
+    },
+    "options": {
+      "en": [
+        "Vakataka",
+        "Ikshvaku",
+        "Shaka",
+        "Kharavela",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "वाकाटक",
+        "इक्ष्वाकु",
+        "शक",
+        "खारवेल",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The rulers of the Ikshvaku dynasty were called 'Sripamvatiya' (rulers of the Sripamvata region) and 'Andhrabhritya' in the Puranas. Initially, they were feudatories of the Satavahanas.",
+      "hi": "इक्ष्वाकु वंश के शासकों को पुराणों में 'श्रीपर्वतीय' (श्रीपर्वत क्षेत्र का शासक) तथा 'आंध्रभृत्य' कहा गया है। पहले वे सातवाहनों के सामंत थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p21_3_21",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Consider the following about King 'Pravarsena':<br>(A) He was the actual founder of the Vakataka dynasty.<br>(B) His empire extended from Bundelkhand in the north to Hyderabad in the south.<br>(C) He became the successor of his father Vindhyashakti.<br>(D) He is mentioned in the Puranas.<br>Which of the following statements is/are correct?",
+      "hi": "राजा 'प्रवरसेन' के बारे में निम्नलिखित पर विचार करें -<br>(A) वह वाकाटक वंश का वास्तविक संस्थापक था।<br>(B) उनका साम्राज्य उत्तर में बुंदेलखंड से लेकर दक्षिण में हैदराबाद तक था।<br>(C) वह अपने पिता विंध्यशक्ति के उत्तराधिकारी बने।<br>(D) उनका उल्लेख पुराणों में मिलता है।<br>निम्नलिखित में से कौन-सा कथन सही है?"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (B)",
+        "Both (A) and (C)",
+        "Both (B), (C) and (D)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "(A) और (B) दोनों",
+        "(A) और (C) दोनों",
+        "(B), (C) और (D)",
+        "उपर्युक्त में एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Vindhyashakti I was the founder of the Vakataka dynasty, and his son Pravarsena I was the actual founder. His empire extended from the Vindhyas to the Deccan, and he performed four Ashvamedha sacrifices and is referred to as 'Pravira' in the Puranas. Thus, all given statements are correct.",
+      "hi": "वाकाटक वंश का संस्थापक विंध्यशक्ति I था, जिसका उत्तराधिकारी प्रवरसेन I था, जिसे वाकाटक वंश का वास्तविक संस्थापक भी कहा जाता है। पुराणों में उसे 'प्रवीर' कहा गया है। अतः सभी विकल्प सत्य हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p21_4_22",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Huna king Toramana was defeated by which Aulikara king?",
+      "hi": "हूण राजा तोरमाण किस औलिकर राजा द्वारा पराजित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Yashodharman",
+        "Prakaladharman (Prakakdharman)",
+        "Rajyavardhana",
+        "Vishnuvardhana",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "यशोवर्मन",
+        "प्रकाशधर्मन",
+        "राज्यवर्धन",
+        "विष्णुवर्धन",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Huna king Toramana was defeated by the Aulikara king Prakashadharman. Toramana was succeeded by his son Mihirakula.",
+      "hi": "हूण राजा तोरमाण औलिकर राजा प्रकाशधर्मन द्वारा पराजित किया गया था। तोरमाण ने अपने पुत्र मिहिरकुल को अपना उत्तराधिकारी नियुक्त किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p21_5_23",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who established the Vardhana dynasty?",
+      "hi": "वर्धन राजवंश की स्थापना किसने की?"
+    },
+    "options": {
+      "en": [
+        "Pushyabhuti",
+        "Rajyavardhana",
+        "Adityavardhana",
+        "Prabhakarvardhana",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "पुष्यभूति",
+        "राज्यवर्धन",
+        "आदित्यवर्धन",
+        "प्रभाकरवर्धन",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to Banabhatta's Harshacharita, the Vardhana dynasty was founded by a person named Pushyabhuti at Thanesar/Sthaneshvara.",
+      "hi": "बाणभट्ट की रचना हर्षचरित के अनुसार, वर्धन वंश की स्थापना पुष्यभूति नामक व्यक्ति ने थानेश्वर/स्थानेश्वर में की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p21_6_24",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Poet Bana was a resident of -",
+      "hi": "कवि बाण, निवासी था-"
+    },
+    "options": {
+      "en": [
+        "Pataliputra",
+        "Thanesar",
+        "Bhojpur",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "पाटलिपुत्र का",
+        "थानेश्वर का",
+        "भोजपुर का",
+        "उपर्युक्त में कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "There is considerable debate among scholars regarding the birthplace of Banabhatta. According to some scholars, he was born in a village named Pritikuta situated on the banks of the Sone River in Bihar.",
+      "hi": "बाणभट्ट के जन्म स्थान को लेकर विद्वानों के मध्य काफी मतभेद देखने को मिलता है। कुछ विद्वानों के अनुसार उनका जन्म बिहार में सोन नदी के किनारे अवस्थित प्रीतिकुटा नामक गांव में हुआ था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p22_1_25",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Which Chinese traveler visited India during the reign of Harshavardhana?",
+      "hi": "हर्षवर्धन के शासनकाल में किस चीनी यात्री ने भारत की यात्रा की थी?"
+    },
+    "options": {
+      "en": [
+        "Fa-Hien",
+        "Hiuen Tsang",
+        "I-Tsing",
+        "Taranath"
+      ],
+      "hi": [
+        "फाह्यान",
+        "ह्वेनसांग",
+        "इत्सिंग",
+        "तारानाथ"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Chinese traveler Hiuen Tsang visited India during the reign of Harshavardhana with the objective of studying Buddhist scriptures and visiting sacred places. He documented his travels in his book 'Si-Yu-Ki'.",
+      "hi": "हर्षवर्धन के समय चीनी यात्री ह्वेनसांग भारत आया था, जिसकी मुख्य इच्छा बौद्ध ग्रंथों का अध्ययन करना और पवित्र स्थानों को देखना थी। उसने अपनी यात्रा का विवरण अपनी पुस्तक 'सी-यू-की' में लिखा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p22_2_26",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "In which university did the Chinese traveler Hiuen Tsang study?",
+      "hi": "चीनी यात्री ह्वेनसांग ने किस विश्वविद्यालय में अध्ययन किया था?"
+    },
+    "options": {
+      "en": [
+        "Taxila",
+        "Vikramshila",
+        "Magadh",
+        "Nalanda"
+      ],
+      "hi": [
+        "तक्षशिला",
+        "विक्रमशिला",
+        "मगध",
+        "नालंदा"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Hiuen Tsang visited Nalanda University in 637 AD, where the chancellor was Acharya Shilabhadra. He stayed there for about 15 months to study Yogashastra.",
+      "hi": "ह्वेनसांग 637 ई. में नालंदा विश्वविद्यालय गया था, जहाँ के कुलपति आचार्य शीलभद्र थे। उसने वहाँ लगभग 15 महीने रहकर योगशास्त्र का अध्ययन किया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p22_3_27",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which city was most famous for the production of cotton textiles during Hiuen Tsang's visit to India?",
+      "hi": "ह्वेनसांग की भारत में यात्रा के समय सूती कपड़ों के उत्पादन के लिए सबसे प्रसिद्ध नगर था-"
+    },
+    "options": {
+      "en": [
+        "Varanasi",
+        "Mathura",
+        "Pataliputra",
+        "Kanchi"
+      ],
+      "hi": [
+        "वाराणसी",
+        "मथुरा",
+        "पाटलिपुत्र",
+        "कांची"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the Chinese traveler Hiuen Tsang, Mathura was famous for the production of cotton garments at that time, while Varanasi was renowned for silk textiles.",
+      "hi": "चीनी यात्री ह्वेनसांग के अनुसार, उस समय मथुरा सूती वस्त्रों के उत्पादन के लिए सबसे प्रसिद्ध था, जबकि वाराणसी रेशमी वस्त्रों के लिए जाना जाता था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p22_4_28",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following rulers ruled over Assam during the time of Harshavardhana?",
+      "hi": "निम्नलिखित में से किस शासक ने हर्ष के समय असम पर शासन किया था?"
+    },
+    "options": {
+      "en": [
+        "Asawad Jahan",
+        "Bhaskar Varman",
+        "Raja Dahir",
+        "More than one of the above"
+      ],
+      "hi": [
+        "असवद जहां",
+        "भास्कर वर्मन",
+        "राजा दाहिर",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Bhaskaravarman was the ruler of the Varman dynasty in Kamarupa (Assam) during the time of Harshavardhana and was a close ally of Harsha.",
+      "hi": "भास्करवर्मन हर्ष के समकालीन कामरूप (असम) के वर्मन राजवंश का शासक था और हर्षवर्धन का मित्र एवं सहयोगी था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p22_5_29",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which ruler of India during the 7th century AD is known for the patronage of Buddhism and cultural activities?",
+      "hi": "7वीं शताब्दी ई. के दौरान भारत का कौन शासक था, जो बौद्ध धर्म के संरक्षण और सांस्कृतिक गतिविधियों के समर्थन के लिए जाना जाता था?"
+    },
+    "options": {
+      "en": [
+        "Ashoka the Great",
+        "Harsha",
+        "Chandragupta Maurya",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "अशोक महान",
+        "हर्ष",
+        "चन्द्रगुप्त मौर्य",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "King Harsha (Harshavardhana) of the Pushyabhuti dynasty ruled during the 7th century AD and is renowned for his patronage of Buddhism, literature, and cultural activities.",
+      "hi": "पुष्यभूति वंश का शासक हर्षवर्धन (हर्ष) 7वीं शताब्दी में शासन करता था और बौद्ध धर्म के संरक्षण तथा सांस्कृतिक कलाओं के लिए अत्यधिक प्रसिद्ध था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p22_6_30",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC TRE 3.0",
+      "stage": "Teacher",
+      "date": "July 2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC TRE 3.0"
+    ],
+    "stage": "Teacher",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which important school of Indian philosophy, focusing on logical reasoning and debate, developed during the Gupta-Vakataka era?",
+      "hi": "गुप्त-वाकाटक युग में तार्किक तर्क और बहस पर ध्यान केंद्रित करते हुए भारतीय दर्शन के किस महत्वपूर्ण स्कूल का विकास हुआ?"
+    },
+    "options": {
+      "en": [
+        "Vaisheshika",
+        "Mimamsa",
+        "Nyaya",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वैशेषिक",
+        "मीमांसा",
+        "न्याय",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Nyaya school of Indian philosophy, which focuses heavily on logical reasoning, debate, and epistemology, developed during the Gupta-Vakataka period. It was founded by Sage Gautama.",
+      "hi": "गुप्त-वाकाटक काल में न्याय दर्शन का विकास हुआ, जो तार्किक तर्क, बहस और प्रमाण शास्त्र पर विशेष बल देता है। न्याय दर्शन के संस्थापक महर्षि गौतम हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p23_1_31",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who among the following was the first to explain that sunrise and sunset occur daily due to the rotation of the Earth on its axis?",
+      "hi": "इनमें से किसने पहली बार यह व्याख्या की थी, कि पृथ्वी के अपनी धुरी पर घूमने के कारण प्रतिदिन सूर्योदय एवं सूर्यास्त होता है?"
+    },
+    "options": {
+      "en": [
+        "Aryabhatta",
+        "Bhaskara",
+        "Brahmagupta",
+        "Varahamihira",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "आर्यभट्ट",
+        "भास्कर",
+        "ब्रह्मगुप्त",
+        "वराहमिहिर",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Aryabhatta was the first astronomer to explain that the daily rotation of the Earth on its own axis is the cause of sunrise and sunset. He propounded this scientific truth in his seminal work Aryabhatiya.",
+      "hi": "आर्यभट्ट प्रथम व्यक्ति थे, जिन्होंने यह व्याख्या की थी कि पृथ्वी के अपनी धुरी पर घूमने के कारण ही प्रतिदिन सूर्योदय एवं सूर्यास्त होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p23_2_32",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who among the following is known for his work in the field of medicine during the Gupta period?",
+      "hi": "इनमें से कौन गुप्त काल में औषधि के क्षेत्र में अपने कार्य के लिए जाने जाते हैं?"
+    },
+    "options": {
+      "en": [
+        "Sushruta",
+        "Somila",
+        "Shudraka",
+        "Shaunaka",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "सुश्रुत",
+        "सौमिला",
+        "शूद्रक",
+        "शौनक",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Sushruta is known as the Father of Surgery, but his active period (approx. 1000-600 BC) predates the Gupta period (starting 275 AD) by over a thousand years. Hence, the commission evaluated this question as starred/none of the above.",
+      "hi": "सुश्रुत को 'शल्यक्रिया का जनक' कहा जाता है, जिनका काल गुप्त काल से लगभग 1000 वर्ष पूर्व का था। इसलिए आयोग ने इस प्रश्न को उपर्युक्त में से कोई नहीं माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true,
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p23_3_1",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Who used the Barabar caves as a shelter?",
+      "hi": "बराबर की गुफाओं का उपयोग किसने आश्रयगृह के रूप में किया?"
+    },
+    "options": {
+      "en": [
+        "Ajivikas",
+        "Tharus",
+        "Jains",
+        "Tantriks"
+      ],
+      "hi": [
+        "आजीविकों ने",
+        "थारुओं ने",
+        "जैनों ने",
+        "तांत्रिकों ने"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the Maurya period, rock-cut cave dwellings were carved out for the Ajivika sect by Emperor Ashoka and his grandson Dasharatha. The famous caves in the Barabar hills include Sudama cave and Karn Chopar.",
+      "hi": "मौर्य युग में अशोक तथा उसके पौत्र दशरथ के समय में बराबर तथा नागार्जुनी पहाड़ियों को काटकर आजीविकों के लिए आवास बनाए गए थे, जिनमें सुदामा की गुफा प्रमुख है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p23_4_2",
+    "subject": "History",
+    "topic": "Buddhism & Jainism",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In Indian art, the construction of Stupa, Chaitya, and Vihara is related to which of the following?",
+      "hi": "भारतीय कला में 'स्तूप', 'चैत्य' और 'विहार' का निर्माण निम्नलिखित में से किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Ajivika sect",
+        "Vaishnava sect",
+        "Buddhism",
+        "Shaiva sect"
+      ],
+      "hi": [
+        "आजीवक संप्रदाय",
+        "वैष्णव संप्रदाय",
+        "बौद्ध धर्म",
+        "शैव संप्रदाय"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Stupa, Chaitya, and Vihara are core architectural elements of Buddhism. Stupas contain relics of Buddha, Chaityas serve as prayer halls, and Viharas act as residential quarters for Buddhist monks.",
+      "hi": "भारतीय वास्तुकला में स्तूप, चैत्य और विहार बौद्ध स्थापत्य के प्रमुख तत्व हैं जहाँ स्तूप समाधि स्थल, चैत्य प्रार्थना कक्ष और विहार बौद्ध भिक्षुओं का निवास स्थान होते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p23_6_4",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The Gandhara style of art flourished during the period of:",
+      "hi": "कला की गांधार शैली निम्न समय में फली-फूली-"
+    },
+    "options": {
+      "en": [
+        "Kushanas",
+        "Guptas",
+        "Akbar",
+        "Mauryas"
+      ],
+      "hi": [
+        "कुषाणों के समय",
+        "गुप्तों के समय",
+        "अकबर के समय",
+        "मौर्यों के समय"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Gandhara style of art developed primarily during the rule of the Kushana dynasty. Under this art form, statues of Buddha were extensively created.",
+      "hi": "कला की गांधार शैली का विकास प्रमुख रूप से कुषाणों के समय हुआ, जिसके अंतर्गत बुद्ध की प्रतिमाओं का व्यापक रूप से निर्माण किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p23_7_5",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "In which style is the oldest image of Buddha found?",
+      "hi": "बुद्ध की प्राचीनतम प्रतिमा किस शैली में प्राप्त होती है?"
+    },
+    "options": {
+      "en": [
+        "Gandhara style",
+        "Mathura style",
+        "Maurya style",
+        "Gupta style",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "गांधार शैली",
+        "मथुरा शैली",
+        "मौर्य शैली",
+        "गुप्त शैली",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the Kushana period, a large number of images of Buddha and Bodhisattvas in sitting and standing postures were sculpted under both the Gandhara and Mathura art styles.",
+      "hi": "कुषाण काल में ही गांधार एवं मथुरा कला शैली के तहत बुद्ध एवं बोधिसत्वों की बहुसंख्यक मूर्तियों (बैठी एवं खड़ी स्थिति में) का निर्माण हुआ।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p24_1_6",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "The statues built in the Deogarh temple near Jhansi and the Garhwa temple near Allahabad (Prayagraj) are important remains of which art?",
+      "hi": "झांसी के पास देवगढ़ का मंदिर और इलाहाबाद (प्रयागराज) के पास गढ़वा मंदिर में बनी मूर्तियां किस कला के महत्वपूर्ण अवशेष हैं?"
+    },
+    "options": {
+      "en": [
+        "Maurya art",
+        "Gupta art",
+        "Rashtrakuta art",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "मौर्यकला",
+        "गुप्त कला",
+        "राष्ट्रकूट कला",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Dashavatara Temple of Deogarh, located in the Lalitpur district of Uttar Pradesh, is a Gupta-period temple. Similarly, the Garhwa temple located in the Garhwa fort in Allahabad (Prayagraj) also belongs to the Gupta period.",
+      "hi": "देवगढ़ का दशावतार मंदिर जो वर्तमान में उत्तर प्रदेश के ललितपुर जिले में अवस्थित है, यह गुप्तकालीन मंदिर है। वहीं इलाहाबाद (प्रयागराज) में गढ़वा किले में स्थित गढ़वा मंदिर भी गुप्तकालीन है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p24_2_7",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "The painting of 'Bodhisattva Padmapani' is located at -",
+      "hi": "‘बोधिसत्त्व पद्मपाणि’ की पेंटिंग स्थित है -"
+    },
+    "options": {
+      "en": [
+        "Badami",
+        "Bagh",
+        "Ellora",
+        "Ajanta",
+        "None of the above"
+      ],
+      "hi": [
+        "बादामी में",
+        "बाग में",
+        "एलोरा में",
+        "अजंता में",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The painting of Bodhisattva Padmapani (Avalokiteshvara) is located in Ajanta. This extraordinary mural dates from the 5th to the 6th century AD and is preserved inside a rock-cut Buddhist monastery at Ajanta.",
+      "hi": "बोधिसत्व पद्मपाणि (अवलोकितेश्वर) की पेंटिंग अजंता में स्थित है। यह असाधारण भित्ति चित्र लगभग 5वीं से छठी शताब्दी ई. के मध्य का है, जो अजंता की चट्टानों को काटकर बनाए गए बौद्ध मठ के आंतरिक भाग में सुरक्षित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p24_3_8",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following inscriptions mentions the example of widow-burning (Sati)?",
+      "hi": "निम्नलिखित अभिलेखों में से किसमें विधवा-दहन का उदाहरण उल्‍लिखित है?"
+    },
+    "options": {
+      "en": [
+        "Eran Stone Inscription of Samudragupta",
+        "Eran Pillar Inscription of Budhagupta",
+        "Eran Pillar Inscription of Bhanugupta",
+        "Eran Varaha Inscription of Toramana",
+        "More than one of the above"
+      ],
+      "hi": [
+        "समुद्रगुप्त का एरण पाषाण अभिलेख",
+        "बुधगुप्त का एरण स्तंभ अभिलेख",
+        "भानुगुप्त का एरण स्तंभ अभिलेख",
+        "तोरमाण का एरण वराह अभिलेख",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Bhanugupta's Eran inscription provides the earliest epigraphic evidence of Sati (widow-burning). This inscription mentions the death of Gopraj, a commander of Bhanugupta, in battle and his wife committing Sati upon his death.",
+      "hi": "भानुगुप्त के एरण अभिलेख से विधवा-दहन, अर्थात सती का उदाहरण मिलता है। इस अभिलेख में भानुगुप्त के मंत्री गोपराज के युद्ध में मृत्यु हो जाने के बाद उसकी पत्नी के सती होने का उल्लेख है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p24_4_9",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who were the associates in the construction of Khajuraho temple architecture?",
+      "hi": "खजुराहो मंदिर स्थापत्य के निर्माण में सहयोगी थे-"
+    },
+    "options": {
+      "en": [
+        "Chandelas",
+        "Gurjara-Pratiharas",
+        "Chahamanas",
+        "Paramaras",
+        "None of the above"
+      ],
+      "hi": [
+        "चंदेल",
+        "गुर्जर-प्रतिहार",
+        "चाहमान",
+        "परमार",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Most of the temples of Khajuraho were built between 950-1050 AD during the rule of the Chandela kings. Among these, the Kandariya Mahadeva temple is the most prominent.",
+      "hi": "खजुराहो के अधिकांश मंदिर चंदेल राजाओं के समय 950-1050 ई. के बीच बनाए गए। यहां के मंदिरों में कंदरिया महादेव का मंदिर सर्वोत्तम है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p24_5_10",
+    "subject": "History",
+    "topic": "Art & Architecture (Mughal Period)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Borobudur is the most wonderful stupa in the world, and its sculpture and architecture are a magnificent example of:",
+      "hi": "बराबुदुर विश्व में सबसे अद्भुत स्तूप है और इसकी मूर्ति और मूर्तिकला किसका शानदार उदाहरण है?"
+    },
+    "options": {
+      "en": [
+        "India-Tibet art",
+        "India-Cambodia art",
+        "India-Champa art",
+        "India-Java art",
+        "More than one of the above"
+      ],
+      "hi": [
+        "भारत-तिब्बत कला",
+        "भारत-कंबोडिया कला",
+        "भारत-चंपा कला",
+        "भारत-जावा कला",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Borobudur stupa is located on the island of Java in Indonesia. It is a UNESCO World Heritage site representing classical Indonesian-Buddhist architecture influenced by Indian art.",
+      "hi": "बराबुदुर (बोरोबुदुर) स्तूप इंडोनेशिया के जावा द्वीप में स्थित है। यह यूनेस्को द्वारा मान्यता प्राप्त विश्व विरासत स्थल है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p24_6_11",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "According to Chinese sources, to which Gupta king did the ruler of Sri Lanka, Meghavarmana, send a missionary seeking permission to build a Buddhist temple at Gaya?",
+      "hi": "चीनी स्रोत के अनुसार, श्रीलंका के शासक मेघवर्मन ने गया में बौद्ध मंदिर बनाने की अनुमति के लिए निम्नलिखित में से किस गुप्त राजा के पास एक मिशनरी भेजा था?"
+    },
+    "options": {
+      "en": [
+        "Chandragupta II",
+        "Chandragupta I",
+        "Samudragupta",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "चंद्रगुप्त द्वितीय",
+        "चंद्रगुप्त प्रथम",
+        "समुद्रगुप्त",
+        "इनमें से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Meghavarmana sent an envoy and gifts to Samudragupta seeking permission to build a Buddhist monastery at Bodh Gaya. Samudragupta graciously granted permission to the Buddhist king of Ceylon (Sri Lanka) to build a monastery at Bodh Gaya.",
+      "hi": "मेघवर्मन ने गया में एक बौद्ध मंदिर बनाने की अनुमति के लिए समुद्रगुप्त के पास एक दूत भेजा। समुद्रगुप्त ने सीलोन (श्रीलंका) के बौद्ध राजा मेघवर्मन को बोधगया में एक मठ बनाने की अनुमति दी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_1_1",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who was the founder of the Chola dynasty?",
+      "hi": "चोल वंश का संस्थापक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Vijayalaya",
+        "Karikala",
+        "Aditya I",
+        "Rajaraja I",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "विजयालय",
+        "करिकाल",
+        "आदित्य प्रथम",
+        "राजराज प्रथम",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Chola empire was established by Vijayalaya, who was initially a feudatory chief of the Pallavas. He captured Thanjavur in approximately 850 CE.",
+      "hi": "चोल साम्राज्य की स्थापना विजयालय ने की थी, जो प्रारंभ में पल्लवों का एक सामंती सरदार था। उसने लगभग 850 ई. में तंजौर को अपने अधिकार में कर लिया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_2_2",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What was the Chola period famous for?",
+      "hi": "चोल काल किसके लिए प्रसिद्ध था?"
+    },
+    "options": {
+      "en": [
+        "Village Assembly",
+        "War with Rashtrakutas",
+        "Trade with Sri Lanka",
+        "Advancement of Tamil culture",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "ग्राम पंचायत (Village Assembly)",
+        "राष्ट्रकूट राजवंश के साथ युद्ध",
+        "श्रीलंका के साथ व्यापार",
+        "तमिल संस्कृति की उन्नति",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The most notable feature of Chola administration was the functioning of autonomous village assemblies where villagers managed village administration themselves.",
+      "hi": "चोल शासन की सबसे उल्लेखनीय विशेषता स्वायत्तशासी ग्रामीण संस्थाओं के संचालन में परिलक्षित होती है। वस्तुतः इस काल में ग्राम स्वशासन की पूर्ण इकाई थे और ग्राम प्रशासन ग्रामवासी स्वयं करते थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_3_3",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which medieval Indian empire was famous on a large scale for local self-government?",
+      "hi": "कौन-सा मध्यकालीन भारतीय साम्राज्य व्यापक स्तर पर स्थानीय स्वशासन के लिए प्रसिद्ध था?"
+    },
+    "options": {
+      "en": [
+        "Chalukya",
+        "Chola",
+        "Solanki",
+        "Paramara",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "चालुक्य",
+        "चोल",
+        "सोलंकी",
+        "परमार",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Chola Empire was widely renowned for its efficient system of autonomous local self-government and village assemblies.",
+      "hi": "चोल साम्राज्य स्थानीय स्वशासन की अपनी उन्नत व्यवस्था और स्वायत्त ग्रामीण संस्थाओं के लिए व्यापक रूप से प्रसिद्ध था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_4_4",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Assistant",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Assistant",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "The Kailashnath Temple was built by which dynasty and in which state?",
+      "hi": "कैलाशनाथ मंदिर किस वंश ने और किस राज्य में बनाया है?"
+    },
+    "options": {
+      "en": [
+        "Chola, Andhra Pradesh",
+        "Chola, Tamil Nadu",
+        "Pallava, Tamil Nadu",
+        "Pallava, Andhra Pradesh",
+        "None of the above"
+      ],
+      "hi": [
+        "चोल, आंध्र प्रदेश",
+        "चोल, तमिलनाडु",
+        "पल्लव, तमिलनाडु",
+        "पल्लव, आंध्र प्रदेश",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Kailashnatha temple is located in Kanchipuram, Tamil Nadu, and was constructed by the rulers of the Pallava dynasty.",
+      "hi": "कैलाशनाथ (कैलासनाथर) मंदिर कांचीपुरम, तमिलनाडु में स्थित है। इस मंदिर का निर्माण पल्लव वंश के शासकों द्वारा करवाया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_5_5",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2009",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2009",
+    "shift": "",
+    "q": {
+      "en": "Which of the following temples is located in Kanchipuram?",
+      "hi": "निम्नलिखित में से कौन-सा मंदिर कांचीपुरम में स्थित है?"
+    },
+    "options": {
+      "en": [
+        "Sri Venkateswara Swamy Vari Temple",
+        "Sri Padmanabhaswamy Temple",
+        "Arulmigu Ramanathaswamy Temple",
+        "Ekambareswarar Temple",
+        "None of the above"
+      ],
+      "hi": [
+        "श्री वेंकटेश्वर स्वामी वारी मंदिर",
+        "श्री पद्मनाभस्वामी मंदिर",
+        "अरुलमिगु रामनाथस्वामी मंदिर",
+        "एकाम्बरेश्वरार मंदिर",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Ekambareswarar Temple is located in Kanchipuram and is dedicated to Lord Shiva. Its primary construction was carried out during the Pallava, Chola, and Vijayanagara periods.",
+      "hi": "एकाम्बरेश्वरार मंदिर कांचीपुरम में स्थित है। यह मंदिर देवाधिदेव महादेव को समर्पित है। इसका मुख्य निर्माण कार्य पल्लव, चोल और विजयनगर के शासकों के समय में किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_6_6",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which king constructed the Brihadisvara Temple at Thanjavur?",
+      "hi": "तंजावुर में बृहदीश्वर मंदिर का निर्माण किस राजा द्वारा करवाया गया था?"
+    },
+    "options": {
+      "en": [
+        "Rajaraja I",
+        "Rajendra I",
+        "Rajendra II",
+        "Kulothunga I",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राजराज I",
+        "राजेंद्र I",
+        "राजेंद्र II",
+        "कुलोत्तुंग I",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Brihadisvara Temple in Thanjavur was built between 1003-1010 CE by the Chola king Rajaraja I and is built in the Dravidian architectural style.",
+      "hi": "बृहदीश्वर मंदिर का निर्माण 1003-1010 ईस्वी के बीच चोल शासक राजराज प्रथम ने करवाया था। यह मंदिर द्रविड़ शैली में निर्मित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_7_7",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was the capital of the Chera dynasty?",
+      "hi": "निम्नलिखित में से चेर राजवंश की राजधानी कौन-सी थी?"
+    },
+    "options": {
+      "en": [
+        "Kuravur / Karur",
+        "Kanchipuram",
+        "Madurai",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "कुरवूर/करूर",
+        "कांचीपुरम",
+        "मदुरै",
+        "उपर्युक्त में एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Kerala State Gazetteer, the capital of the Cheras was Vanchi, which scholars identify with Karur/Kuravur.",
+      "hi": "केरल स्टेट गजेटियर के अनुसार, चेरों की राजधानी वांजी का उल्लेख मिलता है, जिसकी साम्यता कुछ विद्वान करुर/कुरवूर से ही करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p25_8_8",
+    "subject": "History",
+    "topic": "Gupta Empire",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Which of the following dynasties is not mentioned in Sangam literature?",
+      "hi": "निम्नलिखित राजवंशों में किसका उल्लेख संगम साहित्य में नहीं हुआ है?"
+    },
+    "options": {
+      "en": [
+        "Kadamba",
+        "Chera",
+        "Chola",
+        "Pandya",
+        "None of the above"
+      ],
+      "hi": [
+        "कदंब",
+        "चेर",
+        "चोल",
+        "पाण्ड्य",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Sangam literature predominantly mentions the three major Tamil dynasties: Chera, Chola, and Pandya. The Kadambas are not mentioned as a primary ruling dynasty in Sangam corpus.",
+      "hi": "संगम साहित्य में मुख्य रूप से तीन राजवंशों- चेर, चोल और पाण्ड्य का उल्लेख मिलता है, जबकि कदंब राजवंश का उल्लेख संगम साहित्य में नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p26_1_1",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following Indian philosophies propounded the atomic theory?",
+      "hi": "निम्न में से किस भारतीय दर्शन ने परमाणु सिद्धांत का प्रतिपादन किया?"
+    },
+    "options": {
+      "en": [
+        "Yoga",
+        "Nyaya",
+        "Samkhya",
+        "Vaisheshika",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "योग",
+        "न्याय",
+        "सांख्य",
+        "वैशेषिक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Vaisheshika philosophy, the physical world is created from atoms. Maharshi Kanada was the founder of this philosophical school.",
+      "hi": "वैशेषिक दर्शन के अनुसार, भौतिक जगत का निर्माण परमाणुओं से हुआ है। महर्षि कणाद इस दर्शन के प्रवर्तक थे।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p26_2_2",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The birth of which mythological character is the story in Kalidasa's 'Kumarasambhava'?",
+      "hi": "कालिदास के 'कुमारसंभवम्' में किस पौराणिक चरित्र के जन्म की कहानी है?"
+    },
+    "options": {
+      "en": [
+        "Sanatkumara",
+        "Kartikeya",
+        "Pradyumna",
+        "Abhimanyu"
+      ],
+      "hi": [
+        "सनतकुमार",
+        "कार्तिकेय",
+        "प्रद्युम्न",
+        "अभिमन्यु"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Kalidasa's Sanskrit epic poem 'Kumarasambhava' tells the story of the birth of Kumar (also known as Kartikeya or Skanda), the son of Lord Shiva and Goddess Parvati.",
+      "hi": "कालिदास के संस्कृत महाकाव्य 'कुमारसंभवम्' में भगवान शिव और देवी पार्वती के पुत्र कुमार (अन्य नाम-कार्तिकेय, स्कंद) के जन्म की कहानी है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p26_3_3",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who among the following is the author of 'Mudrarakshasa'?",
+      "hi": "मुद्राराक्षस का लेखक निम्न में से कौन है?"
+    },
+    "options": {
+      "en": [
+        "Ashvaghosha",
+        "Vishakhadatta",
+        "Kalidasa",
+        "Bhasa"
+      ],
+      "hi": [
+        "अश्वघोष",
+        "विशाखदत्त",
+        "कालिदास",
+        "भास"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mudrarakshasa was written by Vishakhadatta. This text sheds light on Mauryan history, primarily on the life of Chandragupta Maurya.",
+      "hi": "मुद्राराक्षस की रचना विशाखदत्त ने की थी। इस ग्रंथ से मौर्य इतिहास, मुख्यतः चंद्रगुप्त मौर्य के जीवन पर प्रकाश पड़ता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p26_4_4",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "What is the name of Megasthenes' book?",
+      "hi": "मेगस्थनीज की पुस्तक का नाम क्या है?"
+    },
+    "options": {
+      "en": [
+        "Arthashastra",
+        "Rigveda",
+        "Purana",
+        "Indica"
+      ],
+      "hi": [
+        "अर्थशास्त्र",
+        "ऋग्वेद",
+        "पुराण",
+        "इंडिका"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Megasthenes was an ambassador of Seleucus Nicator who wrote the famous book 'Indica' describing Mauryan India.",
+      "hi": "मेगस्थनीज सेल्युकस निकेटर का राजदूत था, जिसने मौर्यकालीन भारत का वर्णन करते हुए प्रसिद्ध पुस्तक 'इंडिका' की रचना की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p27_1_5",
+    "subject": "History",
+    "topic": "Foreign Invasions (Alexander)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Who was the author of Indica?",
+      "hi": "इंडिका का लेखक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Vishnugupta",
+        "Megasthenes",
+        "Deimachus",
+        "Pliny"
+      ],
+      "hi": [
+        "विष्णुगुप्त",
+        "मेगस्थनीज",
+        "डायमेकस",
+        "प्लिनी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Megasthenes was the ambassador of Seleucus Nicator to the court of Chandragupta Maurya and wrote the book 'Indica', which is a primary historical source on Mauryan administration and society.",
+      "hi": "मेगस्थनीज चंद्रगुप्त मौर्य के दरबार में सेल्युकस निकेटर का राजदूत था और उसने 'इंडिका' पुस्तक की रचना की, जो मौर्य प्रशासन और समाज पर एक प्रमुख ऐतिहासिक स्रोत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p27_2_6",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC Auditor",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Auditor"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Book) with<br>List-II (Author) and select the correct answer using the codes given below:<br>List-I (Book)<br>A. Brihatsamhita<br>B. Mushika Vamsa<br>C. Rajatarangini<br>D. Vikramankadevacharita<br>List-II (Author)<br>1. Kalhana<br>2. Bilhana<br>3. Atula<br>4. Varahamihira",
+      "hi": "सूची-I (पुस्तक) और<br>सूची-II (लेखक) का मिलान करें और सूचियों के नीचे दिए गए कोड का उपयोग करके सही उत्तर चुनें-<br>सूची-I (पुस्तक)<br>A. बृहत्संहिता<br>B. मुशिक वंस (मूषिकवंश)<br>C. राजतरंगिणी<br>D. विक्रमांकदेवचरित<br>सूची-II (लेखक)<br>1. कल्हण<br>2. विल्हण<br>3. अतुला<br>4. वराहमिहिर"
+    },
+    "options": {
+      "en": [
+        "A-3, B-2, C-1, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2"
+      ],
+      "hi": [
+        "A-3, B-2, C-1, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Brihatsamhita was written by Varahamihira, Mushikavamsa by Atula, Rajatarangini by Kalhana, and Vikramankadevacharita by Bilhana.",
+      "hi": "बृहत्संहिता वराहमिहिर द्वारा, मुशिकवंश अतुला द्वारा, राजतरंगिणी कल्हण द्वारा और विक्रमांकदेवचरित विल्हण द्वारा रचित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p27_3_7",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I (Author) with<br>List-II (Books) and select the correct answer using the codes given below:<br>List-I (Author)<br>A. Kautilya<br>B. Panini<br>C. Kamandaka<br>D. Kalidasa<br>List-II (Books)<br>1. Ashtadhyayi<br>2. Arthashastra<br>3. Kumarasambhava<br>4. Nitisara",
+      "hi": "सूची-I (लेखक) और<br>सूची-II (पुस्तकें) का मिलान कीजिए और सूचियों के नीचे दिए गए कोड का उपयोग करके सही उत्तर का चयन कीजिए :<br>सूची-I (लेखक)<br>A. कौटिल्य<br>B. पाणिनि<br>C. कामंदक<br>D. कालिदास<br>सूची-II (पुस्तकें)<br>1. अष्टाध्यायी<br>2. अर्थशास्त्र<br>3. कुमारसंभव<br>4. नीतिसार"
+    },
+    "options": {
+      "en": [
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-1, D-4",
+        "A-1, B-4, C-3, D-2"
+      ],
+      "hi": [
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-1, D-4",
+        "A-1, B-4, C-3, D-2"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Kautilya wrote Arthashastra, Panini wrote Ashtadhyayi, Kamandaka wrote Nitisara, and Kalidasa wrote Kumarasambhava.",
+      "hi": "कौटिल्य ने अर्थशास्त्र, पाणिनि ने अष्टाध्यायी, कामंदक ने नीतिसार और कालिदास ने कुमारसंभव की रचना की।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p27_4_8",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "What is the name of Kalhana's book?",
+      "hi": "कल्हण की पुस्तक का नाम क्या है?"
+    },
+    "options": {
+      "en": [
+        "Arthashastra",
+        "Indica",
+        "Purana",
+        "Rajatarangini"
+      ],
+      "hi": [
+        "अर्थशास्त्र",
+        "इंडिका",
+        "पुराण",
+        "राजतरंगिणी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Kalhana wrote Rajatarangini, which chronicles the history of Kashmir and was composed during the reign of King Jayasimha.",
+      "hi": "कल्हण ने राजतरंगिणी में कश्मीर का इतिहास लिखा है, जिसकी रचना जयसिंह के शासनकाल में की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p27_5_9",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "On which subject is Kautilya's book 'Arthashastra' based?",
+      "hi": "कौटिल्य की पुस्तक अर्थशास्त्र किस विषय पर आधारित है?"
+    },
+    "options": {
+      "en": [
+        "Economic relations",
+        "Principles and practice of statecraft",
+        "Foreign policy",
+        "Accumulation of wealth",
+        "More than one of the above"
+      ],
+      "hi": [
+        "आर्थिक संबंध",
+        "शासनकला के सिद्धांत और अभ्यास",
+        "विदेश नीति",
+        "धन संचय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "Kautilya's Arthashastra is primarily a treatise on the principles and practice of statecraft, containing details on governance, administration, foreign policy, and economic systems, hence multiple options regarding governance and administration apply.",
+      "hi": "कौटिल्य द्वारा रचित 'अर्थशास्त्र' शासन के सिद्धांतों और अभ्यास की प्रमुख पुस्तक है, जिसमें राज्यकला, प्रशासन, विदेश नीति और अर्थव्यवस्था की विस्तृत जानकारी मिलती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p27_6_10",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which aspect is highlighted in Kautilya's 'Arthashastra'?",
+      "hi": "कौटिल्य के 'अर्थशास्त्र' में किस पहलू पर प्रकाश डाला गया है?"
+    },
+    "options": {
+      "en": [
+        "Economic life",
+        "Political policies",
+        "Religious life",
+        "Social life"
+      ],
+      "hi": [
+        "आर्थिक जीवन",
+        "राजनीतिक नीतियां",
+        "धार्मिक जीवन",
+        "सामाजिक जीवन"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Kautilya's Arthashastra is a foundational ancient Indian text focused chiefly on political policies, statecraft, and governance.",
+      "hi": "कौटिल्य का 'अर्थशास्त्र' मुख्य रूप से राजनीतिक नीतियों, शासन के सिद्धांतों और राज्य संचालन पर प्रकाश डालता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_1_11",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who was the author of the book named 'Arthashastra'?",
+      "hi": "'अर्थशास्त्र' नामक पुस्तक का लेखक कौन था?"
+    },
+    "options": {
+      "en": [
+        "Banabhatta",
+        "Kautilya",
+        "Charvaka",
+        "Vishakhadatta"
+      ],
+      "hi": [
+        "बाणभट्ट",
+        "कौटिल्य",
+        "चार्वाक",
+        "विशाखदत्त"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The book 'Arthashastra' was written by Kautilya (Chanakya), who was the Prime Minister of Chandragupta Maurya. It is an extraordinary treatise on statecraft, political science, and administration during the Mauryan period.",
+      "hi": "'अर्थशास्त्र' पुस्तक की रचना चंद्रगुप्त मौर्य के प्रधानमंत्री कौटिल्य (चाणक्य) ने की थी। यह राजनीतिशास्त्र और मौर्यकालीन शासन प्रणाली पर एक अद्वितीय ग्रंथ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_2_12",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC Assistant",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Assistant"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which pair is correctly matched regarding the kings of ancient and medieval periods and the works written by them?",
+      "hi": "इतिहास के प्राचीन और मध्ययुगीन काल के राजाओं और उनके द्वारा लिखी गई रचनाओं का सही मिलान किस युग्म में किया गया है?"
+    },
+    "options": {
+      "en": [
+        "Krishnadeva Raya - Samaranganasutradhara",
+        "Mahendravarman - Mattavilasa Prahasana",
+        "Bhojadeva - Manasollasa",
+        "Someshwara - Amuktamalyada"
+      ],
+      "hi": [
+        "कृष्णदेव राय - समरांगणसूत्रधार",
+        "महेंद्रवर्मन - मत्तविलासप्रहसन",
+        "भोजदेव - मानसोल्लास",
+        "सोमेश्वर - अमुक्त माल्यद"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Mattavilasa Prahasana was authored by Pallava king Mahendravarman I. Amuktamalyada was written by Krishnadeva Raya, Samaranganasutradhara by King Bhoja, and Manasollasa by Someshwara III.",
+      "hi": "मत्तविलासप्रहसन की रचना पल्लव नरेश महेंद्रवर्मन I ने की थी। अमुक्त माल्यद कृष्णदेव राय द्वारा, समरांगणसूत्रधार राजा भोज द्वारा तथा मानसोल्लास सोमेश्वर III द्वारा रचित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_3_13",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Who wrote 'The Periplus of the Erythraean Sea'?",
+      "hi": "‘पेरीप्लस ऑफ द इरिथ्रयन सी’ किसने लिखी?"
+    },
+    "options": {
+      "en": [
+        "Ctesias",
+        "Pliny",
+        "Ptolemy",
+        "Strabo",
+        "More than one of the above"
+      ],
+      "hi": [
+        "टेसियस",
+        "प्लिनी",
+        "टॉलमी",
+        "स्ट्रैबो",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "'The Periplus of the Erythraean Sea' is a Greco-Roman manuscript document written around 60 AD by an anonymous merchant. It details navigation and trading opportunities from Roman Egyptian ports and mentions items imported into and exported from India.",
+      "hi": "‘पेरीप्लस ऑफ द इरिथ्रयन सी’ एक ग्रीको-रोमन ग्रंथ है जिसे लगभग 60 ईस्वी में एक अज्ञात व्यापारी ने लिखा था। यह रोमन मिस्र के बंदरगाहों से व्यापार और नेविगेशन का वर्णन करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_6_16",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "43rd BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "43rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Who is the author of 'Swapnavasavadatta'?",
+      "hi": "‘स्वप्नवासवदत्ता’ के लेखक (Author) हैं-"
+    },
+    "options": {
+      "en": [
+        "Kalidasa",
+        "Bhasa",
+        "Bhavabhuti",
+        "Rajasekhara"
+      ],
+      "hi": [
+        "कालिदास",
+        "भास",
+        "भवभूति",
+        "राजशेखर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "'Swapnavasavadatta' was written by the classical Sanskrit playwright Mahakavi Bhasa, whose 13 plays were discovered in Travancore in 1909.",
+      "hi": "'स्वप्नवासवदत्ता' महाकवि भास द्वारा रचित प्रसिद्ध नाटक है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_7_17",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "44th BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "44th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which poet wrote the epic poem 'Kumarasambhava'?",
+      "hi": "‘कुमारसम्भव’ महाकाव्य किस कवि ने लिखा?"
+    },
+    "options": {
+      "en": [
+        "Banabhatta",
+        "Chand Bardai",
+        "Harisena",
+        "Kalidasa"
+      ],
+      "hi": [
+        "बाणभट्ट",
+        "चंदबरदाई",
+        "हरिसेन",
+        "कालिदास"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The epic poem 'Kumarasambhava' was composed by Mahakavi Kalidasa. It describes the birth of Kartikeya and the slaying of demon Tarakasura.",
+      "hi": "'कुमारसम्भव' महाकाव्य की रचना महाकवि कालिदास ने की थी, जिसमें कार्तिकेय के जन्म तथा तारकासुर वध का वर्णन है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_8_18",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'Kiratarjuniya'?",
+      "hi": "‘किरातार्जुनीय’ पुस्तक किसने लिखा था?"
+    },
+    "options": {
+      "en": [
+        "Bhatti",
+        "Shudraka",
+        "Kalidasa",
+        "Bharavi",
+        "More than one of the above"
+      ],
+      "hi": [
+        "भट्टी",
+        "शूद्रक",
+        "कालिदास",
+        "भारवि",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The book 'Kiratarjuniya' was authored by Bharavi. Its plot is derived from the Mahabharata and describes the combat between Arjuna and Lord Shiva disguised as a Kirata (hunter).",
+      "hi": "'किरातार्जुनीय' पुस्तक के लेखक भारवि हैं। इसकी कथावस्तु महाभारत से ली गई है जिसमें अर्जुन और किरात वेषधारी शिव के बीच युद्ध का वर्णन है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p28_9_19",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Name the source that is silent on the trade routes of ancient India:",
+      "hi": "उस स्रोत का नाम बतलाएं, जो प्राचीन भारत के व्यापारिक मार्गों पर मौन है-"
+    },
+    "options": {
+      "en": [
+        "Sangam Literature",
+        "Milindapanha",
+        "Jataka Tales",
+        "All of the above"
+      ],
+      "hi": [
+        "संगम साहित्य",
+        "मिलिंदपन्हो",
+        "जातक कहानियां",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Milindapanha (Questions of Menander) primarily contains philosophical dialogues between Indo-Greek king Menander I and Buddhist monk Nagasena, and is considered less informative regarding ancient Indian trade routes compared to Sangam literature and Jataka tales.",
+      "hi": "मिलिंदपन्हो राजा मिलिंद और नागसेन के बीच बौद्ध दर्शन पर आधारित संवाद है, जो प्राचीन भारत के व्यापारिक मार्गों के विवरण के संदर्भ में अन्य विकल्पों की तुलना में मुख्य स्रोत नहीं माना जाता।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p29_1_20",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who wrote the book 'Harshacharita'?",
+      "hi": "‘हर्षचरित’ नामक पुस्तक किसने लिखी?"
+    },
+    "options": {
+      "en": [
+        "Aryabhatta",
+        "Banabhatta",
+        "Vishnugupta",
+        "Parimalagupta"
+      ],
+      "hi": [
+        "आर्यभट्ट",
+        "बाणभट्ट",
+        "विष्णुगुप्त",
+        "परिमलगुप्त"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Harshacharita was composed by the renowned author Banabhatta. It is a major historical source on the history of the Vardhana dynasty, written as an akhyayika detailing the life and times of King Harsha and his ancestors.",
+      "hi": "‘हर्षचरित’ ग्रंथ की रचना सुप्रसिद्ध लेखक बाणभट्ट ने की थी। यह वर्धन वंश के इतिहास का एक प्रमुख स्रोत है, जो राजा हर्षवर्धन और उसके पूर्वजों के जीवनवृत्त का वर्णन प्रस्तुत करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p29_2_21",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Match<br>List-I with<br>List-II and select the correct answer using the code given below:<br>List-I (Scholars/Authors):<br>A. Charaka<br>B. Brahmagupta<br>C. Varahamihira<br>D. Vishakhadatta<br>List-II (Fields/Works):<br>1. Mathematics<br>2. Medicine<br>3. Playwright<br>4. Astrology",
+      "hi": "सूची-I को<br>सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:<br>सूची-I:<br>A. चरक<br>B. ब्रह्मगुप्त<br>C. वराहमिहिर<br>D. विशाखदत्त<br>सूची-II:<br>1. गणित<br>2. चिकित्सा<br>3. नाटककार<br>4. ज्योतिष"
+    },
+    "options": {
+      "en": [
+        "A-1, B-4, C-3, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-1, B-2, C-3, D-4",
+        "A-3, B-2, C-4, D-1"
+      ],
+      "hi": [
+        "(a) 1 4 3 2",
+        "(b) 2 1 4 3",
+        "(c) 1 2 3 4",
+        "(d) 3 2 4 1"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Charaka is associated with Medicine, Brahmagupta with Mathematics, Varahamihira with Astrology, and Vishakhadatta with Playwriting.",
+      "hi": "सही सुमेलन इस प्रकार है - चरक – चिकित्सा, ब्रह्मगुप्त – गणित, वराहमिहिर – ज्योतिष, विशाखदत्त – नाटककार।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p29_3_22",
+    "subject": "History",
+    "topic": "Ancient India",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "By whom was the early book on statecraft, 'Nitisara', written?",
+      "hi": "राजनीति की प्रारंभिक पुस्तक, नीतिसार, किसके द्वारा लिखी गई थी?"
+    },
+    "options": {
+      "en": [
+        "Charaka",
+        "Kautilya",
+        "Kamandaka",
+        "None of the above"
+      ],
+      "hi": [
+        "चरक",
+        "कौटिल्य",
+        "कामंदक",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Nitisara, composed by Kamandaka, is an important treatise on statecraft containing 1,192 verses grouped into 34 sections across 20 chapters. It covers topics like state components, interstate relations (Mandala theory), and diplomacy.",
+      "hi": "कामंदक द्वारा रचित नीतिसार 1,192 छंदों का एक महत्वपूर्ण संग्रह है, जो राज्य, इसके घटक और संरक्षण, तथा अंतरराज्यीय संबंधों पर मंडल सिद्धांत जैसे विषयों पर प्रकाश डालता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p29_6_3",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "With reference to Vikramashila University in Bihar, consider the following statements:<br>1. It is located in the present-day Banka district of Bihar.<br>2. It was established by King Gopala I of the Pala dynasty.<br>3. The Vajrayana sect of Buddhism flourished here.<br>4. Other subjects like astronomy, logic, law, grammar, and philosophy were also taught here.<br>Which of the above statements are incorrect?",
+      "hi": "बिहार में विक्रमशिला विश्वविद्यालय के संबंध में, निम्नलिखित कथनों पर विचार कीजिए -<br>1. यह बिहार के वर्तमान बांका जिले में स्थित है।<br>2. इसकी स्थापना पाल वंश के राजा गोपाल प्रथम ने की थी।<br>3. बौद्ध धर्म का ‘वज्रयान’ संप्रदाय यहां फला-फूला।<br>4. यहां खगोल-विज्ञान, तर्कशास्त्र, कानून, व्याकरण और दर्शन जैसे अन्य विषय भी पढ़ाए जाते थे।<br>उपर्युक्त में से कौन-से कथन गलत हैं?"
+    },
+    "options": {
+      "en": [
+        "1 and 2",
+        "2 and 3",
+        "1 and 4",
+        "None of the above"
+      ],
+      "hi": [
+        "1 और 2",
+        "2 और 3",
+        "1 और 4",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Vikramashila University was established by King Dharmapala (not Gopala I) of the Pala dynasty, and it is located in Bhagalpur district (not Banka), making statements 1 and 2 incorrect.",
+      "hi": "विक्रमशिला विश्वविद्यालय की स्थापना पाल वंश के राजा धर्मपाल द्वारा की गई थी और यह वर्तमान भागलपुर जिले में स्थित है, इसलिए कथन 1 और 2 गलत हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p30_1_4",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "Which ruler of Bengal founded the ancient university named Vikramshila?",
+      "hi": "विक्रमशिला नामक प्राचीन विश्वविद्यालय की स्थापना बंगाल के किस शासक ने की?"
+    },
+    "options": {
+      "en": [
+        "Dharmapala",
+        "Gopala",
+        "Devapala",
+        "Mahipala"
+      ],
+      "hi": [
+        "धर्मपाल",
+        "गोपाल",
+        "देवपाल",
+        "महीपाल"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The ancient Buddhist university of Vikramshila was established by the Pala ruler Dharmapala (770-810 AD). According to Tibetan scholar Taranath, by the 10th century Vikramshila had become an even larger center of education than Nalanda University.",
+      "hi": "विक्रमशिला के प्राचीन बौद्ध विश्वविद्यालय की स्थापना बंगाल के पाल वंशीय शासक धर्मपाल (770-810 ई.) द्वारा की गई थी। तिब्बती विद्वान लामा तारानाथ के अनुसार, 10वीं शताब्दी के आते-आते विक्रमशिला नालंदा विश्वविद्यालय से भी वृहद शिक्षा का केंद्र बन गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p30_2_5",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Vikramshila University was founded by whom?",
+      "hi": "विक्रमशिला विश्वविद्यालय किसके द्वारा स्थापित किया गया था?"
+    },
+    "options": {
+      "en": [
+        "Gopala",
+        "Dharmapala",
+        "Devapala",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "गोपाल",
+        "धर्मपाल",
+        "देवपाल",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Vikramshila University was founded by the Pala king Dharmapala. It was located in the present-day Bhagalpur district of Bihar and was a major center for Buddhist learning.",
+      "hi": "विक्रमशिला विश्वविद्यालय की स्थापना पाल शासक धर्मपाल द्वारा की गई थी। यह बिहार के वर्तमान भागलपुर जिले में अवस्थित था और बौद्ध शिक्षा का प्रमुख केंद्र था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p30_3_6",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1999",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1999",
+    "shift": "",
+    "q": {
+      "en": "What is the name of the founder of Vikramshila Education Center?",
+      "hi": "विक्रमशिला शिक्षा केंद्र के संस्थापक का नाम है-"
+    },
+    "options": {
+      "en": [
+        "Devapala",
+        "Dharmapala",
+        "Nayanpala",
+        "Narendrapala"
+      ],
+      "hi": [
+        "देवपाल",
+        "धर्मपाल",
+        "नयनपाल",
+        "नरेन्द्रपाल"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Vikramshila Mahavihara was founded by the Pala king Dharmapala. It specialized in the Vajrayana sect of Buddhism and was eventually destroyed by Bakhtiyar Khilji.",
+      "hi": "विक्रमशिला महाविहार की स्थापना पाल शासक धर्मपाल ने की थी। यह वज्रयान बौद्ध शिक्षा का प्रमुख केंद्र था जिसे बाद में बख्तियार खिलजी द्वारा नष्ट कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
+  },
+  {
+    "id": "gc_history_p30_5_8",
+    "subject": "History",
+    "topic": "Ancient Universities of Bihar",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2016",
+      "shift": "60th to 62nd"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2016",
+    "shift": "60th to 62nd",
+    "q": {
+      "en": "Odantapuri education center was located in which of the following states?",
+      "hi": "‘ओदंतपुर’ शिक्षा केंद्र निम्न में से किस राज्य में अवस्थित था?"
+    },
+    "options": {
+      "en": [
+        "Bengal",
+        "Bihar",
+        "Gujarat",
+        "Tamil Nadu",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बंगाल",
+        "बिहार",
+        "गुजरात",
+        "तमिलनाडु",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Odantapuri, also known as Uddandpura, was a prominent center of learning in ancient times. It was located in the state of Bihar and was founded by the first Pala ruler, Gopala.",
+      "hi": "‘ओदंतपुर’ जिसे उद्दंडपुर भी कहा जाता है, प्राचीन काल में एक प्रमुख शिक्षा केंद्र था। यह बिहार राज्य में अवस्थित था। इसकी स्थापना पाल वंश के प्रथम शासक गोपाल ने की थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "subSubject": "Ancient"
   }
 ];
