@@ -2743,5 +2743,4666 @@ window.STUDYHUB_SHARDS["economy.js"] = [
       "en": "• <b>Guaranteed Returns & Zero Financial Risk:</b> British investors in Indian railways enjoyed a state-guaranteed interest of 5 percent on their capital, paid directly from Indian tax revenues regardless of whether the rail lines turned a profit or a loss.<br>• <b>Strategic Troop Movement Priority:</b> Following the Revolt of 1857, railway expansion was aggressively accelerated not for public convenience or trade integration, but to ensure rapid mobilization of British military troops to any troubled interior district within hours.",
       "hi": "• <b>गारंटीशुदा रिटर्न और शून्य वित्तीय जोखिम:</b> भारतीय रेलवे में ब्रिटिश निवेशकों ने अपनी पूंजी पर 5 प्रतिशत के राज्य-गारंटीशुदा ब्याज का आनंद लिया, जिसका भुगतान सीधे भारतीय कर राजस्व से किया जाता था, चाहे रेल लाइनों को लाभ हुआ हो या हानि।<br>• <b>रणनीतिक सेना आवाजाही प्राथमिकता:</b> 1857 के विद्रोह के बाद, जनता की सुविधा या व्यापार एकीकरण के लिए नहीं, बल्कि किसी भी अशांत आंतरिक जिले में कुछ ही घंटों के भीतर ब्रिटिश सैनिकों की तीव्र गतिशीलता सुनिश्चित करने के लिए रेलवे विस्तार को आक्रामक रूप से तेज किया गया था।"
     }
+  },
+  {
+    "id": "gc_economics_p1_1_1",
+    "subject": "Economy",
+    "topic": "India's Foreign Trade",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding 'Rules of Origin':<br>1. Rules of Origin are necessary criteria to determine the national source of a product.<br>2. Rules of Origin help customs agencies know which rules and tariffs apply to a given product.<br>3. They are used for the purpose of trade statistics.<br>4. Their importance is demonstrated by the fact that in many cases, taxes and restrictions depend on the sources of imports.<br>Which of the above statements are correct?",
+      "hi": "‘उत्पत्ति के नियम’ के बारे में, निम्नलिखित कथनों पर विचार कीजिए -<br>1. उत्पत्ति के नियम किसी उत्पाद के राष्ट्रीय स्रोत को निर्धारित करने के लिए आवश्यक मानदंड हैं।<br>2. उत्पत्ति के नियम कस्टम एजेंसियों को यह जानने में मदद करते हैं कि किसी दिए गए उत्पाद पर कौन-से नियम और कौन-से शुल्क लागू होते हैं।<br>3. इनका उपयोग व्यापार सांख्यिकी के प्रयोजन के लिए किया जाता है।<br>4. उनका महत्व इस तथ्य से प्रमाणित होता है कि कई मामलों में कर और प्रतिबंध आयातों के स्रोतों पर निर्भर करते हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "en": [
+        "Only 1, 3 and 4",
+        "Only 1 and 2",
+        "Only 3 and 4",
+        "All of the above"
+      ],
+      "hi": [
+        "केवल 1, 3 और 4",
+        "केवल 1 और 2",
+        "केवल 3 और 4",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Rules of Origin are essential criteria used to define the economic nationality of goods in international trade. They help customs authorities determine tariff rates, apply trade remedies, and compile reliable trade statistics.",
+      "hi": "उत्पत्ति के नियम किसी उत्पाद के राष्ट्रीय स्रोत को निर्धारित करने के लिए आवश्यक मानदंड हैं। ये सीमा शुल्क अधिकारियों को शुल्कों और व्यापार सांख्यिकी का निर्धारण करने में मदद करते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p1_2_2",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What should be the continuous GDP growth rate for India to become a USD 5 trillion economy by 2024-25?",
+      "hi": "भारत को 2024-25 तक 5 ट्रिलियन की अर्थव्यवस्था बनने के लिए जी.डी.पी. (GDP) की विकास दर लगातार कितनी होनी चाहिए?"
+    },
+    "options": {
+      "en": [
+        "8 %",
+        "7%",
+        "6%",
+        "9%",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "8 %",
+        "7%",
+        "6%",
+        "9%",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "At the time of the question, an average annual real GDP growth rate of 8% was envisaged for India to achieve the USD 5 trillion economy target by 2024-25. However, due to pandemic disruptions, timelines have been revised by various global institutions.",
+      "hi": "प्रश्नकाल के संदर्भ में भारत को वर्ष 2024-25 तक 5 ट्रिलियन डॉलर की अर्थव्यवस्था बनाने के लिए प्रतिवर्ष लगातार जीडीपी की विकास दर 8 प्रतिशत रहने की आवश्यकता जताई गई थी। आयोग ने विकल्प (a) को सही माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p1_3_3",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "India is called an underdeveloped country due to its:<br>1. Need for planning<br>2. Rapid population growth<br>3. Over-dependence on agriculture<br>4. Slow pace of industrial advancement<br>Choose your answer from the following codes:",
+      "hi": "भारत को एक अल्पविकसित देश कहा जाता है, उसकी-<br>1. नियोजन की आवश्यकता के कारण<br>2. तीव्र गति से जनसंख्या में वृद्धि के कारण<br>3. कृषि पर अधिक निर्भरता के कारण<br>4. औद्योगिक उन्नति की मंद गति के कारण<br>निम्नलिखित कूटों से अपना उत्तर चुनें-"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "1 and 2",
+        "2 and 3",
+        "2, 3 and 4"
+      ],
+      "hi": [
+        "केवल 1",
+        "1 एवं 2",
+        "2 एवं 3",
+        "2, 3 एवं 4"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "India is traditionally classified as a developing nation characterized by heavy reliance on primary sectors like agriculture, rapid population growth, and lagging industrialization compared to advanced nations.",
+      "hi": "भारत एक विकासशील देश है जिसमें कृषि पर अत्यधिक निर्भरता, तीव्र जनसंख्या वृद्धि तथा औद्योगिक उन्नति की मंद गति जैसी विशेषताएं पाई जाती हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p1_4_4",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "Economic development in India has been retarded mainly due to:",
+      "hi": "भारत में आर्थिक विकास अवरुद्ध रहा है, मुख्यतः -"
+    },
+    "options": {
+      "en": [
+        "Inefficient agricultural system",
+        "Irregular industrialization",
+        "Western social outlook",
+        "All of the above"
+      ],
+      "hi": [
+        "अकुशल कृषि व्यवस्था के कारण",
+        "अनियमित औद्योगीकरण के कारण",
+        "पाश्चात्य सामाजिक अभिवृत्ति के कारण",
+        "उपर्युक्त सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Stagnation or slow economic growth in early post-independence India was attributed to structural bottlenecks including low agricultural productivity, uneven industrial growth, and traditional socio-cultural outlooks.",
+      "hi": "भारत में आर्थिक विकास अवरुद्ध होने के प्रमुख कारणों में अकुशल कृषि व्यवस्था, अनियमित औद्योगीकरण तथा सामाजिक दृष्टिकोण की सीमाएं शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p1_5_5",
+    "subject": "Economy",
+    "topic": "Sectors of Indian Economy (Services)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "It would be true to define India as:",
+      "hi": "यह सत्य होगा कि भारत को परिभाषित किया जाए-"
+    },
+    "options": {
+      "en": [
+        "A food-deficit economy",
+        "A labor-surplus economy",
+        "A trade-surplus economy",
+        "A capital-surplus economy"
+      ],
+      "hi": [
+        "एक खाद्य की कमी वाली अर्थव्यवस्था के रूप में",
+        "एक श्रम-अधिक्य वाली अर्थव्यवस्था के रूप में",
+        "एक व्यापार-अधिक्य वाली अर्थव्यवस्था के रूप में",
+        "एक पूंजी-अधिक्य वाली अर्थव्यवस्था के रूप में"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "India possesses a vast population base providing abundant labor resources, making it structurally a labor-surplus economy.",
+      "hi": "भारत की विशाल जनसंख्या के कारण यहां श्रम की प्रचुरता है, जिससे यह एक श्रम-अधिक्य वाली अर्थव्यवस्था के रूप में पहचानी जाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_1_6",
+    "subject": "Economy",
+    "topic": "National Income (GDP & GNP)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "According to the latest World Bank development report, the position of the Indian economy is-",
+      "hi": "विश्व बैंक के नवीनतम विकास प्रतिवेदन के अनुसार, भारतीय अर्थव्यवस्था की स्थिति है-"
+    },
+    "options": {
+      "en": [
+        "Largest economy",
+        "Smallest economy",
+        "Second largest economy",
+        "Fifth largest economy"
+      ],
+      "hi": [
+        "सबसे बड़ी अर्थव्यवस्था",
+        "सबसे छोटी अर्थव्यवस्था",
+        "दूसरी बड़ी अर्थव्यवस्था",
+        "पाँचवीं बड़ी अर्थव्यवस्था"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to data released by the World Bank, India ranks 5th among the top 10 economies of the world in terms of Gross Domestic Product (GDP). The four economies larger than India are the United States, China, Germany, and Japan.",
+      "hi": "विश्व बैंक द्वारा जारी आँकड़ों के अनुसार, सकल घरेलू उत्पाद (GDP) के संदर्भ में विश्व की शीर्ष 10 अर्थव्यवस्थाओं में भारत 5वें स्थान पर है। भारत से बड़ी 4 अर्थव्यवस्थाएं संयुक्त राज्य अमेरिका, चीन, जर्मनी तथा जापान हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_2_7",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which budget did the Finance Minister announce the Liberalised Exchange Rate Management System?",
+      "hi": "किस बजट में वित्त मंत्री ने उदारीकृत विनिमय दर प्रबंधन प्रणाली की घोषणा की?"
+    },
+    "options": {
+      "en": [
+        "Union Budget, 1993-1994",
+        "Union Budget, 1991-1992",
+        "Union Budget, 1992-1993",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "यूनियन बजट, 1993-1994",
+        "यूनियन बजट, 1991-1992",
+        "यूनियन बजट, 1992-1993",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Liberalised Exchange Rate Management System (LERMS) was announced by the then Finance Minister Manmohan Singh in the Union Budget of 1992-1993.",
+      "hi": "‘उदारीकृत विनिमय दर प्रबंधन प्रणाली’ यूनियन बजट, 1992-1993 में तत्कालीन वित्त मंत्री मनमोहन सिंह द्वारा घोषित की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_3_8",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "The goal of the New Economic Policy of 1991 was-",
+      "hi": "1991 की नई आर्थिक नीति का लक्ष्य था-"
+    },
+    "options": {
+      "en": [
+        "Liberalisation",
+        "Privatisation",
+        "Globalisation",
+        "All of these"
+      ],
+      "hi": [
+        "उदारीकरण",
+        "निजीकरण",
+        "भूमंडलीकरण",
+        "इनमें से सभी"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The New Economic Policy adopted by the Government of India from July 1991 is referred to as LPG, which stands for Liberalisation, Privatisation, and Globalisation.",
+      "hi": "भारत सरकार द्वारा जुलाई, 1991 से अपनाई गई नई आर्थिक नीति को LPG से संबोधित किया जाता है, जिसका तात्पर्य है- L-Liberalisation अर्थात उदारीकरण, P-Privatisation अर्थात निजीकरण तथा G-Globalisation अर्थात वैश्वीकरण।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_4_9",
+    "subject": "Economy",
+    "topic": "Sectors of Indian Economy (Services)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which sector has benefited the most from globalization in India?",
+      "hi": "भारत में किस क्षेत्र को वैश्वीकरण से सबसे अधिक लाभ हुआ है?"
+    },
+    "options": {
+      "en": [
+        "Services",
+        "Benefit to all sectors equally",
+        "Manufacturing",
+        "Agriculture"
+      ],
+      "hi": [
+        "सेवाएं",
+        "सभी क्षेत्रों को समान रूप से लाभ",
+        "विनिर्माण",
+        "कृषि"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Globalisation is the process of rapid integration and interconnection between countries. In India, all sectors have benefited from globalisation, but the service sector has gained the maximum benefit.",
+      "hi": "विभिन्न देशों के मध्य परस्पर संबंध और तीव्र एकीकरण की प्रक्रिया ही वैश्वीकरण है। भारत में वैश्वीकरण से सभी क्षेत्र लाभान्वित हुए हैं, लेकिन सर्वाधिक लाभ सेवा क्षेत्र को प्राप्त हुआ है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_5_10",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Who is called the 'Father of India's Economic Reforms'?",
+      "hi": "‘भारत के आर्थिक सुधार का जनक’ किसे कहा जाता है?"
+    },
+    "options": {
+      "en": [
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Dr. Manmohan Singh",
+        "P. V. Narasimha Rao"
+      ],
+      "hi": [
+        "जवाहरलाल नेहरू",
+        "इंदिरा गांधी",
+        "डॉ. मनमोहन सिंह",
+        "पी.वी. नरसिम्हा राव"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "P. V. Narasimha Rao is known as the 'Father of India's Economic Reforms' for initiating the 1991 reforms during his tenure as Prime Minister, while Dr. Manmohan Singh is regarded as their pioneer.",
+      "hi": "पी.वी. नरसिम्हा राव को ‘भारत के आर्थिक सुधार का जनक’ तथा डॉ. मनमोहन सिंह को आर्थिक सुधारों का अग्रदूत (Pioneer) कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_6_11",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "Which of the following does not come under economic infrastructure?",
+      "hi": "कौन-सा आर्थिक अधिसंरचना में नहीं आता है?"
+    },
+    "options": {
+      "en": [
+        "Roads",
+        "Railways",
+        "Education and Health",
+        "Energy"
+      ],
+      "hi": [
+        "सड़कें",
+        "रेलवे",
+        "शिक्षा एवं स्वास्थ्य",
+        "ऊर्जा"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Education and health come under social infrastructure, which is related to human capital development, whereas roads, railways, and energy are part of economic infrastructure.",
+      "hi": "शिक्षा एवं स्वास्थ्य सामाजिक अधिसंरचना के अंतर्गत आते हैं जिनका संबंध मानवीय कौशल के विकास से है, जबकि सड़कें, रेलवे और ऊर्जा भौतिक या आर्थिक अधिसंरचना का हिस्सा हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_7_12",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2004",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2004",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not included in social infrastructure?",
+      "hi": "सामाजिक अधिसंरचना में किसे शामिल नहीं किया गया है?"
+    },
+    "options": {
+      "en": [
+        "Education",
+        "Health",
+        "Telecommunication",
+        "Housing"
+      ],
+      "hi": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "तार-संचार (दूर-संचार)",
+        "आवास"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Telecommunication is classified under physical and economic infrastructure, while education, health, and housing belong to social infrastructure.",
+      "hi": "तार-संचार (दूर-संचार) भौतिक अधिसंरचना के अंतर्गत आता है, जबकि शिक्षा, स्वास्थ्य और आवास सामाजिक अधिसंरचना के भाग हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p2_8_13",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What is meant by the joint sector in the Indian economy?",
+      "hi": "भारतीय अर्थव्यवस्था में संयुक्त क्षेत्र का क्या अभिप्राय है-"
+    },
+    "options": {
+      "en": [
+        "Government share in an enterprise is more than 60%.",
+        "Any commodity is produced in both public and private sectors.",
+        "It is another name for the cooperative sector.",
+        "There is joint ownership of both government and private sectors in an enterprise."
+      ],
+      "hi": [
+        "किसी उद्यम में सरकार का अंश 60% से अधिक है।",
+        "कोई भी वस्तु, सरकारी तथा निजी दोनों क्षेत्रों में उत्पादित है।",
+        "यह सहकारिता क्षेत्र का ही दूसरा नाम है।",
+        "किसी उद्यम में सरकारी एवं निजी क्षेत्र, दोनों ही का सम्मिलित स्वामित्व है।"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The joint sector in India refers to industries or enterprises that are jointly owned and managed by both the government (public sector) and private individuals or entities.",
+      "hi": "भारतीय अर्थव्यवस्था में संयुक्त क्षेत्र का अर्थ किसी उद्यम में सरकारी एवं निजी क्षेत्र, दोनों ही का सम्मिलित स्वामित्व और संचालन होना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p3_1_1",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "66th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following offices or institutions releases the data of national income in India?",
+      "hi": "भारत में राष्ट्रीय आय का आंकड़ा (डेटा) निम्नलिखित में से कौन-सा कार्यालय या संस्थान जारी करता है?"
+    },
+    "options": {
+      "en": [
+        "NSSO",
+        "NITI Aayog",
+        "CSO",
+        "Prime Minister's Office",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "एन.एस.एस.ओ.",
+        "नीति आयोग",
+        "सी.एस.ओ.",
+        "प्रधानमंत्री कार्यालय",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Central Statistical Organisation (CSO) was formed in May 1951 to calculate India's national income. In 2019, the CSO and NSSO were merged to form the National Statistical Office (NSO), which currently estimates national income statistics.",
+      "hi": "केंद्रीय सांख्यिकीय कार्यालय (CSO) का गठन मई 1951 में किया गया था, जो भारत की राष्ट्रीय आय की गणना करता था। वर्ष 2019 में CSO तथा NSSO को मिलाकर 'राष्ट्रीय सांख्यिकी कार्यालय' (NSO) का गठन किया गया है, जो वर्तमान में राष्ट्रीय आय समंकों का आकलन कर रहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p3_2_2",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "India's national income is calculated by:",
+      "hi": "भारत के राष्ट्रीय आय की गणना किसके द्वारा की जाती है?"
+    },
+    "options": {
+      "en": [
+        "Ministry of Finance",
+        "Central Statistical Organisation",
+        "Planning Commission",
+        "Indian Statistical Institute",
+        "None of the above"
+      ],
+      "hi": [
+        "वित्त मंत्रालय",
+        "केंद्रीय सांख्यिकीय संगठन",
+        "योजना आयोग",
+        "भारतीय सांख्यिकीय संस्था",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "National income in India is calculated by the Central Statistical Organisation (CSO), now replaced by the National Statistical Office (NSO).",
+      "hi": "भारत में राष्ट्रीय आय की गणना केंद्रीय सांख्यिकीय संगठन (CSO) द्वारा की जाती थी, जिसे अब राष्ट्रीय सांख्यिकी कार्यालय (NSO) द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p3_3_3",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "47th BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "47th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "National income data in India is estimated by:",
+      "hi": "भारत में राष्ट्रीय आय समंकों का आकलन किसके द्वारा किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Planning Commission",
+        "Reserve Bank of India",
+        "Ministry of Finance",
+        "Central Statistical Organisation",
+        "None of the above"
+      ],
+      "hi": [
+        "योजना आयोग",
+        "भारतीय रिजर्व बैंक",
+        "वित्त मंत्रालय",
+        "केंद्रीय सांख्यिकीय संगठन",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Central Statistical Organisation (CSO) is responsible for the estimation of national income aggregates in India.",
+      "hi": "भारत में राष्ट्रीय आय समंकों का आकलन केंद्रीय सांख्यिकीय संगठन (CSO) द्वारा किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p3_4_4",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The main source of India's national income is:",
+      "hi": "भारत की राष्ट्रीय आय का मुख्य स्रोत है-"
+    },
+    "options": {
+      "en": [
+        "Industry",
+        "Agriculture",
+        "Forestry",
+        "Foreign Trade"
+      ],
+      "hi": [
+        "उद्योग",
+        "कृषि",
+        "जंगल",
+        "विदेशी व्यापार"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the historical and general context of the question, industry/secondary sector forms a major part, though in terms of GVA, the tertiary (service) sector has the highest share currently.",
+      "hi": "विकल्पों के संदर्भ में भारत की राष्ट्रीय आय का मुख्य स्रोत उद्योग है, हालांकि समग्र रूप से जीवीए में सर्वाधिक योगदान सेवा क्षेत्र का है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p3_5_5",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "39th BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "39th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "India's progress has been satisfactory with respect to:",
+      "hi": "भारत की उन्‍नति संतोषजनक रही है-"
+    },
+    "options": {
+      "en": [
+        "Increase in Gross National Product",
+        "Decrease in unemployment",
+        "Per capita income",
+        "Decrease in inequality"
+      ],
+      "hi": [
+        "कुल राष्ट्रीय उत्पाद में बढ़ोत्तरी के संबंध में",
+        "बेरोजगारी में कमी के संबंध में",
+        "प्रति व्यक्ति आय के संबंध में",
+        "असमानता में कमी के संबंध में"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Among the given choices, the increase in Gross National Product (GNP) / national income has been the most prominent area of growth compared to unemployment reduction and inequality alleviation.",
+      "hi": "दिए गए विकल्पों में कुल राष्ट्रीय उत्पाद में बढ़ोत्तरी के संबंध में उन्नति अन्य विकल्पों की अपेक्षा सबसे अधिक संतोषजनक रही है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p3_6_6",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "One of the problems in calculating national income in India is:",
+      "hi": "भारत में राष्ट्रीय आय की गणना में एक समस्या है -"
+    },
+    "options": {
+      "en": [
+        "Under-employment",
+        "Inflation",
+        "Low level of savings",
+        "Unorganized sector",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "अल्प-रोजगार",
+        "मुद्रास्फीति",
+        "बचत का निम्न स्तर",
+        "असंगठित क्षेत्र",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The unorganized sector creates a major hurdle in national income calculation because reliable production and income data are not regularly provided by institutions in this sector.",
+      "hi": "राष्ट्रीय आय की गणना में असंगठित क्षेत्र एक बाधा है क्योंकि इस क्षेत्र द्वारा उत्पादन एवं आय के आंकड़े नियमित रूप से उपलब्ध नहीं कराए जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p3_7_7",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "The best indicator of economic development can be provided by:",
+      "hi": "आर्थिक विकास का सबसे अच्छा सूचकांक किसके द्वारा प्रदान किया जा सकता है?"
+    },
+    "options": {
+      "en": [
+        "Growth in national income at current prices",
+        "Annual increase in per capita real income",
+        "Increase in saving ratio",
+        "Improvement in balance of payments position",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "मौजूदा कीमतों पर राष्ट्रीय आय में वृद्धि",
+        "प्रतिवर्ष प्रति व्यक्ति वास्तविक आय में वृद्धि",
+        "बचत अनुपात में वृद्धि",
+        "भुगतान शेष की स्थिति में सुधार",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Per capita real income is considered the most appropriate measure of economic development as it reflects the availability of national income per person over time.",
+      "hi": "प्रति व्यक्ति वास्तविक आय आर्थिक विकास का सर्वाधिक उपयुक्त माप है क्योंकि यह राष्ट्रीय आय की प्रति व्यक्ति उपलब्धता को दर्शाती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p4_1_8",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Hindu rate of growth is related to which of the following?",
+      "hi": "हिंदू वृद्धि दर किससे संबंधित है?"
+    },
+    "options": {
+      "en": [
+        "Currency",
+        "GDP",
+        "Population",
+        "GNP",
+        "More than one of the above"
+      ],
+      "hi": [
+        "मुद्रा",
+        "जी.डी.पी.",
+        "जनसंख्या",
+        "जी.एन.पी.",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Prof. Raj Krishna coined the term 'Hindu rate of growth' in 1978. It refers to the low growth rate of India's economy around 3.5% for decades, which is directly related to GDP.",
+      "hi": "प्रो. राजकृष्ण ने वर्ष 1978 में हिंदू वृद्धि दर का सर्वप्रथम प्रयोग किया था। उनके अनुसार, भारतीय अर्थव्यवस्था में राष्ट्रीय आय की वृद्धि दर 3.5 प्रतिशत के आसपास बनी रही है, जो कि जी.डी.पी. से संबंधित है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p4_2_9",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "Which state in India has the lowest per capita income at current prices?",
+      "hi": "भारत के किस राज्य की वर्तमान मूल्यों पर नवीनतम प्रति व्यक्ति आय न्यूनतम है?"
+    },
+    "options": {
+      "en": [
+        "Bihar",
+        "Uttar Pradesh",
+        "Odisha",
+        "Nagaland",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "बिहार",
+        "उत्तर प्रदेश",
+        "ओडिशा",
+        "नगालैंड",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to economic survey data, Bihar consistently records the lowest per capita net state domestic product among major Indian states.",
+      "hi": "आर्थिक सर्वेक्षण के आंकड़ों के अनुसार, बिहार की प्रति व्यक्ति आय अन्य राज्यों की तुलना में न्यूनतम है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p4_3_10",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "The GDP growth rate in India dropped from 7.2% in 2017-18 to what percentage in 2018-19?",
+      "hi": "2017-18 में भारत में जी.डी.पी. (GDP) की विकास दर 7.2% से घटकर 2018-19 में कितनी प्रतिशत हुई है?"
+    },
+    "options": {
+      "en": [
+        "5.2%",
+        "6.8%",
+        "7.0%",
+        "6.2%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "5.2%",
+        "6.8%",
+        "7.0%",
+        "6.2%",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to official national income statistics, India's GDP growth rate declined from 7.2 percent in 2017-18 to 6.8 percent in 2018-19.",
+      "hi": "आधिकारिक राष्ट्रीय आय आंकड़ों के अनुसार, भारत की जीडीपी वृद्धि दर वर्ष 2017-18 के 7.2 प्रतिशत से घटकर वर्ष 2018-19 में 6.8 प्रतिशत हो गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p4_4_11",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "In the recent Union Budget, the Finance Minister increased the Foreign Direct Investment (FDI) limit in the insurance sector from the current level to _____.",
+      "hi": "हाल के केंद्रीय बजट में एफ.एम. ने बीमा क्षेत्र में प्रत्यक्ष विदेशी निवेश (एफ.डी.आई.) की सीमा को वर्तमान से बढ़ाकर _____ कर दिया है।"
+    },
+    "options": {
+      "en": [
+        "50%",
+        "62%",
+        "74%",
+        "100%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "50%",
+        "62%",
+        "74%",
+        "100%",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Union Budget raised the FDI limit in the insurance sector from 49 percent to 74 percent, which became effective later.",
+      "hi": "केंद्रीय बजट में बीमा क्षेत्र में प्रत्यक्ष विदेशी निवेश (FDI) की सीमा को 49 प्रतिशत से बढ़ाकर 74 प्रतिशत कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p4_5_12",
+    "subject": "Economy",
+    "topic": "Public Finance & International Fiscal Years",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2011",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2011",
+    "shift": "",
+    "q": {
+      "en": "Up to what maximum financial amount of autonomy has been granted by the Ministry of Heavy Industries and Public Enterprises to 'Miniratna' Category-I public sector undertakings?",
+      "hi": "केंद्र सरकार के भारी उद्योग एवं सार्वजनिक उद्यम मंत्रालय द्वारा ‘लघु रत्न’‚ श्रेणी I उद्योग को अधिकतम कितनी धनराशि तक वित्तीय स्वायत्तता दी गई है?"
+    },
+    "options": {
+      "en": [
+        "Rs. 250 crore",
+        "Rs. 350 crore",
+        "Rs. 400 crore",
+        "Rs. 500 crore",
+        "More than one of the above"
+      ],
+      "hi": [
+        "250 करोड़ रु.",
+        "350 करोड़ रु.",
+        "400 करोड़ रु.",
+        "500 करोड़ रु.",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Miniratna Category-I public sector undertakings are empowered to incur capital expenditure on purchase of new items or for replacement without government approval up to Rs. 500 crore.",
+      "hi": "मिनी रत्न का दर्जा प्राप्‍त पीएसयू को बिना सरकार की मंजूरी लिए 500 करोड़ रुपये तक के निवेश की वित्तीय स्वायत्तता होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p4_6_13",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Per capita income of a country is obtained by:",
+      "hi": "किसी देश की प्रति व्यक्ति आय प्राप्‍त की जाती है-"
+    },
+    "options": {
+      "en": [
+        "Total population",
+        "National income",
+        "Both national income and population",
+        "None of the above",
+        "More than one of the above"
+      ],
+      "hi": [
+        "जनसंख्या से",
+        "राष्ट्रीय आय से",
+        "राष्ट्रीय आय एवं जनसंख्या दोनों से",
+        "इनमें से कोई नहीं",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Per capita income is calculated by dividing the total national income of a country by its total population.",
+      "hi": "किसी देश की राष्ट्रीय आय में कुल जनसंख्या से भाग देने पर उस देश की प्रति व्यक्ति आय (PCI) प्राप्त होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p4_7_14",
+    "subject": "Economy",
+    "topic": "National Income (GDP & GNP)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Net National Product (NNP) at factor cost is equal to:",
+      "hi": "साधन लागत पर एन.एन. पी. _____ के बराबर है।"
+    },
+    "options": {
+      "en": [
+        "GNP at factor cost minus net indirect taxes",
+        "GNP at market price",
+        "Disposable personal income",
+        "National Income",
+        "More than one of the above"
+      ],
+      "hi": [
+        "साधन लागत पर जी.एन.पी. - शुद्ध अप्रत्यक्ष कर",
+        "जार मूल्य पर जी.एन.पी.",
+        "प्रयोज्य व्यक्तिगत आय",
+        "राष्ट्रीय आय",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "When Net National Product (NNP) is calculated at factor cost, it represents the total national income earned by all factors of production of a country in a year.",
+      "hi": "जब शुद्ध राष्ट्रीय उत्पाद (NNP) की गणना साधन लागत (Factor cost) पर की जाती है, तो यह राष्ट्रीय आय (NI) के बराबर होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p5_1_1",
+    "subject": "Economy",
+    "topic": "Agricultural Marketing (e-NAM)",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2009",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2009",
+    "shift": "",
+    "q": {
+      "en": "Which of the following solutions can provide improvement in Indian agriculture?<br>1. Small and fragmented land holdings<br>2. Distribution of ensured quality seeds to farmers<br>3. Lack of mechanization<br>Select the correct answer using the code given below:",
+      "hi": "निम्नलिखित में से कौन-सा समाधान भारतीय कृषि में सुधार प्रदान कर सकता है?<br>1. छोटी और खंडित भूमि जोत<br>2. किसानों को सुनिश्चित गुणवत्ता वाले बीजों का वितरण<br>3. मशीनीकरण का अभाव<br>नीचे दिए गए विकल्प का उपयोग करके सही उत्तर चुनें।"
+    },
+    "options": {
+      "en": [
+        "Only 1",
+        "1 and 3",
+        "Only 2",
+        "2 and 3"
+      ],
+      "hi": [
+        "केवल 1",
+        "1 और 3",
+        "केवल 2",
+        "2 और 3"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Distribution of ensured quality seeds to farmers can improve Indian agriculture. In addition, large and organized land holdings and availability of mechanization also help improve Indian agriculture.",
+      "hi": "किसानों को सुनिश्चित गुणवत्ता वाले बीजों का वितरण भारतीय कृषि में सुधार प्रदान कर सकता है। इसके अतिरिक्त बड़ी व संगठित भूमि जोत तथा मशीनीकरण की उपलब्धता भी भारतीय कृषि में सुधार प्रदान कर सकती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p5_2_2",
+    "subject": "Economy",
+    "topic": "Public Finance & International Fiscal Years",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "What is the duration of the agricultural 'crop year' in India?",
+      "hi": "भारत में कृषि ‘फसल वर्ष’ की अवधि होती है-"
+    },
+    "options": {
+      "en": [
+        "1 January - 31 December",
+        "1 April - 31 March",
+        "1 June - 31 May",
+        "1 July - 30 June",
+        "More than one of the above"
+      ],
+      "hi": [
+        "1 जनवरी - 31 दिसंबर",
+        "1 अप्रैल - 31 मार्च",
+        "1 जून - 31 मई",
+        "1 जुलाई - 30 जून",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The duration of the agricultural crop year in India is from 1 July to 30 June. The crop year is used to display agricultural land data, and each state's crop year is primarily based on its climate.",
+      "hi": "भारत में कृषि ‘फसल वर्ष’ की अवधि 1 जुलाई - 30 जून तक होती है। फसली वर्ष का उपयोग खेती की भूमि को प्रदर्शित करने के लिए किया जाता है। प्रत्येक राज्य का फसली वर्ष, मुख्यतः उस राज्य की जलवायु पर आधारित होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p5_3_3",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "63rd BPSC",
+      "stage": "Pre",
+      "date": "2017",
+      "shift": ""
+    },
+    "exams": [
+      "63rd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2017",
+    "shift": "",
+    "q": {
+      "en": "What is the size of marginal agricultural land holdings in India?",
+      "hi": "भारत में सीमांत कृषि-भूमि जोत का आकार है -"
+    },
+    "options": {
+      "en": [
+        "More than 5 hectares",
+        "2 hectares to 4 hectares",
+        "1 hectare to 2 hectares",
+        "Less than 1 hectare",
+        "More than one of the above"
+      ],
+      "hi": [
+        "5 हेक्टेयर से ज्यादा",
+        "2 हेक्टेयर से 4 हेक्टेयर",
+        "1 हेक्टेयर से 2 हेक्टेयर",
+        "1 हेक्टेयर से कम",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the Agriculture Census 2015-16, operational holdings are categorized by size. Marginal agricultural land holdings are defined as those having an area of less than 1 hectare.",
+      "hi": "कृषि संगणना 2015-16 के अनुसार, परिचालन जोतों का आकार-समूह तथा उनका आकार सीमांत कृषि-भूमि जोत 1 हेक्टेयर से कम है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p5_4_4",
+    "subject": "Economy",
+    "topic": "Agricultural Marketing (e-NAM)",
+    "source": {
+      "exam": "68th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "68th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "What is the policy measure adopted by the Government of India for improving the agricultural marketing system?",
+      "hi": "कृषि विपणन प्रणाली में सुधार के लिए भारत सरकार द्वारा अपनाया गया नीतिगत उपाय क्या है?"
+    },
+    "options": {
+      "en": [
+        "Public Distribution System (PDS)",
+        "Minimum Support Price (MSP)",
+        "Maintenance of buffer stock",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "सार्वजनिक वितरण प्रणाली (पी.डी.एस.)",
+        "न्यूनतम समर्थन मूल्य (एम.एस.पी.)",
+        "बफर स्टॉक का रख-रखाव",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "To improve the agricultural marketing system, the Government of India has adopted multiple policy measures including Minimum Support Price (MSP), maintenance of buffer stocks, and the Public Distribution System (PDS).",
+      "hi": "कृषि विपणन प्रणाली में सुधार हेतु भारत सरकार द्वारा न्यूनतम समर्थन मूल्य, बफर स्टॉक का रख-रखाव, सार्वजनिक वितरण प्रणाली आदि अपनाए गए हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p5_5_5",
+    "subject": "Economy",
+    "topic": "Agricultural Marketing (e-NAM)",
+    "source": {
+      "exam": "65th BPSC",
+      "stage": "Pre",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Who determines the Minimum Support Price in India?",
+      "hi": "भारत में न्यूनतम समर्थन मूल्य का निर्धारण कौन करता है?"
+    },
+    "options": {
+      "en": [
+        "Commission for Agricultural Costs and Prices",
+        "Ministry of Agriculture",
+        "Finance Commission",
+        "NABARD",
+        "More than one of the above"
+      ],
+      "hi": [
+        "कृषि लागत एवं मूल्य आयोग",
+        "कृषि मंत्रालय",
+        "वित्त आयोग",
+        "नाबार्ड",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Commission for Agricultural Costs and Prices (CACP) recommends MSPs, but prices are officially determined by the Cabinet Committee on Economic Affairs (CCEA) of the Government of India. Due to this administrative nuance, the commission initially marked option (a) while experts consider it starred.",
+      "hi": "कृषि लागत और मूल्य आयोग (CACP) फसलों के न्यूनतम समर्थन मूल्य की संस्तुति करता है, जबकि इसका अंतिम निर्धारण सरकार (मंत्रिमंडल की आर्थिक मामलों की समिति) द्वारा किया जाता है। आयोग ने इसका उत्तर विकल्प (a) माना है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p5_6_6",
+    "subject": "Economy",
+    "topic": "Employment & PLFS Data (2025)",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "According to the annual PLFS 2023-24 report:",
+      "hi": "वार्षिक पीएलएफएस 2023-24 रिपोर्ट के अनुसार :"
+    },
+    "options": {
+      "en": [
+        "There has been a higher increase in the Labor Force Participation Rate (LFPR) of rural females compared to urban females after 2021-22.",
+        "Out of 36 States and Union Territories, WPR in 90 percent of states is below the national average of 43.7 percent.",
+        "The share of female workers in agriculture has declined significantly from 2017-18 to 2023-24.",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "वर्ष 2021-22 के बाद से शहरी महिलाओं की तुलना में ग्रामीण महिलाओं के श्रम बल भागीदारी दर (LFPR) में अधिक वृद्धि हुई है।",
+        "36 राज्यों और केंद्र शासित प्रदेशों में से 90 फीसदी राज्यों में कार्यबल भागीदारी दर (WPR) (सभी उम्र के लिए) राष्ट्रीय औसत 43.7 फीसदी से नीचे है।",
+        "कृषि में महिला श्रमिकों की हिस्सेदारी 2017-18 से 2023-24 तक काफी कम हो गई है।",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Periodic Labour Force Survey (PLFS) 2023-24 annual report, rural female LFPR for all ages increased from 27.2% in 2021-22 to 35.5% in 2023-24, recording a substantial increase compared to urban areas.",
+      "hi": "वार्षिक रिपोर्ट आवधिक श्रम बल सर्वेक्षण (PLFS), 2023-24 के अनुसार, वर्ष 2021-22 में सभी उम्र की ग्रामीण महिलाओं की श्रम बल भागीदारी दर 27.2 प्रतिशत थी, जो वर्ष 2023-24 में बढ़कर 35.5 प्रतिशत हो गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p6_1_10",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which year did the annual average growth rate (at constant prices) of agriculture and allied sectors turn negative?",
+      "hi": "किस वर्ष कृषि और संबद्ध क्षेत्रों की वार्षिक औसत वृद्धि दर (स्थिर मूल्यों पर) नकारात्मक हो गई थी?"
+    },
+    "options": {
+      "en": [
+        "2002-03",
+        "2003-04",
+        "2005-06",
+        "2006-07"
+      ],
+      "hi": [
+        "2002-03",
+        "2003-04",
+        "2005-06",
+        "2006-07"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "During the year 2002-03, the annual average growth rate of agriculture and allied sectors at constant prices remained negative due to drought and adverse weather conditions. According to provisional national income estimates for 2024-25, the growth rate of the agriculture and allied sector at constant prices (2011-12) is recorded at 4.6 percent.",
+      "hi": "वर्ष 2002-03 के दौरान सूखे और प्रतिकूल मौसम के कारण कृषि और संबद्ध क्षेत्रों की वार्षिक औसत वृद्धि दर स्थिर मूल्यों पर नकारात्मक रही थी। वर्ष 2024-25 के राष्ट्रीय आय के अनंतिम अनुमान के अनुसार, कृषि एवं संबद्ध क्षेत्र की वृद्धि दर स्थिर मूल्यों (2011-12) पर 4.6 प्रतिशत दर्ज की गई है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p6_2_11",
+    "subject": "Economy",
+    "topic": "Employment & PLFS Data (2025)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "What percentage of the workforce does the agricultural sector provide direct employment to in India?",
+      "hi": "भारत में कृषि क्षेत्र श्रम शक्ति के कितने प्रतिशत लोगों को प्रत्यक्ष रोजगार प्रदान करता है?"
+    },
+    "options": {
+      "en": [
+        "20%",
+        "30%",
+        "40%",
+        "65%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "20%",
+        "30%",
+        "40%",
+        "65%",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "According to the 2001 Census, 58.2 percent of India's workforce was engaged in agriculture, which decreased to about 54.6 percent in the 2011 Census. As per Economic Survey data, more than 45 percent of the total workforce is currently employed in the agricultural sector. Because the exact historical and current figures do not match the standard options, this question is starred.",
+      "hi": "वर्ष 2001 की जनगणना के अनुसार भारत की 58.2 प्रतिशत श्रमशक्ति कृषि क्षेत्र से जुड़ी थी, जो 2011 की जनगणना में घटकर लगभग 54.6 प्रतिशत हो गई। आर्थिक समीक्षा के अनुसार वर्तमान में देश के कुल कामगारों का 45 प्रतिशत से अधिक कृषि क्षेत्र में कार्यरत है। आयोग द्वारा इस प्रश्न को तारांकित किया गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p6_3_12",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "In India, most people are unemployed/underemployed in:",
+      "hi": "भारत में अधिकांश व्यक्ति बेकार हैं-"
+    },
+    "options": {
+      "en": [
+        "Industry",
+        "Agriculture",
+        "Mining",
+        "None of the above"
+      ],
+      "hi": [
+        "उद्योग में",
+        "कृषि में",
+        "खनन में",
+        "इनमें से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "A distinctive feature of Indian agriculture is the presence of disguised unemployment, where more labor is engaged than required. People remain occupied for some time, but remain largely underemployed or seasonally unemployed for the rest of the time.",
+      "hi": "भारतीय कृषि की विशिष्ट विशेषता यह है कि इस क्षेत्र में आवश्यकता से अधिक श्रम नियोजित है। वस्तुतः छिपी बेरोजगारी अथवा प्रच्छन्न बेरोजगारी भारतीय कृषि क्षेत्र की प्रमुख विशेषता है, जहाँ लोग कुछ समय तक रोजगार में रहते हैं लेकिन अधिकांश समय बेरोजगार हो जाते हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p6_4_13",
+    "subject": "Economy",
+    "topic": "Flagship Central Government Schemes",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1997",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "1997",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not included in the field of land reforms in India?",
+      "hi": "भारत में भूमि सुधार के क्षेत्र में शामिल नहीं है-"
+    },
+    "options": {
+      "en": [
+        "Abolition of intermediaries",
+        "Consolidation of land holdings",
+        "Cooperative farming",
+        "House loans to farmers"
+      ],
+      "hi": [
+        "बिचौलियों की समाप्ति",
+        "भू-जोतों का एकत्रीकरण",
+        "सहकारी कृषि",
+        "किसानों को मकान-ऋण"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Post-independence land reforms mainly included the abolition of intermediaries, tenancy reforms (rent regulation, security of tenure), and reorganization of agriculture through land redistribution, consolidation of holdings, and cooperative farming. House loans to farmers are part of rural credit and banking, not land reforms.",
+      "hi": "स्वतंत्रता उपरांत भूमि सुधार के तहत मध्यस्थों की समाप्ति, काश्तकारी सुधार, जोतों की चकबंदी तथा सहकारी खेती को शामिल किया गया था।किसानों को मकान-ऋण देना ग्रामीण साख एवं वित्तीय योजनाओं का हिस्सा है, भूमि सुधार का नहीं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p7_1_1",
+    "subject": "Economy",
+    "topic": "National Income (GDP & GNP)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to the data of the Index of Industrial Production (IIP) of the Ministry of Statistics and Programme Implementation, which indices saw significant growth in the financial year 2023?",
+      "hi": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के औद्योगिक उत्पादन सूचकांक (IIP) के आंकड़ों के अनुसार, वित्तीय वर्ष 2023 में किन सूचकांकों में महत्वपूर्ण वृद्धि देखी गई?"
+    },
+    "options": {
+      "en": [
+        "Consumer goods and infrastructure/construction goods",
+        "Consumer goods and capital goods",
+        "Manufacturing and consumer goods",
+        "Capital goods and infrastructure/construction goods"
+      ],
+      "hi": [
+        "उपभोक्ता वस्तु और बुनियादी ढांचा/निर्माण वस्तु",
+        "उपभोक्ता वस्तु और पूंजी वस्तु",
+        "विनिर्माण और उपभोक्ता वस्तु",
+        "पूंजी वस्तु और बुनियादी ढांचा/निर्माण वस्तु"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to the Index of Industrial Production (IIP) data for the financial year 2023 released by the Ministry of Statistics and Programme Implementation, capital goods and infrastructure/construction goods recorded significant growth.",
+      "hi": "सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय के औद्योगिक उत्पादन सूचकांक (IIP) के आंकड़ों के अनुसार वित्तीय वर्ष 2023 में पूंजी वस्तु एवं बुनियादी ढांचा/निर्माण वस्तु के सूचकांकों में महत्वपूर्ण वृद्धि देखी गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p7_2_2",
+    "subject": "Economy",
+    "topic": "Five Year Plans & Planning",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Industrial Policy Resolution adopted?",
+      "hi": "औद्योगिक नीति संकल्प किस वर्ष अपनाया गया?"
+    },
+    "options": {
+      "en": [
+        "1950",
+        "1956",
+        "1954",
+        "1952"
+      ],
+      "hi": [
+        "1950",
+        "1956",
+        "1954",
+        "1952"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The Industrial Policy Resolution was adopted in 1956 during the Second Five-Year Plan, reflecting the goal of state control over heavy industries based on the P.C. Mahalanobis model.",
+      "hi": "औद्योगिक नीति संकल्प को वर्ष 1956 में द्वितीय पंचवर्षीय योजना के दौरान अंगीकार किया गया था, जो पी.सी. महालनोबिस मॉडल पर आधारित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p7_3_3",
+    "subject": "Economy",
+    "topic": "Government Schemes (Make in India)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding the Production-Linked Incentive (PLI) scheme:<br>1. This scheme offers production-linked incentives to boost domestic manufacturing and attract increased investment in mobile phone manufacturing and specified electronic components.<br>2. There are two categories of applicants in this scheme: global companies and domestic companies.<br>3. This scheme provides eligible companies an average incentive of about 8% on net incremental sales (base year) of goods manufactured in India and included in the target category for a period of six years.<br>4. The target categories under PLI will include (i) laptops, (ii) tablets, (iii) all-in-one PCs, (iv) servers, and (v) ultra-small form factor (USFF).<br>Which of the above statements are incorrect?",
+      "hi": "उत्पादन-संबद्ध प्रोत्साहन (पी.एल.आई.) योजना के बारे में, निम्नलिखित कथनों पर विचार कीजिए -<br>1. यह योजना घरेलू विनिर्माण को बढ़ावा देने और मोबाइल फोन विनिर्माण तथा निर्दिष्ट इलेक्ट्रॉनिक घटकों में बढ़े निवेश को आकर्षित करने के लिए उत्पादन से जुड़े प्रोत्साहन की पेशकश करती है।<br>2. इस योजना में आवेदकों की दो श्रेणियां हैं, वैश्विक कंपनियां और घरेलू कंपनियां।<br>3. यह योजना पात्र कंपनियों को छह वर्षों की अवधि के लिए भारत में निर्मित और लक्ष्य श्रेणी में शामिल वस्तुओं की शुद्ध वृद्धिशील बिक्री (आधार वर्ष) पर लगभग 8% का औसत प्रोत्साहन प्रदान करती है।<br>4. पी.एल.आई. के तहत लक्ष्य श्रेणी में (i) लैपटॉप, (ii) टैबलेट, (iii) ऑल-इन-वन पी.सी., (iv) सर्वर और (v) अल्ट्रा-स्मॉल फॉर्म फैक्टर (यू.एस.एफ.एफ.) शामिल होंगे।<br>उपर्युक्त में से कौन-से कथन गलत हैं?"
+    },
+    "options": {
+      "en": [
+        "2 and 3",
+        "1 and 4",
+        "2 and 4",
+        "1 and 3"
+      ],
+      "hi": [
+        "2 और 3",
+        "1 और 4",
+        "2 और 4",
+        "1 और 3"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The Production-Linked Incentive (PLI) scheme was announced in 2021 for 14 key sectors to enhance manufacturing capabilities and exports. Statements 2 and 3 contain factual discrepancies regarding incentive structures and categories as outlined by the government policy guidelines.",
+      "hi": "उत्पादन से जुड़ी प्रोत्साहन (पी.एल.आई.) योजना वर्ष 2021 में विनिर्माण क्षमताओं और निर्यात को बढ़ाने के लिए घोषित की गई थी। दिए गए कथनों में कथन 2 और 3 गलत हैं क्योंकि योजना के प्रावधानों और प्रोत्साहन दरों का विवरण तदनुसार भिन्न है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p8_1_4",
+    "subject": "Economy",
+    "topic": "Employment & PLFS Data (2025)",
+    "source": {
+      "exam": "65th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "65th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "According to the Economic Survey 2018-19, what is the percentage contribution of 'Dwarf' enterprises (establishments with less than 100 workers) in India's employment and productivity, respectively?",
+      "hi": "आर्थिक सर्वेक्षण 2018-19 के अनुसार, ‘बौना’ उद्यम (100 से कम कर्मी वाले प्रतिष्ठान) का भारत में 2018-19 में सेवायोजन और उत्पादकता में प्रतिशत योगदान है, क्रमश: -"
+    },
+    "options": {
+      "en": [
+        "14%, 8%",
+        "15%, 5%",
+        "12%, 4%",
+        "10%, 10%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "14%, 8%",
+        "15%, 5%",
+        "12%, 4%",
+        "10%, 10%",
+        "उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Economic Survey 2018-19, 'Dwarf' enterprises (establishments with less than 100 workers) contribute only 14% to India's total employment and a mere 8% to productivity.",
+      "hi": "आर्थिक सर्वेक्षण 2018-19 के अनुसार, ‘बौने’ उद्यमों (100 से कम कर्मी वाले प्रतिष्ठान) का भारत में सेवायोजन में योगदान केवल 14 प्रतिशत और उत्पादकता में योगदान मात्र 8 प्रतिशत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p8_2_5",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "Which of the following institutions releases the Index of Industrial Production (IIP) to measure the achievement of the industrial sector in India?",
+      "hi": "भारत में औद्योगिक क्षेत्र की उपलब्धि को मापने के लिए निम्न में से कौन-सी संस्था औद्योगिक उत्पादन के सूचकांक को जारी करती है?"
+    },
+    "options": {
+      "en": [
+        "National Sample Survey Office (NSSO)",
+        "Reserve Bank of India (RBI)",
+        "Central Statistical Office (CSO)",
+        "Indian Statistical Institute (ISI)",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय (एन.एस.एस.ओ.)",
+        "भारतीय रिजर्व बैंक (आर.बी.आई.)",
+        "केंद्रीय सांख्यिकी कार्यालय (सी.एस.ओ.)",
+        "भारतीय सांख्यिकीय संस्थान (आई.एस.आई.)",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The Index of Industrial Production (IIP) in India is calculated and released by the Economic Statistics Division of the National Statistical Office (NSO).",
+      "hi": "भारत में औद्योगिक उत्पादन सूचकांक (IIP) की गणना राष्ट्रीय सांख्यिकीय कार्यालय (NSO) के आर्थिक सांख्यिकी प्रभाग द्वारा की जाती है और वही इसे जारी भी करता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p8_3_6",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "71st BPSC",
+      "stage": "Pre",
+      "date": "2025",
+      "shift": ""
+    },
+    "exams": [
+      "71st BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2025",
+    "shift": "",
+    "q": {
+      "en": "The share of Micro, Small and Medium Enterprises (MSMEs) in the country's Gross Value Added (GVA) has increased from ... in 2020-21 to ... in 2022-23.",
+      "hi": "देश के सकल मूल्य वर्धित (GVA) में सूक्ष्म, लघु और मध्यम उद्यमों की हिस्सेदारी 2020-21 में... से बढ़कर 2022-23 में... हो गई है।"
+    },
+    "options": {
+      "en": [
+        "30.3%, 35.6%",
+        "27.3%, 30.1%",
+        "35.1%, 38.2%",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "hi": [
+        "30.3%, 35.6%",
+        "27.3%, 30.1%",
+        "35.1%, 38.2%",
+        "उपर्युक्त में से एक से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The share of the MSME sector's Gross Value Added (GVA) in India's Gross Domestic Product (GDP) was 27.3% for 2020-21 and 30.1% for 2022-23.",
+      "hi": "भारत के सकल घरेलू उत्पाद (GDP) में एमएसएमई क्षेत्र के सकल मूल्य वर्धन (GVA) का हिस्सा 2020-21 के लिए 27.3 और 2022-23 के लिए 30.1 है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p8_4_7",
+    "subject": "Economy",
+    "topic": "Human Development & Poverty",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "According to the Micro, Small and Medium Enterprises Development Act, 2006, what is the investment limit prescribed for medium enterprises in the manufacturing sector?",
+      "hi": "माइक्रो, लघु और मध्यम उद्यम विकास अधिनियम, 2006 के अनुसार, निम्नलिखित में से कौन-सी एक निर्माण क्षेत्र के मध्यम उद्योगों हेतु निर्धारित निवेश की सीमा है?"
+    },
+    "options": {
+      "en": [
+        "More than Rs. 10 lakh and less than Rs. 2 crore",
+        "More than Rs. 2 crore and less than Rs. 5 crore",
+        "More than Rs. 5 crore and less than Rs. 10 crore",
+        "More than Rs. 10 crore",
+        "None of the above"
+      ],
+      "hi": [
+        "10 लाख रुपये से अधिक और 2 करोड़ रुपये से कम",
+        "2 करोड़ रुपये से अधिक और 5 करोड़ रुपये से कम",
+        "5 करोड़ रुपये से अधिक और 10 करोड़ रुपये से कम",
+        "10 करोड़ रुपये से अधिक",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Under the MSME Development Act, 2006, the investment limit for medium enterprises in the manufacturing sector was specified as more than Rs. 5 crore and up to Rs. 10 crore.",
+      "hi": "सूक्ष्म, लघु एवं मध्यम उद्यम विकास अधिनियम, 2006 के तहत विनिर्माण क्षेत्र के मध्यम उद्यमों के लिए संयंत्र तथा मशीनरी में निवेश की सीमा 5 करोड़ रुपये से अधिक और 10 करोड़ रुपये से अधिक नहीं निर्धारित की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p9_1_8",
+    "subject": "Economy",
+    "topic": "Government Schemes",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following partially defines a micro-enterprise in India?",
+      "hi": "निम्न में से कौन-सा भारत में सूक्ष्म-उद्यम को आंशिक रूप से परिभाषित करता है?"
+    },
+    "options": {
+      "en": [
+        "Investment not exceeding Rs. 1 crore in plant and machinery or equipment",
+        "Annual turnover not exceeding Rs. 15 crore",
+        "Investment not exceeding Rs. 1.5 crore in plant and machinery",
+        "Annual turnover exceeding Rs. 5 crore",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "संयंत्र और मशीनरी या उपकरणों में रु. 1 करोड़ से अधिक निवेश नहीं",
+        "वार्षिक टर्नओवर रु. 15 करोड़ से अधिक नहीं",
+        "संयंत्र और मशीनरी में रु. 1.5 करोड़ से अधिक निवेश नहीं",
+        "वार्षिक टर्नओवर रु. 5 करोड़ से अधिक",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the updated MSME definition effective from July 1, 2020, a micro-enterprise is defined as an enterprise where investment in plant and machinery or equipment does not exceed Rs. 1 crore and annual turnover does not exceed Rs. 5 crore.",
+      "hi": "1 जुलाई, 2020 से प्रभावी एमएसएमई की नई परिभाषा के अनुसार, सूक्ष्म उद्यम वह है जिसमें संयंत्र और मशीनरी या उपकरणों में निवेश 1 करोड़ रुपये से अधिक न हो तथा वार्षिक कारोबार 5 करोड़ रुपये से अधिक न हो।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p9_2_9",
+    "subject": "Economy",
+    "topic": "Infrastructure & Economic Concepts",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "2019",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2019",
+    "shift": "",
+    "q": {
+      "en": "Which of the following industrial/economic corridors of India is being developed with the cooperation of Japan?",
+      "hi": "निम्नलिखित में से भारत का कौन-सा औद्योगिक/आर्थिक गलियारा जापान के सहयोग से विकसित किया जा रहा है?"
+    },
+    "options": {
+      "en": [
+        "Chennai-Vizag",
+        "Mumbai-Bengaluru",
+        "Delhi-Mumbai",
+        "Amritsar-Kolkata",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "चेन्नई-वाइजाग",
+        "मुंबई-बंगलुरू",
+        "दिल्‍ली-मुंबई",
+        "अमृतसर-कोलकाता",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The Delhi-Mumbai Industrial Corridor (DMIC) is being developed in collaboration with Japan along the route of the Dedicated Freight Corridor.",
+      "hi": "भारत का दिल्ली-मुंबई औद्योगिक गलियारा जापान के सहयोग से माल ढुलाई गलियारे के समानांतर विकसित किया जा रहा है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p9_3_10",
+    "subject": "Economy",
+    "topic": "Indian Economic Growth Indicators",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Hard",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements and select the correct answer using the code given below:<br>Assertion (A): Until the late decades of the last century, Indian industries reflected a clear structural shift from consumer goods industries towards basic and capital goods industries.<br>Reason (R): During this period, the demand for consumer goods decreased.",
+      "hi": "कथन (A) : गत सदी के अस्सी के दशक तक भारतीय उद्योगों ने उपभोक्ता वस्तु उद्योगों से मूलभूत व पूंजीगत वस्तु उद्योगों की ओर संरचनात्मक स्थानांतरण की स्पष्ट प्रवृत्ति को परिलक्षित किया।<br>कारण (R) : इस अवधि के दौरान उपभोक्ता वस्तुओं की मांग में कमी आई।"
+    },
+    "options": {
+      "en": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "(A) और (R) दोनों सही हैं और (R), (A) का सही स्पष्टीकरण है।",
+        "(A) और (R) दोनों सही हैं, किंतु (R), (A) का सही स्पष्टीकरण नहीं है।",
+        "(A) सही है, किंतु (R) गलत है।",
+        "(A) गलत है, किंतु (R) सही है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Assertion (A) is correct as the growth rate of basic and capital goods industries outpaced consumer goods industries in the 1985-90 period. Reason (R) is false because the demand for consumer goods actually increased during this period due to rising disposable incomes.",
+      "hi": "कथन (A) सही है क्योंकि 1985-90 की अवधि में मूलभूत और पूंजीगत वस्तु उद्योगों की वृद्धि दर अधिक रही। कारण (R) गलत है क्योंकि इस अवधि में आय में वृद्धि के कारण उपभोक्ता वस्तुओं की मांग में कमी नहीं बल्कि वृद्धि हुई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p9_4_11",
+    "subject": "Economy",
+    "topic": "Banking & Financial Institutions",
+    "source": {
+      "exam": "BPSC",
+      "stage": "",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "",
+    "difficulty": "Easy",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not a source of industrial finance in India?",
+      "hi": "भारत में औद्योगिक वित्त का कौन-सा इनमें से स्रोत नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Industrial Finance Corporation of India",
+        "NABARD",
+        "State Financial Corporation",
+        "Unit Trust of India",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "भारतीय औद्योगिक वित्त निगम",
+        "नाबार्ड",
+        "राज्य वित्तीय निगम",
+        "यूनिट ट्रस्ट ऑफ इंडिया",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "NABARD (National Bank for Agriculture and Rural Development), established in July 1982, is the apex institution for agriculture and rural development financing, and is not a source of general industrial finance.",
+      "hi": "नाबार्ड (NABARD) की स्थापना कृषि एवं ग्रामीण विकास के शीर्ष बैंक के रूप में की गई है, जिसका भारी उद्योगों एवं अन्य औद्योगिक वित्तीयन से सीधा संबंध नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_1_1",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2000",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2000",
+    "shift": "",
+    "q": {
+      "en": "Which sector of the Indian economy contributes the highest to the Gross National Product?",
+      "hi": "भारतीय अर्थव्यवस्था का कौन-सा क्षेत्र सकल राष्ट्रीय उत्पाद में सबसे अधिक योगदान करता है?"
+    },
+    "options": {
+      "en": [
+        "Primary sector",
+        "Secondary sector",
+        "Tertiary sector",
+        "Public sector"
+      ],
+      "hi": [
+        "प्राथमिक क्षेत्र",
+        "द्वितीयक क्षेत्र",
+        "तृतीयक क्षेत्र",
+        "सार्वजनिक क्षेत्र"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The tertiary sector, i.e., the services sector, contributes the highest to the Gross Value Added (GVA) of the Gross National Product, making it the primary source of India's national income.",
+      "hi": "भारत में तृतीयक क्षेत्र, अर्थात सेवा क्षेत्र सकल राष्ट्रीय उत्पाद के सकल मूल्यवर्धन (GVA) में सर्वाधिक योगदान करता है और यह भारत की राष्ट्रीय आय का सबसे मुख्य स्रोत है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_2_2",
+    "subject": "Economy",
+    "topic": "National Income & Indices",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the main source of India's national income?",
+      "hi": "निम्नलिखित में से भारत की राष्ट्रीय आय का सबसे मुख्य स्रोत है-"
+    },
+    "options": {
+      "en": [
+        "Service sector",
+        "Agriculture sector",
+        "Industrial sector",
+        "Trade sector"
+      ],
+      "hi": [
+        "सेवा क्षेत्र",
+        "कृषि क्षेत्र",
+        "उद्योग क्षेत्र",
+        "व्यापार क्षेत्र"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The service sector (tertiary sector) constitutes the largest share of India's Gross Value Added (GVA), serving as the principal contributor to the national income.",
+      "hi": "सेवा क्षेत्र (तृतीयक क्षेत्र) भारत के सकल मूल्यवर्धन (GVA) में सबसे बड़ा हिस्सा रखता है और राष्ट्रीय आय का प्रमुख योगदानकर्ता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_3_3",
+    "subject": "Economy",
+    "topic": "Sectors of Indian Economy (Services)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2001",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2001",
+    "shift": "",
+    "q": {
+      "en": "Which sector of the Indian economy has witnessed significant growth during the last decade?",
+      "hi": "पिछले दशक के दौरान भारतीय अर्थव्यवस्था के किस क्षेत्र का महत्वपूर्ण विकास हुआ है?"
+    },
+    "options": {
+      "en": [
+        "Primary sector",
+        "Secondary sector",
+        "Tertiary sector",
+        "Mining sector"
+      ],
+      "hi": [
+        "प्राथमिक क्षेत्र",
+        "द्वितीयक क्षेत्र",
+        "तृतीयक क्षेत्र",
+        "खनन क्षेत्र"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The contribution of the tertiary sector (services sector) to India's GDP has witnessed a massive expansion over the decades, rising from around 41 percent in 1991-92 to roughly 50 percent.",
+      "hi": "भारत के सकल घरेलू उत्पाद में तृतीयक क्षेत्र (सेवा क्षेत्र) का योगदान दशकों में काफी बढ़ा है, जो 1991-92 में लगभग 41 प्रतिशत से बढ़कर लगभग 50 प्रतिशत हो गया है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_4_4",
+    "subject": "Economy",
+    "topic": "Economic Survey 2024-25",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "According to the Economic Survey 2023-24, what was the contribution of agriculture, industry, and services sectors to the total Gross Value Added (GVA) at current prices in financial year 2024?",
+      "hi": "आर्थिक सर्वेक्षण 2023-24 के अनुसार, वित्तीय वर्ष 2024 में वर्तमान कीमतों पर कृषि, उद्योग और सेवा क्षेत्रों का कुल सकल मूल्य वर्धित (GVA) में योगदान कितना था?"
+    },
+    "options": {
+      "en": [
+        "17.7%, 27.6% and 54.7%",
+        "18.7%, 28.6% and 52.7%",
+        "17.7%, 28.6% and 53.7%",
+        "16.7%, 26.6% and 56.7%"
+      ],
+      "hi": [
+        "17.7%, 27.6% और 54.7%",
+        "18.7%, 28.6% और 52.7%",
+        "17.7%, 28.6% और 53.7%",
+        "16.7%, 26.6% और 56.7%"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "According to the Economic Survey 2023-24, the provisional estimates for GVA at current prices in FY2024 recorded 17.7% for agriculture, 27.6% for industry, and 54.7% for the services sector.",
+      "hi": "आर्थिक सर्वेक्षण 2023-24 के अनुसार, वित्त वर्ष 2024 में वर्तमान कीमतों पर जीवीए में कृषि, उद्योग तथा सेवा क्षेत्र की हिस्सेदारी क्रमशः 17.7 प्रतिशत, 27.6 प्रतिशत तथा 54.7 प्रतिशत रही।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_5_5",
+    "subject": "Economy",
+    "topic": "Sectors of Indian Economy (Services)",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "As an economy develops, the share of the tertiary sector in national income:",
+      "hi": "जैसे-जैसे अर्थव्यवस्था विकसित होती है, राष्ट्रीय आय में तृतीयक क्षेत्र का अंश-"
+    },
+    "options": {
+      "en": [
+        "First decreases, then increases",
+        "First increases, then decreases",
+        "Continuously increases",
+        "Remains constant"
+      ],
+      "hi": [
+        "पहले घटता है, तत्पश्चात बढ़ता है।",
+        "पहले बढ़ता है, तत्पश्चात घटता है।",
+        "बढ़ता जाता है।",
+        "स्थिर रहता है।"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "As economies undergo structural transformation and development, the share of the tertiary (services) sector continuously expands while the share of the primary sector generally contracts.",
+      "hi": "जैसे-जैसे अर्थव्यवस्था विकसित होती जाती है, राष्ट्रीय आय में तृतीयक क्षेत्र (सेवा क्षेत्र) का अंश लगातार बढ़ता जाता है जबकि प्राथमिक क्षेत्र का अंश कम होता जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_6_1",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The fiscal deficit of the Government of India is equal to:",
+      "hi": "भारत सरकार का राजकोषीय घाटा निम्नलिखित में से किसके बराबर होता है?"
+    },
+    "options": {
+      "en": [
+        "Debt-creating capital receipts",
+        "Non-debt creating capital receipts",
+        "Both debt-creating and non-debt creating capital receipts",
+        "Revenue receipts deducted from capital receipts",
+        "None of the above / More than one of the above"
+      ],
+      "hi": [
+        "कर्ज बनाने वाली पूंजीगत प्राप्‍ति",
+        "कर्ज न बनाने वाली पूंजीगत प्राप्‍ति",
+        "कर्ज बनाने और न बनाने वाली पूंजीगत प्राप्‍ति",
+        "पूंजीगत प्राप्‍ति से राजस्व प्राप्‍ति की व्यवकलित राशि",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The fiscal deficit of the Central Government represents the total borrowing requirements, which is precisely equal to its debt-creating capital receipts.",
+      "hi": "भारत सरकार का राजकोषीय घाटा कर्ज बनाने वाली पूंजीगत प्राप्ति के बराबर होता है, जो सरकार की कुल उधारी आवश्यकताओं को दर्शाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_7_2",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "The new definition of fiscal deficit was suggested by:",
+      "hi": "राजकोषीय घाटा (Fiscal Deficit) की नई परिभाषा का सुझाव दिया गया था-"
+    },
+    "options": {
+      "en": [
+        "Chelliah Committee",
+        "Chakraborty Committee",
+        "Rekhi Committee",
+        "Rangarajan Committee"
+      ],
+      "hi": [
+        "चेलैय्या समिति के द्वारा",
+        "चक्रवर्ती समिति के द्वारा",
+        "रेखीय समिति के द्वारा",
+        "रंगराजन समिति के द्वारा"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "The revised concept and definition of fiscal deficit in Indian public finance were recommended by the Tax Reforms Committee headed by Raja J. Chelliah.",
+      "hi": "भारतीय लोक वित्त में राजकोषीय घाटा की नई परिभाषा एवं अवधारणा का सुझाव राजा जे. चेलैय्या की अध्यक्षता वाली समिति द्वारा दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p10_8_3",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": "Re-Exam"
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "Re-Exam",
+    "q": {
+      "en": "Which of the following is an instrument of fiscal policy?",
+      "hi": "निम्नलिखित में से कौन-सा राजकोषीय नीति का एक उपकरण है?"
+    },
+    "options": {
+      "en": [
+        "Taxation",
+        "Cash Reserve Ratio (CRR)",
+        "Credit ceiling",
+        "Bank rate"
+      ],
+      "hi": [
+        "कर",
+        "नकद आरक्षित अनुपात",
+        "साख सीमा",
+        "बैंक दर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Fiscal policy relates to government revenue, expenditure, and taxation handled by the government, whereas CRR, bank rate, and credit ceilings are instruments of monetary policy controlled by the central bank.",
+      "hi": "राजकोषीय नीति सरकार के राजस्व, व्यय और कराधान (कर) से संबंधित है, जबकि नकद आरक्षित अनुपात, बैंक दर और साख नियंत्रण केंद्रीय बैंक द्वारा संचालित मौद्रिक नीति के उपकरण हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p11_1_4",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "69th BPSC",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "69th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Consider the following statements regarding recent developments in Union Government finances:<br>1. During the COVID-19 pandemic financial year 2021, the Union Government's fiscal deficit reached 9.2 percent of Gross Domestic Product (GDP).<br>2. In financial year 2022, the fiscal deficit decreased to 7.7 percent of Gross Domestic Product.<br>3. Revenue collection has decreased over the past two years.<br>Which of the above statements is/are correct?",
+      "hi": "संघ सरकार के वित्त में नवीनतम विकास के बारे में, निम्नलिखित कथनों पर विचार कीजिए:<br>1. महामारी वित्तीय वर्ष 21 के दौरान संघ सरकार का राजकोषीय घाटा सकल घरेलू उत्पाद के 9.2 प्रतिशत तक पहुंच गया था।<br>2. वित्तीय वर्ष 22 में राजकोषीय घाटा कम होकर सकल घरेलू उत्पाद का 7.7 प्रतिशत हो गया है।<br>3. पिछले दो वर्षों में राजस्व संग्रह कम हो गया है।<br>उपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+    },
+    "options": {
+      "en": [
+        "2 and 3",
+        "1 only",
+        "1 and 2",
+        "None of the above"
+      ],
+      "hi": [
+        "2 और 3",
+        "केवल 1",
+        "1 और 2",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Statement 1 is correct as the Union fiscal deficit reached 9.2% of GDP during FY 2021 due to the COVID-19 pandemic. Statement 2 is incorrect because the fiscal deficit in FY 2022 was 6.7%, not 7.7%. Statement 3 is incorrect because revenue collection actually increased, not decreased, over the past two years.",
+      "hi": "कथन 1 सही है क्योंकि कोविड-19 महामारी वित्तीय वर्ष 2021 के दौरान संघ सरकार का राजकोषीय घाटा सकल घरेलू उत्पाद के 9.2 प्रतिशत तक पहुंच गया था। वित्तीय वर्ष 2022 में राजकोषीय घाटा 6.7 प्रतिशत था, न कि 7.7 प्रतिशत, अतः कथन 2 असत्य है। विगत दो वर्षों में राजस्व संग्रह में वृद्धि हुई है, अत: कथन 3 भी असत्य है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p11_2_7",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "According to the Union Budget 2021, what percentage of Gross Domestic Product (GDP) was estimated for the fiscal deficit in 2021-22?",
+      "hi": "केंद्रीय बजट, 2021 के अनुसार, राजकोषीय घाटा 2021-22 में सकल घरेलू उत्पाद का कितना प्रतिशत आकलन किया गया है?"
+    },
+    "options": {
+      "en": [
+        "8.8%",
+        "7.8%",
+        "7.6%",
+        "6.8%",
+        "More than one of the above"
+      ],
+      "hi": [
+        "8.8%",
+        "7.8%",
+        "7.6%",
+        "6.8%",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "According to Union Budget 2021-22, the fiscal deficit for the year 2021-22 was estimated at 6.8 percent of the Gross Domestic Product.",
+      "hi": "केंद्रीय बजट 2021-22 के अनुसार, वर्ष 2021-22 के लिए राजकोषीय घाटा सकल घरेलू उत्पाद (GDP) का 6.8 प्रतिशत अनुमानित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p11_3_8",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What credit target has been set for the year 2020-21 to increase the flow of institutional agricultural credit in the Union Budget of India?",
+      "hi": "भारत के केंद्रीय बजट में संस्थागत कृषि साख का प्रवाह बढ़ाने के लिए वर्ष 2020-21 के लिए क्या साख लक्ष्य रखा गया है?"
+    },
+    "options": {
+      "en": [
+        "Rs. 10 lakh crore",
+        "Rs. 13.5 lakh crore",
+        "Rs. 15 lakh crore",
+        "Rs. 16.5 lakh crore",
+        "More than one of the above"
+      ],
+      "hi": [
+        "रु. 10 लाख करोड़",
+        "रु. 13.5 लाख करोड़",
+        "रु. 15 लाख करोड़",
+        "रु. 16.5 लाख करोड़",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Union Budget 2020-21 made a provision of Rs. 15 lakh crore for agricultural credit. Subsequently, it was increased to Rs. 16.5 lakh crore in Budget 2021-22 and further enhanced in subsequent years.",
+      "hi": "केंद्रीय बजट 2020-21 में कृषि साख के लिए 15 लाख करोड़ रुपये का प्रावधान किया गया था, जबकि केंद्रीय बजट 2021-22 में यह 16.5 लाख करोड़ रुपये घोषित था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p11_4_9",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "What was the proposed allocation in the Union Budget (1995-96) for family welfare services directly related to rural areas?",
+      "hi": "ग्रामीण क्षेत्रों से प्रत्यक्षत: संबंधित परिवार कल्याण सेवाओं के लिए केंद्रीय बजट (1995-96) में प्रस्तावित आवंटन है—"
+    },
+    "options": {
+      "en": [
+        "Rs. 267 crore",
+        "Rs. 627 crore",
+        "Rs. 726 crore",
+        "Rs. 762 crore"
+      ],
+      "hi": [
+        "267 करोड़ रु.",
+        "627 करोड़ रु.",
+        "726 करोड़ रु.",
+        "762 करोड़ रु."
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "In the Union Budget 1995-96, an allocation of Rs. 726 crore was proposed for family welfare services directly related to rural areas.",
+      "hi": "केंद्रीय बजट 1995-96 में ग्रामीण क्षेत्रों से प्रत्यक्षत: संबंधित परिवार कल्याण सेवाओं के लिए 726 करोड़ रुपये का आवंटन प्रस्तावित किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p12_1_10",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "In which year was the Commodity Transaction Tax (CTT) introduced in the budget of India?",
+      "hi": "भारत के बजट में किस वर्ष वस्तु लेन-देन कर (सी.टी.टी.) प्रस्तुत किया गया था?"
+    },
+    "options": {
+      "en": [
+        "2013-14",
+        "2012-13",
+        "2014-15",
+        "2017-18",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "2013-14",
+        "2012-13",
+        "2014-15",
+        "2017-18",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Commodity Transaction Tax (CTT) was introduced for the first time in the Union Budget of 2013-14. It is levied on taxable commodities transactions entered into on a recognized association.",
+      "hi": "कमोडिटी ट्रांजैक्शन टैक्स (वस्तु लेन-देन कर) पहली बार बजट 2013-14 में प्रस्तुत किया गया था। यह एक मान्यता प्राप्त संघ पर किए गए कर योग्य कमोडिटी लेनदेन पर लगाया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p12_2_11",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Grants given by the Central Government to states and local bodies for the development of capital assets are classified under which head in the central budget?",
+      "hi": "केंद्र सरकार द्वारा राज्य तथा स्थानीय निकायों को पूंजीगत परिसंपत्ति के विकास के लिए दिया गया अनुदान केंद्रीय बजट में किसके अंतर्गत वर्गीकृत किया जाता है?"
+    },
+    "options": {
+      "en": [
+        "Revenue expenditure",
+        "Capital expenditure",
+        "Contingency expenditure",
+        "Imaginary expenditure",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "राजस्व व्यय",
+        "पूंजीगत व्यय",
+        "आकस्मिक व्यय",
+        "परिकल्पित व्यय",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Grants given by the central government to states and local bodies for the creation of capital assets are classified under revenue expenditure in the central budget. Revenue expenditure refers to government expenditure that neither creates assets nor reduces liabilities.",
+      "hi": "केंद्र सरकार द्वारा राज्य तथा स्थानीय निकायों को पूंजीगत परिसंपत्ति के विकास के लिए दिया गया अनुदान, केंद्रीय बजट में राजस्व व्यय के अंतर्गत वर्गीकृत किया जाता है। राजस्व व्यय से अभिप्राय उस अनुमानित व्यय से है जिससे न तो परिसंपत्तियों का निर्माण हो और न ही देयताओं में कमी आए।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p12_3_12",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "The amount received from the sale of 'National Savings Certificates' is deposited in which account of the Government of India?",
+      "hi": "‘राष्ट्रीय बचत प्रमाण-पत्र’ की बिक्री से प्राप्‍त हुई राशि भारत सरकार के किस खाते में जमा होती है?"
+    },
+    "options": {
+      "en": [
+        "Consolidated Fund of India",
+        "Prime Minister's National Relief Fund",
+        "Public Account of India",
+        "Contingency Fund of India",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "भारत की समेकित निधि",
+        "प्रधानमंत्री राष्ट्रीय राहत कोष",
+        "भारत की सार्वजनिक निधि",
+        "भारत की आकस्मिक निधि",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The amount received from the sale of National Savings Certificates is deposited in the Public Account of India. The government's funds are maintained in three parts: Consolidated Fund, Contingency Fund, and Public Account.",
+      "hi": "राष्ट्रीय बचत प्रमाण-पत्र की बिक्री से प्राप्‍त हुई राशि भारत सरकार के सार्वजनिक खाते में जमा होती है। भारत सरकार के कोष को तीन भागों (संचित निधि, आकस्मिकता निधि और लोक लेखा निधि) में रखा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p12_4_13",
+    "subject": "Economy",
+    "topic": "GST & Taxation",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Easy",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Who is the chairperson of the GST Council?",
+      "hi": "जी.एस.टी. परिषद का चेयरपर्सन कौन होता है?"
+    },
+    "options": {
+      "en": [
+        "Governor of the Reserve Bank of India",
+        "Union Minister of Corporate Affairs",
+        "Chairman of the Finance Commission",
+        "Union Finance Minister",
+        "None of the above"
+      ],
+      "hi": [
+        "भारतीय रिजर्व बैंक का गवर्नर",
+        "निगमित मामलों का केंद्रीय मंत्री",
+        "वित्त आयोग का चेयरमैन",
+        "केंद्रीय वित्त मंत्री",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The Union Finance Minister acts as the Chairperson of the GST Council. The Council is a joint forum of the Centre and the States.",
+      "hi": "जीएसटी (GST) परिषद का चेयरपर्सन केंद्रीय वित्त मंत्री होता है। यह केंद्र और राज्यों का एक संयुक्त मंच है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p12_5_14",
+    "subject": "Economy",
+    "topic": "GST & Taxation",
+    "source": {
+      "exam": "BPSC CDPO",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC CDPO"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "In the context of 'Goods and Services Tax (GST)', what does 'Revenue Neutral Rate' mean?",
+      "hi": "‘वस्तु एवं सेवा कर (GST)’ के संदर्भ में, ‘राजस्व तटस्थ कर दर’ का अर्थ क्या है?"
+    },
+    "options": {
+      "en": [
+        "The rate at which tax revenue for the state and center remains the same as before GST",
+        "The tax rate will be the same for the center and the state",
+        "The tax rate at which central and state revenues remain equal",
+        "The ratio of tax revenue from the state to the center should increase",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "वह दर जिस पर राज्य एवं केंद्र के लिए कर राजस्व GST से पहले के समान रहे",
+        "कर दर केंद्र एवं राज्य के लिए समान रहेगा",
+        "वह कर दर जिस पर केंद्र एवं राज्य राजस्व समान रहे",
+        "राज्य से केंद्र के कर राजस्व का अनुपात बढ़ना चाहिए",
+        "उपर्युक्त में से कोई नहीं/ उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Revenue Neutral Rate (RNR) under GST refers to the rate at which the tax revenue for the central and state governments remains the same as it was before the implementation of GST. GST was implemented in India on July 1, 2017.",
+      "hi": "वस्तु एवं सेवा कर (GST) के संदर्भ में 'राजस्व तटस्थ कर दर' का अर्थ वह दर है जिस पर राज्य एवं केंद्र के लिए कर-राजस्व GST से पहले के समान रहे। भारत में जीएसटी 1 जुलाई, 2017 को लागू किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p12_6_15",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "The authority to control government expenditure is:",
+      "hi": "सरकारी व्यय को नियंत्रित करने का प्राधिकारी है -"
+    },
+    "options": {
+      "en": [
+        "Reserve Bank of India",
+        "Planning Commission",
+        "Ministry of Finance",
+        "Finance Commission",
+        "None of the above"
+      ],
+      "hi": [
+        "भारतीय रिजर्व बैंक",
+        "योजना आयोग",
+        "वित्त मंत्रालय",
+        "वित्त आयोग",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "The authority to control government expenditure rests with the Ministry of Finance. It operates through its various departments, such as the Department of Expenditure, which acts as the nodal agency.",
+      "hi": "सरकारी व्यय को नियंत्रित करने का प्राधिकार वित्त मंत्रालय के अधीन है। इसके अंतर्गत व्यय विभाग केंद्र सरकार की सार्वजनिक वित्त प्रबंधन प्रणाली का नोडल विभाग है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p12_7_16",
+    "subject": "Economy",
+    "topic": "Tax Reforms & Economic Committees",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Consider the following sources of tax revenue of the Central Government:<br>I. Corporation tax<br>II. Taxes on income other than corporation tax<br>III. Customs<br>IV. Union excise duties<br>Which of the following is the correct descending order of these in terms of gross tax revenue?",
+      "hi": "केंद्रीय सरकार के निम्नलिखित महत्वपूर्ण कर राजस्व के स्रोतों पर विचार कीजिए -<br>I. निगम - कर<br>II. निगम - कर के अलावा अन्य आय पर कर<br>III. कस्टम्स<br>IV. संघ उत्पादन शुल्क<br>सकल कर राजस्व के मामले में इनका सही अवरोही क्रम निम्नलिखित में से कौन-सा है?"
+    },
+    "options": {
+      "en": [
+        "I-II-IV-III",
+        "I-II-III-IV",
+        "III-I-II-IV",
+        "II-III-I-IV",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "I-II-IV-III",
+        "I-II-III-IV",
+        "III-I-II-IV",
+        "II-III-I-IV",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "This question was starred by BPSC due to variations in tax collection rankings across different financial years. Historically, Corporation tax and income tax are major revenue generators, followed by Goods and Services Tax / excise duties and customs.",
+      "hi": "विभिन्न वित्तीय वर्षों में कर संग्रह के आंकड़ों में बदलाव के कारण इस प्रश्न को आयोग द्वारा स्टार-चिह्नित किया गया था। सामान्यतः निगम कर और आयकर केंद्र सरकार के कर राजस्व के शीर्ष स्रोत हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p13_1_17",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2023",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2023",
+    "shift": "",
+    "q": {
+      "en": "Which of the following statements is correct regarding the non-plan expenditure of the Central Government?",
+      "hi": "केंद्र सरकार के गैर-योजना व्यय के बारे में, निम्नलिखित में से कौन-सा कथन सही है?"
+    },
+    "options": {
+      "en": [
+        "Expenditure is incurred on agriculture.",
+        "Expenditure is incurred on interest payments.",
+        "Expenditure is incurred on science and technology.",
+        "None of the above"
+      ],
+      "hi": [
+        "व्यय, कृषि पर होता है।",
+        "व्यय, ब्याज भुगतान पर होता है।",
+        "व्यय, विज्ञान और प्रौद्योगिकी पर होता है।",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "Non-plan expenditure of the central government mainly includes interest payments, defense expenditure, subsidies, etc. Expenditure incurred on items other than plan expenditure is categorized as non-plan expenditure.",
+      "hi": "केंद्र सरकार के गैर-योजना व्यय के अंतर्गत मुख्य रूप से ब्याज भुगतान, रक्षा व्यय, सब्सिडी आदि शामिल होते हैं। योजनागत व्यय से इतर (रख-रखाव, प्रशासनिक आदि) किए जाने वाले व्यय को गैर-योजनागत व्यय कहा जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p13_2_18",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2005",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2005",
+    "shift": "",
+    "q": {
+      "en": "From which of the following direct taxes does the government receive maximum revenue?",
+      "hi": "निम्नलिखित प्रत्यक्ष करों में से किस कर से सरकार को अधिकतम राजस्व की प्राप्ती होती है?"
+    },
+    "options": {
+      "en": [
+        "Corporation Tax",
+        "Income Tax",
+        "Gift Tax",
+        "Wealth Tax"
+      ],
+      "hi": [
+        "निगम कर",
+        "आय कर",
+        "दान कर",
+        "संपत्ति कर"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the budget estimates, income tax and corporation tax form the major shares of direct tax revenue for the central government, with income tax generally contributing the largest share.",
+      "hi": "बजट अनुमानों के अनुसार केंद्र सरकार की कुल आय के अंतर्गत प्रत्यक्ष करों में सर्वाधिक हिस्सेदारी आय कर की होती है, जिसके बाद निगम कर का स्थान आता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p13_3_19",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Hard",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "In the railway budget for the year 1992-93, the estimated increase in additional revenue was approximately—",
+      "hi": "वर्ष 1992-93 के रेलवे बजट में अतिरिक्त राजस्व में वृद्धि का अनुमान है, लगभग—"
+    },
+    "options": {
+      "en": [
+        "Rs 130 crore",
+        "Rs 2,090 crore",
+        "Rs 13,000 crore",
+        "Rs 20,000 crore",
+        "None of the above"
+      ],
+      "hi": [
+        "130 करोड़ रु.",
+        "2,090 करोड़ रु.",
+        "13,000 करोड़ रु.",
+        "20,000 करोड़ रु.",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "In the 1992-93 Railway Budget, the estimated additional revenue increase was Rs 1,366 crore. Since none of the given options matched correctly, the official answer key marked this as a starred question.",
+      "hi": "वर्ष 1992-93 के रेलवे बजट में 1366 करोड़ रुपये का अतिरिक्त राजस्व में वृद्धि का अनुमान था। विकल्पों में सही उत्तर न होने के कारण आयोग द्वारा इसे स्टार-चिह्नित किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p13_4_20",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1998",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1998",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is the largest single source through which the government earns revenue from tax in India?",
+      "hi": "निम्नलिखित में से सबसे बड़ा एकल साधन कौन-सा है, जिससे भारत में राजस्व कर से सरकार को आय होती है?"
+    },
+    "options": {
+      "en": [
+        "Excise Duty",
+        "Customs Duty",
+        "Personal Income Tax",
+        "Corporation Tax"
+      ],
+      "hi": [
+        "उत्पाद शुल्क",
+        "सीमा शुल्क",
+        "व्यक्तिगत आय कर",
+        "निगम कर"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "During the exam year, excise duty or personal income tax was a primary revenue source, while currently income tax and corporation tax are among the largest components of gross tax revenue.",
+      "hi": "प्रश्नकाल के दौरान उत्पाद शुल्क सबसे बड़ा साधन था। वर्तमान में सकल कर-राजस्व के प्रमुख स्रोतों में आय-कर और निगम-कर शामिल हैं।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p13_5_21",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1996",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1996",
+    "shift": "",
+    "q": {
+      "en": "The largest source of income for the Government of India is -",
+      "hi": "भारत सरकार की आय का सबसे बड़ा स्रोत है-"
+    },
+    "options": {
+      "en": [
+        "Railways",
+        "Excise Tax",
+        "Sales Tax",
+        "Direct Taxes"
+      ],
+      "hi": [
+        "रेलवे",
+        "उत्पाद कर",
+        "बिक्री कर",
+        "प्रत्यक्ष कर"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "Direct taxes (such as corporation tax and income tax) form the major share of the total tax revenue of the central government.",
+      "hi": "केंद्र सरकार के सकल कर-राजस्व में प्रत्यक्ष करों (जैसे निगम कर और आय कर) का हिस्सा सबसे अधिक होता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p13_6_22",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1994",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1994",
+    "shift": "",
+    "q": {
+      "en": "The largest source of income in India is -",
+      "hi": "भारत में आय का सबसे बड़ा स्रोत है -"
+    },
+    "options": {
+      "en": [
+        "Direct Tax",
+        "Sales Tax",
+        "Railways",
+        "Octroi"
+      ],
+      "hi": [
+        "प्रत्यक्ष कर",
+        "बिक्री कर",
+        "रेलवे",
+        "चुंगी कर"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Direct taxes constitute the predominant share of the government's tax revenue streams.",
+      "hi": "भारत में सरकार की कर आय का सबसे बड़ा स्रोत प्रत्यक्ष कर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p13_7_23",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The principal source of revenue for the Government of India is -",
+      "hi": "भारत सरकार के राजस्व का प्रधान स्रोत है -"
+    },
+    "options": {
+      "en": [
+        "Direct Tax",
+        "Indirect Tax",
+        "Deficit Financing",
+        "Borrowing from Reserve Bank"
+      ],
+      "hi": [
+        "प्रत्यक्ष कर",
+        "अप्रत्यक्ष कर",
+        "घाटा पूर्ति",
+        "रिजर्व बैंक से उधार लेना"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Direct taxes remain the primary source of revenue for the central government.",
+      "hi": "भारत सरकार के राजस्व का प्रधान स्रोत प्रत्यक्ष कर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p13_8_24",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "Interest payment is an item of -",
+      "hi": "ब्याज भुगतान एक आइटम है -"
+    },
+    "options": {
+      "en": [
+        "Revenue Expenditure",
+        "Capital Expenditure",
+        "Plan Expenditure",
+        "None of the above"
+      ],
+      "hi": [
+        "राजस्व व्यय का",
+        "पूंजीगत व्यय का",
+        "योजना व्यय का",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Interest payments do not result in the creation of physical or financial assets or reduction in financial liabilities, hence they are classified under revenue expenditure.",
+      "hi": "ब्याज भुगतान से सरकार की परिसंपत्तियों का निर्माण नहीं होता है और न ही देयताओं में कमी आती है, इसलिए इसे राजस्व व्यय के अंतर्गत शामिल किया जाता है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p14_1_25",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "66th BPSC",
+      "stage": "Pre",
+      "date": "2020",
+      "shift": ""
+    },
+    "exams": [
+      "66th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2020",
+    "shift": "",
+    "q": {
+      "en": "What does revenue deficit mean in India?",
+      "hi": "भारत में राजस्व घाटे से तात्पर्य है कि-"
+    },
+    "options": {
+      "en": [
+        "The Government of India needs to borrow to finance those expenditures that create capital assets.",
+        "The Government of India needs to borrow to finance those expenditures that do not create capital assets.",
+        "The Government of India needs to borrow from the Reserve Bank of India in exchange for government securities.",
+        "The Government of India needs to borrow from international financial institutions.",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "भारत सरकार को अपने उन व्ययों के वित्तपोषण के लिए उधार लेने की आवश्यकता है‚ जो पूंजीगत परिसंपत्तियों का निर्माण करते हैं।",
+        "भारत सरकार को अपने उन व्ययों के वित्तपोषण के लिए उधार लेने की आवश्यकता है‚ जो पूंजीगत परिसंपत्तियों का निर्माण नहीं करते हैं।",
+        "भारत सरकार को भारतीय रिजर्व बैंक से सरकारी प्रतिभूतियों के बदले उधार लेने की आवश्यकता है।",
+        "भारत सरकार को अंतरराष्ट्रीय वित्तीय संस्थाओं से उधार लेने की आवश्यकता है।",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "When the government's revenue expenditure exceeds its revenue receipts, the difference is called revenue deficit. The borrowings made to meet this deficit do not create any capital assets, but only cover operational costs or daily expenses.",
+      "hi": "जब सरकार का राजस्व व्यय उसकी राजस्व आय से अधिक होता है‚ तो इस अंतर को राजस्व घाटा कहते हैं। इसकी पूर्ति के लिए सरकार जो कर्ज लेती है‚ उससे कोई पूंजीगत संपत्ति सृजित नहीं होती‚ बल्कि केवल परिचालन लागत या दैनिक खर्च की पूर्ति होती है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p14_2_26",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which Union Budget was the Effective Revenue Deficit introduced?",
+      "hi": "प्रभावी राजस्व घाटा किस केंद्रीय बजट में पेश किया गया?"
+    },
+    "options": {
+      "en": [
+        "2010-11",
+        "2011-12",
+        "2009-10",
+        "2012-13"
+      ],
+      "hi": [
+        "2010-11",
+        "2011-12",
+        "2009-10",
+        "2012-13"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "The concept of Effective Revenue Deficit was introduced in the Union Budget of 2011-12. It represents the difference between revenue deficit and grants given for creation of capital assets.",
+      "hi": "प्रभावी राजस्व घाटे की धारणा को वित्तीय वर्ष 2011-12 के केंद्रीय बजट से प्रारंभ किया गया है। यह राजस्व घाटा एवं पूंजी संपत्तियों के सृजन के लिए दिए गए अनुदान का अंतर है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p14_3_27",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "38th BPSC",
+      "stage": "Pre",
+      "date": "1992",
+      "shift": ""
+    },
+    "exams": [
+      "38th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1992",
+    "shift": "",
+    "q": {
+      "en": "The budget deficit performance for the year 1992-93 was approximately:",
+      "hi": "वर्ष 1992-93 के लिए वित्तीय घाटा प्रदर्शन है‚ लगभग—"
+    },
+    "options": {
+      "en": [
+        "Rs 500 crore",
+        "Rs 1000 crore",
+        "Rs 5000 crore",
+        "Rs 20000 crore",
+        "None of the above"
+      ],
+      "hi": [
+        "500 करोड़ रु.",
+        "1000 करोड़ रु.",
+        "5000 करोड़ रु.",
+        "20000 करोड़ रु.",
+        "उपर्युक्त में से कोई नहीं"
+      ]
+    },
+    "correct": 4,
+    "whyCorrect": {
+      "en": "The budget deficit for 1992-93 was estimated at Rs 5389 crore while the fiscal deficit was estimated at Rs 34408 crore. Since the exact figure of Rs 5389 crore was not among the original options, the question was starred by the commission.",
+      "hi": "वर्ष 1992-93 के अंत तक केंद्र का बजट घाटा 5389 करोड़ रुपये अनुमानित था‚ जबकि इसी वर्ष का राजकोषीय घाटा 34408 करोड़ रुपये के स्तर पर आकलित किया गया था। सही विकल्प न होने के कारण आयोग द्वारा इसे तारांकित किया गया।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    },
+    "isStarred": true
+  },
+  {
+    "id": "gc_economics_p14_4_28",
+    "subject": "Economy",
+    "topic": "Union Budget 2025",
+    "source": {
+      "exam": "70th BPSC",
+      "stage": "Pre",
+      "date": "2024",
+      "shift": ""
+    },
+    "exams": [
+      "70th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2024",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not included in the budget priorities towards 'Viksit Bharat' in the Union Budget 2024-25?",
+      "hi": "केंद्रीय बजट 2024-25 में ‘विकसित भारत’ की दिशा में बजट प्राथमिकताओं में कौन-सा शामिल नहीं है?"
+    },
+    "options": {
+      "en": [
+        "Energy security",
+        "Productivity and resilience in agriculture",
+        "Sustainable development",
+        "Employment and skilling"
+      ],
+      "hi": [
+        "ऊर्जा सुरक्षा",
+        "कृषि में उत्पादकता और अनुकूलनीयता",
+        "सतत विकास",
+        "रोजगार और कौशल प्रशिक्षण"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Union Budget 2024-25 outlined 9 priorities for Viksit Bharat, including agricultural productivity, employment and skilling, human resource development, manufacturing and services, urban development, energy security, infrastructure, innovation and R&D, and next-generation reforms. Sustainable development is not listed as one of these specific 9 budget priorities.",
+      "hi": "केंद्रीय बजट 2024-25 में 'विकसित भारत' की दिशा में 9 प्राथमिकताएं निर्धारित की गई थीं, जिनमें सतत विकास सीधे तौर पर उन 9 प्राथमिकताओं में शामिल नहीं है।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p14_5_29",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "67th BPSC",
+      "stage": "Re-Exam (Pre)",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC"
+    ],
+    "stage": "Re-Exam (Pre)",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "Which of the following is not included in the priorities of India's Budget 2022-23?",
+      "hi": "निम्न में से कौन-सा भारत के बजट 2022-23 की प्राथमिकताओं में सम्मिलित नहीं है?"
+    },
+    "options": {
+      "en": [
+        "PM Gati Shakti",
+        "Inclusive Development",
+        "Productivity enhancement and investment, emerging opportunities, energy transition, and climate action",
+        "Disinvestment",
+        "None of the above/More than one of the above"
+      ],
+      "hi": [
+        "पी.एम.गति शक्ति",
+        "समावेशी विकास",
+        "उत्पादकता संवर्धन और निवेश‚ उदीयमान अवसर‚ ऊर्जा संक्रांति और जलवायुपरक कार्य",
+        "विनिवेश",
+        "उपर्युक्त में से कोई नहीं/उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The four priorities of Budget 2022-23 were: (1) PM Gati Shakti, (2) Inclusive Development, (3) Productivity enhancement & investment, emerging opportunities, energy transition & climate action, and (4) Financing of investments. Disinvestment is a policy measure, not a core budget priority heading.",
+      "hi": "बजट 2022-23 के अंतर्गत चार प्राथमिकताएं निर्धारित की गई थीं - (1) पी.एम. गति शक्ति, (2) समावेशी विकास, (3) उत्पादकता संवर्धन और निवेश, उदीयमान अवसर, ऊर्जा संक्रांति और जलवायुपरक कार्य, तथा (4) निवेश का वित्तपोषण। विनिवेश इनमें शामिल नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p15_1_30",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "64th BPSC",
+      "stage": "Pre",
+      "date": "2018",
+      "shift": ""
+    },
+    "exams": [
+      "64th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2018",
+    "shift": "",
+    "q": {
+      "en": "Which of the following was not included in the intended objectives of the Union Budget 2017-18?",
+      "hi": "निम्न में से कौन-सा एक संघीय बजट‚ 2017-18 के अभीष्ट उद्देश्यों में सम्मिलित नहीं था?"
+    },
+    "options": {
+      "en": [
+        "To Transform India",
+        "To Clean India",
+        "To Educate India",
+        "To Energize India",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "भारत को रूपांतरित करना",
+        "भारत को स्वच्छ करना",
+        "भारत को शिक्षित करना",
+        "भारत को ऊर्जावान बनाना",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 2,
+    "whyCorrect": {
+      "en": "Union Budget 2017-18 presented by Finance Minister Arun Jaitley was built on the TEC India agenda: Transform, Energize, and Clean India. Educating India was not part of this core agenda.",
+      "hi": "वित्त मंत्री अरुण जेटली द्वारा प्रस्तुत केंद्रीय बजट 2017-18 'टीईसी इंडिया' (TEC India - ट्रांसफॉर्म, एनर्जाइज एंड क्लीन इंडिया) एजेंडा पर आधारित था। भारत को शिक्षित करना इस एजेंडा में शामिल नहीं था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p15_2_31",
+    "subject": "Economy",
+    "topic": "Fiscal Policy & Budget",
+    "source": {
+      "exam": "67th BPSC Re-Exam",
+      "stage": "Pre",
+      "date": "2022",
+      "shift": ""
+    },
+    "exams": [
+      "67th BPSC Re-Exam"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2022",
+    "shift": "",
+    "q": {
+      "en": "What was India's tax-GDP ratio in the financial year 2021-22?",
+      "hi": "वित्तीय वर्ष 2021-22 में भारत में टैक्स-जीडीपी अनुपात क्या था?"
+    },
+    "options": {
+      "en": [
+        "12.5%",
+        "11.7%",
+        "11.5%",
+        "10.9%",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "12.5%",
+        "11.7%",
+        "11.5%",
+        "10.9%",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "According to the Union Budget data, the tax-GDP ratio for the financial year 2021-22 was recorded at 11.7 percent.",
+      "hi": "केंद्रीय बजट के आंकड़ों के अनुसार, वित्तीय वर्ष 2021-22 के लिए कर-जीडीपी अनुपात 11.7 प्रतिशत दर्ज किया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p15_3_32",
+    "subject": "Economy",
+    "topic": "GST & Taxation",
+    "source": {
+      "exam": "40th BPSC",
+      "stage": "Pre",
+      "date": "1995",
+      "shift": ""
+    },
+    "exams": [
+      "40th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "1995",
+    "shift": "",
+    "q": {
+      "en": "The income tax exemption limit was increased in the 1995-96 budget to-",
+      "hi": "1995-96 के बजट में आयकर छूट की सीमा बढ़ा दी गई है—"
+    },
+    "options": {
+      "en": [
+        "Up to Rs. 35,000",
+        "Up to Rs. 40,000",
+        "Up to Rs. 45,000",
+        "Up to Rs. 50,000",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "35,000 रु. तक",
+        "40,000 रु. तक",
+        "45,000 रु. तक",
+        "50,000 रु. तक",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 1,
+    "whyCorrect": {
+      "en": "During the 1995-96 budget, the basic income tax exemption limit for individuals was raised to Rs. 40,000.",
+      "hi": "1995-96 के बजट के दौरान व्यक्तिगत आयकर छूट की सीमा को बढ़ाकर 40,000 रुपये कर दिया गया था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p15_4_33",
+    "subject": "Economy",
+    "topic": "GST & Taxation",
+    "source": {
+      "exam": "48th to 52nd BPSC",
+      "stage": "Pre",
+      "date": "2008",
+      "shift": ""
+    },
+    "exams": [
+      "48th to 52nd BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Easy",
+    "year": "2008",
+    "shift": "",
+    "q": {
+      "en": "Modified Value Added Tax (MODVAT) is related to-",
+      "hi": "संशोधित मूल्य वर्धित कर का संबंध है-"
+    },
+    "options": {
+      "en": [
+        "Sales tax",
+        "Wealth tax",
+        "Income tax",
+        "Excise duty",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "बिक्री कर",
+        "धन कर",
+        "आय कर",
+        "उत्पाद कर",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "MODVAT (Modified Value Added Tax) introduced in 1986 under the Long Term Fiscal Policy was a form of central excise duty.",
+      "hi": "दीर्घकालीन राजकोषीय नीति के तहत 1986 में लागू किया गया मोडवैट (संशोधित मूल्य वर्धित कर) एक प्रकार का केंद्रीय उत्पाद शुल्क था।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p15_5_34",
+    "subject": "Economy",
+    "topic": "GST & Taxation",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "In which year was Service Tax introduced in India?",
+      "hi": "भारत में सेवा कर किस वर्ष प्रारंभ किया गया था?"
+    },
+    "options": {
+      "en": [
+        "1994-95",
+        "1996-97",
+        "1998-99",
+        "1991-92",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "1994-95",
+        "1996-97",
+        "1998-99",
+        "1991-92",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 0,
+    "whyCorrect": {
+      "en": "Service tax was introduced in India in the financial year 1994-95 on the recommendation of the Chelliah Committee through the Finance Act of 1994.",
+      "hi": "चेलैय्या समिति की संस्तुति पर वित्त अधिनियम 1994 के माध्यम से वित्तीय वर्ष 1994-95 में भारत में सेवा कर की शुरुआत की गई थी।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
+  },
+  {
+    "id": "gc_economics_p15_6_35",
+    "subject": "Economy",
+    "topic": "Monetary Policy & RBI",
+    "source": {
+      "exam": "56th to 59th BPSC",
+      "stage": "Pre",
+      "date": "2014",
+      "shift": ""
+    },
+    "exams": [
+      "56th to 59th BPSC"
+    ],
+    "stage": "Pre",
+    "difficulty": "Moderate",
+    "year": "2014",
+    "shift": "",
+    "q": {
+      "en": "The ad-hoc treasury bills system for meeting the budget deficit in India was abolished on-",
+      "hi": "भारत में बजट घाटे को पूरा करने की तदर्थ ट्रेजरी बिल प्रणाली को समाप्त कर दिया गया -"
+    },
+    "options": {
+      "en": [
+        "April 1, 1992",
+        "April 1, 1994",
+        "March 31, 1996",
+        "March 31, 1997",
+        "More than one of the above / None of the above"
+      ],
+      "hi": [
+        "1 अप्रैल, 1992 को",
+        "1 अप्रैल, 1994 को",
+        "31 मार्च, 1996 को",
+        "31 मार्च, 1997 को",
+        "उपर्युक्त में से कोई नहीं / उपर्युक्त में से एक से अधिक"
+      ]
+    },
+    "correct": 3,
+    "whyCorrect": {
+      "en": "The system of ad-hoc treasury bills to finance the budget deficit was discontinued with effect from March 31, 1997, and replaced by the Ways and Means Advances (WMA) scheme.",
+      "hi": "बजट घाटे के वित्तपोषण के लिए एडहॉक ट्रेजरी बिलों की प्रणाली को 31 मार्च, 1997 से बंद कर दिया गया और इसके स्थान पर अर्थोपाय अग्रिम (WMA) योजना लागू की गई।"
+    },
+    "whyWrong": {
+      "en": "",
+      "hi": ""
+    },
+    "keyTakeaway": {
+      "en": "",
+      "hi": ""
+    },
+    "didYouKnow": {
+      "en": "",
+      "hi": ""
+    }
   }
 ];
