@@ -43,7 +43,7 @@
   - `scripts/enrich_progress.json` — Tracks `enriched_ids` and `dynamic_refreshed_ids`.
 - **Core Pipeline Scripts:**
   - `scripts/agent.py` — **Agent 1:** Sliding-Window Precision PDF Extractor.
-  - `scripts/enrich.py` — **Agent 2 (v6.0 All-Subjects Editorial):** 360° Deep Mentor Auto-Enricher with Smart Routing, Subject-Aware Playbook (all 6 GS subjects), & Smart Tavily Live Search.
+  - `scripts/enrich.py` — **Agent 2 (v6.1 Fresh-Dynamic All-Subjects Editorial):** 360° Deep Mentor Auto-Enricher with Smart Routing, Subject-Aware Playbook (all 6 GS subjects), Current-FY Tavily Live Search, & Auto Stale-Detector.
 - **GitHub Actions Workflows:**
   - `.github/workflows/auto_agent.yml` — `StudyHub Auto-Pipeline (Agent 1 + Agent 2)` (triggers on `raw_pdfs/*.pdf` push or manual dispatch).
   - `.github/workflows/enrich.yml` — `StudyHub 360° Auto-Enricher` (manual dispatch for enriching pending or dynamic questions).
@@ -74,7 +74,7 @@
 
 ---
 
-## 5. Agent 2 (`scripts/enrich.py` v6.0) — Smart Routing, Modes & Smart Tavily Search
+## 5. Agent 2 (`scripts/enrich.py` v6.1) — Smart Routing, Modes & Smart Tavily Search
 - **Zero-Call Local Smart Routing (`is_deep_analytical` + `is_dynamic_data_question`):**
   - **Deep / Analytical / Dynamic Qs** (dynamic surveys/stats, numbered statements, Assertion-Reason, Match/Chronology, negative traps, starred disputes, Hard difficulty, long stems >=165 chars, conceptual Economy/Polity terms) → **HIGH-TIER ONLY** (`4 Qs/call`, 12.5s sleep, 135s timeout; never downgraded to Lite in `smart_route` or `deep_high_only`).
   - **Standard Factual Qs** → **LITE-TIER** (`1 Q/call`, 3.2s sleep, 90s timeout, full 360° Quality Gate + 1 automatic retry with rejection feedback).
@@ -82,11 +82,12 @@
   - `smart_route` *(default)*: Phase 1 High (capped at 8.5m or 4 busy hits if Std Qs wait) → Phase 2 Lite.
   - `deep_high_only`: Full 20-min window strictly for Deep/Dynamic Qs on High-Tier.
   - `std_lite_only`: Full 20-min window strictly for Standard Factual Qs on Lite-Tier (0 High & 0 Tavily calls).
-  - `refresh_dynamic_data`: High-Tier + Tavily Live Search ONLY on time-sensitive dynamic Qs filtered by `subject_filter` (`Geography`, `Polity`, `Economy`, etc.); static Qs untouched.
+  - `refresh_dynamic_data`: High-Tier + Tavily Live Search ONLY on time-sensitive dynamic Qs filtered by `subject_filter` (`Geography`, `Polity`, `Economy`, etc.); static Qs untouched. Includes **Auto Stale-Detector (`DYN-STALE`)** via `has_fresh_dynamic_update()` — automatically re-queues previously marked dynamic Qs whose `whyCorrect` lacks a latest FY/year official update, without touching already-fresh or static questions.
   - Backup modes: `auto_hybrid` (High → Lite fallback), `full_power` (all on High), `lite_micro` (all on Lite; **Tavily Live Search IS active** on dynamic Qs).
-- **Smart Quota-Saving Tavily Live Search + Built-In Benchmarks:**
+- **Smart Quota-Saving Current-FY Tavily Live Search + Built-In Benchmarks:**
   - Triggered ONLY when `is_dynamic_data_question(q)` is true. `History` always returns `False` (0 Tavily calls).
-  - **Smart Economy Filter:** Pure conceptual/definitional/committee/curve Economy questions (e.g., *disguised unemployment*, *Tendulkar Committee*, *effect of RBI raising Repo Rate*) return `False` for Tavily (0 search calls wasted) while conceptual ones still route to `HIGH-TIER`. Only changing figures, ranks, indices, budgets, economic surveys, Maharatna/PSB counts, and current rates/targets trigger Tavily.
+  - **Old-Year Query Cleaner (`strip_old_years_for_search` + `get_latest_fy_window`):** Before calling Tavily, strips historical PYQ years (e.g., `2017-18`, `2021-22`, `1994`) and MCQ boilerplate from the stem, appending the dynamically computed current Indian Financial Year window (`FY prev / curr Union Budget Economic Survey RBI PIB`) so Tavily retrieves current figures instead of old articles.
+  - **Smart Economy Filter:** Pure conceptual/definitional/committee/curve Economy questions (e.g., *disguised unemployment*, *Tendulkar Committee*, *effect of RBI raising Repo Rate*) return `False` for Tavily (0 search calls wasted) while conceptual ones still route to `HIGH-TIER`. Only changing figures, ratios (`tax-to-gdp`, fiscal/revenue deficit), ranks, indices, budgets, economic surveys, Maharatna/PSB counts, and current rates/targets trigger Tavily.
   - Paired with `VERIFIED_INDIA_BENCHMARKS` inside `enrich.py` (April 2025 NHO/SoI coastline `11,098.81 km`, final Census 2011 India & Bihar figures, 28 States + 8 UTs, 106th Amendment, 34 SC judges, 16th Finance Commission, RBI CPI-Combined `4% ± 2%` target, NSO/MoSPI vs DPIIT, Art. 279A GST Council).
 
 ---
@@ -95,13 +96,15 @@
 Every non-language question is upgraded into 4 bilingual HTML boxes (`en` + natural Devanagari `hi`): `whyCorrect`, `whyWrong`, `keyTakeaway`, `didYouKnow`.
 
 - **HTML & Symbols:** Use ONLY `<b>`, `<i>`, `<br>` and clean Unicode (`×`, `÷`, `→`, `↑`, `↓`, `²`, `₂`, `SO₂`, `°C`). NEVER use Markdown `**` or raw LaTeX (`$`, `\frac`, `\times`).
+- **Clean Option Bullet Formatter (`format_rich_html`):** Auto-splits ONLY true option headers ending with `:` (e.g., `Option A (...):`), NEVER mid-sentence references inside Option E like *"Incorrect. Option B (11.7%) is exact..."*.
 - **Published Third-Person Editorial Voice (STRICTLY ENFORCED BY REGEX):**
   - Solutions must read like a published, authoritative mock-test solution book — **NEVER** like a chatbot replying to a user.
   - **BANNED robotic bullet labels:** `Direct Answer:`, `Direct Answer & Latest Data:`, `Then vs Now Clarity:`, `Exam Impact:`. Always use natural topic/term headings.
   - **BANNED chatbot meta-talk:** *"giving you a clean chronology chain"*, *"helps you easily remember"*, *"in a single story"*, *"इस तरह एक ही कहानी में... याद हो जाती है"*. Present facts, stories, and chains directly.
 - **Box-by-Box Contract:**
-  1. **`whyCorrect`:** 2–3 clean bullets (`>=240` chars EN, `>=200` chars HI). Define core terms upfront in simple language. For dynamic Qs, lead with latest verified official data cleanly and briefly note the exam-year figure.
-  2. **`whyWrong`:** **EVERY wrong option MUST get its own separate `<br>` bullet** (`• <b>Option A (Name):</b> ...` / `• <b>विकल्प A (नाम):</b> ...`), including meta-options (`None of the above`, `More than one of the above`). Never skip or merge options.
+  1. **`whyCorrect`:** 2–3 clean bullets (`>=240` chars EN, `>=200` chars HI). Define core terms upfront in simple language.
+     - **Mandatory Freshness Gate (`has_fresh_dynamic_update`):** For ALL `isDynamicDataQuestion: true` items — **even past-year PYQs** (e.g., *FY 2021–22 Tax-to-GDP*, *Union Budget 2017–18*) — first justify the asked year's locked answer, AND THEN mandatorily include a dedicated `Latest Official Update (Current FY)` bullet in BOTH `en` and `hi` (or explicitly note Census 2011 as India's latest published decennial census for census-only questions).
+  2. **`whyWrong`:** **EVERY wrong option MUST get its own separate `<br>` bullet** (`• <b>Option A (Name):</b> ...` / `• <b>विकल्प A (नाम):</b> ...`), including meta-options (`None of the above`, `More than one of the above`) kept cleanly on one bullet without spawning an extra bullet for the correct option. Never skip or merge options.
   3. **`keyTakeaway`:** Strictly 3 sections in exact order with clean plain HTML bold headings (NO flashy emojis, NO `Next Exam Twist` / `अगला संभावित सवाल`):
      - `<b>360° Revision Capsule:</b>` / `<b>360° रिवीज़न कैप्सूल:</b>`
      - `<b>Confusion Killer:</b>` / `<b>कन्फ़्यूज़न किलर:</b>`
@@ -110,11 +113,11 @@ Every non-language question is upgraded into 4 bilingual HTML boxes (`en` + natu
 
 ### All-in-One Subject-Aware Playbook (`SUBJECT_EDITORIAL_RULES` — Auto-Injected Per Batch)
 - **History:** Cause → Event → Impact flow, chronology chains + Bihar/BPSC link; `didYouKnow` quality-gate enforced **minimum 2 (ideally 2–3) distinct `•` bullets** with strict **3-Level Era Lock** (`Ancient`/`Medieval`/`Modern`), and authentic archaeological discovery/engineering/decipherment facts for Pre-History & IVC.
-- **Economy:** Simple 1-line terminology definition + clean Unicode formula → arrow-based Cause-Effect transmission chain (`Repo Rate ↑ → Liquidity ↓`) → Indian institutional context; `keyTakeaway` covers Committees, Constitutional/Statutory bodies (RBI, SEBI, Art. 280, Art. 279A), Base Year & Publishing Agency (NSO vs DPIIT), and classic economic pairs; `didYouKnow` covers genuine Indian policy turning points or etymology (no forced stories).
+- **Economy:** Simple 1-line terminology definition + clean Unicode formula → asked exam fact / arrow-based Cause-Effect transmission chain (`Repo Rate ↑ → Liquidity ↓`) → mandatory Current-FY `Latest Official Update` (for dynamic/past-year budget/ratio/rank Qs) or Indian institutional context; `keyTakeaway` covers Committees, Constitutional/Statutory bodies (RBI, SEBI, Art. 280, Art. 279A), Base Year & Publishing Agency (NSO vs DPIIT), and classic economic pairs; `didYouKnow` covers genuine Indian policy turning points or etymology (no forced stories).
 - **Polity:** Exact Article/Part/Schedule/Amendment/Act + procedure & exceptions + landmark Supreme Court judgments; `Confusion Killer` for paired constitutional provisions; `didYouKnow` covers Constituent Assembly insights or historic constitutional milestones.
-- **Geography:** Spatial/map precision (states, basins, passes, belts) + physical/climatic mechanism + geographic ordering & Bihar linkages; latest official data first for dynamic surveys.
+- **Geography:** Spatial/map precision (states, basins, passes, belts) + physical/climatic mechanism + geographic ordering & Bihar linkages; latest official data included cleanly for dynamic surveys.
 - **Science:** Core law/principle/formula → step-by-step mechanism → real-world application & exceptions + SI units/classification + authentic scientific discovery origin.
-- **Current Affairs:** Direct verified factual anchor (Who/What/Where/When/Organizer) + Static GK backbone (HQ, parent body, editions) + origin/milestone fact.
+- **Current Affairs:** Direct verified factual anchor (Who/What/Where/When/Organizer) + current-year status + Static GK backbone (HQ, parent body, editions) + origin/milestone fact.
 
 ---
 
