@@ -1,0 +1,58 @@
+name: StudyHub Master Syllabus Normalizer
+
+on:
+  workflow_dispatch:
+    inputs:
+      subject_filter:
+        description: "Filter subject (all, History, Polity, Science, Geography, Economy, Current Affairs)"
+        required: false
+        default: "all"
+      max_questions:
+        description: "Max questions to normalize per run"
+        required: false
+        default: "4000"
+      force_recheck_all:
+        description: "Force re-check even already valid topics? (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  normalize-topics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout Studyhub-pro repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install required packages
+        run: pip install google-genai pydantic
+
+      - name: Run Master Syllabus Normalizer (Lite-Tier Only)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SUBJECT_FILTER: ${{ github.event.inputs.subject_filter || 'all' }}
+          MAX_QUESTIONS: ${{ github.event.inputs.max_questions || '4000' }}
+          FORCE_RECHECK_ALL: ${{ github.event.inputs.force_recheck_all || 'false' }}
+        run: python scripts/normalize_topics.py
+
+      - name: Commit and publish normalized syllabus shards
+        run: |
+          git config user.name "StudyHub Auto-Agent"
+          git config user.email "bot@studyhub-pro.local"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "Master Syllabus Normalizer: Clean subjects, subSubjects & chronological topics"
+            git pull --rebase --autostash origin main
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi
+          
